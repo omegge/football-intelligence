@@ -1,0 +1,443 @@
+[
+ {
+  "nesine_kod": 3336882,
+  "nesine_lig": "İspanya La Liga",
+  "nesine_adi": "Real Madrid",
+  "taraf": "ev",
+  "kaynak_lig": "es.1",
+  "ulke": "ES",
+  "eslestirici_durumu": "belirsiz",
+  "yazimlar": {
+   "Real Madrid": {
+    "ilk": "2012-08-19",
+    "son": "2020-07-19",
+    "mac": 304,
+    "ic_anahtar": [
+     "real madrid"
+    ],
+    "kaynak": [
+     "openfootball"
+    ]
+   },
+   "Real Madrid CF": {
+    "ilk": "2020-09-20",
+    "son": "2026-11-28",
+    "mac": 242,
+    "ic_anahtar": [
+     "real madrid"
+    ],
+    "kaynak": [
+     "football-data.org",
+     "openfootball"
+    ]
+   }
+  },
+  "kontroller": {
+   "tek_ic_anahtar": true,
+   "yazim_donemleri_cakismiyor": true,
+   "fikstur_ayni_dakika_ve_saha": true,
+   "rakip_eslesmesi_tutarli": true,
+   "guncel_sezon": true,
+   "fd_kimligi_tek": true,
+   "lig_ulke_uyumu": true
+  },
+  "fd_fikstur": {
+   "kaynak_id": 564762,
+   "utc": "2026-11-28T20:00:00+00:00",
+   "ev": "Real Madrid CF",
+   "ev_id": 86,
+   "dep": "Deportivo Alavés",
+   "dep_id": 263,
+   "sezon_baslangic": "2026-08-16",
+   "durum": "TIMED"
+  },
+  "fd_takim_id": 86,
+  "rakip": {
+   "nesine": "Alaves",
+   "eslesme": "onayli",
+   "kaynak_adi": "Deportivo Alavés",
+   "fd": "Deportivo Alavés"
+  },
+  "nesine_lig_ulke": "ES",
+  "secilen_kaynak_adi": "Real Madrid CF",
+  "gecti": true
+ },
+ {
+  "nesine_kod": 3333187,
+  "nesine_lig": "İngiltere Championship",
+  "nesine_adi": "Stoke City",
+  "taraf": "dep",
+  "kaynak_lig": "en.2",
+  "ulke": "GB-ENG",
+  "eslestirici_durumu": "belirsiz",
+  "yazimlar": {
+   "Stoke City": {
+    "ilk": "2018-08-05",
+    "son": "2019-05-05",
+    "mac": 46,
+    "ic_anahtar": [
+     "stoke city"
+    ],
+    "kaynak": [
+     "openfootball"
+    ]
+   },
+   "Stoke City FC": {
+    "ilk": "2020-09-12",
+    "son": "2026-11-28",
+    "mac": 294,
+    "ic_anahtar": [
+     "stoke city"
+    ],
+    "kaynak": [
+     "football-data.org",
+     "openfootball"
+    ]
+   }
+  },
+  "kontroller": {
+   "tek_ic_anahtar": true,
+   "yazim_donemleri_cakismiyor": true,
+   "fikstur_ayni_dakika_ve_saha": true,
+   "rakip_eslesmesi_tutarli": true,
+   "guncel_sezon": true,
+   "fd_kimligi_tek": true,
+   "lig_ulke_uyumu": true
+  },
+  "fd_fikstur": {
+   "kaynak_id": 561974,
+   "utc": "2026-11-28T15:00:00+00:00",
+   "ev": "West Ham United FC",
+   "ev_id": 563,
+   "dep": "Stoke City FC",
+   "dep_id": 70,
+   "sezon_baslangic": "2026-08-14",
+   "durum": "SCHEDULED"
+  },
+  "fd_takim_id": 70,
+  "rakip": {
+   "nesine": "West Ham",
+   "eslesme": "onayli",
+   "kaynak_adi": "West Ham United FC",
+   "fd": "West Ham United FC"
+  },
+  "nesine_lig_ulke": "ENG",
+  "secilen_kaynak_adi": "Stoke City FC",
+  "gecti": true
+ },
+ {
+  "nesine_kod": 3332936,
+  "nesine_lig": "İngiltere Championship",
+  "nesine_adi": "Norwich City",
+  "taraf": "dep",
+  "kaynak_lig": "en.2",
+  "ulke": "GB-ENG",
+  "eslestirici_durumu": "belirsiz",
+  "yazimlar": {
+   "Norwich City": {
+    "ilk": "2010-08-06",
+    "son": "2019-05-05",
+    "mac": 138,
+    "ic_anahtar": [
+     "norwich city"
+    ],
+    "kaynak": [
+     "openfootball"
+    ]
+   },
+   "Norwich City FC": {
+    "ilk": "2020-09-12",
+    "son": "2026-11-24",
+    "mac": 249,
+    "ic_anahtar": [
+     "norwich city"
+    ],
+    "kaynak": [
+     "football-data.org",
+     "openfootball"
+    ]
+   }
+  },
+  "kontroller": {
+   "tek_ic_anahtar": true,
+   "yazim_donemleri_cakismiyor": true,
+   "fikstur_ayni_dakika_ve_saha": true,
+   "rakip_eslesmesi_tutarli": true,
+   "guncel_sezon": true,
+   "fd_kimligi_tek": true,
+   "lig_ulke_uyumu": true
+  },
+  "fd_fikstur": {
+   "kaynak_id": 561973,
+   "utc": "2026-11-28T12:30:00+00:00",
+   "ev": "Preston North End FC",
+   "ev_id": 1081,
+   "dep": "Norwich City FC",
+   "dep_id": 68,
+   "sezon_baslangic": "2026-08-14",
+   "durum": "SCHEDULED"
+  },
+  "fd_takim_id": 68,
+  "rakip": {
+   "nesine": "Preston",
+   "eslesme": "onayli",
+   "kaynak_adi": "Preston North End FC",
+   "fd": "Preston North End FC"
+  },
+  "nesine_lig_ulke": "ENG",
+  "secilen_kaynak_adi": "Norwich City FC",
+  "gecti": true
+ },
+ {
+  "nesine_kod": 3332438,
+  "nesine_lig": "İngiltere Championship",
+  "nesine_adi": "Sheffield Utd",
+  "taraf": "dep",
+  "kaynak_lig": "en.2",
+  "ulke": "GB-ENG",
+  "eslestirici_durumu": "belirsiz",
+  "yazimlar": {
+   "Sheffield United": {
+    "ilk": "2010-08-08",
+    "son": "2019-05-05",
+    "mac": 92,
+    "ic_anahtar": [
+     "sheffield united"
+    ],
+    "kaynak": [
+     "openfootball"
+    ]
+   },
+   "Sheffield United FC": {
+    "ilk": "2021-08-07",
+    "son": "2026-11-28",
+    "mac": 207,
+    "ic_anahtar": [
+     "sheffield united"
+    ],
+    "kaynak": [
+     "football-data.org",
+     "openfootball"
+    ]
+   }
+  },
+  "kontroller": {
+   "tek_ic_anahtar": true,
+   "yazim_donemleri_cakismiyor": true,
+   "fikstur_ayni_dakika_ve_saha": true,
+   "rakip_eslesmesi_tutarli": true,
+   "guncel_sezon": true,
+   "fd_kimligi_tek": true,
+   "lig_ulke_uyumu": true
+  },
+  "fd_fikstur": {
+   "kaynak_id": 561966,
+   "utc": "2026-11-28T15:00:00+00:00",
+   "ev": "Queens Park Rangers FC",
+   "ev_id": 69,
+   "dep": "Sheffield United FC",
+   "dep_id": 356,
+   "sezon_baslangic": "2026-08-14",
+   "durum": "SCHEDULED"
+  },
+  "fd_takim_id": 356,
+  "rakip": {
+   "nesine": "QPR",
+   "eslesme": "onayli",
+   "kaynak_adi": "Queens Park Rangers FC",
+   "fd": "Queens Park Rangers FC"
+  },
+  "nesine_lig_ulke": "ENG",
+  "secilen_kaynak_adi": "Sheffield United FC",
+  "gecti": true
+ },
+ {
+  "nesine_kod": 3332851,
+  "nesine_lig": "İngiltere Championship",
+  "nesine_adi": "Bristol City",
+  "taraf": "dep",
+  "kaynak_lig": "en.2",
+  "ulke": "GB-ENG",
+  "eslestirici_durumu": "belirsiz",
+  "yazimlar": {
+   "Bristol City": {
+    "ilk": "2010-08-07",
+    "son": "2019-05-05",
+    "mac": 230,
+    "ic_anahtar": [
+     "bristol city"
+    ],
+    "kaynak": [
+     "openfootball"
+    ]
+   },
+   "Bristol City FC": {
+    "ilk": "2020-09-12",
+    "son": "2026-11-28",
+    "mac": 296,
+    "ic_anahtar": [
+     "bristol city"
+    ],
+    "kaynak": [
+     "football-data.org",
+     "openfootball"
+    ]
+   }
+  },
+  "kontroller": {
+   "tek_ic_anahtar": true,
+   "yazim_donemleri_cakismiyor": true,
+   "fikstur_ayni_dakika_ve_saha": true,
+   "rakip_eslesmesi_tutarli": true,
+   "guncel_sezon": true,
+   "fd_kimligi_tek": true,
+   "lig_ulke_uyumu": true
+  },
+  "fd_fikstur": {
+   "kaynak_id": 561975,
+   "utc": "2026-11-28T15:00:00+00:00",
+   "ev": "West Bromwich Albion FC",
+   "ev_id": 74,
+   "dep": "Bristol City FC",
+   "dep_id": 387,
+   "sezon_baslangic": "2026-08-14",
+   "durum": "SCHEDULED"
+  },
+  "fd_takim_id": 387,
+  "rakip": {
+   "nesine": "W. Bromwich",
+   "eslesme": "onayli",
+   "kaynak_adi": "West Bromwich Albion FC",
+   "fd": "West Bromwich Albion FC"
+  },
+  "nesine_lig_ulke": "ENG",
+  "secilen_kaynak_adi": "Bristol City FC",
+  "gecti": true
+ },
+ {
+  "nesine_kod": 3333437,
+  "nesine_lig": "İngiltere Championship",
+  "nesine_adi": "Derby County",
+  "taraf": "ev",
+  "kaynak_lig": "en.2",
+  "ulke": "GB-ENG",
+  "eslestirici_durumu": "belirsiz",
+  "yazimlar": {
+   "Derby County": {
+    "ilk": "2010-08-07",
+    "son": "2019-05-05",
+    "mac": 322,
+    "ic_anahtar": [
+     "derby county"
+    ],
+    "kaynak": [
+     "openfootball"
+    ]
+   },
+   "Derby County FC": {
+    "ilk": "2020-09-12",
+    "son": "2026-11-28",
+    "mac": 202,
+    "ic_anahtar": [
+     "derby county"
+    ],
+    "kaynak": [
+     "football-data.org",
+     "openfootball"
+    ]
+   }
+  },
+  "kontroller": {
+   "tek_ic_anahtar": true,
+   "yazim_donemleri_cakismiyor": true,
+   "fikstur_ayni_dakika_ve_saha": true,
+   "rakip_eslesmesi_tutarli": true,
+   "guncel_sezon": true,
+   "fd_kimligi_tek": true,
+   "lig_ulke_uyumu": true
+  },
+  "fd_fikstur": {
+   "kaynak_id": 561971,
+   "utc": "2026-11-28T15:00:00+00:00",
+   "ev": "Derby County FC",
+   "ev_id": 342,
+   "dep": "Watford FC",
+   "dep_id": 346,
+   "sezon_baslangic": "2026-08-14",
+   "durum": "SCHEDULED"
+  },
+  "fd_takim_id": 342,
+  "rakip": {
+   "nesine": "Watford",
+   "eslesme": "kesin",
+   "kaynak_adi": "Watford FC",
+   "fd": "Watford FC"
+  },
+  "nesine_lig_ulke": "ENG",
+  "secilen_kaynak_adi": "Derby County FC",
+  "gecti": true
+ },
+ {
+  "nesine_kod": 3332074,
+  "nesine_lig": "İngiltere Premier Lig",
+  "nesine_adi": "Aston Villa",
+  "taraf": "dep",
+  "kaynak_lig": "en.1",
+  "ulke": "GB-ENG",
+  "eslestirici_durumu": "belirsiz",
+  "yazimlar": {
+   "Aston Villa": {
+    "ilk": "2010-08-14",
+    "son": "2020-07-26",
+    "mac": 266,
+    "ic_anahtar": [
+     "aston villa"
+    ],
+    "kaynak": [
+     "openfootball"
+    ]
+   },
+   "Aston Villa FC": {
+    "ilk": "2020-09-21",
+    "son": "2026-11-21",
+    "mac": 239,
+    "ic_anahtar": [
+     "aston villa"
+    ],
+    "kaynak": [
+     "football-data.org",
+     "openfootball"
+    ]
+   }
+  },
+  "kontroller": {
+   "tek_ic_anahtar": true,
+   "yazim_donemleri_cakismiyor": true,
+   "fikstur_ayni_dakika_ve_saha": true,
+   "rakip_eslesmesi_tutarli": true,
+   "guncel_sezon": true,
+   "fd_kimligi_tek": true,
+   "lig_ulke_uyumu": true
+  },
+  "fd_fikstur": {
+   "kaynak_id": 560653,
+   "utc": "2026-11-28T17:30:00+00:00",
+   "ev": "Ipswich Town FC",
+   "ev_id": 349,
+   "dep": "Aston Villa FC",
+   "dep_id": 58,
+   "sezon_baslangic": "2026-08-21",
+   "durum": "TIMED"
+  },
+  "fd_takim_id": 58,
+  "rakip": {
+   "nesine": "Ipswich Town",
+   "eslesme": "kesin",
+   "kaynak_adi": "Ipswich Town FC",
+   "fd": "Ipswich Town FC"
+  },
+  "nesine_lig_ulke": "ENG",
+  "secilen_kaynak_adi": "Aston Villa FC",
+  "gecti": true
+ }
+]

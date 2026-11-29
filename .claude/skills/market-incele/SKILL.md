@@ -19,6 +19,9 @@ description: Bir maçın bütün Nesine marketlerini (200'den fazla seçenek dah
    - Kapsamdaki olaylar için p, eşdeğerlik grubundan verilir. Kapsam dışı olanlar (korner, kart, oyuncu, devre) için yalnızca nitel gerekçe yazılır, **hesaplanamaz**.
 5. **Kurallar:**
    - Fiyat oranları (marj ayrıştırılmış olsa bile) olasılık olarak sunulmaz.
-   - Pozitif EV "model–piyasa ayrışması · doğrulama gerekli" etiketini taşır.
+   - Pozitif EV "model–piyasa ayrışması · doğrulama gerekli" etiketini taşır; hiçbir zaman "avantaj" denmez.
+   - **Fiyat ayrımı (CLAUDE.md, 28.11):** 1/oran yalnızca "başabaş eşiği"dir; olasılık değildir. Pozitif model–başabaş farkı avantaj değildir: kalibrasyon kanıtı (geçmiş veri / ileriye dönük), ileriye dönük puanlı tahmin sayısı (eşik 100), veri kesimi, parametre eskimesi ve modelin içermediği gelişmeler ayrı yazılır; etiket "doğrulanmamış model–fiyat farkı" ya da "model güncel değil". Geçmiş sıklık olay sayısıdır (sayi/n), olasılık değildir.
+   - Marketler aileler hâlinde karşılaştırılır: MS, gol, ilk yarı, ikinci yarı, İY/MS, birleşik, handikap, korner, kart, oyuncu. Yalnızca yüksek ya da düşük oranlara yönelinmez.
+   - İncelenen seçimler `sohbet karar-kaydet` ile kaydedilir (oran, çekim zamanı, başabaş komuttan; bağımsız p yalnızca donmuş tahminden).
    - `oynanabilirlik` değeri `oynanabilir` olmayan seçenekler (ör. `durumu_dogrulanmamis`) ayrıca işaretlenir.
    - Kullanıcı istemeden kupon kurulmaz.

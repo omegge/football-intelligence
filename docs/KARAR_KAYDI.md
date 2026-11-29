@@ -1,0 +1,46 @@
+# Kriter, karar ve kanıt kayıtları (Faz 1 + Faz 3 güvenli bölüm)
+
+Günlük akış: `bulten --gun G` → `aday --gun G` → (derin araştırma, `dondur`, `haber-kaydet`, `karsilastir`) →
+`karar-kaydet DOSYA.json` (her tur) → `degerlendirme --gun G`.
+
+Bütün kayıtlar `output/kararlar/<gün>/` altına **yeni dosya** olarak yazılır (üzerine yazma yok) + SHA-256 +
+`output/kararlar/kayit.jsonl` satırı. Yeni bilgi = yeni tur dosyası; eski kayıt değişmez.
+
+## Kriter kaydı (`aday`)
+Bütün günlük bülten; her maç için kriter `durum` ∈ `var / yok / veri_yok / degerlendirilmedi`, değer ve kaynak.
+Puan ve ağırlık YOK; oransız (MK-1). `takim_eslemesi_dondurma` dondurma kapısının gerçek durumunu gösterir.
+`devre_profili` olay sayılarıdır (sayi/n), olasılık değildir. Geçmiş test: `--kesim 2026-11-28T01:20:00+00:00`.
+
+## Karar girdisi (`karar-kaydet`)
+```json
+{"gun": "2026-11-28", "tur": "serbest açıklama", "kesim_utc": null, "aday_kaydi": null,
+ "kararlar": [{
+   "kod": 3331469, "karar": "guclu_aday|dogrulama_gerekli|arastirma_bekliyor|pas|elendi",
+   "asama": "on_tarama|derin", "gerekce": "…", "karsit_kanit": "… (güçlü aday / doğrulama gerekli için zorunlu)",
+   "eksik_kanit": ["kesin ilk 11"], "kaynaklar": ["…"],
+   "secimler": [{"market": "1. Yarı Sonucu", "secenek": "1.Y 1", "bulten": "bulten_20261128_041233",
+                 "ozel_deger": null, "oran": 1.36,
+                 "olay_sayilari": [{"olay": "İY önde", "sayi": 12, "n": 13, "kaynak": "football-data.org",
+                                    "kosul_eslesmesi": "dogrudan|baglam"}]}],
+   "kanitlar": [{"id": "rotasyon", "tur": "istatistik|model|haber|kadro|taktik|fikstur|motivasyon|ozel_market|piyasa",
+                 "ozet": "…", "kaynak": "voetbalzone.nl", "ilk_kaynak": "kulüp açıklaması",
+                 "yayin_utc": "2026-11-27", "olay_utc": null, "erisim": "tam_sayfa|ozet|veri",
+                 "model_temsili": "var|yok|kismen|bilinmiyor", "haber_kaydi": "genis_pilot klasör adı (isteğe bağlı)",
+                 "donmus_sha256": "yalnızca tur=model için zorunlu",
+                 "iliskiler": [{"market": "1. Yarı Sonucu", "secenek": "1.Y 1",
+                                "yon": "destekler|curutur|baglam", "kosul": "İY sonunda ev önde"}]}]}]}
+```
+
+Komutun doldurduğu / denetlediği:
+- Oran, çekim zamanı, `oynanabilirlik`: bültenden (yazılan oran uyuşmazsa red). `basabas_esigi` = 1/oran —
+  **olasılık değildir**.
+- Bağımsız olasılık: yalnızca donmuş tahmin + dondurma-sonrası fiyat karşılaştırması + kalibrasyon kapsamı; yoksa
+  `hesaplanamaz`. Girdide `p/olasilik/bagimsiz_olasilik/beklenen_deger` reddedilir.
+- Fiyat durumu: `dogrulanmamis_model_fiyat_farki`, `fiyat_modelin_ustunde_degil`, `model_guncel_degil` (modelde
+  olmayan çürütücü kanıt), `hesaplanamaz`. `dogrulanmis_avantaj` daima `false` (ileriye dönük n/100 gösterilir).
+- Kanıt özeti (seçim başına): bağımsız **zincir** sayıları (aynı ilk kaynak = tek zincir), tekrar eden zincirler,
+  modelde zaten temsil edilen (modelli seçimde ayrıca sayılmaz), model dışı çürütücü kanıtlar, kanıt bağlantısı yok
+  uyarısı. Zincir sayısı ağırlık ya da puan değildir.
+- `piyasa` kanıtı yalnızca `baglam` olabilir.
+- Geçmiş test (`kesim_utc`): kesimden sonra çekilmiş bülten, dondurma, karşılaştırma ya da yayımlanmış kanıt reddedilir;
+  haber türü kanıtta `yayin_utc` zorunlu; kayıt `karar_test_*` adıyla yazılır ve canlı tabloya karışmaz.

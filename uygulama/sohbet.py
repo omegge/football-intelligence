@@ -17,6 +17,9 @@ Proje kökünden:  PYTHONPATH=lib python3 -m uygulama.sohbet <komut> [seçenekle
   marketler   KOD                                   maçın bütün Nesine marketleri (dondurmadan önce oransız)
   surpriz     KOD                                   sürpriz bağlamı: bağımsız favori, tarihsel taban oranları, pilot bulguları
   haber-kaydet DOSYA.json                           sohbette yapılan araştırmayı haber katmanına kaydet (doğrulama seviyeleriyle)
+  aday        [--gun] [--kod KOD] [--kesim ISO]     bütün günlük bültenin oransız kriter kaydı (puan yok; değiştirilemez dosya)
+  karar-kaydet DOSYA.json                           araştırma kararlarını + kanıt ilişkilerini doğrula, değiştirilemez kayda yaz
+  degerlendirme [--gun] [--test]                    günün kayıtlarından otomatik değerlendirme tablosu (yeni olasılık üretmez)
   performans                                        donmuş tahmin arşivi ve puanlama
   hafiza      [--guncelle]                           araştırma hafızası: çıkarım, sonuçlar, manifest (silme yok)
   temizle     [--uygula]                             bülten saklama planı; --uygula yalnızca kullanıcı açıkça isterse
@@ -580,12 +583,26 @@ def hafiza_dali(islem: str, sessiz: bool = False) -> int:
         except Exception as e:                     # oturum başlangıcını asla bozma
             print(f"[Football Intelligence] Hafıza geri yüklenemedi ({type(e).__name__}); çalışma etkilenmez.")
         return 0
+    if islem == "durum":
+        d = H.dal_durumu()
+        aciklama = {"ayni": "yerel = uzak", "yerel_ileride": "yerel uzak geçmişi içeriyor (fast-forward push mümkün; onayla)",
+                    "uzak_ileride": "uzak ileride; önce `hafiza-dali geri`", "ilgisiz_gecmis":
+                    "yerel commit uzak geçmişin üzerine kurulmamış (yetim) — PUSH EDİLMEZ", "ayrismis":
+                    "geçmişler ayrışmış — PUSH EDİLMEZ", "yalniz_yerel": "uzak dal yok", "yalniz_uzak": "yerel dal yok",
+                    "yok": "dal yok"}[d["iliski"]]
+        _yaz(f"Hafıza dalı: yerel `{(d['yerel'] or '—')[:7]}` · uzak `{(d['uzak'] or '—')[:7]}` · **{aciklama}**")
+        return 0
     if islem == "hazirla":
         H.guncelle()
-        r = H.dal_hazirla()
-        _yaz(f"Yerel `{r['dal']}` dalı {'güncellendi' if r['degisiklik'] else 'zaten güncel'}: {r['dosya']} dosya, commit "
-             f"`{r['commit'][:7]}`. PUSH YAPILMADI; uzaktaki özel depoya göndermek kullanıcı onayı ister "
-             f"(`git push origin {r['dal']}`).")
+        try:
+            r = H.dal_hazirla()
+        except H.HafizaDaliHatasi as e:
+            _yaz(f"**Hafıza dalı hazırlanmadı (güvenlik kapısı):** {e}")
+            return 1
+        _yaz(f"Yerel `{r['dal']}` dalı {'güncellendi' if r['degisiklik'] else 'zaten güncel'} (yalnızca ekleme): "
+             f"{r['eklenen']} yeni, {r['ayni']} aynı, {r['birlesen']} kayıt birleşti, {len(r['cakisma'])} çakışma "
+             f"(üzerine yazılmadı), commit `{r['commit'][:7]}`. PUSH YAPILMADI; göndermek kullanıcı onayı ister "
+             f"(önce `hafiza-dali durum`).")
     else:
         try:
             r = H.dal_geri()
@@ -594,6 +611,115 @@ def hafiza_dali(islem: str, sessiz: bool = False) -> int:
             return 1
         _yaz(f"Hafıza geri yüklendi ({r['kaynak']}): {r['yazilan']} yeni dosya, {r['ayni']} aynı; çakışma {len(r['cakisma'])} "
              "(yerel dosyaların üzerine yazılmadı).")
+    return 0
+
+
+# ------------------------------------------------------------------------------------------------ aday / karar kaydı (Faz 1)
+def aday(gun: str | None, kod: int | None = None, kesim: str | None = None) -> int:
+    """Bütün günlük bültenin oransız kriter kaydı (puan/ağırlık yok); değiştirilemez dosyaya yazılır.
+    --kesim: geçmiş tarih testi için açık veri kesim zamanı (UTC ISO); kesimden önce çekilmiş bülten seçilir."""
+    from . import aday as A
+    gun = _gun(gun)
+    kz = None
+    if kesim:
+        kz = datetime.fromisoformat(kesim)
+        if kz.tzinfo is None:
+            _yaz("--kesim saat dilimli olmalı (ör. 2026-11-28T01:20:00+00:00).")
+            return 1
+        adaylar = [b for b in V.bultenler() if gun in V.bulten_gunleri(b)
+                   and (_bulten_ham(b).get("kaynak") or {}).get("cekim_utc")
+                   and datetime.fromisoformat(_bulten_ham(b)["kaynak"]["cekim_utc"]) <= kz]
+        k = adaylar[0] if adaylar else None
+    else:
+        k = _bulten_sec(gun)
+    if not k:
+        _yaz(f"{gun} için {'kesimden önce çekilmiş ' if kesim else ''}bülten yok. Önce `bulten --gun {gun}`.")
+        return 1
+    try:
+        kayit = A.kriter_kaydi(gun, k, kesim=kz)
+    except A.KesimHatasi as e:
+        _yaz(f"**Kriter kaydı yazılmadı:** {e}")
+        return 1
+    if kod:
+        m = next((x for x in kayit["maclar"] if x["kod"] == kod), None)
+        if not m:
+            _yaz(f"{kod} bu günün kaydında yok.")
+            return 1
+        _yaz(f"## Kriter kaydı — {m['karsilasma']} ({m['lig']}) · kapsam {m['kapsam']}")
+        for ad, kr in m["kriterler"].items():
+            _yaz(f"- **{ad}**: {kr['durum']} · kaynak {kr.get('kaynak') or '—'}" + (f" · {kr['not']}" if kr.get("not") else ""))
+            if ad == "devre_profili" and kr["durum"] == "var":
+                for t, p in kr["deger"].items():
+                    s = p["sayilar"]
+                    _yaz(f"  - {t} (n={p['n']}): İY önde {s['iy_onde']}, İY ber. {s['iy_berabere']}, İY geride {s['iy_geride']}, "
+                         f"İY 0-0 {s['iy_0_0']}, bir yarıyı kazandı {s['bir_yariyi_kazandi']}, kendi 2Y>1Y {s['kendi_2y_cok']}, "
+                         f"toplam 2Y>1Y {s['toplam_2y_cok']}, KG {s['kg']} — olay sayısı, olasılık değil")
+            elif kr.get("deger") is not None and ad not in ("devre_profili",):
+                _yaz(f"  - {json.dumps(kr['deger'], ensure_ascii=False)[:300]}")
+        return 0
+    z = A.degismez_yaz(kayit, "aday_kaydi_test" if kz else "aday_kaydi")
+    tar = [m for m in kayit["maclar"] if m["kapsam"] == "taranir"]
+    _yaz(f"## Kriter kaydı — {gun} · bülten `{k.name}` · {kayit['mac_sayisi']} maç"
+         + (f" · **GEÇMİŞ TEST, kesim {kayit['kesim_utc']}** ({kayit['kesim_notu']})" if kz else ""))
+    _yaz(f"Kaydedildi: `{z['yol'].relative_to(V.KOK) if z['yol'].is_relative_to(V.KOK) else z['yol']}` · SHA `{z['sha256'][:12]}…` "
+         f"(değiştirilemez; yeni tur = yeni dosya). Kapsam: " + ", ".join(f"{a} {b}" for a, b in kayit["kapsam_sayilari"].items()))
+    _yaz("> Puan ve ağırlık yoktur. `veri_yok` / `degerlendirilmedi` olumlu sayılmaz. Olay sayıları olasılık değildir. Oransız (MK-1).\n")
+    adlar = ["bagimsiz_model", "donmus_tahmin", "takim_eslemesi_fd", "sezon_gucu", "devre_profili", "fikstur",
+             "haber_arastirmasi", "kadro_sakatlik_ceza", "gelismis_istatistik"]
+    _yaz("| Kriter | var | yok | veri_yok | değerlendirilmedi |")
+    _yaz("|---|---|---|---|---|")
+    for ad in ["pazar_derinligi"] + adlar:
+        c = {d_: sum(1 for m in tar if (m["kriterler"].get(ad) or {}).get("durum") == d_)
+             for d_ in ("var", "yok", "veri_yok", "degerlendirilmedi")}
+        _yaz(f"| {ad} | {c['var']} | {c['yok']} | {c['veri_yok']} | {c['degerlendirilmedi']} |")
+    tutarsiz = [m for m in tar if (m["kriterler"].get("bagimsiz_model") or {}).get("durum") == "var"
+                and (m["kriterler"].get("takim_eslemesi_fd") or {}).get("durum") == "yok"]
+    if tutarsiz:
+        _yaz(f"\nVeri kalitesi: model hazırlanabilir görünüp football-data.org takım eşlemesi kesin olmayan {len(tutarsiz)} maç: "
+             + ", ".join(f"{m['kod']} {m['karsilasma']}" for m in tutarsiz[:10]))
+    _yaz(f"\nTek maç ayrıntısı: `aday --gun {gun} --kod KOD` (kayıt yazmaz). Kararlar: `karar-kaydet DOSYA.json`.")
+    return 0
+
+
+def karar_kaydet(dosya: str) -> int:
+    from . import karar as K
+    from .degerlendirme import ETIKET
+    try:
+        r = K.kaydet(dosya)
+    except K.KararHatasi as e:
+        _yaz(f"**Karar kaydı reddedildi:** {e}")
+        return 1
+    k = r["kayit"]
+    _yaz(f"Kaydedildi: `{r['yol'].relative_to(V.KOK) if r['yol'].is_relative_to(V.KOK) else r['yol']}` · SHA `{r['sha256'][:12]}…` · "
+         f"{len(k['kararlar'])} karar · ileriye dönük puanlı tahmin {k['ileriye_donuk']['puanli_tahmin']}/{k['ileriye_donuk']['esik']}")
+    _yaz("| Maç | Karar | Market — seçenek | Oran (çekim) | Başabaş eşiği | Bağımsız p | Fiyat durumu |")
+    _yaz("|---|---|---|---|---|---|---|")
+    for x in k["kararlar"]:
+        if not x["secimler"]:
+            _yaz(f"| {x['karsilasma']} | {x['karar']} | — | — | — | — | — |")
+        for s in x["secimler"]:
+            p = s["bagimsiz_olasilik"]
+            _yaz(f"| {x['karsilasma']} | {x['karar']} | {s['market_adi']} — {s['secenek_adi']} | {s['oran']} ({(s['cekim_utc'] or '')[:16]}Z) | "
+                 f"{_yuzde(s['basabas']['basabas_esigi']) if s['basabas']['basabas_esigi'] else '—'} | "
+                 f"{_yuzde(p['deger']) + ' (' + p['model'] + ')' if p['durum'] == 'var' else 'hesaplanamaz'} | {ETIKET.get(s['basabas']['durum'], s['basabas']['durum'])} |")
+    for x in k["kararlar"]:
+        for s in x["secimler"]:
+            ko = s["kanit_ozeti"]
+            _yaz(f"- {x['karsilasma']} · {s['secenek_adi']}: lehte {ko['destekleyen_zincir']} bağımsız zincir, aleyhte "
+                 f"{ko['curuten_zincir']}, bağlam {ko['baglam_zincir']}"
+                 + (f"; modelde zaten temsil (ayrı sayılmadı): {ko['modelde_zaten_temsil']}" if ko["modelde_zaten_temsil"] else "")
+                 + (f"; tekrar eden zincir: {ko['tekrar_eden']}" if any(ko["tekrar_eden"].values()) else "")
+                 + ("; **kanıt bağlantısı yok**" if ko["kanit_baglantisi_yok"] else ""))
+    if k.get("aday_kaydi"):
+        _yaz(f"\nAday kaydına bağlandı: `{k['aday_kaydi']['dosya']}` ({'otomatik' if k['aday_kaydi']['otomatik'] else 'belirtilen'}).")
+    _yaz("\nBaşabaş eşiği = 1/oran, olasılık değildir. Pozitif fark doğrulanmış avantaj değildir. Kupon değildir. "
+         f"Tablo: `degerlendirme --gun {k['gun']}{' --test' if k['gecmis_test'] else ''}`.")
+    return 0
+
+
+def degerlendirme(gun: str | None, test: bool = False) -> int:
+    from . import degerlendirme as D
+    _yaz(D.tablo_md(_gun(gun), test=test))
     return 0
 
 
@@ -609,16 +735,21 @@ def main(argv=None) -> int:
         alt.add_parser(ad).add_argument("ifade")
     p = alt.add_parser("karsilastir"); p.add_argument("ifade"); p.add_argument("--zorla-cekim", action="store_true")
     alt.add_parser("haber-kaydet").add_argument("dosya")
+    p = alt.add_parser("aday"); p.add_argument("--gun"); p.add_argument("--kod", type=int); p.add_argument("--kesim")
+    p = alt.add_parser("degerlendirme"); p.add_argument("--gun"); p.add_argument("--test", action="store_true")
+    alt.add_parser("karar-kaydet").add_argument("dosya")
     alt.add_parser("performans")
     alt.add_parser("hafiza").add_argument("--guncelle", action="store_true")
     alt.add_parser("temizle").add_argument("--uygula", action="store_true")
-    p = alt.add_parser("hafiza-dali"); p.add_argument("islem", choices=["hazirla", "geri"]); p.add_argument("--sessiz", action="store_true")
+    p = alt.add_parser("hafiza-dali"); p.add_argument("islem", choices=["hazirla", "geri", "durum"]); p.add_argument("--sessiz", action="store_true")
     x = a.parse_args(argv)
     return {"bulten": lambda: bulten(x.gun, x.zorla), "maclar": lambda: maclar(x.gun, x.lig, x.ara, x.hepsi),
             "tara": lambda: tara(x.gun, x.min_oran, x.maks_oran, x.market, x.lig, x.sinir),
             "mac": lambda: mac(x.ifade), "dondur": lambda: dondur(x.ifade), "marketler": lambda: marketler(x.ifade),
             "surpriz": lambda: surpriz(x.ifade), "karsilastir": lambda: karsilastir(x.ifade, x.zorla_cekim),
             "haber-kaydet": lambda: haber_kaydet(x.dosya), "performans": performans,
+            "aday": lambda: aday(x.gun, x.kod, x.kesim), "karar-kaydet": lambda: karar_kaydet(x.dosya),
+            "degerlendirme": lambda: degerlendirme(x.gun, x.test),
             "hafiza": lambda: hafiza(x.guncelle), "temizle": lambda: temizle(x.uygula),
             "hafiza-dali": lambda: hafiza_dali(x.islem, x.sessiz)}[x.komut]()
 

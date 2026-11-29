@@ -25,6 +25,17 @@ yazılı kararıyla olur.
 6. Yeterli veri ya da doğrulanmış model olmayan pazarlarda (korner, kart, oyuncu, özel/birleşik pazarlar vb.) olasılık
    uydurulmaz; sonuç "hesaplanamaz — eksik veri/model: …" olur.
 
+## Fiyat değerlendirme ayrımı (kullanıcı kuralı, 28.11.2026)
+
+1. Nesine oranları adil olasılık değildir. 1/oran yalnızca **başabaş eşiği** olarak etiketlenir.
+2. Bağımsız olasılık yalnızca bağımsız veri ve modelden gelir; geçmiş gerçekleşme sıklığı olay sayısıdır (sayi/n),
+   olasılık değildir.
+3. Pozitif model–başabaş farkı otomatik avantaj değildir. Kalibrasyon kanıtı (geçmiş veri / ileriye dönük), ileriye
+   dönük puanlı tahmin sayısı, veri kesimi, parametre eskimesi ve modelin içermediği güncel gelişmeler ayrı gösterilir.
+   Model yeterince güvenilir değilse EV "doğrulanmış avantaj" olarak sunulmaz (`uygulama/karar.py`:
+   `dogrulanmis_avantaj` bu sürümde daima `False`).
+4. Dondurulmuş tahminler ve kayıtlı fiyat karşılaştırmaları değiştirilmez.
+
 ## Bileşenlere göre uygulama
 
 | Bileşen | Gereksinim |

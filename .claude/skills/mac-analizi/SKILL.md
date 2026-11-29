@@ -44,6 +44,9 @@ Komutlar proje kökünden çalıştırılır: `PYTHONPATH=lib python3 -m uygulam
    - `marketler KOD`: bütün marketler, oranlarıyla.
    - Kapsamdaki marketlerde p, başabaş ve EV verilir. Diğer marketlerde yalnızca nitel gerekçe, "hesaplanamaz".
    - Pozitif EV avantaj değildir: "model–piyasa ayrışması · doğrulama gerekli".
+   - **Fiyat ayrımı (CLAUDE.md, 28.11):** 1/oran yalnızca "başabaş eşiği"dir; olasılık değildir. Pozitif model–başabaş farkı avantaj değildir: kalibrasyon kanıtı (geçmiş veri / ileriye dönük), ileriye dönük puanlı tahmin sayısı (eşik 100), veri kesimi, parametre eskimesi ve modelin içermediği gelişmeler ayrı yazılır; etiket "doğrulanmamış model–fiyat farkı" ya da "model güncel değil". Geçmiş sıklık olay sayısıdır (sayi/n), olasılık değildir.
+   - **Bütünleşik değerlendirme:** her önemli bulgu için hangi market koşulunu desteklediği, hangisiyle çeliştiği ve modelde zaten temsil edilip edilmediği yazılır (ör. sezon formu modelde var; sakatlık, hoca değişikliği, rotasyon yok). Aynı haberin tekrarı bağımsız kanıt sayılmaz. Haber modele keyfî katsayıyla eklenmez.
+   - Analiz sonunda kararlar `sohbet karar-kaydet` ile zaman damgalı kayda yazılır.
 8. **Rapor:** `protokol/rapor.md` B biçimi, sohbette. Sonunda en önemli sürpriz sinyali, belirsizlikler ve araştırma kapsamı yer alır.
 
 ## Model kapsamı (özet; güncel liste `mac` çıktısında)

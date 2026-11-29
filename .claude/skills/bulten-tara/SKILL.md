@@ -21,7 +21,7 @@ description: Nesine bültenindeki bütün maçları tarayıp yüksek oranlı ama
 - Oranlar hiçbir modele girmez.
 
 ## Görev düzeni
-CLAUDE.md "Araştırma görevi düzeni" önceliklidir: aday seçimi ve önceliklendirme kullanıcıya sorulmadan içeride yapılır; Türkiye ligleri varsayılan olarak hariç (kullanıcı isterse ayrı bölüm); Türkiye dışı en fazla 10 maç; yöntem CLAUDE.md "Araştırma yöntemi"; yalnızca nihai sonuçlar sunulur.
+CLAUDE.md "Araştırma görevi düzeni" önceliklidir: aday seçimi ve önceliklendirme kullanıcıya sorulmadan içeride yapılır; Türkiye ligleri varsayılan olarak hariç (kullanıcı isterse ayrı bölüm); derin araştırma sayısı sabit değildir (kanıt kalitesi, araştırma gereksinimi ve kapasiteye göre; sayıya ulaşmak için durdurma ya da zayıf adayla doldurma yok; kapasite yetmezse "araştırma bekleyen güçlü adaylar" listelenir); yöntem CLAUDE.md "Araştırma yöntemi"; yalnızca nihai sonuçlar sunulur.
 
 ## 0. Kapsam (kullanıcı kuralı, 27.11)
 - Bütün bülten ön taramadan geçer. Yalnızca modeli olan maçlara odaklanılmaz.
@@ -44,7 +44,7 @@ CLAUDE.md "Araştırma görevi düzeni" önceliklidir: aday seçimi ve öncelikl
 - Tarama başlamış maçları ve oynanabilir olmayan seçenekleri dışarıda bırakır.
 
 ## 3. Önceliklendirme (oran sırası değil, araştırılabilirlik)
-Puan verilir; puanın kaynağı oran değil, aşağıdakilerdir:
+Sabit ağırlıklı tek başarı puanı ÜRETİLMEZ (kullanıcı kuralı, 28.11). Aşağıdaki kriterler maçın koşuluna göre yorumlanır; eksik kriter olumlu varsayılmaz:
 - (a) **Bağımsız model kapsamı:** `mac`'ta "hazırlanabilir" ise fiyat karşılaştırması mümkündür. En yüksek öncelik.
 - (b) **Bağımsız veri:** football-data.org kapsamındaki lig (PL, ELC, BL1, SA, PD, FL1, DED, PPL, CL). Son 10 maç ve sezon gücü var.
 - (c) **Haber bulunabilirliği:** büyük ve orta lig. Yerel basın erişilebilir.
@@ -54,7 +54,9 @@ Puan verilir; puanın kaynağı oran değil, aşağıdakilerdir:
   - beklenen senaryoyla uyumlu özel market (ör. "favori kazanır ama ilk yarı berabere").
 
 Önceliklendirmeyi açıkça yaz:
-- 5–10 aday seç.
+- Sabit aday sayısı yok. Bütün bültenin kriter kaydı `sohbet aday --gun G` ile yazılır (puan/ağırlık yok; `var / yok / veri_yok / degerlendirilmedi`).
+- İncelenen her adayın gerekçesi ve elenenlerin önemli elenme nedenleri `sohbet karar-kaydet` ile kaydedilir (asama `on_tarama`; biçim `docs/KARAR_KAYDI.md`).
+- Tur sonunda `sohbet degerlendirme --gun G` tablosu sunulur (güçlü adaylar, doğrulama gerekenler, araştırma bekleyenler, özel marketler, pas/elenenler). Karar verilmemiş maçlar "değerlendirilmedi" olarak sayılır; zayıf aday sayılmaz.
 - Kısa liste: maç, seçenek, oran, neden.
 - "Bağımsız verisi olmayan maçlar yalnızca nitel incelenir" diye belirt.
 
@@ -62,7 +64,7 @@ Puan verilir; puanın kaynağı oran değil, aşağıdakilerdir:
 Kadro haberi, form, teknik direktör ve önizleme gerekçeleri aranır. Doğrulanmış, doğrulanmamış ve çelişkili bulgular ayrılır. Sonuç: güçlü araştırma adayı / daha fazla doğrulama gerekli / pas geç.
 
 ## 5. Derin inceleme
-En ilginç 1–3 aday için `mac-analizi` becerisini uygula:
+Derin araştırma gerektiren bütün adaylar için (sayı sabit değil) `mac-analizi` becerisini uygula:
 - dondur;
 - haber;
 - uzmanlar;

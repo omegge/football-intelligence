@@ -19,6 +19,8 @@ Nesine bülteni ana maç havuzudur. Web arayüzü (`uygulama/sunucu.py`) ve Rend
 | "Bütün maçları tara", "yüksek oranlı gerekçeli ihtimalleri bul", "favorilerin zorlanabileceği maçlar", "yüksek fiyatlı özel marketler" | `bulten-tara`: `sohbet tara` → önceliklendirme → kısa web eleme → aday raporu |
 | "Şu maçı araştır / derinlemesine incele", "X–Y analiz" | `mac-analizi`: `mac` → `dondur` (model varsa) → haber → uzman notları → konsey → `karsilastir` → `marketler` |
 | "Haberleri araştır", "diğer siteler/analistler ne diyor", "sakatlık durumu" | `haber-arastir` (+ `sohbet haber-kaydet`) |
+| Günlük araştırma başı / sonu | `sohbet aday --gun G` (bütün bültenin kriter kaydı) · `sohbet karar-kaydet DOSYA.json` (karar + kanıt ilişkileri) · `sohbet degerlendirme --gun G` (otomatik tablo) |
+| Geçmiş tarihte araştırma testi | `aday --gun G --kesim ISO_UTC` + girdide `kesim_utc` → `degerlendirme --gun G --test` (kesimden sonraki bilgi reddedilir) |
 | "En ilginç sürpriz sinyali", "favori zorlanır mı" | `surpriz-analizi` (`sohbet surpriz`) |
 | "Bu maçın marketlerini incele", "200'den fazla marketi incele", "eşdeğer marketlerde en yüksek fiyat" | `market-incele` (`sohbet karsilastir`, `sohbet marketler`) |
 | "Tahmin performansı", "arşiv" | `tahmin-performansi` (`sohbet performans`) |
@@ -34,15 +36,43 @@ Oran tarafsızlığı:
 - Olayın olasılığı (yalnızca bağımsız model) ile fiyatın cazibesi ayrı değerlendirilir.
 - Gerekçesi güçlü ama olasılığı hesaplanamayan seçenekler "hesaplanamaz" etiketiyle araştırma adayı olarak kalır.
 
+**Fiyat değerlendirme ayrımı (kullanıcı kuralı, 28.11; değişmez):**
+- Nesine oranları adil olasılık değildir (marj, risk yönetimi). 1/oran YALNIZCA **"başabaş eşiği"** diye etiketlenir;
+  gerçekleşme olasılığı ya da piyasanın tarafsız olasılık tahmini olarak sunulmaz.
+- Bağımsız olasılık maç verisi, matematiksel model, taktik, kadro, haber ve bağlamdan üretilir (MK-1 sırası).
+  Geçmiş gerçekleşme sıklığı ("13 maçın 12'si") **olay sayısıdır**, bağımsız olasılık olarak gösterilmez.
+- Model olasılığı ile başabaş eşiği arasındaki pozitif fark otomatik fiyat avantajı ya da güçlü bahis kanıtı DEĞİLDİR.
+  Her fiyat satırında ayrı ayrı gösterilir: modelin kalibrasyon kanıtı (geçmiş veri mi, ileriye dönük mü), ileriye
+  dönük puanlanmış tahmin sayısı (eşik 100), veri kesimi, parametre eskimesi ve modelin içermediği güncel gelişmeler
+  (sakatlık, ceza, hoca değişikliği, rotasyon).
+- Model yeterince güvenilir değilse EV "doğrulanmış avantaj" olarak sunulmaz; etiket "doğrulanmamış model–fiyat farkı"
+  ya da haber modeli bozuyorsa "model güncel değil". Kalibre olmayan markette olasılık ve EV yazılmaz: "hesaplanamaz".
+- Daha önce dondurulmuş tahminler ve kayıtlı fiyat karşılaştırmaları değiştirilmez; yeni alanlar yalnızca yeni kayıtlarda.
+
 ## Araştırma görevi düzeni (kullanıcı kuralı, 27.11; varsayılan)
 Kullanıcı bir araştırma görevi verdiğinde süreç baştan sona Claude tarafından yönetilir:
 - **Sorulmayanlar:** bülten özeti, aday listesi, seçim sorusu ya da ara onay yok.
 - **Onay istenen tek durum:** zorunlu erişim izni, ücretli işlem ya da önemli sistem değişikliği.
 
+**Başlamadan önce ortam denetimi (zorunlu, 28.11):** doğru ortam (`get_environment`: football-intelligence ailesi),
+izin listesinde Nesine ve football-data.org hostları, football-data.org anahtarının varlığı (değeri gösterilmeden: API
+200 / 403) ve OpenFootball verisi. Yanlış ortamdaysan ya da veri eksikse bunu bildir; eksik veriyi varmış gibi kabul
+ederek araştırmaya devam etme.
+
 **Akış:**
-1. Nesine bültenini çek (`sohbet bulten`) ve bütün maçları Python ile içeride ön tara: market derinliği, bağımsız model/veri kapsamı, özel marketler.
+1. Nesine bültenini çek (`sohbet bulten`) ve **bütün günlük bültenin kriter kaydını** yaz (`sohbet aday --gun G`):
+   her maç için kriter durumu `var / yok / veri_yok / degerlendirilmedi` + kaynak; puan ve ağırlık yok; oransız;
+   değiştirilemez zaman damgalı dosya (`output/kararlar/`).
 2. **Türkiye ligleri varsayılan olarak hariç tutulur** (kullanıcı kuralı, 27.11 son). Kullanıcı bir görevde isterse ayrı bölümde incelenir. Çekilen maç sayısı ile taranan sayı farklıysa nedeni tek satırda yazılır (Türkiye hariç, başlamış maç, özel/haftalık kayıt vb.).
-3. Türkiye dışından en dikkat çekici **10 maça kadar** seç ve derinlemesine araştır:
+3. **Dinamik derin araştırma (kullanıcı kuralı, 28.11):** sabit maç sayısı yoktur (ne 10 ne 20–30). Derin
+   araştırılacak maçlar kanıt kalitesi, araştırma gereksinimi ve kapasiteye göre belirlenir; belirli sayıya ulaşmak
+   için araştırma durdurulmaz ya da zayıf adayla doldurulmaz. Kapasite yetmezse **araştırma bekleyen güçlü adaylar**
+   açıkça listelenir. Seçimde tek ölçüt (model–piyasa farkı ya da geçmiş sıklık) kullanılmaz; takım performansı, rakip
+   gücü, gelişmiş istatistik, taktik, kadro/sakatlık/ceza, motivasyon, fikstür, haber ve kaynak güvenilirliği, piyasa
+   fiyatı, veri kalitesi ve özel market potansiyeli birlikte değerlendirilir. Eksik kriter olumlu varsayılmaz.
+   Kriterlerin önemi maçın koşuluna göre yorumlanır; keyfî sabit ağırlıklı tek başarı puanı üretilmez. Ölçülebilir bir
+   önceliklendirme yöntemi ancak karar kayıtları birikip geçmiş maçlarda test edildikten sonra eklenir.
+   Derin araştırmada:
    - haber, sakatlık ve ceza;
    - güncel durum ve taktik;
    - ülke dilinde yerel basın;
@@ -50,10 +80,27 @@ Kullanıcı bir araştırma görevi verdiğinde süreç baştan sona Claude tara
    - diğer bahis sitelerinin oranları (yalnızca piyasa görüşü);
    - istatistik;
    - model varsa: önce dondur, sonra karşılaştır.
-4. Hem sürprizler hem beklenen ama yüksek fiyatlı özel marketler değerlendirilir. Oran tarafsızlığı geçerlidir.
-5. Güçlü gerekçesi olmayan aday elenir. Sayıyı doldurmak için zayıf aday eklenmez; daha az aday varsa bu açıkça söylenir.
-6. **Çıktı yalnızca nihai sonuç:** market, seçenek, oran (çekim saatiyle), lehte ve aleyhte kanıt, kaynaklar, belirsizlikler, varsa bağımsız olasılık. Çalışmayan veri kaynakları tek satırda belirtilir. Kupon yok.
-7. **Verimlilik:** büyük veri Python'da işlenir, sohbete yalnızca özet gelir. Yeni kod ya da test yalnızca kullanıcı isterse.
+4. **Bütünleşik değerlendirme:** maçın marketleri birlikte karşılaştırılır (MS, gol, ilk yarı, ikinci yarı, İY/MS,
+   birleşik, handikap, korner, kart, oyuncu). Her önemli bulgu için: hangi market koşulunu destekliyor, hangisiyle
+   çelişiyor, matematiksel modelde zaten temsil ediliyor mu (ör. sezon formu modelde var; sakatlık ve hoca değişikliği
+   yok). Aynı haber ya da istatistiğin farklı sitelerde tekrarı bağımsız kanıt sayılmaz (ilk kaynak zinciri). Haber
+   bilgisi modele otomatik ve keyfî düzeltme katsayısıyla eklenmez. Hem sürprizler hem beklenen ama yüksek fiyatlı özel
+   marketler değerlendirilir; yalnızca yüksek ya da düşük oranlara yönelinmez. Her hipotez için karşıt kanıt özellikle
+   aranır; geçmişte sık gerçekleşme ile gelecekte avantajlı fiyat arasındaki fark korunur.
+5. Güçlü gerekçesi olmayan aday elenir; daha az aday varsa bu açıkça söylenir.
+6. **Karar kaydı (zorunlu):** tur sonunda incelenen maçların kararları `sohbet karar-kaydet DOSYA.json` ile yazılır
+   (güçlü aday / doğrulama gerekli / araştırma bekliyor / pas / elendi; ön tarama ve derin aşama). Oranı, çekim
+   zamanını ve başabaş eşiğini komut bültenden doldurur; bağımsız olasılık yalnızca donmuş tahminden gelir; olay
+   sayıları `sayi/n` olarak tutulur. Yeni bilgi = yeni zaman damgalı tur; eski kayıt değişmez. Maç sonrası
+   değerlendirme bu kayıtlar üzerinden yapılır. Girdi biçimi ve kanıt ilişkileri: `docs/KARAR_KAYDI.md`
+   (her kanıt: tür, kaynak, ilk kaynak zinciri, yayın zamanı, modelde temsil; her ilişki: seçim, yön
+   destekler/çürütür/bağlam, market koşulu). Aynı ilk kaynak tek zincirdir; modelde zaten temsil edilen kanıt modelli
+   seçimde ayrıca sayılmaz; piyasa kanıtı yalnızca bağlamdır.
+7. **Çıktı: kapsamlı değerlendirme tablosu (otomatik, `sohbet degerlendirme --gun G`):** en güçlü adaylar, ilginç özel marketler, araştırma bekleyenler
+   ve pas geçilenler gerekçeleriyle; her satırda market, seçenek, oran (çekim saatiyle), başabaş eşiği, bağımsız
+   olasılık ya da "hesaplanamaz", lehte ve aleyhte kanıt, modelde temsil durumu, kaynaklar, belirsizlikler. Çalışmayan
+   veri kaynakları tek satırda belirtilir. Kupon yalnızca kullanıcı açıkça isterse.
+8. **Verimlilik:** büyük veri Python'da işlenir, sohbete yalnızca özet gelir. Yeni kod ya da test yalnızca kullanıcı isterse.
 
 **Yeni oturum başında (bir kez, kısa):** hafızanın SessionStart ile geri yüklendiğini doğrula (`sohbet hafiza`); daha önce açılamayan 2–3 resmî kulüp/istatistik sayfasıyla `web-fetch` erişimini dene. Çalışıyorsa kaynakları tam sayfadan oku; çalışmıyorsa arama ve alternatif güvenilir kaynaklarla devam et. Yeni kaynak ekleme çalışması yapılmaz (47 host yeterli).
 
@@ -81,6 +128,13 @@ Kullanıcı bir araştırma görevi verdiğinde süreç baştan sona Claude tara
 - İstatistiği markete olay sayısıyla bağla: ortalama yerine "kaç maçta gerçekleşti" (ör. 2. yarıda daha çok gol attığı maç sayısı / toplam maç).
 - İlginç bir bulguda alternatif açıklamaları da ara (rakip kalitesi, şans/xG sapması, hoca değişikliği, kadro değişimi, küçük örneklem).
 - Başka sitelerin olasılıkları yalnızca karşılaştırmalı kaynak görüşüdür; bağımsız modelimiz gibi sunulmaz.
+- **Geçmiş tarih testi (kullanıcı kuralı, 29.11):** açık veri kesim zamanı kullanılır (`--kesim`, `kesim_utc`);
+  kesimden sonra çekilmiş bülten, dondurulmuş tahmin, fiyat karşılaştırması ya da yayımlanmış kanıt kullanılmaz; maç
+  sonuçları kesimden 3 saat öncesine kadar sayılır. Test kayıtları canlı tabloya karışmaz (`--test`).
+- **Takım eşleştirmesi (kullanıcı kuralı, 28.11):** otomatik onay yok. Önce lig, ülke, sezon, takım kimliği
+  (kaynak kimliği), tarih/saat, saha konumu ve rakip üzerinden doğrula; çelişki yoksa kanıtı kullanıcıya göster ve
+  onay bekle. Belirsizlik varsa ilgili model çıktısı bekletilir (dondurulmaz). `aday` kaydındaki
+  `takim_eslemesi_dondurma` kriteri dondurma kapısının gerçek durumunu gösterir.
 - Rapor kalite ölçütleri: kaynak türü sayısı; ilk bakışta görünmeyen bulgular; karşıt kanıtla değişen hipotezler; keşfedilen yeni maç/market; nihai gerekçeler; doğrulanamayanlar.
 
 ## Değişiklik raporlama (ChatGPT ile ortak değerlendirme, 27.11)
@@ -110,4 +164,7 @@ Temel sürüm: ChatGPT'ye verilen aktarım ZIP'i (27.11; kod `f40ec55` ile aynı
 - **Kalıcı araştırma hafızası:** `output/hafiza/`, `output/tahminler/`, `output/arastirma/`, `output/raporlar/`.
 - **Bültenler geçicidir.** Son 3 gün tutulur; daha eski tam bültenler ancak hafızaya çıkarım ve SHA-256 doğrulamasından sonra, kullanıcı isterse silinir.
 - **Oturumlar arası:** aynı özel depoda kod içermeyen `arastirma-hafizasi` dalı. Push kullanıcı onayıyla yapılır.
+  Push öncesi uzak dalın HEAD'i kontrol edilir; yerel commit uzak geçmişin üzerine kurulmamışsa (ör. yetim commit)
+  push edilmez. Force push, reset ve kontrolsüz merge yasak; farklar raporlanır ve onay alınır.
+- **Karar kayıtları:** `output/kararlar/` (aday + karar kayıtları; değiştirilemez, SHA-256) kalıcı hafızadır.
 - **Hafıza dalına girmeyenler:** ham bülten, Excel, önbellek ve kaydedilmiş ham web sayfaları (gömülü üçüncü taraf anahtarları içerebilir).

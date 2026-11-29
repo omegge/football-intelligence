@@ -20,7 +20,9 @@ Benzer tarihsel sürprizler: {pilottan; "kanıtlanmış tahmin gücü değildir"
 Karşıt kanıtlar ve en büyük riskler: {…}
 Olayın olasılığı (yalnızca bağımsız model): {donmuş model p (SHA) | "hesaplanamaz: neden"}
 Fiyatın cazibesi (ayrı değerlendirme): {başabaş eşiği; modelle fark ya da yalnızca nitel; oran düzeyi tek başına gerekçe değildir}
-Fiyat karşılaştırması (isteğe bağlı): {yalnızca kalibre bağımsız olasılık varsa; başabaş, EV, ayrışma etiketi ve belirsizlik | "geçerli model yok: fiyat değerlendirmesi yapılmadı"}
+Fiyat karşılaştırması (isteğe bağlı): {yalnızca kalibre bağımsız olasılık varsa; başabaş eşiği (1/oran, olasılık değil), model p, fark, kalibrasyon kanıtı (geçmiş veri / ileriye dönük n/100), veri kesimi, parametre eskimesi, modelin içermediği gelişmeler; etiket "doğrulanmamış model–fiyat farkı" ya da "model güncel değil" — asla "avantaj" | "geçerli model yok: fiyat değerlendirmesi yapılmadı"}
+Model temsili: {bu bulgu modelde var mı (sezon formu, gol gücü) / yok mu (sakatlık, ceza, hoca, rotasyon, motivasyon)}
+Kanıt bağımsızlığı: {ilk kaynak zincirleri; tekrar eden haber tek zincir}
 Sonuç: güçlü araştırma adayı | daha fazla doğrulama gerekli | pas geç
 Araştırma kapsamı: {yapılan arama sayısı, okunan kaynak türleri, bulunamayanlar}
 ```

@@ -1,0 +1,339 @@
+"""Faz 1 + Faz 3 (güvenli bölüm) — Zaman damgalı, değiştirilemez araştırma KARAR kaydı ve kanıt ilişkileri.
+
+Her araştırma turunun sonunda Claude, incelediği maçlar için kararlarını (güçlü aday / doğrulama gerekli / araştırma
+bekliyor / pas / elendi) ve bu kararlara dayanak olan KANITLARI bir JSON girdisiyle bildirir; bu modül girdiyi
+DOĞRULAR, fiyat alanlarını kendisi doldurur ve kanıtların bağımsızlığını hesaplar.
+
+Fiyat (CLAUDE.md "Fiyat değerlendirme ayrımı"):
+- Oran girdiden alınmaz: belirtilen bülten klasöründen market ve seçenek adıyla okunur (yazılan oran bültenle
+  uyuşmazsa kayıt reddedilir). Çekim zamanı ve `oynanabilirlik` de bültenden gelir.
+- `basabas_esigi` = 1/oran; "başabaş eşiği (olasılık değildir)" etiketiyle. Nesine oranı adil olasılık sayılmaz.
+- Bağımsız olasılık girdiden ALINMAZ: yalnızca donmuş tahminle yapılmış dondurma-sonrası fiyat karşılaştırma
+  dosyasında aynı market/seçenek eşdeğerlik sistemiyle kalibre bir model marketine eşlenmişse oradan kopyalanır;
+  yoksa "hesaplanamaz". Kalibre olmayan markette olasılık ve EV üretilmez.
+- Pozitif model–başabaş farkı "avantaj" değildir: `dogrulanmis_avantaj` bu sürümde daima False. Modelin içermediği
+  bir gelişme (model_temsili = "yok") seçimi çürütüyorsa fiyat durumu "model_guncel_degil" olur.
+
+Kanıt ilişkileri (Faz 3, güvenli bölüm):
+- Her kanıt türüyle (istatistik, model, haber, kadro, taktik, fikstür, motivasyon, özel market, piyasa), kaynağıyla,
+  İLK KAYNAĞIYLA (zincir) ve modelde temsil durumuyla kaydedilir; her ilişki bir seçimi `destekler`, `curutur`
+  ya da yalnızca `baglam` olarak işaretler ve hangi market koşuluna dokunduğunu yazar.
+- Aynı ilk kaynağa dayanan kanıtlar TEK zincirdir (bağımsız kanıt sayısı zincir sayısıdır, kanıt sayısı değil).
+  İstatistikler için zincir veri kümesidir (ör. aynı football-data.org kümesinden iki sayım tek zincir).
+- Modelde zaten temsil edilen kanıt (model_temsili = "var"), modelin olasılığı olan seçimde ayrıca bağımsız destek
+  sayılmaz (çift sayım engeli).
+- "piyasa" kanıtı (başka sitelerin oranları/olasılıkları) yalnızca `baglam` olabilir; olasılık kanıtı değildir.
+- Zincir sayıları AĞIRLIK ya da PUAN değildir; yalnızca tekrarın bağımsız kanıt sayılmasını engeller.
+
+Geçmiş tarih testi: girdi `kesim_utc` içerirse kesimden sonra çekilmiş bülten reddedilir, kesimden sonraki donmuş
+tahmin / fiyat karşılaştırması kullanılmaz ve kesimden sonra yayımlanmış kanıt reddedilir.
+"""
+from __future__ import annotations
+
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
+from fi import is_akisi as I
+
+from . import aday as A
+from . import veri as V
+
+SURUM = "karar_kaydi_v2"
+KARARLAR = ("guclu_aday", "dogrulama_gerekli", "arastirma_bekliyor", "pas", "elendi")
+ASAMALAR = ("on_tarama", "derin")
+OLASILIK_ANAHTARLARI = ("p", "olasilik", "yuzde", "ihtimal", "probability", "prob")
+ESLESME = ("dogrudan", "baglam")
+ILERIYE_DONUK_ESIK = 100
+KANIT_TURLERI = ("istatistik", "model", "haber", "kadro", "taktik", "fikstur", "motivasyon", "ozel_market", "piyasa")
+YONLER = ("destekler", "curutur", "baglam")
+MODEL_TEMSILI = ("var", "yok", "kismen", "bilinmiyor")
+ERISIM = ("tam_sayfa", "ozet", "veri")
+
+
+class KararHatasi(ValueError):
+    pass
+
+
+def _zaman(x: str | None, yol: str) -> datetime | None:
+    if x in (None, ""):
+        return None
+    try:
+        z = datetime.fromisoformat(x if "T" in x else f"{x}T00:00:00+00:00")
+    except ValueError as e:
+        raise KararHatasi(f"{yol}: geçersiz zaman {x!r}") from e
+    return z if z.tzinfo else z.replace(tzinfo=timezone.utc)
+
+
+def _bulten_secenegi(klasor: Path, kod: int, market: str, secenek: str, ozel_deger=None) -> dict:
+    ham = V._json(klasor / "mac_oncesi.json")
+    mac = next((m for m in ham.get("futbol", []) if m["kod"] == kod), None)
+    if not mac:
+        raise KararHatasi(f"{kod} {klasor.name} bülteninde yok")
+    adaylar = [mk for mk in mac.get("marketler") or [] if mk.get("market_adi") == market
+               and (ozel_deger is None or mk.get("ozel_deger") == ozel_deger)]
+    if not adaylar:
+        raise KararHatasi(f"{kod}: '{market}' marketi {klasor.name} bülteninde yok")
+    if len(adaylar) > 1:
+        raise KararHatasi(f"{kod}: '{market}' birden çok kez var; 'ozel_deger' belirtin "
+                          f"({sorted({mk.get('ozel_deger') for mk in adaylar}, key=str)})")
+    s = next((x for x in adaylar[0].get("secenekler") or [] if x.get("secenek_adi") == secenek), None)
+    if not s:
+        raise KararHatasi(f"{kod}: '{market}' içinde '{secenek}' seçeneği yok")
+    return {"market_adi": market, "ozel_deger": adaylar[0].get("ozel_deger"), "secenek_adi": secenek,
+            "oran": s.get("oran"), "oynanabilirlik": s.get("oynanabilirlik"),
+            "market_durumu": adaylar[0].get("market_durumu"), "bulten": klasor.name,
+            "cekim_utc": (ham.get("kaynak") or {}).get("cekim_utc")}
+
+
+def _donmus(kod: int, kesim: datetime | None) -> dict | None:
+    """Maçın (kesimden önceki) en son donmuş tahmini; SHA-256 doğrulanmış."""
+    adaylar = [k for k in V.donmus_tahminler() if k["mac_id"] == f"nesine:{kod}"
+               and (kesim is None or datetime.fromisoformat(k["dondurma_utc"]) <= kesim)]
+    if not adaylar:
+        d = V.donmus_bul(kod)                         # test/uyumluluk: kayıt listesi boşsa doğrudan arama
+        if d and kesim and datetime.fromisoformat(d["dondurma_utc"]) > kesim:
+            return None
+        return d
+    son = sorted(adaylar, key=lambda k: k["dondurma_utc"])[-1]
+    try:
+        d = I.donmus_oku(Path(son["yol"]))
+    except (ValueError, FileNotFoundError) as e:
+        return {"hata": str(e), **son}
+    return d
+
+
+def _model_olasiligi(kod: int, bulten: str, market: str, secenek: str, kesim: datetime | None) -> dict:
+    d = _donmus(kod, kesim)
+    if not d or d.get("hata"):
+        return {"durum": "hesaplanamaz", "neden": "donmuş bağımsız tahmin yok" if not d else f"donmuş tahmin bozuk: {d['hata']}"}
+    yol = V.OUTPUT / bulten / f"fiyat_karsilastirma_{kod}.json"
+    if not yol.exists():
+        return {"durum": "hesaplanamaz", "neden": f"{bulten} bülteniyle dondurma-sonrası fiyat karşılaştırması yok"}
+    fk = V._json(yol)
+    if fk.get("donmus_sha256") != d["sha256"]:
+        return {"durum": "hesaplanamaz", "neden": "karşılaştırma bu donmuş tahmine ait değil"}
+    kz = datetime.fromisoformat(fk["karsilastirma_utc"])
+    if kz <= datetime.fromisoformat(d["dondurma_utc"]):
+        return {"durum": "hesaplanamaz", "neden": "karşılaştırma dondurmadan önce (MK-1 ihlali)"}
+    if kesim and kz > kesim:
+        return {"durum": "hesaplanamaz", "neden": "karşılaştırma kesimden sonra (geçmiş test sızıntısı)"}
+    satir = next((r for r in fk.get("satirlar", []) if r.get("market_adi") == market and r.get("secenek_adi") == secenek
+                  and r.get("model_marketi") and r.get("bagimsiz_olasilik") is not None), None)
+    if not satir:
+        return {"durum": "hesaplanamaz", "neden": "bu market/seçenek kalibre model marketiyle eşlenmiyor"}
+    t = d.get("tahmin") or {}
+    kap, _ = I.kapsam_yukle()
+    mod = (kap.get("modeller") or {}).get(t.get("model_adi")) or {}
+    kal = (mod.get("marketler") or {}).get(satir["model_marketi"]) or {}
+    if kal and not kal.get("kapsamda"):
+        return {"durum": "hesaplanamaz", "neden": f"{satir['model_marketi']} kalibrasyon kapsamı dışında"}
+    return {"durum": "var", "deger": satir["bagimsiz_olasilik"], "model_marketi": satir["model_marketi"],
+            "kesinlik": satir.get("kesinlik"), "donmus_sha256": d["sha256"], "dondurma_utc": d["dondurma_utc"],
+            "model": t.get("model_adi"), "veri_kesimi": t.get("veri_kesimi"),
+            "parametre_penceresi": t.get("e3_duzeltmesi"),
+            "kalibrasyon": {"kapsamda": kal.get("kapsamda"), "nedenler": kal.get("nedenler"),
+                            "degerlendirme_ligleri": mod.get("degerlendirme_ligleri"),
+                            "tur": "geçmiş veri (backtest) kalibrasyonu; ileriye dönük doğrulama değil"}}
+
+
+def _ileriye_donuk() -> dict:
+    a = V.arsiv()
+    return {"puanli_tahmin": sum(1 for r in a if r.get("puan")), "esik": ILERIYE_DONUK_ESIK}
+
+
+def _olay_dogrula(o: dict, yol: str) -> dict:
+    for k in o:
+        if k.casefold() in OLASILIK_ANAHTARLARI:
+            raise KararHatasi(f"{yol}: '{k}' alanı yasak — geçmiş sıklık olasılık değildir; 'sayi' ve 'n' kullanın")
+    for k in ("olay", "sayi", "n", "kaynak", "kosul_eslesmesi"):
+        if o.get(k) in (None, ""):
+            raise KararHatasi(f"{yol}: '{k}' zorunlu")
+    if not (isinstance(o["sayi"], int) and isinstance(o["n"], int) and 0 <= o["sayi"] <= o["n"] and o["n"] > 0):
+        raise KararHatasi(f"{yol}: sayi/n tamsayı ve 0 ≤ sayi ≤ n > 0 olmalı")
+    if o["kosul_eslesmesi"] not in ESLESME:
+        raise KararHatasi(f"{yol}: kosul_eslesmesi ∈ {ESLESME} (olay market koşulunu doğrudan mı ölçüyor, bağlam mı)")
+    return {"olay": o["olay"], "sayi": o["sayi"], "n": o["n"], "kaynak": o["kaynak"],
+            "kosul_eslesmesi": o["kosul_eslesmesi"], "not": o.get("not"), "olasilik_degildir": True}
+
+
+def _secim_anahtari(market: str, secenek: str) -> str:
+    return f"{market}|{secenek}"
+
+
+def _kanit_dogrula(x: dict, yol: str, kod: int, secim_anahtarlari: set, kesim: datetime | None) -> dict:
+    for alan in ("id", "tur", "ozet", "kaynak"):
+        if x.get(alan) in (None, ""):
+            raise KararHatasi(f"{yol}: '{alan}' zorunlu")
+    for k in x:
+        if k.casefold() in OLASILIK_ANAHTARLARI:
+            raise KararHatasi(f"{yol}: '{k}' alanı yasak — kanıt olasılık taşımaz")
+    if x["tur"] not in KANIT_TURLERI:
+        raise KararHatasi(f"{yol}: tur ∈ {KANIT_TURLERI}")
+    mt = x.get("model_temsili", "bilinmiyor")
+    if mt not in MODEL_TEMSILI:
+        raise KararHatasi(f"{yol}: model_temsili ∈ {MODEL_TEMSILI}")
+    er = x.get("erisim")
+    if er is not None and er not in ERISIM:
+        raise KararHatasi(f"{yol}: erisim ∈ {ERISIM} (tam sayfa / arama özeti / veri)")
+    yayin = _zaman(x.get("yayin_utc"), f"{yol}.yayin_utc")
+    if kesim and yayin and yayin > kesim:
+        raise KararHatasi(f"{yol}: kanıt kesimden sonra yayımlanmış ({x['yayin_utc']}) — geçmiş test sızıntısı")
+    if kesim and x["tur"] in ("haber", "kadro", "taktik", "motivasyon") and not yayin:
+        raise KararHatasi(f"{yol}: geçmiş testte haber türü kanıtın yayin_utc'si zorunlu")
+    if x["tur"] == "model":
+        d = _donmus(kod, kesim)
+        if not d or d.get("hata") or x.get("donmus_sha256") != d.get("sha256"):
+            raise KararHatasi(f"{yol}: model kanıtı maçın (kesimden önceki) donmuş tahmin SHA-256'sına bağlanmalı")
+    if x.get("haber_kaydi") and not (V.OUTPUT / "arastirma" / "genis_pilot" / x["haber_kaydi"]).is_dir():
+        raise KararHatasi(f"{yol}: haber kaydı {x['haber_kaydi']} yok (önce `haber-kaydet`)")
+    iliskiler = []
+    for j, r in enumerate(x.get("iliskiler") or []):
+        ry = f"{yol}.iliskiler[{j}]"
+        anahtar = _secim_anahtari(r.get("market", ""), r.get("secenek", ""))
+        if anahtar not in secim_anahtarlari:
+            raise KararHatasi(f"{ry}: '{anahtar}' bu kararın seçimleri arasında yok")
+        if r.get("yon") not in YONLER:
+            raise KararHatasi(f"{ry}: yon ∈ {YONLER}")
+        if not r.get("kosul"):
+            raise KararHatasi(f"{ry}: 'kosul' zorunlu (kanıt marketin hangi gerçekleşme koşuluna dokunuyor)")
+        if x["tur"] == "piyasa" and r["yon"] != "baglam":
+            raise KararHatasi(f"{ry}: piyasa kanıtı (oran/olasılık) yalnızca 'baglam' olabilir; olasılık kanıtı değildir")
+        iliskiler.append({"secim": anahtar, "yon": r["yon"], "kosul": r["kosul"]})
+    zincir = (x.get("ilk_kaynak") or x["kaynak"]).strip().casefold()
+    return {"id": x["id"], "tur": x["tur"], "ozet": x["ozet"], "kaynak": x["kaynak"], "ilk_kaynak": x.get("ilk_kaynak"),
+            "zincir": zincir, "zincir_kaynagi": "ilk_kaynak" if x.get("ilk_kaynak") else "kaynak (ilk kaynak bilinmiyor)",
+            "erisim": er, "yayin_utc": x.get("yayin_utc"), "olay_utc": x.get("olay_utc"), "model_temsili": mt,
+            "haber_kaydi": x.get("haber_kaydi"), "donmus_sha256": x.get("donmus_sha256"), "iliskiler": iliskiler}
+
+
+def kanit_ozeti(kanitlar: list[dict], secim: str, model_var: bool) -> dict:
+    """Bir seçim için bağımsız zincirler: aynı zincirdeki kanıtlar tek sayılır; modelde temsil edilen kanıt, model
+    olasılığı olan seçimde ayrı destek sayılmaz. Sayılar ağırlık ya da puan değildir."""
+    yonlu: dict = {y: {} for y in YONLER}
+    cift, model_disi_curuten = [], []
+    for k in kanitlar:
+        for r in k["iliskiler"]:
+            if r["secim"] != secim:
+                continue
+            if model_var and k["model_temsili"] == "var" and k["tur"] != "model" and r["yon"] == "destekler":
+                cift.append(k["id"])
+                continue
+            yonlu[r["yon"]].setdefault(k["zincir"], []).append(k["id"])
+            if r["yon"] == "curutur" and k["model_temsili"] == "yok":
+                model_disi_curuten.append(k["id"])
+    return {"destekleyen_zincir": len(yonlu["destekler"]), "curuten_zincir": len(yonlu["curutur"]),
+            "baglam_zincir": len(yonlu["baglam"]),
+            "zincirler": {y: [{"zincir": z, "kanitlar": ids} for z, ids in v.items()] for y, v in yonlu.items()},
+            "tekrar_eden": {y: [z for z, ids in v.items() if len(ids) > 1] for y, v in yonlu.items()},
+            "modelde_zaten_temsil": cift, "model_disi_curuten": model_disi_curuten,
+            "kanit_baglantisi_yok": not any(yonlu.values()),
+            "not": "zincir sayısı ağırlık ya da puan değildir; tekrar eden haber tek zincirdir"}
+
+
+def _aday_referansi(gun: str, ad: str | None, kesim: datetime | None) -> dict | None:
+    """Belirtilen ya da (yoksa) günün en son aday kaydı; SHA-256 doğrulanır. Kesim varsa kesimden sonraki kayıt alınmaz."""
+    if ad:
+        k = A.degismez_oku(A.KARAR_KOK / ad)
+        return {"dosya": ad, "sha256": k["sha256"], "otomatik": False}
+    kayit = A.KARAR_KOK / "kayit.jsonl"
+    if not kayit.exists():
+        return None
+    satirlar = [json.loads(x) for x in kayit.read_text(encoding="utf-8").splitlines() if x.strip()]
+    uygun = [x for x in satirlar if x.get("gun") == gun and x.get("tur", "").startswith("aday_kaydi")
+             and (kesim is None or datetime.fromisoformat(x["olusturma_utc"]) <= kesim)]
+    if not uygun:
+        return None
+    son = sorted(uygun, key=lambda x: x["olusturma_utc"])[-1]
+    k = A.degismez_oku(A.KARAR_KOK / son["dosya"])
+    return {"dosya": son["dosya"], "sha256": k["sha256"], "otomatik": True}
+
+
+def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
+    simdi = simdi or datetime.now(timezone.utc)
+    gun = girdi.get("gun")
+    if not gun or not isinstance(girdi.get("kararlar"), list) or not girdi["kararlar"]:
+        raise KararHatasi("girdi: 'gun' ve boş olmayan 'kararlar' listesi zorunlu")
+    kesim = _zaman(girdi.get("kesim_utc"), "kesim_utc")
+    ref = _aday_referansi(gun, girdi.get("aday_kaydi"), kesim)
+    ileri = _ileriye_donuk()
+    cikti = []
+    for i, k in enumerate(girdi["kararlar"]):
+        yol = f"kararlar[{i}]"
+        for alan in ("kod", "karar", "asama", "gerekce"):
+            if k.get(alan) in (None, ""):
+                raise KararHatasi(f"{yol}: '{alan}' zorunlu")
+        if k["karar"] not in KARARLAR:
+            raise KararHatasi(f"{yol}: karar ∈ {KARARLAR}")
+        if k["asama"] not in ASAMALAR:
+            raise KararHatasi(f"{yol}: asama ∈ {ASAMALAR}")
+        if k["karar"] in ("guclu_aday", "dogrulama_gerekli") and not k.get("karsit_kanit"):
+            raise KararHatasi(f"{yol}: '{k['karar']}' için karşıt kanıt zorunlu (ilke 8)")
+        kod = int(k["kod"])
+        m, _ = V.mac_bul(kod)
+        if not m:
+            raise KararHatasi(f"{yol}: {kod} bültenlerde yok")
+        secim_girdileri = k.get("secimler") or []
+        anahtarlar = {_secim_anahtari(s.get("market", ""), s.get("secenek", "")) for s in secim_girdileri}
+        kanitlar = [_kanit_dogrula(x, f"{yol}.kanitlar[{n}]", kod, anahtarlar, kesim)
+                    for n, x in enumerate(k.get("kanitlar") or [])]
+        idler = [x["id"] for x in kanitlar]
+        if len(idler) != len(set(idler)):
+            raise KararHatasi(f"{yol}: kanıt id'leri benzersiz olmalı")
+        secimler = []
+        for j, s in enumerate(secim_girdileri):
+            sy = f"{yol}.secimler[{j}]"
+            for alan in ("market", "secenek", "bulten"):
+                if not s.get(alan):
+                    raise KararHatasi(f"{sy}: '{alan}' zorunlu")
+            klasor = V.OUTPUT / s["bulten"]
+            if not (klasor / "mac_oncesi.json").exists():
+                raise KararHatasi(f"{sy}: bülten {s['bulten']} yok")
+            b = _bulten_secenegi(klasor, kod, s["market"], s["secenek"], s.get("ozel_deger"))
+            if kesim and (not b["cekim_utc"] or datetime.fromisoformat(b["cekim_utc"]) > kesim):
+                raise KararHatasi(f"{sy}: bülten {s['bulten']} kesimden sonra çekilmiş — geçmiş test sızıntısı")
+            if s.get("oran") is not None and abs(float(s["oran"]) - float(b["oran"] or 0)) > 1e-9:
+                raise KararHatasi(f"{sy}: yazılan oran {s['oran']} bültendeki {b['oran']} ile uyuşmuyor")
+            for kk in s:
+                if kk.casefold() in OLASILIK_ANAHTARLARI or kk in ("bagimsiz_olasilik", "beklenen_deger"):
+                    raise KararHatasi(f"{sy}: '{kk}' girdiden alınmaz; bağımsız olasılık yalnızca donmuş tahminden gelir")
+            bas = round(1 / b["oran"], 4) if b["oran"] else None
+            mo = _model_olasiligi(kod, s["bulten"], s["market"], s["secenek"], kesim)
+            anahtar = _secim_anahtari(s["market"], s["secenek"])
+            ko = kanit_ozeti(kanitlar, anahtar, mo["durum"] == "var")
+            fiyat = {"basabas_esigi": bas, "basabas_etiketi": "1/oran — başabaş eşiği; olasılık değildir, Nesine adil oran sunmaz",
+                     "oynanabilir": b["oynanabilirlik"] == "oynanabilir", "dogrulanmis_avantaj": False}
+            if mo["durum"] == "var" and bas is not None:
+                fark = round(mo["deger"] - bas, 4)
+                durum = "dogrulanmamis_model_fiyat_farki" if fark > 0 else "fiyat_modelin_ustunde_degil"
+                if ko["model_disi_curuten"]:
+                    durum = "model_guncel_degil"
+                fiyat.update({"model_basabas_farki": fark, "durum": durum,
+                              "neden": (f"ileriye dönük puanlı tahmin {ileri['puanli_tahmin']}/{ileri['esik']}; kalibrasyon "
+                                        "geçmiş veriye dayalı; model haber/kadro bilgisini içermez"
+                                        + (f"; modelde olmayan çürütücü kanıt: {ko['model_disi_curuten']}"
+                                           if ko["model_disi_curuten"] else ""))})
+            else:
+                fiyat.update({"durum": "hesaplanamaz", "neden": mo.get("neden") or "oran yok"})
+            secimler.append({**b, "anahtar": anahtar, "basabas": fiyat, "bagimsiz_olasilik": mo,
+                             "olay_sayilari": [_olay_dogrula(o, f"{sy}.olay_sayilari[{n}]")
+                                               for n, o in enumerate(s.get("olay_sayilari") or [])],
+                             "kanit_ozeti": ko, "lehte": s.get("lehte") or [], "aleyhte": s.get("aleyhte") or [],
+                             "sonuc": None})                     # Faz 5: maç sonrası YENİ kayıtla doldurulur
+        bagsiz = [x["id"] for x in kanitlar if not x["iliskiler"]]
+        cikti.append({"kod": kod, "karsilasma": m.get("karsilasma"), "lig": m.get("lig"),
+                      "baslama_tr": m.get("baslama_tr"), "karar": k["karar"], "asama": k["asama"],
+                      "gerekce": k["gerekce"], "karsit_kanit": k.get("karsit_kanit"),
+                      "eksik_kanit": k.get("eksik_kanit") or [], "kaynaklar": k.get("kaynaklar") or [],
+                      "kanitlar": kanitlar, "iliskisiz_kanitlar": bagsiz, "secimler": secimler})
+    return {"surum": SURUM, "gun": gun, "olusturma_utc": simdi.isoformat(timespec="seconds"),
+            "kesim_utc": kesim.isoformat(timespec="seconds") if kesim else None, "gecmis_test": kesim is not None,
+            "aday_kaydi": ref, "tur": girdi.get("tur"), "ileriye_donuk": ileri, "kararlar": cikti,
+            "ilke": "başabaş ≠ olasılık; pozitif fark ≠ avantaj; olay sayısı ≠ olasılık; tekrar eden kanıt tek zincir; "
+                    "kupon değildir"}
+
+
+def kaydet(girdi_yolu: str | Path) -> dict:
+    g = json.loads(Path(girdi_yolu).read_text(encoding="utf-8"))
+    k = karar_kaydi(g)
+    return {**A.degismez_yaz(k, "karar_test" if k["gecmis_test"] else "karar"), "kayit": k}

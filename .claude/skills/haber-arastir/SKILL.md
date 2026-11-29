@@ -27,6 +27,7 @@ description: Bir futbol maçı için haber, sakatlık, ceza, ilk 11, teknik dire
 - Raporda gerçek UTC zamanı + maça kalan süre ("19:20Z · T−40dk").
 - Önceki turda doğrulanan bilgi yeniden aranmaz; yalnızca değişen/belirsiz konular.
 - İstatistik ↔ market koşulu eşleştirilir; veri yetersizse "hesaplanamaz". Devre için maç bazında sayım; ortalama yerine geçmez.
+- **Bütünleşik değerlendirme (28.11):** her iddianın `notlar` alanına hangi market koşulunu desteklediği/çeliştiği ve modelde temsil edilip edilmediği yazılır (ör. "model sakatlığı içermiyor"). Aynı ilk kaynağı tekrar eden sayfalar tek zincirdir; `ilk_kaynak` mümkün olduğunca doldurulur. Haber modele keyfî katsayıyla eklenmez. (Yapısal alanlar Faz 3'te eklenecek.)
 - Not: yukarıdaki "Sayfa okuma" (`sayfa_acilabilir_mi`) kuralı Python tarafındaki okuma içindir; Claude'un `web-fetch` okuması ortamın izin listesiyle sınırlıdır (CLAUDE.md).
 
 ## Güncellik ve dil

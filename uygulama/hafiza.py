@@ -33,7 +33,8 @@ from . import veri as V
 SAKLAMA_GUN = 3
 AYNI_GUN_SAAT = 6
 KORUNAN = ("tahminler", "arastirma", "raporlar", "model", "kaynak_veri", "yedek", "guncel", "denetim", "hafiza",
-           "onbellek", "veri_uygunlugu", "veri_butunlugu", "arayuz_onizleme", "ligler_arasi", "vakalar", "fdorg_test")
+           "onbellek", "veri_uygunlugu", "veri_butunlugu", "arayuz_onizleme", "ligler_arasi", "vakalar", "fdorg_test",
+           "kararlar")
 KLASOR = re.compile(r"bulten_(\d{8})_(\d{6})")
 
 
@@ -232,7 +233,7 @@ def uygula(kok: Path | None = None, simdi: datetime | None = None) -> dict:
 
 # ------------------------------------------------------------------------------------------------ oturumlar arası hafıza
 HAFIZA_DALI = "arastirma-hafizasi"
-HAFIZA_ICERIGI = ("hafiza", "tahminler", "arastirma", "raporlar", "denetim")
+HAFIZA_ICERIGI = ("hafiza", "tahminler", "arastirma", "raporlar", "denetim", "kararlar")
 
 
 def dal_paketi(hedef: Path, kok: Path | None = None) -> dict:
@@ -292,32 +293,136 @@ def _git(*arg, cwd=None) -> str:
     return r.stdout.strip()
 
 
-def dal_hazirla(kok: Path | None = None, mesaj: str | None = None) -> dict:
-    """Hafıza paketini yerel `arastirma-hafizasi` dalına commit eder (yetim dal; kod dallarından bağımsız).
-    PUSH YAPMAZ. Push ayrı ve kullanıcı onayıyla: git push origin arastirma-hafizasi"""
-    kok = _kok(kok)
-    wt = kok / ".hafiza_dali"
-    var = bool(_git("branch", "--list", HAFIZA_DALI))
-    if not wt.exists():
-        if var:
-            _git("worktree", "add", str(wt), HAFIZA_DALI)
+def _git_ok(*arg, cwd=None) -> bool:
+    import subprocess
+    return subprocess.run(["git", *arg], cwd=cwd or V.KOK, capture_output=True).returncode == 0
+
+
+class HafizaDaliHatasi(RuntimeError):
+    """Hafıza dalı güvenlik kapısı: hiçbir şey yazılmadı/commit edilmedi."""
+
+
+def dal_durumu(depo: Path | None = None, uzak: bool = True) -> dict:
+    """Yerel ve uzak hafıza dalının ilişkisi (yalnızca okur; `fetch` dışında hiçbir ref değiştirmez)."""
+    depo = Path(depo or V.KOK)
+    uzak_ref = f"refs/remotes/origin/{HAFIZA_DALI}"
+    if uzak:
+        try:
+            _git("fetch", "-q", "origin", f"{HAFIZA_DALI}:{uzak_ref}", cwd=depo)
+        except RuntimeError:
+            pass                                      # uzak dal yoksa ya da ağ yoksa: aşağıda yerel ref'e bakılır
+    yerel = _git("rev-parse", "--verify", "-q", f"refs/heads/{HAFIZA_DALI}", cwd=depo) \
+        if _git_ok("rev-parse", "--verify", "-q", f"refs/heads/{HAFIZA_DALI}", cwd=depo) else None
+    uzak_sha = _git("rev-parse", "--verify", "-q", uzak_ref, cwd=depo) if _git_ok("rev-parse", "--verify", "-q", uzak_ref, cwd=depo) else None
+    iliski = "yok"
+    if yerel and uzak_sha:
+        if yerel == uzak_sha:
+            iliski = "ayni"
+        elif _git_ok("merge-base", "--is-ancestor", uzak_sha, yerel, cwd=depo):
+            iliski = "yerel_ileride"                  # fast-forward push mümkün
+        elif _git_ok("merge-base", "--is-ancestor", yerel, uzak_sha, cwd=depo):
+            iliski = "uzak_ileride"
+        elif not _git_ok("merge-base", yerel, uzak_sha, cwd=depo):
+            iliski = "ilgisiz_gecmis"                 # ör. yetim commit: push ancak zorla olur → YASAK
         else:
-            _git("worktree", "add", "--detach", str(wt))
+            iliski = "ayrismis"
+    elif yerel:
+        iliski = "yalniz_yerel"
+    elif uzak_sha:
+        iliski = "yalniz_uzak"
+    return {"dal": HAFIZA_DALI, "yerel": yerel, "uzak": uzak_sha, "iliski": iliski}
+
+
+def dal_ekle(hedef: Path, kok: Path | None = None) -> dict:
+    """Yerel hafıza içeriğini hafıza dalının çalışma kopyasına YALNIZCA EKLEYEREK kopyalar.
+    - Dalda olmayan dosya eklenir; aynı içerik atlanır.
+    - Farklı içerikli dosyanın ÜZERİNE YAZILMAZ (çakışma olarak raporlanır); dalda olup yerelde olmayan dosya SİLİNMEZ.
+    - `tahminler/kayit.jsonl` ve `kararlar/kayit.jsonl` satır bazında birleştirilir (yalnızca yeni satırlar eklenir).
+    Git işlemi yapmaz."""
+    kok, hedef = _kok(kok), Path(hedef)
+    r = {"eklenen": 0, "ayni": 0, "birlesen": 0, "cakisma": []}
+    for ad in HAFIZA_ICERIGI:
+        k = kok / ad
+        if not k.exists():
+            continue
+        for p in sorted(k.rglob("*")):
+            if not (p.is_file() and p.suffix in (".json", ".md", ".jsonl", ".sha256", ".txt") and "sayfalar" not in p.parts):
+                continue
+            rel = p.relative_to(kok)
+            h = hedef / "output" / rel
+            if h.name == "kayit.jsonl" and h.parent.name in ("tahminler", "kararlar"):
+                mevcut = h.read_text(encoding="utf-8").splitlines() if h.exists() else []
+                yeni = [x for x in p.read_text(encoding="utf-8").splitlines() if x.strip() and x not in mevcut]
+                if yeni:
+                    h.parent.mkdir(parents=True, exist_ok=True)
+                    with open(h, "a", encoding="utf-8") as f:
+                        f.write("".join(x + "\n" for x in yeni))
+                    r["birlesen"] += 1
+                continue
+            if h.exists():
+                if h.read_bytes() == p.read_bytes():
+                    r["ayni"] += 1
+                else:
+                    r["cakisma"].append(str(rel))
+                continue
+            h.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(p, h)
+            r["eklenen"] += 1
+    return r
+
+
+def dal_hazirla(kok: Path | None = None, mesaj: str | None = None, depo: Path | None = None,
+                uzak: bool = True) -> dict:
+    """Hafıza paketini yerel `arastirma-hafizasi` dalına YALNIZCA EKLEYEREK commit eder. PUSH YAPMAZ.
+
+    Güvenlik kapısı (28.11 düzeltmesi; önceki sürüm yerel dal yoksa yetim dal açıyor ve çalışma kopyasını silip
+    yeniden dolduruyordu → push, uzaktaki dosyaları silerdi):
+    - Uzak dal varsa ve yerel dal yoksa yerel dal UZAK HEAD'den açılır (yetim dal açılmaz).
+    - Yerel dal uzak geçmişi içermiyorsa (ilgisiz/ayrışmış/uzak ileride) HİÇBİR ŞEY YAZILMAZ; `HafizaDaliHatasi`.
+      Yerel commit'ler korunur; çözüm kullanıcı onayıyla ayrı bir adımdır (ör. yerel dalı yedek adla saklayıp
+      uzaktan yeni yerel dal açmak). Force push, reset ya da otomatik merge yapılmaz.
+    - İçerik `dal_ekle` ile eklenir: silme yok, farklı içerikli dosyanın üzerine yazma yok (çakışma raporlanır).
+    """
+    kok, depo = _kok(kok), Path(depo or V.KOK)
+    d = dal_durumu(depo, uzak)
+    if d["iliski"] in ("ilgisiz_gecmis", "ayrismis", "uzak_ileride"):
+        raise HafizaDaliHatasi(
+            f"yerel `{HAFIZA_DALI}` ({(d['yerel'] or '')[:7]}) uzak geçmişi ({(d['uzak'] or '')[:7]}) içermiyor: "
+            f"{d['iliski']}. Hiçbir şey yazılmadı; yerel commit korunuyor. Push/force/reset yapılmaz; çözüm kullanıcı onayıyla.")
+    wt = kok / ".hafiza_dali"
+    if d["iliski"] == "yalniz_uzak":
+        _git("branch", HAFIZA_DALI, d["uzak"], cwd=depo)          # yeni ref; mevcut hiçbir ref değişmez
+    if not wt.exists():
+        if d["iliski"] == "yok":
+            _git("worktree", "add", "--detach", str(wt), cwd=depo)
             _git("checkout", "--orphan", HAFIZA_DALI, cwd=wt)
             _git("rm", "-rfq", ".", cwd=wt)
-    for p in list((wt / "output").glob("*")) if (wt / "output").exists() else []:
-        shutil.rmtree(p) if p.is_dir() else p.unlink()
-    r = dal_paketi(wt, kok)
-    (wt / "README.md").write_text("# Football Intelligence araştırma hafızası\n\nÖzel veri dalı. Kod yok; yalnızca "
-                                  "araştırma hafızası (tahminler, haber araştırmaları, raporlar, hafıza anlık görüntüleri). "
-                                  "Ham bülten, önbellek ve gizli bilgi içermez. Geri yükleme: "
-                                  "`PYTHONPATH=lib python3 -m uygulama.sohbet hafiza-dali geri`.\n", encoding="utf-8")
+        else:
+            _git("worktree", "add", str(wt), HAFIZA_DALI, cwd=depo)
+    else:
+        bas = _git("rev-parse", "--abbrev-ref", "HEAD", cwd=wt)
+        if bas != HAFIZA_DALI:
+            raise HafizaDaliHatasi(f"çalışma kopyası {wt} `{bas}` dalında; beklenen `{HAFIZA_DALI}`. Hiçbir şey yazılmadı.")
+        if _git("status", "--porcelain", cwd=wt):
+            raise HafizaDaliHatasi(f"çalışma kopyası {wt} temiz değil; hiçbir şey yazılmadı.")
+    r = dal_ekle(wt, kok)
+    rd = wt / "README.md"
+    if not rd.exists():
+        rd.write_text("# Football Intelligence araştırma hafızası\n\nÖzel veri dalı. Kod yok; yalnızca araştırma hafızası "
+                      "(tahminler, haber araştırmaları, raporlar, karar kayıtları, hafıza anlık görüntüleri). Ham bülten, önbellek "
+                      "ve gizli bilgi içermez. Geri yükleme: `PYTHONPATH=lib python3 -m uygulama.sohbet hafiza-dali geri`.\n",
+                      encoding="utf-8")
     _git("add", "-A", cwd=wt)
+    silinen = [x for x in _git("diff", "--cached", "--name-only", "--diff-filter=D", cwd=wt).splitlines() if x]
+    if silinen:                                                  # savunma: ekleme modunda silme olamaz
+        raise HafizaDaliHatasi(f"beklenmeyen silme ({len(silinen)} dosya); commit yapılmadı: {silinen[:5]}")
     if not _git("status", "--porcelain", cwd=wt):
-        return {"dal": HAFIZA_DALI, "dosya": r["dosya"], "commit": _git("rev-parse", "HEAD", cwd=wt), "degisiklik": False}
+        return {"dal": HAFIZA_DALI, **r, "commit": _git("rev-parse", "HEAD", cwd=wt), "degisiklik": False,
+                "dosya": r["eklenen"], "iliski": d["iliski"]}
     _git("-c", "user.name=Football Intelligence", "-c", "user.email=noreply@anthropic.com", "commit", "-q", "-m",
-         mesaj or f"Araştırma hafızası {datetime.now(timezone.utc):%Y-%m-%dT%H:%MZ}", cwd=wt)
-    return {"dal": HAFIZA_DALI, "dosya": r["dosya"], "commit": _git("rev-parse", "HEAD", cwd=wt), "degisiklik": True}
+         mesaj or f"Araştırma hafızası {datetime.now(timezone.utc):%Y-%m-%dT%H:%MZ} (yalnızca ekleme)", cwd=wt)
+    return {"dal": HAFIZA_DALI, **r, "commit": _git("rev-parse", "HEAD", cwd=wt), "degisiklik": True,
+            "dosya": r["eklenen"], "iliski": d["iliski"]}
 
 
 def dal_geri(kok: Path | None = None, uzak: bool = True) -> dict:

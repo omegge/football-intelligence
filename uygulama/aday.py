@@ -1,0 +1,293 @@
+"""Faz 1 — Bütün günlük bültenin kriter kaydı (aday kaydı).
+
+Amaç: maç seçimini tek bir ölçüte (model–piyasa farkı ya da geçmiş sıklık) bırakmadan, bültendeki HER maç için
+hangi bağımsız kanıtın var olduğunu, hangisinin olmadığını ve hangisinin henüz değerlendirilmediğini kayda geçirmek.
+
+Kurallar:
+- PUAN VE AĞIRLIK YOK. Her kriter `durum` ∈ {var, yok, veri_yok, degerlendirilmedi} ile, değeri ve kaynağıyla yazılır.
+  Eksik kriter olumlu varsayılmaz; "veri_yok" ve "degerlendirilmedi" açıkça görünür.
+- MK-1: kayıt oransızdır. Bültenden yalnızca maç kimliği ve market ADLARINDAN türetilen market ailesi sayıları alınır;
+  oran, seçenek fiyatı ya da MBS yazılmaz (`girdi.oransiz_mi` ile denetlenir).
+- Değişmezlik: her çalıştırma yeni zaman damgalı dosya yazar (`x` kipi, üzerine yazma yok) + SHA-256; dizin
+  `output/kararlar/<gün>/` ve `output/kararlar/kayit.jsonl`. Eski kayıtlar değiştirilmez.
+- Kriterlerin önemi maça göre Claude tarafından yorumlanır; ölçülebilir bir önceliklendirme yöntemi ancak bu kayıtlar ve
+  karar kayıtları birikip geçmiş maçlarda test edildikten sonra eklenir.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from fi import devre_profili as DP
+from fi.girdi import oransiz_mi
+
+from . import veri as V
+
+SURUM = "aday_kaydi_v1"
+SONUC_PAYI = timedelta(hours=3)
+KARAR_KOK = V.OUTPUT / "kararlar"
+
+# Market adından aile (yalnızca ad; oran okunmaz). Sıra önemli değil; bir market birden çok aileye girebilir.
+AILELER = {
+    "mac_sonucu": re.compile(r"^(Maç Sonucu|Çifte Şans)$"),
+    "gol": re.compile(r"Gol Alt/Üst|Karşılıklı Gol|Gol Aralığı|Tek/Çift|İlk Golü"),
+    "ilk_yari": re.compile(r"1\. Yarı|İlk Yarı"),
+    "ikinci_yari": re.compile(r"2\. Yarı|Hangi Yarıda|En Çok Gol Olacak Yarı|İki Yarıda|Yarıyı"),
+    "iy_ms": re.compile(r"İlk Yarı/Maç Sonucu|İlk Yarı / Maç Skoru"),
+    "birlesik": re.compile(r" ve "),
+    "handikap": re.compile(r"Handikap|Kaç Farkla"),
+    "skor": re.compile(r"Skor"),
+    "korner": re.compile(r"Korner"),
+    "kart": re.compile(r"Kart"),
+    "oyuncu": re.compile(r"Gol Atar|Oyuncu|Asist|Şut"),
+}
+
+# Bu aşamada sistemde kaynağı olmayan ya da web araştırmasıyla doldurulan kriterler (açıkça raporlanır).
+WEB_KRITERLERI = {
+    "kadro_sakatlik_ceza": "web araştırması + haber-kaydet",
+    "taktik": "web araştırması (kaynaklı)",
+    "motivasyon": "web araştırması (kaynaklı)",
+}
+KAYNAKSIZ = {"gelismis_istatistik": "xG/şut verisi için izinli ücretsiz kaynak yok"}
+
+
+def _k(durum: str, deger=None, kaynak: str | None = None, not_: str | None = None) -> dict:
+    assert durum in ("var", "yok", "veri_yok", "degerlendirilmedi")
+    k = {"durum": durum, "deger": deger, "kaynak": kaynak}
+    if not_:
+        k["not"] = not_
+    return k
+
+
+def _turkiye(m: dict) -> bool:
+    return (m.get("lig_ulke") or "").upper() == "TR" or (m.get("lig") or "").startswith("Türkiye")
+
+
+def aileler(market_adlari: list[str]) -> dict:
+    return {a: sum(1 for ad in market_adlari if r.search(ad or "")) for a, r in AILELER.items()}
+
+
+def _anlik_zamani(ad: str) -> datetime | None:
+    try:
+        return datetime.strptime(ad, "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return None
+
+
+def _fd_verisi(kaynak_lig: str | None, kesim: datetime | None = None) -> tuple[list[dict], str | None]:
+    """Ligin football-data.org anlık görüntüsü + aynı anlık görüntüdeki ŞL maçları (fikstür için).
+    `kesim` verilirse kesimden önce alınmış en yeni anlık görüntü tercih edilir; yoksa en yenisi kullanılır ve maçlar
+    ayrıca `once` ile süzülür."""
+    if not kaynak_lig or kaynak_lig not in V.FD_KODU:
+        return [], None
+    klasorler = V.guncel_klasorleri()
+    if kesim:
+        once = [k for k in klasorler if (_anlik_zamani(k.name) or kesim) <= kesim]
+        klasorler = once + [k for k in klasorler if k not in once]
+    for k in klasorler:
+        y = k / f"{V.FD_KODU[kaynak_lig]}.json"
+        if y.exists():
+            tum = list(V._json(y))
+            cl = k / "CL.json"
+            if cl.exists() and V.FD_KODU[kaynak_lig] != "CL":
+                tum += V._json(cl)
+            return tum, k.name
+    return [], None
+
+
+_DONDURMA_ADLARI: dict = {}
+
+
+def _dondurma_adlari(lig: str) -> list[str]:
+    """Dondurma kapısının kullandığı birleşik ad kümesi: OpenFootball (okunabilen bütün sezonlar) + güncel
+    football-data.org anlık görüntüsü. Aynı kulübün iki yazımı (ör. 'Real Madrid' / 'Real Madrid CF') burada
+    görünür ve kapıyı 'belirsiz' yapar; kriter kaydı bu durumu gizlemez. Ağ isteği yapmaz."""
+    if lig in _DONDURMA_ADLARI:
+        return _DONDURMA_ADLARI[lig]
+    from fi.kaynaklar import openfootball as O
+    adlar: set = set()
+    try:
+        sezonlar = [p.name for p in O.KOK.iterdir() if p.is_dir() and O.SEZON_DESENI.fullmatch(p.name)
+                    and (p / f"{lig}.json").exists()]
+    except FileNotFoundError:
+        sezonlar = []
+    for s in sezonlar:
+        try:
+            adlar |= {x for m in O.lig_oku(lig, sezonlar=[s])[0] for x in (m["ev_ad"], m["dep_ad"])}
+        except Exception:                          # tutarsız sezon dondurmada da atlanır
+            continue
+    adlar |= set(V._aday_adlari(lig))
+    _DONDURMA_ADLARI[lig] = sorted(adlar)
+    return _DONDURMA_ADLARI[lig]
+
+
+def _dondurma_kapisi(m: dict, lig: str) -> dict:
+    from fi.takim_adlari import TakimEslestirici
+    adlar = _dondurma_adlari(lig)
+    if not adlar:
+        return {"durum": "veri_yok", "neden": "OpenFootball verisi kurulu değil (deploy/kur.sh)"}
+    E = TakimEslestirici()
+    sonuc = {t: E.eslestir(ad, f"openfootball:{lig}", adlar) for t, ad in (("ev", m["ev"]), ("dep", m["deplasman"]))}
+    sorun = {t: {"durum": e.durum, "alternatifler": e.alternatifler} for t, e in sonuc.items() if not e.kullanilabilir}
+    return {"durum": "yok" if sorun else "var", "sorun": sorun,
+            "eslesme": {t: e.kaynak_adi for t, e in sonuc.items() if e.kullanilabilir}}
+
+
+def mac_kriterleri(m: dict, market_adlari: list[str], simdi: datetime, fd_onbellek: dict,
+                   kesim: datetime | None = None) -> dict:
+    """Tek maç için kriter kaydı (oransız). `kesim` verilirse (geçmiş tarih testi) kesimden sonra oluşmuş hiçbir kayıt
+    ya da maç sonucu kullanılmaz: donmuş tahmin, haber araştırması ve football-data.org maçları kesimle süzülür."""
+    from .sunucu import _takim_adlari
+    baslama = datetime.fromisoformat(m["baslama_tr"])
+    kayit = {"kod": m["kod"], "lig": m.get("lig"), "lig_ulke": m.get("lig_ulke"), "karsilasma": m.get("karsilasma"),
+             "baslama_tr": m["baslama_tr"], "kapsam": "taranir", "kriterler": {}}
+    if _turkiye(m):
+        kayit["kapsam"] = "haric:turkiye"
+    elif baslama <= simdi:
+        kayit["kapsam"] = "haric:basladi"
+    kr = kayit["kriterler"]
+    pa = aileler(market_adlari)
+    kr["pazar_derinligi"] = _k("var" if market_adlari else "yok",
+                               {"sayi": len(market_adlari), "aileler": pa}, "Nesine bülteni (yalnızca market adları)")
+    if kayit["kapsam"] != "taranir":
+        return kayit
+
+    hz = V.hazirlik_ozeti(m)
+    lig = hz.get("kaynak_lig")
+    kr["lig_eslemesi"] = _k("var" if lig else "yok", lig, "veri/lig_eslemeleri.json")
+    kr["bagimsiz_model"] = _k("var" if hz["durum"] == "hazirlanabilir" else "yok",
+                              {"durum": hz["durum"], "modeller": hz["modeller"]}, "veri/model_kapsami.json", hz["neden"])
+    if hz["durum"] == "hazirlanabilir":
+        kp = _dondurma_kapisi(m, lig)
+        kr["takim_eslemesi_dondurma"] = _k(kp["durum"], kp, "OpenFootball + football-data.org birleşik adları",
+                                           "dondurma kapısı takım eşlemesini belirsiz bulur; kullanıcı onayı gerekir"
+                                           if kp["durum"] == "yok" else None)
+        if kp["durum"] == "yok":
+            kr["bagimsiz_model"] = _k("yok", {"durum": "takim_onayi_gerekli", "modeller": hz["modeller"]},
+                                      "veri/model_kapsami.json + dondurma kapısı",
+                                      "lig ve model uygun, ancak birleşik veride takım eşlemesi belirsiz")
+    d = V.donmus_bul(m["kod"])
+    if d and kesim and datetime.fromisoformat(d["dondurma_utc"]) > kesim:
+        d = None                                            # kesimden sonra dondurulmuş: o anda yoktu
+    kr["donmus_tahmin"] = _k("var" if d and not d.get("hata") else "yok",
+                             {"sha256": d.get("sha256"), "dondurma_utc": d.get("dondurma_utc"),
+                              "model": (d.get("tahmin") or {}).get("model_adi")} if d and not d.get("hata") else None,
+                             "output/tahminler")
+    hr = V.haber_raporlari(m["kod"])
+    if kesim:
+        hr = [h for h in hr if h.get("kayit_utc") and datetime.fromisoformat(h["kayit_utc"]) <= kesim]
+    kr["haber_arastirmasi"] = _k("var" if hr else "yok", {"surum": len(hr), "en_yeni": hr[0]["surum"]} if hr else None,
+                                 "output/arastirma/genis_pilot")
+    for ad, nasil in WEB_KRITERLERI.items():
+        kr[ad] = _k("degerlendirilmedi", None, nasil)
+    for ad, neden in KAYNAKSIZ.items():
+        kr[ad] = _k("veri_yok", None, None, neden)
+
+    if lig not in fd_onbellek:
+        fd_onbellek[lig] = _fd_verisi(lig, kesim)
+    fd, anlik = fd_onbellek[lig]
+    if not fd:
+        for ad in ("takim_eslemesi_fd", "sezon_gucu", "devre_profili", "fikstur"):
+            kr[ad] = _k("veri_yok", None, None, "lig football-data.org kapsamında değil ya da anlık görüntü yok")
+        return kayit
+    adlar = _takim_adlari(m, d if d and not d.get("hata") else None, hz)
+    eksik = [t for t in ("ev", "dep") if t not in adlar]
+    kr["takim_eslemesi_fd"] = _k("yok" if eksik else "var", adlar, f"football-data.org {anlik}",
+                                 f"kesin/onaylı değil: {eksik}" if eksik else None)
+    if eksik:
+        for ad in ("sezon_gucu", "devre_profili", "fikstur"):
+            kr[ad] = _k("veri_yok", None, None, "takım eşlemesi kesin değil")
+        return kayit
+    # kesim varsa: kesimden 3 saat önce başlamamış maçın sonucu kesim anında kesin değildi → sayılmaz (sızıntı önleme)
+    once = (min(baslama, kesim - SONUC_PAYI) if kesim else baslama).astimezone(timezone.utc).isoformat()
+    lig_kodu = V.FD_KODU[lig]
+    tb = DP.tablo(fd, yarisma=lig_kodu, once=once)
+    kr["sezon_gucu"] = _k("var" if all(adlar[t] in tb for t in ("ev", "dep")) else "veri_yok",
+                          {t: tb.get(adlar[t]) for t in ("ev", "dep")}, f"football-data.org {lig_kodu} {anlik}")
+    prof = {"ev_ic_saha": DP.profil(fd, adlar["ev"], "ev", 10, once),
+            "ev_tumu": DP.profil(fd, adlar["ev"], None, 10, once),
+            "dep_deplasman": DP.profil(fd, adlar["dep"], "dep", 10, once),
+            "dep_tumu": DP.profil(fd, adlar["dep"], None, 10, once)}
+    kr["devre_profili"] = _k("var" if all(p["n"] for p in prof.values()) else "veri_yok",
+                             {k: {"n": p["n"], "iy_skoru_eksik": p["iy_skoru_eksik"], "sayilar": p["sayilar"],
+                                  "iy_ms": p["iy_ms"]} for k, p in prof.items()},
+                             f"football-data.org {anlik} (lig + ŞL, maç bazında İY skoru)",
+                             "olay sayısı (sayi/n); olasılık değildir")
+    fk = {}
+    for t in ("ev", "dep"):
+        s = DP.son_mac_utc(fd, adlar[t], once)
+        fk[t] = {"son_mac_utc": s, "gun": None if not s else
+                 round((baslama - datetime.fromisoformat(s)).total_seconds() / 86400, 1)}
+    kr["fikstur"] = _k("var" if all(v["son_mac_utc"] for v in fk.values()) else "veri_yok", fk,
+                       f"football-data.org {anlik} (yalnızca lig + ŞL; diğer kupalar görünmez)")
+    return kayit
+
+
+class KesimHatasi(ValueError):
+    pass
+
+
+def kriter_kaydi(gun: str, klasor: Path, simdi: datetime | None = None, kesim: datetime | None = None) -> dict:
+    """`kesim`: geçmiş tarihte araştırma testi için açık veri kesim zamanı (UTC). Verilirse 'şimdi' = kesim kabul edilir,
+    kesimden sonra çekilmiş bülten reddedilir ve kesimden sonraki hiçbir kayıt/sonuç kullanılmaz (sızıntı önleme)."""
+    if kesim is not None:
+        if kesim.tzinfo is None:
+            raise KesimHatasi("kesim saat dilimli olmalı (ör. 2026-11-28T01:20:00+00:00)")
+        simdi = kesim
+    simdi = simdi or datetime.now(timezone.utc)
+    ham = V._json(Path(klasor) / "mac_oncesi.json")
+    cekim = (ham.get("kaynak") or {}).get("cekim_utc")
+    if kesim is not None and (not cekim or datetime.fromisoformat(cekim) > kesim):
+        raise KesimHatasi(f"bülten {Path(klasor).name} kesimden sonra çekilmiş ({cekim}); geçmiş test için kesimden önceki bülten gerekir")
+    kodlar = {m["kod"] for m in V.gunun_maclari(klasor, gun)}
+    adlar = {m["kod"]: [mk.get("market_adi") for mk in (m.get("marketler") or [])] for m in ham.get("futbol", [])}
+    fd_onbellek: dict = {}
+    maclar = [mac_kriterleri(m, adlar.get(m["kod"], []), simdi, fd_onbellek, kesim)
+              for m in sorted(V.bulten_maclari(klasor), key=lambda x: x["baslama_tr"]) if m["kod"] in kodlar]
+    kayit = {"surum": SURUM, "gun": gun, "olusturma_utc": simdi.isoformat(timespec="seconds"),
+             "bulten": Path(klasor).name, "bulten_cekim_utc": (ham.get("kaynak") or {}).get("cekim_utc"),
+             "kesim_utc": kesim.isoformat(timespec="seconds") if kesim else None, "gecmis_test": kesim is not None,
+             "kesim_notu": ("maç sonuçları kesimden 3 saat öncesine kadar; donmuş tahmin ve haber kaydı kesime kadar; "
+                            "lig/takım eşleşmeleri ve model kapsamı GÜNCEL durumdur (tarihsel sürüm tutulmuyor)") if kesim else None,
+             "mac_sayisi": len(maclar),
+             "kapsam_sayilari": {k: sum(1 for x in maclar if x["kapsam"] == k) for k in
+                                 sorted({x["kapsam"] for x in maclar})},
+             "ilke": "puan/ağırlık yok; eksik kriter olumlu sayılmaz; olay sayıları olasılık değildir; oransız (MK-1)",
+             "maclar": maclar}
+    oransiz_mi(kayit, "aday_kaydi")
+    return kayit
+
+
+def _kanonik(o) -> bytes:
+    return json.dumps(o, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+
+
+def degismez_yaz(kayit: dict, ad_on_eki: str, kok: Path | None = None) -> dict:
+    """Yeni dosyayı `x` kipinde yazar (var olanın üzerine asla yazmaz) + SHA-256 + kayit.jsonl satırı."""
+    kok = Path(kok) if kok is not None else KARAR_KOK
+    gun = kayit["gun"]
+    zaman = datetime.fromisoformat(kayit["olusturma_utc"]).strftime("%Y%m%dT%H%M%SZ")
+    hedef = Path(kok) / gun / f"{ad_on_eki}_{zaman}.json"
+    hedef.parent.mkdir(parents=True, exist_ok=True)
+    oz = hashlib.sha256(_kanonik(kayit)).hexdigest()
+    with open(hedef, "x", encoding="utf-8") as f:
+        json.dump({**kayit, "sha256": oz}, f, ensure_ascii=False, indent=1)
+    with open(hedef.with_suffix(".sha256"), "x", encoding="utf-8") as f:
+        f.write(f"{oz}  {hedef.name}\n")
+    satir = {"dosya": str(hedef.relative_to(kok)), "sha256": oz, "tur": ad_on_eki, "gun": gun,
+             "olusturma_utc": kayit["olusturma_utc"]}
+    with open(Path(kok) / "kayit.jsonl", "a", encoding="utf-8") as f:
+        f.write(json.dumps(satir, ensure_ascii=False) + "\n")
+    return {"yol": hedef, "sha256": oz}
+
+
+def degismez_oku(yol: Path) -> dict:
+    k = json.loads(Path(yol).read_text(encoding="utf-8"))
+    oz = k.pop("sha256")
+    if hashlib.sha256(_kanonik(k)).hexdigest() != oz:
+        raise ValueError(f"kayıt değiştirilmiş: SHA-256 uyuşmuyor ({yol})")
+    k["sha256"] = oz
+    return k
