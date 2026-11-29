@@ -375,3 +375,23 @@ class TestSonucBagimsizligi:
         g["kararlar"][0]["kanitlar"][0]["yayin_utc"] = "2026-11-28T16:30:00+00:00"   # maç sonrası bilgi
         with pytest.raises(K.KararHatasi, match="kesimden sonra"):
             K.karar_kaydi(g)
+
+
+# ------------------------------------------------------------------------------------------ kimlik güvencesi (30.11)
+def test_eski_yazima_kesin_eslesme_dondurulmaz():
+    """30.11: Nesine 'Atalanta' → 2013–2020 yazımı 'Atalanta' (güncel takım 'Atalanta BC'). Eski yazımın verisi
+    güncel değilse dondurma kapısı hesaplanamaz döner (yanlış/eski veriyle tahmin üretilmez)."""
+    sys.path.insert(0, str(KOK / "tests"))
+    from test_is_akisi import KAPSAM, lig_verisi
+    from fi import is_akisi as I
+    ms = lig_verisi()
+    eski = [{**m, "tarih": "2019-05-01", "ev": "beta eski", "ev_ad": "Beta"} for m in ms[:20] if m["ev_ad"] == "Alfa"]
+    yeni = [{**m, "ev": "beta bc", "ev_ad": "Beta BC"} if m["ev_ad"] == "Beta" else
+            {**m, "dep": "beta bc", "dep_ad": "Beta BC"} if m["dep_ad"] == "Beta" else m for m in ms]
+    mac = {"mac_id": "nesine:9", "lig": "Test Lig", "ev": "Alfa", "deplasman": "Beta", "karsilasma": "Alfa - Beta",
+           "baslama_tr": "2026-11-26T23:45:00+03:00"}
+    t = I.bagimsiz_tahmin(mac, eski + yeni, "xx.1", kapsam=KAPSAM, eslestirici=TakimEslestirici(Path("/yok.json")))
+    assert t["durum"] == "hesaplanamaz"
+    assert any(n.startswith("takim_verisi_guncel_dep") for n in t["nedenler"])
+    t2 = I.bagimsiz_tahmin(mac, ms, "xx.1", kapsam=KAPSAM, eslestirici=TakimEslestirici(Path("/yok.json")))
+    assert t2["durum"] == "hesaplandi"                     # güncel veride aynı maç dondurulabilir (aşırı ret yok)

@@ -32,6 +32,7 @@ LIG_ESLEME = KOK / "veri" / "lig_eslemeleri.json"
 TAHMIN_KOK = KOK / "output" / "tahminler"
 SURUM = "is-akisi-0.1"
 EN_FAZLA_VERI_BOSLUGU_GUN = 14
+EN_FAZLA_TAKIM_VERI_YASI_GUN = 60   # kimlik güvencesi (geçici; veri/gecici_esikler.json); yalnızca hesaplanamaz yönüne çalışır
 # E aşamasında (fr.1, nl.1, pt.1, de.2, es.2; 10.158 maç) Poisson'un taban üstü bulunduğu maç sonu marketleri
 DOGRULANAN_E = ("MS_1", "MS_X", "MS_2", "CS_1X", "CS_12", "CS_X2", "H-1_1", "H-1_X", "H-1_2",
                 "ev0.5_alt", "ev0.5_ust", "dep0.5_alt", "dep0.5_ust", "ev1.5_alt", "ev1.5_ust", "dep1.5_alt",
@@ -123,6 +124,13 @@ def bagimsiz_tahmin(mac: dict, lig_maclari: list[dict] | None, kaynak_lig: str |
         sonuc[f"{taraf}_esleme"] = {"durum": e.durum, "kaynak_adi": e.kaynak_adi, "alternatifler": e.alternatifler}
         if kriter(f"takim_eslemesi_{taraf}", e.durum in ("kesin", "onayli"), f"'{ad}' → {e.durum} {e.kaynak_adi}"):
             takim[taraf] = anahtar[e.kaynak_adi]
+            # Kimlik güvencesi (29.11): eşleşen adın verisi güncel olmalı. Eski bir yazıma (ör. 2013–2020 'Atalanta')
+            # 'kesin' eşleşme, güncel takımın ('Atalanta BC') verisi yerine yıllar önceki maçları kullandırır.
+            son = max((m["tarih"] for m in gecmis if takim[taraf] in (m["ev"], m["dep"])), default=None)
+            yas = (date.fromisoformat(kesim) - date.fromisoformat(son)).days if son and kesim else None
+            if not kriter(f"takim_verisi_guncel_{taraf}", yas is not None and yas <= EN_FAZLA_TAKIM_VERI_YASI_GUN,
+                          f"'{e.kaynak_adi}' son maç {son} (lig veri kesimi {kesim}; sınır {EN_FAZLA_TAKIM_VERI_YASI_GUN} gün)"):
+                ok = False
         else:
             ok = False
     kapsamdaki = [a for a, r in model["marketler"].items() if r["kapsamda"]]

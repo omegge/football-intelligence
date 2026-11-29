@@ -16,6 +16,14 @@
    "gerekce_denetimi": "E3 düzeltme penceresi bütün liglerde 2026-09-20'de bitiyor; 60 gün sınırı 19.11'den sonraki her E3 tahminini uyarıya düşürüyordu (sistematik, veriden bağımsız etki). Bu nedenle 29.11'den itibaren yalnızca bilgi.",
    "test_plani": "Pencere sonu ile maç arasındaki gün sayısına göre E3'ün ileriye dönük kalibrasyonu (lig bazında, maç bazında sayım). Yeterli gözlem yoksa eşik kullanılmaz.",
    "tarih": "2026-11-29"
+  },
+  "takim_veri_yasi_gun": {
+   "deger": 60,
+   "durum": "gecici_dogrulanmamis",
+   "kaynak": "lib/fi/is_akisi.py EN_FAZLA_TAKIM_VERI_YASI_GUN (29.11, Claude)",
+   "gerekce_denetimi": "Kimlik güvencesi: eşleşen takım adının birleşik veride son maçı, lig veri kesiminden en fazla 60 gün önce olmalı. 30.11'de Nesine 'Atalanta' adı 2013–2020 yazımı 'Atalanta'ya kesin eşleşiyordu (güncel takım 'Atalanta BC'). Değer keyfîdir ama yalnızca 'hesaplanamaz' yönüne çalışır (yanlış tahmini engeller, olasılık üretmez); sezon arası (yaz) dondurmalarında yanlış ret olabilir.",
+   "test_plani": "Sezon başı/arası dönemlerde reddedilen dondurmaların sayımı; yanlış ret varsa sınır sezon takvimine göre yeniden tanımlanır.",
+   "tarih": "2026-11-30"
   }
  },
  "gecmis": []
