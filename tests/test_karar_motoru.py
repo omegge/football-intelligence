@@ -69,12 +69,17 @@ def _model(monkeypatch, b, market, secenek, p, kapsamda=True, pencere_son="2026-
 
 
 def kanit(i, yon, market="Maç Sonucu", secenek="MS 1", tur="istatistik", ilk=None, erisim="veri",
-          temsil="bilinmiyor", kosul_id=None, maddi=False, **kw):
+          temsil="bilinmiyor", kosul_id=None, maddi=False, maddilik=None, **kw):
     r = {"market": market, "secenek": secenek, "yon": yon, "kosul": "koşul"}
     if kosul_id:
         r["kosul_id"] = kosul_id
-    return {"id": i, "tur": tur, "ozet": i, "kaynak": f"kaynak-{i}", "ilk_kaynak": ilk or f"ilk-{i}", "erisim": erisim,
-            "model_temsili": temsil, "maddi": maddi, "iliskiler": [r], **kw}
+    if maddi and maddilik is None:                     # maddi beyan ancak ölçütlerle kabul edilir
+        maddilik = {"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "resmi", "oyuncu_rolu": "kilit"}
+    k = {"id": i, "tur": tur, "ozet": i, "kaynak": f"kaynak-{i}", "ilk_kaynak": ilk or f"ilk-{i}", "erisim": erisim,
+         "model_temsili": temsil, "iliskiler": [r], **kw}
+    if maddilik is not None:
+        k["maddilik"] = maddilik
+    return k
 
 
 def karar(kanitlar, market="Maç Sonucu", secenek="MS 1", karar_="guclu_aday", kadro="kesin_dogrulandi",
@@ -182,8 +187,9 @@ class TestOlumsuz:
         _, b = ortam
         _model(monkeypatch, b, "Maç Sonucu", "MS 1", 0.5, pencere_son="2026-06-01")
         d, s = durum(karar([kanit("a", "destekler")]))
-        assert any(g["kontrol"] == "model_eskimesi" and g["durum"] == "uyari" for g in s["guvenlik"])
-        assert d["arastirma"] == "kosullu_tamamlandi"
+        g = next(g for g in s["guvenlik"] if g["kontrol"] == "model_eskimesi")
+        assert g["durum"] == "bilgi" and "geçici" in g["neden"] and "gecici_dogrulanmamis" in g["esik_durumu"]
+        assert d["arastirma"] == "tamamlandi"          # doğrulanmamış eşik kararı değiştirmez
 
     def test_oynanabilir_olmayan_oran_yalnizca_oneriyi_engeller(self, ortam):
         d, _ = durum(karar([kanit("a", "destekler", "Maç Sonucu", "MS X")], secenek="MS X"))
@@ -276,3 +282,96 @@ class TestGecmisHataOrnekleri:
         d, s = durum(karar([kanit("a", "destekler")]))
         assert any(g["kontrol"] == "takim_eslemesi" and g["durum"] == "uyari" for g in s["guvenlik"])
         assert d["arastirma"] == "kosullu_tamamlandi"
+
+
+# ------------------------------------------------------------------------------------------ maddilik ölçütleri
+class TestMaddilik:
+    @pytest.mark.parametrize("tur,temsil,md,sinif", [
+        ("kadro", "yok", {"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "resmi", "oyuncu_rolu": "kilit"}, "maddi"),
+        ("kadro", "yok", {"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "iki_bagimsiz", "oyuncu_rolu": "ilk11"}, "maddi"),
+        ("kadro", "yok", {"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "ozet", "oyuncu_rolu": "kilit"}, "dogrulanmamis_kritik"),
+        ("kadro", "yok", {"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "resmi", "oyuncu_rolu": "rotasyon"}, "maddi_degil"),
+        ("kadro", "var", {"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "resmi", "oyuncu_rolu": "kilit"}, "maddi_degil"),
+        ("haber", "yok", {"kosul_etkisi": "dolayli", "kaynak_dogrulama": "resmi"}, "maddi_degil"),
+        ("taktik", "kismen", {"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "iki_bagimsiz"}, "maddi"),
+        ("haber", "yok", None, "belirlenmedi"),
+    ])
+    def test_olcutler(self, tur, temsil, md, sinif):
+        assert DU.maddilik({"tur": tur, "model_temsili": temsil, "maddilik": md})["sinif"] == sinif
+
+    def test_kanit_sayisi_maddiligi_degistirmez(self, ortam):
+        # beş özet kaynaklı (aynı zincir) rotasyon haberi maddi olamaz; tek resmî kilit oyuncu haberi olur
+        coklu = [kanit(f"r{i}", "curutur", tur="kadro", ilk="aynı", temsil="yok",
+                       maddilik={"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "ozet", "oyuncu_rolu": "rotasyon"})
+                 for i in range(5)]
+        d, s = durum(karar([kanit("a", "destekler")] + coklu))
+        assert d["arastirma"] == "tamamlandi" and set(v["sinif"] for v in s["maddilik"].values()) == {"maddi_degil"}
+
+    def test_dogrulanmamis_kritik_veri_bekler_yeniden_acmaz_pas_degil(self, ortam):
+        d, _ = durum(karar([kanit("a", "destekler"), kanit("k", "curutur", tur="kadro", temsil="yok",
+                                                           maddilik={"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "tek_kaynak",
+                                                                     "oyuncu_rolu": "kilit"})]))
+        assert d["arastirma"] == "veri_bekliyor" and d["veri_bekleme_nedeni"] and not d["yeniden_acilma_nedeni"]
+        assert not d["pas_nedeni"] and d["oneri"] == "finansal_oneri_yok"
+
+    def test_maddi_beyan_olcutsuz_reddedilir(self, ortam):
+        k = kanit("k", "curutur", tur="kadro")
+        k["maddi"] = True
+        with pytest.raises(K.KararHatasi, match="maddilik ölçütleri"):
+            K.karar_kaydi(karar([k]))
+
+    def test_gerekceler_ayri_tutulur(self, ortam):
+        d, _ = durum(karar([kanit("m", "curutur", tur="kadro", temsil="yok", maddi=True)], karar_="pas",
+                           bekleyen=[{"veri": "kesin ilk 11", "kritik": True}]))
+        assert d["arastirma"] == "pas" and d["pas_nedeni"] and d["yeniden_acilma_nedeni"] and d["veri_bekleme_nedeni"]
+
+
+class TestEksikVeriPasUretmez:
+    @pytest.mark.parametrize("girdi", [
+        dict(kanitlar=[]), dict(kanitlar=[kanit("a", "destekler", erisim="ozet")], kadro="bilinmiyor"),
+        dict(kanitlar=[kanit("a", "baglam")]), dict(kanitlar=[kanit("a", "destekler")], bekleyen=[{"veri": "x", "kritik": True}]),
+        dict(kanitlar=[kanit("a", "curutur", tur="haber", maddilik={"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "ozet"})]),
+        dict(kanitlar=[kanit("a", "destekler", "Maç Sonucu ve 2,5 Alt/Üst", "MS1 & Üst")],
+             market="Maç Sonucu ve 2,5 Alt/Üst", secenek="MS1 & Üst"),
+    ])
+    @pytest.mark.parametrize("karar_", ["guclu_aday", "dogrulama_gerekli", "arastirma_bekliyor"])
+    def test_eksik_ya_da_belirsiz_kanit_asla_pas_degil(self, ortam, girdi, karar_):
+        d, _ = durum(karar(karar_=karar_, **girdi))
+        assert d["arastirma"] != "pas" and not d["pas_nedeni"]
+
+
+# ------------------------------------------------------------------------------------------ bilgi kesimi ve sonuç bağımsızlığı
+class TestSonucBagimsizligi:
+    def test_karar_motoru_sonuc_verisi_okumaz(self):
+        for dosya in ("uygulama/durum.py", "uygulama/karar.py"):
+            kaynak = (KOK / dosya).read_text(encoding="utf-8")
+            for yasak in ("normal_sure", "ms_ev", "iy_ev", "guncel_klasorleri", "FINISHED"):
+                assert yasak not in kaynak, f"{dosya} sonuç alanı okuyor: {yasak}"
+
+    def test_sonuc_etiketleri_degisince_karar_degismez(self, ortam, monkeypatch):
+        """Kesimli geçmiş kayıtta: kesimden sonraki maçların puan/sonuç etiketleri ne olursa olsun karar aynı kalır."""
+        kanitlar = [kanit("a", "destekler", "Maç Sonucu", "MS 2", yayin_utc="2026-11-27T10:00:00+00:00"),
+                    kanit("k", "curutur", "Maç Sonucu", "MS 2", tur="kadro", temsil="yok", maddi=True,
+                          yayin_utc="2026-11-27T12:00:00+00:00")]
+        g = karar(kanitlar, secenek="MS 2")
+        g["kesim_utc"] = "2026-11-28T01:20:00+00:00"
+        sonuclar = []
+        for puan in ({"brier": 0.01}, {"brier": 0.99}, None):
+            monkeypatch.setattr(V, "arsiv", lambda puan=puan: [
+                {"puan": puan, "baslama_tr": "2026-11-28T20:00:00+03:00"},          # kesimden sonra: sayılmaz
+                {"puan": {"brier": 0.2}, "baslama_tr": "2026-11-27T23:00:00+03:00"}])
+            r = K.karar_kaydi(g)
+            s = r["kararlar"][0]["secimler"][0]
+            sonuclar.append((json.dumps(s["durumlar"], sort_keys=True), json.dumps(s["basabas"], sort_keys=True),
+                             r["ileriye_donuk"]["puanli_tahmin"]))
+        assert len(set(sonuclar)) == 1 and sonuclar[0][2] == 1
+
+    def test_gecmis_ornek_kanitlari_kesimden_once(self, ortam):
+        """28.11 örneklerindeki bilgiler kesimden önce yayımlanmıştı; kesimden sonraki bir yayın reddedilir."""
+        g = karar([kanit("kane", "curutur", "Maç Sonucu", "MS 2", tur="kadro", temsil="yok", maddi=True,
+                         yayin_utc="2026-11-23T08:21:50+00:00")], secenek="MS 2")
+        g["kesim_utc"] = "2026-11-28T01:20:00+00:00"
+        assert K.karar_kaydi(g)["kararlar"][0]["secimler"][0]["durumlar"]["arastirma"] == "yeniden_acildi"
+        g["kararlar"][0]["kanitlar"][0]["yayin_utc"] = "2026-11-28T16:30:00+00:00"   # maç sonrası bilgi
+        with pytest.raises(K.KararHatasi, match="kesimden sonra"):
+            K.karar_kaydi(g)

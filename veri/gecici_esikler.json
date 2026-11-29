@@ -1,0 +1,22 @@
+{
+ "aciklama": "Karar motorunun kullandığı GEÇİCİ eşikler. Hiçbiri doğrulanmış bilimsel eşik değildir; model ve lig bazında ileriye dönük test edilene kadar yalnızca BİLGİ olarak raporlanır ve araştırma durumunu değiştirmez. Değiştirme: yeni değer + gerekçe + tarih; eski değer silinmez (gecmis listesine eklenir).",
+ "esikler": {
+  "veri_kesimi_gun": {
+   "deger": 14,
+   "durum": "gecici_dogrulanmamis",
+   "kaynak": "lib/fi/is_akisi.py EN_FAZLA_VERI_BOSLUGU_GUN (prototip commit 261d4b2, 26.11). Dondurma kapısı bu sınırı zaten uygular; karar motorundaki kontrol aynı değeri yalnızca yeniden gösterir.",
+   "gerekce_denetimi": "Ampirik dayanak belgelenmemiş (ASAMA_RAPORU_20261126 yalnızca kuralı yazar). Uluslararası ara ve kupa haftalarında 14 günü aşan doğal boşluklar olabilir.",
+   "test_plani": "Model ve lig bazında: veri boşluğu (gün) gruplarına göre ileriye dönük log-kayıp/Brier farkı; maç bazında sayılır (aynı maçın marketleri tek gözlem). En az 100 puanlı maç birikmeden değiştirilmez.",
+   "tarih": "2026-11-29"
+  },
+  "e3_parametre_penceresi_gun": {
+   "deger": 60,
+   "durum": "gecici_dogrulanmamis",
+   "kaynak": "15e4613'te Claude'un seçtiği ilk değer. Dayanağı yok.",
+   "gerekce_denetimi": "E3 düzeltme penceresi bütün liglerde 2026-09-20'de bitiyor; 60 gün sınırı 19.11'den sonraki her E3 tahminini uyarıya düşürüyordu (sistematik, veriden bağımsız etki). Bu nedenle 29.11'den itibaren yalnızca bilgi.",
+   "test_plani": "Pencere sonu ile maç arasındaki gün sayısına göre E3'ün ileriye dönük kalibrasyonu (lig bazında, maç bazında sayım). Yeterli gözlem yoksa eşik kullanılmaz.",
+   "tarih": "2026-11-29"
+  }
+ },
+ "gecmis": []
+}

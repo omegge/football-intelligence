@@ -212,14 +212,24 @@ def _kanit_dogrula(x: dict, yol: str, kod: int, secim_anahtarlari, kesim: dateti
         if kid is not None and (gecerli is None or kid not in gecerli):
             raise KararHatasi(f"{ry}: kosul_id '{kid}' bu seçimin koşulları arasında yok ({sorted(gecerli or [])})")
         iliskiler.append({"secim": anahtar, "yon": r["yon"], "kosul": r["kosul"], "kosul_id": kid})
-    if not isinstance(x.get("maddi", False), bool):
+    if x.get("maddi") is not None and not isinstance(x["maddi"], bool):
         raise KararHatasi(f"{yol}: 'maddi' true/false olmalı")
+    md = x.get("maddilik")
+    if md is not None:
+        if not isinstance(md, dict) or md.get("kosul_etkisi") not in DU.KOSUL_ETKISI \
+                or md.get("kaynak_dogrulama") not in DU.KAYNAK_DOGRULAMA \
+                or md.get("oyuncu_rolu", "bilinmiyor") not in DU.OYUNCU_ROLU:
+            raise KararHatasi(f"{yol}: maddilik = {{kosul_etkisi ∈ {DU.KOSUL_ETKISI}, kaynak_dogrulama ∈ "
+                              f"{DU.KAYNAK_DOGRULAMA}, oyuncu_rolu ∈ {DU.OYUNCU_ROLU} (kadro kanıtında)}}")
+    if x.get("maddi") is True and md is None:
+        raise KararHatasi(f"{yol}: 'maddi: true' tek başına kabul edilmez; maddilik ölçütleri (kosul_etkisi, "
+                          "kaynak_dogrulama, oyuncu_rolu) verilmeli — maddilik komutça belirlenir")
     zincir = (x.get("ilk_kaynak") or x["kaynak"]).strip().casefold()
     return {"id": x["id"], "tur": x["tur"], "ozet": x["ozet"], "kaynak": x["kaynak"], "ilk_kaynak": x.get("ilk_kaynak"),
             "zincir": zincir, "zincir_kaynagi": "ilk_kaynak" if x.get("ilk_kaynak") else "kaynak (ilk kaynak bilinmiyor)",
             "erisim": er, "yayin_utc": x.get("yayin_utc"), "olay_utc": x.get("olay_utc"), "model_temsili": mt,
             "haber_kaydi": x.get("haber_kaydi"), "donmus_sha256": x.get("donmus_sha256"),
-            "maddi": bool(x.get("maddi", False)), "iliskiler": iliskiler}
+            "maddilik_girdisi": md, "maddi_beyan": x.get("maddi"), "iliskiler": iliskiler}
 
 
 def kanit_ozeti(kanitlar: list[dict], secim: str, model_var: bool) -> dict:
@@ -344,13 +354,15 @@ def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
                 fiyat.update({"durum": "hesaplanamaz", "neden": mo.get("neden") or "oran yok"})
             kl = DU.kosullar(s["market"], s["secenek"])
             kd = DU.kosul_denetimi(kl, kanitlar, anahtar)
-            maddi = [x["id"] for x in kanitlar if x["maddi"]
-                     and any(r["secim"] == anahtar and r["yon"] == "curutur" for r in x["iliskiler"])]
+            curutenler = [x for x in kanitlar if any(r["secim"] == anahtar and r["yon"] == "curutur" for r in x["iliskiler"])]
+            maddilikler = {x["id"]: DU.maddilik({**x, "maddilik": x.get("maddilik_girdisi")}) for x in curutenler}
+            maddi = [i for i, v in maddilikler.items() if v["sinif"] == "maddi"]
+            dog_kritik = [i for i, v in maddilikler.items() if v["sinif"] == "dogrulanmamis_kritik"]
             secim_kaydi = {**b, "anahtar": anahtar, "basabas": fiyat, "bagimsiz_olasilik": mo}
             gv = DU.guvenlik(secim_kaydi, kanitlar, aday_kriterleri.get(kod) if ref else None, kadro, m["baslama_tr"])
-            ds = DU.durumlar(k["karar"], kd, maddi, bekleyen, gv, fiyat)
+            ds = DU.durumlar(k["karar"], kd, maddi, bekleyen, gv, fiyat, dog_kritik)
             secimler.append({**b, "anahtar": anahtar, "basabas": fiyat, "bagimsiz_olasilik": mo,
-                             "kosul_denetimi": kd, "guvenlik": gv, "durumlar": ds,
+                             "kosul_denetimi": kd, "guvenlik": gv, "durumlar": ds, "maddilik": maddilikler,
                              "olay_sayilari": [_olay_dogrula(o, f"{sy}.olay_sayilari[{n}]")
                                                for n, o in enumerate(s.get("olay_sayilari") or [])],
                              "kanit_ozeti": ko, "lehte": s.get("lehte") or [], "aleyhte": s.get("aleyhte") or [],

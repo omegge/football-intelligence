@@ -28,7 +28,9 @@ Puan ve ağırlık YOK; oransız (MK-1). `takim_eslemesi_dondurma` dondurma kap�
                  "ozet": "…", "kaynak": "voetbalzone.nl", "ilk_kaynak": "kulüp açıklaması",
                  "yayin_utc": "2026-11-27", "olay_utc": null, "erisim": "tam_sayfa|ozet|veri",
                  "model_temsili": "var|yok|kismen|bilinmiyor", "haber_kaydi": "genis_pilot klasör adı (isteğe bağlı)",
-                 "donmus_sha256": "yalnızca tur=model için zorunlu", "maddi": false,
+                 "donmus_sha256": "yalnızca tur=model için zorunlu",
+                 "maddilik": {"kosul_etkisi": "dogrudan|dolayli", "kaynak_dogrulama": "resmi|iki_bagimsiz|tek_kaynak|ozet",
+                              "oyuncu_rolu": "kilit|ilk11|rotasyon|bilinmiyor (kadro kanıtında)"},
                  "iliskiler": [{"market": "1. Yarı Sonucu", "secenek": "1.Y 1",
                                 "yon": "destekler|curutur|baglam", "kosul": "İY sonunda ev önde",
                                 "kosul_id": "k1 (birleşik markette zorunlu: k1, k2 …)"}]}]}]}
@@ -53,7 +55,14 @@ Komutun doldurduğu / denetlediği:
     oynanabilirlik (engel: yalnızca finansal öneriyi engeller);
   - ayrı durumlar: `arastirma` (tamamlandi / kosullu_tamamlandi / veri_bekliyor / yeniden_acildi / pas), `oneri`
     (finansal_oneri_yok / durduruldu / yok), `oynama` (kullanici_bildirimi_yok — asla çıkarılmaz), `sonuc` (bekliyor).
-  - Kurallar: yalnızca `maddi: true` çürütücü kanıt araştırmayı yeniden açar ve öneriyi durdurur (sıradan karşıt kanıt
+  - **Maddilik (29.11):** komut belirler, beyan edilmez. Çürütücü kanıt `maddi` sayılır ⇔ koşul etkisi doğrudan ∧
+    model_temsili ≠ var ∧ (kadro kanıtında oyuncu rolü kilit/ilk 11) ∧ kaynak resmî ya da iki bağımsız. İlk üçü sağlanıp
+    kaynak doğrulanmamışsa `dogrulanmamis_kritik` → "veri bekliyor". Kanıt sayısı maddiliği değiştirmez.
+    `maddi: true` ölçütsüz verilirse kayıt reddedilir.
+  - Gerekçeler ayrı alanlarda: `pas_nedeni`, `yeniden_acilma_nedeni`, `veri_bekleme_nedeni`.
+  - Geçici eşikler (`veri/gecici_esikler.json`: veri kesimi 14 gün, E3 penceresi 60 gün) doğrulanmamıştır; yalnızca
+    `bilgi` olarak raporlanır ve araştırma durumunu değiştirmez.
+  - Kurallar: yalnızca maddi çürütücü kanıt araştırmayı yeniden açar ve öneriyi durdurur (sıradan karşıt kanıt
     durdurmaz); kanıtsız koşul ya da kritik bekleyen veri "veri bekliyor"/"koşullu" yapar, asla "pas" değil; pas
     yalnızca araştırmacının açık kararıdır; doğrulanmış fiyat avantajı olmadan finansal öneri üretilmez.
 - Geçmiş test (`kesim_utc`): takım eşleşmeleri yalnızca `tarih` ≤ kesim, lig eşlemeleri yalnızca `onay_utc` ≤ kesim,

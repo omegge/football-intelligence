@@ -99,7 +99,11 @@ ederek araştırmaya devam etme.
    koşulunu ayrı denetler (`kosul_id`), güvenlik kontrollerini (kaynak, kadro, model eskimesi, takım eşleştirme,
    oynanabilirlik) uygular ve ayrı durumlar üretir: araştırma (tamamlandı / koşullu / veri bekliyor / yeniden açıldı /
    pas), finansal öneri (doğrulanmış avantaj yoksa üretilmez; maddi karşıt kanıtta durdurulur), oynama (yalnızca
-   kullanıcı bildirirse), sonuç. Yalnızca `maddi: true` çürütücü kanıt araştırmayı yeniden açar; eksik veri "pas" değildir.
+   kullanıcı bildirirse), sonuç. Maddilik komutça açık ölçütlerle belirlenir (koşul etkisi doğrudan, modelde yok,
+   kadroda kilit/ilk 11 oyuncu, kaynak resmî ya da iki bağımsız; kanıt sayısı değil); yalnızca maddi çürütücü kanıt
+   araştırmayı yeniden açar, kaynağı doğrulanmamış kritik kanıt "veri bekliyor" yapar; eksik veri "pas" değildir.
+   Geçici eşikler (`veri/gecici_esikler.json`) doğrulanmamıştır ve kararı değiştirmez. Maç sonrası gölge
+   değerlendirme tasarımı: `docs/GOLGE_DEGERLENDIRME.md` (birim = maç).
 7. **Çıktı: kapsamlı değerlendirme tablosu (otomatik, `sohbet degerlendirme --gun G`):** en güçlü adaylar, ilginç özel marketler, araştırma bekleyenler
    ve pas geçilenler gerekçeleriyle; her satırda market, seçenek, oran (çekim saatiyle), başabaş eşiği, bağımsız
    olasılık ya da "hesaplanamaz", lehte ve aleyhte kanıt, modelde temsil durumu, kaynaklar, belirsizlikler. Çalışmayan
