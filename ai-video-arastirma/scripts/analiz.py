@@ -16,7 +16,7 @@ SIMDI = datetime(2026, 11, 29, tzinfo=timezone.utc)
 
 def sayi(t):
     """'3,503,964 views' -> 3503964 (kesin); '1.2M views' -> 1200000 (yuvarlanmış)."""
-    if not t: return None, None
+    if not isinstance(t, str) or not t: return None, None
     t = t.replace("views", "").replace("view", "").replace("subscribers", "").replace("subscriber", "").replace("videos", "").replace("video", "").strip()
     if t.lower().startswith("no"): return 0, "dogrulanmis"
     m = re.match(r"^([\d.,]+)\s*([KMB])?$", t)
@@ -27,14 +27,15 @@ def sayi(t):
     return int(n.replace(",", "")), "dogrulanmis"
 
 def goreli_gun(t):
-    if not t: return None
-    m = re.search(r"(\d+)\s+(second|minute|hour|day|week|month|year)", t)
+    if not isinstance(t, str) or not t: return None
+    m = re.search(r"(\d+)\s*(seconds?|minutes?|hours?|days?|weeks?|months?|years?|mo|min|s|h|d|w|y)\b", t)
     if not m: return None
     n, b = int(m.group(1)), m.group(2)
+    b = {"mo": "month", "min": "minute", "s": "second", "h": "hour", "d": "day", "w": "week", "y": "year"}.get(b, b.rstrip("s"))
     return n * {"second": 1/86400, "minute": 1/1440, "hour": 1/24, "day": 1, "week": 7, "month": 30.4, "year": 365}[b]
 
 def sure_sn(t):
-    if not t or t == "shorts": return None
+    if not isinstance(t, str) or t == "shorts" or ":" not in t: return None
     p = [int(x) for x in t.split(":")]
     s = 0
     for x in p: s = s * 60 + x
