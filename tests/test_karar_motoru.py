@@ -395,3 +395,20 @@ def test_eski_yazima_kesin_eslesme_dondurulmaz():
     assert any(n.startswith("takim_verisi_guncel_dep") for n in t["nedenler"])
     t2 = I.bagimsiz_tahmin(mac, ms, "xx.1", kapsam=KAPSAM, eslestirici=TakimEslestirici(Path("/yok.json")))
     assert t2["durum"] == "hesaplandi"                     # güncel veride aynı maç dondurulabilir (aşırı ret yok)
+
+
+def test_istatistik_catismasi_maddi_degil_30_11_bulgusu():
+    """30.11 gerçek görevi: rakibin karşıt istatistiği 'maddi' işaretlenince 7 seçimin 5'i yeniden açıldı.
+    İstatistik/model/piyasa türü maddi olamaz; yeni bilgi türü (kadro) olabilir."""
+    md = {"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "resmi", "oyuncu_rolu": "kilit"}
+    for tur in ("istatistik", "model", "piyasa", "ozel_market"):
+        assert DU.maddilik({"tur": tur, "model_temsili": "yok", "maddilik": md})["sinif"] == "maddi_degil"
+    assert DU.maddilik({"tur": "kadro", "model_temsili": "yok", "maddilik": md})["sinif"] == "maddi"
+
+
+def test_istatistik_catismasi_kosullu_kalir(ortam):
+    d, s = durum(karar([kanit("a", "destekler"),
+                        kanit("b", "curutur", maddilik={"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "resmi"})],
+                       kadro="tahmini"))
+    assert d["arastirma"] == "kosullu_tamamlandi" and not d["yeniden_acilma_nedeni"]
+    assert s["kanit_ozeti"]["curuten_zincir"] == 1

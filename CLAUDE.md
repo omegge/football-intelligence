@@ -100,7 +100,8 @@ ederek araştırmaya devam etme.
    oynanabilirlik) uygular ve ayrı durumlar üretir: araştırma (tamamlandı / koşullu / veri bekliyor / yeniden açıldı /
    pas), finansal öneri (doğrulanmış avantaj yoksa üretilmez; maddi karşıt kanıtta durdurulur), oynama (yalnızca
    kullanıcı bildirirse), sonuç. Maddilik komutça açık ölçütlerle belirlenir (koşul etkisi doğrudan, modelde yok,
-   kadroda kilit/ilk 11 oyuncu, kaynak resmî ya da iki bağımsız; kanıt sayısı değil); yalnızca maddi çürütücü kanıt
+   kadroda kilit/ilk 11 oyuncu, kaynak resmî ya da iki bağımsız; kanıt sayısı değil; yalnızca yeni bilgi türleri —
+   kadro, haber, taktik, motivasyon, fikstür — maddi olabilir, istatistik çatışması olamaz); yalnızca maddi çürütücü kanıt
    araştırmayı yeniden açar, kaynağı doğrulanmamış kritik kanıt "veri bekliyor" yapar; eksik veri "pas" değildir.
    Geçici eşikler (`veri/gecici_esikler.json`) doğrulanmamıştır ve kararı değiştirmez. Maç sonrası gölge
    değerlendirme tasarımı: `docs/GOLGE_DEGERLENDIRME.md` (birim = maç).

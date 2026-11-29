@@ -55,7 +55,9 @@ Komutun doldurduğu / denetlediği:
     oynanabilirlik (engel: yalnızca finansal öneriyi engeller);
   - ayrı durumlar: `arastirma` (tamamlandi / kosullu_tamamlandi / veri_bekliyor / yeniden_acildi / pas), `oneri`
     (finansal_oneri_yok / durduruldu / yok), `oynama` (kullanici_bildirimi_yok — asla çıkarılmaz), `sonuc` (bekliyor).
-  - **Maddilik (29.11):** komut belirler, beyan edilmez. Çürütücü kanıt `maddi` sayılır ⇔ koşul etkisi doğrudan ∧
+  - **Maddilik (29.11; 30.11 düzeltmesi):** yalnızca yeni bilgi türleri (kadro, haber, taktik, motivasyon, fikstür)
+    maddi olabilir; istatistik/model/piyasa/özel market çatışması maddi değildir, aleyhte zincir olarak görünür.
+    Komut belirler, beyan edilmez. Çürütücü kanıt `maddi` sayılır ⇔ koşul etkisi doğrudan ∧
     model_temsili ≠ var ∧ (kadro kanıtında oyuncu rolü kilit/ilk 11) ∧ kaynak resmî ya da iki bağımsız. İlk üçü sağlanıp
     kaynak doğrulanmamışsa `dogrulanmamis_kritik` → "veri bekliyor". Kanıt sayısı maddiliği değiştirmez.
     `maddi: true` ölçütsüz verilirse kayıt reddedilir.

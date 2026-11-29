@@ -29,6 +29,7 @@ KOSUL_ETKISI = ("dogrudan", "dolayli")
 KAYNAK_DOGRULAMA = ("resmi", "iki_bagimsiz", "tek_kaynak", "ozet")
 OYUNCU_ROLU = ("kilit", "ilk11", "rotasyon", "bilinmiyor")
 ROL_GEREKEN_TURLER = ("kadro",)
+MADDILIK_DISI_TURLER = ("istatistik", "model", "piyasa", "ozel_market")   # yalnızca yeni bilgi türleri maddi olabilir
 
 
 def esikler(yol: Path = ESIK_DOSYASI) -> dict:
@@ -37,13 +38,21 @@ def esikler(yol: Path = ESIK_DOSYASI) -> dict:
 
 
 def maddilik(kanit: dict) -> dict:
-    """Bir ÇÜRÜTÜCÜ kanıtın maddiliği — açık ölçütlerle, puan ya da kanıt sayısı kullanılmadan:
+    """Bir ÇÜRÜTÜCÜ kanıtın maddiliği — açık ölçütlerle, puan ya da kanıt sayısı kullanılmadan. Yalnızca YENİ BİLGİ
+    türleri (kadro, haber, taktik, motivasyon, fikstür) maddi olabilir; istatistik/model/piyasa/özel market çatışması
+    maddi değildir (aleyhte zincir olarak görünür):
     1. kosul_etkisi = 'dogrudan' (kanıt marketin gerçekleşme koşulunu doğrudan etkiliyor; dolaylı bağlam değil);
     2. model_temsili ≠ 'var' (model bu bilgiyi zaten içeriyorsa yeni bilgi değildir);
     3. kadro kanıtında oyuncu_rolu ∈ {kilit, ilk11} (rotasyon oyuncusunun yokluğu maddi değildir);
     4. kaynak_dogrulama ∈ {resmi, iki_bagimsiz}.
     1–3 sağlanıp yalnızca 4 sağlanmıyorsa: 'dogrulanmamis_kritik' (araştırma veri bekler; yeniden açılmaz, pas değildir).
     Ölçüt bilgisi verilmemişse: 'belirlenmedi' (maddi sayılmaz; neden yazılır)."""
+    if kanit.get("tur") in MADDILIK_DISI_TURLER:
+        # 30.11 gerçek görev bulgusu: rakibin karşıt istatistiği (ör. "Atalanta deplasmanda 1Y gol 1/5") yeni bir
+        # gelişme değil, hipotezin zaten tarttığı veri çatışmasıdır; maddi sayılırsa sıradan çatışmalar araştırmayı
+        # sistematik olarak yeniden açar. Bu türler zincir sayımında (aleyhte) görünür, maddilik konusu olmaz.
+        return {"sinif": "maddi_degil",
+                "eksik": [f"'{kanit.get('tur')}' türü maddilik konusu değil (yeni gelişme değil; çatışma zincir sayısında)"]}
     m = kanit.get("maddilik")
     if not m:
         return {"sinif": "belirlenmedi", "eksik": ["maddilik ölçütleri verilmedi"]}
