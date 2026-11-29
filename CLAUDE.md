@@ -95,7 +95,11 @@ ederek araştırmaya devam etme.
    değerlendirme bu kayıtlar üzerinden yapılır. Girdi biçimi ve kanıt ilişkileri: `docs/KARAR_KAYDI.md`
    (her kanıt: tür, kaynak, ilk kaynak zinciri, yayın zamanı, modelde temsil; her ilişki: seçim, yön
    destekler/çürütür/bağlam, market koşulu). Aynı ilk kaynak tek zincirdir; modelde zaten temsil edilen kanıt modelli
-   seçimde ayrıca sayılmaz; piyasa kanıtı yalnızca bağlamdır.
+   seçimde ayrıca sayılmaz; piyasa kanıtı yalnızca bağlamdır. Karar motoru (v3) her seçimde birleşik marketin her
+   koşulunu ayrı denetler (`kosul_id`), güvenlik kontrollerini (kaynak, kadro, model eskimesi, takım eşleştirme,
+   oynanabilirlik) uygular ve ayrı durumlar üretir: araştırma (tamamlandı / koşullu / veri bekliyor / yeniden açıldı /
+   pas), finansal öneri (doğrulanmış avantaj yoksa üretilmez; maddi karşıt kanıtta durdurulur), oynama (yalnızca
+   kullanıcı bildirirse), sonuç. Yalnızca `maddi: true` çürütücü kanıt araştırmayı yeniden açar; eksik veri "pas" değildir.
 7. **Çıktı: kapsamlı değerlendirme tablosu (otomatik, `sohbet degerlendirme --gun G`):** en güçlü adaylar, ilginç özel marketler, araştırma bekleyenler
    ve pas geçilenler gerekçeleriyle; her satırda market, seçenek, oran (çekim saatiyle), başabaş eşiği, bağımsız
    olasılık ya da "hesaplanamaz", lehte ve aleyhte kanıt, modelde temsil durumu, kaynaklar, belirsizlikler. Çalışmayan
@@ -130,7 +134,8 @@ ederek araştırmaya devam etme.
 - Başka sitelerin olasılıkları yalnızca karşılaştırmalı kaynak görüşüdür; bağımsız modelimiz gibi sunulmaz.
 - **Geçmiş tarih testi (kullanıcı kuralı, 29.11):** açık veri kesim zamanı kullanılır (`--kesim`, `kesim_utc`);
   kesimden sonra çekilmiş bülten, dondurulmuş tahmin, fiyat karşılaştırması ya da yayımlanmış kanıt kullanılmaz; maç
-  sonuçları kesimden 3 saat öncesine kadar sayılır. Test kayıtları canlı tabloya karışmaz (`--test`).
+  sonuçları kesimden 3 saat öncesine kadar sayılır. Bugünkü takım/lig eşleşmeleri ve model kapsamı geçmişe taşınmaz
+  (yalnızca onay/üretim zamanı kesimden önce olanlar). Test kayıtları canlı tabloya karışmaz (`--test`).
 - **Takım eşleştirmesi (kullanıcı kuralı, 28.11):** otomatik onay yok. Önce lig, ülke, sezon, takım kimliği
   (kaynak kimliği), tarih/saat, saha konumu ve rakip üzerinden doğrula; çelişki yoksa kanıtı kullanıcıya göster ve
   onay bekle. Belirsizlik varsa ilgili model çıktısı bekletilir (dondurulmaz). `aday` kaydındaki

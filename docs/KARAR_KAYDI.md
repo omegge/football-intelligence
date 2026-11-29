@@ -18,6 +18,8 @@ Puan ve ağırlık YOK; oransız (MK-1). `takim_eslemesi_dondurma` dondurma kap�
    "kod": 3331469, "karar": "guclu_aday|dogrulama_gerekli|arastirma_bekliyor|pas|elendi",
    "asama": "on_tarama|derin", "gerekce": "…", "karsit_kanit": "… (güçlü aday / doğrulama gerekli için zorunlu)",
    "eksik_kanit": ["kesin ilk 11"], "kaynaklar": ["…"],
+   "kadro_durumu": "kesin_dogrulandi|tahmini|bilinmiyor",
+   "bekleyen_veri": [{"veri": "kesin ilk 11", "kritik": true}],
    "secimler": [{"market": "1. Yarı Sonucu", "secenek": "1.Y 1", "bulten": "bulten_20261128_041233",
                  "ozel_deger": null, "oran": 1.36,
                  "olay_sayilari": [{"olay": "İY önde", "sayi": 12, "n": 13, "kaynak": "football-data.org",
@@ -26,9 +28,10 @@ Puan ve ağırlık YOK; oransız (MK-1). `takim_eslemesi_dondurma` dondurma kap�
                  "ozet": "…", "kaynak": "voetbalzone.nl", "ilk_kaynak": "kulüp açıklaması",
                  "yayin_utc": "2026-11-27", "olay_utc": null, "erisim": "tam_sayfa|ozet|veri",
                  "model_temsili": "var|yok|kismen|bilinmiyor", "haber_kaydi": "genis_pilot klasör adı (isteğe bağlı)",
-                 "donmus_sha256": "yalnızca tur=model için zorunlu",
+                 "donmus_sha256": "yalnızca tur=model için zorunlu", "maddi": false,
                  "iliskiler": [{"market": "1. Yarı Sonucu", "secenek": "1.Y 1",
-                                "yon": "destekler|curutur|baglam", "kosul": "İY sonunda ev önde"}]}]}]}
+                                "yon": "destekler|curutur|baglam", "kosul": "İY sonunda ev önde",
+                                "kosul_id": "k1 (birleşik markette zorunlu: k1, k2 …)"}]}]}]}
 ```
 
 Komutun doldurduğu / denetlediği:
@@ -42,5 +45,19 @@ Komutun doldurduğu / denetlediği:
   modelde zaten temsil edilen (modelli seçimde ayrıca sayılmaz), model dışı çürütücü kanıtlar, kanıt bağlantısı yok
   uyarısı. Zincir sayısı ağırlık ya da puan değildir.
 - `piyasa` kanıtı yalnızca `baglam` olabilir.
+- **Karar motoru (v3):** her seçim için
+  - koşul denetimi: tekil market 1 koşul; birleşik market (ör. "MS1 & Üst", "X/2") her parça ayrı koşul; koşul başına
+    bağımsız destek/çürüten zincir sayısı; birleşik markette `kosul_id` verilmeyen ilişki hiçbir koşulu karşılamaz;
+  - güvenlik kontrolleri: kaynak (yalnızca arama özeti → uyarı), kadro (kesin ilk 11 değil → uyarı), model eskimesi
+    (veri kesimi > 14 gün, E3 parametre penceresi > 60 gün → uyarı), takım eşleştirme (aday kaydında belirsiz → uyarı),
+    oynanabilirlik (engel: yalnızca finansal öneriyi engeller);
+  - ayrı durumlar: `arastirma` (tamamlandi / kosullu_tamamlandi / veri_bekliyor / yeniden_acildi / pas), `oneri`
+    (finansal_oneri_yok / durduruldu / yok), `oynama` (kullanici_bildirimi_yok — asla çıkarılmaz), `sonuc` (bekliyor).
+  - Kurallar: yalnızca `maddi: true` çürütücü kanıt araştırmayı yeniden açar ve öneriyi durdurur (sıradan karşıt kanıt
+    durdurmaz); kanıtsız koşul ya da kritik bekleyen veri "veri bekliyor"/"koşullu" yapar, asla "pas" değil; pas
+    yalnızca araştırmacının açık kararıdır; doğrulanmış fiyat avantajı olmadan finansal öneri üretilmez.
+- Geçmiş test (`kesim_utc`): takım eşleşmeleri yalnızca `tarih` ≤ kesim, lig eşlemeleri yalnızca `onay_utc` ≤ kesim,
+  model kapsamı yalnızca `uretim_utc` ≤ kesim ise kullanılır; ileriye dönük sayım yalnızca kesimden 3 saat önce
+  başlamış maçları sayar.
 - Geçmiş test (`kesim_utc`): kesimden sonra çekilmiş bülten, dondurma, karşılaştırma ya da yayımlanmış kanıt reddedilir;
   haber türü kanıtta `yayin_utc` zorunlu; kayıt `karar_test_*` adıyla yazılır ve canlı tabloya karışmaz.

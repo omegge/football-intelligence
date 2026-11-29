@@ -37,9 +37,10 @@ from pathlib import Path
 from fi import is_akisi as I
 
 from . import aday as A
+from . import durum as DU
 from . import veri as V
 
-SURUM = "karar_kaydi_v2"
+SURUM = "karar_kaydi_v3"
 KARARLAR = ("guclu_aday", "dogrulama_gerekli", "arastirma_bekliyor", "pas", "elendi")
 ASAMALAR = ("on_tarama", "derin")
 OLASILIK_ANAHTARLARI = ("p", "olasilik", "yuzde", "ihtimal", "probability", "prob")
@@ -124,6 +125,8 @@ def _model_olasiligi(kod: int, bulten: str, market: str, secenek: str, kesim: da
         return {"durum": "hesaplanamaz", "neden": "bu market/seçenek kalibre model marketiyle eşlenmiyor"}
     t = d.get("tahmin") or {}
     kap, _ = I.kapsam_yukle()
+    if kesim and not (kap.get("uretim_utc") and datetime.fromisoformat(kap["uretim_utc"]) <= kesim):
+        return {"durum": "hesaplanamaz", "neden": "model kapsamı kesimden sonra üretilmiş; kesim anındaki kalibrasyon kapsamı yok"}
     mod = (kap.get("modeller") or {}).get(t.get("model_adi")) or {}
     kal = (mod.get("marketler") or {}).get(satir["model_marketi"]) or {}
     if kal and not kal.get("kapsamda"):
@@ -137,8 +140,12 @@ def _model_olasiligi(kod: int, bulten: str, market: str, secenek: str, kesim: da
                             "tur": "geçmiş veri (backtest) kalibrasyonu; ileriye dönük doğrulama değil"}}
 
 
-def _ileriye_donuk() -> dict:
+def _ileriye_donuk(kesim: datetime | None = None) -> dict:
+    """İleriye dönük puanlanmış tahmin sayısı. Kesim varsa yalnızca kesimden en az 3 saat önce başlamış (sonucu kesin)
+    maçlar sayılır; bugünkü sonuçlar geçmişte biliniyormuş gibi kullanılmaz."""
     a = V.arsiv()
+    if kesim:
+        a = [r for r in a if r.get("baslama_tr") and datetime.fromisoformat(r["baslama_tr"]) <= kesim - A.SONUC_PAYI]
     return {"puanli_tahmin": sum(1 for r in a if r.get("puan")), "esik": ILERIYE_DONUK_ESIK}
 
 
@@ -161,7 +168,8 @@ def _secim_anahtari(market: str, secenek: str) -> str:
     return f"{market}|{secenek}"
 
 
-def _kanit_dogrula(x: dict, yol: str, kod: int, secim_anahtarlari: set, kesim: datetime | None) -> dict:
+def _kanit_dogrula(x: dict, yol: str, kod: int, secim_anahtarlari, kesim: datetime | None) -> dict:
+    """secim_anahtarlari: {seçim anahtarı: geçerli koşul id kümesi (None = ayrıştırılamadı)}."""
     for alan in ("id", "tur", "ozet", "kaynak"):
         if x.get(alan) in (None, ""):
             raise KararHatasi(f"{yol}: '{alan}' zorunlu")
@@ -199,12 +207,19 @@ def _kanit_dogrula(x: dict, yol: str, kod: int, secim_anahtarlari: set, kesim: d
             raise KararHatasi(f"{ry}: 'kosul' zorunlu (kanıt marketin hangi gerçekleşme koşuluna dokunuyor)")
         if x["tur"] == "piyasa" and r["yon"] != "baglam":
             raise KararHatasi(f"{ry}: piyasa kanıtı (oran/olasılık) yalnızca 'baglam' olabilir; olasılık kanıtı değildir")
-        iliskiler.append({"secim": anahtar, "yon": r["yon"], "kosul": r["kosul"]})
+        kid = r.get("kosul_id")
+        gecerli = secim_anahtarlari[anahtar]
+        if kid is not None and (gecerli is None or kid not in gecerli):
+            raise KararHatasi(f"{ry}: kosul_id '{kid}' bu seçimin koşulları arasında yok ({sorted(gecerli or [])})")
+        iliskiler.append({"secim": anahtar, "yon": r["yon"], "kosul": r["kosul"], "kosul_id": kid})
+    if not isinstance(x.get("maddi", False), bool):
+        raise KararHatasi(f"{yol}: 'maddi' true/false olmalı")
     zincir = (x.get("ilk_kaynak") or x["kaynak"]).strip().casefold()
     return {"id": x["id"], "tur": x["tur"], "ozet": x["ozet"], "kaynak": x["kaynak"], "ilk_kaynak": x.get("ilk_kaynak"),
             "zincir": zincir, "zincir_kaynagi": "ilk_kaynak" if x.get("ilk_kaynak") else "kaynak (ilk kaynak bilinmiyor)",
             "erisim": er, "yayin_utc": x.get("yayin_utc"), "olay_utc": x.get("olay_utc"), "model_temsili": mt,
-            "haber_kaydi": x.get("haber_kaydi"), "donmus_sha256": x.get("donmus_sha256"), "iliskiler": iliskiler}
+            "haber_kaydi": x.get("haber_kaydi"), "donmus_sha256": x.get("donmus_sha256"),
+            "maddi": bool(x.get("maddi", False)), "iliskiler": iliskiler}
 
 
 def kanit_ozeti(kanitlar: list[dict], secim: str, model_var: bool) -> dict:
@@ -235,7 +250,7 @@ def _aday_referansi(gun: str, ad: str | None, kesim: datetime | None) -> dict | 
     """Belirtilen ya da (yoksa) günün en son aday kaydı; SHA-256 doğrulanır. Kesim varsa kesimden sonraki kayıt alınmaz."""
     if ad:
         k = A.degismez_oku(A.KARAR_KOK / ad)
-        return {"dosya": ad, "sha256": k["sha256"], "otomatik": False}
+        return {"dosya": ad, "sha256": k["sha256"], "otomatik": False, "_kayit": k}
     kayit = A.KARAR_KOK / "kayit.jsonl"
     if not kayit.exists():
         return None
@@ -246,7 +261,7 @@ def _aday_referansi(gun: str, ad: str | None, kesim: datetime | None) -> dict | 
         return None
     son = sorted(uygun, key=lambda x: x["olusturma_utc"])[-1]
     k = A.degismez_oku(A.KARAR_KOK / son["dosya"])
-    return {"dosya": son["dosya"], "sha256": k["sha256"], "otomatik": True}
+    return {"dosya": son["dosya"], "sha256": k["sha256"], "otomatik": True, "_kayit": k}
 
 
 def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
@@ -256,7 +271,8 @@ def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
         raise KararHatasi("girdi: 'gun' ve boş olmayan 'kararlar' listesi zorunlu")
     kesim = _zaman(girdi.get("kesim_utc"), "kesim_utc")
     ref = _aday_referansi(gun, girdi.get("aday_kaydi"), kesim)
-    ileri = _ileriye_donuk()
+    aday_kriterleri = {m["kod"]: m.get("kriterler") or {} for m in ((ref or {}).pop("_kayit", None) or {}).get("maclar", [])}
+    ileri = _ileriye_donuk(kesim)
     cikti = []
     for i, k in enumerate(girdi["kararlar"]):
         yol = f"kararlar[{i}]"
@@ -273,8 +289,19 @@ def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
         m, _ = V.mac_bul(kod)
         if not m:
             raise KararHatasi(f"{yol}: {kod} bültenlerde yok")
+        kadro = k.get("kadro_durumu", "bilinmiyor")
+        if kadro not in DU.KADRO_DURUMLARI:
+            raise KararHatasi(f"{yol}: kadro_durumu ∈ {DU.KADRO_DURUMLARI}")
+        bekleyen = k.get("bekleyen_veri") or []
+        if not all(isinstance(b, dict) and b.get("veri") and isinstance(b.get("kritik", False), bool) for b in bekleyen):
+            raise KararHatasi(f"{yol}: bekleyen_veri = [{{'veri': '…', 'kritik': true/false}}]")
         secim_girdileri = k.get("secimler") or []
-        anahtarlar = {_secim_anahtari(s.get("market", ""), s.get("secenek", "")) for s in secim_girdileri}
+        kosul_haritasi = {}
+        for s in secim_girdileri:
+            kl = DU.kosullar(s.get("market", ""), s.get("secenek", ""))
+            kosul_haritasi[_secim_anahtari(s.get("market", ""), s.get("secenek", ""))] = \
+                None if kl is None else {c["id"] for c in kl}
+        anahtarlar = kosul_haritasi
         kanitlar = [_kanit_dogrula(x, f"{yol}.kanitlar[{n}]", kod, anahtarlar, kesim)
                     for n, x in enumerate(k.get("kanitlar") or [])]
         idler = [x["id"] for x in kanitlar]
@@ -315,7 +342,15 @@ def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
                                            if ko["model_disi_curuten"] else ""))})
             else:
                 fiyat.update({"durum": "hesaplanamaz", "neden": mo.get("neden") or "oran yok"})
+            kl = DU.kosullar(s["market"], s["secenek"])
+            kd = DU.kosul_denetimi(kl, kanitlar, anahtar)
+            maddi = [x["id"] for x in kanitlar if x["maddi"]
+                     and any(r["secim"] == anahtar and r["yon"] == "curutur" for r in x["iliskiler"])]
+            secim_kaydi = {**b, "anahtar": anahtar, "basabas": fiyat, "bagimsiz_olasilik": mo}
+            gv = DU.guvenlik(secim_kaydi, kanitlar, aday_kriterleri.get(kod) if ref else None, kadro, m["baslama_tr"])
+            ds = DU.durumlar(k["karar"], kd, maddi, bekleyen, gv, fiyat)
             secimler.append({**b, "anahtar": anahtar, "basabas": fiyat, "bagimsiz_olasilik": mo,
+                             "kosul_denetimi": kd, "guvenlik": gv, "durumlar": ds,
                              "olay_sayilari": [_olay_dogrula(o, f"{sy}.olay_sayilari[{n}]")
                                                for n, o in enumerate(s.get("olay_sayilari") or [])],
                              "kanit_ozeti": ko, "lehte": s.get("lehte") or [], "aleyhte": s.get("aleyhte") or [],
@@ -325,6 +360,7 @@ def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
                       "baslama_tr": m.get("baslama_tr"), "karar": k["karar"], "asama": k["asama"],
                       "gerekce": k["gerekce"], "karsit_kanit": k.get("karsit_kanit"),
                       "eksik_kanit": k.get("eksik_kanit") or [], "kaynaklar": k.get("kaynaklar") or [],
+                      "kadro_durumu": kadro, "bekleyen_veri": bekleyen,
                       "kanitlar": kanitlar, "iliskisiz_kanitlar": bagsiz, "secimler": secimler})
     return {"surum": SURUM, "gun": gun, "olusturma_utc": simdi.isoformat(timespec="seconds"),
             "kesim_utc": kesim.isoformat(timespec="seconds") if kesim else None, "gecmis_test": kesim is not None,

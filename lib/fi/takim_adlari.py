@@ -72,9 +72,16 @@ class Eslesme:
 
 
 class TakimEslestirici:
-    def __init__(self, dosya: Path = ESLEME_DOSYASI):
+    def __init__(self, dosya: Path = ESLEME_DOSYASI, kesim=None):
+        """kesim (saat dilimli datetime): geçmiş tarih testi — yalnızca `tarih` alanı kesimden önce olan onaylar
+        kullanılır (bugünkü onaylar geçmişte varmış gibi kullanılmaz). Kesimli nesne dosyaya yazamaz."""
+        from datetime import datetime
         self.dosya = Path(dosya)
+        self.kesim = kesim
         self.kayitlar: list[dict] = json.loads(self.dosya.read_text(encoding="utf-8")) if self.dosya.exists() else []
+        if kesim is not None:
+            self.kayitlar = [k for k in self.kayitlar
+                             if k.get("tarih") and datetime.fromisoformat(k["tarih"]) <= kesim]
 
     def _onayli(self, nesine_adi: str, kaynak: str, ulke: str | None):
         for k in self.kayitlar:
@@ -109,6 +116,8 @@ class TakimEslestirici:
     def onay_ekle(self, nesine_adi: str, kaynak: str, kaynak_adi: str, ulke: str | None = None,
                   onaylayan: str = "kullanici", kaydet: bool = True) -> dict:
         """Yalnızca kullanıcı açıkça onayladığında çağrılır."""
+        if self.kesim is not None:
+            raise ValueError("kesimli (geçmiş test) eşleştirici onay yazamaz")
         if self._onayli(nesine_adi, kaynak, ulke):
             raise ValueError(f"'{nesine_adi}' için {kaynak} eşlemesi zaten var; önce kaldırın")
         k = {"nesine_adi": nesine_adi, "kaynak": kaynak, "kaynak_adi": kaynak_adi, "ulke": ulke,

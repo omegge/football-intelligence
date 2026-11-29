@@ -19,6 +19,9 @@ BASLIKLAR = (("guclu_aday", "En güçlü araştırma adayları"), ("dogrulama_ge
              ("arastirma_bekliyor", "Araştırma bekleyen güçlü adaylar (kapasite)"), ("pas", "Pas geçilenler"),
              ("elendi", "Ön taramada elenenler"))
 OZEL_AILELER = ("ilk_yari", "ikinci_yari", "iy_ms", "birlesik", "handikap", "skor", "korner", "kart", "oyuncu")
+DURUM_ETIKETI = {"tamamlandi": "tamamlandı", "kosullu_tamamlandi": "koşullu tamamlandı", "veri_bekliyor": "veri bekliyor",
+                 "yeniden_acildi": "YENİDEN AÇILDI", "pas": "pas"}
+ONERI_ETIKETI = {"finansal_oneri_yok": "finansal öneri yok", "durduruldu": "DURDURULDU", "yok": "—"}
 ETIKET = {"dogrulanmamis_model_fiyat_farki": "doğrulanmamış model–fiyat farkı",
           "fiyat_modelin_ustunde_degil": "fiyat modelin üstünde değil", "model_guncel_degil": "model güncel değil",
           "hesaplanamaz": "hesaplanamaz"}
@@ -72,9 +75,14 @@ def _satir(x: dict, s: dict) -> str:
     olay = "; ".join(f"{o['olay']} {o['sayi']}/{o['n']}" for o in s.get("olay_sayilari") or []) or "—"
     temsil = sorted({k["model_temsili"] for k in x.get("kanitlar") or []
                      if any(r["secim"] == s.get("anahtar") for r in k["iliskiler"])}) or ["—"]
+    du = s.get("durumlar") or {}
+    kd = s.get("kosul_denetimi") or {}
+    kos = ", ".join(f"{k['id']}:{k['destek_zincir']}/{k['curuten_zincir']}" for k in kd.get("kosullar") or []) \
+        or ("ayrıştırılamadı" if kd.get("ayrisma") == "ayristirilamadi" else "—")
+    ar = DURUM_ETIKETI.get(du.get("arastirma"), du.get("arastirma") or "— (v2 kayıt)")
     return (f"| {x['karsilasma']} | {x['baslama_tr'][11:16]} | {s['market_adi']} — {s['secenek_adi']} | {s['oran']} "
             f"({(s.get('cekim_utc') or '')[11:16]}Z) | {_yuzde(s['basabas']['basabas_esigi'])} | {pv} | "
-            f"{ETIKET.get(s['basabas']['durum'], s['basabas']['durum'])} | {olay} | {lehte} | {aleyhte} | {', '.join(temsil)} |")
+            f"{ETIKET.get(s['basabas']['durum'], s['basabas']['durum'])} | {olay} | {lehte} | {aleyhte} | {', '.join(temsil)} | {kos} | {ar} | {ONERI_ETIKETI.get(du.get('oneri'), du.get('oneri') or '—')} |")
 
 
 def tablo_md(gun: str, kok: Path | None = None, test: bool = False) -> str:
@@ -95,7 +103,8 @@ def tablo_md(gun: str, kok: Path | None = None, test: bool = False) -> str:
              + (f" (ileriye dönük puanlı tahmin {ileri['puanli_tahmin']}/{ileri['esik']})" if ileri else "")
              + ". Olay sayıları olasılık değildir. Zincir = bağımsız ilk kaynak (puan değil). Kupon değildir.\n")
     bas = ("| Maç | TR | Market — seçenek | Oran (çekim) | Başabaş | Bağımsız p | Fiyat durumu | Olay sayıları | "
-           "Lehte | Aleyhte | Modelde temsil |\n|---|---|---|---|---|---|---|---|---|---|---|")
+           "Lehte | Aleyhte | Modelde temsil | Koşul (destek/çürüten zincir) | Araştırma | Öneri |\n"
+           "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     for karar, baslik in BASLIKLAR:
         grup = [x for x in o["son"].values() if x["karar"] == karar]
         if not grup:
@@ -119,6 +128,15 @@ def tablo_md(gun: str, kok: Path | None = None, test: bool = False) -> str:
         L.append(f"### İlginç özel marketler ({len(ozel)})")
         L.append(bas)
         L.extend(_satir(x, s) for x, s in sorted(ozel, key=lambda t: t[0]["baslama_tr"]))
+    acilan = [(x, s) for x in o["son"].values() for s in x["secimler"]
+              if (s.get("durumlar") or {}).get("arastirma") == "yeniden_acildi"]
+    if acilan:
+        L.append(f"### Maddi karşıt kanıtla yeniden açılan / önerisi durdurulan ({len(acilan)})")
+        for x, s in acilan:
+            L.append(f"- {x['karsilasma']} · {s['market_adi']} — {s['secenek_adi']}: {'; '.join(s['durumlar']['arastirma_nedeni'])}")
     if not o["son"]:
         L.append("Bu gün için karar kaydı yok (`karar-kaydet`).")
+    else:
+        L.append("\n> Öneri sütunu finansal öneridir: doğrulanmış fiyat avantajı olmadan üretilmez. Oynama durumu yalnızca "
+                 "kullanıcı bildirirse ayrı kayıtla tutulur; sonuç maç sonrası ayrı kayıttır.")
     return "\n".join(L)
