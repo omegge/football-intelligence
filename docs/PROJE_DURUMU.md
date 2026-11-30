@@ -3,7 +3,7 @@
 Son güncelleme: 2026-11-30T02:35Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
 Hafıza dalları: yerel `arastirma-hafizasi` = `68a1c78` (yetim; push edilemez, güvenlik kapısı), uzak = `322f824`.
 Yetim commit çözülmeden hafıza dallarına dokunulmaz (kullanıcı kuralı, 30.11).
-Testler: `python3 -m pytest -q` → 420 geçti, 9 atlandı (30.11 06:25Z).
+Testler: `python3 -m pytest -q` → 426 geçti, 9 atlandı (30.11 06:30Z).
 
 ## Dal durumu ve geri yükleme (kaybı önleme)
 30.11 02:30Z: `claude/football-intelligence-daily-ol6r95` GitHub'a gönderildi (kullanıcı koşullu onayı; `613ba07` → `fe00887`,
@@ -32,6 +32,7 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 | **Bağımsız kanıt denetimi** (resmî/ulusal kaynak fikstür + geçmiş sonuç ↔ co.uk; uyumlu/kısmi/çelişik; ad eşdeğerleri kaynaklı; özet kanıt ayrı durum) | `couk-dogrula --oneri D --kanit K` | 30.11: 3 maç özet kanıtla tutarlı, 3 kısmi; hiçbiri kesinleşmedi |
 | **Beklenmedik sonuç incelemesi** (maç sonrası): tespit (10 tür; maç öncesi taban yalnızca başlamadan önceki veriden; donmuş model olasılığı salt okunur) · inceleme kaydı (kanıt zamanı yayın saatiyle denetlenir, sonradan yayımlanan "maç öncesi" kanıt düşürülür; ≥2 açıklama + karşıt kanıt; güven yalnızca zayıf/orta; model hata sınıfı ayrı) · mekanizma hafızası (SHA doğrulamalı; n<10 gözlem) · `aday`'da `surpriz_sinyalleri` (araştırma soruları) · ileriye dönük hipotez testi | `surpriz-tara`, `surpriz-kaydet`, `surpriz-hafiza` | 30.11: Kasım 87 / son 7 gün 24 aday; 2 gerçek inceleme (HSV 0-0 Bayern, Málaga 3-4 Athletic); donmuş tahminlerde p<0.20 olaylar beklenen 22.1±4.4, gözlenen 27 (doğal belirsizlikle uyumlu) |
 | **Seçim bazında karar** (bir maçta güçlü ve zayıf seçimler ayrı; seçim kararı maç kararından güçlü olamaz) | `karar-kaydet` (`secimler[].karar`) | 30.11 gerçek tur 2: Espanyol–Getafe'de yalnızca "Getafe 0 gol" güçlü, MS1&KG yok ve kart üst izlemede |
+| **Otomatik model eşleme kuralı `otomatik_kural_v1`** (K1 fd çapası onaylı/kesin · K2 aynı yazım OpenFootball güncel sezonda · K3 son maç ≤60 g · K4 eşzamanlı benzer yazım yok (karşılaşmış ise ayrı takım) · K5 fikstür aynı yön); eski yazıma düşen 'kesin' eşleme yeniden değerlendirilir | `otomatik-esleme --gun G [--uygula]` | 30.11: Atalanta (eski 'kesin' yazım 'Atalanta' 2020'de bitmiş → 'Atalanta BC'), Espanyol, Benfica, Braga kabul; 4 maç dondu (E3 ×2, poisson_E ×2) |
 | Hafıza dalı güvenlik kapısı (yetim/ayrışmış dala yazmaz) | `hafiza-dali durum` | test + gerçek durum |
 
 ## Başarısız / düzeltilen denemeler (silinmez)
@@ -104,7 +105,7 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 ## Araştırma kayıtları (30.11)
 - **Gerçek günlük araştırma (bülten `bulten_20261130_091449`, 09:14 TR):** kriter `aday_kaydi_20261130T061509Z`;
   kararlar tur 1 `karar_20261130T061930Z`, tur 2 (seçim bazında) `karar_20261130T062032Z`. Derin: Espanyol–Getafe,
-  Casa Pia–Braga, Cagliari–Milan, Lecce–Atalanta, Benfica–Famalicão. Kesin ilk 11 turu (T−60) yapılmadı.
+  Casa Pia–Braga, Cagliari–Milan, Lecce–Atalanta, Benfica–Famalicão. Kesin ilk 11 turu (T−60) yapılmadı. Tur 3 `karar_20261130T062515Z`: 4 maç dondu; Lecce 0 gol model %43.7 vs başabaş %36.5 ama market kalibrasyon kapsamı dışında → karar kaydında 'hesaplanamaz'; Atalanta savunma eksikleri modelde yok.
 - Kriter: `output/kararlar/2026-11-30/aday_kaydi_20261129T230441Z.json`; kararlar: tur 1 `karar_20261129T231103Z`,
   tur 2 `karar_20261129T231153Z`, tur 3 `karar_20261130T014708Z` (FotMob verili 6 maç).
 - FotMob maç verileri (kapalı kaynak, yalnızca arşiv): `output/arastirma/veri/fotmob_*_20261130T*.json`.

@@ -846,5 +846,37 @@
   "ulke": "PT",
   "onaylayan": "kullanici onayı 30.11.2026 (5 maç); kanıt: couk_onay_oncesi_20261130T055326Z faea87c51ab1 (6 denetim geçti) + couk_fd_zincir_kaniti_20261130T0550Z 421e29928ff1; öneri a522832d702a",
   "tarih": "2026-11-30T05:59:15+00:00"
+ },
+ {
+  "nesine_adi": "Espanyol",
+  "kaynak": "openfootball:es.1",
+  "kaynak_adi": "RCD Espanyol de Barcelona",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_v1 (2026-11-30T06:24Z): fd onayli 'RCD Espanyol de Barcelona'; OpenFootball güncel sezonda aynı yazım; son maç 2026-11-20 (10 g); eski yazımlar ['Espanyol Barcelona'] eşzamanlı değil; fikstür [{'tarih': '2026-11-29', 'ev': 'RCD Espanyol de Barcelona', 'dep': 'Getafe CF'}]",
+  "tarih": "2026-11-30T06:24:15+00:00"
+ },
+ {
+  "nesine_adi": "Atalanta",
+  "kaynak": "openfootball:it.1",
+  "kaynak_adi": "Atalanta BC",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_v1 (2026-11-30T06:24Z): fd onayli 'Atalanta BC'; OpenFootball güncel sezonda aynı yazım; son maç 2026-11-22 (8 g); eski yazımlar ['Atalanta'] eşzamanlı değil; fikstür [{'tarih': '2026-11-29', 'ev': 'US Lecce', 'dep': 'Atalanta BC'}]",
+  "tarih": "2026-11-30T06:24:15+00:00"
+ },
+ {
+  "nesine_adi": "Benfica",
+  "kaynak": "openfootball:pt.1",
+  "kaynak_adi": "Sport Lisboa e Benfica",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_v1 (2026-11-30T06:24Z): fd onayli 'Sport Lisboa e Benfica'; OpenFootball güncel sezonda aynı yazım; son maç 2026-11-08 (22 g); eski yazımlar ['SL Benfica'] eşzamanlı değil; fikstür [{'tarih': '2026-11-30', 'ev': 'Sport Lisboa e Benfica', 'dep': 'FC Famalicão'}]",
+  "tarih": "2026-11-30T06:24:15+00:00"
+ },
+ {
+  "nesine_adi": "Braga",
+  "kaynak": "openfootball:pt.1",
+  "kaynak_adi": "Sporting Clube de Braga",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_v1 (2026-11-30T06:24Z): fd onayli 'Sporting Clube de Braga'; OpenFootball güncel sezonda aynı yazım; son maç 2026-11-08 (22 g); eski yazımlar ['Sporting Braga'] eşzamanlı değil; fikstür [{'tarih': '2026-11-30', 'ev': 'Casa Pia AC', 'dep': 'Sporting Clube de Braga'}]",
+  "tarih": "2026-11-30T06:24:15+00:00"
  }
 ]

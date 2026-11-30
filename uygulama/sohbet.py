@@ -759,6 +759,35 @@ def surpriz_hafiza() -> int:
     return 0
 
 
+def otomatik_esleme(gun: str | None, uygula_: bool) -> int:
+    """Günün model kapsamındaki maçlarında OpenFootball takım eşlemesi için otomatik_kural_v1 (K1–K5)."""
+    from . import otomatik_esleme as OE
+    gun = _gun(gun)
+    k = _bulten_sec(gun)
+    if not k:
+        _yaz(f"{gun} için bülten yok.")
+        return 1
+    kodlar = {m["kod"] for m in V.gunun_maclari(k, gun)}
+    hedef = []
+    for m in V.bulten_maclari(k):
+        if m["kod"] not in kodlar:
+            continue
+        hz = V.hazirlik_ozeti(m)
+        if hz.get("kaynak_lig") in V.FD_KODU and hz.get("kaynak_lig") != "uefa.cl":
+            hedef.append({"nesine_ev": m["ev"], "nesine_dep": m["deplasman"], "lig": hz["kaynak_lig"]})
+    r = OE.uygula(hedef, yaz=uygula_)
+    _yaz(f"## Otomatik eşleme ({OE.KURAL}) — {gun} · {len(hedef)} maç · {'UYGULANDI' if uygula_ else 'yalnızca deneme'}")
+    for x in r:
+        if x["durum"] == "zaten_kullanilabilir":
+            continue
+        kd = x.get("denetimler") or {}
+        _yaz(f"- {x['nesine_adi']} ({x['lig']}) → `{x.get('kaynak_adi')}` · **{x['durum']}**"
+             + (f" · geçmeyen: {[a for a, v in kd.items() if not v['gecti']]}" if kd and not x.get("kabul") else "")
+             + (f" · eski 'kesin' yazım: {x['eski_kesin_eslesme']['mevcut_kesin']} (son {x['eski_kesin_eslesme']['son_mac']})"
+                if x.get("eski_kesin_eslesme") else ""))
+    return 0
+
+
 def couk_onay(oneri: str, lig: str) -> int:
     """YALNIZCA kullanıcı açıkça onayladığında çalıştırılır."""
     from . import couk_kimlik as CK
@@ -971,6 +1000,7 @@ def main(argv=None) -> int:
         alt.add_parser(ad).add_argument("ifade")
     p = alt.add_parser("karsilastir"); p.add_argument("ifade"); p.add_argument("--zorla-cekim", action="store_true")
     alt.add_parser("haber-kaydet").add_argument("dosya")
+    p = alt.add_parser("otomatik-esleme"); p.add_argument("--gun"); p.add_argument("--uygula", action="store_true")
     p = alt.add_parser("surpriz-tara"); p.add_argument("--gun-sayisi", type=int, default=7)
     p = alt.add_parser("surpriz-kaydet"); p.add_argument("dosya")
     p = alt.add_parser("surpriz-hafiza")
@@ -993,7 +1023,8 @@ def main(argv=None) -> int:
             "surpriz": lambda: surpriz(x.ifade), "karsilastir": lambda: karsilastir(x.ifade, x.zorla_cekim),
             "haber-kaydet": lambda: haber_kaydet(x.dosya), "performans": performans,
             "aday": lambda: aday(x.gun, x.kod, x.kesim), "couk-oneri": lambda: couk_oneri(x.gun),
-            "surpriz-tara": lambda: surpriz_tara(x.gun_sayisi), "surpriz-kaydet": lambda: surpriz_kaydet(x.dosya),
+            "surpriz-tara": lambda: surpriz_tara(x.gun_sayisi),
+            "otomatik-esleme": lambda: otomatik_esleme(x.gun, x.uygula), "surpriz-kaydet": lambda: surpriz_kaydet(x.dosya),
             "surpriz-hafiza": surpriz_hafiza,
             "couk-dogrula": lambda: couk_dogrula(x.oneri, x.kanit),
             "couk-onay": lambda: couk_onay(x.oneri, x.lig), "karar-kaydet": lambda: karar_kaydet(x.dosya),
