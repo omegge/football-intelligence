@@ -617,6 +617,22 @@ def hafiza_dali(islem: str, sessiz: bool = False) -> int:
 
 
 # ------------------------------------------------------------------------------------------------ aday / karar kaydı (Faz 1)
+def _couk_paketleri() -> dict:
+    """8 ana lig için co.uk paketleri (önbellek 12 saat; ağ hatasında o lig atlanır ve bildirilir)."""
+    from . import couk_veri as C
+    s = V.guncel_klasorleri()
+    out = {}
+    for fdk in C.FD_KOD:
+        y = next((k / f"{fdk}.json" for k in s if (k / f"{fdk}.json").exists()), None)
+        if not y:
+            continue
+        try:
+            out[fdk] = C.lig_paketi(fdk, V._json(y))
+        except Exception as e:                                    # noqa: BLE001 — kaynak hatası kaydı durdurmaz
+            _yaz(f"co.uk {fdk}: okunamadı ({type(e).__name__}); bu ligde couk_istatistik veri_yok.")
+    return out
+
+
 def aday(gun: str | None, kod: int | None = None, kesim: str | None = None) -> int:
     """Bütün günlük bültenin oransız kriter kaydı (puan/ağırlık yok); değiştirilemez dosyaya yazılır.
     --kesim: geçmiş tarih testi için açık veri kesim zamanı (UTC ISO); kesimden önce çekilmiş bülten seçilir."""
@@ -639,7 +655,8 @@ def aday(gun: str | None, kod: int | None = None, kesim: str | None = None) -> i
         return 1
     try:
         from .fotmob_arastirma import istemci as _fm_istemci
-        kayit = A.kriter_kaydi(gun, k, kesim=kz, fotmob_ist=_fm_istemci())
+        kayit = A.kriter_kaydi(gun, k, kesim=kz, fotmob_ist=_fm_istemci(),
+                               couk_paketleri=None if kz else _couk_paketleri())
     except A.KesimHatasi as e:
         _yaz(f"**Kriter kaydı yazılmadı:** {e}")
         return 1
@@ -667,8 +684,8 @@ def aday(gun: str | None, kod: int | None = None, kesim: str | None = None) -> i
     _yaz(f"Kaydedildi: `{z['yol'].relative_to(V.KOK) if z['yol'].is_relative_to(V.KOK) else z['yol']}` · SHA `{z['sha256'][:12]}…` "
          f"(değiştirilemez; yeni tur = yeni dosya). Kapsam: " + ", ".join(f"{a} {b}" for a, b in kayit["kapsam_sayilari"].items()))
     _yaz("> Puan ve ağırlık yoktur. `veri_yok` / `degerlendirilmedi` olumlu sayılmaz. Olay sayıları olasılık değildir. Oransız (MK-1).\n")
-    adlar = ["bagimsiz_model", "donmus_tahmin", "takim_eslemesi_fd", "sezon_gucu", "devre_profili", "fikstur", "fotmob_form",
-             "haber_arastirmasi", "kadro_sakatlik_ceza", "gelismis_istatistik"]
+    adlar = ["bagimsiz_model", "donmus_tahmin", "takim_eslemesi_fd", "sezon_gucu", "devre_profili", "fikstur", "couk_istatistik",
+             "fotmob_form", "haber_arastirmasi", "kadro_sakatlik_ceza", "gelismis_istatistik"]
     _yaz("| Kriter | var | yok | veri_yok | değerlendirilmedi |")
     _yaz("|---|---|---|---|---|")
     for ad in ["pazar_derinligi"] + adlar:

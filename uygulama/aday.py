@@ -243,7 +243,7 @@ def mac_kriterleri(m: dict, market_adlari: list[str], simdi: datetime, fd_onbell
         fd_onbellek[lig] = _fd_verisi(lig, kesim)
     fd, anlik = fd_onbellek[lig]
     if not fd:
-        for ad in ("takim_eslemesi_fd", "sezon_gucu", "devre_profili", "fikstur"):
+        for ad in ("takim_eslemesi_fd", "sezon_gucu", "devre_profili", "fikstur", "couk_istatistik"):
             kr[ad] = _k("veri_yok", None, None, "lig football-data.org kapsamında değil ya da anlık görüntü yok")
         return kayit
     adlar = _fd_takim_adlari(m, lig, fd, d if d and not d.get("hata") else None, hz, kesim)
@@ -251,7 +251,7 @@ def mac_kriterleri(m: dict, market_adlari: list[str], simdi: datetime, fd_onbell
     kr["takim_eslemesi_fd"] = _k("yok" if eksik else "var", adlar, f"football-data.org {anlik}",
                                  f"kesin/onaylı değil: {eksik}" if eksik else None)
     if eksik:
-        for ad in ("sezon_gucu", "devre_profili", "fikstur"):
+        for ad in ("sezon_gucu", "devre_profili", "fikstur", "couk_istatistik"):
             kr[ad] = _k("veri_yok", None, None, "takım eşlemesi kesin değil")
         return kayit
     # kesim varsa: kesimden 3 saat önce başlamamış maçın sonucu kesim anında kesin değildi → sayılmaz (sızıntı önleme)
@@ -276,7 +276,37 @@ def mac_kriterleri(m: dict, market_adlari: list[str], simdi: datetime, fd_onbell
                  round((baslama - datetime.fromisoformat(s)).total_seconds() / 86400, 1)}
     kr["fikstur"] = _k("var" if all(v["son_mac_utc"] for v in fk.values()) else "veri_yok", fk,
                        f"football-data.org {anlik} (yalnızca lig + ŞL; diğer kupalar görünmez)")
+    kr["couk_istatistik"] = _couk_kriteri(fd_onbellek.get("__couk__") or {}, lig_kodu, adlar, fd, once)
     return kayit
+
+
+def _couk_kriteri(paketler: dict, lig_kodu: str, adlar: dict, fd: list[dict], once: str) -> dict:
+    """co.uk maç bazında xG / korner / kart olay sayıları (olasılık değil). İY burada YOK: devre_profili ile aynı bilgi
+    (çift sayım önlenir). Kimlik: co.uk↔fd ad haritası skor+tarih hizalamasından (couk_veri.ad_haritasi)."""
+    from . import couk_veri as C
+    p = paketler.get(lig_kodu)
+    if lig_kodu not in C.FD_KOD:
+        return _k("veri_yok", None, None, "lig co.uk ana lig dosyalarında yok (yalnızca 8 ana lig xG/korner/kart verir)")
+    if not p:
+        return _k("veri_yok", None, None, "co.uk paketi yüklenmedi (sohbet aday --couk)")
+    ters = {v["fd_adi"]: ad for ad, v in p["harita"]["harita"].items()}
+    cadi = {t: ters.get(adlar[t]) for t in ("ev", "dep")}
+    if not all(cadi.values()):
+        return _k("veri_yok", {"couk_adi": cadi}, None, "co.uk ad hizalaması kesin değil (skor+tarih oyu yetersiz/çelişkili)")
+    tarih = once[:10]
+    son = p["veri"]["son_tarih"]
+    fd_sonra = {t: sum(1 for m in fd if m.get("durum") == "FINISHED" and son and son < m["utc_baslama"][:10] < tarih
+                       and adlar[t] in (m["ev"], m["dep"]) and m.get("yarisma") in (None, lig_kodu)) for t in ("ev", "dep")}
+    deger = {"couk_adi": cadi, "couk_son_tarih": son, "couk_sha256": p["veri"]["sha256"],
+             "couk_indirme_utc": p["veri"]["indirme_utc"], "couk_disi_son_maclar": fd_sonra,
+             "ev_ic_saha": C.takim_sayimlari(p["veri"]["maclar"], cadi["ev"], "ev", tarih),
+             "ev_tumu": C.takim_sayimlari(p["veri"]["maclar"], cadi["ev"], None, tarih),
+             "dep_deplasman": C.takim_sayimlari(p["veri"]["maclar"], cadi["dep"], "dep", tarih),
+             "dep_tumu": C.takim_sayimlari(p["veri"]["maclar"], cadi["dep"], None, tarih)}
+    tamam = all(deger[k].get("n") and deger[k].get("xg_n") for k in ("ev_tumu", "dep_tumu"))
+    return _k("var" if tamam else "veri_yok", deger, f"football-data.co.uk {lig_kodu}→{C.FD_KOD[lig_kodu]} (tek kaynak: "
+              "xG/korner/kart için bağımsız ikinci kaynak yok)", "olay sayısı (sayi/n); olasılık değildir; co.uk haftalık "
+              "gecikmeli — couk_disi_son_maclar bu gecikmeyi gösterir")
 
 
 class KesimHatasi(ValueError):
@@ -354,7 +384,7 @@ def fotmob_kriterleri(maclar: list[dict], klasor: Path, ist, kesim: datetime | N
 
 
 def kriter_kaydi(gun: str, klasor: Path, simdi: datetime | None = None, kesim: datetime | None = None,
-                 fotmob_ist=None) -> dict:
+                 fotmob_ist=None, couk_paketleri: dict | None = None) -> dict:
     """`kesim`: geçmiş tarihte araştırma testi için açık veri kesim zamanı (UTC). Verilirse 'şimdi' = kesim kabul edilir,
     kesimden sonra çekilmiş bülten reddedilir ve kesimden sonraki hiçbir kayıt/sonuç kullanılmaz (sızıntı önleme)."""
     if kesim is not None:
@@ -368,7 +398,9 @@ def kriter_kaydi(gun: str, klasor: Path, simdi: datetime | None = None, kesim: d
         raise KesimHatasi(f"bülten {Path(klasor).name} kesimden sonra çekilmiş ({cekim}); geçmiş test için kesimden önceki bülten gerekir")
     kodlar = {m["kod"] for m in V.gunun_maclari(klasor, gun)}
     adlar = {m["kod"]: [mk.get("market_adi") for mk in (m.get("marketler") or [])] for m in ham.get("futbol", [])}
-    fd_onbellek: dict = {}
+    if kesim is not None:
+        couk_paketleri = None      # co.uk satırlarının yayın zamanı bilinmiyor (haftalık güncelleme) → geçmiş testte kullanılmaz
+    fd_onbellek: dict = {"__couk__": couk_paketleri or {}}
     maclar = [mac_kriterleri(m, adlar.get(m["kod"], []), simdi, fd_onbellek, kesim)
               for m in sorted(V.bulten_maclari(klasor), key=lambda x: x["baslama_tr"]) if m["kod"] in kodlar]
     fotmob_ozeti = fotmob_kriterleri(maclar, klasor, fotmob_ist, kesim) if fotmob_ist is not None else None
@@ -379,6 +411,9 @@ def kriter_kaydi(gun: str, klasor: Path, simdi: datetime | None = None, kesim: d
                             "lig/takım eşleşmeleri yalnızca onay zamanı kesimden önce olanlar; model kapsamı yalnızca "
                             "üretim zamanı kesimden önceyse") if kesim else None,
              "mac_sayisi": len(maclar), "fotmob": fotmob_ozeti,
+             "couk": {k: {"son_tarih": p["veri"]["son_tarih"], "sha256": p["veri"]["sha256"],
+                          "esli_takim": len(p["harita"]["harita"]), "belirsiz_takim": sorted(p["harita"]["belirsiz"])}
+                      for k, p in (couk_paketleri or {}).items()} or None,
              "kapsam_sayilari": {k: sum(1 for x in maclar if x["kapsam"] == k) for k in
                                  sorted({x["kapsam"] for x in maclar})},
              "ilke": "puan/ağırlık yok; eksik kriter olumlu sayılmaz; olay sayıları olasılık değildir; oransız (MK-1)",
