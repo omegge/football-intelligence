@@ -1,22 +1,19 @@
 # Football Intelligence — proje durumu (her oturum sonunda güncellenir)
 
-Son güncelleme: 2026-11-30T02:15Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
+Son güncelleme: 2026-11-30T02:35Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
 Hafıza dalları: yerel `arastirma-hafizasi` = `68a1c78` (yetim; push edilemez, güvenlik kapısı), uzak = `322f824`.
 Yetim commit çözülmeden hafıza dallarına dokunulmaz (kullanıcı kuralı, 30.11).
 Testler: `python3 -m pytest -q` → 391 geçti, 9 atlandı (30.11).
 
 ## Dal durumu ve geri yükleme (kaybı önleme)
-Uzak dal `origin/claude/football-intelligence-daily-ol6r95` = `613ba07`. Üzerinde **yalnızca yerelde** duran commit'ler
-(eskiden yeniye): `c3f9bc8` bütünleşik araştırma · `15e4613` karar motoru v3 · `5cc846a` güvenilirlik denetimi ·
-`5a84f95` kimlik güvencesi · `7f688b9` maddilik · `7cd08b3` denetim 30.11 · `0cfa3b5` V1 FotMob okuyucu ·
-`d9282b6` V1 gerçek kullanım · `26fa33f` V2 FotMob formu · `fb8841c` FotMob kapatıldı · ardından co.uk entegrasyonu
-(`git log --oneline 613ba07..HEAD` güncel listeyi verir).
-- Konteyner geçicidir: oturum kapanırsa push edilmemiş commit'ler **kaybolur**. Kalıcı tek yol push (kullanıcı onayı gerekir).
-- Konteyner içi yedek: `output/yedek/dal_<zaman>.bundle` (`git bundle create … 613ba07..HEAD`) ve
-  `output/yedek/yamalar_<zaman>/` (`git format-patch 613ba07..HEAD`). Bunlar da konteynerle birlikte gider; kullanıcı
-  indirip saklayabilir.
-- Geri yükleme: `git fetch output/yedek/dal_<zaman>.bundle HEAD:geri-yukle && git checkout geri-yukle` ya da
-  `613ba07` üzerinde `git am output/yedek/yamalar_<zaman>/*.patch`. Doğrulama: `git bundle verify` + testler.
+30.11 02:30Z: `claude/football-intelligence-daily-ol6r95` GitHub'a gönderildi (kullanıcı koşullu onayı; `613ba07` → `fe00887`,
+force-push yok). Push öncesi `veri/fotmob_ligleri.json` (FotMob'dan toplanmış maç kimlikleri; haklar belirsiz) bütün
+gönderilen geçmişten çıkarıldı → commit kimlikleri değişti (eski `c3f9bc8…e874350` = yeni `877dcf4…8366046`, içerik
+dosya dışında aynı). Özgün geçmiş yalnızca yerelde: dal `yedek/fotmob-ayiklama-oncesi` ve
+`output/yedek/dal_20261130T021027Z.bundle`; dosyanın kendisi `output/arastirma/veri/fotmob_arsiv/` (git dışı, araştırma
+girdisi olarak kullanılmaz). `fe00887` sonrasındaki commit'ler yeniden push onayı bekler.
+Geri yükleme: `git fetch origin claude/football-intelligence-daily-ol6r95 && git checkout -B claude/football-intelligence-daily-ol6r95 FETCH_HEAD`.
+Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 
 ## Çalışan yetenekler
 | Yetenek | Komut | Kanıt |
@@ -55,7 +52,10 @@ Uzak dal `origin/claude/football-intelligence-daily-ol6r95` = `613ba07`. Üzerin
 6. FotMob'da bazı liglerde xG/kart yok (Romanya xG, Ukrayna kart/İY korner): n=0 → "veri yok" gösterilir.
 
 ## Sıradaki işler (öncelik sırası)
-1. Kapsam dışı 66 maç için izinli ve koşulları uygun açık kaynak arayışı (lig başına; koşullar önce okunur).
+1. co.uk kapsamını fd dışı liglere genişletme (30.11 ölçümü: I2 1, SP2 1, ek dosyalar POL/ROU/NOR/DNK/MEX/RUS ~6 maç;
+   Portekiz 2 maç onay bekliyor). Kimlik: co.uk `fixtures.csv` satırı (tarih/saat + iki taraf + lig) ↔ Nesine maçı +
+   geçmiş skor hizalaması → yalnızca **onay bekleyen öneri** (otomatik onay yok). PL2/U23/U21 ve Afrika/Asya alt ligleri
+   co.uk'de yok.
 2. `couk_istatistik` → karar kaydında istatistik kanıtı (zincir `couk:takım:ölçüm`; devre_profili ile çift sayım yok).
 3. V4: kesin ilk 11 turu (T−90dk): resmî kulüp/lig + ikinci kaynak; farklar kayda (zamanlama/otomasyon onay ister).
 4. V3: dondurmada fikstür hizalaması zorunlu kapı.
