@@ -19,6 +19,8 @@ Proje kökünden:  PYTHONPATH=lib python3 -m uygulama.sohbet <komut> [seçenekle
   haber-kaydet DOSYA.json                           sohbette yapılan araştırmayı haber katmanına kaydet (doğrulama seviyeleriyle)
   aday        [--gun] [--kod KOD] [--kesim ISO]     bütün günlük bültenin oransız kriter kaydı (puan yok; değiştirilemez dosya)
   karar-kaydet DOSYA.json                           araştırma kararlarını + kanıt ilişkilerini doğrula, değiştirilemez kayda yaz
+  fotmob-lig  [--gun]                               bültendeki ligleri FotMob ligleriyle hizala (kanıtlı; model kapısını açmaz)
+  fotmob      KOD [--n 10]                          maç bazında devre/xG/korner/kart sayımları + kadro (FotMob, değiştirilemez kayıt)
   degerlendirme [--gun] [--test]                    günün kayıtlarından otomatik değerlendirme tablosu (yeni olasılık üretmez)
   performans                                        donmuş tahmin arşivi ve puanlama
   hafiza      [--guncelle]                           araştırma hafızası: çıkarım, sonuçlar, manifest (silme yok)
@@ -717,6 +719,55 @@ def karar_kaydet(dosya: str) -> int:
     return 0
 
 
+def fotmob_lig(gun: str | None) -> int:
+    from . import fotmob_arastirma as FA
+    gun = _gun(gun)
+    k = _bulten_sec(gun)
+    if not k:
+        _yaz(f"{gun} için bülten yok.")
+        return 1
+    r = FA.lig_eslemeleri(gun, k)
+    _yaz(f"FotMob lig eşlemesi ({gun}): {len(r['yeni'])} yeni ({', '.join(r['yeni']) or '—'}); toplam eşli {r['toplam_esli']}; "
+         f"denenen lig sayfası {r['denenen_lig']}. Eşleşmeyen: {', '.join(r['eslesmeyen']) or '—'}."
+         + (f" Hata: {r['hata']}" if r["hata"] else "")
+         + " (Kanıt: aynı dakika + iki takım adı; yalnızca istatistik kaynağı, model kapısını açmaz.)")
+    return 0
+
+
+def fotmob(ifade: str, n: int = 10) -> int:
+    from . import fotmob_arastirma as FA
+    m, _ = _mac_coz(ifade)
+    try:
+        r = FA.mac_verisi(m["kod"], n)
+    except FA.F.ErisimEngeli as e:
+        _yaz(f"**FotMob erişim engeli (yeniden denenmez):** {e}")
+        return 1
+    if r["durum"] != "var":
+        _yaz(f"FotMob verisi yok: {r['neden']}")
+        return 1
+    ra = r["rapor"]
+    _yaz(f"## FotMob maç verisi — {ra['karsilasma']} ({ra['lig']}) · hizalama {ra['hizalama']}")
+    _yaz(f"Kaydedildi: `{r['yol'].relative_to(V.KOK) if r['yol'].is_relative_to(V.KOK) else r['yol']}` · SHA `{r['sha256'][:12]}…` · "
+         f"ağ isteği {r['ag_istegi']} · okunamayan {len(ra['okunamayan'])}")
+    _yaz("> Olay sayıları (sayi/n) olasılık değildir. xG/korner co.uk ile aynı sağlayıcıdan olabilir (tek zincir).\n")
+    for t, x in ra["takimlar"].items():
+        d, ds, v, vs = x["devre_tumu"], x["devre_saha"], x["veri_tumu"], x["veri_saha"]
+        _yaz(f"**{x['ad']}** ({'iç saha' if t == 'ev' else 'deplasman'} {x['n_saha']}, tümü {x['mac']}): "
+             f"G{d['ms_galibiyet']} B{d['ms_beraberlik']} M{d['ms_maglubiyet']} · İY önde/ber/geride {d['iy_onde']}/{d['iy_berabere']}/{d['iy_geride']} "
+             f"(saha {ds['iy_onde']}/{ds['iy_berabere']}/{ds['iy_geride']}) · İY 0-0 {d['iy_0_0']} · 1Y gol attı/yedi {d['iy_gol_atti']}/{d['iy_gol_yedi']} "
+             f"· KG {d['kg']} · Ü2.5 {d['ust_2_5']} · toplam 2Y>1Y {d['toplam_2y_cok']} · xG lehine {v['xg_lehine']}/{v['xg_n']} "
+             f"· korner toplam >9.5 {v['korner_toplam_ust_9.5']}/{v['korner_n']} (saha {vs['korner_toplam_ust_9.5']}/{vs['korner_n']}) "
+             f"· İY korner >4.5 {v['korner_iy_ust_4.5']}/{v['korner_n']} · kart >4.5 {v['kart_toplam_ust_4.5']}/{v['kart_n']}")
+    k = ra.get("bu_mac_kadro") or {}
+    if k.get("ev") or k.get("dep"):
+        for t in ("ev", "dep"):
+            kt = k.get(t) or {}
+            _yaz(f"- Kadro ({t}, {k.get('tur')}/{k.get('kaynak')}): ilk 11 {len(kt.get('ilk11') or [])} oyuncu; "
+                 f"eksik: {', '.join(e['ad'] for e in kt.get('eksik') or []) or '—'}; TD {kt.get('teknik_direktor') or '—'} "
+                 "(FotMob = tek kaynak; resmî kulüp doğrulaması ayrıca gerekir)")
+    return 0
+
+
 def degerlendirme(gun: str | None, test: bool = False) -> int:
     from . import degerlendirme as D
     _yaz(D.tablo_md(_gun(gun), test=test))
@@ -737,6 +788,8 @@ def main(argv=None) -> int:
     alt.add_parser("haber-kaydet").add_argument("dosya")
     p = alt.add_parser("aday"); p.add_argument("--gun"); p.add_argument("--kod", type=int); p.add_argument("--kesim")
     p = alt.add_parser("degerlendirme"); p.add_argument("--gun"); p.add_argument("--test", action="store_true")
+    alt.add_parser("fotmob-lig").add_argument("--gun")
+    p = alt.add_parser("fotmob"); p.add_argument("ifade"); p.add_argument("--n", type=int, default=10)
     alt.add_parser("karar-kaydet").add_argument("dosya")
     alt.add_parser("performans")
     alt.add_parser("hafiza").add_argument("--guncelle", action="store_true")
@@ -750,6 +803,7 @@ def main(argv=None) -> int:
             "haber-kaydet": lambda: haber_kaydet(x.dosya), "performans": performans,
             "aday": lambda: aday(x.gun, x.kod, x.kesim), "karar-kaydet": lambda: karar_kaydet(x.dosya),
             "degerlendirme": lambda: degerlendirme(x.gun, x.test),
+            "fotmob-lig": lambda: fotmob_lig(x.gun), "fotmob": lambda: fotmob(x.ifade, x.n),
             "hafiza": lambda: hafiza(x.guncelle), "temizle": lambda: temizle(x.uygula),
             "hafiza-dali": lambda: hafiza_dali(x.islem, x.sessiz)}[x.komut]()
 
