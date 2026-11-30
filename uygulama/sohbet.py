@@ -911,7 +911,7 @@ def karar_kaydet(dosya: str) -> int:
             _yaz(f"| {x['karsilasma']} | {x['karar']} | — | — | — | — | — |")
         for s in x["secimler"]:
             p = s["bagimsiz_olasilik"]
-            _yaz(f"| {x['karsilasma']} | {x['karar']} | {s['market_adi']} — {s['secenek_adi']} | {s['oran']} ({(s['cekim_utc'] or '')[:16]}Z) | "
+            _yaz(f"| {x['karsilasma']} | {s.get("karar") or x["karar"]} | {s["market_adi"]} — {s['secenek_adi']} | {s['oran']} ({(s['cekim_utc'] or '')[:16]}Z) | "
                  f"{_yuzde(s['basabas']['basabas_esigi']) if s['basabas']['basabas_esigi'] else '—'} | "
                  f"{_yuzde(p['deger']) + ' (' + p['model'] + ')' if p['durum'] == 'var' else 'hesaplanamaz'} | {ETIKET.get(s['basabas']['durum'], s['basabas']['durum'])} |")
     for x in k["kararlar"]:
