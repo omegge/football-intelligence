@@ -154,6 +154,15 @@ ederek araştırmaya devam etme.
 ## Değişiklik raporlama (ChatGPT ile ortak değerlendirme, 27.11)
 Temel sürüm: ChatGPT'ye verilen aktarım ZIP'i (27.11; kod `f40ec55` ile aynı). Her kod/Skill/CLAUDE.md güncellemesinde kısaca bildir: değişen dosyalar ve yolları, önceki → yeni commit kimliği, gerekçe, yeni araştırma hafızası kayıtları. Kullanıcı isterse yalnızca değişen dosyalardan küçük ZIP hazırla. Kod değişmediyse paket hazırlama; günlük rapor ve kaynaklar yeterli.
 
+## Sürekli yetki (kullanıcı, 30.11)
+- `claude/football-intelligence-daily-ol6r95` dalında güvenli commit ve **normal** push için ayrı onay gerekmez. Her push
+  öncesi: uzak dal yerelin atası mı, değişen dosyalar, gizli bilgi/üçüncü taraf ham veri taraması, testler.
+- Yetki dışı (açık onay gerekir): ana/başka dala merge-push, force-push ve geçmiş yeniden yazma, araştırma hafızası ve
+  dondurulmuş tahminleri silme/değiştirme, gizli bilgi ya da izinsiz üçüncü taraf verisini GitHub'a gönderme, güvenlik /
+  erişim engeli / platform izni aşma, yeni host ekleme, ücretli servis, gerçek bahis ve finansal işlem.
+- Takım eşleştirmesi: açıkça tanımlı otomatik kabul kuralını (kod + test) geçenler kesinleştirilebilir; belirsiz,
+  çelişkili ya da yalnızca arama özetine dayananlar bekletilir.
+
 ## Değişmez kurallar
 1. Bot korumasını ya da erişim engelini aşma; tarayıcı taklidi, Playwright/Selenium, çerez kullanma. Engel varsa dur ve raporla.
 2. Otomatik alt ajan runner'ı başlatma (`opencode`, `codex`, `claude -p`). Footy-Skills protokolü (uzmanlar, konsey, karar verici) aynı oturumda Claude tarafından adım adım uygulanır (`.claude/skills/mac-analizi/`).
