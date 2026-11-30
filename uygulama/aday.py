@@ -245,6 +245,7 @@ def mac_kriterleri(m: dict, market_adlari: list[str], simdi: datetime, fd_onbell
     if not fd:
         for ad in ("takim_eslemesi_fd", "sezon_gucu", "devre_profili", "fikstur", "couk_istatistik"):
             kr[ad] = _k("veri_yok", None, None, "lig football-data.org kapsamında değil ya da anlık görüntü yok")
+        kr["couk_istatistik"] = _couk_onayli_kriter(m, fd_onbellek.get("__couk_sonuc__"), baslama, kesim)
         return kayit
     adlar = _fd_takim_adlari(m, lig, fd, d if d and not d.get("hata") else None, hz, kesim)
     eksik = [t for t in ("ev", "dep") if t not in adlar]
@@ -278,6 +279,35 @@ def mac_kriterleri(m: dict, market_adlari: list[str], simdi: datetime, fd_onbell
                        f"football-data.org {anlik} (yalnızca lig + ŞL; diğer kupalar görünmez)")
     kr["couk_istatistik"] = _couk_kriteri(fd_onbellek.get("__couk__") or {}, lig_kodu, adlar, fd, once)
     return kayit
+
+
+def _couk_onayli_kriter(m: dict, yukleyici, baslama: datetime, kesim: datetime | None) -> dict:
+    """fd dışı ligler: yalnızca KULLANICI ONAYLI co.uk eşlemesiyle (veri/couk_eslemeleri.json) olay sayıları."""
+    from . import couk_kimlik as CK
+    on = CK.onayli(kesim=kesim).get(m.get("lig"))
+    if not on:
+        return _k("veri_yok", None, None, "fd kapsamı yok; co.uk eşlemesi onaylı değil (öneri: sohbet couk-oneri)")
+    if kesim is not None or yukleyici is None:
+        return _k("veri_yok", {"couk_lig": on["couk_lig"]}, None, "co.uk geçmiş testte kullanılmaz / yüklenmedi")
+    cadi = {"ev": on["takimlar"].get(m["ev"]), "dep": on["takimlar"].get(m["deplasman"])}
+    if not all(cadi.values()):
+        return _k("veri_yok", {"couk_lig": on["couk_lig"], "couk_adi": cadi}, None, "takım co.uk eşlemesi onaylı değil")
+    try:
+        sonuc = yukleyici(on["couk_lig"])
+    except Exception as e:                                                  # noqa: BLE001
+        return _k("veri_yok", None, None, f"co.uk okunamadı ({type(e).__name__})")
+    tarih = baslama.astimezone(timezone.utc).date().isoformat()
+    deger = {"couk_lig": on["couk_lig"], "couk_adi": cadi, "onay_utc": on["onay_utc"],
+             "ev_ic_saha": CK.sayimlar(sonuc, cadi["ev"], "ev", tarih), "ev_tumu": CK.sayimlar(sonuc, cadi["ev"], None, tarih),
+             "dep_deplasman": CK.sayimlar(sonuc, cadi["dep"], "dep", tarih),
+             "dep_tumu": CK.sayimlar(sonuc, cadi["dep"], None, tarih)}
+    yas = [(baslama.date() - datetime.fromisoformat(deger[t]["son_mac"]).date()).days if deger[t]["son_mac"] else None
+           for t in ("ev_tumu", "dep_tumu")]
+    deger["son_mac_yasi_gun"] = yas
+    tamam = all(deger[t]["n"] for t in ("ev_tumu", "dep_tumu")) and all(y is not None and y <= CK.EN_FAZLA_YAS_GUN for y in yas)
+    bicim = "İY/xG/korner/kart dahil" if "|" not in on["couk_lig"] else "yalnızca maç sonu"
+    return _k("var" if tamam else "veri_yok", deger, f"football-data.co.uk {on['couk_lig']} ({bicim}; tek kaynak; "
+              "kullanıcı onaylı eşleme)", "olay sayısı (sayi/n); olasılık değildir")
 
 
 def _couk_kriteri(paketler: dict, lig_kodu: str, adlar: dict, fd: list[dict], once: str) -> dict:
@@ -401,6 +431,9 @@ def kriter_kaydi(gun: str, klasor: Path, simdi: datetime | None = None, kesim: d
     if kesim is not None:
         couk_paketleri = None      # co.uk satırlarının yayın zamanı bilinmiyor (haftalık güncelleme) → geçmiş testte kullanılmaz
     fd_onbellek: dict = {"__couk__": couk_paketleri or {}}
+    if couk_paketleri is not None:                       # co.uk etkin (canlı kayıt): onaylı fd dışı ligler için yükleyici
+        from . import couk_kimlik as CK
+        fd_onbellek["__couk_sonuc__"] = CK.sonuc_dosyasi
     maclar = [mac_kriterleri(m, adlar.get(m["kod"], []), simdi, fd_onbellek, kesim)
               for m in sorted(V.bulten_maclari(klasor), key=lambda x: x["baslama_tr"]) if m["kod"] in kodlar]
     fotmob_ozeti = fotmob_kriterleri(maclar, klasor, fotmob_ist, kesim) if fotmob_ist is not None else None

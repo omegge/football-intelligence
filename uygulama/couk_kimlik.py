@@ -1,0 +1,252 @@
+"""co.uk kapsamını football-data.org dışı liglere genişletme: Nesine maçı ↔ co.uk fikstür hizalaması, kimlik kanıtı ve
+YALNIZCA ONAY BEKLEYEN eşleme önerileri (30.11.2026).
+
+Kural (CLAUDE.md, takım eşleştirmesi): otomatik onay yok. Bu modül öneri ve kanıt üretir; onaylı eşlemeler
+`veri/couk_eslemeleri.json` dosyasına yalnızca kullanıcı onayıyla (`sohbet couk-onay`) yazılır. Kriter kaydı yalnızca
+onaylı eşlemeleri kullanır.
+
+Kimlik kanıtı (hepsi birlikte):
+1. co.uk fikstüründe aynı başlama dakikası (co.uk saati Europe/London → UTC; Nesine TR → UTC) ve aynı lig dosyası;
+2. iki taraf adının uyumu (`ad_uyumu`) ve o dakikada o ligde TEK aday;
+3. co.uk adları aynı ligin bu sezonki sonuç dosyasında var (takım o ligde oynuyor) ve son maçı ≤ 60 gün önce;
+4. ev/deplasman yönü aynı (ters yön = kanıt değil).
+Oran sütunları hiç okunmaz (fikstür okuyucusu yalnızca kimlik sütunlarını alır; MK-1).
+"""
+from __future__ import annotations
+
+import csv
+import io
+import json
+import time
+import urllib.request
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from fi.girdi import oransiz_mi
+from fi.kaynaklar import footballdata as FDC
+
+from . import veri as V
+
+LONDRA = ZoneInfo("Europe/London")
+SEZON = "2627"
+ONBELLEK = V.OUTPUT / "onbellek" / "footballdata_couk"
+UA = "football-intelligence-research/1.0 (kisisel, ticari olmayan arastirma)"
+TAZE_SAAT = 12
+ESLEME_DOSYASI = V.KOK / "veri" / "couk_eslemeleri.json"
+ESIK_UYUM, ESIK_TEK_TARAF = 0.6, 0.9
+EN_FAZLA_YAS_GUN = 60
+# Ana biçimli (İY/xG/korner/kart) bölümler; fd kapsamındaki 8 lig `couk_veri` ile işlenir.
+ANA_BOLUMLER = ["E0", "E1", "E2", "E3", "EC", "SC0", "SC1", "SC2", "SC3", "D1", "D2", "I1", "I2", "SP1", "SP2",
+                "F1", "F2", "N1", "B1", "P1", "T1", "G1"]
+# Ek biçimli (yalnızca maç sonu) ülke dosyaları: (ülke kodu, co.uk Country, League)
+EK_LIGLER = {"POL": ("Poland", "Ekstraklasa"), "ROU": ("Romania", "Superliga"), "NOR": ("Norway", "Eliteserien"),
+             "DNK": ("Denmark", "Superliga"), "MEX": ("Mexico", "Liga MX"), "RUS": ("Russia", "Premier League"),
+             "ARG": ("Argentina", "Liga Profesional"), "AUT": ("Austria", "Bundesliga"), "BRA": ("Brazil", "Serie A"),
+             "CHN": ("China", "Super League"), "FIN": ("Finland", "Veikkausliiga"), "IRL": ("Ireland", "Premier Division"),
+             "JPN": ("Japan", "J1 League"), "SWE": ("Sweden", "Allsvenskan"), "SWZ": ("Switzerland", "Super League"),
+             "USA": ("USA", "MLS")}
+
+
+def _getir(yol_url: str, ad: str, kok: Path | None, acici, taze_saat: float) -> str:
+    kok = Path(kok) if kok else ONBELLEK
+    yol = kok / ad
+    if yol.exists() and (time.time() - yol.stat().st_mtime) / 3600 < taze_saat:
+        return yol.read_text(encoding="utf-8-sig")
+    url = f"{FDC.TABAN}/{yol_url}"
+    if acici:
+        ham = acici(url)
+    else:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=40) as y:
+            ham = y.read()
+    metin = ham.decode("utf-8-sig")
+    kok.mkdir(parents=True, exist_ok=True)
+    yol.write_text(metin, encoding="utf-8")
+    return metin
+
+
+def _utc(tarih_gg_aa_yyyy: str, saat: str) -> str | None:
+    try:
+        d = datetime.strptime(f"{tarih_gg_aa_yyyy} {saat or '00:00'}", "%d/%m/%Y %H:%M")
+    except ValueError:
+        try:
+            d = datetime.strptime(f"{tarih_gg_aa_yyyy} {saat or '00:00'}", "%d/%m/%y %H:%M")
+        except ValueError:
+            return None
+    return d.replace(tzinfo=LONDRA).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M")
+
+
+def fikstur_ayristir(metin: str) -> list[dict]:
+    """Yalnızca kimlik sütunları: lig kimliği, UTC başlama, ev, deplasman. Oran sütunları okunmaz."""
+    out = []
+    for r in csv.DictReader(io.StringIO(metin)):
+        if r.get("Div"):
+            lig, ev, dep = r["Div"], r.get("HomeTeam"), r.get("AwayTeam")
+        elif r.get("Country"):
+            lig, ev, dep = f"{r['Country']}|{r.get('League')}", r.get("Home"), r.get("Away")
+        else:
+            continue
+        u = _utc(r.get("Date") or "", r.get("Time") or "")
+        if u and ev and dep:
+            out.append({"couk_lig": lig, "utc": u, "ev": ev.strip(), "dep": dep.strip()})
+    return out
+
+
+def fiksturler(kok=None, acici=None, taze_saat=TAZE_SAAT) -> list[dict]:
+    return (fikstur_ayristir(_getir("fixtures.csv", "fixtures.csv", kok, acici, taze_saat))
+            + fikstur_ayristir(_getir("new_league_fixtures.csv", "new_league_fixtures.csv", kok, acici, taze_saat)))
+
+
+def sonuc_dosyasi(couk_lig: str, kok=None, acici=None, taze_saat=TAZE_SAAT) -> list[dict]:
+    """Bu sezonun sonuçları (ana: bölüm dosyası; ek: ülke dosyası, son sezon süzülür)."""
+    if "|" not in couk_lig:
+        return FDC.ayristir(_getir(f"mmz4281/{SEZON}/{couk_lig}.csv", f"{SEZON}_{couk_lig}.csv", kok, acici,
+                                   taze_saat))["maclar"]
+    kod = next((k for k, (u, l) in EK_LIGLER.items() if f"{u}|{l}" == couk_lig), None)
+    if not kod:
+        return []
+    m = [x for x in FDC.ayristir(_getir(f"new/{kod}.csv", f"ek_{kod}.csv", kok, acici, taze_saat))["maclar"]
+         if f"{x.get('ulke')}|{x.get('lig')}" == couk_lig]
+    son = max((x.get("sezon") or "" for x in m), default="")
+    return [x for x in m if x.get("sezon") == son]
+
+
+def _nesine_utc(m: dict) -> str:
+    return datetime.fromisoformat(m["baslama_tr"]).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M")
+
+
+def hizala(m: dict, fikstur: list[dict], benzerlik=None) -> dict:
+    """Tek Nesine maçı için co.uk fikstür adayı. Dönüş: {'durum': 'tek_aday'|'aday_yok'|'belirsiz', ...}."""
+    from fi.kaynaklar.fotmob import ad_uyumu
+    u = _nesine_utc(m)
+    ayni = [f for f in fikstur if f["utc"] == u]
+    puanli = []
+    for f in ayni:
+        e, d = ad_uyumu(m["ev"], f["ev"], benzerlik), ad_uyumu(m["deplasman"], f["dep"], benzerlik)
+        if (e >= ESIK_UYUM and d >= ESIK_UYUM) or max(e, d) >= ESIK_TEK_TARAF:
+            puanli.append({**f, "ev_uyum": round(e, 2), "dep_uyum": round(d, 2)})
+    if not puanli:
+        return {"durum": "aday_yok", "utc": u, "ayni_dakika": len(ayni)}
+    if len(puanli) > 1:
+        return {"durum": "belirsiz", "utc": u, "adaylar": puanli}
+    return {"durum": "tek_aday", "utc": u, "aday": puanli[0]}
+
+
+def kimlik_kaniti(m: dict, aday: dict, sonuclar: list[dict], simdi: datetime) -> dict:
+    """Kanıt 3: co.uk adları bu sezonun sonuç dosyasında ve son maçı ≤ 60 gün önce."""
+    k = {}
+    for taraf, ad in (("ev", aday["ev"]), ("dep", aday["dep"])):
+        t = sorted(x["tarih"] for x in sonuclar if ad in (x.get("ev"), x.get("deplasman")) and x.get("tarih"))
+        yas = (simdi.date() - datetime.fromisoformat(t[-1]).date()).days if t else None
+        k[taraf] = {"couk_adi": ad, "sezon_mac": len(t), "son_mac": t[-1] if t else None, "yas_gun": yas,
+                    "gecerli": bool(t) and yas is not None and yas <= EN_FAZLA_YAS_GUN}
+    return k
+
+
+def oneriler(maclar: list[dict], simdi: datetime | None = None, kok=None, acici=None, haric_ligler=()) -> dict:
+    """Bültenin taranan maçları için öneri tablosu. Hiçbir eşleme onaylanmaz."""
+    simdi = simdi or datetime.now(timezone.utc)
+    fk = fiksturler(kok, acici)
+    sonuc_onb: dict = {}
+    satirlar, lig_oy = [], defaultdict(lambda: defaultdict(list))
+    for m in maclar:
+        if m.get("lig") in haric_ligler:
+            continue
+        h = hizala(m, fk)
+        s = {"kod": m["kod"], "lig": m.get("lig"), "karsilasma": m.get("karsilasma"), "utc": h["utc"], "durum": h["durum"]}
+        if h["durum"] == "tek_aday":
+            a = h["aday"]
+            if a["couk_lig"] not in sonuc_onb:
+                try:
+                    sonuc_onb[a["couk_lig"]] = sonuc_dosyasi(a["couk_lig"], kok, acici)
+                except Exception as e:                                  # noqa: BLE001
+                    sonuc_onb[a["couk_lig"]] = []
+                    s["sonuc_hatasi"] = type(e).__name__
+            kk = kimlik_kaniti(m, a, sonuc_onb[a["couk_lig"]], simdi)
+            s.update({"couk_lig": a["couk_lig"], "couk_ev": a["ev"], "couk_dep": a["dep"],
+                      "ad_uyumu": [a["ev_uyum"], a["dep_uyum"]], "kimlik": kk,
+                      "durum": "oneri" if all(v["gecerli"] for v in kk.values()) else "kimlik_yetersiz"})
+            if s["durum"] == "oneri":
+                lig_oy[m["lig"]][a["couk_lig"]].append(m["kod"])
+        elif h["durum"] == "belirsiz":
+            s["adaylar"] = [{k: v for k, v in x.items()} for x in h["adaylar"]]
+        satirlar.append(s)
+    ligler = {}
+    for nl, oy in lig_oy.items():
+        ligler[nl] = ({"couk_lig": next(iter(oy)), "mac": next(iter(oy.values()))} if len(oy) == 1
+                      else {"celiski": {k: v for k, v in oy.items()}})
+    govde = {"olusturma_utc": simdi.isoformat(timespec="seconds"), "durum": "onay_bekliyor",
+             "ilke": "otomatik onay yok; kanıt = aynı UTC dakika + aynı lig dosyası + iki taraf ad uyumu + tek aday + "
+                     "takım bu sezonki co.uk sonuçlarında (≤60 gün)", "ligler": ligler, "maclar": satirlar}
+    oransiz_mi(govde, "couk_oneri")
+    return govde
+
+
+# ------------------------------------------------------------------------------------------- onaylı eşlemeler
+def onayli(dosya: Path | None = None, kesim: datetime | None = None) -> dict:
+    y = Path(dosya) if dosya else ESLEME_DOSYASI
+    if not y.exists():
+        return {}
+    d = json.loads(y.read_text(encoding="utf-8")).get("ligler", {})
+    if kesim:
+        d = {k: v for k, v in d.items() if datetime.fromisoformat(v["onay_utc"]) <= kesim}
+    return d
+
+
+def onayla(oneri: dict, nesine_lig: str, onaylayan: str, dosya: Path | None = None,
+           simdi: datetime | None = None) -> dict:
+    """Kullanıcı onayıyla bir Nesine ligini ve önerideki takım adlarını onaylı eşlemelere ekler (yalnızca ekleme)."""
+    y = Path(dosya) if dosya else ESLEME_DOSYASI
+    simdi = simdi or datetime.now(timezone.utc)
+    lig = (oneri.get("ligler") or {}).get(nesine_lig)
+    if not lig or "couk_lig" not in lig:
+        raise ValueError(f"{nesine_lig}: çelişkisiz lig önerisi yok")
+    takimlar = {}
+    for s in oneri["maclar"]:
+        if s.get("lig") == nesine_lig and s["durum"] == "oneri":
+            ev, dep = s["karsilasma"].split(" - ", 1)
+            takimlar[ev], takimlar[dep] = s["couk_ev"], s["couk_dep"]
+    d = json.loads(y.read_text(encoding="utf-8")) if y.exists() else {"aciklama": "Nesine → football-data.co.uk "
+        "eşlemeleri; yalnızca kullanıcı onayıyla eklenir (couk_kimlik.onayla). Silme/değiştirme yok.", "ligler": {}}
+    if nesine_lig in d["ligler"]:
+        mevcut = d["ligler"][nesine_lig]
+        if mevcut["couk_lig"] != lig["couk_lig"]:
+            raise ValueError(f"{nesine_lig}: mevcut onay {mevcut['couk_lig']} ile çelişiyor")
+        yeni = {k: v for k, v in takimlar.items() if k not in mevcut["takimlar"]}
+        cel = {k: v for k, v in takimlar.items() if k in mevcut["takimlar"] and mevcut["takimlar"][k] != v}
+        if cel:
+            raise ValueError(f"takım eşlemesi çelişiyor: {cel}")
+        mevcut["takimlar"].update(yeni)
+        mevcut.setdefault("ek_onaylar", []).append({"onay_utc": simdi.isoformat(timespec="seconds"), "takimlar": yeni,
+                                                    "onaylayan": onaylayan})
+    else:
+        d["ligler"][nesine_lig] = {"couk_lig": lig["couk_lig"], "takimlar": takimlar,
+                                   "onay_utc": simdi.isoformat(timespec="seconds"), "onaylayan": onaylayan,
+                                   "kanit_maclari": lig["mac"], "oneri_utc": oneri["olusturma_utc"]}
+    y.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return d["ligler"][nesine_lig]
+
+
+# --------------------------------------------------------------------------------- olay sayıları (fd dışı ligler)
+def sayimlar(sonuclar: list[dict], ad: str, saha: str | None, once_tarih: str, n: int = 10) -> dict:
+    """Son n maçta olay sayıları (olasılık değil). Ek dosyalarda yalnızca maç sonu; ana dosyalarda İY/xG/korner/kart."""
+    from . import couk_veri as C
+    z = sorted((x for x in sonuclar if x.get("tarih") and x["tarih"] < once_tarih and x.get("ev_gol") is not None
+                and ad in (x["ev"], x["deplasman"]) and (saha is None or x["ev" if saha == "ev" else "deplasman"] == ad)),
+               key=lambda x: x["tarih"])[-n:]
+    s = {"n": len(z), "galibiyet": 0, "beraberlik": 0, "maglubiyet": 0, "ust_2.5": 0, "kg": 0, "gol_atamadi": 0}
+    for x in z:
+        ev = x["ev"] == ad
+        a, y = (x["ev_gol"], x["dep_gol"]) if ev else (x["dep_gol"], x["ev_gol"])
+        s["galibiyet" if a > y else "beraberlik" if a == y else "maglubiyet"] += 1
+        s["ust_2.5"] += a + y > 2.5
+        s["kg"] += a > 0 and y > 0
+        s["gol_atamadi"] += a == 0
+    if z and z[-1].get("iy_ev_gol") is not None:
+        s["iy_n"] = sum(1 for x in z if x.get("iy_ev_gol") is not None)
+        s["iy_onde"] = sum(1 for x in z if x.get("iy_ev_gol") is not None and
+                           ((x["iy_ev_gol"] - x["iy_dep_gol"]) * (1 if x["ev"] == ad else -1)) > 0)
+        s.update({k: v for k, v in C.takim_sayimlari(z, ad, None, "9999-12-31", n).items() if k != "n"})
+    s["son_mac"] = z[-1]["tarih"] if z else None
+    return s

@@ -21,6 +21,7 @@ Nesine bülteni ana maç havuzudur. Web arayüzü (`uygulama/sunucu.py`) ve Rend
 | "Haberleri araştır", "diğer siteler/analistler ne diyor", "sakatlık durumu" | `haber-arastir` (+ `sohbet haber-kaydet`) |
 | Günlük araştırma başı / sonu | `sohbet aday --gun G` (bütün bültenin kriter kaydı) · `sohbet karar-kaydet DOSYA.json` (karar + kanıt ilişkileri) · `sohbet degerlendirme --gun G` (otomatik tablo) |
 | Maç bazında veri (xG, şut, korner, kart, İY, kadro/eksik) | `sohbet fotmob-lig --gun G` (kanıtlı lig hizalaması) · `sohbet fotmob KOD` (değiştirilemez kayıt; tek kaynak, resmî doğrulama ayrıca) |
+| football-data.co.uk eşleme (fd dışı ligler) | `sohbet couk-oneri --gun G` (yalnızca onay bekleyen öneri) · `sohbet couk-onay --oneri DOSYA --lig L` YALNIZCA kullanıcı açıkça onaylarsa |
 | Proje durumu (her oturum sonunda güncellenir) | `docs/PROJE_DURUMU.md` |
 | Geçmiş tarihte araştırma testi | `aday --gun G --kesim ISO_UTC` + girdide `kesim_utc` → `degerlendirme --gun G --test` (kesimden sonraki bilgi reddedilir) |
 | "En ilginç sürpriz sinyali", "favori zorlanır mı" | `surpriz-analizi` (`sohbet surpriz`) |

@@ -17,6 +17,8 @@ Proje kökünden:  PYTHONPATH=lib python3 -m uygulama.sohbet <komut> [seçenekle
   marketler   KOD                                   maçın bütün Nesine marketleri (dondurmadan önce oransız)
   surpriz     KOD                                   sürpriz bağlamı: bağımsız favori, tarihsel taban oranları, pilot bulguları
   haber-kaydet DOSYA.json                           sohbette yapılan araştırmayı haber katmanına kaydet (doğrulama seviyeleriyle)
+  couk-oneri  [--gun]                             co.uk fikstür hizalaması → onay bekleyen eşleme önerileri
+  couk-onay   --oneri DOSYA --lig "LİG"           (yalnızca kullanıcı onayıyla) co.uk lig+takım eşlemesini onaylar
   aday        [--gun] [--kod KOD] [--kesim ISO]     bütün günlük bültenin oransız kriter kaydı (puan yok; değiştirilemez dosya)
   karar-kaydet DOSYA.json                           araştırma kararlarını + kanıt ilişkilerini doğrula, değiştirilemez kayda yaz
   fotmob-lig  [--gun]                               bültendeki ligleri FotMob ligleriyle hizala (kanıtlı; model kapısını açmaz)
@@ -617,6 +619,57 @@ def hafiza_dali(islem: str, sessiz: bool = False) -> int:
 
 
 # ------------------------------------------------------------------------------------------------ aday / karar kaydı (Faz 1)
+def couk_oneri(gun: str | None) -> int:
+    """fd dışı (ve onay bekleyen) ligler için co.uk fikstür hizalaması → ONAY BEKLEYEN öneri dosyası (değiştirilemez)."""
+    import hashlib
+    from . import couk_kimlik as CK
+    gun = _gun(gun)
+    k = _bulten_sec(gun)
+    if not k:
+        _yaz(f"{gun} için bülten yok.")
+        return 1
+    simdi = datetime.now(timezone.utc)
+    kodlar = {m["kod"] for m in V.gunun_maclari(k, gun)}
+    maclar = [m for m in V.bulten_maclari(k) if m["kod"] in kodlar and (m.get("lig_ulke") or "").upper() != "TR"
+              and not (m.get("lig") or "").startswith("Türkiye") and datetime.fromisoformat(m["baslama_tr"]) > simdi]
+    o = CK.oneriler(maclar, simdi)
+    o["bulten"] = k.name
+    b = json.dumps(o, ensure_ascii=False, sort_keys=True, indent=1).encode()
+    yol = V.OUTPUT / "arastirma" / "veri" / f"couk_oneri_{simdi:%Y%m%dT%H%M%SZ}.json"
+    yol.parent.mkdir(parents=True, exist_ok=True)
+    with open(yol, "xb") as f:
+        f.write(b)
+    on = CK.onayli()
+    _yaz(f"## co.uk eşleme önerileri — {gun} · {len(maclar)} maç · `{yol.relative_to(V.KOK)}` · SHA `{hashlib.sha256(b).hexdigest()[:12]}…`")
+    _yaz("> Otomatik onay YOK. Kanıt: aynı UTC dakika + aynı co.uk lig dosyası + iki taraf ad uyumu + tek aday + takım bu "
+         "sezonki co.uk sonuçlarında (≤60 gün). Onay: `couk-onay --oneri DOSYA --lig \"Nesine lig adı\"`.\n")
+    _yaz("| Nesine lig | co.uk | maç (Nesine → co.uk) | ad uyumu | sezon maçı / son maç yaşı | durum |")
+    _yaz("|---|---|---|---|---|---|")
+    for s in o["maclar"]:
+        if s["durum"] == "aday_yok":
+            continue
+        kk = s.get("kimlik") or {}
+        _yaz(f"| {s['lig']} | {s.get('couk_lig', '—')} | {s['karsilasma']} → {s.get('couk_ev', '?')} - {s.get('couk_dep', '?')} | "
+             f"{s.get('ad_uyumu', '—')} | " + " / ".join(f"{v['sezon_mac']} maç, {v['yas_gun']} g" for v in kk.values())
+             + f" | {'onaylı' if s['lig'] in on else s['durum']} |")
+    from collections import Counter
+    _yaz("\nDurumlar: " + ", ".join(f"{a} {b}" for a, b in Counter(s["durum"] for s in o["maclar"]).items())
+         + ". `aday_yok` = co.uk fikstüründe o dakikada uyumlu maç yok (lig co.uk'de yok ya da fikstür güncel değil).")
+    return 0
+
+
+def couk_onay(oneri: str, lig: str) -> int:
+    """YALNIZCA kullanıcı açıkça onayladığında çalıştırılır."""
+    from . import couk_kimlik as CK
+    try:
+        r = CK.onayla(json.loads(Path(oneri).read_text(encoding="utf-8")), lig, "kullanici")
+    except (ValueError, FileNotFoundError) as e:
+        _yaz(f"**Onaylanmadı:** {e}")
+        return 1
+    _yaz(f"Onaylandı: {lig} → {r['couk_lig']} · takımlar {r['takimlar']} · {r['onay_utc']}")
+    return 0
+
+
 def _couk_paketleri() -> dict:
     """8 ana lig için co.uk paketleri (önbellek 12 saat; ağ hatasında o lig atlanır ve bildirilir)."""
     from . import couk_veri as C
@@ -808,6 +861,8 @@ def main(argv=None) -> int:
         alt.add_parser(ad).add_argument("ifade")
     p = alt.add_parser("karsilastir"); p.add_argument("ifade"); p.add_argument("--zorla-cekim", action="store_true")
     alt.add_parser("haber-kaydet").add_argument("dosya")
+    p = alt.add_parser("couk-oneri"); p.add_argument("--gun")
+    p = alt.add_parser("couk-onay"); p.add_argument("--oneri", required=True); p.add_argument("--lig", required=True)
     p = alt.add_parser("aday"); p.add_argument("--gun"); p.add_argument("--kod", type=int); p.add_argument("--kesim")
     p = alt.add_parser("degerlendirme"); p.add_argument("--gun"); p.add_argument("--test", action="store_true")
     alt.add_parser("fotmob-lig").add_argument("--gun")
@@ -823,7 +878,8 @@ def main(argv=None) -> int:
             "mac": lambda: mac(x.ifade), "dondur": lambda: dondur(x.ifade), "marketler": lambda: marketler(x.ifade),
             "surpriz": lambda: surpriz(x.ifade), "karsilastir": lambda: karsilastir(x.ifade, x.zorla_cekim),
             "haber-kaydet": lambda: haber_kaydet(x.dosya), "performans": performans,
-            "aday": lambda: aday(x.gun, x.kod, x.kesim), "karar-kaydet": lambda: karar_kaydet(x.dosya),
+            "aday": lambda: aday(x.gun, x.kod, x.kesim), "couk-oneri": lambda: couk_oneri(x.gun),
+            "couk-onay": lambda: couk_onay(x.oneri, x.lig), "karar-kaydet": lambda: karar_kaydet(x.dosya),
             "degerlendirme": lambda: degerlendirme(x.gun, x.test),
             "fotmob-lig": lambda: fotmob_lig(x.gun), "fotmob": lambda: fotmob(x.ifade, x.n),
             "hafiza": lambda: hafiza(x.guncelle), "temizle": lambda: temizle(x.uygula),

@@ -1,0 +1,87 @@
+"""co.uk fikstür hizalaması: zaman dilimi, tek aday, belirsizlik, kimlik yaşı, onay (yalnızca ekleme), sayımlar."""
+from datetime import datetime, timezone
+
+import pytest
+
+from uygulama import couk_kimlik as K
+
+FIX = ("Div,Date,Time,HomeTeam,AwayTeam,Referee,B365H\nI2,30/11/2026,19:30,Catanzaro,Avellino,,1.9\n"
+       "I2,30/11/2026,19:30,Pisa,Modena,,2.0\n")
+EKF = "Country,League,Date,Time,Home,Away,PSH\nPoland,Ekstraklasa,30/11/2026,18:00,Korona Kielce,Cracovia,2.1\n"
+SON = ("Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HTHG,HTAG,HTR,HC,AC,HY,AY,HR,AR,B365H\n"
+       "I2,20/11/2026,19:00,Catanzaro,Pisa,2,1,H,1,0,H,6,3,2,1,0,0,1.8\n"
+       "I2,23/11/2026,19:00,Avellino,Catanzaro,0,0,D,0,0,D,4,4,3,3,0,0,2.5\n")
+SIMDI = datetime(2026, 11, 30, 3, tzinfo=timezone.utc)
+
+
+def _ac(url):
+    for son, metin in (("fixtures.csv", FIX), ("new_league_fixtures.csv", EKF), ("I2.csv", SON)):
+        if url.endswith(son) and not (son == "fixtures.csv" and "new_league" in url):
+            return metin.encode()
+    raise AssertionError(url)
+
+
+def _m(kod, ev, dep, saat_tr, lig="İtalya Serie B"):
+    return {"kod": kod, "ev": ev, "deplasman": dep, "karsilasma": f"{ev} - {dep}", "lig": lig,
+            "baslama_tr": f"2026-11-30T{saat_tr}:00+03:00"}
+
+
+def test_fikstur_oran_okumaz_ve_londra_saati():
+    f = K.fikstur_ayristir(FIX)
+    assert f[0] == {"couk_lig": "I2", "utc": "2026-11-30T19:30", "ev": "Catanzaro", "dep": "Avellino"}
+    yaz = K.fikstur_ayristir("Div,Date,Time,HomeTeam,AwayTeam\nE0,15/08/2026,15:00,A,B\n")
+    assert yaz[0]["utc"] == "2026-08-15T14:00"                     # BST → UTC
+
+
+def test_tek_aday_ve_oneri(tmp_path):
+    o = K.oneriler([_m(1, "Catanzaro", "AS Avellino 1912", "22:30"), _m(2, "Korona Kielce", "Cracovia", "21:00",
+                    "Polonya Ekstraklasa")], SIMDI, kok=tmp_path, acici=_ac)
+    s = {x["kod"]: x for x in o["maclar"]}
+    assert s[1]["durum"] == "oneri" and s[1]["couk_dep"] == "Avellino" and o["durum"] == "onay_bekliyor"
+    assert o["ligler"]["İtalya Serie B"]["couk_lig"] == "I2"
+    assert s[2]["durum"] == "kimlik_yetersiz"                       # ek dosyası yok → takım sezonda görünmüyor
+
+
+def test_yanlis_dakika_ve_ters_yon_aday_degil(tmp_path):
+    o = K.oneriler([_m(1, "Catanzaro", "Avellino", "22:45"), _m(2, "Avellino", "Catanzaro", "22:30")], SIMDI,
+                   kok=tmp_path, acici=_ac)
+    assert [x["durum"] for x in o["maclar"]] == ["aday_yok", "aday_yok"]
+
+
+def test_iki_aday_belirsiz():
+    f = K.fikstur_ayristir(FIX + "I2,30/11/2026,19:30,Catanzaro B,Avellino,,1\n")
+    assert K.hizala(_m(1, "Catanzaro", "Avellino", "22:30"), f)["durum"] == "belirsiz"
+
+
+def test_eski_takim_kimligi_yetersiz():
+    k = K.kimlik_kaniti({}, {"ev": "Catanzaro", "dep": "Yok"}, [{"tarih": "2026-08-01", "ev": "Catanzaro",
+                                                                 "deplasman": "X"}], SIMDI)
+    assert not k["ev"]["gecerli"] and not k["dep"]["gecerli"]
+
+
+def test_onay_yalnizca_ekler_celiski_reddedilir(tmp_path):
+    d = tmp_path / "e.json"
+    o = K.oneriler([_m(1, "Catanzaro", "AS Avellino 1912", "22:30")], SIMDI, kok=tmp_path, acici=_ac)
+    r = K.onayla(o, "İtalya Serie B", "test", dosya=d, simdi=SIMDI)
+    assert r["takimlar"] == {"Catanzaro": "Catanzaro", "AS Avellino 1912": "Avellino"}
+    assert K.onayli(d)["İtalya Serie B"]["couk_lig"] == "I2"
+    assert K.onayli(d, kesim=datetime(2026, 11, 1, tzinfo=timezone.utc)) == {}
+    o["ligler"]["İtalya Serie B"]["couk_lig"] = "I1"
+    with pytest.raises(ValueError):
+        K.onayla(o, "İtalya Serie B", "test", dosya=d)
+    with pytest.raises(ValueError):
+        K.onayla(o, "Yok Ligi", "test", dosya=d)
+
+
+def test_sayimlar_olay_sayisi(tmp_path):
+    s = K.sonuc_dosyasi("I2", kok=tmp_path, acici=_ac)
+    c = K.sayimlar(s, "Catanzaro", None, "2026-11-30")
+    assert (c["n"], c["galibiyet"], c["beraberlik"], c["ust_2.5"], c["kg"], c["iy_onde"]) == (2, 1, 1, 1, 1, 1)
+    assert c["korner_n"] == 2 and "B365H" not in str(s)
+
+
+def test_kriter_onaysiz_veri_yok(monkeypatch):
+    from uygulama import aday as A
+    monkeypatch.setattr(K, "onayli", lambda **kw: {})
+    k = A._couk_onayli_kriter(_m(1, "Catanzaro", "Avellino", "22:30"), None, SIMDI, None)
+    assert k["durum"] == "veri_yok" and "onaylı değil" in k["not"]

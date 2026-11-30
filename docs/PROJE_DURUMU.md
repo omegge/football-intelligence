@@ -3,7 +3,7 @@
 Son güncelleme: 2026-11-30T02:35Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
 Hafıza dalları: yerel `arastirma-hafizasi` = `68a1c78` (yetim; push edilemez, güvenlik kapısı), uzak = `322f824`.
 Yetim commit çözülmeden hafıza dallarına dokunulmaz (kullanıcı kuralı, 30.11).
-Testler: `python3 -m pytest -q` → 391 geçti, 9 atlandı (30.11).
+Testler: `python3 -m pytest -q` → 399 geçti, 9 atlandı (30.11 05:50Z).
 
 ## Dal durumu ve geri yükleme (kaybı önleme)
 30.11 02:30Z: `claude/football-intelligence-daily-ol6r95` GitHub'a gönderildi (kullanıcı koşullu onayı; `613ba07` → `fe00887`,
@@ -24,6 +24,7 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 | Geçmiş tarih testi (kesim; eşleşme/kapsam tarihsel) | `aday --kesim`, `kesim_utc` | 28.11 yeniden oynatma |
 | ~~FotMob maç bazında veri~~ **KAPALI** (kullanım koşulları; aşağıda) | `fotmob-lig`, `fotmob KOD` → `KaynakKapali` | `veri/kaynak_izinleri.json` |
 | **football-data.co.uk → kriter kaydı** (`couk_istatistik`: xG, korner, kart olay sayıları; 8 ana lig) | `aday` (otomatik; önbellek 12 sa) | 30.11: 8 ligin hepsinde co.uk↔fd hizalaması 956/956 maç, MS 956/956, İY 956/956 uyumlu (`output/arastirma/veri/couk_dogrulama_20261130T020630Z.json`) |
+| **co.uk fd dışı lig kimliği** (fikstür hizalaması → yalnızca onay bekleyen öneri; onaylı eşleme → `couk_istatistik`) | `couk-oneri`, `couk-onay` (yalnızca kullanıcı onayıyla) | 30.11: 68 maçta 11 öneri, 10 lig (I1, I2, SP1, SP2, P1, POL, ROU, NOR, DNK; Meksika başladığı için düştü); onay olmadan kriter kaydı değişmez |
 | Hafıza dalı güvenlik kapısı (yetim/ayrışmış dala yazmaz) | `hafiza-dali durum` | test + gerçek durum |
 
 ## Başarısız / düzeltilen denemeler (silinmez)
@@ -46,16 +47,21 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
    (`couk_disi_son_maclar`); geçmiş testte kullanılmaz (satır yayın zamanı bilinmiyor); koşul "yalnızca bireysel,
    ticari olmayan kullanım" → `kosullu`. PL'de 'Everton' oyu yetersiz (2) → belirsiz, eşlenmez.
 3. Korner/kart/devre modeli yok → olasılık "hesaplanamaz" (V6).
-4. Kullanıcı onayı bekleyen eşleşmeler: Portekiz lig eşlemesi (kanıt GELISTIRME_PLANI_20261130), Lecce–Atalanta
+4. Kullanıcı onayı bekleyen eşleşmeler (30.11 05:50Z yeni kanıt zinciri, iki bağımsız hizalama:
+   Nesine→co.uk aynı UTC dakika fikstürü + co.uk→fd skor/tarih oyu, çelişkisiz): Atalanta → co.uk 'Atalanta' → fd
+   'Atalanta BC' (9 oy); Lecce → 'US Lecce' (7); Espanyol → co.uk 'Espanol' → fd 'RCD Espanyol de Barcelona' (7);
+   Getafe → 'Getafe CF' (10); Portekiz: Benfica → 'Sport Lisboa e Benfica' (7), Famalicao → 'FC Famalicão' (9),
+   Casa Pia → 'Casa Pia AC' (7), Braga → co.uk 'Sp Braga' → 'Sporting Clube de Braga' (10). co.uk P1 dosyası 08.11'de
+   kalmış (son maç 22–24 gün). Eski not: Portekiz lig eşlemesi (kanıt GELISTIRME_PLANI_20261130), Lecce–Atalanta
    ('Atalanta BC'), Espanyol ('RCD Espanyol de Barcelona'). Toplanmış FotMob verisinin akıbeti kullanıcı kararı.
 5. Hafıza dalı yetim commit çözümü onay bekliyor; bu yüzden 29–30.11 kayıtları yalnızca yerelde.
 6. FotMob'da bazı liglerde xG/kart yok (Romanya xG, Ukrayna kart/İY korner): n=0 → "veri yok" gösterilir.
 
 ## Sıradaki işler (öncelik sırası)
-1. co.uk kapsamını fd dışı liglere genişletme (30.11 ölçümü: I2 1, SP2 1, ek dosyalar POL/ROU/NOR/DNK/MEX/RUS ~6 maç;
-   Portekiz 2 maç onay bekliyor). Kimlik: co.uk `fixtures.csv` satırı (tarih/saat + iki taraf + lig) ↔ Nesine maçı +
-   geçmiş skor hizalaması → yalnızca **onay bekleyen öneri** (otomatik onay yok). PL2/U23/U21 ve Afrika/Asya alt ligleri
-   co.uk'de yok.
+1. Onaylanan co.uk eşlemelerini derin araştırma seçimine bağlama (`couk_istatistik` var olan maçlar otomatik aday
+   listesinde; istatistik kanıtı `couk:takım:ölçüm` zinciriyle karar kaydına). Onaylar gelince gerçek bültende ölçüm.
+2. Kalan 57 maç (`aday_yok`): PL2/U21/U23, Afrika/Asya/Orta Doğu ve alt ligler co.uk'de yok → koşulları uygun başka
+   açık kaynak aranır (koşullar önce okunur).
 2. `couk_istatistik` → karar kaydında istatistik kanıtı (zincir `couk:takım:ölçüm`; devre_profili ile çift sayım yok).
 3. V4: kesin ilk 11 turu (T−90dk): resmî kulüp/lig + ikinci kaynak; farklar kayda (zamanlama/otomasyon onay ister).
 4. V3: dondurmada fikstür hizalaması zorunlu kapı.
