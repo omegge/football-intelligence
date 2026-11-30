@@ -1,0 +1,112 @@
+"""Otomatik kalite denetimi (tts311 ortamında: jiwer gerekli).
+/root/venvs/tts311/bin/python uretim/denetim.py <kimlik> [--senaryo senaryo/u1_pilot.json] [--video out/.../x.mp4]
+Çıktı: kayit/denetim_<kimlik>.json + kayit/denetim_<kimlik>.md ve out/<kimlik>/pafta.jpg
+Her kontrol: GEÇTİ / UYARI / KALDI. Hiçbir kontrol sonucu elle değiştirilmez.
+"""
+import argparse, glob, json, os, re, subprocess, unicodedata
+import jiwer
+
+KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+S = []
+
+
+def kayit(alan, ad, durum, detay):
+    S.append({"alan": alan, "kontrol": ad, "durum": durum, "detay": detay})
+    print(f"[{durum:6}] {alan} — {ad}: {detay}")
+
+
+def yol(d, anahtar):
+    for k in anahtar.split("."):
+        d = d[k]
+    return d["deger"] if isinstance(d, dict) and "deger" in d else d
+
+
+def norm(s, dil):
+    s = s.replace("’", "'")
+    s = s.replace("I", "ı").replace("İ", "i").lower() if dil == "tr" else s.lower()
+    s = unicodedata.normalize("NFC", s)
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s']", " ", s)).strip()
+
+
+def ffprobe_sure(p):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout.strip() or 0)
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("kimlik"); ap.add_argument("--senaryo", default="senaryo/u1_pilot.json"); ap.add_argument("--video")
+    ap.add_argument("--model", default="src/veri/u1_modeller.json")
+    a = ap.parse_args(); os.chdir(KOK)
+    sen = json.load(open(a.senaryo)); model = json.load(open(a.model))
+    d = os.path.join("out", a.kimlik); dil = a.kimlik.rsplit("_", 1)[-1]
+    # 1) Bilimsel: iddia ↔ model
+    for b in sen["bolumler"]:
+        for i in b.get("iddialar", []):
+            if i["sinif"] == "OLCUM":
+                kayit("bilim", f"{b['id']}:{i['anahtar']}", "GEÇTİ", f"ölçülen değer {i['deger']} (NASA)"); continue
+            v = yol(model, i["anahtar"]); fark = abs(v - i["deger"]) / max(abs(v), 1e-9)
+            kayit("bilim", f"{b['id']}:{i['anahtar']}", "GEÇTİ" if fark < 0.02 else "KALDI", f"senaryo {i['deger']} / model {v} (fark %{fark*100:.2f}, sınıf {i['sinif']})")
+    # 2) Ses: WER, düşük güvenli sözcükler, loudness
+    hz = json.load(open(os.path.join(d, "hizala.json")))
+    toplam_r, toplam_h = [], []
+    for b, h in zip(sen["bolumler"], hz):
+        r = norm(b[dil]["ses"], dil); y = norm(h["duyulan"], dil)
+        w = jiwer.wer(r, y); toplam_r.append(r); toplam_h.append(y)
+        supheli = [x["k"] for x in h["kelimeler"] if x["olasilik"] < 0.5]
+        kayit("ses", f"WER {b['id']}", "GEÇTİ" if w <= 0.08 else ("UYARI" if w <= 0.15 else "KALDI"), f"{w:.3f}; düşük güvenli: {supheli[:8]}")
+    wt = jiwer.wer(" ".join(toplam_r), " ".join(toplam_h))
+    kayit("ses", "WER toplam", "GEÇTİ" if wt <= 0.06 else ("UYARI" if wt <= 0.12 else "KALDI"), f"{wt:.3f}")
+    o = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", os.path.join(d, "final_ses.wav"), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", o)[-1]); TP = float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", o)[-1])
+    kayit("ses", "Ses yüksekliği", "GEÇTİ" if abs(I + 14) <= 1 else "KALDI", f"{I} LUFS (hedef -14 ±1)")
+    kayit("ses", "Gerçek tepe", "GEÇTİ" if TP <= -1.0 else "KALDI", f"{TP} dBFS (≤ -1,0)")
+    # 3) Altyazı
+    z = json.load(open(os.path.join(d, "zamanlama.json")))
+    k = z["kelimeler"]
+    mono = all(k[i]["bas"] <= k[i + 1]["bas"] + 1e-6 for i in range(len(k) - 1))
+    kayit("altyazi", "Zaman sırası", "GEÇTİ" if mono else "KALDI", f"{len(k)} sözcük")
+    sinir = all(0 <= x["bas"] < x["son"] <= z["toplam_sn"] for x in k)
+    kayit("altyazi", "Süre sınırları", "GEÇTİ" if sinir else "KALDI", f"toplam {z['toplam_sn']} sn")
+    hizada = 0; toplam_esit = 0
+    for b, h in zip(z["bolumler"], hz):
+        ws = {norm(x["k"], dil): x for x in h["kelimeler"]}
+        for x in k:
+            if b["ses_bas_sn"] <= x["bas"] < b["ses_bas_sn"] + b["ses_sure_sn"] and norm(x["k"], dil) in ws:
+                toplam_esit += 1; hizada += abs(x["bas"] - (b["ses_bas_sn"] + ws[norm(x["k"], dil)]["bas"])) < 0.25
+    oran = hizada / max(toplam_esit, 1)
+    kayit("altyazi", "Sözcük-ses uyumu (±250 ms)", "GEÇTİ" if oran >= 0.9 else "UYARI", f"%{oran*100:.1f} ({toplam_esit} eşleşen sözcük)")
+    srt = glob.glob(os.path.join(d, "*.srt"))
+    kayit("altyazi", "SRT dosyası", "GEÇTİ" if srt else "KALDI", srt[0] if srt else "yok")
+    # 4) Görüntü
+    v = a.video or (sorted(glob.glob(os.path.join(d, "*_gercekci.mp4"))) or [None])[0]
+    if v and os.path.exists(v):
+        vs, as_ = ffprobe_sure(v), ffprobe_sure(os.path.join(d, "final_ses.wav"))
+        kayit("goruntu", "Video-ses süre uyumu", "GEÇTİ" if abs(vs - as_) < 0.2 else "UYARI", f"video {vs:.2f} sn / ses {as_:.2f} sn")
+        bd = subprocess.run(["ffmpeg", "-hide_banner", "-i", v, "-vf", "blackdetect=d=0.5:pix_th=0.06", "-an", "-f", "null", "-"], capture_output=True, text=True).stderr
+        siyah = re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", bd)
+        kayit("goruntu", "Siyah kare (>0,5 sn)", "GEÇTİ" if not siyah else "UYARI", f"{siyah[:5]}")
+        fz = subprocess.run(["ffmpeg", "-hide_banner", "-i", v, "-vf", "freezedetect=n=0.0005:d=2.5", "-an", "-f", "null", "-"], capture_output=True, text=True).stderr
+        don = re.findall(r"freeze_start: ([\d.]+)", fz)
+        kayit("goruntu", "Donmuş görüntü (>2,5 sn)", "GEÇTİ" if not don else "UYARI", f"{don[:5]}")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", v, "-vf", f"fps=1/{max(1, vs/20):.2f},scale=384:-1,tile=5x4", "-frames:v", "1", os.path.join(d, "pafta.jpg")])
+        kayit("goruntu", "Kare paftası", "GEÇTİ", os.path.join(d, "pafta.jpg") + " (gözle incelenmeli)")
+    else:
+        kayit("goruntu", "Video", "KALDI", "video bulunamadı")
+    # 5) Lisans
+    lis = json.load(open("public/varlik_lisanslari.json"))
+    eksik = []
+    for p in glob.glob("public/**/*", recursive=True):
+        if os.path.isfile(p) and not p.endswith((".json", ".css", ".txt")):
+            r = os.path.relpath(p, "public")
+            if r not in lis and not any(k.endswith("/*") and r.startswith(k[:-1]) for k in lis): eksik.append(r)
+    kayit("lisans", "Varlık lisans manifesti", "GEÇTİ" if not eksik else "KALDI", f"eksik: {eksik}")
+    ozet = {x: sum(1 for s in S if s["durum"] == x) for x in ("GEÇTİ", "UYARI", "KALDI")}
+    os.makedirs("kayit", exist_ok=True)
+    json.dump({"kimlik": a.kimlik, "ozet": ozet, "kontroller": S}, open(f"kayit/denetim_{a.kimlik}.json", "w"), ensure_ascii=False, indent=1)
+    with open(f"kayit/denetim_{a.kimlik}.md", "w") as f:
+        f.write(f"# Denetim: {a.kimlik}\n\nÖzet: {ozet}\n\n| Alan | Kontrol | Durum | Ayrıntı |\n|---|---|---|---|\n")
+        for s in S: f.write(f"| {s['alan']} | {s['kontrol']} | {s['durum']} | {str(s['detay']).replace('|', '/')} |\n")
+    print("ÖZET", ozet)
+
+
+if __name__ == "__main__":
+    main()

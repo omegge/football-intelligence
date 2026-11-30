@@ -1,0 +1,64 @@
+{
+  "id": "u1_pilot",
+  "baslik": {"en": "What If the Moon Were Twice as Close?", "tr": "Ay İki Kat Yakın Olsaydı?"},
+  "model_dosyasi": "src/veri/u1_modeller.json",
+  "not": "Her bölüm bir sahneye karşılık gelir. 'ses' TTS'e gider, 'altyazi' ekranda görünür (sayılar rakamla). 'iddialar' bilimsel denetimde model çıktısıyla karşılaştırılır.",
+  "bolumler": [
+    {
+      "id": "kanca", "sahne": "GeceGokyuzu", "muzik_yogunluk": 0.35, "sfx": [{"tur": "riser", "zaman": 0.0}],
+      "en": {"ses": "Tonight, the Moon rises twice as close as it should be. It looks four times bigger. And that is the least strange thing about it.",
+             "altyazi": "Tonight, the Moon rises twice as close as it should be. It looks 4× bigger. And that is the least strange thing about it."},
+      "tr": {"ses": "Bu gece Ay, olması gerekenden iki kat yakından doğuyor. Dört kat büyük görünüyor. Ve bu, işin en az tuhaf kısmı.",
+             "altyazi": "Bu gece Ay, olması gerekenden iki kat yakından doğuyor. 4 kat büyük görünüyor. Ve bu, işin en az tuhaf kısmı."},
+      "iddialar": [{"anahtar": "gorunur_alan_kat", "deger": 4, "sinif": "ANALITIK"}]
+    },
+    {
+      "id": "olcek", "sahne": "GercekOlcek", "muzik_yogunluk": 0.5, "sfx": [{"tur": "whoosh", "zaman": 0.2}],
+      "en": {"ses": "Today, the Moon orbits three hundred and eighty-four thousand kilometres away. We move it to half that distance, and keep everything else the same.",
+             "altyazi": "Today, the Moon orbits 384,400 km away. We move it to half that distance, and keep everything else the same."},
+      "tr": {"ses": "Bugün Ay, üç yüz seksen dört bin kilometre uzakta dönüyor. Onu bu mesafenin yarısına taşıyoruz; geri kalan her şey aynı.",
+             "altyazi": "Bugün Ay, 384.400 km uzakta dönüyor. Onu bu mesafenin yarısına taşıyoruz; geri kalan her şey aynı."},
+      "iddialar": [{"anahtar": "mesafe_km.simdi", "deger": 384400, "sinif": "OLCUM"}]
+    },
+    {
+      "id": "gelgit", "sahne": "Gelgit", "muzik_yogunluk": 0.6, "sfx": [{"tur": "tick", "zaman": 3.0}],
+      "en": {"ses": "Tidal pull grows with the cube of closeness, so half the distance means eight times the pull. On an idealized ocean with no continents, the lunar tide would grow from about half a metre to more than four metres. Real coastlines would respond very differently, and we will not pretend to know how.",
+             "altyazi": "Tidal pull grows with the cube of closeness, so half the distance means 8× the pull. On an idealized ocean with no continents, the lunar tide would grow from about 0.5 m to more than 4 m. Real coastlines would respond very differently, and we will not pretend to know how."},
+      "tr": {"ses": "Gelgit çekimi, yakınlığın küpüyle artar; yarı mesafe, sekiz kat çekim demektir. Kıtaların olmadığı ideal bir okyanusta ay gelgiti, yarım metreden dört metrenin üstüne çıkardı. Gerçek kıyılar çok farklı tepki verirdi ve nasıl olacağını biliyormuş gibi yapmayacağız.",
+             "altyazi": "Gelgit çekimi, yakınlığın küpüyle artar; yarı mesafe, 8 kat çekim demektir. Kıtaların olmadığı ideal bir okyanusta ay gelgiti, 0,5 m'den 4 m'nin üstüne çıkardı. Gerçek kıyılar çok farklı tepki verirdi ve nasıl olacağını biliyormuş gibi yapmayacağız."},
+      "iddialar": [{"anahtar": "gelgit_kuvveti_kat", "deger": 8, "sinif": "ANALITIK"}, {"anahtar": "teorik_gelgit_m.simdi", "deger": 0.535, "sinif": "ANALITIK"}, {"anahtar": "teorik_gelgit_m.yeni", "deger": 4.281, "sinif": "ANALITIK"}]
+    },
+    {
+      "id": "ay_suresi", "sahne": "Yorunge", "muzik_yogunluk": 0.55, "sfx": [{"tur": "whoosh", "zaman": 0.5}],
+      "en": {"ses": "The Moon would also race around us. Our simulation of the Sun, Earth and Moon gives one orbit every nine point six five days. A month would last less than ten days.",
+             "altyazi": "The Moon would also race around us. Our simulation of the Sun, Earth and Moon gives one orbit every 9.65 days. A month would last less than 10 days."},
+      "tr": {"ses": "Ay etrafımızda da hızla dönerdi. Güneş, Dünya ve Ay simülasyonumuz, her dokuz virgül altmış beş günde bir tur gösteriyor. Bir ay, on günden kısa sürerdi.",
+             "altyazi": "Ay etrafımızda da hızla dönerdi. Güneş, Dünya ve Ay simülasyonumuz, her 9,65 günde bir tur gösteriyor. Bir ay, 10 günden kısa sürerdi."},
+      "iddialar": [{"anahtar": "nbody_yeni.donem_ort_gun", "deger": 9.65, "sinif": "SAYISAL"}, {"anahtar": "sinodik_ay_gun.yeni", "deger": 9.91, "sinif": "ANALITIK"}]
+    },
+    {
+      "id": "tutulma", "sahne": "Tutulma", "muzik_yogunluk": 0.85, "sfx": [{"tur": "impact", "zaman": 0.0}],
+      "en": {"ses": "And solar eclipses would change completely. Today, the Moon's shadow on Earth is at most about two hundred and seventy kilometres wide. Twice as close, it would be about seventeen hundred kilometres wide, and totality could last around half an hour.",
+             "altyazi": "And solar eclipses would change completely. Today, the Moon's shadow on Earth is at most about 270 km wide. Twice as close, it would be about 1,700 km wide, and totality could last around half an hour."},
+      "tr": {"ses": "Güneş tutulmaları da tamamen değişirdi. Bugün Ay'ın Dünya üzerindeki tam gölgesi en fazla iki yüz yetmiş kilometre genişliğinde. İki kat yakında, yaklaşık bin yedi yüz kilometre olurdu ve tam tutulma yarım saat kadar sürebilirdi.",
+             "altyazi": "Güneş tutulmaları da tamamen değişirdi. Bugün Ay'ın Dünya üzerindeki tam gölgesi en fazla 270 km genişliğinde. İki kat yakında, yaklaşık 1.700 km olurdu ve tam tutulma yarım saat kadar sürebilirdi."},
+      "iddialar": [{"anahtar": "tam_tutulma.genislik_km_yeni", "deger": 1749, "sinif": "ANALITIK"}, {"anahtar": "tam_tutulma.sure_dk_yeni", "deger": 31.1, "sinif": "ANALITIK"}]
+    },
+    {
+      "id": "fren", "sahne": "Fren", "muzik_yogunluk": 0.6, "sfx": [{"tur": "whoosh", "zaman": 0.3}],
+      "en": {"ses": "But stronger tides also act as a brake. Roughly sixty times more tidal friction would slow Earth's spin faster, and push the Moon away, perhaps a couple of metres every year.",
+             "altyazi": "But stronger tides also act as a brake. Roughly 60× more tidal friction would slow Earth's spin faster, and push the Moon away, perhaps a couple of metres every year."},
+      "tr": {"ses": "Ama güçlenen gelgitler bir fren gibi de çalışırdı. Kabaca altmış kat daha fazla gelgit sürtünmesi, Dünya'nın dönüşünü daha hızlı yavaşlatır ve Ay'ı uzaklaştırırdı; belki her yıl birkaç metre.",
+             "altyazi": "Ama güçlenen gelgitler bir fren gibi de çalışırdı. Kabaca 60 kat daha fazla gelgit sürtünmesi, Dünya'nın dönüşünü daha hızlı yavaşlatır ve Ay'ı uzaklaştırırdı; belki her yıl birkaç metre."},
+      "iddialar": [{"anahtar": "gelgit_torku_kat", "deger": 64, "sinif": "OLCEKLEME"}, {"anahtar": "ay_uzaklasma_m_yil", "deger": 1.72, "sinif": "OLCEKLEME"}]
+    },
+    {
+      "id": "kapanis", "sahne": "Kapanis", "muzik_yogunluk": 0.3, "sfx": [{"tur": "tick", "zaman": 0.5}],
+      "en": {"ses": "Every number in this video was calculated or simulated. The assumptions are in the description.",
+             "altyazi": "Every number in this video was calculated or simulated. The assumptions are in the description."},
+      "tr": {"ses": "Bu videodaki her sayı hesaplandı ya da simüle edildi. Varsayımlar açıklamada.",
+             "altyazi": "Bu videodaki her sayı hesaplandı ya da simüle edildi. Varsayımlar açıklamada."},
+      "iddialar": []
+    }
+  ]
+}

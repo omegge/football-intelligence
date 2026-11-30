@@ -3,6 +3,11 @@ import { DunyaAySahnesi } from "./ay/DunyaAySahnesi";
 import { DenklemSahnesi } from "./ay/DenklemSahnesi";
 import { GelgitSahnesi } from "./ay/GelgitSahnesi";
 import { FPS, GENISLIK, YUKSEKLIK } from "./tema";
+import { KitTest } from "./kit/KitTest";
+import { Pilot, pilotMetadata, PilotProps } from "./projeler/u1/Pilot";
+import zEn from "./projeler/u1/zamanlama_en.json";
+import zTr from "./projeler/u1/zamanlama_tr.json";
+import { Zamanlama } from "./projeler/u1/ortak";
 
 // U1 test klibi: 15 sn (450 kare). Seslendirme henüz yok.
 const AyTestKlibi: React.FC = () => (
@@ -21,6 +26,13 @@ const AyTestKlibi: React.FC = () => (
 
 export const RemotionRoot: React.FC = () => {
   return (
+    <>
+    <Composition id="U1PilotEN" component={Pilot} calculateMetadata={pilotMetadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: zEn as Zamanlama, stil: "gercekci", altyazi: true } satisfies PilotProps} />
+    <Composition id="U1PilotTR" component={Pilot} calculateMetadata={pilotMetadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: zTr as Zamanlama, stil: "gercekci", altyazi: true } satisfies PilotProps} />
+    <Composition id="KitTest" component={KitTest} durationInFrames={4} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     <Composition id="AyYariMesafeTest" component={AyTestKlibi} durationInFrames={450} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
+    </>
   );
 };

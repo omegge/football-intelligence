@@ -1,0 +1,67 @@
+[
+ {
+  "test": "Kepler III — bugünkü yıldız ayı",
+  "gecti": true,
+  "detay": "hesap 27.285 g, NASA 27.3217 g, fark %0.14"
+ },
+ {
+  "test": "Sinodik ay formülü",
+  "gecti": true,
+  "detay": "hesap 29.531 g, NASA 29.53 g"
+ },
+ {
+  "test": "Teorik ay gelgiti",
+  "gecti": true,
+  "detay": "hesap 53.5 cm, Wikipedia ~54 cm"
+ },
+ {
+  "test": "Tam tutulma maks. genişlik",
+  "gecti": true,
+  "detay": "hesap 272 km, Wikipedia 267 km"
+ },
+ {
+  "test": "Tam tutulma maks. süre",
+  "gecti": true,
+  "detay": "hesap 7.8 dk, referans >7 dk (rekor ~7,5 dk)"
+ },
+ {
+  "test": "Ortalama mesafede umbra kısa (halkalı tutulma)",
+  "gecti": true,
+  "detay": "hesap 0 km (0 bekleniyor)"
+ },
+ {
+  "test": "Yeni yörünge Roche sınırının dışında",
+  "gecti": true,
+  "detay": "192200 km > 18365 km"
+ },
+ {
+  "test": "Yeni yörünge Hill küresinin içinde (kararlılık ölçütü ~1/2–1/3 R_H)",
+  "gecti": true,
+  "detay": "192200 km < 498855 km"
+ },
+ {
+  "test": "N-cisim — bugünkü yıldız ayı (ort. mesafe 384.400 km'ye kalibre)",
+  "gecti": true,
+  "detay": "sim 27.303 g, NASA 27.3217 g, saf Kepler 27.285 g (ort. r 384400 km)"
+ },
+ {
+  "test": "N-cisim, Güneş etkisini saf Kepler'den daha iyi yakalıyor",
+  "gecti": true,
+  "detay": "sim hatası 0.019 g < Kepler hatası 0.037 g"
+ },
+ {
+  "test": "N-cisim — yarı mesafe dönemi Kepler ile (±%1)",
+  "gecti": true,
+  "detay": "sim 9.649 g, Kepler 9.647 g"
+ },
+ {
+  "test": "N-cisim — yörünge kararlı (yarıçap ±%5)",
+  "gecti": true,
+  "detay": "r 191763–192572 km"
+ },
+ {
+  "test": "N-cisim — enerji korunumu",
+  "gecti": true,
+  "detay": "bağıl hata 2.8e-15"
+ }
+]

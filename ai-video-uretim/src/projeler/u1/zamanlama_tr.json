@@ -1,0 +1,54 @@
+{
+ "dil": "tr",
+ "fps": 30,
+ "toplam_sn": 78,
+ "bolumler": [
+  {
+   "id": "kanca",
+   "bas_sn": 0,
+   "sure_sn": 8
+  },
+  {
+   "id": "olcek",
+   "bas_sn": 8,
+   "sure_sn": 9
+  },
+  {
+   "id": "gelgit",
+   "bas_sn": 17,
+   "sure_sn": 17
+  },
+  {
+   "id": "ay_suresi",
+   "bas_sn": 34,
+   "sure_sn": 11
+  },
+  {
+   "id": "tutulma",
+   "bas_sn": 45,
+   "sure_sn": 15
+  },
+  {
+   "id": "fren",
+   "bas_sn": 60,
+   "sure_sn": 11
+  },
+  {
+   "id": "kapanis",
+   "bas_sn": 71,
+   "sure_sn": 7
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "Example",
+   "bas": 0.5,
+   "son": 1.0
+  },
+  {
+   "k": "caption.",
+   "bas": 1.0,
+   "son": 1.6
+  }
+ ]
+}

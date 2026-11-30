@@ -5,3 +5,10 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# sırlar ve yerel veritabanları
+.modeller/
+kayit/defter.sqlite
+*.secret.json
+client_secret*.json
+token.json
