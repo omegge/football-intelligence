@@ -38,6 +38,27 @@ def kosul(market: str, secenek: str, ev: int, dep: int, iy: tuple | None, ist: d
         if not iy:
             return None
         return {"1.Y 1": iy[0] > iy[1], "1.Y X": iy[0] == iy[1], "1.Y 2": iy[0] < iy[1]}.get(s)
+    if iy and m == "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol":
+        r = re.fullmatch(r"1\.Y ([12X]) & (Var|Yok)", s)
+        if not r:
+            return None
+        ys = {"1": iy[0] > iy[1], "X": iy[0] == iy[1], "2": iy[0] < iy[1]}[r.group(1)]
+        kg = iy[0] > 0 and iy[1] > 0
+        return ys and (kg if r.group(2) == "Var" else not kg)
+    r = re.fullmatch(r"1\. Yarı (\d+),5 Gol Alt/Üst", m)
+    if r and iy:
+        c = int(r.group(1)) + 0.5
+        return sum(iy) < c if s == "Alt" else sum(iy) > c if s == "Üst" else None
+    if iy and m == "İlk Yarı/Maç Sonucu":
+        r = re.fullmatch(r"([12X])/([12X])", s)
+        f = lambda a, b: "1" if a > b else "X" if a == b else "2"
+        return bool(r) and f(*iy) == r.group(1) and f(ev, dep) == r.group(2)
+    if iy and m == "2. Yarı Sonucu":
+        a, b = ev - iy[0], dep - iy[1]
+        return {"2.Y 1": a > b, "2.Y X": a == b, "2.Y 2": a < b}.get(s)
+    if iy and m == "En Çok Gol Olacak Yarı":
+        y1, y2 = sum(iy), t - sum(iy)
+        return {"1. Y": y1 > y2, "Eşit": y1 == y2, "2. Y": y2 > y1}.get(s)
     if m == "Maç Sonucu ve Karşılıklı Gol":
         r = re.fullmatch(r"MS([12X]) & (Var|Yok)", s)
         if not r:
@@ -60,7 +81,7 @@ def kosul(market: str, secenek: str, ev: int, dep: int, iy: tuple | None, ist: d
 
 
 def degerlendir(gun: str, fd_maclari: list[dict], eslesme: dict, kok: Path | None = None, ist_bul=None,
-                simdi: datetime | None = None, yaz: bool = True) -> dict:
+                simdi: datetime | None = None, yaz: bool = True, elle: dict | None = None) -> dict:
     """eslesme: {nesine_kod: (fd_ev, fd_dep)} — kriter kaydındaki kesin/onaylı football-data.org eşlemesi."""
     kok = Path(kok) if kok else KARAR_KOK
     simdi = simdi or datetime.now(timezone.utc)
@@ -80,7 +101,17 @@ def degerlendir(gun: str, fd_maclari: list[dict], eslesme: dict, kok: Path | Non
             sat = {"kod": kod, "karsilasma": x.get("karsilasma"), "karar_dosyasi": dosya, "market": s["market_adi"],
                    "secenek": s["secenek_adi"], "karar": s.get("karar") or x["karar"], "oran": s["oran"],
                    "basabas": s["basabas"].get("basabas_esigi"), "bagimsiz_p": (s.get("bagimsiz_olasilik") or {}).get("deger")}
-            if not m or m.get("durum") != "FINISHED":
+            e = (elle or {}).get(str(kod)) or (elle or {}).get(kod)
+            if (not m or m.get("durum") != "FINISHED") and e:
+                if len(e.get("kaynaklar") or []) < 2:
+                    raise ValueError(f"{kod}: elle sonuç en az iki bağımsız kaynak ister")
+                iy = tuple(e["iy"]) if e.get("iy") else None
+                v = kosul(s["market_adi"], s["secenek_adi"], e["skor"][0], e["skor"][1], iy, e.get("ist"))
+                sat.update({"skor": e["skor"], "iy": e.get("iy"), "kaynak": "; ".join(e["kaynaklar"]),
+                            "dogrulama": e.get("seviye", "ozet"),
+                            "sonuc": "veri_bekliyor" if v == "veri" else "degerlendirilemez" if v is None
+                            else ("tuttu" if v else "tutmadi")})
+            elif not m or m.get("durum") != "FINISHED":
                 sat["sonuc"] = "mac_bitmedi_ya_da_eslesmedi"
             else:
                 iy = (m.get("iy_ev"), m.get("iy_dep")) if m.get("iy_ev") is not None else None

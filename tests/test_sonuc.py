@@ -30,3 +30,26 @@ def test_degerlendir_karar_dosyasina_dokunmaz(tmp_path):
     r = S.degerlendir("2026-11-30", fd, {1: ("A FC", "B FC")}, kok=tmp_path)
     assert r["satirlar"][0]["sonuc"] == "tuttu" and y.read_bytes() == once
     assert len(list(g.glob("sonuc_*.json"))) == 1
+
+
+def test_elle_sonuc_iki_kaynak_ister(tmp_path):
+    import pytest
+    g = tmp_path / "2026-11-30"
+    g.mkdir()
+    k = {"kararlar": [{"kod": 2, "karsilasma": "C - D", "baslama_tr": "2026-11-30T21:00:00+03:00", "karar": "guclu_aday",
+                       "secimler": [{"market_adi": "1. Yarı Sonucu", "secenek_adi": "1.Y X", "oran": 2.2,
+                                     "basabas": {"basabas_esigi": 0.45}, "bagimsiz_olasilik": {}}]}]}
+    (g / "karar_20261130T060000Z.json").write_text(json.dumps(k))
+    with pytest.raises(ValueError):
+        S.degerlendir("2026-11-30", [], {}, kok=tmp_path, elle={"2": {"skor": [0, 0], "iy": [0, 0], "kaynaklar": ["a"]}})
+    r = S.degerlendir("2026-11-30", [], {}, kok=tmp_path, elle={"2": {"skor": [0, 0], "iy": [0, 0], "kaynaklar": ["a", "b"]}})
+    assert r["satirlar"][0]["sonuc"] == "tuttu" and r["satirlar"][0]["dogrulama"] == "ozet"
+
+
+def test_yari_marketleri():
+    assert S.kosul("1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol", "1.Y 1 & Yok", 3, 1, (2, 0)) is True
+    assert S.kosul("1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol", "1.Y 1 & Yok", 3, 1, (2, 1)) is False
+    assert S.kosul("İlk Yarı/Maç Sonucu", "X/2", 1, 2, (0, 0)) is True
+    assert S.kosul("2. Yarı Sonucu", "2.Y 2", 1, 2, (1, 0)) is True
+    assert S.kosul("En Çok Gol Olacak Yarı", "2. Y", 1, 2, (1, 0)) is True
+    assert S.kosul("1. Yarı 0,5 Gol Alt/Üst", "Alt", 1, 2, (0, 0)) is True
