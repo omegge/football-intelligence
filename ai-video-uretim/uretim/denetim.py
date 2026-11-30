@@ -28,6 +28,21 @@ def norm(s, dil):
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s']", " ", s)).strip()
 
 
+SAYI_SOZ = {
+    "en": set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million point and".split()),
+    "tr": set("sıfır bir iki üç dört beş altı yedi sekiz dokuz on yirmi otuz kırk elli altmış yetmiş seksen doksan yüz bin milyon virgül".split()),
+}
+
+
+def sayisiz(s, dil):
+    """Sayı sözcüklerini ve rakam içeren belirteçleri çıkarır (TTS sayıyı yazıyla, Whisper rakamla yazabilir)."""
+    return " ".join(w for w in s.split() if not re.search(r"\d", w) and w not in SAYI_SOZ[dil])
+
+
+def rakamlar(s):
+    return [x.replace(",", "").replace(".", "") for x in re.findall(r"\d[\d.,]*", s)]
+
+
 def ffprobe_sure(p):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout.strip() or 0)
 
@@ -49,12 +64,17 @@ def main():
     hz = json.load(open(os.path.join(d, "hizala.json")))
     toplam_r, toplam_h = [], []
     for b, h in zip(sen["bolumler"], hz):
-        r = norm(b[dil]["ses"], dil); y = norm(h["duyulan"], dil)
-        w = jiwer.wer(r, y); toplam_r.append(r); toplam_h.append(y)
+        r = sayisiz(norm(b[dil]["ses"], dil), dil); y = sayisiz(norm(h["duyulan"], dil), dil)
+        w = jiwer.wer(r, y) if r else 0.0; toplam_r.append(r); toplam_h.append(y)
         supheli = [x["k"] for x in h["kelimeler"] if x["olasilik"] < 0.5]
-        kayit("ses", f"WER {b['id']}", "GEÇTİ" if w <= 0.08 else ("UYARI" if w <= 0.15 else "KALDI"), f"{w:.3f}; düşük güvenli: {supheli[:8]}")
+        kayit("ses", f"WER (sayılar hariç) {b['id']}", "GEÇTİ" if w <= 0.08 else ("UYARI" if w <= 0.15 else "KALDI"), f"{w:.3f}; düşük güvenli: {supheli[:8]}")
+        # sayılar: altyazıdaki rakamların Whisper çıktısında (rakam olarak) duyulup duyulmadığı — bilgi amaçlı
+        beklenen = rakamlar(b[dil]["altyazi"]); duyulan = rakamlar(h["duyulan"])
+        if beklenen:
+            eslesen = sum(1 for x in beklenen if any(x[:2] == y[:2] for y in duyulan))
+            kayit("ses", f"Sayılar {b['id']}", "GEÇTİ" if eslesen == len(beklenen) else "UYARI", f"altyazı {beklenen} / duyulan {duyulan}")
     wt = jiwer.wer(" ".join(toplam_r), " ".join(toplam_h))
-    kayit("ses", "WER toplam", "GEÇTİ" if wt <= 0.06 else ("UYARI" if wt <= 0.12 else "KALDI"), f"{wt:.3f}")
+    kayit("ses", "WER toplam (sayılar hariç)", "GEÇTİ" if wt <= 0.06 else ("UYARI" if wt <= 0.12 else "KALDI"), f"{wt:.3f}")
     o = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", os.path.join(d, "final_ses.wav"), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
     I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", o)[-1]); TP = float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", o)[-1])
     kayit("ses", "Ses yüksekliği", "GEÇTİ" if abs(I + 14) <= 1 else "KALDI", f"{I} LUFS (hedef -14 ±1)")

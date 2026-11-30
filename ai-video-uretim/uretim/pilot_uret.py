@@ -60,6 +60,31 @@ def zaman_aktar(hedef: list[str], kaynak: list[str], kaynak_zaman: list[tuple[fl
     return out
 
 
+SAYI_SOZ = {
+    "en": set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million point and".split()),
+    "tr": set("sıfır bir iki üç dört beş altı yedi sekiz dokuz on yirmi otuz kırk elli altmış yetmiş seksen doksan yüz bin milyon virgül".split()),
+}
+
+
+def wer(ref, hyp, dil):
+    """Sayılardan bağımsız kelime hata oranı (Levenshtein, saf Python)."""
+    tem = lambda x: [w for w in re.sub(r"[^\w\s']", " ", norm_cumle(x, dil)).split() if not re.search(r"\d", w) and w not in SAYI_SOZ[dil]]
+    r, h = tem(ref), tem(hyp)
+    d = list(range(len(h) + 1))
+    for i in range(1, len(r) + 1):
+        onceki, d[0] = d[0], i
+        for j in range(1, len(h) + 1):
+            gecici = d[j]
+            d[j] = min(d[j] + 1, d[j - 1] + 1, onceki + (r[i - 1] != h[j - 1]))
+            onceki = gecici
+    return d[len(h)] / max(1, len(r))
+
+
+def norm_cumle(s, dil):
+    s = s.replace("’", "'")
+    return s.replace("I", "ı").replace("İ", "i").lower() if dil == "tr" else s.lower()
+
+
 def srt_zaman(t):
     h, r = divmod(t, 3600); m, s = divmod(r, 60)
     return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s - int(s)) * 1000)):03d}"
@@ -79,15 +104,42 @@ def main():
     OLCUM.update({"kimlik": kimlik, "dil": a.dil, "motor": a.motor, "ses": a.ses, "basla": time.strftime("%Y-%m-%dT%H:%M:%S")})
     dil_tts = {"kokoro": "en-gb" if a.ses.startswith("b") else "en-us", "piper": a.dil, "chatterbox": a.dil, "espeak": a.dil}[a.motor]
 
-    # 1) TTS
+    # 1) TTS (telaffuz sözlüğü yalnızca seslendirme metnine uygulanır; altyazı değişmez)
+    sozluk = json.load(open("senaryo/telaffuz.json")).get(a.dil, {}) if os.path.exists("senaryo/telaffuz.json") else {}
+    def tts_metni(m):
+        for k, v in sozluk.items(): m = m.replace(k, v)
+        return m
+    py = PY_CB if a.motor == "chatterbox" else PY_TTS
+    def uret(b, tohum, cikti):
+        txt = os.path.join(d, f"{b['id']}.txt"); open(txt, "w").write(tts_metni(b[a.dil]["ses"]))
+        cmd = [py, "ses/tts.py", a.motor, a.ses, dil_tts, txt, cikti, "--hiz", str(a.hiz)]
+        if a.referans: cmd += ["--referans", a.referans]
+        if a.motor == "chatterbox": cmd += ["--tohum", str(tohum)]
+        subprocess.run(cmd, check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    def dinle(wavlar):
+        g = os.path.join(d, "kapi_girdi.json"); c = os.path.join(d, "kapi_cikti.json")
+        json.dump([{"wav": w, "dil": a.dil} for w in wavlar], open(g, "w"))
+        subprocess.run([PY_TTS, "ses/hizala.py", g, c], check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        return [x["duyulan"] for x in json.load(open(c))]
     with Asama("tts"):
         for b in sen["bolumler"]:
-            txt = os.path.join(d, f"{b['id']}.txt"); open(txt, "w").write(b[a.dil]["ses"])
-            wav = os.path.join(d, f"{b['id']}.wav")
-            py = PY_CB if a.motor == "chatterbox" else PY_TTS
-            cmd = [py, "ses/tts.py", a.motor, a.ses, dil_tts, txt, wav, "--hiz", str(a.hiz)]
-            if a.referans: cmd += ["--referans", a.referans]
-            subprocess.run(cmd, check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            uret(b, 0, os.path.join(d, f"{b['id']}.wav"))
+    with Asama("tts_kalite_kapisi"):
+        esik = 0.08; kalite = {}
+        wavlar = [os.path.join(d, f"{b['id']}.wav") for b in sen["bolumler"]]
+        for b, duy in zip(sen["bolumler"], dinle(wavlar)):
+            w = wer(b[a.dil]["ses"], duy, a.dil); kalite[b["id"]] = [{"tohum": 0, "wer": round(w, 3)}]
+            if w > esik and a.motor == "chatterbox":
+                en_iyi = (w, 0)
+                for tohum in (1, 2, 3):
+                    aday = os.path.join(d, f"{b['id']}_t{tohum}.wav"); uret(b, tohum, aday)
+                    wa = wer(b[a.dil]["ses"], dinle([aday])[0], a.dil); kalite[b["id"]].append({"tohum": tohum, "wer": round(wa, 3)})
+                    if wa < en_iyi[0]: en_iyi = (wa, tohum)
+                    if wa <= esik: break
+                if en_iyi[1]:
+                    os.replace(os.path.join(d, f"{b['id']}_t{en_iyi[1]}.wav"), os.path.join(d, f"{b['id']}.wav"))
+            print("   ", b["id"], kalite[b["id"]], flush=True)
+        OLCUM["tts_kalite"] = kalite
 
     # 2) Zamanlama + birleştirilmiş ses
     with Asama("zamanlama_ve_birlestirme"):
@@ -99,9 +151,11 @@ def main():
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ac", "1", "-ar", str(SR), r48], check=True)
             with wave.open(r48) as w: x = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float32) / 32767
             pay_on = on if i == 0 else ara / 2
+            if b.get("bolum_basligi"): pay_on += 1.8  # bölüm kartı için nefes
             pay_son = son_pay if i == len(sen["bolumler"]) - 1 else ara / 2
             seg = np.concatenate([np.zeros(int(pay_on * SR)), x, np.zeros(int(pay_son * SR))])
-            bolumler.append({"id": b["id"], "bas_sn": round(t, 3), "sure_sn": round(len(seg) / SR, 3), "ses_bas_sn": round(t + pay_on, 3), "ses_sure_sn": round(len(x) / SR, 3)})
+            bolumler.append({"id": b["id"], "sahne": b.get("sahne", b["id"]), "baslik": (b.get("bolum_basligi") or {}).get(a.dil),
+                             "no": sum(1 for x in sen["bolumler"][: i + 1] if x.get("bolum_basligi")) if b.get("bolum_basligi") else None, "bas_sn": round(t, 3), "sure_sn": round(len(seg) / SR, 3), "ses_bas_sn": round(t + pay_on, 3), "ses_sure_sn": round(len(x) / SR, 3)})
             parcalar.append(seg); t += len(seg) / SR
         ses = np.concatenate(parcalar)
         ses_wav = os.path.join(d, "seslendirme.wav"); wav_yaz(ses_wav, ses * 0.95, SR)
@@ -139,7 +193,8 @@ def main():
             srt.append(f"{sayac}\n{srt_zaman(p[0]['bas'])} --> {srt_zaman(bitis)}\n{' '.join(x['k'] for x in p)}\n"); sayac += 1
         open(os.path.join(d, f"{kimlik}.srt"), "w").write("\n".join(srt))
         zam = {"dil": a.dil, "fps": 30, "toplam_sn": round(toplam, 3), "bolumler": bolumler, "kelimeler": kelimeler}
-        json.dump(zam, open(f"src/projeler/u1/zamanlama_{a.dil}.json", "w"), ensure_ascii=False, indent=1)
+        if sen["id"] == "u1_pilot":
+            json.dump(zam, open(f"src/projeler/u1/zamanlama_{a.dil}.json", "w"), ensure_ascii=False, indent=1)
         json.dump(zam, open(os.path.join(d, "zamanlama.json"), "w"), ensure_ascii=False, indent=1)
 
     # 5) Müzik + SFX

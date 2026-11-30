@@ -78,6 +78,33 @@ def roche(akiskan=True):
     return (2.44 if akiskan else 1.26) * R_E * (rho_e / rho_m) ** (1 / 3)
 
 
+def ay_tutulmasi_tamlik_dk(a_ay, d_gunes=AU, t_syn=None):
+    """En uzun tam AY tutulması: Ay, Dünya'nın tam gölge konisinin merkezinden geçer.
+    Gölge yarıçapı (Ay mesafesinde) r_u = R_E − a(R_S − R_E)/D; bağıl hız = 2πa / sinodik ay."""
+    t_syn = t_syn or sinodik_gun(yildiz_donemi_gun(a_ay))
+    r_u = R_E - a_ay * (R_S - R_E) / d_gunes
+    v = 2 * math.pi * a_ay / (t_syn * 86400)
+    return max(0.0, 2 * (r_u - R_M) / v / 60)
+
+def ay_dogus_gecikmesi_dk(t_syn):
+    """Ay'ın her gün ne kadar geç doğduğu (ortalama): ay günü − 1 gün; ay günü = 1/(1 − 1/T_syn) gün."""
+    return (1 / (1 - 1 / t_syn) - 1) * 1440
+
+def gelgit_araligi_saat(t_syn):
+    """Ana (M2) gelgit periyodu = ay gününün yarısı."""
+    return 24 / (1 - 1 / t_syn) / 2
+
+def gunes_ay_gelgit_orani(a_ay, d_gunes=AU):
+    return (M_S / d_gunes**3) / (M_M / a_ay**3)
+
+def lazer_gidis_donus_sn(a_ay):
+    """Yüzeyden yüzeye lazer gidiş-dönüş süresi (LLR): 2(a − R_E − R_M)/c."""
+    return 2 * (a_ay - R_E - R_M) / 299_792_458
+
+def yorunge_hizi_kms(a_ay):
+    return math.sqrt(G * (M_E + M_M) / a_ay) / 1e3
+
+
 # ---------------- ÖLÇEKLEME (büyük belirsizlik) ----------------
 def gelgit_torku_kat(oran):
     """Gelgit torku ∝ a^-6 (aynı Love sayısı k2 ve kayıp faktörü Q varsayımıyla)."""
@@ -176,6 +203,18 @@ def hesapla(oran=0.5, simulasyon=True):
         "genislik_km_simdi_ort": sonuc(round(golge_genisligi_km(A_M)), "km", "ANALITIK", "Umbra koni geometrisi", "Ortalama mesafeler; ortalama mesafede tam gölge yüzeye çoğu zaman ulaşamaz (0 → halkalı tutulma)"),
         "genislik_km_yeni": sonuc(round(golge_genisligi_km(a1)), "km", "ANALITIK", "Umbra koni geometrisi", "Alt-Ay noktası, dik geliş; eğik gelişte iz daha geniş"),
         "sure_dk_yeni": sonuc(round(tutulma_suresi_dk(a1), 1), "dk", "ANALITIK", "Gölge genişliği / bağıl hız", "Ekvator, yörünge ekvator düzleminde", "±%25 (geometri basitleştirmesi)")}
+    ts1 = sinodik_gun(t1)
+    s["ay_tutulmasi_tamlik_dk"] = {"simdi": sonuc(round(ay_tutulmasi_tamlik_dk(A_M, t_syn=T_SYN_OLCULEN), 1), "dk", "ANALITIK", "Dünya umbra konisi / bağıl hız", "Merkezi geçiş, ortalama mesafeler"),
+                                   "yeni": sonuc(round(ay_tutulmasi_tamlik_dk(a1, t_syn=ts1), 1), "dk", "ANALITIK", "Aynı", "Aynı", "±10% (bugünkü rekorla kıyas: model 101, gözlem ~107 dk)")}
+    s["ay_dogus_gecikmesi_dk"] = {"simdi": sonuc(round(ay_dogus_gecikmesi_dk(T_SYN_OLCULEN), 1), "dk", "ANALITIK", "1/(1−1/T_syn) − 1 gün"),
+                                  "yeni": sonuc(round(ay_dogus_gecikmesi_dk(ts1), 1), "dk", "ANALITIK", "Aynı", "Ortalama; enleme ve mevsime göre değişir")}
+    s["gelgit_araligi_saat"] = {"simdi": sonuc(round(gelgit_araligi_saat(T_SYN_OLCULEN), 3), "saat", "ANALITIK", "Ay günü / 2 (M2)"),
+                                "yeni": sonuc(round(gelgit_araligi_saat(ts1), 3), "saat", "ANALITIK", "Aynı")}
+    s["gunes_ay_gelgit_orani"] = {"simdi": sonuc(round(gunes_ay_gelgit_orani(A_M), 3), "", "ANALITIK", "(M☉/D³)/(M☾/a³)"),
+                                  "yeni": sonuc(round(gunes_ay_gelgit_orani(a1), 4), "", "ANALITIK", "Aynı", "Bahar/ölü gelgit farkı neredeyse kaybolur")}
+    s["lazer_gidis_donus_sn"] = {"simdi": sonuc(round(lazer_gidis_donus_sn(A_M), 3), "sn", "ANALITIK", "2(a−R⊕−R☾)/c"), "yeni": sonuc(round(lazer_gidis_donus_sn(a1), 3), "sn", "ANALITIK", "Aynı")}
+    s["dunya_acisal_cap_aydan_derece"] = {"simdi": sonuc(round(acisal_cap(A_M, R_E), 2), "°", "ANALITIK", "2·atan(R⊕/a)"), "yeni": sonuc(round(acisal_cap(a1, R_E), 2), "°", "ANALITIK", "Aynı")}
+    s["yorunge_hizi_kms"] = {"simdi": sonuc(round(yorunge_hizi_kms(A_M), 3), "km/s", "ANALITIK", "√(GM/a)"), "yeni": sonuc(round(yorunge_hizi_kms(a1), 3), "km/s", "ANALITIK", "√(GM/a)")}
     s["roche_km"] = {"akiskan": round(roche(True) / 1e3), "kati": round(roche(False) / 1e3)}
     s["hill_km"] = round(hill_yaricapi() / 1e3)
     s["gelgit_torku_kat"] = sonuc(round(gelgit_torku_kat(oran)), "×", "OLCEKLEME", "Tork ∝ a⁻⁶", "Aynı k₂/Q (okyanus kayıp faktörü)",

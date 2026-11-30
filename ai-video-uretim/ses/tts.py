@@ -49,10 +49,10 @@ def piper(metin, ses, dil, cikti, hiz=1.0):
         v.synthesize_wav(metin, wf, syn_config=SynthesisConfig(length_scale=1.0 / hiz))
 
 
-def chatterbox(metin, ses, dil, cikti, hiz=1.0, referans=None, exaggeration=0.5, cfg=0.5):
+def chatterbox(metin, ses, dil, cikti, hiz=1.0, referans=None, exaggeration=0.5, cfg=0.5, tohum=0):
     import torch, torchaudio
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-    torch.manual_seed(0)
+    torch.manual_seed(tohum)
     m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
     # Uzun metni cümlelere böl (model kısa girdilerde daha kararlı)
     import re
@@ -73,11 +73,11 @@ MOTORLAR = {"kokoro": kokoro, "piper": piper, "chatterbox": chatterbox, "espeak"
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("motor"); ap.add_argument("ses"); ap.add_argument("dil"); ap.add_argument("metin"); ap.add_argument("cikti")
-    ap.add_argument("--referans"); ap.add_argument("--hiz", type=float, default=1.0)
+    ap.add_argument("--referans"); ap.add_argument("--hiz", type=float, default=1.0); ap.add_argument("--tohum", type=int, default=0)
     a = ap.parse_args()
     metin = open(a.metin, encoding="utf-8").read().strip()
     t0 = time.time()
-    kw = {"referans": a.referans} if a.motor == "chatterbox" else {}
+    kw = {"referans": a.referans, "tohum": a.tohum} if a.motor == "chatterbox" else {}
     MOTORLAR[a.motor](metin, a.ses, a.dil, a.cikti, hiz=a.hiz, **kw)
     sure = time.time() - t0
     d = _sure(a.cikti)

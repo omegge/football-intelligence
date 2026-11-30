@@ -29,6 +29,21 @@ test("Ortalama mesafede umbra kısa (halkalı tutulma)", w0 == 0.0, f"hesap {w0:
 a1 = m.A_M / 2
 test("Yeni yörünge Roche sınırının dışında", a1 > m.roche(True), f"{a1/1e3:.0f} km > {m.roche(True)/1e3:.0f} km")
 test("Yeni yörünge Hill küresinin içinde (kararlılık ölçütü ~1/2–1/3 R_H)", a1 < m.hill_yaricapi() / 3, f"{a1/1e3:.0f} km < {m.hill_yaricapi()/3e3:.0f} km")
+# 7b) Yeni analitik modeller — bağımsız referanslar (Wikipedia: Lunar eclipse, Moonrise and moonset, Tide)
+tl = m.ay_tutulmasi_tamlik_dk(m.A_M, t_syn=m.T_SYN_OLCULEN)
+test("Tam ay tutulması en uzun süre (bugün)", abs(tl - 107) / 107 < 0.10, f"hesap {tl:.0f} dk, Wikipedia 'nearly 107 minutes' (ortalama mesafeyle model biraz kısa)")
+dg = m.ay_dogus_gecikmesi_dk(m.T_SYN_OLCULEN)
+test("Ay doğuş gecikmesi (bugün)", abs(dg - 50) < 2, f"hesap {dg:.1f} dk, Wikipedia 'about 50 minutes later each day'")
+ga = m.gelgit_araligi_saat(m.T_SYN_OLCULEN)
+test("M2 gelgit periyodu (bugün)", abs(ga - (12 + 25.2/60)) < 0.02, f"hesap {ga:.3f} sa = 12 sa {(ga-12)*60:.1f} dk, Wikipedia 12 sa 25,2 dk")
+go = m.gunes_ay_gelgit_orani(m.A_M)
+test("Güneş/Ay gelgit oranı (bugün)", abs(go - 0.46) < 0.01, f"hesap {go:.3f}, Wikipedia %46")
+vh = m.yorunge_hizi_kms(m.A_M)
+test("Ay yörünge hızı (bugün)", abs(vh - 1.022) < 0.01, f"hesap {vh:.3f} km/s, NASA ortalama 1,022 km/s")
+
+lz = m.lazer_gidis_donus_sn(m.A_M)
+test("Lazer gidiş-dönüş süresi (bugün)", abs(lz - 2.5) < 0.1, f"hesap {lz:.3f} sn, Wikipedia 'about 2.5 seconds'")
+
 # 8) N-cisim: bugünkü dönem NASA ile, yeni dönem Kepler ile tutarlı; enerji korunumu
 nb0 = m.nbody_kalibre(m.A_M, gun=120); nb1 = m.nbody_kalibre(a1, gun=60)
 kep0 = m.yildiz_donemi_gun(m.A_M)

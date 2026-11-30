@@ -42,20 +42,22 @@ export const UfukSahnesi: React.FC<{ ayX: number; ayY: number; ayCap: number; al
   const gok = `linear-gradient(to bottom, rgb(${4 + 10 * ak},${7 + 16 * ak},${18 + 40 * ak}) 0%, rgb(${10 + 40 * ak},${20 + 45 * ak},${45 + 60 * ak}) 55%, rgb(${30 + 160 * ak},${35 + 80 * ak},${60 + 30 * ak}) 78%, rgb(${40 + 200 * ak},${40 + 110 * ak},${50 + 20 * ak}) 84%)`;
   // ufka yakın Ay: atmosferik sönümleme ve kızıllaşma
   const kizil = 1 - yukseklik;
-  const filtre = `sepia(${0.55 * kizil}) saturate(${1 + 0.9 * kizil}) hue-rotate(${-12 * kizil}deg) brightness(${0.75 + 0.35 * yukseklik})`;
+  // atmosferik sönümleme: ufka yakın Ay kızıl-turuncu, yükseldikçe beyazlaşır (gölgelendiricide renk çarpanı)
+  const renk: [number, number, number] = [1.0 * (0.8 + 0.2 * yukseklik) + 0.15 * kizil, (0.62 + 0.38 * yukseklik), (0.38 + 0.62 * yukseklik)];
   return (
     <AbsoluteFill style={{ background: gok }}>
-      {yildizlar.map((s, i) => (
-        <div key={i} style={{ position: "absolute", left: s.x, top: s.y, width: s.s, height: s.s, borderRadius: 2, background: "#fff",
-          opacity: s.b * (1 - ak) * (0.6 + 0.4 * Math.sin(f * 0.07 + i)) * Math.min(1, (ufuk - s.y) / 200) }} />
-      ))}
+      <svg width={width} height={height} style={{ position: "absolute", inset: 0 }}>
+        {yildizlar.map((s, i) => (
+          <circle key={i} cx={s.x} cy={s.y} r={s.s / 2} fill="#fff" opacity={s.b * (1 - ak) * (0.6 + 0.4 * Math.sin(f * 0.07 + i)) * Math.min(1, (ufuk - s.y) / 200)} />
+        ))}
+      </svg>
       {/* Ay halesi */}
       <div style={{ position: "absolute", left: ayX - ayCap * 1.6, top: ayY - ayCap * 1.6, width: ayCap * 3.2, height: ayCap * 3.2, borderRadius: "50%",
         background: `radial-gradient(circle, rgba(255,${220 - 60 * kizil},${190 - 110 * kizil},${0.35}) 0%, rgba(255,200,150,0.08) 45%, rgba(0,0,0,0) 70%)` }} />
       {hazir && (
-        <AbsoluteFill style={{ filter: filtre }}>
+        <AbsoluteFill>
           <ThreeCanvas width={width} height={height} orthographic camera={{ position: [0, 0, 1000], zoom: 1, near: 1, far: 3000 }}>
-            <Ay konum={[ayX - width / 2, height / 2 - ayY, 0]} yaricap={ayCap / 2} gunesYon={[0.25, 0.1, 1]} donus={-1.4} pozlama={2.6} />
+            <Ay konum={[ayX - width / 2, height / 2 - ayY, 0]} yaricap={ayCap / 2} gunesYon={[0.25, 0.1, 1]} donus={-1.4} pozlama={2.6} renkCarp={renk} />
           </ThreeCanvas>
         </AbsoluteFill>
       )}

@@ -109,6 +109,132 @@
    "belirsizlik": "±%25 (geometri basitleştirmesi)"
   }
  },
+ "ay_tutulmasi_tamlik_dk": {
+  "simdi": {
+   "deger": 100.8,
+   "birim": "dk",
+   "sinif": "ANALITIK",
+   "yontem": "Dünya umbra konisi / bağıl hız",
+   "varsayim": "Merkezi geçiş, ortalama mesafeler",
+   "belirsizlik": ""
+  },
+  "yeni": {
+   "deger": 88.6,
+   "birim": "dk",
+   "sinif": "ANALITIK",
+   "yontem": "Aynı",
+   "varsayim": "Aynı",
+   "belirsizlik": "±10% (bugünkü rekorla kıyas: model 101, gözlem ~107 dk)"
+  }
+ },
+ "ay_dogus_gecikmesi_dk": {
+  "simdi": {
+   "deger": 50.5,
+   "birim": "dk",
+   "sinif": "ANALITIK",
+   "yontem": "1/(1−1/T_syn) − 1 gün",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "yeni": {
+   "deger": 161.6,
+   "birim": "dk",
+   "sinif": "ANALITIK",
+   "yontem": "Aynı",
+   "varsayim": "Ortalama; enleme ve mevsime göre değişir",
+   "belirsizlik": ""
+  }
+ },
+ "gelgit_araligi_saat": {
+  "simdi": {
+   "deger": 12.421,
+   "birim": "saat",
+   "sinif": "ANALITIK",
+   "yontem": "Ay günü / 2 (M2)",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "yeni": {
+   "deger": 13.347,
+   "birim": "saat",
+   "sinif": "ANALITIK",
+   "yontem": "Aynı",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "gunes_ay_gelgit_orani": {
+  "simdi": {
+   "deger": 0.459,
+   "birim": "",
+   "sinif": "ANALITIK",
+   "yontem": "(M☉/D³)/(M☾/a³)",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "yeni": {
+   "deger": 0.0574,
+   "birim": "",
+   "sinif": "ANALITIK",
+   "yontem": "Aynı",
+   "varsayim": "Bahar/ölü gelgit farkı neredeyse kaybolur",
+   "belirsizlik": ""
+  }
+ },
+ "lazer_gidis_donus_sn": {
+  "simdi": {
+   "deger": 2.51,
+   "birim": "sn",
+   "sinif": "ANALITIK",
+   "yontem": "2(a−R⊕−R☾)/c",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "yeni": {
+   "deger": 1.228,
+   "birim": "sn",
+   "sinif": "ANALITIK",
+   "yontem": "Aynı",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "dunya_acisal_cap_aydan_derece": {
+  "simdi": {
+   "deger": 1.9,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "2·atan(R⊕/a)",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "yeni": {
+   "deger": 3.8,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "Aynı",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "yorunge_hizi_kms": {
+  "simdi": {
+   "deger": 1.025,
+   "birim": "km/s",
+   "sinif": "ANALITIK",
+   "yontem": "√(GM/a)",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "yeni": {
+   "deger": 1.449,
+   "birim": "km/s",
+   "sinif": "ANALITIK",
+   "yontem": "√(GM/a)",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
  "roche_km": {
   "akiskan": 18365,
   "kati": 9483
@@ -7732,5 +7858,5 @@
    ]
   ]
  },
- "hesap_suresi_sn": 20.81
+ "hesap_suresi_sn": 18.76
 }

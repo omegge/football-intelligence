@@ -57,41 +57,43 @@ export const KancaSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   );
 };
 
-/* ---------- 2. ÖLÇEK: yakın çekimden gerçek ölçeğe ---------- */
+/* ---------- 2. ÖLÇEK: Dünya'nın omzu üzerinden gerçek ölçekte Ay ---------- */
 export const OlcekSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame();
   const { width, height } = useVideoConfig();
   const o = useSolma(sure, 10, 10);
   const T = METIN[dil];
-  const yaklas = interpolate(f, [sure * 0.5, sure * 0.85], [0, 1], { ...kis, easing: yum });
+  const yaklas = interpolate(f, [sure * 0.45, sure * 0.85], [0, 1], { ...kis, easing: yum });
   const mesafe = MESAFE_SIMDI + (MESAFE_YENI - MESAFE_SIMDI) * yaklas;
-  const aci = -0.55;
-  const ay: V3 = [mesafe * Math.cos(aci), 0, mesafe * Math.sin(aci)];
-  const gunes: V3 = [0.2, 0.15, 1];
-  const genis = { konum: [26, 34, 52] as V3, hedef: [24, 0, -14] as V3, fov: 44 };
+  const ay: V3 = [0, 0, -mesafe];
+  const gunes: V3 = [1, 0.25, -0.35];
   const kam = kameraYolu(f, [
-    { kare: 0, konum: [1.4, 0.5, 2.6], hedef: [0, 0, 0], fov: 40 },
-    { kare: sure * 0.4, ...genis },
-    { kare: sure, konum: [16, 22, 40], hedef: [13, 0, -8], fov: 44 },
-  ], 0.02);
-  const dE = ekranKonumu([0, 0, 0], kam, width, height);
+    { kare: 0, konum: [2.2, 0.9, 1.6], hedef: [0, 0, 0], fov: 40 },
+    { kare: sure * 0.3, konum: [1.3, 0.55, 1.45], hedef: [0, 0.05, -40], fov: 16 },
+    { kare: sure, konum: [1.22, 0.5, 1.35], hedef: [0, 0.05, -30], fov: 16 },
+  ], 0.004);
   const aE = ekranKonumu(ay, kam, width, height);
+  const gorunur = interpolate(f, [sure * 0.28, sure * 0.36], [0, 1], kis);
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
       <Uzay>
         <Kamera {...kam} />
         <Yildizlar />
-        <Dunya gunesYon={gunes} ayKonum={ay} donus={0.9 + f * 0.0025} />
+        <Dunya gunesYon={gunes} ayKonum={ay} donus={2.4 + f * 0.0015} />
         <Ay konum={ay} gunesYon={gunes} />
       </Uzay>
-      {f > sure * 0.38 && (
-        <OlcuCizgisi a={dE} b={aE} tema={tema} giris={Math.round(sure * 0.4)}
-          etiket={<Sayac bas={384400} son={192200} kareBas={sure * 0.5} kareSon={sure * 0.85} dil={dil} birim=" km" />} />
-      )}
-      <div style={{ position: "absolute", left: 120, bottom: 110, opacity: interpolate(f, [sure * 0.42, sure * 0.5], [0, 1], kis) }}>
-        <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil, marginBottom: 8 }}>{T.mesafe}</div>
-        <SinifRozeti sinif="OLCUM" dil={dil} tema={tema} /> <span style={{ fontFamily: MONO, fontSize: 22, color: tema.ikincil, marginLeft: 12 }}>{T.olcek}</span>
+      <svg width="100%" height="100%" style={{ position: "absolute", inset: 0, opacity: gorunur }}>
+        <circle cx={aE.x} cy={aE.y} r={46 + 22 * yaklas} fill="none" stroke={tema.sinif.OLCUM} strokeWidth={2} />
+        <line x1={aE.x + 50 + 22 * yaklas} y1={aE.y} x2={aE.x + 150} y2={aE.y} stroke={tema.cizgi} strokeWidth={2} />
+      </svg>
+      <div style={{ position: "absolute", left: aE.x + 165, top: aE.y - 52, opacity: gorunur }}>
+        <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil }}>{T.mesafe}</div>
+        <div style={{ fontFamily: MONO, fontSize: 60, fontWeight: 600, color: tema.metin }}>
+          <Sayac bas={M.mesafe_km.simdi} son={M.mesafe_km.yeni} kareBas={sure * 0.45} kareSon={sure * 0.85} dil={dil} birim=" km" />
+        </div>
+        <div style={{ marginTop: 8 }}><SinifRozeti sinif={yaklas > 0.02 ? "GORSEL" : "OLCUM"} dil={dil} tema={tema} /></div>
       </div>
+      <div style={{ position: "absolute", right: 120, top: 100, fontFamily: MONO, fontSize: 22, color: tema.ikincil, opacity: gorunur }}>{T.olcek}</div>
     </AbsoluteFill>
   );
 };
@@ -164,17 +166,34 @@ export const GelgitSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 };
 
 /* ---------- 4. YÖRÜNGE (N-cisim simülasyonu) ---------- */
-const Cizgi: React.FC<{ noktalar: V3[]; renk: string; opaklik?: number; kesik?: boolean }> = ({ noktalar, renk, opaklik = 1, kesik = false }) => {
-  const obj = useMemo(() => {
-    const g = new THREE.BufferGeometry().setFromPoints(noktalar.map((p) => new THREE.Vector3(...p)));
-    const m = kesik
-      ? new THREE.LineDashedMaterial({ color: renk, dashSize: 1.6, gapSize: 1.2, transparent: true, opacity: opaklik })
-      : new THREE.LineBasicMaterial({ color: renk, transparent: true, opacity: opaklik });
-    const l = new THREE.Line(g, m);
-    if (kesik) l.computeLineDistances();
-    return l;
-  }, [noktalar, renk, opaklik, kesik]);
-  return <primitive object={obj} />;
+const Tup: React.FC<{ noktalar: V3[]; renk: string; yaricap?: number; opaklik?: number }> = ({ noktalar, renk, yaricap = 0.35, opaklik = 1 }) => {
+  const geo = useMemo(() => {
+    if (noktalar.length < 2) return null;
+    const egri = new THREE.CatmullRomCurve3(noktalar.map((p) => new THREE.Vector3(...p)));
+    return new THREE.TubeGeometry(egri, Math.max(8, noktalar.length * 2), yaricap, 8, false);
+  }, [noktalar, yaricap]);
+  if (!geo) return null;
+  return (
+    <mesh geometry={geo}>
+      <meshBasicMaterial color={renk} transparent opacity={opaklik} />
+    </mesh>
+  );
+};
+
+const EvreSimge: React.FC<{ evre: number; boy: number; renk: string }> = ({ evre, boy, renk }) => {
+  // evre: 0 = yeni ay, 0.5 = dolunay (Güneş–Dünya–Ay açısından)
+  const r = boy / 2;
+  const k = Math.cos(evre * 2 * Math.PI); // +1 yeni ay, -1 dolunay
+  const buyuyen = evre < 0.5;
+  const rx = Math.abs(k) * r;
+  const aydinlik = `M ${r} 0 A ${r} ${r} 0 0 ${buyuyen ? 1 : 0} ${r} ${boy} A ${rx} ${r} 0 0 ${(k > 0) === buyuyen ? 0 : 1} ${r} 0 Z`;
+  return (
+    <svg width={boy} height={boy}>
+      <circle cx={r} cy={r} r={r} fill="#1a2233" />
+      <path d={aydinlik} fill={renk} />
+      <circle cx={r} cy={r} r={r - 1} fill="none" stroke="rgba(255,255,255,0.35)" />
+    </svg>
+  );
 };
 
 export const YorungeSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
@@ -185,48 +204,65 @@ export const YorungeSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const yeniYol = M.nbody_yeni.yol_gun_x_y_dunyaR as number[][];
   const eskiYol = M.nbody_simdi.yol_gun_x_y_dunyaR as number[][];
   const gunSon = 30;
-  const gun = interpolate(f, [sure * 0.1, sure * 0.9], [0, gunSon], kis);
+  const gun = interpolate(f, [sure * 0.08, sure * 0.92], [0, gunSon], kis);
   const konumAt = (yol: number[][], g: number): V3 => {
     const i = Math.min(yol.length - 1, Math.max(0, yol.findIndex((p) => p[0] >= g)));
     return [yol[i][1], 0, -yol[i][2]];
   };
-  const yeniCizilen = useMemo(() => yeniYol.filter((p) => p[0] <= gun).map((p) => [p[1], 0, -p[2]] as V3), [gun, yeniYol]);
+  const adim = Math.floor(gun * 8);
+  const yeniCizilen = useMemo(() => yeniYol.filter((p) => p[0] <= adim / 8).map((p) => [p[1], 0, -p[2]] as V3), [adim, yeniYol]);
+  const eskiCizilen = useMemo(() => eskiYol.filter((p) => p[0] <= adim / 8).map((p) => [p[1], 0, -p[2]] as V3), [adim, eskiYol]);
   const eskiTam = useMemo(() => eskiYol.filter((p) => p[0] <= 27.4).map((p) => [p[1], 0, -p[2]] as V3), [eskiYol]);
   const yeniAy = konumAt(yeniYol, gun);
   const eskiAy = konumAt(eskiYol, gun);
-  const gunes: V3 = [0.3, 0.6, 1];
+  const gunesYonu = new THREE.Vector3(0, 0, 1); // ekranda "aşağı" yön Güneş'e bakar
+  const gunes: V3 = [0, 0.15, 1];
+  const evreHesap = (p: V3) => {
+    const v = new THREE.Vector3(...p).normalize();
+    const aci = Math.atan2(v.clone().cross(gunesYonu).y, v.dot(gunesYonu));
+    return ((aci / (2 * Math.PI)) + 1) % 1; // 0 = Ay Güneş yönünde (yeni ay)
+  };
   const kam = kameraYolu(f, [
-    { kare: 0, konum: [0, 150, 40], hedef: [0, 0, 0], fov: 42 },
-    { kare: sure, konum: [10, 120, 70], hedef: [0, 0, 0], fov: 42 },
+    { kare: 0, konum: [0, 92, 92], hedef: [0, 0, 4], fov: 50 },
+    { kare: sure, konum: [-14, 86, 98], hedef: [0, 0, 4], fov: 50 },
   ]);
   const yE = ekranKonumu(yeniAy, kam, width, height);
   const eE = ekranKonumu(eskiAy, kam, width, height);
+  const dE = ekranKonumu([0, 0, 0], kam, width, height);
   const turSayisi = Math.floor(gun / M.nbody_yeni.donem_ort_gun);
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
       <Uzay>
         <Kamera {...kam} uzak={8000} />
         <Yildizlar />
-        <Dunya gunesYon={gunes} ayKonum={[-200, 0, 0]} donus={f * 0.05} />
-        <Cizgi noktalar={eskiTam} renk="#8e9bb0" opaklik={0.6} kesik />
-        {yeniCizilen.length > 1 && <Cizgi noktalar={yeniCizilen} renk="#5fd4ff" opaklik={0.95} />}
-        <Ay konum={yeniAy} gunesYon={gunes} yaricap={0.27 * 3} />
-        <Ay konum={eskiAy} gunesYon={gunes} yaricap={0.27 * 3} pozlama={1.2} renkCarp={[0.7, 0.7, 0.75]} />
+        <group scale={3}>
+          <Dunya gunesYon={gunes} ayKonum={[0, 0, -400]} donus={f * 0.05} />
+        </group>
+        <Tup noktalar={eskiTam} renk="#8e9bb0" yaricap={0.12} opaklik={0.35} />
+        <Tup noktalar={eskiCizilen} renk="#c9d2e0" yaricap={0.3} opaklik={0.8} />
+        <Tup noktalar={yeniCizilen.slice(-150)} renk="#5fd4ff" yaricap={0.38} opaklik={0.95} />
+        <Ay konum={yeniAy} gunesYon={gunes} yaricap={0.2727 * 4} />
+        <Ay konum={eskiAy} gunesYon={gunes} yaricap={0.2727 * 4} pozlama={1.4} renkCarp={[0.75, 0.75, 0.8]} />
       </Uzay>
-      <div style={{ position: "absolute", left: yE.x + 30, top: yE.y - 20, fontFamily: MONO, fontSize: 24, color: tema.sinif.SAYISAL }}>{T.yeniYorunge}</div>
-      <div style={{ position: "absolute", left: eE.x + 30, top: eE.y - 20, fontFamily: MONO, fontSize: 24, color: tema.ikincil }}>{T.eskiYorunge}</div>
+      <div style={{ position: "absolute", left: yE.x + 40, top: yE.y - 18, fontFamily: MONO, fontSize: 26, color: tema.sinif.SAYISAL, textShadow: "0 2px 8px #000" }}>{T.yeniYorunge}</div>
+      <div style={{ position: "absolute", left: eE.x + 40, top: eE.y - 18, fontFamily: MONO, fontSize: 26, color: tema.ikincil, textShadow: "0 2px 8px #000" }}>{T.eskiYorunge}</div>
+      <div style={{ position: "absolute", left: dE.x - 120, top: dE.y + 70, width: 240, textAlign: "center", fontFamily: MONO, fontSize: 22, color: tema.ikincil }}>{dil === "tr" ? "Dünya" : "Earth"}</div>
       <div style={{ position: "absolute", left: 120, top: 100 }}>
         <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil }}>{T.gun}</div>
         <div style={{ fontFamily: MONO, fontSize: 96, fontWeight: 600, color: tema.metin, fontVariantNumeric: "tabular-nums" }}>{sayi(gun, dil, 1)}</div>
-        <div style={{ fontFamily: MONO, fontSize: 30, color: tema.sinif.SAYISAL, marginTop: 4 }}>{turSayisi}× ⟳</div>
+        <div style={{ display: "flex", gap: 24, marginTop: 14, alignItems: "center" }}>
+          <div style={{ textAlign: "center" }}><EvreSimge evre={evreHesap(yeniAy)} boy={64} renk="#e8f6ff" /><div style={{ fontFamily: MONO, fontSize: 20, color: tema.sinif.SAYISAL }}>{turSayisi}× ⟳</div></div>
+          <div style={{ textAlign: "center", opacity: 0.7 }}><EvreSimge evre={evreHesap(eskiAy)} boy={48} renk="#c9d2e0" /><div style={{ fontFamily: MONO, fontSize: 18, color: tema.ikincil }}>{dil === "tr" ? "bugün" : "today"}</div></div>
+        </div>
       </div>
       <div style={{ position: "absolute", right: 120, top: 100, textAlign: "right", opacity: interpolate(f, [sure * 0.55, sure * 0.65], [0, 1], kis) }}>
         <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil }}>{T.ay}</div>
         <div style={{ fontFamily: MONO, fontSize: 72, fontWeight: 600, color: tema.metin }}>{sayi(M.sinodik_ay_gun.yeni.deger, dil, 1)}{T.gunBirim}</div>
-        <SinifRozeti sinif="SAYISAL" dil={dil} tema={tema} />
+        <SinifRozeti sinif="ANALITIK" dil={dil} tema={tema} />
       </div>
       <div style={{ position: "absolute", right: 120, bottom: 230, fontFamily: MONO, fontSize: 22, color: tema.ikincil }}>
-        <SinifRozeti sinif="GORSEL" dil={dil} tema={tema} boy={18} /> <span style={{ marginLeft: 8 }}>{dil === "tr" ? "Ay görünürlük için 3× büyütüldü" : "Moon enlarged 3× for visibility"}</span>
+        <SinifRozeti sinif="SAYISAL" dil={dil} tema={tema} boy={18} /> <span style={{ marginLeft: 8, marginRight: 16 }}>{dil === "tr" ? "yörüngeler" : "orbits"}</span>
+        <SinifRozeti sinif="GORSEL" dil={dil} tema={tema} boy={18} /> <span style={{ marginLeft: 8 }}>{dil === "tr" ? "Dünya 3×, Ay 4× büyütüldü" : "Earth 3×, Moon 4× enlarged"}</span>
       </div>
     </AbsoluteFill>
   );
@@ -268,9 +304,9 @@ export const TutulmaSahnesi: React.FC<SahneProps> = ({ sure, dil, tema, stil }) 
   const T = METIN[dil];
   const gecis = sure * 0.66;
   // Ay, Güneş–Dünya hattını yavaşça geçer → gölge Dünya üzerinde kayar
-  const kayma = interpolate(f, [0, gecis], [-0.18, 0.12], kis);
+  const kayma = interpolate(f, [0, gecis], [-0.62, 0.18], kis);
   const gunes: V3 = [1, 0, 0];
-  const ay: V3 = [MESAFE_YENI, kayma * MESAFE_YENI * 0.25, kayma * MESAFE_YENI * 0.5];
+  const ay: V3 = [MESAFE_YENI, 0.22, kayma];
   // gölge merkezi ≈ Dünya yüzeyinde, Ay'ın Güneş yönündeki izdüşümü
   const gm = new THREE.Vector3(0, ay[1], ay[2]);
   const gy = Math.sqrt(Math.max(0, 1 - gm.lengthSq()));

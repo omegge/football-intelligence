@@ -10,7 +10,7 @@ export type Zamanlama = {
   dil: "en" | "tr";
   fps: number;
   toplam_sn: number;
-  bolumler: { id: string; bas_sn: number; sure_sn: number }[];
+  bolumler: { id: string; bas_sn: number; sure_sn: number; sahne?: string; baslik?: string | null; no?: number | null }[];
   kelimeler: { k: string; bas: number; son: number }[];
 };
 

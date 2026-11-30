@@ -1,0 +1,623 @@
+{
+ "id": "u1_tam",
+ "baslik": {
+  "en": "What If the Moon Were Twice as Close? We Simulated It",
+  "tr": "Ay İki Kat Yakın Olsaydı? Simüle Ettik"
+ },
+ "model_dosyasi": "src/veri/u1_modeller.json",
+ "not": "Tam video. Her bölüm bir sahne bileşenine eşlenir. Sayısal iddialar model anahtarlarına bağlıdır; OLCUM sınıfı NASA/Wikipedia ölçümleridir.",
+ "bolumler": [
+  {
+   "id": "kanca",
+   "sahne": "kanca",
+   "muzik_yogunluk": 0.35,
+   "sfx": [
+    {
+     "tur": "riser",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Tonight, the Moon rises twice as close as it should be. It looks four times bigger than the Moon you know. It is the most beautiful thing anyone has ever seen in the sky. And it is about to change almost everything about our planet. For billions of years, the Moon has been slowly drifting away from us. So what if we did the opposite? What if, overnight, it were twice as close?",
+    "altyazi": "Tonight, the Moon rises twice as close as it should be. It looks 4× bigger than the Moon you know. It is the most beautiful thing anyone has ever seen in the sky. And it is about to change almost everything about our planet. For billions of years, the Moon has been slowly drifting away from us. So what if we did the opposite? What if, overnight, it were twice as close?"
+   },
+   "tr": {
+    "ses": "Bu gece Ay, olması gerekenden iki kat yakından doğuyor. Bildiğiniz Ay'dan dört kat büyük görünüyor. Gökyüzünde bugüne kadar görülmüş en güzel manzara bu. Ve gezegenimizle ilgili neredeyse her şeyi değiştirmek üzere. Ay, milyarlarca yıldır bizden yavaş yavaş uzaklaşıyor. Peki tersini yapsaydık? Bir gecede iki kat yakına gelseydi ne olurdu?",
+    "altyazi": "Bu gece Ay, olması gerekenden iki kat yakından doğuyor. Bildiğiniz Ay'dan 4 kat büyük görünüyor. Gökyüzünde bugüne kadar görülmüş en güzel manzara bu. Ve gezegenimizle ilgili neredeyse her şeyi değiştirmek üzere. Ay, milyarlarca yıldır bizden yavaş yavaş uzaklaşıyor. Peki tersini yapsaydık? Bir gecede iki kat yakına gelseydi ne olurdu?"
+   },
+   "iddialar": [
+    {
+     "anahtar": "gorunur_alan_kat",
+     "deger": 4,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "kurallar",
+   "sahne": "olcek",
+   "muzik_yogunluk": 0.45,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.2
+    }
+   ],
+   "en": {
+    "ses": "But we are not going to guess what happens. Today, the Moon orbits about three hundred and eighty-four thousand kilometres away. Here it is, at true scale. In this thought experiment we move it to half that distance, put it on a circular orbit, and change nothing else. Then we calculate. Some answers come from simple laws of physics. Some come from our own simulation of the Sun, the Earth and the Moon. And some are only rough estimates. Every number on screen will tell you which kind it is. Because a good what-if question deserves more than a dramatic guess. It deserves a calculation you can check.",
+    "altyazi": "But we are not going to guess what happens. Today, the Moon orbits about 384,400 km away. Here it is, at true scale. In this thought experiment we move it to half that distance, put it on a circular orbit, and change nothing else. Then we calculate. Some answers come from simple laws of physics. Some come from our own simulation of the Sun, the Earth and the Moon. And some are only rough estimates. Every number on screen will tell you which kind it is. Because a good what-if question deserves more than a dramatic guess. It deserves a calculation you can check."
+   },
+   "tr": {
+    "ses": "Ama ne olacağını tahmin etmeyeceğiz. Bugün Ay, yaklaşık üç yüz seksen dört bin kilometre uzakta dönüyor. İşte gerçek ölçekte. Bu düşünce deneyinde onu bu mesafenin yarısına taşıyor, dairesel bir yörüngeye oturtuyor ve başka hiçbir şeyi değiştirmiyoruz. Sonra hesaplıyoruz. Bazı cevaplar basit fizik yasalarından geliyor. Bazıları Güneş, Dünya ve Ay için yaptığımız kendi simülasyonumuzdan. Bazıları ise yalnızca kaba tahmin. Ekrandaki her sayı, hangi türden olduğunu size söyleyecek. Çünkü iyi bir varsayım sorusu, dramatik bir tahminden fazlasını hak eder. Kontrol edebileceğiniz bir hesabı hak eder.",
+    "altyazi": "Ama ne olacağını tahmin etmeyeceğiz. Bugün Ay, yaklaşık 384.400 km uzakta dönüyor. İşte gerçek ölçekte. Bu düşünce deneyinde onu bu mesafenin yarısına taşıyor, dairesel bir yörüngeye oturtuyor ve başka hiçbir şeyi değiştirmiyoruz. Sonra hesaplıyoruz. Bazı cevaplar basit fizik yasalarından geliyor. Bazıları Güneş, Dünya ve Ay için yaptığımız kendi simülasyonumuzdan. Bazıları ise yalnızca kaba tahmin. Ekrandaki her sayı, hangi türden olduğunu size söyleyecek. Çünkü iyi bir varsayım sorusu, dramatik bir tahminden fazlasını hak eder. Kontrol edebileceğiniz bir hesabı hak eder."
+   },
+   "iddialar": [
+    {
+     "anahtar": "mesafe_km.simdi",
+     "deger": 384400,
+     "sinif": "OLCUM"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The rules",
+    "tr": "Kurallar"
+   }
+  },
+  {
+   "id": "gokyuzu",
+   "sahne": "gokyuzu",
+   "muzik_yogunluk": 0.4,
+   "sfx": [
+    {
+     "tur": "tick",
+     "zaman": 2.0
+    }
+   ],
+   "en": {
+    "ses": "Let's start with the sky. Twice as close, the Moon is twice as wide, so it covers four times the area. Today the Moon and the Sun look almost exactly the same size, about half a degree each. Our new Moon spans just over one degree, twice the width of the Sun. A full Moon would also be about four times brighter. Today it gives roughly five to ten hundredths of a lux. Our full Moon would give about two to four tenths of a lux. Still far dimmer than a lit street, but bright enough to cast sharp shadows and to read large print outdoors. There is one more difference you would notice in the first hour. The Moon would cross the sky noticeably faster against the stars, because it would be moving almost one and a half kilometres every second instead of about one.",
+    "altyazi": "Let's start with the sky. Twice as close, the Moon is twice as wide, so it covers 4× the area. Today the Moon and the Sun look almost exactly the same size, about 0.5° each. Our new Moon spans just over 1°, twice the width of the Sun. A full Moon would also be about 4× brighter. Today it gives roughly 0.05–0.1 lux. Our full Moon would give about 0.2–0.4 lux. Still far dimmer than a lit street, but bright enough to cast sharp shadows and to read large print outdoors. There is one more difference you would notice in the first hour. The Moon would cross the sky noticeably faster against the stars, because it would be moving almost 1.5 km every second instead of about 1."
+   },
+   "tr": {
+    "ses": "Gökyüzünden başlayalım. İki kat yakın olan Ay, iki kat geniş görünür; yani dört kat daha fazla alan kaplar. Bugün Ay ile Güneş neredeyse tam olarak aynı boyutta görünür; her biri yaklaşık yarım derece. Yeni Ay'ımız bir dereceyi biraz aşıyor; Güneş'in iki katı genişlikte. Dolunay da yaklaşık dört kat parlak olurdu. Bugün yaklaşık yüzde beş ile yüzde on lüks ışık verir. Bizim dolunayımız ise yaklaşık onda iki ile onda dört lüks verirdi. Aydınlatılmış bir sokaktan hâlâ çok daha karanlık; ama keskin gölgeler düşürmeye ve dışarıda büyük harfleri okumaya yetecek kadar parlak. İlk saatte fark edeceğiniz bir şey daha olurdu. Ay, yıldızların önünde belirgin şekilde daha hızlı ilerlerdi; çünkü saniyede yaklaşık bir kilometre yerine neredeyse bir buçuk kilometre yol alırdı.",
+    "altyazi": "Gökyüzünden başlayalım. İki kat yakın olan Ay, iki kat geniş görünür; yani 4 kat daha fazla alan kaplar. Bugün Ay ile Güneş neredeyse tam olarak aynı boyutta görünür; her biri yaklaşık 0,5°. Yeni Ay'ımız 1°'yi biraz aşıyor; Güneş'in iki katı genişlikte. Dolunay da yaklaşık 4 kat parlak olurdu. Bugün yaklaşık 0,05–0,1 lüks ışık verir. Bizim dolunayımız ise yaklaşık 0,2–0,4 lüks verirdi. Aydınlatılmış bir sokaktan hâlâ çok daha karanlık; ama keskin gölgeler düşürmeye ve dışarıda büyük harfleri okumaya yetecek kadar parlak. İlk saatte fark edeceğiniz bir şey daha olurdu. Ay, yıldızların önünde belirgin şekilde daha hızlı ilerlerdi; çünkü saniyede yaklaşık 1 km yerine neredeyse 1,5 km yol alırdı."
+   },
+   "iddialar": [
+    {
+     "anahtar": "acisal_cap_derece.ay_yeni",
+     "deger": 1.036,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "acisal_cap_derece.gunes",
+     "deger": 0.533,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "dolunay_aydinlatma_luks",
+     "deger": null,
+     "sinif": "OLCEKLEME"
+    },
+    {
+     "anahtar": "yorunge_hizi_kms.yeni",
+     "deger": 1.449,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The sky",
+    "tr": "Gökyüzü"
+   }
+  },
+  {
+   "id": "aydan_bakis",
+   "sahne": "aydan_bakis",
+   "muzik_yogunluk": 0.4,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.3
+    }
+   ],
+   "en": {
+    "ses": "Now flip the view. Imagine standing on the Moon and looking back. Today the Earth hangs in the lunar sky about two degrees wide, almost four times wider than the Moon looks from here. At half the distance it would be almost four degrees across. And because the Moon would still keep the same face towards us, the Earth would still hang in the same place in its sky, never rising and never setting, just turning, slowly showing its continents, twice as large as any astronaut has ever seen it.",
+    "altyazi": "Now flip the view. Imagine standing on the Moon and looking back. Today the Earth hangs in the lunar sky about 2° wide, almost 4× wider than the Moon looks from here. At half the distance it would be almost 4° across. And because the Moon would still keep the same face towards us, the Earth would still hang in the same place in its sky, never rising and never setting, just turning, slowly showing its continents, twice as large as any astronaut has ever seen it."
+   },
+   "tr": {
+    "ses": "Şimdi bakış açısını çevirelim. Ay'da durup geriye baktığınızı düşünün. Bugün Dünya, Ay'ın gökyüzünde yaklaşık iki derece genişliğinde asılı durur; buradan baktığımızda Ay'ın görünenden neredeyse dört kat geniş. Yarı mesafede neredeyse dört derece olurdu. Ay bize yine aynı yüzünü göstermeye devam edeceği için Dünya da onun gökyüzünde hep aynı yerde asılı kalırdı; hiç doğmadan, hiç batmadan, yalnızca dönerek. Kıtalarını yavaşça göstererek, hiçbir astronotun görmediği kadar büyük, iki kat büyük.",
+    "altyazi": "Şimdi bakış açısını çevirelim. Ay'da durup geriye baktığınızı düşünün. Bugün Dünya, Ay'ın gökyüzünde yaklaşık 2° genişliğinde asılı durur; buradan baktığımızda Ay'ın görünenden neredeyse 4 kat geniş. Yarı mesafede neredeyse 4° olurdu. Ay bize yine aynı yüzünü göstermeye devam edeceği için Dünya da onun gökyüzünde hep aynı yerde asılı kalırdı; hiç doğmadan, hiç batmadan, yalnızca dönerek. Kıtalarını yavaşça göstererek, hiçbir astronotun görmediği kadar büyük, iki kat büyük."
+   },
+   "iddialar": [
+    {
+     "anahtar": "dunya_acisal_cap_aydan_derece.simdi",
+     "deger": 1.9,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "dunya_acisal_cap_aydan_derece.yeni",
+     "deger": 3.8,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "gelgit_fizik",
+   "sahne": "gelgit_fizik",
+   "muzik_yogunluk": 0.55,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.3
+    }
+   ],
+   "en": {
+    "ses": "Now the part that matters most: tides. The Moon does not just pull on the Earth. It pulls harder on the side facing it, and less on the far side. That difference stretches the oceans into two bulges, one under the Moon and one on the opposite side. Gravity weakens with the square of distance, but this difference weakens faster, with the cube. So if you halve the distance, the stretching force does not double. It grows eight times. This is not a small correction. It is the single most important number in this whole thought experiment, and almost everything that follows comes from it. Why two bulges, and not one? Picture three swimmers in a line, all falling towards the Moon. The one nearest the Moon falls fastest, the one farthest away falls slowest, and the gap between them grows. The ocean near the Moon is pulled away from the Earth, and the Earth is pulled away from the ocean on the far side. Both sides bulge outwards, and the Earth turns underneath them.",
+    "altyazi": "Now the part that matters most: tides. The Moon does not just pull on the Earth. It pulls harder on the side facing it, and less on the far side. That difference stretches the oceans into two bulges, one under the Moon and one on the opposite side. Gravity weakens with the square of distance, but this difference weakens faster, with the cube. So if you halve the distance, the stretching force does not double. It grows 8×. This is not a small correction. It is the single most important number in this whole thought experiment, and almost everything that follows comes from it. Why two bulges, and not one? Picture three swimmers in a line, all falling towards the Moon. The one nearest the Moon falls fastest, the one farthest away falls slowest, and the gap between them grows. The ocean near the Moon is pulled away from the Earth, and the Earth is pulled away from the ocean on the far side. Both sides bulge outwards, and the Earth turns underneath them."
+   },
+   "tr": {
+    "ses": "Şimdi en önemli kısma gelelim: gelgitler. Ay, Dünya'yı yalnızca çekmez. Kendine bakan tarafı daha güçlü, uzak tarafı daha zayıf çeker. Bu fark okyanusları iki şişkinliğe doğru gerer: biri Ay'ın altında, diğeri tam karşı tarafta. Kütle çekimi mesafenin karesiyle zayıflar; ama bu fark daha hızlı, mesafenin küpüyle zayıflar. Yani mesafeyi yarıya indirirseniz germe kuvveti iki katına çıkmaz. Sekiz kat artar. Bu küçük bir düzeltme değil. Bütün bu düşünce deneyinin en önemli sayısı bu; ardından gelen neredeyse her şey ondan doğuyor. Neden bir değil de iki şişkinlik? Ay'a doğru düşen, bir sıra hâlinde üç yüzücü düşünün. Ay'a en yakın olan en hızlı, en uzaktaki en yavaş düşer ve aralarındaki mesafe açılır. Ay'a yakın okyanus Dünya'dan uzağa çekilir; uzak taraftaysa Dünya okyanustan uzağa çekilir. İki taraf da dışarı doğru şişer ve Dünya bu şişkinliklerin altında döner.",
+    "altyazi": "Şimdi en önemli kısma gelelim: gelgitler. Ay, Dünya'yı yalnızca çekmez. Kendine bakan tarafı daha güçlü, uzak tarafı daha zayıf çeker. Bu fark okyanusları iki şişkinliğe doğru gerer: biri Ay'ın altında, diğeri tam karşı tarafta. Kütle çekimi mesafenin karesiyle zayıflar; ama bu fark daha hızlı, mesafenin küpüyle zayıflar. Yani mesafeyi yarıya indirirseniz germe kuvveti iki katına çıkmaz. 8 kat artar. Bu küçük bir düzeltme değil. Bütün bu düşünce deneyinin en önemli sayısı bu; ardından gelen neredeyse her şey ondan doğuyor. Neden bir değil de iki şişkinlik? Ay'a doğru düşen, bir sıra hâlinde üç yüzücü düşünün. Ay'a en yakın olan en hızlı, en uzaktaki en yavaş düşer ve aralarındaki mesafe açılır. Ay'a yakın okyanus Dünya'dan uzağa çekilir; uzak taraftaysa Dünya okyanustan uzağa çekilir. İki taraf da dışarı doğru şişer ve Dünya bu şişkinliklerin altında döner."
+   },
+   "iddialar": [
+    {
+     "anahtar": "gelgit_kuvveti_kat",
+     "deger": 8,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Tides",
+    "tr": "Gelgitler"
+   }
+  },
+  {
+   "id": "gelgit",
+   "sahne": "gelgit",
+   "muzik_yogunluk": 0.6,
+   "sfx": [
+    {
+     "tur": "tick",
+     "zaman": 3.0
+    }
+   ],
+   "en": {
+    "ses": "How high would the water rise? Physicists use an idealized model: an Earth covered by a single, even ocean, with no continents at all. In that model, the Moon's tide today is about half a metre. With the Moon at half the distance, the same model gives about four point three metres, everywhere along the bulge, twice a day.",
+    "altyazi": "How high would the water rise? Physicists use an idealized model: an Earth covered by a single, even ocean, with no continents at all. In that model, the Moon's tide today is about 0.5 m. With the Moon at half the distance, the same model gives about 4.3 m, everywhere along the bulge, twice a day."
+   },
+   "tr": {
+    "ses": "Su ne kadar yükselirdi? Fizikçiler ideal bir model kullanır: hiç kıtası olmayan, tek ve düzgün bir okyanusla kaplı bir Dünya. Bu modelde Ay'ın bugünkü gelgiti yaklaşık yarım metredir. Ay yarı mesafedeyken aynı model, şişkinlik boyunca her yerde, günde iki kez, yaklaşık dört virgül üç metre veriyor.",
+    "altyazi": "Su ne kadar yükselirdi? Fizikçiler ideal bir model kullanır: hiç kıtası olmayan, tek ve düzgün bir okyanusla kaplı bir Dünya. Bu modelde Ay'ın bugünkü gelgiti yaklaşık 0,5 m'dir. Ay yarı mesafedeyken aynı model, şişkinlik boyunca her yerde, günde iki kez, yaklaşık 4,3 m veriyor."
+   },
+   "iddialar": [
+    {
+     "anahtar": "teorik_gelgit_m.simdi",
+     "deger": 0.535,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "teorik_gelgit_m.yeni",
+     "deger": 4.281,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "kiyilar",
+   "sahne": "kiyilar",
+   "muzik_yogunluk": 0.45,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.3
+    }
+   ],
+   "en": {
+    "ses": "But real coastlines do not follow that simple model, even today. In Canada's Bay of Fundy, the tide can rise more than sixteen metres. In the Mediterranean, it is often just a few tens of centimetres. And in some places in the open ocean, the tide almost disappears. The shape of each sea and its seafloor decides what happens. Predicting the new tide for any single city would need a full ocean model, so we are not going to pretend we know. What we can say is that the force driving every tide on Earth would be eight times stronger.",
+    "altyazi": "But real coastlines do not follow that simple model, even today. In Canada's Bay of Fundy, the tide can rise more than 16 m. In the Mediterranean, it is often just a few tens of centimetres. And in some places in the open ocean, the tide almost disappears. The shape of each sea and its seafloor decides what happens. Predicting the new tide for any single city would need a full ocean model, so we are not going to pretend we know. What we can say is that the force driving every tide on Earth would be 8× stronger."
+   },
+   "tr": {
+    "ses": "Ama gerçek kıyılar bugün bile bu basit modele uymaz. Kanada'daki Fundy Körfezi'nde gelgit on altı metreyi aşabilir. Akdeniz'de ise çoğu zaman yalnızca birkaç on santimetredir. Açık okyanusun bazı noktalarında gelgit neredeyse kaybolur. Ne olacağına her denizin ve deniz tabanının şekli karar verir. Tek bir şehrin yeni gelgitini tahmin etmek tam bir okyanus modeli gerektirir; bu yüzden biliyormuş gibi yapmayacağız. Söyleyebileceğimiz şu: Dünya'daki her gelgiti süren kuvvet sekiz kat güçlü olurdu.",
+    "altyazi": "Ama gerçek kıyılar bugün bile bu basit modele uymaz. Kanada'daki Fundy Körfezi'nde gelgit 16 m'yi aşabilir. Akdeniz'de ise çoğu zaman yalnızca birkaç on santimetredir. Açık okyanusun bazı noktalarında gelgit neredeyse kaybolur. Ne olacağına her denizin ve deniz tabanının şekli karar verir. Tek bir şehrin yeni gelgitini tahmin etmek tam bir okyanus modeli gerektirir; bu yüzden biliyormuş gibi yapmayacağız. Söyleyebileceğimiz şu: Dünya'daki her gelgiti süren kuvvet 8 kat güçlü olurdu."
+   },
+   "iddialar": [
+    {
+     "anahtar": "gelgit_kuvveti_kat",
+     "deger": 8,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "bahar_olu",
+   "sahne": "bahar_olu",
+   "muzik_yogunluk": 0.5,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.3
+    }
+   ],
+   "en": {
+    "ses": "Here is a consequence that surprises most people. Today, the Sun raises tides too. Its tidal pull is almost half as strong as the Moon's. When the Sun and Moon line up, at new and full Moon, their tides add up into big spring tides. When they pull at right angles, we get weak neap tides. That two-week pulse shapes beaches, estuaries and the lives of countless coastal animals. With the Moon at half the distance, the Moon's pull grows eight times, but the Sun's stays the same. The Sun's share drops from about forty-six percent to under six percent. The great rhythm of spring and neap tides would almost vanish. Every tide would be strong, and almost every tide would look the same.",
+    "altyazi": "Here is a consequence that surprises most people. Today, the Sun raises tides too. Its tidal pull is almost half as strong as the Moon's. When the Sun and Moon line up, at new and full Moon, their tides add up into big spring tides. When they pull at right angles, we get weak neap tides. That two-week pulse shapes beaches, estuaries and the lives of countless coastal animals. With the Moon at half the distance, the Moon's pull grows 8×, but the Sun's stays the same. The Sun's share drops from about 46% to under 6%. The great rhythm of spring and neap tides would almost vanish. Every tide would be strong, and almost every tide would look the same."
+   },
+   "tr": {
+    "ses": "İşte çoğu insanı şaşırtan bir sonuç. Bugün Güneş de gelgit oluşturur. Gelgit çekimi Ay'ınkinin neredeyse yarısı kadardır. Güneş ve Ay yeni ayda ve dolunayda hizalandığında gelgitleri toplanır ve büyük bahar gelgitleri oluşur. Dik açıyla çektiklerinde zayıf ölü gelgitler görürüz. Bu iki haftalık nabız kumsalları, haliçleri ve sayısız kıyı canlısının hayatını şekillendirir. Ay yarı mesafedeyken onun çekimi sekiz kat artar, ama Güneş'inki aynı kalır. Güneş'in payı yaklaşık yüzde kırk altıdan yüzde altının altına düşer. Bahar ve ölü gelgitlerin o büyük ritmi neredeyse kaybolurdu. Her gelgit güçlü olurdu ve neredeyse her gelgit birbirinin aynısı gibi görünürdü.",
+    "altyazi": "İşte çoğu insanı şaşırtan bir sonuç. Bugün Güneş de gelgit oluşturur. Gelgit çekimi Ay'ınkinin neredeyse yarısı kadardır. Güneş ve Ay yeni ayda ve dolunayda hizalandığında gelgitleri toplanır ve büyük bahar gelgitleri oluşur. Dik açıyla çektiklerinde zayıf ölü gelgitler görürüz. Bu iki haftalık nabız kumsalları, haliçleri ve sayısız kıyı canlısının hayatını şekillendirir. Ay yarı mesafedeyken onun çekimi 8 kat artar, ama Güneş'inki aynı kalır. Güneş'in payı yaklaşık %46'dan %6'nın altına düşer. Bahar ve ölü gelgitlerin o büyük ritmi neredeyse kaybolurdu. Her gelgit güçlü olurdu ve neredeyse her gelgit birbirinin aynısı gibi görünürdü."
+   },
+   "iddialar": [
+    {
+     "anahtar": "gunes_ay_gelgit_orani.simdi",
+     "deger": 0.459,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "gunes_ay_gelgit_orani.yeni",
+     "deger": 0.0574,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The lost rhythm",
+    "tr": "Kaybolan ritim"
+   }
+  },
+  {
+   "id": "ay_suresi",
+   "sahne": "ay_suresi",
+   "muzik_yogunluk": 0.55,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.5
+    }
+   ],
+   "en": {
+    "ses": "Next, time itself. A closer Moon has to move faster to stay in orbit. Kepler's third law says one lap would take about nine point six five days instead of twenty-seven point three. We checked that with our own simulation, which includes the pull of the Sun. First we tested it on the real Moon: it gives twenty-seven point three zero days, within a fiftieth of a day of the measured value. Then we moved the Moon in. The simulation agrees with Kepler: nine point six five days. And because the Earth also moves around the Sun, the cycle of phases, from full Moon to full Moon, would last about nine point nine days. A month would be shorter than two weeks. Calendars, festivals and even the word month all come from the Moon's rhythm. In this world, that rhythm would run three times faster.",
+    "altyazi": "Next, time itself. A closer Moon has to move faster to stay in orbit. Kepler's third law says one lap would take about 9.65 days instead of 27.3. We checked that with our own simulation, which includes the pull of the Sun. First we tested it on the real Moon: it gives 27.30 days, within a fiftieth of a day of the measured value. Then we moved the Moon in. The simulation agrees with Kepler: 9.65 days. And because the Earth also moves around the Sun, the cycle of phases, from full Moon to full Moon, would last about 9.9 days. A month would be shorter than two weeks. Calendars, festivals and even the word month all come from the Moon's rhythm. In this world, that rhythm would run three times faster."
+   },
+   "tr": {
+    "ses": "Sırada zamanın kendisi var. Daha yakın bir Ay, yörüngede kalmak için daha hızlı hareket etmek zorundadır. Kepler'in üçüncü yasasına göre bir tur, yirmi yedi virgül üç gün yerine yaklaşık dokuz virgül altmış beş gün sürerdi. Bunu Güneş'in çekimini de içeren kendi simülasyonumuzla kontrol ettik. Önce gerçek Ay üzerinde test ettik: simülasyon yirmi yedi virgül otuz gün veriyor; ölçülen değerden bir günün ellide birinden az sapma. Sonra Ay'ı yaklaştırdık. Simülasyon Kepler ile aynı fikirde: dokuz virgül altmış beş gün. Dünya da Güneş'in etrafında döndüğü için evrelerin döngüsü, dolunaydan dolunaya, yaklaşık dokuz virgül dokuz gün sürerdi. Bir ay, iki haftadan kısa olurdu. Takvimler, bayramlar, hatta ay kelimesinin kendisi Ay'ın ritminden gelir. Bu dünyada o ritim üç kat hızlı akardı.",
+    "altyazi": "Sırada zamanın kendisi var. Daha yakın bir Ay, yörüngede kalmak için daha hızlı hareket etmek zorundadır. Kepler'in üçüncü yasasına göre bir tur, 27,3 gün yerine yaklaşık 9,65 gün sürerdi. Bunu Güneş'in çekimini de içeren kendi simülasyonumuzla kontrol ettik. Önce gerçek Ay üzerinde test ettik: simülasyon 27,30 gün veriyor; ölçülen değerden bir günün ellide birinden az sapma. Sonra Ay'ı yaklaştırdık. Simülasyon Kepler ile aynı fikirde: 9,65 gün. Dünya da Güneş'in etrafında döndüğü için evrelerin döngüsü, dolunaydan dolunaya, yaklaşık 9,9 gün sürerdi. Bir ay, iki haftadan kısa olurdu. Takvimler, bayramlar, hatta ay kelimesinin kendisi Ay'ın ritminden gelir. Bu dünyada o ritim üç kat hızlı akardı."
+   },
+   "iddialar": [
+    {
+     "anahtar": "yildiz_ayi_gun.yeni",
+     "deger": 9.65,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "nbody_simdi.donem_ort_gun",
+     "deger": 27.3,
+     "sinif": "SAYISAL"
+    },
+    {
+     "anahtar": "nbody_yeni.donem_ort_gun",
+     "deger": 9.65,
+     "sinif": "SAYISAL"
+    },
+    {
+     "anahtar": "sinodik_ay_gun.yeni",
+     "deger": 9.91,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The month",
+    "tr": "Ay"
+   }
+  },
+  {
+   "id": "gun_ritmi",
+   "sahne": "gun_ritmi",
+   "muzik_yogunluk": 0.5,
+   "sfx": [
+    {
+     "tur": "tick",
+     "zaman": 1.0
+    }
+   ],
+   "en": {
+    "ses": "A faster Moon also changes the rhythm of an ordinary day. Today, the Moon rises about fifty minutes later each day. That is because while the Earth turns once, the Moon moves a little along its orbit, and the Earth has to turn a bit more to catch up. With a Moon that circles three times faster, the Earth has much more catching up to do. Moonrise would come about two hours and forty minutes later every day. The tides follow the same clock. Today, high tides arrive about every twelve hours and twenty-five minutes. In our new world, about every thirteen hours and twenty minutes. Fishermen, sailors and everyone living on a coast would have to learn a completely new timetable.",
+    "altyazi": "A faster Moon also changes the rhythm of an ordinary day. Today, the Moon rises about 50 minutes later each day. That is because while the Earth turns once, the Moon moves a little along its orbit, and the Earth has to turn a bit more to catch up. With a Moon that circles three times faster, the Earth has much more catching up to do. Moonrise would come about 2 h 40 min later every day. The tides follow the same clock. Today, high tides arrive about every 12 h 25 min. In our new world, about every 13 h 20 min. Fishermen, sailors and everyone living on a coast would have to learn a completely new timetable."
+   },
+   "tr": {
+    "ses": "Daha hızlı bir Ay, sıradan bir günün ritmini de değiştirir. Bugün Ay her gün yaklaşık elli dakika geç doğar. Çünkü Dünya bir kez dönerken Ay da yörüngesinde biraz ilerler ve Dünya'nın onu yakalamak için biraz daha dönmesi gerekir. Üç kat hızlı dolanan bir Ay ile Dünya'nın yakalaması gereken yol çok daha fazladır. Ay her gün yaklaşık iki saat kırk dakika geç doğardı. Gelgitler de aynı saati izler. Bugün yüksek sular yaklaşık on iki saat yirmi beş dakikada bir gelir. Yeni dünyamızda ise yaklaşık on üç saat yirmi dakikada bir. Balıkçılar, denizciler ve kıyıda yaşayan herkes bambaşka bir tarife öğrenmek zorunda kalırdı.",
+    "altyazi": "Daha hızlı bir Ay, sıradan bir günün ritmini de değiştirir. Bugün Ay her gün yaklaşık 50 dakika geç doğar. Çünkü Dünya bir kez dönerken Ay da yörüngesinde biraz ilerler ve Dünya'nın onu yakalamak için biraz daha dönmesi gerekir. Üç kat hızlı dolanan bir Ay ile Dünya'nın yakalaması gereken yol çok daha fazladır. Ay her gün yaklaşık 2 sa 40 dk geç doğardı. Gelgitler de aynı saati izler. Bugün yüksek sular yaklaşık 12 sa 25 dk'da bir gelir. Yeni dünyamızda ise yaklaşık 13 sa 20 dk'da bir. Balıkçılar, denizciler ve kıyıda yaşayan herkes bambaşka bir tarife öğrenmek zorunda kalırdı."
+   },
+   "iddialar": [
+    {
+     "anahtar": "ay_dogus_gecikmesi_dk.simdi",
+     "deger": 50.5,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "ay_dogus_gecikmesi_dk.yeni",
+     "deger": 161.6,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "gelgit_araligi_saat.simdi",
+     "deger": 12.421,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "gelgit_araligi_saat.yeni",
+     "deger": 13.347,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The day",
+    "tr": "Gün"
+   }
+  },
+  {
+   "id": "tutulma",
+   "sahne": "tutulma",
+   "muzik_yogunluk": 0.85,
+   "sfx": [
+    {
+     "tur": "impact",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "And then there are eclipses. Today, total solar eclipses are a lucky accident. The Moon is only just big enough to cover the Sun, and when it is a little farther away it cannot, so we get a ring of fire instead. With a Moon twice as close, that ring would never happen again. Every central eclipse would be total. The shadow would be huge, too. Today, the darkest part of the Moon's shadow is at most about two hundred and seventy kilometres wide. We calculated the new one at about seventeen hundred and fifty kilometres. Then we measured it in our own render, pixel by pixel, and got the same answer. Inside that shadow, totality could last around half an hour, compared with less than eight minutes at best today. There is a catch, though. To be inside that shadow you still need the right place and the right moment. The Moon's orbit is tilted, so most months it would still pass above or below the Sun. But when it lined up, an entire country could fall into darkness at once, in the middle of the day. Picture it from the ground. The Sun is not just covered, it is swallowed by a black disc twice its size. The sky turns deep blue, the brightest stars and planets appear, the temperature drops, and around the black disc the Sun's thin outer atmosphere glows like pale silver flames. Today that lasts a few minutes. Here, you could sit inside it for half an hour.",
+    "altyazi": "And then there are eclipses. Today, total solar eclipses are a lucky accident. The Moon is only just big enough to cover the Sun, and when it is a little farther away it cannot, so we get a ring of fire instead. With a Moon twice as close, that ring would never happen again. Every central eclipse would be total. The shadow would be huge, too. Today, the darkest part of the Moon's shadow is at most about 270 km wide. We calculated the new one at about 1,750 km. Then we measured it in our own render, pixel by pixel, and got the same answer. Inside that shadow, totality could last around half an hour, compared with less than 8 minutes at best today. There is a catch, though. To be inside that shadow you still need the right place and the right moment. The Moon's orbit is tilted, so most months it would still pass above or below the Sun. But when it lined up, an entire country could fall into darkness at once, in the middle of the day. Picture it from the ground. The Sun is not just covered, it is swallowed by a black disc twice its size. The sky turns deep blue, the brightest stars and planets appear, the temperature drops, and around the black disc the Sun's thin outer atmosphere glows like pale silver flames. Today that lasts a few minutes. Here, you could sit inside it for half an hour."
+   },
+   "tr": {
+    "ses": "Bir de tutulmalar var. Bugün tam güneş tutulmaları şanslı bir rastlantıdır. Ay, Güneş'i örtmeye ancak yetecek büyüklüktedir; biraz daha uzaktayken örtemez ve bir ateş halkası görürüz. İki kat yakın bir Ay ile o halka bir daha asla görülmezdi. Her merkezi tutulma tam tutulma olurdu. Gölge de devasa olurdu. Bugün Ay'ın gölgesinin en karanlık kısmı en fazla yaklaşık iki yüz yetmiş kilometre genişliğindedir. Yenisini yaklaşık bin yedi yüz elli kilometre olarak hesapladık. Sonra kendi görüntümüzde piksel piksel ölçtük ve aynı sonucu bulduk. O gölgenin içinde tam tutulma, bugün en iyi koşulda sekiz dakikayı bile bulmayan süreye karşılık, yarım saat kadar sürebilirdi. Yine de bir şart var. O gölgenin içinde olmak için hâlâ doğru yerde ve doğru anda bulunmanız gerekir. Ay'ın yörüngesi eğik olduğundan çoğu ay Güneş'in üstünden ya da altından geçerdi. Ama hizalandığında koca bir ülke, günün ortasında bir anda karanlığa gömülebilirdi. Bir de yerden düşünün. Güneş yalnızca örtülmez; iki katı büyüklüğündeki siyah bir disk tarafından yutulur. Gökyüzü koyu maviye döner, en parlak yıldızlar ve gezegenler belirir, sıcaklık düşer ve siyah diskin çevresinde Güneş'in ince dış atmosferi soluk gümüş alevler gibi parlar. Bugün bu birkaç dakika sürer. Burada ise yarım saat boyunca onun içinde oturabilirdiniz.",
+    "altyazi": "Bir de tutulmalar var. Bugün tam güneş tutulmaları şanslı bir rastlantıdır. Ay, Güneş'i örtmeye ancak yetecek büyüklüktedir; biraz daha uzaktayken örtemez ve bir ateş halkası görürüz. İki kat yakın bir Ay ile o halka bir daha asla görülmezdi. Her merkezi tutulma tam tutulma olurdu. Gölge de devasa olurdu. Bugün Ay'ın gölgesinin en karanlık kısmı en fazla yaklaşık 270 km genişliğindedir. Yenisini yaklaşık 1.750 km olarak hesapladık. Sonra kendi görüntümüzde piksel piksel ölçtük ve aynı sonucu bulduk. O gölgenin içinde tam tutulma, bugün en iyi koşulda 8 dakikayı bile bulmayan süreye karşılık, yarım saat kadar sürebilirdi. Yine de bir şart var. O gölgenin içinde olmak için hâlâ doğru yerde ve doğru anda bulunmanız gerekir. Ay'ın yörüngesi eğik olduğundan çoğu ay Güneş'in üstünden ya da altından geçerdi. Ama hizalandığında koca bir ülke, günün ortasında bir anda karanlığa gömülebilirdi. Bir de yerden düşünün. Güneş yalnızca örtülmez; iki katı büyüklüğündeki siyah bir disk tarafından yutulur. Gökyüzü koyu maviye döner, en parlak yıldızlar ve gezegenler belirir, sıcaklık düşer ve siyah diskin çevresinde Güneş'in ince dış atmosferi soluk gümüş alevler gibi parlar. Bugün bu birkaç dakika sürer. Burada ise yarım saat boyunca onun içinde oturabilirdiniz."
+   },
+   "iddialar": [
+    {
+     "anahtar": "tam_tutulma.genislik_km_yeni",
+     "deger": 1749,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "tam_tutulma.sure_dk_yeni",
+     "deger": 31.1,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Eclipses",
+    "tr": "Tutulmalar"
+   }
+  },
+  {
+   "id": "ay_tutulmasi",
+   "sahne": "ay_tutulmasi",
+   "muzik_yogunluk": 0.55,
+   "sfx": [
+    {
+     "tur": "riser",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Lunar eclipses would change as well. That is when the Moon passes through the Earth's shadow and turns a deep copper red. You might expect a closer Moon to spend longer in that shadow. It does sit in a wider part of the shadow. But it also moves much faster. When we run the numbers, the longest total lunar eclipse would last about eighty-nine minutes. Our model gives about a hundred and one minutes for today, close to the real record of about a hundred and seven. So the red Moon would be just as spectacular, only a little shorter, and four times bigger in the sky.",
+    "altyazi": "Lunar eclipses would change as well. That is when the Moon passes through the Earth's shadow and turns a deep copper red. You might expect a closer Moon to spend longer in that shadow. It does sit in a wider part of the shadow. But it also moves much faster. When we run the numbers, the longest total lunar eclipse would last about 89 minutes. Our model gives about 101 minutes for today, close to the real record of about 107. So the red Moon would be just as spectacular, only a little shorter, and 4× bigger in the sky."
+   },
+   "tr": {
+    "ses": "Ay tutulmaları da değişirdi. Ay tutulması, Ay'ın Dünya'nın gölgesinden geçip koyu bakır kırmızısına döndüğü andır. Daha yakın bir Ay'ın bu gölgede daha uzun kalacağını düşünebilirsiniz. Gölgenin daha geniş bir kısmından geçer, evet. Ama çok daha hızlı hareket eder. Hesabı yaptığımızda en uzun tam ay tutulması yaklaşık seksen dokuz dakika sürüyor. Modelimiz bugün için yaklaşık yüz bir dakika veriyor; gerçek rekor ise yaklaşık yüz yedi dakika. Yani kızıl Ay yine aynı derecede görkemli olurdu; sadece biraz daha kısa ve gökyüzünde dört kat büyük.",
+    "altyazi": "Ay tutulmaları da değişirdi. Ay tutulması, Ay'ın Dünya'nın gölgesinden geçip koyu bakır kırmızısına döndüğü andır. Daha yakın bir Ay'ın bu gölgede daha uzun kalacağını düşünebilirsiniz. Gölgenin daha geniş bir kısmından geçer, evet. Ama çok daha hızlı hareket eder. Hesabı yaptığımızda en uzun tam ay tutulması yaklaşık 89 dakika sürüyor. Modelimiz bugün için yaklaşık 101 dakika veriyor; gerçek rekor ise yaklaşık 107 dakika. Yani kızıl Ay yine aynı derecede görkemli olurdu; sadece biraz daha kısa ve gökyüzünde 4 kat büyük."
+   },
+   "iddialar": [
+    {
+     "anahtar": "ay_tutulmasi_tamlik_dk.yeni",
+     "deger": 88.6,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "ay_tutulmasi_tamlik_dk.simdi",
+     "deger": 100.8,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "fren",
+   "sahne": "fren",
+   "muzik_yogunluk": 0.6,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.3
+    }
+   ],
+   "en": {
+    "ses": "Stronger tides come with a hidden cost. As the Earth spins under its tidal bulges, friction drags on it, like a brake. That brake is why our days are slowly getting longer, and why the Moon drifts about three point eight centimetres farther away every year. The braking force grows with the sixth power of closeness, so at half the distance it is roughly sixty times stronger. This part is only an order-of-magnitude estimate. It assumes the oceans lose energy the same way they do today, which they would not exactly. With that warning: days that now lengthen by about two milliseconds per century from tides could lengthen by something like a hundred and fifty. And the Moon could retreat by more than a metre every year, slowly undoing our thought experiment. Where does that energy go? Mostly into the sea itself. Tidal currents rubbing against shallow seafloors turn the Earth's spin into a tiny amount of heat. With eight times stronger tides, those currents would be far stronger, and shallow seas would become the planet's busiest brakes.",
+    "altyazi": "Stronger tides come with a hidden cost. As the Earth spins under its tidal bulges, friction drags on it, like a brake. That brake is why our days are slowly getting longer, and why the Moon drifts about 3.8 cm farther away every year. The braking force grows with the sixth power of closeness, so at half the distance it is roughly 60× stronger. This part is only an order-of-magnitude estimate. It assumes the oceans lose energy the same way they do today, which they would not exactly. With that warning: days that now lengthen by about 2 ms per century from tides could lengthen by something like 150. And the Moon could retreat by more than a metre every year, slowly undoing our thought experiment. Where does that energy go? Mostly into the sea itself. Tidal currents rubbing against shallow seafloors turn the Earth's spin into a tiny amount of heat. With 8× stronger tides, those currents would be far stronger, and shallow seas would become the planet's busiest brakes."
+   },
+   "tr": {
+    "ses": "Daha güçlü gelgitlerin gizli bir bedeli var. Dünya gelgit şişkinliklerinin altında dönerken sürtünme onu bir fren gibi yavaşlatır. Günlerimizin yavaş yavaş uzamasının ve Ay'ın her yıl yaklaşık üç virgül sekiz santimetre uzaklaşmasının nedeni bu frendir. Fren kuvveti yakınlığın altıncı kuvvetiyle artar; yani yarı mesafede kabaca altmış kat güçlüdür. Bu kısım yalnızca büyüklük mertebesinde bir tahmin. Okyanusların enerjiyi bugünkü gibi kaybettiğini varsayıyor; oysa tam olarak öyle olmazdı. Bu uyarıyla: bugün gelgitler yüzünden yüzyılda yaklaşık iki milisaniye uzayan günler, yüz elli milisaniye civarında uzayabilirdi. Ay da her yıl bir metreden fazla uzaklaşarak düşünce deneyimizi yavaş yavaş geri alabilirdi. Peki o enerji nereye gider? Büyük kısmı denizin kendisine. Sığ deniz tabanlarına sürtünen gelgit akıntıları, Dünya'nın dönüşünü çok küçük bir ısıya dönüştürür. Sekiz kat güçlü gelgitlerle bu akıntılar çok daha güçlü olur ve sığ denizler gezegenin en yoğun çalışan frenlerine dönüşürdü.",
+    "altyazi": "Daha güçlü gelgitlerin gizli bir bedeli var. Dünya gelgit şişkinliklerinin altında dönerken sürtünme onu bir fren gibi yavaşlatır. Günlerimizin yavaş yavaş uzamasının ve Ay'ın her yıl yaklaşık 3,8 cm uzaklaşmasının nedeni bu frendir. Fren kuvveti yakınlığın altıncı kuvvetiyle artar; yani yarı mesafede kabaca 60 kat güçlüdür. Bu kısım yalnızca büyüklük mertebesinde bir tahmin. Okyanusların enerjiyi bugünkü gibi kaybettiğini varsayıyor; oysa tam olarak öyle olmazdı. Bu uyarıyla: bugün gelgitler yüzünden yüzyılda yaklaşık 2 ms uzayan günler, 150 ms civarında uzayabilirdi. Ay da her yıl bir metreden fazla uzaklaşarak düşünce deneyimizi yavaş yavaş geri alabilirdi. Peki o enerji nereye gider? Büyük kısmı denizin kendisine. Sığ deniz tabanlarına sürtünen gelgit akıntıları, Dünya'nın dönüşünü çok küçük bir ısıya dönüştürür. 8 kat güçlü gelgitlerle bu akıntılar çok daha güçlü olur ve sığ denizler gezegenin en yoğun çalışan frenlerine dönüşürdü."
+   },
+   "iddialar": [
+    {
+     "anahtar": "gelgit_torku_kat",
+     "deger": 64,
+     "sinif": "OLCEKLEME"
+    },
+    {
+     "anahtar": "gun_uzama_ms_yuzyil",
+     "deger": 147,
+     "sinif": "OLCEKLEME"
+    },
+    {
+     "anahtar": "ay_uzaklasma_m_yil",
+     "deger": 1.72,
+     "sinif": "OLCEKLEME"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The brake",
+    "tr": "Fren"
+   }
+  },
+  {
+   "id": "lazer",
+   "sahne": "lazer",
+   "muzik_yogunluk": 0.45,
+   "sfx": [
+    {
+     "tur": "tick",
+     "zaman": 0.8
+    },
+    {
+     "tur": "tick",
+     "zaman": 3.4
+    }
+   ],
+   "bolum_basligi": {
+    "en": "How we know",
+    "tr": "Nereden biliyoruz"
+   },
+   "en": {
+    "ses": "How do we know the Moon is drifting away at all? On the twenty-first of July, nineteen sixty-nine, the crew of Apollo eleven left a small panel of mirrors on the lunar surface. More followed with Apollo fourteen and fifteen, and two Soviet rovers. Observatories still fire laser pulses at them and time the echo. Today the light takes about two and a half seconds to get there and back. With millimetre precision, those echoes show the Moon moving away by about three point eight centimetres a year. In our thought experiment, the same echo would return in about one point two seconds.",
+    "altyazi": "How do we know the Moon is drifting away at all? On 21 July 1969, the crew of Apollo 11 left a small panel of mirrors on the lunar surface. More followed with Apollo 14 and 15, and two Soviet rovers. Observatories still fire laser pulses at them and time the echo. Today the light takes about 2.5 seconds to get there and back. With millimetre precision, those echoes show the Moon moving away by about 3.8 cm a year. In our thought experiment, the same echo would return in about 1.2 seconds."
+   },
+   "tr": {
+    "ses": "Ay'ın uzaklaştığını nereden biliyoruz? Yirmi bir Temmuz bin dokuz yüz altmış dokuzda Apollo on bir mürettebatı Ay yüzeyine küçük bir ayna paneli bıraktı. Ardından Apollo on dört ve on beş ile iki Sovyet keşif aracı da yansıtıcı bıraktı. Gözlemevleri hâlâ bu aynalara lazer atımları gönderip yankının süresini ölçüyor. Bugün ışığın gidip gelmesi yaklaşık iki buçuk saniye sürüyor. Milimetre hassasiyetindeki bu yankılar, Ay'ın her yıl yaklaşık üç virgül sekiz santimetre uzaklaştığını gösteriyor. Düşünce deneyimizde aynı yankı yaklaşık bir virgül iki saniyede geri dönerdi.",
+    "altyazi": "Ay'ın uzaklaştığını nereden biliyoruz? 21 Temmuz 1969'da Apollo 11 mürettebatı Ay yüzeyine küçük bir ayna paneli bıraktı. Ardından Apollo 14 ve 15 ile iki Sovyet keşif aracı da yansıtıcı bıraktı. Gözlemevleri hâlâ bu aynalara lazer atımları gönderip yankının süresini ölçüyor. Bugün ışığın gidip gelmesi yaklaşık 2,5 saniye sürüyor. Milimetre hassasiyetindeki bu yankılar, Ay'ın her yıl yaklaşık 3,8 cm uzaklaştığını gösteriyor. Düşünce deneyimizde aynı yankı yaklaşık 1,2 saniyede geri dönerdi."
+   },
+   "iddialar": [
+    {
+     "anahtar": "lazer_gidis_donus_sn.simdi",
+     "deger": 2.51,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "lazer_gidis_donus_sn.yeni",
+     "deger": 1.228,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "guvenlik",
+   "sahne": "guvenlik",
+   "muzik_yogunluk": 0.4,
+   "sfx": [
+    {
+     "tur": "tick",
+     "zaman": 1.0
+    }
+   ],
+   "en": {
+    "ses": "Could the Moon break apart, or crash into us? No. A moon is only torn apart by tides inside a limit called the Roche limit, which for our Moon is somewhere between ten and eighteen thousand kilometres. Our new orbit is ten times farther out. It also sits comfortably inside the region where Earth's gravity beats the Sun's. In our simulation, over two months, the distance stayed between about one hundred and ninety-one thousand eight hundred and one hundred and ninety-two thousand six hundred kilometres. A closer Moon would be strange, but stable.",
+    "altyazi": "Could the Moon break apart, or crash into us? No. A moon is only torn apart by tides inside a limit called the Roche limit, which for our Moon is somewhere between 9,500 and 18,400 km. Our new orbit is 10× farther out. It also sits comfortably inside the region where Earth's gravity beats the Sun's. In our simulation, over two months, the distance stayed between about 191,800 and 192,600 km. A closer Moon would be strange, but stable."
+   },
+   "tr": {
+    "ses": "Ay parçalanabilir mi, ya da üzerimize düşebilir mi? Hayır. Bir uydu, gelgit kuvvetiyle ancak Roche sınırı denen bir mesafenin içinde parçalanır; bizim Ay için bu sınır on ile on sekiz bin kilometre arasında bir yerdedir. Yeni yörüngemiz bunun on kat dışında. Ayrıca Dünya'nın çekiminin Güneş'inkini yendiği bölgenin rahatça içinde kalıyor. Simülasyonumuzda iki ay boyunca mesafe yaklaşık yüz doksan bir bin sekiz yüz ile yüz doksan iki bin altı yüz kilometre arasında kaldı. Daha yakın bir Ay tuhaf olurdu, ama kararlı.",
+    "altyazi": "Ay parçalanabilir mi, ya da üzerimize düşebilir mi? Hayır. Bir uydu, gelgit kuvvetiyle ancak Roche sınırı denen bir mesafenin içinde parçalanır; bizim Ay için bu sınır 9.500 ile 18.400 km arasında bir yerdedir. Yeni yörüngemiz bunun 10 kat dışında. Ayrıca Dünya'nın çekiminin Güneş'inkini yendiği bölgenin rahatça içinde kalıyor. Simülasyonumuzda iki ay boyunca mesafe yaklaşık 191.800 ile 192.600 km arasında kaldı. Daha yakın bir Ay tuhaf olurdu, ama kararlı."
+   },
+   "iddialar": [
+    {
+     "anahtar": "roche_km.akiskan",
+     "deger": 18365,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "nbody_yeni.r_min_km",
+     "deger": 191763,
+     "sinif": "SAYISAL"
+    },
+    {
+     "anahtar": "nbody_yeni.r_max_km",
+     "deger": 192572,
+     "sinif": "SAYISAL"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Is it safe?",
+    "tr": "Güvenli mi?"
+   }
+  },
+  {
+   "id": "nasil",
+   "sahne": "nasil",
+   "muzik_yogunluk": 0.4,
+   "sfx": [
+    {
+     "tur": "tick",
+     "zaman": 0.5
+    }
+   ],
+   "bolum_basligi": {
+    "en": "How we calculated",
+    "tr": "Nasıl hesapladık"
+   },
+   "en": {
+    "ses": "A quick word on how we did this, because you should not have to take our word for it. Our simulation moves the Sun, the Earth and the Moon in small steps of five minutes, using a method that keeps energy from drifting. Over two months of simulated time, the total energy changed by less than one part in a hundred trillion. Before trusting it, we tested every model against independent measurements: the length of today's month, the height of the ideal tide, the widest total eclipse, the fifty-minute moonrise delay, the laser echo time. Nineteen tests, nineteen passes. Even the eclipse shadow you saw was measured in the final image and matched the calculation within a tenth of a percent.",
+    "altyazi": "A quick word on how we did this, because you should not have to take our word for it. Our simulation moves the Sun, the Earth and the Moon in small steps of 5 minutes, using a method that keeps energy from drifting. Over two months of simulated time, the total energy changed by less than one part in a hundred trillion. Before trusting it, we tested every model against independent measurements: the length of today's month, the height of the ideal tide, the widest total eclipse, the 50-minute moonrise delay, the laser echo time. 19 tests, 19 passes. Even the eclipse shadow you saw was measured in the final image and matched the calculation within a tenth of a percent."
+   },
+   "tr": {
+    "ses": "Bunu nasıl yaptığımıza kısaca değinelim; çünkü sözümüze güvenmek zorunda kalmamalısınız. Simülasyonumuz Güneş'i, Dünya'yı ve Ay'ı beşer dakikalık küçük adımlarla, enerjinin kaymasını önleyen bir yöntemle hareket ettiriyor. İki aylık simülasyon süresi boyunca toplam enerji yüz trilyonda birden az değişti. Ona güvenmeden önce her modeli bağımsız ölçümlerle test ettik: bugünkü ayın uzunluğu, ideal gelgitin yüksekliği, en geniş tam tutulma, elli dakikalık ay doğuşu gecikmesi, lazer yankısının süresi. On dokuz test, on dokuzu da başarılı. Gördüğünüz tutulma gölgesini bile son görüntüde ölçtük; hesapla binde bir içinde uyuştu.",
+    "altyazi": "Bunu nasıl yaptığımıza kısaca değinelim; çünkü sözümüze güvenmek zorunda kalmamalısınız. Simülasyonumuz Güneş'i, Dünya'yı ve Ay'ı 5'er dakikalık küçük adımlarla, enerjinin kaymasını önleyen bir yöntemle hareket ettiriyor. İki aylık simülasyon süresi boyunca toplam enerji yüz trilyonda birden az değişti. Ona güvenmeden önce her modeli bağımsız ölçümlerle test ettik: bugünkü ayın uzunluğu, ideal gelgitin yüksekliği, en geniş tam tutulma, 50 dakikalık ay doğuşu gecikmesi, lazer yankısının süresi. 19 test, 19'u da başarılı. Gördüğünüz tutulma gölgesini bile son görüntüde ölçtük; hesapla binde bir içinde uyuştu."
+   },
+   "iddialar": []
+  },
+  {
+   "id": "modellenmeyen",
+   "sahne": "modellenmeyen",
+   "muzik_yogunluk": 0.35,
+   "sfx": [
+    {
+     "tur": "tick",
+     "zaman": 0.5
+    }
+   ],
+   "en": {
+    "ses": "There is a lot we did not model. How each coastline would flood. Whether the stronger pull on the Earth's crust would trigger more earthquakes. What brighter nights would do to animals that rely on darkness. Some of these effects could be large. But they need models we have not built and tested yet, and we would rather show you nothing than show you a number we made up.",
+    "altyazi": "There is a lot we did not model. How each coastline would flood. Whether the stronger pull on the Earth's crust would trigger more earthquakes. What brighter nights would do to animals that rely on darkness. Some of these effects could be large. But they need models we have not built and tested yet, and we would rather show you nothing than show you a number we made up."
+   },
+   "tr": {
+    "ses": "Modellemediğimiz çok şey var. Her kıyının nasıl sular altında kalacağı. Yer kabuğu üzerindeki daha güçlü çekimin daha fazla depremi tetikleyip tetiklemeyeceği. Daha parlak gecelerin karanlığa ihtiyaç duyan hayvanlara ne yapacağı. Bu etkilerin bazıları büyük olabilir. Ama henüz kurup test etmediğimiz modeller gerektiriyor; size uydurduğumuz bir sayı göstermektense hiçbir şey göstermemeyi tercih ederiz.",
+    "altyazi": "Modellemediğimiz çok şey var. Her kıyının nasıl sular altında kalacağı. Yer kabuğu üzerindeki daha güçlü çekimin daha fazla depremi tetikleyip tetiklemeyeceği. Daha parlak gecelerin karanlığa ihtiyaç duyan hayvanlara ne yapacağı. Bu etkilerin bazıları büyük olabilir. Ama henüz kurup test etmediğimiz modeller gerektiriyor; size uydurduğumuz bir sayı göstermektense hiçbir şey göstermemeyi tercih ederiz."
+   },
+   "iddialar": [],
+   "bolum_basligi": {
+    "en": "What we did not model",
+    "tr": "Modellemediklerimiz"
+   }
+  },
+  {
+   "id": "kapanis",
+   "sahne": "kapanis",
+   "muzik_yogunluk": 0.45,
+   "sfx": [
+    {
+     "tur": "riser",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "So here is our Moon at half the distance. Four times bigger in the sky. Eight times the tidal force. A month of less than ten days. Total eclipses a thousand seven hundred kilometres wide, lasting half an hour. Tides that would lose their spring and neap rhythm, and a moonrise almost three hours later every day. And a brake that would slowly push it back out. Every number in this video was calculated, simulated, or clearly marked as an estimate. The assumptions and sources are in the description. What should we calculate next?",
+    "altyazi": "So here is our Moon at half the distance. 4× bigger in the sky. 8× the tidal force. A month of less than 10 days. Total eclipses 1,700 km wide, lasting half an hour. Tides that would lose their spring and neap rhythm, and a moonrise almost 3 hours later every day. And a brake that would slowly push it back out. Every number in this video was calculated, simulated, or clearly marked as an estimate. The assumptions and sources are in the description. What should we calculate next?"
+   },
+   "tr": {
+    "ses": "İşte yarı mesafedeki Ay'ımız. Gökyüzünde dört kat büyük. Sekiz kat gelgit kuvveti. On günden kısa bir ay. Bin yedi yüz kilometre genişliğinde, yarım saat süren tam tutulmalar. Bahar ve ölü ritmini yitiren gelgitler ve her gün neredeyse üç saat geç doğan bir Ay. Ve onu yavaş yavaş geri itecek bir fren. Bu videodaki her sayı hesaplandı, simüle edildi ya da açıkça tahmin olarak işaretlendi. Varsayımlar ve kaynaklar açıklamada. Sırada neyi hesaplayalım?",
+    "altyazi": "İşte yarı mesafedeki Ay'ımız. Gökyüzünde 4 kat büyük. 8 kat gelgit kuvveti. 10 günden kısa bir ay. 1.700 km genişliğinde, yarım saat süren tam tutulmalar. Bahar ve ölü ritmini yitiren gelgitler ve her gün neredeyse 3 saat geç doğan bir Ay. Ve onu yavaş yavaş geri itecek bir fren. Bu videodaki her sayı hesaplandı, simüle edildi ya da açıkça tahmin olarak işaretlendi. Varsayımlar ve kaynaklar açıklamada. Sırada neyi hesaplayalım?"
+   },
+   "iddialar": [
+    {
+     "anahtar": "gorunur_alan_kat",
+     "deger": 4,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "gelgit_kuvveti_kat",
+     "deger": 8,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Summary",
+    "tr": "Özet"
+   }
+  }
+ ]
+}
