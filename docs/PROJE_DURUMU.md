@@ -105,7 +105,7 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 ## Araştırma kayıtları (30.11)
 - **Gerçek günlük araştırma (bülten `bulten_20261130_091449`, 09:14 TR):** kriter `aday_kaydi_20261130T061509Z`;
   kararlar tur 1 `karar_20261130T061930Z`, tur 2 (seçim bazında) `karar_20261130T062032Z`. Derin: Espanyol–Getafe,
-  Casa Pia–Braga, Cagliari–Milan, Lecce–Atalanta, Benfica–Famalicão. Kesin ilk 11 turu (T−60) yapılmadı. Tur 3 `karar_20261130T062515Z`: 4 maç dondu; Lecce 0 gol model %43.7 vs başabaş %36.5 ama market kalibrasyon kapsamı dışında → karar kaydında 'hesaplanamaz'; Atalanta savunma eksikleri modelde yok.
+  Casa Pia–Braga, Cagliari–Milan, Lecce–Atalanta, Benfica–Famalicão. Kesin ilk 11 turu (T−60) yapılmadı. Tur 3 `karar_20261130T062515Z`: 4 maç dondu; Lecce 0 gol model %43.7 vs başabaş %36.5 ama market kalibrasyon kapsamı dışında → karar kaydında 'hesaplanamaz'; Atalanta savunma eksikleri modelde yok. Tur 4 `karar_20261130T062558Z` (fiyat karşılaştırmasıyla aynı bülten 09:24): Lecce 0 gol p=%43.7 (E3) → 'model güncel değil'; Getafe 0 gol ve Casa Pia 0 gol marketleri kalibre model marketiyle eşlenmiyor → hesaplanamaz. Ders: karar seçimi, karşılaştırmanın yapıldığı bültene bağlanmalı (karsilastir yeni bülten çekebilir).
 - Kriter: `output/kararlar/2026-11-30/aday_kaydi_20261129T230441Z.json`; kararlar: tur 1 `karar_20261129T231103Z`,
   tur 2 `karar_20261129T231153Z`, tur 3 `karar_20261130T014708Z` (FotMob verili 6 maç).
 - FotMob maç verileri (kapalı kaynak, yalnızca arşiv): `output/arastirma/veri/fotmob_*_20261130T*.json`.
