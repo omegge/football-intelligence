@@ -189,7 +189,7 @@ def main():
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ac", "1", "-ar", str(SR), r48], check=True)
             with wave.open(r48) as w: x = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float32) / 32767
             pay_on = on if i == 0 else ara / 2
-            if b.get("bolum_basligi"): pay_on += 1.8  # bölüm kartı için nefes
+            if b.get("bolum_basligi"): pay_on += 2.6  # bölüm kartı için nefes
             pay_son = son_pay if i == len(sen["bolumler"]) - 1 else ara / 2
             seg = np.concatenate([np.zeros(int(pay_on * SR)), x, np.zeros(int(pay_son * SR))])
             bolumler.append({"id": b["id"], "sahne": b.get("sahne", b["id"]), "baslik": (b.get("bolum_basligi") or {}).get(a.dil),
