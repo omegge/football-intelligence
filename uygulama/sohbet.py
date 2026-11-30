@@ -788,6 +788,32 @@ def otomatik_esleme(gun: str | None, uygula_: bool) -> int:
     return 0
 
 
+def sonuc_komutu(gun: str | None) -> int:
+    """Maç sonrası: günün en son karar turundaki seçimler gerçekleşen skorla (ayrı kayıt; karar kaydı değişmez)."""
+    import glob
+    from . import sonuc as SO
+    gun = _gun(gun)
+    ak = sorted(glob.glob(str(V.OUTPUT / "kararlar" / gun / "aday_kaydi_2*.json")))
+    eslesme = {}
+    for y in ak:
+        for m in json.loads(Path(y).read_text(encoding="utf-8"))["maclar"]:
+            d = (m["kriterler"].get("takim_eslemesi_fd") or {})
+            if d.get("durum") == "var":
+                eslesme[m["kod"]] = (d["deger"]["ev"], d["deger"]["dep"])
+    sk = V.guncel_klasorleri()[0]
+    fd = [m for y in sk.glob("*.json") if y.name != "rapor.json" for m in V._json(y)]
+    r = SO.degerlendir(gun, fd, eslesme)
+    _yaz(f"## Maç sonrası seçim sonuçları — {gun} · fd `{sk.name}` · `{Path(r['_yol']).relative_to(V.KOK)}` · SHA `{r['_sha256'][:12]}…`")
+    _yaz("> Karar kayıtları değiştirilmedi. Korner/kart: maç istatistiği gelince (co.uk) değerlendirilir. Küçük örneklem.\n")
+    _yaz("| Maç | Seçim | Karar | Oran | Skor (İY) | Sonuç |")
+    _yaz("|---|---|---|---|---|---|")
+    for x in r["satirlar"]:
+        _yaz(f"| {x['karsilasma']} | {x['market']} — {x['secenek']} | {x['karar']} | {x['oran']} | "
+             f"{'-'.join(map(str, x['skor'])) if x.get('skor') else '—'}"
+             f"{' (' + '-'.join(map(str, x['iy'])) + ')' if x.get('iy') else ''} | {x['sonuc']} |")
+    return 0
+
+
 def couk_onay(oneri: str, lig: str) -> int:
     """YALNIZCA kullanıcı açıkça onayladığında çalıştırılır."""
     from . import couk_kimlik as CK
@@ -1000,6 +1026,7 @@ def main(argv=None) -> int:
         alt.add_parser(ad).add_argument("ifade")
     p = alt.add_parser("karsilastir"); p.add_argument("ifade"); p.add_argument("--zorla-cekim", action="store_true")
     alt.add_parser("haber-kaydet").add_argument("dosya")
+    p = alt.add_parser("sonuc"); p.add_argument("--gun")
     p = alt.add_parser("otomatik-esleme"); p.add_argument("--gun"); p.add_argument("--uygula", action="store_true")
     p = alt.add_parser("surpriz-tara"); p.add_argument("--gun-sayisi", type=int, default=7)
     p = alt.add_parser("surpriz-kaydet"); p.add_argument("dosya")
@@ -1024,7 +1051,7 @@ def main(argv=None) -> int:
             "haber-kaydet": lambda: haber_kaydet(x.dosya), "performans": performans,
             "aday": lambda: aday(x.gun, x.kod, x.kesim), "couk-oneri": lambda: couk_oneri(x.gun),
             "surpriz-tara": lambda: surpriz_tara(x.gun_sayisi),
-            "otomatik-esleme": lambda: otomatik_esleme(x.gun, x.uygula), "surpriz-kaydet": lambda: surpriz_kaydet(x.dosya),
+            "otomatik-esleme": lambda: otomatik_esleme(x.gun, x.uygula), "sonuc": lambda: sonuc_komutu(x.gun), "surpriz-kaydet": lambda: surpriz_kaydet(x.dosya),
             "surpriz-hafiza": surpriz_hafiza,
             "couk-dogrula": lambda: couk_dogrula(x.oneri, x.kanit),
             "couk-onay": lambda: couk_onay(x.oneri, x.lig), "karar-kaydet": lambda: karar_kaydet(x.dosya),
