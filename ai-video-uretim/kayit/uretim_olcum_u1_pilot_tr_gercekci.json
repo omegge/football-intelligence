@@ -2,26 +2,26 @@
  "asamalar": [
   {
    "asama": "tts",
-   "duvar_sn": 876.8,
-   "cpu_sn": 2046.2,
-   "tepe_rss_mb_cocuk": 6740
+   "duvar_sn": 521.7,
+   "cpu_sn": 1968.7,
+   "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "tts_kalite_kapisi",
-   "duvar_sn": 641.1,
-   "cpu_sn": 1905.7,
+   "duvar_sn": 755.7,
+   "cpu_sn": 2608.2,
    "tepe_rss_mb_cocuk": 6740
   },
   {
    "asama": "zamanlama_ve_birlestirme",
-   "duvar_sn": 0.8,
-   "cpu_sn": 0.8,
+   "duvar_sn": 1.0,
+   "cpu_sn": 1.0,
    "tepe_rss_mb_cocuk": 6740
   },
   {
    "asama": "whisper_hizalama",
-   "duvar_sn": 26.3,
-   "cpu_sn": 57.6,
+   "duvar_sn": 28.3,
+   "cpu_sn": 61.3,
    "tepe_rss_mb_cocuk": 6740
   },
   {
@@ -32,26 +32,14 @@
   },
   {
    "asama": "muzik_sfx",
-   "duvar_sn": 9.5,
-   "cpu_sn": 9.4,
+   "duvar_sn": 9.1,
+   "cpu_sn": 9.0,
    "tepe_rss_mb_cocuk": 6740
   },
   {
    "asama": "miks_loudness",
-   "duvar_sn": 9.9,
-   "cpu_sn": 9.8,
-   "tepe_rss_mb_cocuk": 6740
-  },
-  {
-   "asama": "render",
-   "duvar_sn": 881.4,
-   "cpu_sn": 282.8,
-   "tepe_rss_mb_cocuk": 6740
-  },
-  {
-   "asama": "mux",
-   "duvar_sn": 5.8,
-   "cpu_sn": 5.8,
+   "duvar_sn": 9.7,
+   "cpu_sn": 9.7,
    "tepe_rss_mb_cocuk": 6740
   }
  ],
@@ -59,85 +47,266 @@
  "dil": "tr",
  "motor": "chatterbox",
  "ses": "klon_lewis",
- "basla": "2026-11-30T20:18:44",
+ "basla": "2026-11-30T21:01:13",
  "tts_kalite": {
   "kanca": [
    {
-    "tohum": 0,
-    "wer": 0.111
+    "cumle": "Bu gece Ay, olması gerekenden iki kat ya",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0
+     }
+    ]
    },
    {
-    "tohum": 1,
-    "wer": 0.056
+    "cumle": "Dört kat büyük görünüyor.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0
+     }
+    ]
+   },
+   {
+    "cumle": "Ve bu, işin en az tuhaf kısmı.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.286
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0
+     }
+    ]
    }
   ],
   "olcek": [
    {
-    "tohum": 0,
-    "wer": 0.0
+    "cumle": "Bugün Ay, üç yüz seksen dört bin kilomet",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.2
+     },
+     {
+      "tohum": 1,
+      "wer": 0.2
+     },
+     {
+      "tohum": 2,
+      "wer": 0.0
+     }
+    ]
+   },
+   {
+    "cumle": "Onu bu mesafenin yarısına taşıyoruz; ger",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.1
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0
+     }
+    ]
    }
   ],
   "gelgit": [
    {
-    "tohum": 0,
-    "wer": 0.061
+    "cumle": "Gelgit çekimi, yakınlığın küpüyle artar;",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.4
+     },
+     {
+      "tohum": 1,
+      "wer": 0.4
+     },
+     {
+      "tohum": 2,
+      "wer": 0.5
+     },
+     {
+      "tohum": 3,
+      "wer": 0.4
+     }
+    ]
+   },
+   {
+    "cumle": "Kıtaların olmadığı ideal bir okyanusta a",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0
+     }
+    ]
+   },
+   {
+    "cumle": "Gerçek kıyılar çok farklı tepki verirdi ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0
+     }
+    ]
    }
   ],
   "ay_suresi": [
    {
-    "tohum": 0,
-    "wer": 0.0
+    "cumle": "Ay etrafımızda da hızla dönerdi.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0
+     }
+    ]
+   },
+   {
+    "cumle": "Güneş, Dünya ve Ay simülasyonumuz, her d",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0
+     }
+    ]
+   },
+   {
+    "cumle": "Bir ay, on günden kısa sürerdi.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.5
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0
+     }
+    ]
    }
   ],
   "tutulma": [
    {
-    "tohum": 0,
-    "wer": 0.037
+    "cumle": "Güneş tutulmaları da tamamen değişirdi.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0
+     }
+    ]
+   },
+   {
+    "cumle": "Bugün Ay'ın Dünya üzerindeki tam gölgesi",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.1
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0
+     }
+    ]
+   },
+   {
+    "cumle": "İki kat yakında, yaklaşık bin yedi yüz k",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.083
+     },
+     {
+      "tohum": 1,
+      "wer": 0.25
+     },
+     {
+      "tohum": 2,
+      "wer": 0.083
+     },
+     {
+      "tohum": 3,
+      "wer": 0.0
+     }
+    ]
    }
   ],
   "fren": [
    {
-    "tohum": 0,
-    "wer": 0.231
+    "cumle": "Ama güçlenen gelgitler bir fren gibi de ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.143
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0
+     }
+    ]
    },
    {
-    "tohum": 1,
-    "wer": 0.115
-   },
-   {
-    "tohum": 2,
-    "wer": 0.231
-   },
-   {
-    "tohum": 3,
-    "wer": 0.115
+    "cumle": "Kabaca altmış kat daha fazla gelgit sürt",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.105
+     },
+     {
+      "tohum": 1,
+      "wer": 0.211
+     },
+     {
+      "tohum": 2,
+      "wer": 0.158
+     },
+     {
+      "tohum": 3,
+      "wer": 0.105
+     }
+    ]
    }
   ],
   "kapanis": [
    {
-    "tohum": 0,
-    "wer": 0.267
+    "cumle": "Bu videodaki her sayı hesaplandı ya da s",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0
+     }
+    ]
    },
    {
-    "tohum": 1,
-    "wer": 0.133
-   },
-   {
-    "tohum": 2,
-    "wer": 0.4
-   },
-   {
-    "tohum": 3,
-    "wer": 0.133
+    "cumle": "Varsayımlar ve kaynaklar açıklamada yer ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.333
+     },
+     {
+      "tohum": 1,
+      "wer": 0.167
+     },
+     {
+      "tohum": 2,
+      "wer": 0.333
+     },
+     {
+      "tohum": 3,
+      "wer": 0.333
+     }
+    ]
    }
   ]
  },
  "ses_olcum": {
   "lufs": -14.4,
   "tepe_dbfs": -1.5,
-  "lra": 6.4
+  "lra": 6.6
  },
- "cikti": "out/u1_pilot_tr/u1_pilot_tr_gercekci.mp4",
- "toplam_duvar_sn": 2451.7,
- "video_sn": 115.46
+ "toplam_duvar_sn": 1325.5,
+ "video_sn": 108.4
 }

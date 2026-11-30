@@ -80,6 +80,17 @@ def wer(ref, hyp, dil):
     return d[len(h)] / max(1, len(r))
 
 
+def cer(ref, hyp, dil):
+    """Karakter hata oranı (boşluk ve noktalama yok sayılır): kelime bölünmelerine duyarsız."""
+    r = re.sub(r"[^\w]", "", norm_cumle(ref, dil)); h = re.sub(r"[^\w]", "", norm_cumle(hyp, dil))
+    d = list(range(len(h) + 1))
+    for i in range(1, len(r) + 1):
+        onceki, d[0] = d[0], i
+        for j in range(1, len(h) + 1):
+            g = d[j]; d[j] = min(d[j] + 1, d[j - 1] + 1, onceki + (r[i - 1] != h[j - 1])); onceki = g
+    return d[len(h)] / max(1, len(r))
+
+
 def norm_cumle(s, dil):
     s = s.replace("’", "'")
     s = s.replace("I", "ı").replace("İ", "i").lower() if dil == "tr" else s.lower()
@@ -142,14 +153,17 @@ def main():
     with Asama("tts_kalite_kapisi"):
         esik = 0.08; kalite = {}
         duy = dinle([x["cikti"] for x in hepsi])
-        for x, h in zip(hepsi, duy): x["wer"] = wer(x["ref"], h, a.dil); x["denemeler"] = [{"tohum": 0, "wer": round(x["wer"], 3)}]
+        def puan(x, h):
+            w = min(wer(x["ref"], h, a.dil), wer(x["metin"], h, a.dil))
+            return 0.0 if cer(x["metin"], h, a.dil) <= 0.03 else w
+        for x, h in zip(hepsi, duy): x["wer"] = puan(x, h); x["denemeler"] = [{"tohum": 0, "wer": round(x["wer"], 3), "duyulan": h}]
         for tur in (1, 2, 3):
             kotu = [x for x in hepsi if x["wer"] > esik] if a.motor == "chatterbox" else []
             if not kotu: break
             adaylar = [{"metin": x["metin"], "cikti": x["cikti"].replace(".wav", f"_t{tur}.wav"), "tohum": tur} for x in kotu]
             toplu_uret(adaylar)
             for x, ad, h in zip(kotu, adaylar, dinle([y["cikti"] for y in adaylar])):
-                w2 = wer(x["ref"], h, a.dil); x["denemeler"].append({"tohum": tur, "wer": round(w2, 3)})
+                w2 = puan(x, h); x["denemeler"].append({"tohum": tur, "wer": round(w2, 3), "duyulan": h})
                 if w2 < x["wer"]: os.replace(ad["cikti"], x["cikti"]); x["wer"] = w2
         for bid, v in parcalar.items():
             kalite[bid] = [{"cumle": x["ref"][:40], "denemeler": x["denemeler"]} for x in v]
