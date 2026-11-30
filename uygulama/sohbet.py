@@ -18,6 +18,7 @@ Proje kökünden:  PYTHONPATH=lib python3 -m uygulama.sohbet <komut> [seçenekle
   surpriz     KOD                                   sürpriz bağlamı: bağımsız favori, tarihsel taban oranları, pilot bulguları
   haber-kaydet DOSYA.json                           sohbette yapılan araştırmayı haber katmanına kaydet (doğrulama seviyeleriyle)
   couk-oneri  [--gun]                             co.uk fikstür hizalaması → onay bekleyen eşleme önerileri
+  couk-dogrula --oneri DOSYA                      öneri başına onay öncesi 6 denetim (onaylamaz)
   couk-onay   --oneri DOSYA --lig "LİG"           (yalnızca kullanıcı onayıyla) co.uk lig+takım eşlemesini onaylar
   aday        [--gun] [--kod KOD] [--kesim ISO]     bütün günlük bültenin oransız kriter kaydı (puan yok; değiştirilemez dosya)
   karar-kaydet DOSYA.json                           araştırma kararlarını + kanıt ilişkilerini doğrula, değiştirilemez kayda yaz
@@ -658,6 +659,44 @@ def couk_oneri(gun: str | None) -> int:
     return 0
 
 
+def couk_dogrula(oneri: str) -> int:
+    """Öneri dosyasındaki her maç için onay öncesi 6 denetim → değiştirilemez doğrulama dosyası; hiçbir şey onaylanmaz."""
+    import hashlib
+    from . import couk_kimlik as CK, couk_veri as C
+    o = json.loads(Path(oneri).read_text(encoding="utf-8"))
+    tum: dict = {}
+    for b in V.bultenler():
+        for m in V.bulten_maclari(b):
+            tum.setdefault(m["kod"], m)
+    sk = V.guncel_klasorleri()
+    fh, fm = {}, {}
+    for fdk, cl in C.FD_KOD.items():
+        y = next((k / f"{fdk}.json" for k in sk if (k / f"{fdk}.json").exists()), None)
+        if y:
+            fd = V._json(y)
+            fh[cl], fm[cl] = C.lig_paketi(fdk, fd)["harita"], fd
+    r = CK.onay_oncesi_dogrulama(o, list(tum.values()), fd_haritalari=fh, fd_maclari=fm)
+    r["oneri_dosyasi"] = Path(oneri).name
+    b = json.dumps(r, ensure_ascii=False, sort_keys=True, indent=1).encode()
+    yol = V.OUTPUT / "arastirma" / "veri" / f"couk_onay_oncesi_{datetime.now(timezone.utc):%Y%m%dT%H%M%SZ}.json"
+    with open(yol, "xb") as f:
+        f.write(b)
+    _yaz(f"## Onay öncesi doğrulama · `{yol.relative_to(V.KOK)}` · SHA `{hashlib.sha256(b).hexdigest()[:12]}…`")
+    _yaz("> Denetimler: lig/sezon/ülke · zaman+yön · çoklu aday · benzersiz kimlik · tarihsel skor/rakip · çelişki/eksik. "
+         "Onaya hazır ≠ onaylı.\n")
+    for durum in ("onaya_hazir", "bekliyor"):
+        z = [x for x in r["satirlar"] if x["sonuc"] == durum]
+        _yaz(f"**{'Onaya hazır' if durum == 'onaya_hazir' else 'Bekliyor'} ({len(z)})**")
+        for x in z:
+            t = x["denetimler"]["tarihsel_tutarlilik"]
+            _yaz(f"- {x['lig']} · {x['karsilasma']} → co.uk {x['couk_lig']} `{x['couk']}`"
+                 + (f" → fd `{x['fd']['ev']}` / `{x['fd']['dep']}`" if x.get("fd") else "")
+                 + (f" · eksik: {', '.join(x['nedenler'])}" if x["nedenler"] else "")
+                 + f" · fd fikstürü {t['fd_fiksturu']['durum']} · OpenFootball {t['openfootball']['durum']}"
+                 + f" · co.uk verisi {x['couk_veri_yasi_gun']} gün")
+    return 0
+
+
 def couk_onay(oneri: str, lig: str) -> int:
     """YALNIZCA kullanıcı açıkça onayladığında çalıştırılır."""
     from . import couk_kimlik as CK
@@ -862,6 +901,7 @@ def main(argv=None) -> int:
     p = alt.add_parser("karsilastir"); p.add_argument("ifade"); p.add_argument("--zorla-cekim", action="store_true")
     alt.add_parser("haber-kaydet").add_argument("dosya")
     p = alt.add_parser("couk-oneri"); p.add_argument("--gun")
+    p = alt.add_parser("couk-dogrula"); p.add_argument("--oneri", required=True)
     p = alt.add_parser("couk-onay"); p.add_argument("--oneri", required=True); p.add_argument("--lig", required=True)
     p = alt.add_parser("aday"); p.add_argument("--gun"); p.add_argument("--kod", type=int); p.add_argument("--kesim")
     p = alt.add_parser("degerlendirme"); p.add_argument("--gun"); p.add_argument("--test", action="store_true")
@@ -879,6 +919,7 @@ def main(argv=None) -> int:
             "surpriz": lambda: surpriz(x.ifade), "karsilastir": lambda: karsilastir(x.ifade, x.zorla_cekim),
             "haber-kaydet": lambda: haber_kaydet(x.dosya), "performans": performans,
             "aday": lambda: aday(x.gun, x.kod, x.kesim), "couk-oneri": lambda: couk_oneri(x.gun),
+            "couk-dogrula": lambda: couk_dogrula(x.oneri),
             "couk-onay": lambda: couk_onay(x.oneri, x.lig), "karar-kaydet": lambda: karar_kaydet(x.dosya),
             "degerlendirme": lambda: degerlendirme(x.gun, x.test),
             "fotmob-lig": lambda: fotmob_lig(x.gun), "fotmob": lambda: fotmob(x.ifade, x.n),

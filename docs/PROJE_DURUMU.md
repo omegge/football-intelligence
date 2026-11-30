@@ -3,7 +3,7 @@
 Son güncelleme: 2026-11-30T02:35Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
 Hafıza dalları: yerel `arastirma-hafizasi` = `68a1c78` (yetim; push edilemez, güvenlik kapısı), uzak = `322f824`.
 Yetim commit çözülmeden hafıza dallarına dokunulmaz (kullanıcı kuralı, 30.11).
-Testler: `python3 -m pytest -q` → 399 geçti, 9 atlandı (30.11 05:50Z).
+Testler: `python3 -m pytest -q` → 403 geçti, 9 atlandı (30.11 05:55Z).
 
 ## Dal durumu ve geri yükleme (kaybı önleme)
 30.11 02:30Z: `claude/football-intelligence-daily-ol6r95` GitHub'a gönderildi (kullanıcı koşullu onayı; `613ba07` → `fe00887`,
@@ -25,6 +25,7 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 | ~~FotMob maç bazında veri~~ **KAPALI** (kullanım koşulları; aşağıda) | `fotmob-lig`, `fotmob KOD` → `KaynakKapali` | `veri/kaynak_izinleri.json` |
 | **football-data.co.uk → kriter kaydı** (`couk_istatistik`: xG, korner, kart olay sayıları; 8 ana lig) | `aday` (otomatik; önbellek 12 sa) | 30.11: 8 ligin hepsinde co.uk↔fd hizalaması 956/956 maç, MS 956/956, İY 956/956 uyumlu (`output/arastirma/veri/couk_dogrulama_20261130T020630Z.json`) |
 | **co.uk fd dışı lig kimliği** (fikstür hizalaması → yalnızca onay bekleyen öneri; onaylı eşleme → `couk_istatistik`) | `couk-oneri`, `couk-onay` (yalnızca kullanıcı onayıyla) | 30.11: 68 maçta 11 öneri, 10 lig (I1, I2, SP1, SP2, P1, POL, ROU, NOR, DNK; Meksika başladığı için düştü); onay olmadan kriter kaydı değişmez |
+| **Onay öncesi eşleme doğrulaması** (lig/sezon/ülke, zaman+yön, çoklu aday, benzersiz kimlik, co.uk↔fd skor/rakip oyu + fd fikstürü, çelişki) | `couk-dogrula --oneri DOSYA` | 30.11: 11 önerinin 5'i onaya hazır, 6'sı bekliyor (`couk_onay_oncesi_20261130T055326Z.json`) |
 | Hafıza dalı güvenlik kapısı (yetim/ayrışmış dala yazmaz) | `hafiza-dali durum` | test + gerçek durum |
 
 ## Başarısız / düzeltilen denemeler (silinmez)
@@ -52,7 +53,16 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
    'Atalanta BC' (9 oy); Lecce → 'US Lecce' (7); Espanyol → co.uk 'Espanol' → fd 'RCD Espanyol de Barcelona' (7);
    Getafe → 'Getafe CF' (10); Portekiz: Benfica → 'Sport Lisboa e Benfica' (7), Famalicao → 'FC Famalicão' (9),
    Casa Pia → 'Casa Pia AC' (7), Braga → co.uk 'Sp Braga' → 'Sporting Clube de Braga' (10). co.uk P1 dosyası 08.11'de
-   kalmış (son maç 22–24 gün). Eski not: Portekiz lig eşlemesi (kanıt GELISTIRME_PLANI_20261130), Lecce–Atalanta
+   kalmış (son maç 22–24 gün).
+   **30.11 05:55Z onay öncesi doğrulama (kesinleştirilmedi):** onaya hazır = Lecce–Atalanta, Espanyol–Getafe,
+   Benfica–Famalicao, Casa Pia–Braga (+ Cagliari–Milan, zaten eşli). Zincir ayrıntısı (her co.uk sezon maçının fd
+   karşılığı, yön ve rakip): Atalanta 12/12, Lecce 12/12, Espanol 13/13, Getafe 13/13, Benfica 11/11, Famalicao 11/11,
+   Casa Pia 11/11, Braga 11/11 tutarlı; tek adaylı oy 7–10, çelişki 0
+   (`output/arastirma/veri/couk_fd_zincir_kaniti_20261130T0550Z.json`). Portekiz lig eşlemesi kanıtı: fd PPL'de iki maç
+   aynı UTC dakikada tek maç + OpenFootball pt.1 aynı gün/aynı yön. Bekleyen 6 (I2, SP2, POL, ROU, NOR, DNK): fd/OpenFootball
+   kapsamı yok → bağımsız tarihsel kaynak yok; ölçüt sonraki turun bülteniyle (başka rakiple ikinci fikstür hizalaması)
+   birikir. Romanya 'D. Bükreş'–'Dinamo Bucuresti' ad uyumu 0.45 (Türkçe ad) → ayrıca benzersiz kimlik eksik.
+   Eski not: Portekiz lig eşlemesi (kanıt GELISTIRME_PLANI_20261130), Lecce–Atalanta
    ('Atalanta BC'), Espanyol ('RCD Espanyol de Barcelona'). Toplanmış FotMob verisinin akıbeti kullanıcı kararı.
 5. Hafıza dalı yetim commit çözümü onay bekliyor; bu yüzden 29–30.11 kayıtları yalnızca yerelde.
 6. FotMob'da bazı liglerde xG/kart yok (Romanya xG, Ukrayna kart/İY korner): n=0 → "veri yok" gösterilir.

@@ -85,3 +85,46 @@ def test_kriter_onaysiz_veri_yok(monkeypatch):
     monkeypatch.setattr(K, "onayli", lambda **kw: {})
     k = A._couk_onayli_kriter(_m(1, "Catanzaro", "Avellino", "22:30"), None, SIMDI, None)
     assert k["durum"] == "veri_yok" and "onaylı değil" in k["not"]
+
+
+def _oneri(tmp_path, maclar):
+    return K.oneriler(maclar, SIMDI, kok=tmp_path, acici=_ac)
+
+
+def test_dogrulama_fd_disi_tekrar_hizalama_yoksa_bekler(tmp_path):
+    m = {**_m(1, "Catanzaro", "AS Avellino 1912", "22:30"), "lig_ulke": "IT"}
+    r = K.onay_oncesi_dogrulama(_oneri(tmp_path, [m]), [m], SIMDI, kok=tmp_path, acici=_ac)
+    x = r["satirlar"][0]
+    assert x["sonuc"] == "bekliyor" and x["nedenler"] == ["tarihsel_tutarlilik"]
+    m2 = _m(1, "Catanzaro", "AS Avellino 1912", "22:30")                 # ülke kodu yok → lig/sezon geçmez
+    assert "lig_sezon" in K.onay_oncesi_dogrulama(_oneri(tmp_path, [m2]), [m2], SIMDI, kok=tmp_path,
+                                                  acici=_ac)["satirlar"][0]["nedenler"]
+
+
+def test_dogrulama_fd_oyu_ve_fikstur_ile_hazir(tmp_path):
+    m = {**_m(1, "Catanzaro", "AS Avellino 1912", "22:30"), "lig_ulke": "IT"}
+    fh = {"I2": {"harita": {"Catanzaro": {"fd_adi": "US Catanzaro", "oy": 6, "celisen_oy": 0},
+                            "Avellino": {"fd_adi": "US Avellino", "oy": 5, "celisen_oy": 0}}, "belirsiz": {}}}
+    fd = [{"utc_baslama": "2026-11-30T19:30:00Z", "ev": "US Catanzaro", "dep": "US Avellino", "kaynak_id": 9}]
+    r = K.onay_oncesi_dogrulama(_oneri(tmp_path, [m]), [m], SIMDI, kok=tmp_path, acici=_ac, fd_haritalari=fh,
+                                fd_maclari={"I2": fd})
+    assert r["satirlar"][0]["sonuc"] == "onaya_hazir"
+    fd_ters = [{**fd[0], "ev": "US Avellino", "dep": "US Catanzaro"}]
+    r2 = K.onay_oncesi_dogrulama(_oneri(tmp_path, [m]), [m], SIMDI, kok=tmp_path, acici=_ac, fd_haritalari=fh,
+                                 fd_maclari={"I2": fd_ters})
+    assert r2["satirlar"][0]["sonuc"] == "bekliyor"                 # fd'de ters yön → kanıt değil
+    fh["I2"]["harita"]["Avellino"]["celisen_oy"] = 1
+    r3 = K.onay_oncesi_dogrulama(_oneri(tmp_path, [m]), [m], SIMDI, kok=tmp_path, acici=_ac, fd_haritalari=fh,
+                                 fd_maclari={"I2": fd})
+    assert r3["satirlar"][0]["sonuc"] == "bekliyor"                 # çelişkili oy
+
+
+def test_benzer_baska_takim_varsa_benzersiz_degil():
+    s = [{"ev": "Catanzaro", "deplasman": "Catanzaro B", "tarih": "2026-11-20"}]
+    b = K._benzer_takimlar("Catanzaro", s)
+    assert {a for a, _ in b} == {"Catanzaro", "Catanzaro B"}
+
+
+def test_ulke_uyumu():
+    assert K._ulke_uyumu("IT", "I2") and not K._ulke_uyumu("ES", "I2") and K._ulke_uyumu("PL", "Poland|Ekstraklasa")
+    assert K._ulke_uyumu("XX", "I2") is None

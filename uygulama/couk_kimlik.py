@@ -250,3 +250,165 @@ def sayimlar(sonuclar: list[dict], ad: str, saha: str | None, once_tarih: str, n
         s.update({k: v for k, v in C.takim_sayimlari(z, ad, None, "9999-12-31", n).items() if k != "n"})
     s["son_mac"] = z[-1]["tarih"] if z else None
     return s
+
+
+# ------------------------------------------------------------------------- maç bazında onay öncesi doğrulama (30.11)
+ULKE = {"IT": ("I",), "ES": ("SP",), "PT": ("P",), "PL": ("Poland",), "RO": ("Romania",), "NO": ("Norway",),
+        "DK": ("Denmark",), "MX": ("Mexico",), "ENG": ("E",), "DE": ("D",), "FR": ("F",), "NL": ("N",),
+        "BE": ("B",), "GR": ("G",), "SCO": ("SC",), "RU": ("Russia",), "AT": ("Austria",), "CH": ("Switzerland",)}
+OF_LIG = {"I1": "it.1", "SP1": "es.1", "P1": "pt.1", "E0": "en.1", "E1": "en.2", "D1": "de.1", "F1": "fr.1", "N1": "nl.1"}
+
+
+def _ulke_uyumu(lig_ulke: str | None, couk_lig: str) -> bool | None:
+    on = ULKE.get((lig_ulke or "").upper())
+    if not on:
+        return None
+    if "|" in couk_lig:
+        return couk_lig.split("|")[0] in on
+    return any(couk_lig.startswith(p) and couk_lig[len(p):].isdigit() for p in on)
+
+
+def _sezon_guncel(couk_lig: str, sonuclar: list[dict], simdi: datetime) -> dict:
+    t = sorted(x["tarih"] for x in sonuclar if x.get("tarih"))
+    sezon = sorted({x.get("sezon") for x in sonuclar if x.get("sezon")}) or [f"20{SEZON[:2]}/20{SEZON[2:]}"]
+    return {"sezon": sezon[-1], "ilk": t[0] if t else None, "son": t[-1] if t else None,
+            "gecerli": bool(t) and (simdi.date() - datetime.fromisoformat(t[-1]).date()).days <= EN_FAZLA_YAS_GUN
+            and str(simdi.year) in sezon[-1]}
+
+
+def _benzer_takimlar(nesine_ad: str, sonuclar: list[dict], benzerlik=None) -> list[tuple[str, float]]:
+    from fi.kaynaklar.fotmob import ad_uyumu
+    adlar = {x for r in sonuclar for x in (r.get("ev"), r.get("deplasman")) if x}
+    return sorted(((a, round(ad_uyumu(nesine_ad, a, benzerlik), 2)) for a in adlar
+                   if ad_uyumu(nesine_ad, a, benzerlik) >= ESIK_UYUM), key=lambda x: -x[1])
+
+
+def _tekrar_hizalama(nesine_ad: str, couk_adi: str, couk_lig: str, haric_kod: int, nesine_tum: list[dict],
+                     fikstur: list[dict]) -> dict:
+    """Aynı Nesine adının başka bültenlerdeki/başka rakiplerle maçları co.uk fikstürüne aynı adla mı hizalanıyor?"""
+    tutarli, celisen = [], []
+    for m in nesine_tum:
+        if m["kod"] == haric_kod or nesine_ad not in (m["ev"], m["deplasman"]):
+            continue
+        h = hizala(m, [f for f in fikstur if f["couk_lig"] == couk_lig])
+        if h["durum"] != "tek_aday":
+            continue
+        a = h["aday"]
+        beklenen = a["ev"] if m["ev"] == nesine_ad else a["dep"]
+        (tutarli if beklenen == couk_adi else celisen).append(
+            {"kod": m["kod"], "utc": h["utc"], "nesine": m["karsilasma"], "couk": f"{a['ev']} - {a['dep']}"})
+    return {"tutarli": tutarli, "celisen": celisen}
+
+
+def _openfootball_fiksturu(couk_lig: str, of_ev: str | None, of_dep: str | None, utc: str, kok: Path | None) -> dict:
+    """OpenFootball (CC0) yerel kopyasında aynı ev/deplasman çifti ve tarihi (yalnızca fd adı biliniyorsa)."""
+    lig = OF_LIG.get(couk_lig)
+    if not (lig and of_ev and of_dep):
+        return {"durum": "uygulanamaz"}
+    from fi.kaynaklar import openfootball as OF
+    y = Path(kok or OF.KOK) / f"20{SEZON[:2]}-{SEZON[2:]}" / f"{lig}.json"
+    if not y.exists():
+        return {"durum": "dosya_yok"}
+    from fi.kaynaklar.fotmob import ad_uyumu
+    ms = json.loads(y.read_text(encoding="utf-8")).get("matches", [])
+    cift = [x for x in ms if ad_uyumu(of_ev, x.get("team1", "")) >= ESIK_TEK_TARAF
+            and ad_uyumu(of_dep, x.get("team2", "")) >= ESIK_TEK_TARAF]
+    ters = [x for x in ms if ad_uyumu(of_ev, x.get("team2", "")) >= ESIK_TEK_TARAF
+            and ad_uyumu(of_dep, x.get("team1", "")) >= ESIK_TEK_TARAF]
+    ayni_gun = [x for x in cift if x.get("date") == utc[:10]]
+    return {"durum": "ayni_gun" if ayni_gun else "cift_var_tarih_farkli" if cift else "cift_yok",
+            "cift": [{"tarih": x.get("date"), "saat": x.get("time"), "ev": x["team1"], "dep": x["team2"]} for x in cift],
+            "ters_cift_sayisi": len(ters), "dosya": str(y.name)}
+
+
+def _fd_fiksturu(fd: list[dict] | None, utc: str, fd_ev: str | None, fd_dep: str | None) -> dict:
+    """football-data.org'da aynı UTC dakikada aynı fd adlarıyla (aynı yön) maç var mı — Nesine→fd lig eşlemesi kanıtı."""
+    if fd is None or not (fd_ev and fd_dep):
+        return {"durum": "uygulanamaz"}
+    ayni = [m for m in fd if (m.get("utc_baslama") or "")[:16] == utc]
+    tam = [m for m in ayni if m.get("ev") == fd_ev and m.get("dep") == fd_dep]
+    ters = [m for m in ayni if m.get("ev") == fd_dep and m.get("dep") == fd_ev]
+    return {"durum": "tek_mac" if len(tam) == 1 and not ters else "yok" if not tam else "belirsiz",
+            "fd_mac_id": tam[0].get("kaynak_id") if len(tam) == 1 else None, "ayni_dakika_mac": len(ayni)}
+
+
+def onay_oncesi_dogrulama(oneri: dict, nesine_tum: list[dict], simdi: datetime | None = None, kok=None, acici=None,
+                          fd_haritalari: dict | None = None, of_kok: Path | None = None,
+                          fd_maclari: dict | None = None) -> dict:
+    """Her öneri satırı için 6 denetim; HEPSİ geçerse 'onaya_hazir', aksi halde 'bekliyor' + nedenler.
+    fd_haritalari: {couk_lig: couk_veri.ad_haritasi(...) sonucu} (fd kapsamlı ligler için tarihsel skor/rakip oyu)."""
+    simdi = simdi or datetime.fromisoformat(oneri["olusturma_utc"])
+    fk = fiksturler(kok, acici)
+    nes = {m["kod"]: m for m in nesine_tum}
+    sonuc_onb: dict = {}
+    out = []
+    for s in oneri["maclar"]:
+        if s["durum"] not in ("oneri", "kimlik_yetersiz"):
+            continue
+        m = nes.get(s["kod"])
+        cl = s["couk_lig"]
+        if cl not in sonuc_onb:
+            sonuc_onb[cl] = sonuc_dosyasi(cl, kok, acici)
+        sn = sonuc_onb[cl]
+        d: dict = {}
+        sz = _sezon_guncel(cl, sn, simdi)
+        uu = _ulke_uyumu(m.get("lig_ulke") if m else None, cl)
+        d["lig_sezon"] = {"gecti": sz["gecerli"] and uu is True, "ulke_uyumu": uu, **sz}
+        h = hizala(m, fk) if m else {"durum": "nesine_maci_yok"}
+        tekrar_cift = [f for f in fk if f["couk_lig"] == cl and f["ev"] == s["couk_ev"] and f["dep"] == s["couk_dep"]]
+        d["zaman_yon"] = {"gecti": h.get("durum") == "tek_aday" and len(tekrar_cift) == 1, "utc": s["utc"],
+                          "ayni_cift_fikstur_satiri": len(tekrar_cift)}
+        d["coklu_aday"] = {"gecti": h.get("durum") == "tek_aday", "durum": h.get("durum")}
+        bz = {}
+        for taraf, nad, cad in (("ev", m["ev"], s["couk_ev"]), ("dep", m["deplasman"], s["couk_dep"])):
+            b = _benzer_takimlar(nad, sn)
+            th = _tekrar_hizalama(nad, cad, cl, s["kod"], nesine_tum, fk)
+            fh = ((fd_haritalari or {}).get(cl) or {}).get("harita", {}).get(cad)
+            fb = cad in ((fd_haritalari or {}).get(cl) or {}).get("belirsiz", {})
+            from fi.kaynaklar.fotmob import ad_uyumu
+            baska = [a for a, _ in b if a != cad]                     # Nesine adına benzeyen BAŞKA co.uk takımı
+            kendi = ad_uyumu(nad, cad)
+            fd_uyum = round(ad_uyumu(nad, fh["fd_adi"]), 2) if fh else None
+            bz[taraf] = {"nesine": nad, "couk": cad, "benzer_couk_adlari": b, "tekrar_hizalama": th,
+                         "fd": fh, "fd_belirsiz": fb, "ad_uyumu_couk": round(kendi, 2), "ad_uyumu_fd": fd_uyum,
+                         "benzersiz": not baska and (kendi >= ESIK_UYUM or (fd_uyum or 0) >= ESIK_UYUM)}
+        d["benzersiz_kimlik"] = {"gecti": all(v["benzersiz"] for v in bz.values()),
+                                 "kural": "Nesine adına benzeyen başka co.uk takımı yok VE (co.uk ya da fd adıyla uyum ≥0.6)",
+                                 "taraflar": {t: {k: v[k] for k in ("nesine", "couk", "benzer_couk_adlari", "ad_uyumu_couk",
+                                                                    "ad_uyumu_fd")} for t, v in bz.items()}}
+        fd_lig = cl in (fd_haritalari or {})
+        of = _openfootball_fiksturu(cl, (bz["ev"]["fd"] or {}).get("fd_adi"), (bz["dep"]["fd"] or {}).get("fd_adi"),
+                                    s["utc"], of_kok)
+        ff = _fd_fiksturu((fd_maclari or {}).get(cl), s["utc"], (bz["ev"]["fd"] or {}).get("fd_adi"),
+                          (bz["dep"]["fd"] or {}).get("fd_adi"))
+        tar = {"fd_skor_oyu": {t: v["fd"] for t, v in bz.items()} if fd_lig else "fd kapsamı yok", "fd_fiksturu": ff,
+               "tekrar_hizalama": {t: {"tutarli": len(v["tekrar_hizalama"]["tutarli"]),
+                                       "celisen": v["tekrar_hizalama"]["celisen"]} for t, v in bz.items()},
+               "openfootball": of}
+        cel = any(v["tekrar_hizalama"]["celisen"] for v in bz.values()) or any(v["fd_belirsiz"] for v in bz.values())
+        if fd_lig:
+            gecti = (all(v["fd"] and v["fd"]["oy"] >= 5 and v["fd"]["celisen_oy"] == 0 for v in bz.values()) and not cel
+                     and ff["durum"] in ("tek_mac", "uygulanamaz"))
+            if of["durum"] == "cift_yok" and of.get("ters_cift_sayisi"):
+                gecti = False
+        else:
+            gecti = all(len(v["tekrar_hizalama"]["tutarli"]) >= 1 for v in bz.values()) and not cel
+        tar["gecti"] = gecti
+        tar["not"] = ("fd kapsamı: co.uk↔fd skor+tarih oyu ≥5, çelişki 0; fd'de aynı dakikada tek maç" if fd_lig else
+                      "fd kapsamı yok: bağımsız skor kaynağı yok; ölçüt = aynı adın başka rakiple ≥1 ek fikstür "
+                      "hizalaması (takım haftada bir oynadığından sonraki turun bülteniyle birikir)")
+        d["tarihsel_tutarlilik"] = tar
+        d["celiski_eksik"] = {"gecti": not cel and all(x["gecti"] for k, x in d.items() if k != "celiski_eksik"),
+                              "eksik": [k for k, x in d.items() if k != "celiski_eksik" and not x["gecti"]]}
+        veri_yasi = (simdi.date() - datetime.fromisoformat(sz["son"]).date()).days if sz["son"] else None
+        out.append({"kod": s["kod"], "lig": s["lig"], "couk_veri_yasi_gun": veri_yasi, "karsilasma": s["karsilasma"], "couk_lig": cl,
+                    "couk": f"{s['couk_ev']} - {s['couk_dep']}",
+                    "fd": {t: (v["fd"] or {}).get("fd_adi") for t, v in bz.items()} if fd_lig else None,
+                    "sonuc": "onaya_hazir" if d["celiski_eksik"]["gecti"] else "bekliyor",
+                    "nedenler": d["celiski_eksik"]["eksik"], "denetimler": d,
+                    "tekrar_ornekleri": {t: v["tekrar_hizalama"]["tutarli"][:3] for t, v in bz.items()}})
+    govde = {"olusturma_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+             "oneri_utc": oneri["olusturma_utc"], "ilke": "onaya hazır ≠ onaylı; kesinleştirme yalnızca kullanıcı onayıyla",
+             "satirlar": out}
+    oransiz_mi(govde, "couk_dogrulama_oncesi")
+    return govde
