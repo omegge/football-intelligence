@@ -360,8 +360,13 @@ def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
             dog_kritik = [i for i, v in maddilikler.items() if v["sinif"] == "dogrulanmamis_kritik"]
             secim_kaydi = {**b, "anahtar": anahtar, "basabas": fiyat, "bagimsiz_olasilik": mo}
             gv = DU.guvenlik(secim_kaydi, kanitlar, aday_kriterleri.get(kod) if ref else None, kadro, m["baslama_tr"])
-            ds = DU.durumlar(k["karar"], kd, maddi, bekleyen, gv, fiyat, dog_kritik)
-            secimler.append({**b, "anahtar": anahtar, "basabas": fiyat, "bagimsiz_olasilik": mo,
+            sk = s.get("karar") or k["karar"]                    # seçim bazında karar (yoksa maç kararı)
+            if sk not in KARARLAR:
+                raise KararHatasi(f"{sy}: karar {sk} geçersiz")
+            if sk in ("guclu_aday", "dogrulama_gerekli") and k["karar"] not in ("guclu_aday", "dogrulama_gerekli"):
+                raise KararHatasi(f"{sy}: seçim kararı maç kararından güçlü olamaz ({sk} > {k['karar']})")
+            ds = DU.durumlar(sk, kd, maddi, bekleyen, gv, fiyat, dog_kritik)
+            secimler.append({**b, "karar": sk, "anahtar": anahtar, "basabas": fiyat, "bagimsiz_olasilik": mo,
                              "kosul_denetimi": kd, "guvenlik": gv, "durumlar": ds, "maddilik": maddilikler,
                              "olay_sayilari": [_olay_dogrula(o, f"{sy}.olay_sayilari[{n}]")
                                                for n, o in enumerate(s.get("olay_sayilari") or [])],

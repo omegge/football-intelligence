@@ -106,24 +106,25 @@ def tablo_md(gun: str, kok: Path | None = None, test: bool = False) -> str:
            "Lehte | Aleyhte | Modelde temsil | Koşul (destek/çürüten zincir) | Araştırma | Öneri |\n"
            "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     for karar, baslik in BASLIKLAR:
-        grup = [x for x in o["son"].values() if x["karar"] == karar]
+        satirlar = [(x, s) for x in o["son"].values() for s in x["secimler"] if (s.get("karar") or x["karar"]) == karar]
+        grup = [x for x in o["son"].values() if x["karar"] == karar
+                or any((s.get("karar") or x["karar"]) == karar for s in x["secimler"])]
         if not grup:
             continue
         L.append(f"### {baslik} ({len(grup)})")
-        secimli = [x for x in grup if x["secimler"]]
-        if secimli:
+        if satirlar:
             L.append(bas)
-            for x in sorted(secimli, key=lambda x: x["baslama_tr"]):
-                for s in x["secimler"]:
-                    L.append(_satir(x, s))
+            for x, s in sorted(satirlar, key=lambda t: t[0]["baslama_tr"]):
+                L.append(_satir(x, s))
+        grup = [x for x in grup if x["karar"] == karar]
         for x in sorted(grup, key=lambda x: x["baslama_tr"]):
             tur = o["turlar"][x["kod"]]
             L.append(f"- **{x['karsilasma']}** ({x['lig']}, {x['asama']}{', ' + str(tur) + ' tur' if tur > 1 else ''}): "
                      f"{x['gerekce']}" + (f" · Karşıt: {x['karsit_kanit']}" if x.get("karsit_kanit") else "")
                      + (f" · Eksik kanıt: {', '.join(x['eksik_kanit'])}" if x.get("eksik_kanit") else "")
                      + (f" · İlişkisiz kanıt: {x['iliskisiz_kanitlar']}" if x.get("iliskisiz_kanitlar") else ""))
-    ozel = [(x, s) for x in o["son"].values() if x["karar"] in ("guclu_aday", "dogrulama_gerekli", "arastirma_bekliyor")
-            for s in x["secimler"] if any(A.AILELER[f].search(s["market_adi"]) for f in OZEL_AILELER)]
+    ozel = [(x, s) for x in o["son"].values() for s in x["secimler"]
+            if (s.get("karar") or x["karar"]) in ("guclu_aday", "dogrulama_gerekli", "arastirma_bekliyor") and any(A.AILELER[f].search(s["market_adi"]) for f in OZEL_AILELER)]
     if ozel:
         L.append(f"### İlginç özel marketler ({len(ozel)})")
         L.append(bas)

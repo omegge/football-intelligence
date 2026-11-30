@@ -434,3 +434,16 @@ def test_footballdata_couk_xg_sutunu_okunur():
              "I1,23/11/2026,19:45,Monza,Fiorentina,3,0,H,1,0,H,1.66,1.78,3,7,2.10\n")
     m = F.ayristir(metin)["maclar"][0]
     assert m["ev_xg"] == 1.66 and m["dep_korner"] == 7 and "B365H" not in m and not any("oran" in k for k in m)
+
+
+class TestSecimKarari:
+    def test_secim_karari_mac_kararini_ezer_ve_guclendiremez(self, ortam):
+        g = karar([kanit("a", "destekler")])
+        g["kararlar"][0]["secimler"][0]["karar"] = "arastirma_bekliyor"
+        s = K.karar_kaydi(g)["kararlar"][0]["secimler"][0]
+        assert s["karar"] == "arastirma_bekliyor"
+        g2 = karar([kanit("a", "destekler")], karar_="arastirma_bekliyor")
+        g2["kararlar"][0]["secimler"][0]["karar"] = "guclu_aday"
+        with pytest.raises(K.KararHatasi, match="güçlü olamaz"):
+            K.karar_kaydi(g2)
+        assert K.karar_kaydi(karar([kanit("a", "destekler")]))["kararlar"][0]["secimler"][0]["karar"] == "guclu_aday"
