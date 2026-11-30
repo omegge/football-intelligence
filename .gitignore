@@ -19,3 +19,6 @@ cookies*.json
 # Notebook'un çalışma anında ürettiği dosyalar
 market_sozlugu_v3.json.bak
 kesif.json
+
+# FotMob kaynaklı veri (kullanım/saklama hakları netleşene kadar git dışı)
+veri/fotmob_ligleri.json
