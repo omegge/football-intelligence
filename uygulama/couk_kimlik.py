@@ -481,3 +481,100 @@ def onay_oncesi_dogrulama(oneri: dict, nesine_tum: list[dict], simdi: datetime |
              "satirlar": out}
     oransiz_mi(govde, "couk_dogrulama_oncesi")
     return govde
+
+
+# ------------------------------------------------------------------ otomatik_kural_couk_v2 (sonuç satırı hizalaması)
+KURAL_V2 = "otomatik_kural_couk_v2"
+ULKE_BOLUM = {"ENG": ("E0", "E1", "E2", "E3", "EC"), "SCO": ("SC0", "SC1", "SC2", "SC3")}
+
+
+def _satir_utc(x: dict) -> str | None:
+    if not x.get("tarih"):
+        return None
+    d = datetime.fromisoformat(f"{x['tarih']}T{x.get('saat') or '00:00'}").replace(tzinfo=LONDRA)
+    return d.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M")
+
+
+def sonuc_hizalama(nesine_eski: list[dict], sonuclar: dict) -> dict:
+    """Geçmiş Nesine maçlarını co.uk SONUÇ satırlarıyla (aynı UTC dakika + iki taraf ad uyumu + tek aday) hizalar.
+    sonuclar: {couk_lig: [satır]}. Dönüş: {nesine_lig: {couk_lig: [hizalama]}} ve takım oyları."""
+    dakika: dict = {}
+    for cl, ss in sonuclar.items():
+        for x in ss:
+            u = _satir_utc(x)
+            if u:
+                dakika.setdefault(u, []).append((cl, x))
+    lig_oy: dict = {}
+    takim: dict = {}
+    for m in nesine_eski:
+        u = _nesine_utc(m)
+        ad = [(cl, x, ad_uyumu(m["ev"], x["ev"]), ad_uyumu(m["deplasman"], x["deplasman"])) for cl, x in dakika.get(u, [])]
+        ad = [a for a in ad if (a[2] >= ESIK_UYUM and a[3] >= ESIK_UYUM) or max(a[2], a[3]) >= ESIK_TEK_TARAF]
+        if len(ad) != 1:
+            continue
+        cl, x, e, d = ad[0]
+        h = {"nesine_kod": m["kod"], "utc": u, "nesine": m["karsilasma"], "couk": f"{x['ev']} - {x['deplasman']}",
+             "skor": [x.get("ev_gol"), x.get("dep_gol")], "uyum": [round(e, 2), round(d, 2)]}
+        lig_oy.setdefault(m["lig"], {}).setdefault(cl, []).append(h)
+        for nad, cad in ((m["ev"], x["ev"]), (m["deplasman"], x["deplasman"])):
+            takim.setdefault((m["lig"], nad), {}).setdefault(cad, []).append(h)
+    return {"ligler": lig_oy, "takimlar": takim}
+
+
+def otomatik_kabul_v2(h: dict, sonuclar: dict, lig_ulke: dict, simdi: datetime) -> dict:
+    """R1 ≥1 tek adaylı dakika hizalaması · R2 aynı Nesine adı tek co.uk adına (çelişki yok) · R3 co.uk ligde Nesine adına
+    benzeyen başka takım yok (kısaltma kuralı dahil) · R4 ülke–bölüm uyumu · R5 co.uk adının son maçı ≤60 gün.
+    Lig: bütün hizalamalar aynı co.uk bölümüne işaret etmeli. Dönüş: {nesine_lig: {couk_lig, takimlar, red}}."""
+    out = {}
+    for nl, oy in h["ligler"].items():
+        if len(oy) != 1:
+            out[nl] = {"red": f"lig çelişkisi: {list(oy)}"}
+            continue
+        cl = next(iter(oy))
+        ulke = lig_ulke.get(nl)
+        if cl not in ULKE_BOLUM.get(ulke or "", ()) and _ulke_uyumu(ulke, cl) is not True:
+            out[nl] = {"red": f"ülke–bölüm uyumsuz ({ulke}, {cl})"}
+            continue
+        sn = sonuclar[cl]
+        tk, red = {}, {}
+        for (l, nad), adaylar in h["takimlar"].items():
+            if l != nl:
+                continue
+            if len(adaylar) != 1:
+                red[nad] = f"R2 çelişki: {list(adaylar)}"
+                continue
+            cad = next(iter(adaylar))
+            baska = [a for a, _ in _benzer_takimlar(nad, sn) if a != cad]
+            son = max((x["tarih"] for x in sn if cad in (x["ev"], x["deplasman"])), default=None)
+            if baska:
+                red[nad] = f"R3 benzer başka takım: {baska}"
+            elif not son or (simdi.date() - datetime.fromisoformat(son).date()).days > EN_FAZLA_YAS_GUN:
+                red[nad] = "R5 güncel değil"
+            else:
+                tk[nad] = {"couk": cad, "hizalama": adaylar[cad][:2]}
+        out[nl] = {"couk_lig": cl, "takimlar": tk, "red": red, "lig_hizalama": len(oy[cl])}
+    return out
+
+
+def v2_yaz(sonuc: dict, simdi: datetime | None = None, dosya: Path | None = None) -> dict:
+    """Kabul edilenleri onaylı eşlemelere EKLER (mevcut onayla çelişirse atlar)."""
+    y = Path(dosya) if dosya else ESLEME_DOSYASI
+    simdi = simdi or datetime.now(timezone.utc)
+    d = json.loads(y.read_text(encoding="utf-8")) if y.exists() else {"aciklama": "Nesine → football-data.co.uk eşlemeleri",
+                                                                     "ligler": {}}
+    yazilan = {}
+    for nl, v in sonuc.items():
+        if "couk_lig" not in v or not v["takimlar"]:
+            continue
+        lig = d["ligler"].setdefault(nl, {"couk_lig": v["couk_lig"], "takimlar": {}, "onay_utc": simdi.isoformat(timespec="seconds"),
+                                          "onaylayan": f"{KURAL_V2} (lig: {v['lig_hizalama']} tek adaylı sonuç hizalaması)"})
+        if lig["couk_lig"] != v["couk_lig"]:
+            continue
+        yeni = {n: t["couk"] for n, t in v["takimlar"].items() if n not in lig["takimlar"]}
+        if yeni:
+            lig["takimlar"].update(yeni)
+            lig.setdefault("ek_onaylar", []).append({"onay_utc": simdi.isoformat(timespec="seconds"), "onaylayan": KURAL_V2,
+                                                     "takimlar": yeni})
+            yazilan[nl] = yeni
+    y.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return yazilan

@@ -45,6 +45,124 @@
     3339200
    ],
    "oneri_utc": "2026-11-30T05:47:31+00:00"
+  },
+  "İngiltere 2. Lig": {
+   "couk_lig": "E3",
+   "takimlar": {
+    "Walsall": "Walsall",
+    "Northampton": "Northampton",
+    "Port Vale": "Port Vale",
+    "Newport": "Newport County",
+    "Salford City": "Salford",
+    "Gillingham": "Gillingham",
+    "Swindon Town": "Swindon",
+    "Chesterfield": "Chesterfield",
+    "Colchester": "Colchester",
+    "York City": "York",
+    "Crewe Alexandra": "Crewe",
+    "Grimsby Town": "Grimsby",
+    "Rotherham": "Rotherham",
+    "Oldham": "Oldham",
+    "Shrewsbury": "Shrewsbury",
+    "Cheltenham": "Cheltenham",
+    "Bristol Rovers": "Bristol Rvs",
+    "Tranmere": "Tranmere",
+    "Exeter City": "Exeter",
+    "Crawley Town": "Crawley Town",
+    "Fleetwood": "Fleetwood Town",
+    "Accrington": "Accrington",
+    "Rochdale": "Rochdale",
+    "Barnet": "Barnet"
+   },
+   "onay_utc": "2026-11-30T21:30:30+00:00",
+   "onaylayan": "otomatik_kural_couk_v2 (lig: 12 tek adaylı sonuç hizalaması)",
+   "ek_onaylar": [
+    {
+     "onay_utc": "2026-11-30T21:30:30+00:00",
+     "onaylayan": "otomatik_kural_couk_v2",
+     "takimlar": {
+      "Walsall": "Walsall",
+      "Northampton": "Northampton",
+      "Port Vale": "Port Vale",
+      "Newport": "Newport County",
+      "Salford City": "Salford",
+      "Gillingham": "Gillingham",
+      "Swindon Town": "Swindon",
+      "Chesterfield": "Chesterfield",
+      "Colchester": "Colchester",
+      "York City": "York",
+      "Crewe Alexandra": "Crewe",
+      "Grimsby Town": "Grimsby",
+      "Rotherham": "Rotherham",
+      "Oldham": "Oldham",
+      "Shrewsbury": "Shrewsbury",
+      "Cheltenham": "Cheltenham",
+      "Bristol Rovers": "Bristol Rvs",
+      "Tranmere": "Tranmere",
+      "Exeter City": "Exeter",
+      "Crawley Town": "Crawley Town",
+      "Fleetwood": "Fleetwood Town",
+      "Accrington": "Accrington",
+      "Rochdale": "Rochdale",
+      "Barnet": "Barnet"
+     }
+    }
+   ]
+  },
+  "İngiltere 1. Lig": {
+   "couk_lig": "E2",
+   "takimlar": {
+    "Wycombe": "Wycombe",
+    "Bradford": "Bradford",
+    "Luton Town": "Luton",
+    "Oxford": "Oxford",
+    "Stevenage": "Stevenage",
+    "Blackpool": "Blackpool",
+    "Wigan Ath": "Wigan",
+    "Plymouth": "Plymouth",
+    "Wimbledon": "AFC Wimbledon",
+    "Barnsley": "Barnsley",
+    "Peterborough": "Peterboro",
+    "Cambridge": "Cambridge",
+    "Leicester City": "Leicester",
+    "Mansfield": "Mansfield",
+    "Stockport": "Stockport",
+    "Leyton Orient": "Leyton Orient",
+    "MK Dons": "Milton Keynes Dons",
+    "Notts County": "Notts County",
+    "S. Wednesday": "Sheffield Weds",
+    "Reading": "Reading"
+   },
+   "onay_utc": "2026-11-30T21:30:30+00:00",
+   "onaylayan": "otomatik_kural_couk_v2 (lig: 10 tek adaylı sonuç hizalaması)",
+   "ek_onaylar": [
+    {
+     "onay_utc": "2026-11-30T21:30:30+00:00",
+     "onaylayan": "otomatik_kural_couk_v2",
+     "takimlar": {
+      "Wycombe": "Wycombe",
+      "Bradford": "Bradford",
+      "Luton Town": "Luton",
+      "Oxford": "Oxford",
+      "Stevenage": "Stevenage",
+      "Blackpool": "Blackpool",
+      "Wigan Ath": "Wigan",
+      "Plymouth": "Plymouth",
+      "Wimbledon": "AFC Wimbledon",
+      "Barnsley": "Barnsley",
+      "Peterborough": "Peterboro",
+      "Cambridge": "Cambridge",
+      "Leicester City": "Leicester",
+      "Mansfield": "Mansfield",
+      "Stockport": "Stockport",
+      "Leyton Orient": "Leyton Orient",
+      "MK Dons": "Milton Keynes Dons",
+      "Notts County": "Notts County",
+      "S. Wednesday": "Sheffield Weds",
+      "Reading": "Reading"
+     }
+    }
+   ]
   }
  }
 }

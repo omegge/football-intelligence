@@ -158,3 +158,34 @@ def test_bagimsiz_ad_esdegeri():
     k = {"fikstur": [{"utc": "2026-11-30T18:00", "ev": "OB", "dep": "Cracovia", "seviye": "ozet"}], "sonuc": {},
          "ad_esdegerleri": {"OB": {"couk": "Korona Kielce", "kaynak": "test"}}}
     assert K.bagimsiz_denetim(k, "2026-11-30T18:00", "Korona Kielce", "Cracovia", SN)["fikstur_uyumlu"]
+
+
+SN2 = {"E2": [{"tarih": "2026-11-28", "saat": "15:00", "ev": "AFC Wimbledon", "deplasman": "Barnsley", "ev_gol": 1, "dep_gol": 2},
+              {"tarih": "2026-11-28", "saat": "15:00", "ev": "Peterboro", "deplasman": "Cambridge", "ev_gol": 0, "dep_gol": 0}]}
+
+
+def _nm(kod, ev, dep, lig="İngiltere 1. Lig"):
+    return {"kod": kod, "ev": ev, "deplasman": dep, "karsilasma": f"{ev} - {dep}", "lig": lig,
+            "baslama_tr": "2026-11-28T18:00:00+03:00"}
+
+
+def test_v2_sonuc_hizalama_ve_kabul(tmp_path):
+    h = K.sonuc_hizalama([_nm(1, "Wimbledon", "Barnsley"), _nm(2, "Peterborough", "Cambridge")], SN2)
+    assert len(h["ligler"]["İngiltere 1. Lig"]["E2"]) == 2
+    r = K.otomatik_kabul_v2(h, SN2, {"İngiltere 1. Lig": "ENG"}, SIMDI)["İngiltere 1. Lig"]
+    assert r["couk_lig"] == "E2" and r["takimlar"]["Wimbledon"]["couk"] == "AFC Wimbledon"
+    d = tmp_path / "e.json"
+    assert K.v2_yaz({"İngiltere 1. Lig": r}, SIMDI, d)["İngiltere 1. Lig"]["Barnsley"] == "Barnsley"
+
+
+def test_v2_ulke_uyumsuz_ve_celiski():
+    h = K.sonuc_hizalama([_nm(1, "Wimbledon", "Barnsley")], SN2)
+    assert "red" in K.otomatik_kabul_v2(h, SN2, {"İngiltere 1. Lig": "ES"}, SIMDI)["İngiltere 1. Lig"]
+    h["takimlar"][("İngiltere 1. Lig", "Barnsley")]["Barnsley B"] = [{}]
+    r = K.otomatik_kabul_v2(h, SN2, {"İngiltere 1. Lig": "ENG"}, SIMDI)["İngiltere 1. Lig"]
+    assert "Barnsley" in r["red"] and "Wimbledon" in r["takimlar"]
+
+
+def test_v2_saat_farkli_hizalanmaz():
+    m = {**_nm(1, "Wimbledon", "Barnsley"), "baslama_tr": "2026-11-28T18:30:00+03:00"}
+    assert K.sonuc_hizalama([m], SN2)["ligler"] == {}
