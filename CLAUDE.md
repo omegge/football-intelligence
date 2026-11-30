@@ -25,6 +25,7 @@ Nesine bülteni ana maç havuzudur. Web arayüzü (`uygulama/sunucu.py`) ve Rend
 | Proje durumu (her oturum sonunda güncellenir) | `docs/PROJE_DURUMU.md` |
 | Geçmiş tarihte araştırma testi | `aday --gun G --kesim ISO_UTC` + girdide `kesim_utc` → `degerlendirme --gun G --test` (kesimden sonraki bilgi reddedilir) |
 | "En ilginç sürpriz sinyali", "favori zorlanır mı" | `surpriz-analizi` (`sohbet surpriz`) |
+| "Beklenmedik sonuçları incele", "model neden yanıldı", "şaşırtıcı maçlar" (maç SONRASI) | `sohbet surpriz-tara [--gun-sayisi N]` → web araştırması (maç öncesi / maç içi / maç sonrası ayrı, yayın saatiyle) → `sohbet surpriz-kaydet DOSYA.json` → `sohbet surpriz-hafiza`. Sonradan öğrenilen bilgi eski tahmine eklenmez. |
 | "Bu maçın marketlerini incele", "200'den fazla marketi incele", "eşdeğer marketlerde en yüksek fiyat" | `market-incele` (`sohbet karsilastir`, `sohbet marketler`) |
 | "Tahmin performansı", "arşiv" | `tahmin-performansi` (`sohbet performans`) |
 | "Araştırma hafızası", "önceki araştırmalar" | `sohbet hafiza [--guncelle]` (çıkarım, sonuç, manifest; silme yok) |

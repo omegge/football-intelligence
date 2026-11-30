@@ -280,6 +280,8 @@ def mac_kriterleri(m: dict, market_adlari: list[str], simdi: datetime, fd_onbell
                        f"football-data.org {anlik} (yalnızca lig + ŞL; diğer kupalar görünmez)")
     kr["couk_istatistik"] = _couk_kriteri(fd_onbellek.get("__couk__") or {}, lig_kodu, adlar, fd, once)
     kr["karsit_sinyal_bayraklari"] = karsit_bayraklar(kr)
+    from . import surpriz_inceleme as SI
+    kr["surpriz_sinyalleri"] = SI.on_sinyaller(kr, fd_onbellek.setdefault("__surpriz_ozet__", SI.mekanizma_ozeti()))
     return kayit
 
 

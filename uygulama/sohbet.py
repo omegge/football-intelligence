@@ -17,6 +17,9 @@ Proje kökünden:  PYTHONPATH=lib python3 -m uygulama.sohbet <komut> [seçenekle
   marketler   KOD                                   maçın bütün Nesine marketleri (dondurmadan önce oransız)
   surpriz     KOD                                   sürpriz bağlamı: bağımsız favori, tarihsel taban oranları, pilot bulguları
   haber-kaydet DOSYA.json                           sohbette yapılan araştırmayı haber katmanına kaydet (doğrulama seviyeleriyle)
+  surpriz-tara [--gun-sayisi 7]                  bitmiş maçlarda beklenmedik sonuç adayları (maç sonrası)
+  surpriz-kaydet DOSYA.json                      inceleme kaydı (zaman sınıfı denetimli; değiştirilemez)
+  surpriz-hafiza                                 tekrarlanan mekanizmalar (gözlem; kural değil)
   couk-oneri  [--gun]                             co.uk fikstür hizalaması → onay bekleyen eşleme önerileri
   couk-dogrula --oneri DOSYA                      öneri başına onay öncesi 6 denetim (onaylamaz)
   couk-onay   --oneri DOSYA --lig "LİG"           (yalnızca kullanıcı onayıyla) co.uk lig+takım eşlemesini onaylar
@@ -703,6 +706,59 @@ def couk_dogrula(oneri: str, kanit: str | None = None) -> int:
     return 0
 
 
+def surpriz_tara(gun_sayisi: int) -> int:
+    """Son N günün bitmiş maçlarında beklenmedik sonuç adayları (8 fd ligi + co.uk + donmuş tahminler)."""
+    from . import surpriz_inceleme as S
+    simdi = datetime.now(timezone.utc)
+    r = S.tara((simdi - timedelta(days=gun_sayisi)).date().isoformat(), simdi.isoformat(), simdi)
+    g = r["govde"]
+    _yaz(f"## Beklenmedik sonuç adayları — son {gun_sayisi} gün · {g['aday_sayisi']} aday · `{r['yol'].relative_to(V.KOK)}` "
+         f"· SHA `{r['sha256'][:12]}…`")
+    _yaz("> Maç öncesi taban yalnızca başlamadan önceki veriden (fd tablosu); oran yok. Aday ≠ açıklama; inceleme ayrı kayıt.\n")
+    _yaz("Türler: " + ", ".join(f"{t} {n}" for t, n in sorted(g["tur_sayilari"].items(), key=lambda x: -x[1])))
+    k = g["dusuk_olasilik_kalibrasyonu"]
+    _yaz(f"\nDonmuş tahminlerde p<0.20 olaylar: {k['olay']} olay, beklenen gerçekleşme {k['beklenen']} ± {k['standart_sapma']}, "
+         f"gözlenen {k['gozlenen']} → {k['yorum']} ({k['not']}).")
+    oncelik = [a for a in g["adaylar"] if {"model_dusuk_olasilik", "favori_agir_yenilgisi", "beklenmedik_golsuzluk",
+                                           "xg_sonuc_ayrismasi"} & set(a["turler"])]
+    _yaz(f"\n**İnceleme önceliği** (model hatası, ağır favori yenilgisi, beklenmedik golsüzlük, xG–sonuç ayrışması; {len(oncelik)}):")
+    for a in oncelik[:25]:
+        o, mi = a["mac_oncesi_taban"], a["mac_ici_olgular"]
+        _yaz(f"- {a['utc_baslama'][:10]} {a['yarisma']} {a['karsilasma']} {mi['skor'][0]}-{mi['skor'][1]} (İY {mi['iy'][0]}-{mi['iy'][1]})"
+             f" · {', '.join(a['turler'])} · maç öncesi puan/maç {o['ev'].get('ppg')}–{o['dep'].get('ppg')}"
+             + (f" · xG {mi.get('ev_xg')}–{mi.get('dep_xg')}" if mi.get("ev_xg") is not None else "")
+             + (f" · model: " + ", ".join(f"{m['olay']} p={m['p']}" for m in a["model"]) if a.get("model") else ""))
+    return 0
+
+
+def surpriz_kaydet(dosya: str) -> int:
+    from . import surpriz_inceleme as S
+    try:
+        r = S.kaydet(json.loads(Path(dosya).read_text(encoding="utf-8")))
+    except (S.KayitHatasi, FileNotFoundError, json.JSONDecodeError) as e:
+        _yaz(f"**İnceleme kaydedilmedi:** {e}")
+        return 1
+    _yaz(f"İnceleme kaydedildi: `{r['yol'].relative_to(V.KOK)}` · SHA `{r['sha256'][:12]}…`")
+    for u in r["uyarilar"]:
+        _yaz(f"- uyarı: {u}")
+    o = r["ozet"]
+    _yaz(f"- Maç öncesi bilinebilir açıklamalar: {o['onceden_bilinebilir_aciklama'] or 'yok'}")
+    _yaz(f"- Yalnızca maç içi/sonrası: {o['yalnizca_mac_ici_ya_da_sonrasi'] or 'yok'} · mekanizmalar: {o['mekanizmalar']}")
+    return 0
+
+
+def surpriz_hafiza() -> int:
+    from . import surpriz_inceleme as S
+    o = S.mekanizma_ozeti()
+    _yaz(f"## Beklenmedik sonuç hafızası — {o['inceleme']} inceleme · model hata sınıfları {o['model_hatasi']}")
+    _yaz(f"> {o['ilke']}\n")
+    _yaz("| Mekanizma | n | maç öncesi bilinebilir | durum |")
+    _yaz("|---|---|---|---|")
+    for m, v in o["mekanizmalar"].items():
+        _yaz(f"| {v['aciklama']} (`{m}`) | {v['n']} | {v['onceden_bilinebilir_n']} | {v['durum']} |")
+    return 0
+
+
 def couk_onay(oneri: str, lig: str) -> int:
     """YALNIZCA kullanıcı açıkça onayladığında çalıştırılır."""
     from . import couk_kimlik as CK
@@ -915,6 +971,9 @@ def main(argv=None) -> int:
         alt.add_parser(ad).add_argument("ifade")
     p = alt.add_parser("karsilastir"); p.add_argument("ifade"); p.add_argument("--zorla-cekim", action="store_true")
     alt.add_parser("haber-kaydet").add_argument("dosya")
+    p = alt.add_parser("surpriz-tara"); p.add_argument("--gun-sayisi", type=int, default=7)
+    p = alt.add_parser("surpriz-kaydet"); p.add_argument("dosya")
+    p = alt.add_parser("surpriz-hafiza")
     p = alt.add_parser("couk-oneri"); p.add_argument("--gun")
     p = alt.add_parser("couk-dogrula"); p.add_argument("--oneri", required=True); p.add_argument("--kanit")
     p = alt.add_parser("couk-onay"); p.add_argument("--oneri", required=True); p.add_argument("--lig", required=True)
@@ -934,6 +993,8 @@ def main(argv=None) -> int:
             "surpriz": lambda: surpriz(x.ifade), "karsilastir": lambda: karsilastir(x.ifade, x.zorla_cekim),
             "haber-kaydet": lambda: haber_kaydet(x.dosya), "performans": performans,
             "aday": lambda: aday(x.gun, x.kod, x.kesim), "couk-oneri": lambda: couk_oneri(x.gun),
+            "surpriz-tara": lambda: surpriz_tara(x.gun_sayisi), "surpriz-kaydet": lambda: surpriz_kaydet(x.dosya),
+            "surpriz-hafiza": surpriz_hafiza,
             "couk-dogrula": lambda: couk_dogrula(x.oneri, x.kanit),
             "couk-onay": lambda: couk_onay(x.oneri, x.lig), "karar-kaydet": lambda: karar_kaydet(x.dosya),
             "degerlendirme": lambda: degerlendirme(x.gun, x.test),

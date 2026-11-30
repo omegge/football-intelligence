@@ -3,7 +3,7 @@
 Son güncelleme: 2026-11-30T02:35Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
 Hafıza dalları: yerel `arastirma-hafizasi` = `68a1c78` (yetim; push edilemez, güvenlik kapısı), uzak = `322f824`.
 Yetim commit çözülmeden hafıza dallarına dokunulmaz (kullanıcı kuralı, 30.11).
-Testler: `python3 -m pytest -q` → 407 geçti, 9 atlandı (30.11 06:10Z).
+Testler: `python3 -m pytest -q` → 419 geçti, 9 atlandı (30.11 06:15Z).
 
 ## Dal durumu ve geri yükleme (kaybı önleme)
 30.11 02:30Z: `claude/football-intelligence-daily-ol6r95` GitHub'a gönderildi (kullanıcı koşullu onayı; `613ba07` → `fe00887`,
@@ -30,6 +30,7 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 | **Karşıt sinyal bayrakları** (fd sıra ↔ co.uk xG çelişkisi, gol/xG sapması; bağlam, maddi değil) + `aday` çıktısında derin araştırma veri hazırlığı listesi | `aday` (`karsit_sinyal_bayraklari`) | 30.11: Milan (sıra 5, xG lehine 4/10, gol>xG 8/10), Benfica ve Famalicão gol>xG ≥7/10 |
 | co.uk gecikme işareti (`couk_gecikme_gun`, `eski_veri`, neden: eksik maç mı lig arası mı) | `aday` | Portekiz: son lig maçı 08.11 (22 gün; fd de sonrasında bu takımların lig maçını göstermiyor) → güçlü güncel çıkarım yok |
 | **Bağımsız kanıt denetimi** (resmî/ulusal kaynak fikstür + geçmiş sonuç ↔ co.uk; uyumlu/kısmi/çelişik; ad eşdeğerleri kaynaklı; özet kanıt ayrı durum) | `couk-dogrula --oneri D --kanit K` | 30.11: 3 maç özet kanıtla tutarlı, 3 kısmi; hiçbiri kesinleşmedi |
+| **Beklenmedik sonuç incelemesi** (maç sonrası): tespit (10 tür; maç öncesi taban yalnızca başlamadan önceki veriden; donmuş model olasılığı salt okunur) · inceleme kaydı (kanıt zamanı yayın saatiyle denetlenir, sonradan yayımlanan "maç öncesi" kanıt düşürülür; ≥2 açıklama + karşıt kanıt; güven yalnızca zayıf/orta; model hata sınıfı ayrı) · mekanizma hafızası (SHA doğrulamalı; n<10 gözlem) · `aday`'da `surpriz_sinyalleri` (araştırma soruları) · ileriye dönük hipotez testi | `surpriz-tara`, `surpriz-kaydet`, `surpriz-hafiza` | 30.11: Kasım 87 / son 7 gün 24 aday; 2 gerçek inceleme (HSV 0-0 Bayern, Málaga 3-4 Athletic); donmuş tahminlerde p<0.20 olaylar beklenen 22.1±4.4, gözlenen 27 (doğal belirsizlikle uyumlu) |
 | Hafıza dalı güvenlik kapısı (yetim/ayrışmış dala yazmaz) | `hafiza-dali durum` | test + gerçek durum |
 
 ## Başarısız / düzeltilen denemeler (silinmez)
@@ -89,6 +90,15 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 3. V4: kesin ilk 11 turu (T−90dk): resmî kulüp/lig + ikinci kaynak; farklar kayda (zamanlama/otomasyon onay ister).
 4. V3: dondurmada fikstür hizalaması zorunlu kapı.
 5. V6: korner/kart modeli ön kaydı (co.uk çok sezonluk veri), geçmiş kalibrasyon.
+
+## Öğrenilen hata mekanizmaları (gözlem; kural değil)
+- HSV 0-0 Bayern (E3 0-0 için p=0.025): maç öncesi bilinebilir = Kane/Olise/Gnabry/Davies yokluğu (Cuma basın
+  toplantısı, [özet]) + ŞL deplasmanından ~66 saat sonra rotasyon; maç içi = Kimmich 44' kırmızı. Model hata sınıfı
+  `kadro_bilgisi_modelde_yok` (E3 kadro içermez). Katkı: kilit hücumcu eksikse model olasılığı "model güncel değil";
+  <72 saat aralıkta rotasyon sorusu (`surpriz_sinyalleri.rotasyon_yorgunluk`).
+- Málaga 3-4 Athletic (6+ gol p=0.043): belirleyiciler maç içi (17 dk'da 4 gol, ikinci yarı oyun durumu); maç öncesi
+  hiçbir sinyal 7 golü göstermiyordu → `dogal_belirsizlik`. Athletic kadro duyurusunun yayın saati doğrulanamadı →
+  sistem kanıtı `mac_sonrasi`'na düşürdü.
 
 ## Araştırma kayıtları (30.11)
 - Kriter: `output/kararlar/2026-11-30/aday_kaydi_20261129T230441Z.json`; kararlar: tur 1 `karar_20261129T231103Z`,
