@@ -128,3 +128,33 @@ def test_benzer_baska_takim_varsa_benzersiz_degil():
 def test_ulke_uyumu():
     assert K._ulke_uyumu("IT", "I2") and not K._ulke_uyumu("ES", "I2") and K._ulke_uyumu("PL", "Poland|Ekstraklasa")
     assert K._ulke_uyumu("XX", "I2") is None
+
+
+def test_turkce_yer_adi_ve_kisaltma():
+    assert K.ad_uyumu("D. Bükreş", "Dinamo Bucuresti") >= 0.9
+    assert K._kisaltma_uyumlu("D. Bükreş", "Dinamo Bucuresti") and not K._kisaltma_uyumlu("D. Bükreş", "Rapid Bucuresti")
+    s = [{"ev": "Dinamo Bucuresti", "deplasman": "Rapid Bucuresti"}, {"ev": "FCSB", "deplasman": "Petrolul"}]
+    assert [a for a, _ in K._benzer_takimlar("D. Bükreş", s)] == ["Dinamo Bucuresti"]
+
+
+SN = [{"tarih": "2026-11-20", "ev": "Piast Gliwice", "deplasman": "Korona Kielce", "ev_gol": 2, "dep_gol": 0},
+      {"tarih": "2026-11-21", "ev": "Cracovia", "deplasman": "Jagiellonia", "ev_gol": 3, "dep_gol": 1}]
+FK = [{"utc": "2026-11-30T18:00", "ev": "Korona Kielce", "dep": "Cracovia", "seviye": "ozet"}]
+
+
+def test_bagimsiz_uyumlu_celisik_kismi():
+    k = {"fikstur": FK, "sonuc": {"ev": [{"tarih": "2026-11-20", "ev": "Piast", "dep": "Korona Kielce", "skor": [2, 0]}],
+                                  "dep": [{"tarih": "2026-11-21", "ev": "Cracovia", "dep": "Jagiellonia", "skor": [3, 1]}]}}
+    r = K.bagimsiz_denetim(k, "2026-11-30T18:00", "Korona Kielce", "Cracovia", SN)
+    assert r["tutarli"] and r["seviye"] == "ozet" and not r["celiski"]
+    k["sonuc"]["dep"][0]["skor"] = [1, 3]
+    assert K.bagimsiz_denetim(k, "2026-11-30T18:00", "Korona Kielce", "Cracovia", SN)["celiski"]
+    k["sonuc"]["dep"] = [{"tarih": "2026-11-21", "ev": None, "dep": None, "skor": [1, 3]}]       # yön yok
+    assert K.bagimsiz_denetim(k, "2026-11-30T18:00", "Korona Kielce", "Cracovia", SN)["sonuc"]["dep"] == "kismi"
+    assert not K.bagimsiz_denetim(k, "2026-11-30T19:00", "Korona Kielce", "Cracovia", SN)["fikstur_uyumlu"]
+
+
+def test_bagimsiz_ad_esdegeri():
+    k = {"fikstur": [{"utc": "2026-11-30T18:00", "ev": "OB", "dep": "Cracovia", "seviye": "ozet"}], "sonuc": {},
+         "ad_esdegerleri": {"OB": {"couk": "Korona Kielce", "kaynak": "test"}}}
+    assert K.bagimsiz_denetim(k, "2026-11-30T18:00", "Korona Kielce", "Cracovia", SN)["fikstur_uyumlu"]
