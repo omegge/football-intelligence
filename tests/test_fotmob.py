@@ -145,3 +145,37 @@ def test_uctan_uca_mac_verisi(tmp_path, monkeypatch):
     assert ra["bu_mac_kadro"]["ev"]["eksik"][0]["ad"] == "Sakat Oyuncu"
     with pytest.raises(FileExistsError):                       # aynı saniyede ikinci kayıt üzerine yazmaz
         FA.mac_verisi(1, 10, ist=ist, simdi=__import__("datetime").datetime.fromisoformat(ra["olusturma_utc"]))
+
+
+def test_v2_kriter_kaydi_fotmob_form(tmp_path, monkeypatch):
+    from datetime import datetime, timezone
+    from uygulama import aday as A
+    from uygulama import fotmob_arastirma as FA
+    from uygulama import veri as V
+    b = tmp_path / "bulten_20261130_010000"
+    b.mkdir()
+    (b / "mac_oncesi.json").write_text(json.dumps({"kaynak": {"cekim_utc": "2026-11-30T00:00:00+00:00"}, "futbol": [
+        {"kod": 5, "lig": "Danimarka", "lig_ulke": "DK", "ev": "Odense", "deplasman": "Nordsjælland",
+         "karsilasma": "Odense - Nordsjælland", "baslama_tr": "2026-11-30T21:00:00+03:00", "marketler": []}]}), encoding="utf-8")
+    maclar = [fx("10", "OB", "Viborg", "2026-11-07T15:00:00Z", (1, 2), "1", "3"),
+              fx("11", "Randers", "OB", "2026-11-14T15:00:00Z", (1, 2), "4", "1"),
+              fx("12", "Nordsjælland", "Brondby", "2026-11-14T15:00:00Z", (2, 0), "2", "5"),
+              fx("13", "OB", "Silkeborg", "2026-12-05T15:00:00Z", None, "1", "6"),
+              fx("99", "OB", "Nordsjælland", "2026-11-30T18:00:00Z", None, "1", "2")]
+    ist = F.FotmobIstemcisi(onbellek=tmp_path / "c", uyku=lambda s: None,
+                            acici=lambda url, zaman_asimi=30: _html(lig_pp(maclar)))
+    monkeypatch.setattr(FA, "LIG_DOSYASI", tmp_path / "ligler.json")
+    (tmp_path / "ligler.json").write_text(json.dumps({"ligler": {"Danimarka": {
+        "fotmob_id": 46, "fotmob_ad": "Superligaen", "tarih": "2026-11-30T01:00:00+00:00"}}}))
+    monkeypatch.setattr(V, "hazirlik_ozeti", lambda m: {"kaynak_lig": None, "modeller": [], "durum": "hesaplanamaz", "neden": "-"})
+    monkeypatch.setattr(V, "donmus_bul", lambda kod: None)
+    monkeypatch.setattr(V, "haber_raporlari", lambda kod: [])
+    r = A.kriter_kaydi("2026-11-30", b, simdi=datetime(2026, 11, 30, 2, 0, tzinfo=timezone.utc), fotmob_ist=ist)
+    ff = r["maclar"][0]["kriterler"]["fotmob_form"]
+    assert ff["durum"] == "var" and ff["deger"]["ev"]["son10"] == {"n": 2, "G": 1, "B": 0, "M": 1, "atilan": 3, "yenilen": 3,
+                                                                   "kg": 2, "ust_2_5": 2}
+    assert ff["deger"]["dep"]["deplasman"]["n"] == 0 and r["fotmob"]["eklenen"] == 1
+    oransiz_mi(r)
+    # kesimli testte kesimden sonra eklenen lig eşlemesi kullanılmaz
+    r2 = A.kriter_kaydi("2026-11-30", b, kesim=datetime(2026, 11, 30, 0, 30, tzinfo=timezone.utc), fotmob_ist=ist)
+    assert r2["maclar"][0]["kriterler"]["fotmob_form"]["durum"] == "veri_yok"

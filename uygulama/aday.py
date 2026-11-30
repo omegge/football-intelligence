@@ -283,7 +283,71 @@ class KesimHatasi(ValueError):
     pass
 
 
-def kriter_kaydi(gun: str, klasor: Path, simdi: datetime | None = None, kesim: datetime | None = None) -> dict:
+def _fotmob_form(m: dict, fk: list[dict], kesim: datetime | None) -> dict:
+    """V2: FotMob lig fikstüründen (tek sayfa) form ve tablo — maç bazında İY/xG yok (onlar `fotmob KOD`)."""
+    from fi.kaynaklar import fotmob as FM
+    utc = datetime.fromisoformat(m["baslama_tr"]).astimezone(timezone.utc)
+    h = FM.fikstur_hizala(fk, utc.strftime("%Y-%m-%dT%H:%M"), m["ev"], m["deplasman"])
+    if h["durum"] != "hizali":
+        return _k("veri_yok", {"hizalama": h["durum"]}, "FotMob lig sayfası", "maç fikstüre hizalanamadı")
+    sinir = (min(utc, kesim - SONUC_PAYI) if kesim else utc).strftime("%Y-%m-%dT%H:%M")
+    hm = h["mac"]
+    satir = [r for r in (FM.fd_bicimi({**x, "bitti": x["bitti"] and not x["iptal"]}) for x in fk if x["bitti"]
+                         and (x.get("utc") or "") < sinir) if r]
+    tb = DP.tablo(satir, once=None, asama="REGULAR_SEASON")
+    def form(ad, saha):
+        z = sorted([r for r in satir if ad in (r["ev"], r["dep"]) and (saha is None or r[saha] == ad)],
+                   key=lambda r: r["utc_baslama"])[-10:]
+        g = sum((r["normal_sure_ev"] > r["normal_sure_dep"]) if r["ev"] == ad else (r["normal_sure_dep"] > r["normal_sure_ev"]) for r in z)
+        b = sum(r["normal_sure_ev"] == r["normal_sure_dep"] for r in z)
+        at = sum(r["normal_sure_ev"] if r["ev"] == ad else r["normal_sure_dep"] for r in z)
+        ye = sum(r["normal_sure_dep"] if r["ev"] == ad else r["normal_sure_ev"] for r in z)
+        kg = sum(r["normal_sure_ev"] > 0 and r["normal_sure_dep"] > 0 for r in z)
+        u25 = sum(r["normal_sure_ev"] + r["normal_sure_dep"] >= 3 for r in z)
+        return {"n": len(z), "G": g, "B": b, "M": len(z) - g - b, "atilan": at, "yenilen": ye, "kg": kg, "ust_2_5": u25}
+    deger = {"hizalama": h["kanit"], "fotmob_mac_id": hm["id"],
+             "ev": {"ad": hm["ev"], "sira": (tb.get(hm["ev"]) or {}).get("sira"), "son10": form(hm["ev"], None),
+                    "ic_saha": form(hm["ev"], "ev")},
+             "dep": {"ad": hm["dep"], "sira": (tb.get(hm["dep"]) or {}).get("sira"), "son10": form(hm["dep"], None),
+                     "deplasman": form(hm["dep"], "dep")}}
+    tamam = deger["ev"]["son10"]["n"] and deger["dep"]["son10"]["n"]
+    return _k("var" if tamam else "veri_yok", deger, "FotMob lig sayfası (yalnızca maç sonu skoru; İY/xG için `fotmob KOD`)",
+              "kimlik: fikstür hizalaması; lig içi maçlar (kupa/Avrupa yok); olay sayısı, olasılık değil")
+
+
+def fotmob_kriterleri(maclar: list[dict], klasor: Path, ist, kesim: datetime | None = None) -> dict:
+    """Kriter kaydına `fotmob_form` ekler (FotMob lig eşlemesi olan liglerde; lig başına tek sayfa, önbellekli)."""
+    from fi.kaynaklar import fotmob as FM
+    from . import fotmob_arastirma as FA
+    ligler = FA._lig_dosyasi()["ligler"]
+    nes = {x["kod"]: x for x in V.bulten_maclari(klasor)}
+    fk_onbellek, r = {}, {"eklenen": 0, "hizalanamayan": 0, "lig_yok": 0, "hata": []}
+    for k in maclar:
+        if k["kapsam"] != "taranir":
+            continue
+        e = ligler.get(k["lig"])
+        if not e or (kesim and datetime.fromisoformat(e["tarih"]) > kesim):
+            k["kriterler"]["fotmob_form"] = _k("veri_yok", None, None, "FotMob lig eşlemesi yok"
+                                               + (" (kesim anında)" if e else ""))
+            r["lig_yok"] += 1
+            continue
+        if e["fotmob_id"] not in fk_onbellek:
+            try:
+                fk_onbellek[e["fotmob_id"]] = FM.lig_fiksturu(ist.sayfa(f"/leagues/{e['fotmob_id']}/fixtures/x"))["maclar"]
+            except FM.FotmobHatasi as ex:
+                fk_onbellek[e["fotmob_id"]] = None
+                r["hata"].append(str(ex)[:100])
+        fk = fk_onbellek[e["fotmob_id"]]
+        if fk is None:
+            k["kriterler"]["fotmob_form"] = _k("veri_yok", None, None, "FotMob lig sayfası okunamadı")
+            continue
+        k["kriterler"]["fotmob_form"] = _fotmob_form(nes[k["kod"]], fk, kesim)
+        r["eklenen" if k["kriterler"]["fotmob_form"]["durum"] == "var" else "hizalanamayan"] += 1
+    return r
+
+
+def kriter_kaydi(gun: str, klasor: Path, simdi: datetime | None = None, kesim: datetime | None = None,
+                 fotmob_ist=None) -> dict:
     """`kesim`: geçmiş tarihte araştırma testi için açık veri kesim zamanı (UTC). Verilirse 'şimdi' = kesim kabul edilir,
     kesimden sonra çekilmiş bülten reddedilir ve kesimden sonraki hiçbir kayıt/sonuç kullanılmaz (sızıntı önleme)."""
     if kesim is not None:
@@ -300,13 +364,14 @@ def kriter_kaydi(gun: str, klasor: Path, simdi: datetime | None = None, kesim: d
     fd_onbellek: dict = {}
     maclar = [mac_kriterleri(m, adlar.get(m["kod"], []), simdi, fd_onbellek, kesim)
               for m in sorted(V.bulten_maclari(klasor), key=lambda x: x["baslama_tr"]) if m["kod"] in kodlar]
+    fotmob_ozeti = fotmob_kriterleri(maclar, klasor, fotmob_ist, kesim) if fotmob_ist is not None else None
     kayit = {"surum": SURUM, "gun": gun, "olusturma_utc": simdi.isoformat(timespec="seconds"),
              "bulten": Path(klasor).name, "bulten_cekim_utc": (ham.get("kaynak") or {}).get("cekim_utc"),
              "kesim_utc": kesim.isoformat(timespec="seconds") if kesim else None, "gecmis_test": kesim is not None,
              "kesim_notu": ("maç sonuçları kesimden 3 saat öncesine kadar; donmuş tahmin ve haber kaydı kesime kadar; "
                             "lig/takım eşleşmeleri yalnızca onay zamanı kesimden önce olanlar; model kapsamı yalnızca "
                             "üretim zamanı kesimden önceyse") if kesim else None,
-             "mac_sayisi": len(maclar),
+             "mac_sayisi": len(maclar), "fotmob": fotmob_ozeti,
              "kapsam_sayilari": {k: sum(1 for x in maclar if x["kapsam"] == k) for k in
                                  sorted({x["kapsam"] for x in maclar})},
              "ilke": "puan/ağırlık yok; eksik kriter olumlu sayılmaz; olay sayıları olasılık değildir; oransız (MK-1)",

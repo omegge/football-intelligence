@@ -638,7 +638,8 @@ def aday(gun: str | None, kod: int | None = None, kesim: str | None = None) -> i
         _yaz(f"{gun} için {'kesimden önce çekilmiş ' if kesim else ''}bülten yok. Önce `bulten --gun {gun}`.")
         return 1
     try:
-        kayit = A.kriter_kaydi(gun, k, kesim=kz)
+        from .fotmob_arastirma import istemci as _fm_istemci
+        kayit = A.kriter_kaydi(gun, k, kesim=kz, fotmob_ist=_fm_istemci())
     except A.KesimHatasi as e:
         _yaz(f"**Kriter kaydı yazılmadı:** {e}")
         return 1
@@ -666,7 +667,7 @@ def aday(gun: str | None, kod: int | None = None, kesim: str | None = None) -> i
     _yaz(f"Kaydedildi: `{z['yol'].relative_to(V.KOK) if z['yol'].is_relative_to(V.KOK) else z['yol']}` · SHA `{z['sha256'][:12]}…` "
          f"(değiştirilemez; yeni tur = yeni dosya). Kapsam: " + ", ".join(f"{a} {b}" for a, b in kayit["kapsam_sayilari"].items()))
     _yaz("> Puan ve ağırlık yoktur. `veri_yok` / `degerlendirilmedi` olumlu sayılmaz. Olay sayıları olasılık değildir. Oransız (MK-1).\n")
-    adlar = ["bagimsiz_model", "donmus_tahmin", "takim_eslemesi_fd", "sezon_gucu", "devre_profili", "fikstur",
+    adlar = ["bagimsiz_model", "donmus_tahmin", "takim_eslemesi_fd", "sezon_gucu", "devre_profili", "fikstur", "fotmob_form",
              "haber_arastirmasi", "kadro_sakatlik_ceza", "gelismis_istatistik"]
     _yaz("| Kriter | var | yok | veri_yok | değerlendirilmedi |")
     _yaz("|---|---|---|---|---|")

@@ -2,7 +2,7 @@
 
 Son güncelleme: 2026-11-30T01:50Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
 Hafıza dalları: yerel `arastirma-hafizasi` = `68a1c78` (yetim; push edilemez, güvenlik kapısı), uzak = `322f824`.
-Testler: `python3 -m pytest -q` → 382 geçti, 9 atlandı (30.11).
+Testler: `python3 -m pytest -q` → 383 geçti, 9 atlandı (30.11).
 
 ## Çalışan yetenekler
 | Yetenek | Komut | Kanıt |
@@ -13,6 +13,7 @@ Testler: `python3 -m pytest -q` → 382 geçti, 9 atlandı (30.11).
 | Geçmiş tarih testi (kesim; eşleşme/kapsam tarihsel) | `aday --kesim`, `kesim_utc` | 28.11 yeniden oynatma |
 | **V1 FotMob maç bazında veri** (xG, şut, korner, kart, İY, kadro/eksik) | `fotmob-lig`, `fotmob KOD` | 30.11: 14 lig eşlendi; 6 maç işlendi; skorlar co.uk ile 15/15 |
 | football-data.co.uk okuyucusu (xG dahil; oranlar atılır) | `fi.kaynaklar.footballdata.ayristir` | 30.11 gerçek dosya (akışa henüz bağlı değil) |
+| **V2 kriter kaydında FotMob formu** (lig başına 1 sayfa; kesimde tarihsel eşleme) | `aday` (`fotmob_form`) | 30.11: maç bazında form verisi olan maç 5/77 → 29/69 (24 lig eşli; kalan 40 maç: gençlik/rezerv ve eşleşmeyen küçük ligler) |
 | Hafıza dalı güvenlik kapısı (yetim/ayrışmış dala yazmaz) | `hafiza-dali durum` | test + gerçek durum |
 
 ## Başarısız / düzeltilen denemeler (silinmez)
@@ -34,7 +35,7 @@ Testler: `python3 -m pytest -q` → 382 geçti, 9 atlandı (30.11).
 6. FotMob'da bazı liglerde xG/kart yok (Romanya xG, Ukrayna kart/İY korner): n=0 → "veri yok" gösterilir.
 
 ## Sıradaki işler (öncelik sırası)
-1. V2: `aday` kriter kaydına FotMob lig verisi (form, tablo) + derin maçlar için `fotmob` otomatik çağrı.
+1. V2 devamı: derin araştırma adayları için `fotmob KOD` otomatik çağrı; eşleşmeyen ligler için kimlik keşfi (U21/rezerv ligleri kapsam dışı kalabilir).
 2. V3: dondurmada fikstür hizalaması zorunlu kapı.
 3. V4: kesin ilk 11 turu (T−90dk): FotMob + resmî kulüp kaynağı.
 4. co.uk'yi `guncel` akışına bağlama; co.uk–FotMob tek zincir kuralı.

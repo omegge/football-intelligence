@@ -25,7 +25,10 @@ VERI_KOK = V.OUTPUT / "arastirma" / "veri"
 # Aday FotMob lig kimlikleri: yanlış kimlik yalnızca hizalama yapamaz (zarar vermez); doğrusu kanıtla seçilir.
 ADAY_LIGLER = [46, 59, 61, 189, 196, 63, 87, 55, 47, 48, 54, 146, 53, 57, 86, 140, 441, 67, 64, 40, 38, 69, 135,
                182, 122, 252, 230, 112, 268, 223, 130, 536, 108, 109, 110, 117, 118, 127, 113, 116, 167, 171, 173,
-               9080, 8814, 9227, 9137]
+               9080, 8814, 9227, 9137,
+               # 30.11 genişletme (tahmini kimlikler; yalnızca hizalama tutarsa eşlenir)
+               270, 197, 185, 338, 530, 273, 246, 274, 516, 9478, 9469, 9095, 9100, 9219, 9128, 9146, 9051, 9150,
+               9136, 9900, 10178, 9113, 9116, 519, 533, 535, 9081, 9112]
 KORNER_CIZGI = (8.5, 9.5, 10.5)
 KART_CIZGI = (3.5, 4.5, 5.5)
 
