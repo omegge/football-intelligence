@@ -3,7 +3,7 @@
 Son güncelleme: 2026-11-30T02:35Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
 Hafıza dalları: yerel `arastirma-hafizasi` = `68a1c78` (yetim; push edilemez, güvenlik kapısı), uzak = `322f824`.
 Yetim commit çözülmeden hafıza dallarına dokunulmaz (kullanıcı kuralı, 30.11).
-Testler: `python3 -m pytest -q` → 403 geçti, 9 atlandı (30.11 05:55Z).
+Testler: `python3 -m pytest -q` → 404 geçti, 9 atlandı (30.11 06:05Z).
 
 ## Dal durumu ve geri yükleme (kaybı önleme)
 30.11 02:30Z: `claude/football-intelligence-daily-ol6r95` GitHub'a gönderildi (kullanıcı koşullu onayı; `613ba07` → `fe00887`,
@@ -26,6 +26,9 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 | **football-data.co.uk → kriter kaydı** (`couk_istatistik`: xG, korner, kart olay sayıları; 8 ana lig) | `aday` (otomatik; önbellek 12 sa) | 30.11: 8 ligin hepsinde co.uk↔fd hizalaması 956/956 maç, MS 956/956, İY 956/956 uyumlu (`output/arastirma/veri/couk_dogrulama_20261130T020630Z.json`) |
 | **co.uk fd dışı lig kimliği** (fikstür hizalaması → yalnızca onay bekleyen öneri; onaylı eşleme → `couk_istatistik`) | `couk-oneri`, `couk-onay` (yalnızca kullanıcı onayıyla) | 30.11: 68 maçta 11 öneri, 10 lig (I1, I2, SP1, SP2, P1, POL, ROU, NOR, DNK; Meksika başladığı için düştü); onay olmadan kriter kaydı değişmez |
 | **Onay öncesi eşleme doğrulaması** (lig/sezon/ülke, zaman+yön, çoklu aday, benzersiz kimlik, co.uk↔fd skor/rakip oyu + fd fikstürü, çelişki) | `couk-dogrula --oneri DOSYA` | 30.11: 11 önerinin 5'i onaya hazır, 6'sı bekliyor (`couk_onay_oncesi_20261130T055326Z.json`) |
+| **Kullanıcı onaylı eşlemeler 30.11** (Atalanta, Espanyol, Benfica, Braga → fd; Portekiz Premier Lig 566 → pt.1; co.uk I1/SP1/P1 takım adları `veri/couk_eslemeleri.json`) | onay öncesi SHA + 6 denetim yeniden doğrulandı | 30.11 bülteni: fd verili maç 1 → 5, `couk_istatistik` 1 → 5 (`aday_kaydi_20261130T060102Z`) |
+| **Karşıt sinyal bayrakları** (fd sıra ↔ co.uk xG çelişkisi, gol/xG sapması; bağlam, maddi değil) + `aday` çıktısında derin araştırma veri hazırlığı listesi | `aday` (`karsit_sinyal_bayraklari`) | 30.11: Milan (sıra 5, xG lehine 4/10, gol>xG 8/10), Benfica ve Famalicão gol>xG ≥7/10 |
+| co.uk gecikme işareti (`couk_gecikme_gun`, `eski_veri`, neden: eksik maç mı lig arası mı) | `aday` | Portekiz: son lig maçı 08.11 (22 gün; fd de sonrasında bu takımların lig maçını göstermiyor) → güçlü güncel çıkarım yok |
 | Hafıza dalı güvenlik kapısı (yetim/ayrışmış dala yazmaz) | `hafiza-dali durum` | test + gerçek durum |
 
 ## Başarısız / düzeltilen denemeler (silinmez)
@@ -54,7 +57,8 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
    Getafe → 'Getafe CF' (10); Portekiz: Benfica → 'Sport Lisboa e Benfica' (7), Famalicao → 'FC Famalicão' (9),
    Casa Pia → 'Casa Pia AC' (7), Braga → co.uk 'Sp Braga' → 'Sporting Clube de Braga' (10). co.uk P1 dosyası 08.11'de
    kalmış (son maç 22–24 gün).
-   **30.11 05:55Z onay öncesi doğrulama (kesinleştirilmedi):** onaya hazır = Lecce–Atalanta, Espanyol–Getafe,
+   **30.11 06:00Z: aşağıdaki 5 maçın eşlemeleri kullanıcı onayıyla kesinleşti.** Önceki not —
+   **30.11 05:55Z onay öncesi doğrulama:** onaya hazır = Lecce–Atalanta, Espanyol–Getafe,
    Benfica–Famalicao, Casa Pia–Braga (+ Cagliari–Milan, zaten eşli). Zincir ayrıntısı (her co.uk sezon maçının fd
    karşılığı, yön ve rakip): Atalanta 12/12, Lecce 12/12, Espanol 13/13, Getafe 13/13, Benfica 11/11, Famalicao 11/11,
    Casa Pia 11/11, Braga 11/11 tutarlı; tek adaylı oy 7–10, çelişki 0
@@ -68,8 +72,10 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 6. FotMob'da bazı liglerde xG/kart yok (Romanya xG, Ukrayna kart/İY korner): n=0 → "veri yok" gösterilir.
 
 ## Sıradaki işler (öncelik sırası)
-1. Onaylanan co.uk eşlemelerini derin araştırma seçimine bağlama (`couk_istatistik` var olan maçlar otomatik aday
-   listesinde; istatistik kanıtı `couk:takım:ölçüm` zinciriyle karar kaydına). Onaylar gelince gerçek bültende ölçüm.
+1. Bekleyen 6 fd dışı eşleme için bağımsız kimlik kanıtı (resmî lig siteleri: fikstür/sonuç sayfaları; Dinamo
+   București ad uyuşmazlığı için Türkçe ad sözlüğü 'Bükreş'→'Bucuresti' + resmî lig takım listesi).
+2. `couk_istatistik` → karar kaydında istatistik kanıtı (zincir `couk:takım:ölçüm`), karşıt bayrakların karar motorunda
+   bağlam olarak görünmesi.
 2. Kalan 57 maç (`aday_yok`): PL2/U21/U23, Afrika/Asya/Orta Doğu ve alt ligler co.uk'de yok → koşulları uygun başka
    açık kaynak aranır (koşullar önce okunur).
 2. `couk_istatistik` → karar kaydında istatistik kanıtı (zincir `couk:takım:ölçüm`; devre_profili ile çift sayım yok).

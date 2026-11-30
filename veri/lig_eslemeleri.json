@@ -154,6 +154,37 @@
    "onaylayan": "kullanici (27.11.2026: 'kaynak kanıtları ve takım kimlikleri doğruysa onaylıyorum')",
    "onay_utc": "2026-11-27T01:53:31+00:00",
    "not": "Yalnızca bu Nesine yarışma kimliği (322) için. Takım adı eşlemeleri ayrıca kesin/onaylı olmalıdır."
+  },
+  {
+   "nesine_lig": "Portekiz Premier Lig",
+   "nesine_yarisma_kimligi": 566,
+   "ulke": "POR",
+   "kaynak_lig": "pt.1",
+   "kaynak": "football-data.org PPL (season=2026) + OpenFootball pt.1 + football-data.co.uk P1",
+   "sezon": "2026-27",
+   "kanit": {
+    "yontem": "fikstür hizalaması (fd aynı UTC dakika tek maç) + OpenFootball aynı gün/yön + co.uk↔fd skor/rakip oyu",
+    "hizali_mac": [
+     {
+      "nesine": "Benfica - Famalicao",
+      "nesine_kod": 3339189,
+      "fd": "Sport Lisboa e Benfica - FC Famalicão",
+      "fd_id": 567360,
+      "utc": "2026-11-30T20:15"
+     },
+     {
+      "nesine": "Casa Pia - Braga",
+      "nesine_kod": 3339200,
+      "fd": "Casa Pia AC - Sporting Clube de Braga",
+      "fd_id": 567359,
+      "utc": "2026-11-30T20:15"
+     }
+    ],
+    "kanit_dosyasi_sha256": "faea87c51ab12987fe58f1c6f4c6417738b414b7a0abdee980d5cd2f4ed910ca"
+   },
+   "onaylayan": "kullanici",
+   "onay_utc": "2026-11-30T05:59:15+00:00",
+   "not": "Yalnızca Nesine yarışma kimliği 566. co.uk P1 dosyası 08.11'de kalmış (≈22 gün gecikme): güncel performans çıkarımı için kullanılmaz. Model kapsamı ayrı."
   }
  ],
  "reddedilen": [

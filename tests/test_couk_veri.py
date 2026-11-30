@@ -55,6 +55,9 @@ def test_aday_kriteri_ve_kesim(tmp_path):
                     "harita": C.ad_haritasi(CU, FD)}}
     k = A._couk_kriteri(paket, "PL", {"ev": "Alpha FC", "dep": "Beta FC"}, FD, "2026-09-05T00:00:00+00:00")
     assert k["durum"] == "var" and k["deger"]["couk_disi_son_maclar"] == {"ev": 1, "dep": 1}
+    assert k["deger"]["eski_veri"] and k["deger"]["couk_gecikme_gun"] == 12            # fd'de co.uk dışı maç var
+    t = A._couk_kriteri(paket, "PL", {"ev": "Alpha FC", "dep": "Beta FC"}, FD[:3], "2026-08-26T00:00:00+00:00")
+    assert not t["deger"]["eski_veri"]
     assert "iy" not in str(k["deger"]["ev_tumu"])     # İY devre_profili'nde; çift sayım yok
     assert A._couk_kriteri(paket, "CL", {"ev": "a", "dep": "b"}, FD, "2026-09-05")["durum"] == "veri_yok"
     assert A._couk_kriteri({}, "PL", {"ev": "Alpha FC", "dep": "Beta FC"}, FD, "2026-09-05")["durum"] == "veri_yok"
@@ -66,3 +69,18 @@ def test_indir_onbellek_ve_oran_atilir(tmp_path):
     assert v["maclar"][0]["ev"] == "Alpha" and "B365H" not in str(v["maclar"])
     v2 = C.indir("E0", kok=tmp_path, acici=lambda u: (_ for _ in ()).throw(AssertionError("ağ")))   # önbellekten
     assert v2["sha256"] == v["sha256"]
+
+
+def test_karsit_bayraklar():
+    from uygulama import aday as A
+    sg = {"durum": "var", "deger": {"ev": {"sira": 2}, "dep": {"sira": 17}, "takim_sayisi": 18}}
+    cu = {"durum": "var", "deger": {"ev_tumu": {"xg_n": 10, "xg_lehine": 3, "gol_xg_ustu": 8},
+                                    "dep_tumu": {"xg_n": 10, "xg_lehine": 7, "gol_xg_ustu": 2}, "eski_veri": True}}
+    k = A.karsit_bayraklar({"sezon_gucu": sg, "couk_istatistik": cu})
+    b = {(x["taraf"], x["bayrak"]) for x in k["deger"]["bayraklar"]}
+    assert b == {("ev", "sira_xg_ile_desteklenmiyor"), ("ev", "gol_xg_ustu_sapma"), ("dep", "kotu_sira_iyi_xg")}
+    assert k["deger"]["eski_veri"] and "maddi değil" in k["not"]
+    assert A.karsit_bayraklar({"sezon_gucu": sg})["durum"] == "veri_yok"
+    cu["deger"]["ev_tumu"] = {"xg_n": 10, "xg_lehine": 6, "gol_xg_ustu": 5}
+    cu["deger"]["dep_tumu"] = {"xg_n": 10, "xg_lehine": 4, "gol_xg_ustu": 5}
+    assert A.karsit_bayraklar({"sezon_gucu": sg, "couk_istatistik": cu})["durum"] == "yok"

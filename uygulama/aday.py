@@ -18,7 +18,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from fi import devre_profili as DP
@@ -260,7 +260,8 @@ def mac_kriterleri(m: dict, market_adlari: list[str], simdi: datetime, fd_onbell
     lig_kodu = V.FD_KODU[lig]
     tb = DP.tablo(fd, yarisma=lig_kodu, once=once)
     kr["sezon_gucu"] = _k("var" if all(adlar[t] in tb for t in ("ev", "dep")) else "veri_yok",
-                          {t: tb.get(adlar[t]) for t in ("ev", "dep")}, f"football-data.org {lig_kodu} {anlik}")
+                          {**{t: tb.get(adlar[t]) for t in ("ev", "dep")}, "takim_sayisi": len(tb)},
+                          f"football-data.org {lig_kodu} {anlik}")
     prof = {"ev_ic_saha": DP.profil(fd, adlar["ev"], "ev", 10, once),
             "ev_tumu": DP.profil(fd, adlar["ev"], None, 10, once),
             "dep_deplasman": DP.profil(fd, adlar["dep"], "dep", 10, once),
@@ -278,7 +279,40 @@ def mac_kriterleri(m: dict, market_adlari: list[str], simdi: datetime, fd_onbell
     kr["fikstur"] = _k("var" if all(v["son_mac_utc"] for v in fk.values()) else "veri_yok", fk,
                        f"football-data.org {anlik} (yalnızca lig + ŞL; diğer kupalar görünmez)")
     kr["couk_istatistik"] = _couk_kriteri(fd_onbellek.get("__couk__") or {}, lig_kodu, adlar, fd, once)
+    kr["karsit_sinyal_bayraklari"] = karsit_bayraklar(kr)
     return kayit
+
+
+def karsit_bayraklar(kr: dict) -> dict:
+    """Kaynaklar arası çelişki / alternatif açıklama bayrakları (puan değil, maddi değil; 'bağlam' kanıtı).
+    Puan tablosu (fd) ile xG üstünlüğü (co.uk) aynı yönü göstermiyorsa ya da gol/xG sapması büyükse işaretlenir.
+    Eşikler geçicidir ve doğrulanmamıştır; kararı değiştirmez."""
+    sg, cu = kr.get("sezon_gucu") or {}, kr.get("couk_istatistik") or {}
+    if sg.get("durum") != "var" or cu.get("durum") != "var":
+        return _k("veri_yok", None, None, "sezon_gucu ve couk_istatistik birlikte gerekli")
+    takim_sayisi = sg["deger"].get("takim_sayisi") or 0
+    if takim_sayisi < 2:
+        return _k("veri_yok", None, None, "lig takım sayısı bilinmiyor")
+    b = []
+    for t, anahtar in (("ev", "ev_tumu"), ("dep", "dep_tumu")):
+        s, c = sg["deger"][t], cu["deger"][anahtar]
+        n = c.get("xg_n") or 0
+        if not n:
+            continue
+        ust_yari = s["sira"] <= takim_sayisi // 2
+        if ust_yari and c["xg_lehine"] * 2 < n:
+            b.append({"taraf": t, "bayrak": "sira_xg_ile_desteklenmiyor", "sira": s["sira"], "xg_lehine": f"{c['xg_lehine']}/{n}"})
+        if not ust_yari and c["xg_lehine"] * 2 > n:
+            b.append({"taraf": t, "bayrak": "kotu_sira_iyi_xg", "sira": s["sira"], "xg_lehine": f"{c['xg_lehine']}/{n}"})
+        if c["gol_xg_ustu"] * 10 >= 7 * n:
+            b.append({"taraf": t, "bayrak": "gol_xg_ustu_sapma", "gol_xg_ustu": f"{c['gol_xg_ustu']}/{n}",
+                      "alternatif": "bitirici kalite / küçük örneklem / şans"})
+    deger = {"bayraklar": b, "eski_veri": bool(cu["deger"].get("eski_veri"))}
+    return _k("var" if b else "yok", deger, "football-data.org sıra + football-data.co.uk xG (tek kaynak)",
+              "bağlam; maddi değil; olay sayısı; geçici eşikler (sıra üst yarı, xG lehine < yarı, gol>xG ≥ 7/10)")
+
+
+COUK_GECIKME_ESIGI_GUN = 14          # geçici, doğrulanmamış eşik (yalnızca işaret; kararı değiştirmez)
 
 
 def _couk_onayli_kriter(m: dict, yukleyici, baslama: datetime, kesim: datetime | None) -> dict:
@@ -334,6 +368,14 @@ def _couk_kriteri(paketler: dict, lig_kodu: str, adlar: dict, fd: list[dict], on
              "dep_deplasman": C.takim_sayimlari(p["veri"]["maclar"], cadi["dep"], "dep", tarih),
              "dep_tumu": C.takim_sayimlari(p["veri"]["maclar"], cadi["dep"], None, tarih)}
     tamam = all(deger[k].get("n") and deger[k].get("xg_n") for k in ("ev_tumu", "dep_tumu"))
+    gec = (date.fromisoformat(tarih) - date.fromisoformat(son)).days if son else None
+    deger["couk_gecikme_gun"] = gec
+    deger["eski_veri"] = gec is None or gec > COUK_GECIKME_ESIGI_GUN or any(fd_sonra.values())
+    if deger["eski_veri"]:
+        neden = ("co.uk'de eksik lig maçı var (fd'de sonrasında oynanmış: " + str(fd_sonra) + ")" if any(fd_sonra.values())
+                 else "fd de bu tarihten sonra lig maçı göstermiyor (lig arası olası; kupa/milli maçlar görünmez)")
+        deger["eski_veri_notu"] = (f"co.uk son maçı {gec} gün önce; {neden}: güncel performans hakkında güçlü çıkarım "
+                                   "yapılmaz (yalnızca o tarihe kadarki olay sayısı)")
     return _k("var" if tamam else "veri_yok", deger, f"football-data.co.uk {lig_kodu}→{C.FD_KOD[lig_kodu]} (tek kaynak: "
               "xG/korner/kart için bağımsız ikinci kaynak yok)", "olay sayısı (sayi/n); olasılık değildir; co.uk haftalık "
               "gecikmeli — couk_disi_son_maclar bu gecikmeyi gösterir")

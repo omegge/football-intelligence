@@ -1,0 +1,50 @@
+{
+ "aciklama": "Nesine → football-data.co.uk eşlemeleri; yalnızca kullanıcı onayıyla eklenir (couk_kimlik.onayla). Silme/değiştirme yok.",
+ "ligler": {
+  "İtalya Serie A": {
+   "couk_lig": "I1",
+   "takimlar": {
+    "Cagliari": "Cagliari",
+    "AC Milan": "Milan",
+    "Lecce": "Lecce",
+    "Atalanta": "Atalanta"
+   },
+   "onay_utc": "2026-11-30T05:59:15+00:00",
+   "onaylayan": "kullanici onayı 30.11.2026 (5 maç); kanıt: couk_onay_oncesi_20261130T055326Z faea87c51ab1 (6 denetim geçti) + couk_fd_zincir_kaniti_20261130T0550Z 421e29928ff1; öneri a522832d702a",
+   "kanit_maclari": [
+    3339087,
+    3339162
+   ],
+   "oneri_utc": "2026-11-30T05:47:31+00:00"
+  },
+  "İspanya La Liga": {
+   "couk_lig": "SP1",
+   "takimlar": {
+    "Espanyol": "Espanol",
+    "Getafe": "Getafe"
+   },
+   "onay_utc": "2026-11-30T05:59:15+00:00",
+   "onaylayan": "kullanici onayı 30.11.2026 (5 maç); kanıt: couk_onay_oncesi_20261130T055326Z faea87c51ab1 (6 denetim geçti) + couk_fd_zincir_kaniti_20261130T0550Z 421e29928ff1; öneri a522832d702a",
+   "kanit_maclari": [
+    3337302
+   ],
+   "oneri_utc": "2026-11-30T05:47:31+00:00"
+  },
+  "Portekiz Premier Lig": {
+   "couk_lig": "P1",
+   "takimlar": {
+    "Benfica": "Benfica",
+    "Famalicao": "Famalicao",
+    "Casa Pia": "Casa Pia",
+    "Braga": "Sp Braga"
+   },
+   "onay_utc": "2026-11-30T05:59:15+00:00",
+   "onaylayan": "kullanici onayı 30.11.2026 (5 maç); kanıt: couk_onay_oncesi_20261130T055326Z faea87c51ab1 (6 denetim geçti) + couk_fd_zincir_kaniti_20261130T0550Z 421e29928ff1; öneri a522832d702a",
+   "kanit_maclari": [
+    3339189,
+    3339200
+   ],
+   "oneri_utc": "2026-11-30T05:47:31+00:00"
+  }
+ }
+}

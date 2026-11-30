@@ -784,6 +784,15 @@ def aday(gun: str | None, kod: int | None = None, kesim: str | None = None) -> i
         c = {d_: sum(1 for m in tar if (m["kriterler"].get(ad) or {}).get("durum") == d_)
              for d_ in ("var", "yok", "veri_yok", "degerlendirilmedi")}
         _yaz(f"| {ad} | {c['var']} | {c['yok']} | {c['veri_yok']} | {c['degerlendirilmedi']} |")
+    hazir = [m for m in tar if (m["kriterler"].get("couk_istatistik") or {}).get("durum") == "var"]
+    if hazir:
+        _yaz(f"\n**Derin araştırma veri hazırlığı** ({len(hazir)} maç; maç bazında istatistik var — puan değil, sıra yok):")
+        for m in hazir:
+            c = m["kriterler"]["couk_istatistik"]["deger"]
+            kb = (m["kriterler"].get("karsit_sinyal_bayraklari") or {}).get("deger") or {}
+            _yaz(f"- {m['kod']} {m['karsilasma']} ({m['lig']})"
+                 + (f" · ⚠ {c.get('eski_veri_notu')}" if c.get("eski_veri") else f" · co.uk {c.get('couk_gecikme_gun')} gün")
+                 + ("".join(f" · karşıt sinyal: {x['taraf']} {x['bayrak']}" for x in kb.get("bayraklar", []))))
     tutarsiz = [m for m in tar if (m["kriterler"].get("bagimsiz_model") or {}).get("durum") == "var"
                 and (m["kriterler"].get("takim_eslemesi_fd") or {}).get("durum") == "yok"]
     if tutarsiz:
