@@ -94,6 +94,7 @@ def _sayimlar(satirlar: list[dict], takim_id: str) -> dict:
     for k in KART_CIZGI:
         c[f"kart_toplam_ust_{k}"] = 0
     c["korner_iy_ust_4.5"] = 0
+    c["korner_iy_n"] = 0
     for d in satirlar:
         ev = d["ev_id"] == takim_id
         c["n"] += 1
@@ -112,6 +113,7 @@ def _sayimlar(satirlar: list[dict], takim_id: str) -> dict:
                 c[f"korner_toplam_ust_{k}"] += sum(ko) > k
             kiy = d["istatistik"]["iy"].get("corners")
             if kiy and None not in kiy:
+                c["korner_iy_n"] += 1
                 c["korner_iy_ust_4.5"] += sum(kiy) > 4.5
         ka = t.get("yellow_cards")
         kr = t.get("red_cards") or [0, 0]

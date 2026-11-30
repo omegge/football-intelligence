@@ -20,6 +20,8 @@ Nesine bülteni ana maç havuzudur. Web arayüzü (`uygulama/sunucu.py`) ve Rend
 | "Şu maçı araştır / derinlemesine incele", "X–Y analiz" | `mac-analizi`: `mac` → `dondur` (model varsa) → haber → uzman notları → konsey → `karsilastir` → `marketler` |
 | "Haberleri araştır", "diğer siteler/analistler ne diyor", "sakatlık durumu" | `haber-arastir` (+ `sohbet haber-kaydet`) |
 | Günlük araştırma başı / sonu | `sohbet aday --gun G` (bütün bültenin kriter kaydı) · `sohbet karar-kaydet DOSYA.json` (karar + kanıt ilişkileri) · `sohbet degerlendirme --gun G` (otomatik tablo) |
+| Maç bazında veri (xG, şut, korner, kart, İY, kadro/eksik) | `sohbet fotmob-lig --gun G` (kanıtlı lig hizalaması) · `sohbet fotmob KOD` (değiştirilemez kayıt; tek kaynak, resmî doğrulama ayrıca) |
+| Proje durumu (her oturum sonunda güncellenir) | `docs/PROJE_DURUMU.md` |
 | Geçmiş tarihte araştırma testi | `aday --gun G --kesim ISO_UTC` + girdide `kesim_utc` → `degerlendirme --gun G --test` (kesimden sonraki bilgi reddedilir) |
 | "En ilginç sürpriz sinyali", "favori zorlanır mı" | `surpriz-analizi` (`sohbet surpriz`) |
 | "Bu maçın marketlerini incele", "200'den fazla marketi incele", "eşdeğer marketlerde en yüksek fiyat" | `market-incele` (`sohbet karsilastir`, `sohbet marketler`) |

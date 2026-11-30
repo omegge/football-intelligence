@@ -757,7 +757,7 @@ def fotmob(ifade: str, n: int = 10) -> int:
              f"(saha {ds['iy_onde']}/{ds['iy_berabere']}/{ds['iy_geride']}) · İY 0-0 {d['iy_0_0']} · 1Y gol attı/yedi {d['iy_gol_atti']}/{d['iy_gol_yedi']} "
              f"· KG {d['kg']} · Ü2.5 {d['ust_2_5']} · toplam 2Y>1Y {d['toplam_2y_cok']} · xG lehine {v['xg_lehine']}/{v['xg_n']} "
              f"· korner toplam >9.5 {v['korner_toplam_ust_9.5']}/{v['korner_n']} (saha {vs['korner_toplam_ust_9.5']}/{vs['korner_n']}) "
-             f"· İY korner >4.5 {v['korner_iy_ust_4.5']}/{v['korner_n']} · kart >4.5 {v['kart_toplam_ust_4.5']}/{v['kart_n']}")
+             f"· İY korner >4.5 {v['korner_iy_ust_4.5']}/{v['korner_iy_n']} · kart >4.5 {v['kart_toplam_ust_4.5']}/{v['kart_n']} (n=0 → veri yok)")
     k = ra.get("bu_mac_kadro") or {}
     if k.get("ev") or k.get("dep"):
         for t in ("ev", "dep"):

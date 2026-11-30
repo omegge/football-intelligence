@@ -43,6 +43,8 @@ Komutun doldurduğu / denetlediği:
   `hesaplanamaz`. Girdide `p/olasilik/bagimsiz_olasilik/beklenen_deger` reddedilir.
 - Fiyat durumu: `dogrulanmamis_model_fiyat_farki`, `fiyat_modelin_ustunde_degil`, `model_guncel_degil` (modelde
   olmayan çürütücü kanıt), `hesaplanamaz`. `dogrulanmis_avantaj` daima `false` (ileriye dönük n/100 gösterilir).
+- **İstatistik zinciri (30.11):** `ilk_kaynak` = `sağlayıcı:takım:ölçüm` (ör. `opta:Craiova:1y_gol_yedi`). Aynı ölçüm
+  farklı sitede (FotMob ve co.uk aynı sağlayıcı) tek zincirdir; aynı veri kümesindeki farklı ölçümler farklı bilgidir.
 - Kanıt özeti (seçim başına): bağımsız **zincir** sayıları (aynı ilk kaynak = tek zincir), tekrar eden zincirler,
   modelde zaten temsil edilen (modelli seçimde ayrıca sayılmaz), model dışı çürütücü kanıtlar, kanıt bağlantısı yok
   uyarısı. Zincir sayısı ağırlık ya da puan değildir.
