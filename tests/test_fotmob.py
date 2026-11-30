@@ -179,3 +179,13 @@ def test_v2_kriter_kaydi_fotmob_form(tmp_path, monkeypatch):
     # kesimli testte kesimden sonra eklenen lig eşlemesi kullanılmaz
     r2 = A.kriter_kaydi("2026-11-30", b, kesim=datetime(2026, 11, 30, 0, 30, tzinfo=timezone.utc), fotmob_ist=ist)
     assert r2["maclar"][0]["kriterler"]["fotmob_form"]["durum"] == "veri_yok"
+
+
+def test_fotmob_kullanim_kosullari_nedeniyle_kapali(tmp_path):
+    """30.11: tos.txt otomatik/sistematik veri alımını yasaklıyor → gerçek istemci (açıcı verilmemiş) ağa çıkmaz,
+    önbelleği de kullanmaz."""
+    assert F.kaynak_izni()["durum"] == "kapali"
+    ist = F.FotmobIstemcisi(onbellek=tmp_path)
+    with pytest.raises(F.KaynakKapali):
+        ist.sayfa("/leagues/46/fixtures/x")
+    assert ist.ag_istegi == 0

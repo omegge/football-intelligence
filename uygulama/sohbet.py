@@ -727,7 +727,11 @@ def fotmob_lig(gun: str | None) -> int:
     if not k:
         _yaz(f"{gun} için bülten yok.")
         return 1
-    r = FA.lig_eslemeleri(gun, k)
+    try:
+        r = FA.lig_eslemeleri(gun, k)
+    except FA.F.KaynakKapali as e:
+        _yaz(f"**FotMob kullanılamaz:** {e}")
+        return 1
     _yaz(f"FotMob lig eşlemesi ({gun}): {len(r['yeni'])} yeni ({', '.join(r['yeni']) or '—'}); toplam eşli {r['toplam_esli']}; "
          f"denenen lig sayfası {r['denenen_lig']}. Eşleşmeyen: {', '.join(r['eslesmeyen']) or '—'}."
          + (f" Hata: {r['hata']}" if r["hata"] else "")
@@ -740,8 +744,8 @@ def fotmob(ifade: str, n: int = 10) -> int:
     m, _ = _mac_coz(ifade)
     try:
         r = FA.mac_verisi(m["kod"], n)
-    except FA.F.ErisimEngeli as e:
-        _yaz(f"**FotMob erişim engeli (yeniden denenmez):** {e}")
+    except (FA.F.ErisimEngeli, FA.F.KaynakKapali) as e:
+        _yaz(f"**FotMob kullanılamaz:** {e}")
         return 1
     if r["durum"] != "var":
         _yaz(f"FotMob verisi yok: {r['neden']}")

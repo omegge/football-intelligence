@@ -64,6 +64,8 @@ def lig_eslemeleri(gun: str, klasor: Path, ist: F.FotmobIstemcisi | None = None,
             break
         try:
             pp = ist.sayfa(f"/leagues/{lid}/fixtures/x")
+        except F.KaynakKapali:
+            raise
         except F.ErisimEngeli as e:
             sonuc["hata"].append(str(e)[:120])
             break

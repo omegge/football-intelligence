@@ -319,6 +319,13 @@ def fotmob_kriterleri(maclar: list[dict], klasor: Path, ist, kesim: datetime | N
     """Kriter kaydına `fotmob_form` ekler (FotMob lig eşlemesi olan liglerde; lig başına tek sayfa, önbellekli)."""
     from fi.kaynaklar import fotmob as FM
     from . import fotmob_arastirma as FA
+    if getattr(ist, "izin_denetimi", True) and FM.kaynak_izni().get("durum") != "acik":
+        for k in maclar:
+            if k["kapsam"] == "taranir":
+                k["kriterler"]["fotmob_form"] = _k("veri_yok", None, None,
+                                                   "FotMob kapalı: kullanım koşulları otomatik veri alımını yasaklıyor "
+                                                   "(veri/kaynak_izinleri.json)")
+        return {"durum": "kapali", "neden": "FotMob kullanım koşulları (30.11)"}
     ligler = FA._lig_dosyasi()["ligler"]
     nes = {x["kod"]: x for x in V.bulten_maclari(klasor)}
     fk_onbellek, r = {}, {"eklenen": 0, "hizalanamayan": 0, "lig_yok": 0, "hata": []}

@@ -31,6 +31,18 @@ class FotmobHatasi(RuntimeError):
     pass
 
 
+class KaynakKapali(FotmobHatasi):
+    """30.11: FotMob kullanım koşulları otomatik/sistematik veri alımını yasaklıyor (veri/kaynak_izinleri.json)."""
+
+
+def kaynak_izni() -> dict:
+    yol = Path(__file__).resolve().parents[3] / "veri" / "kaynak_izinleri.json"
+    try:
+        return json.loads(yol.read_text(encoding="utf-8"))["kaynaklar"].get("fotmob") or {"durum": "kapali"}
+    except (OSError, ValueError, KeyError):
+        return {"durum": "kapali", "kanit": "izin dosyası okunamadı"}
+
+
 class ErisimEngeli(FotmobHatasi):
     """403/429 ya da beklenmeyen içerik: yeniden denenmez, aşılmaz."""
 
@@ -53,12 +65,15 @@ def _varsayilan_acici(url: str, zaman_asimi: int = 30) -> bytes:
 
 
 class FotmobIstemcisi:
-    def __init__(self, onbellek: Path | None = None, acici=None, onbellek_saat: float = 6.0, uyku=time.sleep):
+    def __init__(self, onbellek: Path | None = None, acici=None, onbellek_saat: float = 6.0, uyku=time.sleep,
+                 izin_denetimi: bool = True):
         self.onbellek = Path(onbellek) if onbellek else None
         self.acici = acici or _varsayilan_acici
         self.onbellek_saat = onbellek_saat
         self.uyku = uyku
         self.ag_istegi = 0
+        # Sentetik testler kendi açıcısını verir (ağ yok); gerçek ağ erişimi izin dosyasına bağlıdır.
+        self.izin_denetimi = izin_denetimi and acici is None
 
     def _yol(self, yol: str) -> Path | None:
         if not self.onbellek:
@@ -69,6 +84,11 @@ class FotmobIstemcisi:
         """Sayfanın `pageProps` sözlüğü. Önbellek `taze_saat` saatten yeniyse ağa gidilmez (biten maç sayfaları için
         çağıran uzun süre verebilir)."""
         yol = _guvenli_yol(yol)
+        if self.izin_denetimi:
+            iz = kaynak_izni()
+            if iz.get("durum") != "acik":
+                raise KaynakKapali(f"FotMob erişimi kapalı ({iz.get('durum')}): kullanım koşulları otomatik veri "
+                                   "alımını yasaklıyor (veri/kaynak_izinleri.json). Önbellek de kullanılmaz.")
         oy = self._yol(yol)
         sinir = self.onbellek_saat if taze_saat is None else taze_saat
         if oy and oy.exists() and (time.time() - oy.stat().st_mtime) / 3600 < sinir:
