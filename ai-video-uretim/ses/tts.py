@@ -68,13 +68,42 @@ def espeak(metin, ses, dil, cikti, hiz=1.0):
     subprocess.run(["espeak-ng", "-v", ses, "-s", str(int(165 * hiz)), "-w", cikti, metin], check=True)
 
 
+def toplu(motor, ses, dil, liste_json, referans=None, hiz=1.0):
+    """[{metin, cikti, tohum}] listesini tek model yüklemesiyle üretir."""
+    import time as _t
+    isler = json.load(open(liste_json)); sonuc = []
+    if motor == "chatterbox":
+        import torch, torchaudio
+        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+        m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+        for x in isler:
+            t0 = _t.time(); torch.manual_seed(x.get("tohum", 0))
+            w = m.generate(x["metin"], language_id=dil[:2], audio_prompt_path=referans, exaggeration=0.5, cfg_weight=0.5)
+            torchaudio.save(x["cikti"], w, m.sr); sonuc.append({**x, "uretim_sn": round(_t.time() - t0, 2), "ses_sn": round(_sure(x["cikti"]), 2)})
+    elif motor == "kokoro":
+        from kokoro import KPipeline
+        import numpy as np, soundfile as sf
+        pipe = KPipeline(lang_code={"en-us": "a", "en-gb": "b"}[dil], repo_id="hexgrad/Kokoro-82M")
+        for x in isler:
+            t0 = _t.time()
+            sf.write(x["cikti"], np.concatenate([a for _, _, a in pipe(x["metin"], voice=ses, speed=hiz)]), 24000)
+            sonuc.append({**x, "uretim_sn": round(_t.time() - t0, 2), "ses_sn": round(_sure(x["cikti"]), 2)})
+    else:
+        for x in isler:
+            MOTORLAR[motor](x["metin"], ses, dil, x["cikti"], hiz=hiz); sonuc.append(x)
+    json.dump(sonuc, open(liste_json.replace(".json", "_sonuc.json"), "w"), ensure_ascii=False, indent=1)
+
+
 MOTORLAR = {"kokoro": kokoro, "piper": piper, "chatterbox": chatterbox, "espeak": espeak}
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("motor"); ap.add_argument("ses"); ap.add_argument("dil"); ap.add_argument("metin"); ap.add_argument("cikti")
     ap.add_argument("--referans"); ap.add_argument("--hiz", type=float, default=1.0); ap.add_argument("--tohum", type=int, default=0)
+    ap.add_argument("--toplu", action="store_true")
     a = ap.parse_args()
+    if a.toplu:
+        toplu(a.motor, a.ses, a.dil, a.metin, referans=a.referans, hiz=a.hiz); raise SystemExit(0)
     metin = open(a.metin, encoding="utf-8").read().strip()
     t0 = time.time()
     kw = {"referans": a.referans, "tohum": a.tohum} if a.motor == "chatterbox" else {}

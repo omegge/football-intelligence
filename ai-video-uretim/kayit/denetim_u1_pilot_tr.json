@@ -1,9 +1,9 @@
 {
  "kimlik": "u1_pilot_tr",
  "ozet": {
-  "GEÇTİ": 25,
-  "UYARI": 5,
-  "KALDI": 3
+  "GEÇTİ": 30,
+  "UYARI": 6,
+  "KALDI": 0
  },
  "kontroller": [
   {
@@ -76,7 +76,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kanca",
    "durum": "GEÇTİ",
-   "detay": "0.000; düşük güvenli: ['ve']"
+   "detay": "0.000; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -99,8 +99,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) gelgit",
-   "durum": "UYARI",
-   "detay": "0.121; düşük güvenli: []"
+   "durum": "GEÇTİ",
+   "detay": "0.061; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -135,26 +135,26 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) fren",
-   "durum": "KALDI",
-   "detay": "0.154; düşük güvenli: ['fren']"
+   "durum": "UYARI",
+   "detay": "0.115; düşük güvenli: ['fren']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar fren",
-   "durum": "GEÇTİ",
-   "detay": "altyazı ['60'] / duyulan ['60']"
+   "durum": "UYARI",
+   "detay": "altyazı ['60'] / duyulan []"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kapanis",
-   "durum": "KALDI",
-   "detay": "0.273; düşük güvenli: []"
+   "durum": "UYARI",
+   "detay": "0.133; düşük güvenli: []"
   },
   {
    "alan": "ses",
    "kontrol": "WER toplam (sayılar hariç)",
-   "durum": "UYARI",
-   "detay": "0.088"
+   "durum": "GEÇTİ",
+   "detay": "0.059"
   },
   {
    "alan": "ses",
@@ -172,19 +172,19 @@
    "alan": "altyazi",
    "kontrol": "Zaman sırası",
    "durum": "GEÇTİ",
-   "detay": "163 sözcük"
+   "detay": "167 sözcük"
   },
   {
    "alan": "altyazi",
    "kontrol": "Süre sınırları",
    "durum": "GEÇTİ",
-   "detay": "toplam 110.74 sn"
+   "detay": "toplam 115.46 sn"
   },
   {
    "alan": "altyazi",
    "kontrol": "Sözcük-ses uyumu (±250 ms)",
    "durum": "GEÇTİ",
-   "detay": "%95.0 (141 eşleşen sözcük)"
+   "detay": "%95.2 (147 eşleşen sözcük)"
   },
   {
    "alan": "altyazi",
@@ -194,9 +194,27 @@
   },
   {
    "alan": "goruntu",
-   "kontrol": "Video",
-   "durum": "KALDI",
-   "detay": "video bulunamadı"
+   "kontrol": "Video-ses süre uyumu",
+   "durum": "GEÇTİ",
+   "detay": "video 115.46 sn / ses 115.46 sn"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Siyah kare (>0,5 sn)",
+   "durum": "GEÇTİ",
+   "detay": "[]"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Donmuş görüntü (>2,5 sn)",
+   "durum": "GEÇTİ",
+   "detay": "[]"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Kare paftası",
+   "durum": "GEÇTİ",
+   "detay": "out/u1_pilot_tr/pafta.jpg (gözle incelenmeli)"
   },
   {
    "alan": "lisans",

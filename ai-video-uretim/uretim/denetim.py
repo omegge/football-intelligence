@@ -25,7 +25,8 @@ def norm(s, dil):
     s = s.replace("’", "'")
     s = s.replace("I", "ı").replace("İ", "i").lower() if dil == "tr" else s.lower()
     s = unicodedata.normalize("NFC", s)
-    return re.sub(r"\s+", " ", re.sub(r"[^\w\s']", " ", s)).strip()
+    s = re.sub(r"\s+", " ", re.sub(r"[^\w\s']", " ", s)).strip()
+    return s.replace("'", "") if dil == "tr" else s
 
 
 SAYI_SOZ = {

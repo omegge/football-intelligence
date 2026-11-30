@@ -1,0 +1,143 @@
+{
+ "asamalar": [
+  {
+   "asama": "tts",
+   "duvar_sn": 876.8,
+   "cpu_sn": 2046.2,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "tts_kalite_kapisi",
+   "duvar_sn": 641.1,
+   "cpu_sn": 1905.7,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "zamanlama_ve_birlestirme",
+   "duvar_sn": 0.8,
+   "cpu_sn": 0.8,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "whisper_hizalama",
+   "duvar_sn": 26.3,
+   "cpu_sn": 57.6,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "altyazi_esleme",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "muzik_sfx",
+   "duvar_sn": 9.5,
+   "cpu_sn": 9.4,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "miks_loudness",
+   "duvar_sn": 9.9,
+   "cpu_sn": 9.8,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "render",
+   "duvar_sn": 881.4,
+   "cpu_sn": 282.8,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "mux",
+   "duvar_sn": 5.8,
+   "cpu_sn": 5.8,
+   "tepe_rss_mb_cocuk": 6740
+  }
+ ],
+ "kimlik": "u1_pilot_tr",
+ "dil": "tr",
+ "motor": "chatterbox",
+ "ses": "klon_lewis",
+ "basla": "2026-11-30T20:18:44",
+ "tts_kalite": {
+  "kanca": [
+   {
+    "tohum": 0,
+    "wer": 0.111
+   },
+   {
+    "tohum": 1,
+    "wer": 0.056
+   }
+  ],
+  "olcek": [
+   {
+    "tohum": 0,
+    "wer": 0.0
+   }
+  ],
+  "gelgit": [
+   {
+    "tohum": 0,
+    "wer": 0.061
+   }
+  ],
+  "ay_suresi": [
+   {
+    "tohum": 0,
+    "wer": 0.0
+   }
+  ],
+  "tutulma": [
+   {
+    "tohum": 0,
+    "wer": 0.037
+   }
+  ],
+  "fren": [
+   {
+    "tohum": 0,
+    "wer": 0.231
+   },
+   {
+    "tohum": 1,
+    "wer": 0.115
+   },
+   {
+    "tohum": 2,
+    "wer": 0.231
+   },
+   {
+    "tohum": 3,
+    "wer": 0.115
+   }
+  ],
+  "kapanis": [
+   {
+    "tohum": 0,
+    "wer": 0.267
+   },
+   {
+    "tohum": 1,
+    "wer": 0.133
+   },
+   {
+    "tohum": 2,
+    "wer": 0.4
+   },
+   {
+    "tohum": 3,
+    "wer": 0.133
+   }
+  ]
+ },
+ "ses_olcum": {
+  "lufs": -14.4,
+  "tepe_dbfs": -1.5,
+  "lra": 6.4
+ },
+ "cikti": "out/u1_pilot_tr/u1_pilot_tr_gercekci.mp4",
+ "toplam_duvar_sn": 2451.7,
+ "video_sn": 115.46
+}

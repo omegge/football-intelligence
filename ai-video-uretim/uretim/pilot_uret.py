@@ -82,7 +82,8 @@ def wer(ref, hyp, dil):
 
 def norm_cumle(s, dil):
     s = s.replace("’", "'")
-    return s.replace("I", "ı").replace("İ", "i").lower() if dil == "tr" else s.lower()
+    s = s.replace("I", "ı").replace("İ", "i").lower() if dil == "tr" else s.lower()
+    return s.replace("'", "") if dil == "tr" else s
 
 
 def srt_zaman(t):
@@ -121,25 +122,48 @@ def main():
         json.dump([{"wav": w, "dil": a.dil} for w in wavlar], open(g, "w"))
         subprocess.run([PY_TTS, "ses/hizala.py", g, c], check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         return [x["duyulan"] for x in json.load(open(c))]
+    def cumleler(m):
+        return [c.strip() for c in re.split(r"(?<=[.!?])\s+", m) if c.strip()]
+    def toplu_uret(isler):
+        lj = os.path.join(d, f"toplu_{int(time.time()*1000)}.json"); json.dump(isler, open(lj, "w"), ensure_ascii=False)
+        cmd = [py, "ses/tts.py", a.motor, a.ses, dil_tts, lj, "-", "--toplu", "--hiz", str(a.hiz)]
+        if a.referans: cmd += ["--referans", a.referans]
+        subprocess.run(cmd, check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    # Kokoro bölüm bazında doğal prozodi verir; Chatterbox cümle bazında daha kararlıdır.
+    birim = "cumle" if a.motor == "chatterbox" else "bolum"
+    parcalar = {}
+    for b in sen["bolumler"]:
+        metin = b[a.dil]["ses"]
+        parcalar[b["id"]] = [{"ref": c, "metin": tts_metni(c), "cikti": os.path.join(d, f"{b['id']}_{i:02d}.wav"), "tohum": 0}
+                             for i, c in enumerate(cumleler(metin) if birim == "cumle" else [metin])]
+    hepsi = [x for v in parcalar.values() for x in v]
     with Asama("tts"):
-        for b in sen["bolumler"]:
-            uret(b, 0, os.path.join(d, f"{b['id']}.wav"))
+        toplu_uret([{"metin": x["metin"], "cikti": x["cikti"], "tohum": 0} for x in hepsi])
     with Asama("tts_kalite_kapisi"):
         esik = 0.08; kalite = {}
-        wavlar = [os.path.join(d, f"{b['id']}.wav") for b in sen["bolumler"]]
-        for b, duy in zip(sen["bolumler"], dinle(wavlar)):
-            w = wer(b[a.dil]["ses"], duy, a.dil); kalite[b["id"]] = [{"tohum": 0, "wer": round(w, 3)}]
-            if w > esik and a.motor == "chatterbox":
-                en_iyi = (w, 0)
-                for tohum in (1, 2, 3):
-                    aday = os.path.join(d, f"{b['id']}_t{tohum}.wav"); uret(b, tohum, aday)
-                    wa = wer(b[a.dil]["ses"], dinle([aday])[0], a.dil); kalite[b["id"]].append({"tohum": tohum, "wer": round(wa, 3)})
-                    if wa < en_iyi[0]: en_iyi = (wa, tohum)
-                    if wa <= esik: break
-                if en_iyi[1]:
-                    os.replace(os.path.join(d, f"{b['id']}_t{en_iyi[1]}.wav"), os.path.join(d, f"{b['id']}.wav"))
-            print("   ", b["id"], kalite[b["id"]], flush=True)
+        duy = dinle([x["cikti"] for x in hepsi])
+        for x, h in zip(hepsi, duy): x["wer"] = wer(x["ref"], h, a.dil); x["denemeler"] = [{"tohum": 0, "wer": round(x["wer"], 3)}]
+        for tur in (1, 2, 3):
+            kotu = [x for x in hepsi if x["wer"] > esik] if a.motor == "chatterbox" else []
+            if not kotu: break
+            adaylar = [{"metin": x["metin"], "cikti": x["cikti"].replace(".wav", f"_t{tur}.wav"), "tohum": tur} for x in kotu]
+            toplu_uret(adaylar)
+            for x, ad, h in zip(kotu, adaylar, dinle([y["cikti"] for y in adaylar])):
+                w2 = wer(x["ref"], h, a.dil); x["denemeler"].append({"tohum": tur, "wer": round(w2, 3)})
+                if w2 < x["wer"]: os.replace(ad["cikti"], x["cikti"]); x["wer"] = w2
+        for bid, v in parcalar.items():
+            kalite[bid] = [{"cumle": x["ref"][:40], "denemeler": x["denemeler"]} for x in v]
+            # bölüm wav'ı: cümleler arası 0,22 sn sessizlik
+            import numpy as _np
+            parca = []
+            for x in v:
+                r48 = x["cikti"].replace(".wav", "_m.wav")
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", x["cikti"], "-ac", "1", "-ar", "48000", r48], check=True)
+                with wave.open(r48) as w: parca.append(_np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(_np.float32) / 32767)
+                parca.append(_np.zeros(int(0.22 * 48000)))
+            wav_yaz(os.path.join(d, f"{bid}.wav"), _np.concatenate(parca[:-1]), 48000)
         OLCUM["tts_kalite"] = kalite
+        print("   kötü kalan cümle:", sum(1 for x in hepsi if x["wer"] > esik), "/", len(hepsi), flush=True)
 
     # 2) Zamanlama + birleştirilmiş ses
     with Asama("zamanlama_ve_birlestirme"):

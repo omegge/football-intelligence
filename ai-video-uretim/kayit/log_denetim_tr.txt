@@ -9,26 +9,29 @@
 [GEÇTİ ] bilim — tutulma:tam_tutulma.sure_dk_yeni: senaryo 31.1 / model 31.1 (fark %0.00, sınıf ANALITIK)
 [GEÇTİ ] bilim — fren:gelgit_torku_kat: senaryo 64 / model 64 (fark %0.00, sınıf OLCEKLEME)
 [GEÇTİ ] bilim — fren:ay_uzaklasma_m_yil: senaryo 1.72 / model 1.72 (fark %0.00, sınıf OLCEKLEME)
-[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.000; düşük güvenli: ['ve']
+[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.000; düşük güvenli: []
 [UYARI ] ses — Sayılar kanca: altyazı ['4'] / duyulan []
 [GEÇTİ ] ses — WER (sayılar hariç) olcek: 0.000; düşük güvenli: []
 [GEÇTİ ] ses — Sayılar olcek: altyazı ['384400'] / duyulan ['384', '000']
-[UYARI ] ses — WER (sayılar hariç) gelgit: 0.121; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) gelgit: 0.061; düşük güvenli: []
 [UYARI ] ses — Sayılar gelgit: altyazı ['8', '05', '4'] / duyulan []
 [GEÇTİ ] ses — WER (sayılar hariç) ay_suresi: 0.056; düşük güvenli: ['birgül']
 [UYARI ] ses — Sayılar ay_suresi: altyazı ['965', '10'] / duyulan ['9', '65', '10']
 [GEÇTİ ] ses — WER (sayılar hariç) tutulma: 0.037; düşük güvenli: []
 [GEÇTİ ] ses — Sayılar tutulma: altyazı ['270', '1700'] / duyulan ['270', '1700']
-[KALDI ] ses — WER (sayılar hariç) fren: 0.154; düşük güvenli: ['fren']
-[GEÇTİ ] ses — Sayılar fren: altyazı ['60'] / duyulan ['60']
-[KALDI ] ses — WER (sayılar hariç) kapanis: 0.273; düşük güvenli: []
-[UYARI ] ses — WER toplam (sayılar hariç): 0.088
+[UYARI ] ses — WER (sayılar hariç) fren: 0.115; düşük güvenli: ['fren']
+[UYARI ] ses — Sayılar fren: altyazı ['60'] / duyulan []
+[UYARI ] ses — WER (sayılar hariç) kapanis: 0.133; düşük güvenli: []
+[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.059
 [GEÇTİ ] ses — Ses yüksekliği: -14.4 LUFS (hedef -14 ±1)
 [GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
-[GEÇTİ ] altyazi — Zaman sırası: 163 sözcük
-[GEÇTİ ] altyazi — Süre sınırları: toplam 110.74 sn
-[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %95.0 (141 eşleşen sözcük)
+[GEÇTİ ] altyazi — Zaman sırası: 167 sözcük
+[GEÇTİ ] altyazi — Süre sınırları: toplam 115.46 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %95.2 (147 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u1_pilot_tr/u1_pilot_tr.srt
-[KALDI ] goruntu — Video: video bulunamadı
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 115.46 sn / ses 115.46 sn
+[GEÇTİ ] goruntu — Siyah kare (>0,5 sn): []
+[GEÇTİ ] goruntu — Donmuş görüntü (>2,5 sn): []
+[GEÇTİ ] goruntu — Kare paftası: out/u1_pilot_tr/pafta.jpg (gözle incelenmeli)
 [GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
-ÖZET {'GEÇTİ': 25, 'UYARI': 5, 'KALDI': 3}
+ÖZET {'GEÇTİ': 30, 'UYARI': 6, 'KALDI': 0}
