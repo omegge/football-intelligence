@@ -25,12 +25,14 @@ ANA = {"Div": "lig", "Date": "tarih", "Time": "saat", "HomeTeam": "ev", "AwayTea
        "Referee": "hakem", "HS": "ev_sut", "AS": "dep_sut", "HST": "ev_isabetli", "AST": "dep_isabetli",
        "HF": "ev_faul", "AF": "dep_faul", "HC": "ev_korner", "AC": "dep_korner", "HY": "ev_sari", "AY": "dep_sari",
        "HR": "ev_kirmizi", "AR": "dep_kirmizi", "HO": "ev_ofsayt", "AO": "dep_ofsayt", "HHW": "ev_direk", "AHW": "dep_direk",
-       "HBP": "ev_kart_puani", "ABP": "dep_kart_puani", "Attendance": "seyirci"}
+       "HBP": "ev_kart_puani", "ABP": "dep_kart_puani", "Attendance": "seyirci",
+       "HxG": "ev_xg", "AxG": "dep_xg"}   # 2026-27 ana lig dosyalarında var (30.11 gerçek dosyayla doğrulandı)
 EK = {"Country": "ulke", "League": "lig", "Season": "sezon", "Date": "tarih", "Time": "saat", "Home": "ev",
       "Away": "deplasman", "HG": "ev_gol", "AG": "dep_gol", "Res": "sonuc"}
 SAYISAL = {"ev_gol", "dep_gol", "iy_ev_gol", "iy_dep_gol", "ev_sut", "dep_sut", "ev_isabetli", "dep_isabetli",
            "ev_faul", "dep_faul", "ev_korner", "dep_korner", "ev_sari", "dep_sari", "ev_kirmizi", "dep_kirmizi",
-           "ev_ofsayt", "dep_ofsayt", "ev_direk", "dep_direk", "ev_kart_puani", "dep_kart_puani", "seyirci"}
+           "ev_ofsayt", "dep_ofsayt", "ev_direk", "dep_direk", "ev_kart_puani", "dep_kart_puani", "seyirci",
+           "ev_xg", "dep_xg"}
 # Bilinen oran sütunu desenleri: yalnızca atılan sütunların doğru sınıflandığını raporlamak için
 ORAN_DESENI = re.compile(r"^(B365|BW|IW|PS|WH|VC|LB|SJ|GB|BS|SB|SY|Max|Avg|Bb|BF|1XB|CL|P>|P<|AH|B365>|B365<|PSC|"
                          r"Max>|Max<|Avg>|Avg<)|(H|D|A|>2\.5|<2\.5|CH|CD|CA|AHH|AHA)$")

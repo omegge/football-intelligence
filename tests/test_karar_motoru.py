@@ -118,6 +118,10 @@ class TestOlumlu:
 
     def test_siradan_karsit_kanit_arastirmayi_durdurmaz(self, ortam):
         d, _ = durum(karar([kanit("a", "destekler"), kanit("c", "curutur", tur="haber", erisim="ozet")]))
+        # 30.11: sıradan karşıt kanıt yeniden açmaz ve pas yapmaz; dengelediği koşulda gücü düşürür (koşullu)
+        assert d["arastirma"] == "kosullu_tamamlandi" and not d["yeniden_acilma_nedeni"] and not d["pas_nedeni"]
+        d, _ = durum(karar([kanit("a", "destekler"), kanit("a2", "destekler"),
+                            kanit("c", "curutur", tur="haber", erisim="ozet")]))
         assert d["arastirma"] == "tamamlandi" and d["oneri"] == "finansal_oneri_yok"
 
     def test_pozitif_model_farki_bile_finansal_oneri_uretmez(self, ortam, monkeypatch):
@@ -142,7 +146,7 @@ class TestOlumlu:
                     karar([], karar_="arastirma_bekliyor"),
                     karar([kanit("a", "destekler")], karar_="pas")]
         sonuc = [durum(g)[0]["arastirma"] for g in girdiler]
-        assert sonuc.count("tamamlandi") == 2 and sonuc.count("pas") == 1
+        assert sonuc.count("tamamlandi") == 1 and sonuc.count("pas") == 1
         assert sonuc[2] == "kosullu_tamamlandi" and sonuc[3] == "veri_bekliyor"
 
 
@@ -305,7 +309,9 @@ class TestMaddilik:
                        maddilik={"kosul_etkisi": "dogrudan", "kaynak_dogrulama": "ozet", "oyuncu_rolu": "rotasyon"})
                  for i in range(5)]
         d, s = durum(karar([kanit("a", "destekler")] + coklu))
-        assert d["arastirma"] == "tamamlandi" and set(v["sinif"] for v in s["maddilik"].values()) == {"maddi_degil"}
+        assert set(v["sinif"] for v in s["maddilik"].values()) == {"maddi_degil"}
+        assert d["arastirma"] == "kosullu_tamamlandi" and not d["yeniden_acilma_nedeni"]   # 5 kanıt = 1 zincir
+        assert s["kanit_ozeti"]["curuten_zincir"] == 1
 
     def test_dogrulanmamis_kritik_veri_bekler_yeniden_acmaz_pas_degil(self, ortam):
         d, _ = durum(karar([kanit("a", "destekler"), kanit("k", "curutur", tur="kadro", temsil="yok",
@@ -412,3 +418,19 @@ def test_istatistik_catismasi_kosullu_kalir(ortam):
                        kadro="tahmini"))
     assert d["arastirma"] == "kosullu_tamamlandi" and not d["yeniden_acilma_nedeni"]
     assert s["kanit_ozeti"]["curuten_zincir"] == 1
+
+
+def test_karsit_istatistik_secimin_gucunu_dusurur(ortam):
+    """30.11 kullanıcı kuralı: maddi olmayan karşıt istatistik de gücü düşürür (yeniden açmadan)."""
+    d, _ = durum(karar([kanit("a", "destekler"), kanit("b", "curutur")]))
+    assert d["arastirma"] == "kosullu_tamamlandi" and "dengelenmiş" in " ".join(d["arastirma_nedeni"])
+    d, _ = durum(karar([kanit("a", "destekler"), kanit("c", "destekler"), kanit("b", "curutur")]))
+    assert d["arastirma"] == "tamamlandi"                   # destek ağır basıyorsa düşürülmez
+
+
+def test_footballdata_couk_xg_sutunu_okunur():
+    from fi.kaynaklar import footballdata as F
+    metin = ("Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HTHG,HTAG,HTR,HxG,AxG,HC,AC,B365H\n"
+             "I1,23/11/2026,19:45,Monza,Fiorentina,3,0,H,1,0,H,1.66,1.78,3,7,2.10\n")
+    m = F.ayristir(metin)["maclar"][0]
+    assert m["ev_xg"] == 1.66 and m["dep_korner"] == 7 and "B365H" not in m and not any("oran" in k for k in m)

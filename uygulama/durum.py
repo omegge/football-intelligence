@@ -197,6 +197,12 @@ def durumlar(karar: str, kd: dict, maddi_curuten: list[str], bekleyen: list[dict
         acik = [b["veri"] for b in bekleyen]
         if kanitsiz:
             neden.append(f"kanıtsız koşul: {kanitsiz}")
+        # 30.11 kullanıcı kuralı: maddi olmayan karşıt istatistik de seçimin gücünü düşürür. Bir koşulda çürüten
+        # bağımsız zincir sayısı destekleyene eşit ya da fazlaysa araştırma en fazla "koşullu" olur (yeniden açılmaz).
+        zayif = [f"{k['aciklama']} (destek {k['destek_zincir']} / çürüten {k['curuten_zincir']})"
+                 for k in kd["kosullar"] if not k["kanitsiz"] and k["curuten_zincir"] >= k["destek_zincir"]]
+        if zayif:
+            neden.append(f"karşıt kanıtla dengelenmiş koşul: {zayif}")
         if uyari:
             neden.append("güvenlik uyarısı: " + "; ".join(f"{g['kontrol']} ({g['neden']})" for g in uyari))
         if acik:
