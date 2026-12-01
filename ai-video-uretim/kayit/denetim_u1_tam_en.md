@@ -1,6 +1,6 @@
 # Denetim: u1_tam_en
 
-Özet: {'GEÇTİ': 68, 'UYARI': 16, 'KALDI': 0}
+Özet: {'GEÇTİ': 69, 'UYARI': 15, 'KALDI': 0}
 
 | Alan | Kontrol | Durum | Ayrıntı |
 |---|---|---|---|
@@ -40,15 +40,15 @@
 | bilim | guvenlik:nbody_yeni.r_max_km | GEÇTİ | senaryo 192572 / model 192572.1971205773 (fark %0.00, sınıf SAYISAL) |
 | bilim | kapanis:gorunur_alan_kat | GEÇTİ | senaryo 4 / model 4.0 (fark %0.00, sınıf ANALITIK) |
 | bilim | kapanis:gelgit_kuvveti_kat | GEÇTİ | senaryo 8 / model 8.0 (fark %0.00, sınıf ANALITIK) |
-| ses | WER (sayılar hariç) kanca | GEÇTİ | 0.000; düşük güvenli: ['you'] |
+| ses | WER (sayılar hariç) kanca | GEÇTİ | 0.000; düşük güvenli: [] |
 | ses | Sayılar kanca | UYARI | altyazı ['4'] / duyulan [] |
-| ses | WER (sayılar hariç) kurallar | GEÇTİ | 0.010; düşük güvenli: ['km', 'sun,', 'Every', 'what'] |
+| ses | WER (sayılar hariç) kurallar | GEÇTİ | 0.010; düşük güvenli: ['km', 'sun,', 'what'] |
 | ses | Sayılar kurallar | GEÇTİ | altyazı ['384400'] / duyulan ['384', '000'] |
-| ses | WER (sayılar hariç) gokyuzu | GEÇTİ | 0.023; düşük güvenli: ['A', 'outdoors.', 'one'] |
+| ses | WER (sayılar hariç) gokyuzu | GEÇTİ | 0.038; düşük güvenli: ['ten', 'outdoors.'] |
 | ses | Sayılar gokyuzu | UYARI | altyazı ['4', '05', '1', '4', '005', '01', '02', '04', '15', '1'] / duyulan [] |
-| ses | WER (sayılar hariç) aydan_bakis | GEÇTİ | 0.000; düşük güvenli: ['two'] |
-| ses | Sayılar aydan_bakis | UYARI | altyazı ['2', '4', '4'] / duyulan [] |
-| ses | WER (sayılar hariç) gelgit_fizik | GEÇTİ | 0.000; düşük güvenli: ['This', 'and', 'earth', 'and'] |
+| ses | WER (sayılar hariç) aydan_bakis | GEÇTİ | 0.000; düşük güvenli: [] |
+| ses | Sayılar aydan_bakis | GEÇTİ | altyazı ['2', '4', '4'] / duyulan ['2', '4', '4'] |
+| ses | WER (sayılar hariç) gelgit_fizik | GEÇTİ | 0.000; düşük güvenli: ['This', 'and', 'earth'] |
 | ses | Sayılar gelgit_fizik | UYARI | altyazı ['8'] / duyulan [] |
 | ses | WER (sayılar hariç) gelgit | GEÇTİ | 0.018; düşük güvenli: [] |
 | ses | Sayılar gelgit | UYARI | altyazı ['05', '43'] / duyulan ['4', '3'] |
@@ -56,34 +56,34 @@
 | ses | Sayılar kiyilar | UYARI | altyazı ['16', '8'] / duyulan ['16'] |
 | ses | WER (sayılar hariç) bahar_olu | GEÇTİ | 0.026; düşük güvenli: [] |
 | ses | Sayılar bahar_olu | UYARI | altyazı ['8', '46', '6'] / duyulan ['46', '6'] |
-| ses | WER (sayılar hariç) ay_suresi | GEÇTİ | 0.016; düşük güvenli: ['Next,', 'The', 'earth'] |
+| ses | WER (sayılar hariç) ay_suresi | GEÇTİ | 0.016; düşük güvenli: ['Next,', 'we', 'The', 'earth'] |
 | ses | Sayılar ay_suresi | UYARI | altyazı ['965', '273', '2730', '965', '99'] / duyulan ['9', '65', '27', '3', '27', '30', '50', '9', '65', '9', '9'] |
-| ses | WER (sayılar hariç) gun_ritmi | GEÇTİ | 0.000; düşük güvenli: ['and'] |
+| ses | WER (sayılar hariç) gun_ritmi | GEÇTİ | 0.000; düşük güvenli: ['The'] |
 | ses | Sayılar gun_ritmi | UYARI | altyazı ['50', '2', '40', '12', '25', '13', '20'] / duyulan ['50', '40', '12', '25', '13', '20'] |
-| ses | WER (sayılar hariç) tutulma | GEÇTİ | 0.017; düşük güvenli: ['total', 'a', 'Today', 'the', 'km', 'There', 'disk'] |
+| ses | WER (sayılar hariç) tutulma | GEÇTİ | 0.017; düşük güvenli: ['Today,', 'km', 'There', 'disk'] |
 | ses | Sayılar tutulma | GEÇTİ | altyazı ['270', '1750', '8'] / duyulan ['270', '1750', '8'] |
 | ses | WER (sayılar hariç) ay_tutulmasi | GEÇTİ | 0.000; düşük güvenli: ['a', 'a'] |
 | ses | Sayılar ay_tutulmasi | UYARI | altyazı ['89', '101', '107', '4'] / duyulan ['89'] |
-| ses | WER (sayılar hariç) fren | GEÇTİ | 0.030; düşük güvenli: ['and', 'sixty', 'This', 'a'] |
+| ses | WER (sayılar hariç) fren | GEÇTİ | 0.030; düşük güvenli: ['cm', 'sixty', 'This', '2', 'a', 'metre'] |
 | ses | Sayılar fren | UYARI | altyazı ['38', '60', '2', '150', '8'] / duyulan ['3', '8', '2'] |
-| ses | WER (sayılar hariç) lazer | GEÇTİ | 0.012; düşük güvenli: ['With'] |
+| ses | WER (sayılar hariç) lazer | GEÇTİ | 0.035; düşük güvenli: ['With', 'cm'] |
 | ses | Sayılar lazer | UYARI | altyazı ['21', '1969', '11', '14', '15', '25', '38', '12'] / duyulan ['21', '1969', '11', '14', '15', '3', '8', '1', '2'] |
-| ses | WER (sayılar hariç) guvenlik | GEÇTİ | 0.042; düşük güvenli: ['roch', 'km.', 'stayed', 'km.'] |
+| ses | WER (sayılar hariç) guvenlik | GEÇTİ | 0.028; düşük güvenli: ['km.', 'distance', 'km.'] |
 | ses | Sayılar guvenlik | UYARI | altyazı ['9500', '18400', '10', '191800', '192600'] / duyulan ['10', '18', '000', '10', '100', '91', '800', '100', '92', '600'] |
-| ses | WER (sayılar hariç) nasil | GEÇTİ | 0.000; düşük güvenli: ['sun,', 'fifty', 'minute'] |
-| ses | Sayılar nasil | UYARI | altyazı ['5', '50', '19', '19'] / duyulan [] |
-| ses | WER (sayılar hariç) modellenmeyen | GEÇTİ | 0.000; düşük güvenli: [] |
-| ses | WER (sayılar hariç) kapanis | GEÇTİ | 0.048; düşük güvenli: ['1', 'km', 'neat', 'and', 'or'] |
-| ses | Sayılar kapanis | UYARI | altyazı ['4', '8', '10', '1700', '3'] / duyulan ['1', '700'] |
-| ses | WER toplam (sayılar hariç) | GEÇTİ | 0.015 |
+| ses | WER (sayılar hariç) nasil | GEÇTİ | 0.000; düşük güvenli: [] |
+| ses | Sayılar nasil | UYARI | altyazı ['5', '50', '19', '19'] / duyulan ['50'] |
+| ses | WER (sayılar hariç) modellenmeyen | GEÇTİ | 0.000; düşük güvenli: ['yet', 'and'] |
+| ses | WER (sayılar hariç) kapanis | GEÇTİ | 0.036; düşük güvenli: ['a', 'and'] |
+| ses | Sayılar kapanis | UYARI | altyazı ['4', '8', '10', '1700', '3'] / duyulan [] |
+| ses | WER toplam (sayılar hariç) | GEÇTİ | 0.016 |
 | ses | Ses yüksekliği | GEÇTİ | -14.0 LUFS (hedef -14 ±1) |
 | ses | Gerçek tepe | GEÇTİ | -1.5 dBFS (≤ -1,0) |
-| sure | Hedef süre | GEÇTİ | 850.6 sn (hedef 840–1080 sn) |
+| sure | Hedef süre | GEÇTİ | 850.9 sn (hedef 840–1080 sn) |
 | altyazi | Zaman sırası | GEÇTİ | 2062 sözcük |
-| altyazi | Süre sınırları | GEÇTİ | toplam 850.625 sn |
-| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.6 (1982 eşleşen sözcük) |
+| altyazi | Süre sınırları | GEÇTİ | toplam 850.9 sn |
+| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.6 (1983 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u1_tam_en/u1_tam_en.srt |
-| goruntu | Video-ses süre uyumu | GEÇTİ | video 850.62 sn / ses 850.62 sn |
+| goruntu | Video-ses süre uyumu | GEÇTİ | video 850.90 sn / ses 850.90 sn |
 | goruntu | Siyah kare (>0,5 sn) | UYARI | [('289.467', '290.4'), ('336.667', '338.933'), ('341.067', '342.2'), ('396.9', '398.5'), ('400.933', '402.433')] |
 | goruntu | Donmuş görüntü (>2,5 sn) | GEÇTİ | [] |
 | goruntu | Kare paftası | GEÇTİ | out/u1_tam_en/pafta.jpg (gözle incelenmeli) |

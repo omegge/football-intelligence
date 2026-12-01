@@ -34,15 +34,15 @@
 [GEÇTİ ] bilim — guvenlik:nbody_yeni.r_max_km: senaryo 192572 / model 192572.1971205773 (fark %0.00, sınıf SAYISAL)
 [GEÇTİ ] bilim — kapanis:gorunur_alan_kat: senaryo 4 / model 4.0 (fark %0.00, sınıf ANALITIK)
 [GEÇTİ ] bilim — kapanis:gelgit_kuvveti_kat: senaryo 8 / model 8.0 (fark %0.00, sınıf ANALITIK)
-[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.000; düşük güvenli: ['you']
+[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.000; düşük güvenli: []
 [UYARI ] ses — Sayılar kanca: altyazı ['4'] / duyulan []
-[GEÇTİ ] ses — WER (sayılar hariç) kurallar: 0.010; düşük güvenli: ['km', 'sun,', 'Every', 'what']
+[GEÇTİ ] ses — WER (sayılar hariç) kurallar: 0.010; düşük güvenli: ['km', 'sun,', 'what']
 [GEÇTİ ] ses — Sayılar kurallar: altyazı ['384400'] / duyulan ['384', '000']
-[GEÇTİ ] ses — WER (sayılar hariç) gokyuzu: 0.023; düşük güvenli: ['A', 'outdoors.', 'one']
+[GEÇTİ ] ses — WER (sayılar hariç) gokyuzu: 0.038; düşük güvenli: ['ten', 'outdoors.']
 [UYARI ] ses — Sayılar gokyuzu: altyazı ['4', '05', '1', '4', '005', '01', '02', '04', '15', '1'] / duyulan []
-[GEÇTİ ] ses — WER (sayılar hariç) aydan_bakis: 0.000; düşük güvenli: ['two']
-[UYARI ] ses — Sayılar aydan_bakis: altyazı ['2', '4', '4'] / duyulan []
-[GEÇTİ ] ses — WER (sayılar hariç) gelgit_fizik: 0.000; düşük güvenli: ['This', 'and', 'earth', 'and']
+[GEÇTİ ] ses — WER (sayılar hariç) aydan_bakis: 0.000; düşük güvenli: []
+[GEÇTİ ] ses — Sayılar aydan_bakis: altyazı ['2', '4', '4'] / duyulan ['2', '4', '4']
+[GEÇTİ ] ses — WER (sayılar hariç) gelgit_fizik: 0.000; düşük güvenli: ['This', 'and', 'earth']
 [UYARI ] ses — Sayılar gelgit_fizik: altyazı ['8'] / duyulan []
 [GEÇTİ ] ses — WER (sayılar hariç) gelgit: 0.018; düşük güvenli: []
 [UYARI ] ses — Sayılar gelgit: altyazı ['05', '43'] / duyulan ['4', '3']
@@ -50,36 +50,36 @@
 [UYARI ] ses — Sayılar kiyilar: altyazı ['16', '8'] / duyulan ['16']
 [GEÇTİ ] ses — WER (sayılar hariç) bahar_olu: 0.026; düşük güvenli: []
 [UYARI ] ses — Sayılar bahar_olu: altyazı ['8', '46', '6'] / duyulan ['46', '6']
-[GEÇTİ ] ses — WER (sayılar hariç) ay_suresi: 0.016; düşük güvenli: ['Next,', 'The', 'earth']
+[GEÇTİ ] ses — WER (sayılar hariç) ay_suresi: 0.016; düşük güvenli: ['Next,', 'we', 'The', 'earth']
 [UYARI ] ses — Sayılar ay_suresi: altyazı ['965', '273', '2730', '965', '99'] / duyulan ['9', '65', '27', '3', '27', '30', '50', '9', '65', '9', '9']
-[GEÇTİ ] ses — WER (sayılar hariç) gun_ritmi: 0.000; düşük güvenli: ['and']
+[GEÇTİ ] ses — WER (sayılar hariç) gun_ritmi: 0.000; düşük güvenli: ['The']
 [UYARI ] ses — Sayılar gun_ritmi: altyazı ['50', '2', '40', '12', '25', '13', '20'] / duyulan ['50', '40', '12', '25', '13', '20']
-[GEÇTİ ] ses — WER (sayılar hariç) tutulma: 0.017; düşük güvenli: ['total', 'a', 'Today', 'the', 'km', 'There', 'disk']
+[GEÇTİ ] ses — WER (sayılar hariç) tutulma: 0.017; düşük güvenli: ['Today,', 'km', 'There', 'disk']
 [GEÇTİ ] ses — Sayılar tutulma: altyazı ['270', '1750', '8'] / duyulan ['270', '1750', '8']
 [GEÇTİ ] ses — WER (sayılar hariç) ay_tutulmasi: 0.000; düşük güvenli: ['a', 'a']
 [UYARI ] ses — Sayılar ay_tutulmasi: altyazı ['89', '101', '107', '4'] / duyulan ['89']
-[GEÇTİ ] ses — WER (sayılar hariç) fren: 0.030; düşük güvenli: ['and', 'sixty', 'This', 'a']
+[GEÇTİ ] ses — WER (sayılar hariç) fren: 0.030; düşük güvenli: ['cm', 'sixty', 'This', '2', 'a', 'metre']
 [UYARI ] ses — Sayılar fren: altyazı ['38', '60', '2', '150', '8'] / duyulan ['3', '8', '2']
-[GEÇTİ ] ses — WER (sayılar hariç) lazer: 0.012; düşük güvenli: ['With']
+[GEÇTİ ] ses — WER (sayılar hariç) lazer: 0.035; düşük güvenli: ['With', 'cm']
 [UYARI ] ses — Sayılar lazer: altyazı ['21', '1969', '11', '14', '15', '25', '38', '12'] / duyulan ['21', '1969', '11', '14', '15', '3', '8', '1', '2']
-[GEÇTİ ] ses — WER (sayılar hariç) guvenlik: 0.042; düşük güvenli: ['roch', 'km.', 'stayed', 'km.']
+[GEÇTİ ] ses — WER (sayılar hariç) guvenlik: 0.028; düşük güvenli: ['km.', 'distance', 'km.']
 [UYARI ] ses — Sayılar guvenlik: altyazı ['9500', '18400', '10', '191800', '192600'] / duyulan ['10', '18', '000', '10', '100', '91', '800', '100', '92', '600']
-[GEÇTİ ] ses — WER (sayılar hariç) nasil: 0.000; düşük güvenli: ['sun,', 'fifty', 'minute']
-[UYARI ] ses — Sayılar nasil: altyazı ['5', '50', '19', '19'] / duyulan []
-[GEÇTİ ] ses — WER (sayılar hariç) modellenmeyen: 0.000; düşük güvenli: []
-[GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.048; düşük güvenli: ['1', 'km', 'neat', 'and', 'or']
-[UYARI ] ses — Sayılar kapanis: altyazı ['4', '8', '10', '1700', '3'] / duyulan ['1', '700']
-[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.015
+[GEÇTİ ] ses — WER (sayılar hariç) nasil: 0.000; düşük güvenli: []
+[UYARI ] ses — Sayılar nasil: altyazı ['5', '50', '19', '19'] / duyulan ['50']
+[GEÇTİ ] ses — WER (sayılar hariç) modellenmeyen: 0.000; düşük güvenli: ['yet', 'and']
+[GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.036; düşük güvenli: ['a', 'and']
+[UYARI ] ses — Sayılar kapanis: altyazı ['4', '8', '10', '1700', '3'] / duyulan []
+[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.016
 [GEÇTİ ] ses — Ses yüksekliği: -14.0 LUFS (hedef -14 ±1)
 [GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
-[GEÇTİ ] sure — Hedef süre: 850.6 sn (hedef 840–1080 sn)
+[GEÇTİ ] sure — Hedef süre: 850.9 sn (hedef 840–1080 sn)
 [GEÇTİ ] altyazi — Zaman sırası: 2062 sözcük
-[GEÇTİ ] altyazi — Süre sınırları: toplam 850.625 sn
-[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.6 (1982 eşleşen sözcük)
+[GEÇTİ ] altyazi — Süre sınırları: toplam 850.9 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.6 (1983 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u1_tam_en/u1_tam_en.srt
-[GEÇTİ ] goruntu — Video-ses süre uyumu: video 850.62 sn / ses 850.62 sn
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 850.90 sn / ses 850.90 sn
 [UYARI ] goruntu — Siyah kare (>0,5 sn): [('289.467', '290.4'), ('336.667', '338.933'), ('341.067', '342.2'), ('396.9', '398.5'), ('400.933', '402.433')]
 [GEÇTİ ] goruntu — Donmuş görüntü (>2,5 sn): []
 [GEÇTİ ] goruntu — Kare paftası: out/u1_tam_en/pafta.jpg (gözle incelenmeli)
 [GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
-ÖZET {'GEÇTİ': 68, 'UYARI': 16, 'KALDI': 0}
+ÖZET {'GEÇTİ': 69, 'UYARI': 15, 'KALDI': 0}
