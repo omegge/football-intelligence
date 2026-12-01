@@ -115,6 +115,13 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
   (1-1, İY 1-0, 90+4 eşitlik); Cagliari 1-X tutmadı (0-1); Espanyol MS1&Yok tutmadı (0-0); korner/kart co.uk bekliyor.
   Maç sonrası notlar: `output/arastirma/mac_sonrasi/mac_sonrasi_20261130_20261201T012313Z.json`.
 
+## 1.12 sonuçları ve dersler (gözlem, kural değil)
+- Kupon A (Bayern 2.5 alt + Bradford İY alt) ve B (A + Betis İY X) kaybetti; B, A'nın iki seçimini içerdiği için
+  bağımsız değildi. Betis İY X tuttu (1-1), Bayern 6-1 (İY 3-1), Kiel 5-2 Köln (İY 2-1), Bradford İY 1-1 (tek kaynak).
+- Bayern: T−60 resmî kadroda Olise ve Díaz döndü; kesin ilk 11 kontrolü yapılmadan kadro-tabanlı seçim 'koşullu'da
+  kalmalı. HSV 0-0 mekanizması (kilit eksiklik → düşük üretim) iç saha/kupa/alt lig bağlamına aktarılamadı.
+- Kayıt: `output/arastirma/mac_sonrasi/mac_sonrasi_20261201_20261201T215207Z.json`, `sonuc_20261201T215207Z`.
+
 ## Araştırma kayıtları (30.11)
 - **Gerçek günlük araştırma (bülten `bulten_20261130_091449`, 09:14 TR):** kriter `aday_kaydi_20261130T061509Z`;
   kararlar tur 1 `karar_20261130T061930Z`, tur 2 (seçim bazında) `karar_20261130T062032Z`. Derin: Espanyol–Getafe,
