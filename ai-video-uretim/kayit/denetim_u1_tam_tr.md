@@ -1,6 +1,6 @@
 # Denetim: u1_tam_tr
 
-Özet: {'GEÇTİ': 64, 'UYARI': 18, 'KALDI': 2}
+Özet: {'GEÇTİ': 67, 'UYARI': 17, 'KALDI': 0}
 
 | Alan | Kontrol | Durum | Ayrıntı |
 |---|---|---|---|
@@ -44,44 +44,44 @@
 | ses | Sayılar kanca | UYARI | altyazı ['4'] / duyulan [] |
 | ses | WER (sayılar hariç) kurallar | GEÇTİ | 0.027; düşük güvenli: ['onu', 'şeyi'] |
 | ses | Sayılar kurallar | GEÇTİ | altyazı ['384400'] / duyulan ['384'] |
-| ses | WER (sayılar hariç) gokyuzu | GEÇTİ | 0.058; düşük güvenli: ['Gök', 'da', 'onda', 'bir', 'bir'] |
+| ses | WER (sayılar hariç) gokyuzu | GEÇTİ | 0.061; düşük güvenli: ['Gök', 'da', 'onda', 'bir', 'bir'] |
 | ses | Sayılar gokyuzu | UYARI | altyazı ['4', '05', '1', '4', '005', '01', '02', '04', '1', '15'] / duyulan [] |
-| ses | WER (sayılar hariç) aydan_bakis | GEÇTİ | 0.047; düşük güvenli: ['Onun', '2'] |
+| ses | WER (sayılar hariç) aydan_bakis | GEÇTİ | 0.079; düşük güvenli: ['Aylı', 'bize', 'onun', '2'] |
 | ses | Sayılar aydan_bakis | GEÇTİ | altyazı ['2', '4', '4'] / duyulan ['2', '4', '4', '2'] |
-| ses | WER (sayılar hariç) gelgit_fizik | UYARI | 0.081; düşük güvenli: ['Ay,', 'en'] |
+| ses | WER (sayılar hariç) gelgit_fizik | GEÇTİ | 0.067; düşük güvenli: ['Ay,', 'en'] |
 | ses | Sayılar gelgit_fizik | UYARI | altyazı ['8'] / duyulan [] |
-| ses | WER (sayılar hariç) gelgit | UYARI | 0.128; düşük güvenli: ['giti'] |
+| ses | WER (sayılar hariç) gelgit | GEÇTİ | 0.077; düşük güvenli: ['giti'] |
 | ses | Sayılar gelgit | UYARI | altyazı ['05', '43'] / duyulan [] |
-| ses | WER (sayılar hariç) kiyilar | GEÇTİ | 0.062; düşük güvenli: ['Ama', 'Fandy', '8'] |
+| ses | WER (sayılar hariç) kiyilar | GEÇTİ | 0.032; düşük güvenli: ['Ama', 'FAMDI', 'gel', 'git', 'gel', '8'] |
 | ses | Sayılar kiyilar | GEÇTİ | altyazı ['16', '8'] / duyulan ['16', '10', '8'] |
-| ses | WER (sayılar hariç) bahar_olu | KALDI | 0.156; düşük güvenli: ['İşte', 'de', 'Bu', 'Ay', '8', 'ama', 'ki'] |
-| ses | Sayılar bahar_olu | GEÇTİ | altyazı ['8', '46', '6'] / duyulan ['8', '46', '6'] |
-| ses | WER (sayılar hariç) ay_suresi | GEÇTİ | 0.043; düşük güvenli: ['üç', 'Bir'] |
+| ses | WER (sayılar hariç) bahar_olu | UYARI | 0.094; düşük güvenli: ['İşte', 'de', 'Bu', 'ama', 'in'] |
+| ses | Sayılar bahar_olu | UYARI | altyazı ['8', '46', '6'] / duyulan [] |
+| ses | WER (sayılar hariç) ay_suresi | GEÇTİ | 0.033; düşük güvenli: ['üç', 'Bir'] |
 | ses | Sayılar ay_suresi | UYARI | altyazı ['273', '965', '2730', '965', '99'] / duyulan ['27', '9', '65', '27', '30', '50', '9', '65', '9', '9'] |
-| ses | WER (sayılar hariç) gun_ritmi | GEÇTİ | 0.072; düşük güvenli: [] |
+| ses | WER (sayılar hariç) gun_ritmi | GEÇTİ | 0.074; düşük güvenli: [] |
 | ses | Sayılar gun_ritmi | GEÇTİ | altyazı ['50', '2', '40', '12', '25', '13', '20'] / duyulan ['50', '3', '2', '40', '12', '25', '13', '20'] |
-| ses | WER (sayılar hariç) tutulma | GEÇTİ | 0.040; düşük güvenli: ['O', 'Ayın', 'eik', 'Burada'] |
+| ses | WER (sayılar hariç) tutulma | GEÇTİ | 0.041; düşük güvenli: ['O', 'Ayın', 'eik', 'Burada'] |
 | ses | Sayılar tutulma | GEÇTİ | altyazı ['270', '1750', '8'] / duyulan ['270', '1750', '8'] |
-| ses | WER (sayılar hariç) ay_tutulmasi | GEÇTİ | 0.055; düşük güvenli: ['Ay', 'en', 'ay'] |
+| ses | WER (sayılar hariç) ay_tutulmasi | GEÇTİ | 0.028; düşük güvenli: ['Ay', 'ay'] |
 | ses | Sayılar ay_tutulmasi | GEÇTİ | altyazı ['89', '101', '107', '4'] / duyulan ['89', '101', '107', '4'] |
-| ses | WER (sayılar hariç) fren | UYARI | 0.129; düşük güvenli: ['60', 'Bu', '100', 'Sığ', '8', 'ile'] |
+| ses | WER (sayılar hariç) fren | UYARI | 0.098; düşük güvenli: ['60', 'Bu', 'gel', '100', 'Sığ', '8', 'ile'] |
 | ses | Sayılar fren | UYARI | altyazı ['38', '60', '2', '150', '8'] / duyulan ['3', '8', '60', '100', '2', '150', '1', '8'] |
-| ses | WER (sayılar hariç) lazer | KALDI | 0.197; düşük güvenli: ['Ay', 'ay', 'Bugün'] |
+| ses | WER (sayılar hariç) lazer | UYARI | 0.119; düşük güvenli: ['Ay', 'ay', 'Bugün'] |
 | ses | Sayılar lazer | UYARI | altyazı ['21', '1969', '11', '14', '15', '25', '38', '12'] / duyulan ['21', '1969', '11', '14', '15', '2', '5', '3', '8', '1', '2'] |
-| ses | WER (sayılar hariç) guvenlik | UYARI | 0.086; düşük güvenli: ['Ay', 'bin'] |
+| ses | WER (sayılar hariç) guvenlik | GEÇTİ | 0.052; düşük güvenli: ['Ay', 'bin'] |
 | ses | Sayılar guvenlik | UYARI | altyazı ['9500', '18400', '10', '191800', '192600'] / duyulan ['10', '18', '10', '191', '800', '192', '600'] |
-| ses | WER (sayılar hariç) nasil | GEÇTİ | 0.053; düşük güvenli: ['Bunu', 'yüz', 'Lazer'] |
+| ses | WER (sayılar hariç) nasil | GEÇTİ | 0.042; düşük güvenli: ['Bunu', 'yüz', 'Lazer'] |
 | ses | Sayılar nasil | UYARI | altyazı ['5', '50', '19', '19'] / duyulan ['19', '19'] |
 | ses | WER (sayılar hariç) modellenmeyen | GEÇTİ | 0.020; düşük güvenli: ['hiçbir'] |
-| ses | WER (sayılar hariç) kapanis | UYARI | 0.098; düşük güvenli: ['Bin', 'Ve'] |
+| ses | WER (sayılar hariç) kapanis | UYARI | 0.082; düşük güvenli: ['Bin', 'Ve'] |
 | ses | Sayılar kapanis | UYARI | altyazı ['4', '8', '10', '1700', '3'] / duyulan [] |
-| ses | WER toplam (sayılar hariç) | UYARI | 0.075 |
+| ses | WER toplam (sayılar hariç) | GEÇTİ | 0.058 |
 | ses | Ses yüksekliği | GEÇTİ | -14.5 LUFS (hedef -14 ±1) |
 | ses | Gerçek tepe | GEÇTİ | -1.4 dBFS (≤ -1,0) |
 | sure | Hedef süre | GEÇTİ | 1058.0 sn (hedef 840–1080 sn) |
 | altyazi | Zaman sırası | GEÇTİ | 1581 sözcük |
 | altyazi | Süre sınırları | GEÇTİ | toplam 1058.0 sn |
-| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.9 (1443 eşleşen sözcük) |
+| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %98.1 (1438 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u1_tam_tr/u1_tam_tr.srt |
 | goruntu | Video-ses süre uyumu | GEÇTİ | video 1058.00 sn / ses 1058.00 sn |
 | goruntu | Siyah kare (>0,5 sn) | UYARI | [('365.967', '368.3'), ('503.667', '505.4'), ('508.1', '511.5'), ('518.3', '520.233'), ('529.867', '532.4')] |

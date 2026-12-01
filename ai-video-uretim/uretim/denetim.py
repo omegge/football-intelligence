@@ -25,6 +25,7 @@ def norm(s, dil):
     s = re.sub(r"\s+'", "'", s.replace("’", "'"))  # Whisper: "Güneş 'in" → "Güneş'in"
     s = s.replace("I", "ı").replace("İ", "i").lower() if dil == "tr" else s.lower()
     s = unicodedata.normalize("NFC", s)
+    if dil == "tr": s = re.sub(r"\bgel[\s,\-]+git", "gelgit", s)  # sözlük "gel git" okutur; Whisper "gel, git" yazar
     s = re.sub(r"\s+", " ", re.sub(r"[^\w\s']", " ", s)).strip()
     return s.replace("'", "") if dil == "tr" else s
 
