@@ -2,10 +2,84 @@
 [GEÇTİ ] bilim — kurallar:mesafe_km.simdi: ölçülen değer 384400 (NASA)
 [GEÇTİ ] bilim — gokyuzu:acisal_cap_derece.ay_yeni: senaryo 1.036 / model 1.036 (fark %0.00, sınıf ANALITIK)
 [GEÇTİ ] bilim — gokyuzu:acisal_cap_derece.gunes: senaryo 0.533 / model 0.533 (fark %0.00, sınıf ANALITIK)
-Traceback (most recent call last):
-  File "/home/user/football-intelligence/ai-video-uretim/uretim/denetim.py", line 137, in <module>
-    main()
-  File "/home/user/football-intelligence/ai-video-uretim/uretim/denetim.py", line 62, in main
-    v = yol(model, i["anahtar"]); fark = abs(v - i["deger"]) / max(abs(v), 1e-9)
-                                             ~~^~~~~~~~~~~~
-TypeError: unsupported operand type(s) for -: 'list' and 'NoneType'
+[GEÇTİ ] bilim — gokyuzu:dolunay_aydinlatma_luks: aralık/değer modelden okunuyor: [0.2, 0.4] (sınıf OLCEKLEME)
+[GEÇTİ ] bilim — gokyuzu:yorunge_hizi_kms.yeni: senaryo 1.449 / model 1.449 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — aydan_bakis:dunya_acisal_cap_aydan_derece.simdi: senaryo 1.9 / model 1.9 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — aydan_bakis:dunya_acisal_cap_aydan_derece.yeni: senaryo 3.8 / model 3.8 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — gelgit_fizik:gelgit_kuvveti_kat: senaryo 8 / model 8.0 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — gelgit:teorik_gelgit_m.simdi: senaryo 0.535 / model 0.535 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — gelgit:teorik_gelgit_m.yeni: senaryo 4.281 / model 4.281 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — kiyilar:gelgit_kuvveti_kat: senaryo 8 / model 8.0 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — bahar_olu:gunes_ay_gelgit_orani.simdi: senaryo 0.459 / model 0.459 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — bahar_olu:gunes_ay_gelgit_orani.yeni: senaryo 0.0574 / model 0.0574 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — ay_suresi:yildiz_ayi_gun.yeni: senaryo 9.65 / model 9.65 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — ay_suresi:nbody_simdi.donem_ort_gun: senaryo 27.3 / model 27.30318023327894 (fark %0.01, sınıf SAYISAL)
+[GEÇTİ ] bilim — ay_suresi:nbody_yeni.donem_ort_gun: senaryo 9.65 / model 9.64857422369776 (fark %0.01, sınıf SAYISAL)
+[GEÇTİ ] bilim — ay_suresi:sinodik_ay_gun.yeni: senaryo 9.91 / model 9.91 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — gun_ritmi:ay_dogus_gecikmesi_dk.simdi: senaryo 50.5 / model 50.5 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — gun_ritmi:ay_dogus_gecikmesi_dk.yeni: senaryo 161.6 / model 161.6 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — gun_ritmi:gelgit_araligi_saat.simdi: senaryo 12.421 / model 12.421 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — gun_ritmi:gelgit_araligi_saat.yeni: senaryo 13.347 / model 13.347 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — tutulma:tam_tutulma.genislik_km_yeni: senaryo 1749 / model 1749 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — tutulma:tam_tutulma.sure_dk_yeni: senaryo 31.1 / model 31.1 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — ay_tutulmasi:ay_tutulmasi_tamlik_dk.yeni: senaryo 88.6 / model 88.6 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — ay_tutulmasi:ay_tutulmasi_tamlik_dk.simdi: senaryo 100.8 / model 100.8 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — fren:gelgit_torku_kat: senaryo 64 / model 64 (fark %0.00, sınıf OLCEKLEME)
+[GEÇTİ ] bilim — fren:gun_uzama_ms_yuzyil: senaryo 147 / model 147 (fark %0.00, sınıf OLCEKLEME)
+[GEÇTİ ] bilim — fren:ay_uzaklasma_m_yil: senaryo 1.72 / model 1.72 (fark %0.00, sınıf OLCEKLEME)
+[GEÇTİ ] bilim — lazer:lazer_gidis_donus_sn.simdi: senaryo 2.51 / model 2.51 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — lazer:lazer_gidis_donus_sn.yeni: senaryo 1.228 / model 1.228 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — guvenlik:roche_km.akiskan: senaryo 18365 / model 18365 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — guvenlik:nbody_yeni.r_min_km: senaryo 191763 / model 191762.6404727784 (fark %0.00, sınıf SAYISAL)
+[GEÇTİ ] bilim — guvenlik:nbody_yeni.r_max_km: senaryo 192572 / model 192572.1971205773 (fark %0.00, sınıf SAYISAL)
+[GEÇTİ ] bilim — kapanis:gorunur_alan_kat: senaryo 4 / model 4.0 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — kapanis:gelgit_kuvveti_kat: senaryo 8 / model 8.0 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.000; düşük güvenli: ['you']
+[UYARI ] ses — Sayılar kanca: altyazı ['4'] / duyulan []
+[GEÇTİ ] ses — WER (sayılar hariç) kurallar: 0.010; düşük güvenli: ['km', 'sun,', 'Every', 'what']
+[GEÇTİ ] ses — Sayılar kurallar: altyazı ['384400'] / duyulan ['384', '000']
+[GEÇTİ ] ses — WER (sayılar hariç) gokyuzu: 0.023; düşük güvenli: ['A', 'outdoors.', 'one']
+[UYARI ] ses — Sayılar gokyuzu: altyazı ['4', '05', '1', '4', '005', '01', '02', '04', '15', '1'] / duyulan []
+[GEÇTİ ] ses — WER (sayılar hariç) aydan_bakis: 0.000; düşük güvenli: ['two']
+[UYARI ] ses — Sayılar aydan_bakis: altyazı ['2', '4', '4'] / duyulan []
+[GEÇTİ ] ses — WER (sayılar hariç) gelgit_fizik: 0.000; düşük güvenli: ['This', 'and', 'earth', 'and']
+[UYARI ] ses — Sayılar gelgit_fizik: altyazı ['8'] / duyulan []
+[GEÇTİ ] ses — WER (sayılar hariç) gelgit: 0.018; düşük güvenli: []
+[UYARI ] ses — Sayılar gelgit: altyazı ['05', '43'] / duyulan ['4', '3']
+[GEÇTİ ] ses — WER (sayılar hariç) kiyilar: 0.021; düşük güvenli: []
+[UYARI ] ses — Sayılar kiyilar: altyazı ['16', '8'] / duyulan ['16']
+[GEÇTİ ] ses — WER (sayılar hariç) bahar_olu: 0.026; düşük güvenli: []
+[UYARI ] ses — Sayılar bahar_olu: altyazı ['8', '46', '6'] / duyulan ['46', '6']
+[GEÇTİ ] ses — WER (sayılar hariç) ay_suresi: 0.016; düşük güvenli: ['Next,', 'The', 'earth']
+[UYARI ] ses — Sayılar ay_suresi: altyazı ['965', '273', '2730', '965', '99'] / duyulan ['9', '65', '27', '3', '27', '30', '50', '9', '65', '9', '9']
+[GEÇTİ ] ses — WER (sayılar hariç) gun_ritmi: 0.000; düşük güvenli: ['and']
+[UYARI ] ses — Sayılar gun_ritmi: altyazı ['50', '2', '40', '12', '25', '13', '20'] / duyulan ['50', '40', '12', '25', '13', '20']
+[GEÇTİ ] ses — WER (sayılar hariç) tutulma: 0.017; düşük güvenli: ['total', 'a', 'Today', 'the', 'km', 'There', 'disk']
+[GEÇTİ ] ses — Sayılar tutulma: altyazı ['270', '1750', '8'] / duyulan ['270', '1750', '8']
+[GEÇTİ ] ses — WER (sayılar hariç) ay_tutulmasi: 0.000; düşük güvenli: ['a', 'a']
+[UYARI ] ses — Sayılar ay_tutulmasi: altyazı ['89', '101', '107', '4'] / duyulan ['89']
+[GEÇTİ ] ses — WER (sayılar hariç) fren: 0.030; düşük güvenli: ['and', 'sixty', 'This', 'a']
+[UYARI ] ses — Sayılar fren: altyazı ['38', '60', '2', '150', '8'] / duyulan ['3', '8', '2']
+[GEÇTİ ] ses — WER (sayılar hariç) lazer: 0.012; düşük güvenli: ['With']
+[UYARI ] ses — Sayılar lazer: altyazı ['21', '1969', '11', '14', '15', '25', '38', '12'] / duyulan ['21', '1969', '11', '14', '15', '3', '8', '1', '2']
+[GEÇTİ ] ses — WER (sayılar hariç) guvenlik: 0.042; düşük güvenli: ['roch', 'km.', 'stayed', 'km.']
+[UYARI ] ses — Sayılar guvenlik: altyazı ['9500', '18400', '10', '191800', '192600'] / duyulan ['10', '18', '000', '10', '100', '91', '800', '100', '92', '600']
+[GEÇTİ ] ses — WER (sayılar hariç) nasil: 0.000; düşük güvenli: ['sun,', 'fifty', 'minute']
+[UYARI ] ses — Sayılar nasil: altyazı ['5', '50', '19', '19'] / duyulan []
+[GEÇTİ ] ses — WER (sayılar hariç) modellenmeyen: 0.000; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.048; düşük güvenli: ['1', 'km', 'neat', 'and', 'or']
+[UYARI ] ses — Sayılar kapanis: altyazı ['4', '8', '10', '1700', '3'] / duyulan ['1', '700']
+[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.015
+[GEÇTİ ] ses — Ses yüksekliği: -14.0 LUFS (hedef -14 ±1)
+[GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
+[GEÇTİ ] sure — Hedef süre: 850.6 sn (hedef 840–1080 sn)
+[GEÇTİ ] altyazi — Zaman sırası: 2062 sözcük
+[GEÇTİ ] altyazi — Süre sınırları: toplam 850.625 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.6 (1982 eşleşen sözcük)
+[GEÇTİ ] altyazi — SRT dosyası: out/u1_tam_en/u1_tam_en.srt
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 850.62 sn / ses 850.62 sn
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('289.467', '290.4'), ('336.667', '338.933'), ('341.067', '342.2'), ('396.9', '398.5'), ('400.933', '402.433')]
+[GEÇTİ ] goruntu — Donmuş görüntü (>2,5 sn): []
+[GEÇTİ ] goruntu — Kare paftası: out/u1_tam_en/pafta.jpg (gözle incelenmeli)
+[GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
+ÖZET {'GEÇTİ': 68, 'UYARI': 16, 'KALDI': 0}
