@@ -106,7 +106,12 @@ def degerlendir(gun: str, fd_maclari: list[dict], eslesme: dict, kok: Path | Non
                 if len(e.get("kaynaklar") or []) < 2:
                     raise ValueError(f"{kod}: elle sonuç en az iki bağımsız kaynak ister")
                 iy = tuple(e["iy"]) if e.get("iy") else None
-                v = kosul(s["market_adi"], s["secenek_adi"], e["skor"][0], e["skor"][1], iy, e.get("ist"))
+                if e.get("skor"):
+                    v = kosul(s["market_adi"], s["secenek_adi"], e["skor"][0], e["skor"][1], iy, e.get("ist"))
+                elif iy and s["market_adi"].startswith("1. Yarı"):          # yalnız devre skoru doğrulanmış
+                    v = kosul(s["market_adi"], s["secenek_adi"], iy[0], iy[1], iy)
+                else:
+                    v = None
                 sat.update({"skor": e["skor"], "iy": e.get("iy"), "kaynak": "; ".join(e["kaynaklar"]),
                             "dogrulama": e.get("seviye", "ozet"),
                             "sonuc": "veri_bekliyor" if v == "veri" else "degerlendirilemez" if v is None

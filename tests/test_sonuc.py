@@ -53,3 +53,16 @@ def test_yari_marketleri():
     assert S.kosul("2. Yarı Sonucu", "2.Y 2", 1, 2, (1, 0)) is True
     assert S.kosul("En Çok Gol Olacak Yarı", "2. Y", 1, 2, (1, 0)) is True
     assert S.kosul("1. Yarı 0,5 Gol Alt/Üst", "Alt", 1, 2, (0, 0)) is True
+
+
+def test_elle_yalniz_devre_skoru(tmp_path):
+    g = tmp_path / "2026-12-01"
+    g.mkdir()
+    k = {"kararlar": [{"kod": 5, "karsilasma": "E - F", "baslama_tr": "2026-12-01T22:45:00+03:00", "karar": "dogrulama_gerekli",
+                       "secimler": [{"market_adi": "1. Yarı 0,5 Gol Alt/Üst", "secenek_adi": "Alt", "oran": 2.58,
+                                     "basabas": {"basabas_esigi": 0.39}, "bagimsiz_olasilik": {}},
+                                    {"market_adi": "Karşılıklı Gol", "secenek_adi": "Var", "oran": 1.4,
+                                     "basabas": {"basabas_esigi": 0.7}, "bagimsiz_olasilik": {}}]}]}
+    (g / "karar_20261201T060000Z.json").write_text(json.dumps(k))
+    r = S.degerlendir("2026-12-01", [], {}, kok=tmp_path, elle={"5": {"skor": None, "iy": [1, 1], "kaynaklar": ["a", "b"]}})
+    assert [x["sonuc"] for x in r["satirlar"]] == ["tutmadi", "degerlendirilemez"]
