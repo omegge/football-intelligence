@@ -107,6 +107,13 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
   hiçbir sinyal 7 golü göstermiyordu → `dogal_belirsizlik`. Athletic kadro duyurusunun yayın saati doğrulanamadı →
   sistem kanıtı `mac_sonrasi`'na düşürdü.
 
+## E3 parametre penceresi tanısı (01.12)
+- Eskiliğin kaynağı: E3 γ/δ kayıtları yerel OpenFootball kopyasından (22.09); temel gol modeli ise güncel (fd birleşik).
+- Tanı (`scripts/e3_pencere_tanisi.py`, `output/arastirma/veri/e3_pencere_tanisi_*.json`): aynı temel λ ile yalnız γ/δ
+  güncellendiğinde 21.09–29.11 arası 280 lig maçında MS log-kayıp farkı −0.003…+0.002 (it.1, de.1, en.1, es.1).
+  Pencere eskiliği tahmini ölçülebilir biçimde bozmuyor → üretim değişmedi; v2 kayıtları ayrı klasörde; eski donmuş
+  tahminler değişmedi. Bu fark kalibrasyon kanıtı değildir.
+
 ## Eşleme denetimi 01.12 (couk_v2)
 - 44 takım: League One 11/11 maç skoru + saat footballwebpages/EFL ile aynı (20 takım); League Two 10/12 maç iki
   kaynakla (EFL+FWP; 3'ünde TNT/ESPN farklı, co.uk resmî EFL ile aynı); Fleetwood–Accrington ve Salford–Gillingham tek
