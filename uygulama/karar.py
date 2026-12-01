@@ -365,8 +365,18 @@ def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
                 raise KararHatasi(f"{sy}: karar {sk} geçersiz")
             if sk in ("guclu_aday", "dogrulama_gerekli") and k["karar"] not in ("guclu_aday", "dogrulama_gerekli"):
                 raise KararHatasi(f"{sy}: seçim kararı maç kararından güçlü olamaz ({sk} > {k['karar']})")
+            # Kadro kapısı (01.12 Bayern–Hertha dersi): seçimi destekleyen kadro kanıtı varsa ve kesin ilk 11
+            # doğrulanmamışsa seçim 'güçlü aday' olamaz → en fazla 'dogrulama_gerekli' (nihai değil).
+            kadro_destek = [x["id"] for x in kanitlar if x["tur"] == "kadro"
+                            and any(r["secim"] == anahtar and r["yon"] == "destekler" for r in x["iliskiler"])]
+            kadro_kapisi = None
+            if kadro_destek and kadro != "kesin_dogrulandi":
+                kadro_kapisi = {"durum": "kesin_ilk11_bekleniyor", "kadro_durumu": kadro, "kadro_kanitlari": kadro_destek,
+                                "istenen_karar": sk}
+                if sk == "guclu_aday":
+                    sk = "dogrulama_gerekli"
             ds = DU.durumlar(sk, kd, maddi, bekleyen, gv, fiyat, dog_kritik)
-            secimler.append({**b, "karar": sk, "anahtar": anahtar, "basabas": fiyat, "bagimsiz_olasilik": mo,
+            secimler.append({**b, "karar": sk, "kadro_kapisi": kadro_kapisi, "anahtar": anahtar, "basabas": fiyat, "bagimsiz_olasilik": mo,
                              "kosul_denetimi": kd, "guvenlik": gv, "durumlar": ds, "maddilik": maddilikler,
                              "olay_sayilari": [_olay_dogrula(o, f"{sy}.olay_sayilari[{n}]")
                                                for n, o in enumerate(s.get("olay_sayilari") or [])],

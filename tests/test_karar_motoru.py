@@ -447,3 +447,29 @@ class TestSecimKarari:
         with pytest.raises(K.KararHatasi, match="güçlü olamaz"):
             K.karar_kaydi(g2)
         assert K.karar_kaydi(karar([kanit("a", "destekler")]))["kararlar"][0]["secimler"][0]["karar"] == "guclu_aday"
+
+
+class TestKadroKapisi:
+    """01.12 Bayern–Hertha: kadroya dayalı seçim kesin ilk 11 olmadan güçlü aday olamaz."""
+
+    def test_kadro_destekli_tahmini_kadro_guclu_olamaz(self, ortam):
+        g = karar([kanit("a", "destekler"), kanit("k", "destekler", tur="kadro", erisim="ozet")], kadro="tahmini")
+        s = K.karar_kaydi(g)["kararlar"][0]["secimler"][0]
+        assert s["karar"] == "dogrulama_gerekli"
+        assert s["kadro_kapisi"]["durum"] == "kesin_ilk11_bekleniyor" and s["kadro_kapisi"]["istenen_karar"] == "guclu_aday"
+
+    def test_kesin_kadroda_kapi_acik(self, ortam):
+        g = karar([kanit("a", "destekler"), kanit("k", "destekler", tur="kadro", erisim="tam_sayfa")],
+                  kadro="kesin_dogrulandi")
+        s = K.karar_kaydi(g)["kararlar"][0]["secimler"][0]
+        assert s["karar"] == "guclu_aday" and s["kadro_kapisi"] is None
+
+    def test_kadro_kaniti_yalnizca_curutuyorsa_kapi_yok(self, ortam):
+        g = karar([kanit("a", "destekler"), kanit("k", "curutur", tur="kadro", erisim="ozet")], kadro="tahmini")
+        s = K.karar_kaydi(g)["kararlar"][0]["secimler"][0]
+        assert s["kadro_kapisi"] is None and s["karar"] == "guclu_aday"
+
+    def test_kadro_kapisi_dusuk_kararlara_dokunmaz(self, ortam):
+        g = karar([kanit("k", "destekler", tur="kadro", erisim="ozet")], karar_="arastirma_bekliyor", kadro="bilinmiyor")
+        s = K.karar_kaydi(g)["kararlar"][0]["secimler"][0]
+        assert s["karar"] == "arastirma_bekliyor" and s["kadro_kapisi"]["kadro_durumu"] == "bilinmiyor"

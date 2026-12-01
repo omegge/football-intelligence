@@ -157,6 +157,7 @@ Temel sürüm: ChatGPT'ye verilen aktarım ZIP'i (27.11; kod `f40ec55` ile aynı
 ## Sürekli yetki (kullanıcı, 30.11)
 - `claude/football-intelligence-daily-ol6r95` dalında güvenli commit ve **normal** push için ayrı onay gerekmez. Her push
   öncesi: uzak dal yerelin atası mı, değişen dosyalar, gizli bilgi/üçüncü taraf ham veri taraması, testler.
+  Push YALNIZCA `scripts/guvenli_push.sh` ile (testler çıkış koduyla; filtrelenmiş çıktıya bakarak push yapılmaz).
 - Yetki dışı (açık onay gerekir): ana/başka dala merge-push, force-push ve geçmiş yeniden yazma, araştırma hafızası ve
   dondurulmuş tahminleri silme/değiştirme, gizli bilgi ya da izinsiz üçüncü taraf verisini GitHub'a gönderme, güvenlik /
   erişim engeli / platform izni aşma, yeni host ekleme, ücretli servis, gerçek bahis ve finansal işlem.

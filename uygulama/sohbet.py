@@ -965,6 +965,13 @@ def karar_kaydet(dosya: str) -> int:
                  f"{_yuzde(p['deger']) + ' (' + p['model'] + ')' if p['durum'] == 'var' else 'hesaplanamaz'} | {ETIKET.get(s['basabas']['durum'], s['basabas']['durum'])} |")
     for x in k["kararlar"]:
         for s in x["secimler"]:
+            if s.get("kadro_kapisi"):
+                kk = s["kadro_kapisi"]
+                _yaz(f"- **Kadro kapısı** · {x['karsilasma']} · {s['secenek_adi']}: kadroya dayalı destek {kk['kadro_kanitlari']}, "
+                     f"kadro durumu `{kk['kadro_durumu']}` → istenen `{kk['istenen_karar']}`, kayıtlı `{s['karar']}` "
+                     "(kesin ilk 11 doğrulanınca yeni turla güçlenebilir)")
+    for x in k["kararlar"]:
+        for s in x["secimler"]:
             ko = s["kanit_ozeti"]
             _yaz(f"- {x['karsilasma']} · {s['secenek_adi']}: lehte {ko['destekleyen_zincir']} bağımsız zincir, aleyhte "
                  f"{ko['curuten_zincir']}, bağlam {ko['baglam_zincir']}"
