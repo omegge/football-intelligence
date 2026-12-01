@@ -22,7 +22,7 @@ def yol(d, anahtar):
 
 
 def norm(s, dil):
-    s = s.replace("’", "'")
+    s = re.sub(r"\s+'", "'", s.replace("’", "'"))  # Whisper: "Güneş 'in" → "Güneş'in"
     s = s.replace("I", "ı").replace("İ", "i").lower() if dil == "tr" else s.lower()
     s = unicodedata.normalize("NFC", s)
     s = re.sub(r"\s+", " ", re.sub(r"[^\w\s']", " ", s)).strip()
@@ -35,9 +35,17 @@ SAYI_SOZ = {
 }
 
 
+def sayi_mi(w, dil):
+    if re.search(r"\d", w) or w in SAYI_SOZ[dil]: return True
+    if dil == "tr":  # ekli sayı sözcükleri: altıdan, onda, dokuzu, yüzde ...
+        if w in ("yüzde", "buçuk") or w.startswith("yüzde"): return True
+        return any(w.startswith(k) and 0 < len(w) - len(k) <= 4 for k in SAYI_SOZ[dil] if len(k) >= 3)
+    return False
+
+
 def sayisiz(s, dil):
     """Sayı sözcüklerini ve rakam içeren belirteçleri çıkarır (TTS sayıyı yazıyla, Whisper rakamla yazabilir)."""
-    return " ".join(w for w in s.split() if not re.search(r"\d", w) and w not in SAYI_SOZ[dil])
+    return " ".join(w for w in s.split() if not sayi_mi(w, dil))
 
 
 def rakamlar(s):
