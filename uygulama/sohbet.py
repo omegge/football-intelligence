@@ -775,6 +775,27 @@ def otomatik_esleme(gun: str | None, uygula_: bool) -> int:
         hz = V.hazirlik_ozeti(m)
         if hz.get("kaynak_lig") in V.FD_KODU and hz.get("kaynak_lig") != "uefa.cl":
             hedef.append({"nesine_ev": m["ev"], "nesine_dep": m["deplasman"], "lig": hz["kaynak_lig"]})
+    from fi.takim_adlari import TakimEslestirici
+    E = TakimEslestirici()
+    sk = V.guncel_klasorleri()
+    fdr = []
+    for m in V.bulten_maclari(k):
+        if m["kod"] not in kodlar:
+            continue
+        lig = V.hazirlik_ozeti(m).get("kaynak_lig")
+        if lig not in V.FD_KODU or lig == "uefa.cl":
+            continue
+        y = next((d / f"{V.FD_KODU[lig]}.json" for d in sk if (d / f"{V.FD_KODU[lig]}.json").exists()), None)
+        d_ = OE.fd_degerlendir(m, lig, V._json(y) if y else [], E, datetime.now(timezone.utc))
+        if d_.get("nesine_adi"):
+            if d_["kabul"] and uygula_:
+                E.onay_ekle(d_["nesine_adi"], f"football-data.org:{lig}", d_["kaynak_adi"], onaylayan=(
+                    f"{OE.KURAL_FD}: aynı UTC dakika tek fd maçı {d_['denetimler']['F2']['fd_mac_id']}, rakip "
+                    f"'{d_['denetimler']['F2']['rakip']}' kesin/onaylı, son maç {d_['denetimler']['F4']['son_mac']}"))
+            fdr.append(d_)
+    for d_ in fdr:
+        _yaz(f"- fd: {d_['nesine_adi']} → `{d_.get('kaynak_adi')}` · {'kabul' if d_['kabul'] else 'bekletildi'}"
+             + ("" if d_["kabul"] else f" · geçmeyen: {[a for a, v in d_['denetimler'].items() if not v['gecti']]}"))
     r = OE.uygula(hedef, yaz=uygula_)
     _yaz(f"## Otomatik eşleme ({OE.KURAL}) — {gun} · {len(hedef)} maç · {'UYGULANDI' if uygula_ else 'yalnızca deneme'}")
     for x in r:

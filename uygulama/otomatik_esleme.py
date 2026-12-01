@@ -144,3 +144,36 @@ def uygula(maclar: list[dict], simdi: datetime | None = None, yaz: bool = True) 
                 d["durum"] = "bekletildi" if not d["kabul"] else "kabul_edilebilir"
             out.append(d)
     return out
+
+
+# ------------------------------------------------------------- otomatik_kural_fd_v1 (football-data.org fikstür hizalaması)
+KURAL_FD = "otomatik_kural_fd_v1"
+
+
+def fd_degerlendir(m: dict, lig: str, fd: list[dict], E: TakimEslestirici, simdi: datetime) -> dict:
+    """F1 aynı UTC dakikada fd'de TEK maç ve F2 eşlenmemiş tarafın rakibi bu maçta aynı yönde kesin/onaylı eşli,
+    F3 eşlenecek fd adı başka bir Nesine adına onaylı değil, F4 fd adının son maçı ≤60 gün. Hepsi gerekli."""
+    u = datetime.fromisoformat(m["baslama_tr"]).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M")
+    adaylar = sorted({x for r in fd for x in (r["ev"], r["dep"])})
+    ev = E.eslestir(m["ev"], f"football-data.org:{lig}", adaylar)
+    dep = E.eslestir(m["deplasman"], f"football-data.org:{lig}", adaylar)
+    ayni = [r for r in fd if (r.get("utc_baslama") or "")[:16] == u]
+    k = {"F1": {"gecti": False}, "F2": {"gecti": False}, "F3": {"gecti": False}, "F4": {"gecti": False}}
+    eksik, bilinen = (("ev", m["ev"], dep), None) if not ev.kullanilabilir and dep.kullanilabilir else \
+        ((("dep", m["deplasman"], ev), None) if ev.kullanilabilir and not dep.kullanilabilir else (None, None))
+    if not eksik:
+        return {"kabul": False, "neden": "iki taraf da eşli ya da ikisi de eşlenmemiş", "denetimler": k}
+    taraf, nad, rak = eksik
+    uygun = [r for r in ayni if r["dep" if taraf == "ev" else "ev"] == rak.kaynak_adi]
+    k["F1"] = {"gecti": len(ayni) >= 1 and len(uygun) == 1, "ayni_dakika": len(ayni)}
+    if len(uygun) != 1:
+        return {"kabul": False, "nesine_adi": nad, "denetimler": k}
+    hedef = uygun[0][taraf]
+    k["F2"] = {"gecti": True, "rakip": rak.kaynak_adi, "fd_mac_id": uygun[0].get("kaynak_id")}
+    baska = [x for x in E.kayitlar if x["kaynak"] == f"football-data.org:{lig}" and x["kaynak_adi"] == hedef
+             and x["nesine_adi"] != nad]
+    k["F3"] = {"gecti": not baska, "baska_nesine": [x["nesine_adi"] for x in baska]}
+    son = max((r["utc_baslama"][:10] for r in fd if r.get("durum") == "FINISHED" and hedef in (r["ev"], r["dep"])), default=None)
+    k["F4"] = {"gecti": bool(son) and (simdi.date() - datetime.fromisoformat(son).date()).days <= EN_FAZLA_YAS_GUN,
+               "son_mac": son}
+    return {"kabul": all(v["gecti"] for v in k.values()), "nesine_adi": nad, "kaynak_adi": hedef, "denetimler": k}

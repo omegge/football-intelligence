@@ -878,5 +878,69 @@
   "ulke": null,
   "onaylayan": "otomatik_kural_v1 (2026-11-30T06:24Z): fd onayli 'Sporting Clube de Braga'; OpenFootball güncel sezonda aynı yazım; son maç 2026-11-08 (22 g); eski yazımlar ['Sporting Braga'] eşzamanlı değil; fikstür [{'tarih': '2026-11-30', 'ev': 'Casa Pia AC', 'dep': 'Sporting Clube de Braga'}]",
   "tarih": "2026-11-30T06:24:15+00:00"
+ },
+ {
+  "nesine_adi": "Brighton",
+  "kaynak": "football-data.org:en.1",
+  "kaynak_adi": "Brighton & Hove Albion FC",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_fd_v1: aynı UTC dakika tek fd maçı 560671, rakip 'AFC Bournemouth' kesin/onaylı, son maç 2026-11-29",
+  "tarih": "2026-12-01T21:12:15+00:00"
+ },
+ {
+  "nesine_adi": "Man. City",
+  "kaynak": "football-data.org:en.1",
+  "kaynak_adi": "Manchester City FC",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_fd_v1: aynı UTC dakika tek fd maçı 560669, rakip 'Leeds United FC' kesin/onaylı, son maç 2026-11-29",
+  "tarih": "2026-12-01T21:12:15+00:00"
+ },
+ {
+  "nesine_adi": "R. Sociedad",
+  "kaynak": "football-data.org:es.1",
+  "kaynak_adi": "Real Sociedad de Fútbol",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_fd_v1: aynı UTC dakika tek fd maçı 564855, rakip 'Real Madrid CF' kesin/onaylı, son maç 2026-11-29",
+  "tarih": "2026-12-01T21:12:15+00:00"
+ },
+ {
+  "nesine_adi": "Hull City",
+  "kaynak": "openfootball:en.1",
+  "kaynak_adi": "Hull City AFC",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_v1 (2026-12-01T21:12Z): fd kesin 'Hull City AFC'; OpenFootball güncel sezonda aynı yazım; son maç 2026-11-29 (2 g); eski yazımlar ['Hull City'] eşzamanlı değil; fikstür [{'tarih': '2026-12-02', 'ev': 'Hull City AFC', 'dep': 'Nottingham Forest FC'}]",
+  "tarih": "2026-12-01T21:12:15+00:00"
+ },
+ {
+  "nesine_adi": "Brighton",
+  "kaynak": "openfootball:en.1",
+  "kaynak_adi": "Brighton & Hove Albion FC",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_v1 (2026-12-01T21:12Z): fd onayli 'Brighton & Hove Albion FC'; OpenFootball güncel sezonda aynı yazım; son maç 2026-11-29 (2 g); eski yazımlar ['Brighton & Hove Albion'] eşzamanlı değil; fikstür [{'tarih': '2026-12-02', 'ev': 'AFC Bournemouth', 'dep': 'Brighton & Hove Albion FC'}]",
+  "tarih": "2026-12-01T21:12:15+00:00"
+ },
+ {
+  "nesine_adi": "Crystal Palace",
+  "kaynak": "openfootball:en.1",
+  "kaynak_adi": "Crystal Palace FC",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_v1 (2026-12-01T21:12Z): fd kesin 'Crystal Palace FC'; OpenFootball güncel sezonda aynı yazım; son maç 2026-11-29 (2 g); eski yazımlar ['Crystal Palace'] eşzamanlı değil; fikstür [{'tarih': '2026-12-02', 'ev': 'Chelsea FC', 'dep': 'Crystal Palace FC'}]",
+  "tarih": "2026-12-01T21:12:15+00:00"
+ },
+ {
+  "nesine_adi": "Newcastle Utd",
+  "kaynak": "openfootball:en.1",
+  "kaynak_adi": "Newcastle United FC",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_v1 (2026-12-01T21:12Z): fd kesin 'Newcastle United FC'; OpenFootball güncel sezonda aynı yazım; son maç 2026-11-29 (2 g); eski yazımlar ['Manchester United', 'Newcastle United'] eşzamanlı değil; fikstür [{'tarih': '2026-12-02', 'ev': 'Newcastle United FC', 'dep': 'Manchester United FC'}]",
+  "tarih": "2026-12-01T21:12:15+00:00"
+ },
+ {
+  "nesine_adi": "R. Sociedad",
+  "kaynak": "openfootball:es.1",
+  "kaynak_adi": "Real Sociedad de Fútbol",
+  "ulke": null,
+  "onaylayan": "otomatik_kural_v1 (2026-12-01T21:12Z): fd onayli 'Real Sociedad de Fútbol'; OpenFootball güncel sezonda aynı yazım; son maç 2026-11-29 (2 g); eski yazımlar ['Real Sociedad'] eşzamanlı değil; fikstür [{'tarih': '2027-02-07', 'ev': 'Real Sociedad de Fútbol', 'dep': 'Real Madrid CF'}]",
+  "tarih": "2026-12-01T21:12:15+00:00"
  }
 ]

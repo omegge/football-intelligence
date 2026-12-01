@@ -3,7 +3,7 @@
 Son güncelleme: 2026-11-30T02:35Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
 Hafıza dalları: yerel `arastirma-hafizasi` = `68a1c78` (yetim; push edilemez, güvenlik kapısı), uzak = `322f824`.
 Yetim commit çözülmeden hafıza dallarına dokunulmaz (kullanıcı kuralı, 30.11).
-Testler: `python3 -m pytest -q` → 437 geçti, 9 atlandı (01.12 01:30Z).
+Testler: `python3 -m pytest -q` → 440 geçti, 9 atlandı (01.12 21:20Z).
 
 ## Dal durumu ve geri yükleme (kaybı önleme)
 30.11 02:30Z: `claude/football-intelligence-daily-ol6r95` GitHub'a gönderildi (kullanıcı koşullu onayı; `613ba07` → `fe00887`,
@@ -35,6 +35,7 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 | **Otomatik model eşleme kuralı `otomatik_kural_v1`** (K1 fd çapası onaylı/kesin · K2 aynı yazım OpenFootball güncel sezonda · K3 son maç ≤60 g · K4 eşzamanlı benzer yazım yok (karşılaşmış ise ayrı takım) · K5 fikstür aynı yön); eski yazıma düşen 'kesin' eşleme yeniden değerlendirilir | `otomatik-esleme --gun G [--uygula]` | 30.11: Atalanta (eski 'kesin' yazım 'Atalanta' 2020'de bitmiş → 'Atalanta BC'), Espanyol, Benfica, Braga kabul; 4 maç dondu (E3 ×2, poisson_E ×2) |
 | **`otomatik_kural_couk_v2`** (geçmiş Nesine maçı ↔ co.uk SONUÇ satırı aynı UTC dakika, tek aday; R2 çelişki yok, R3 benzer başka takım yok, R4 ülke–bölüm, R5 ≤60 g) | `couk_kimlik.sonuc_hizalama` + `otomatik_kabul_v2` + `v2_yaz` | 30.11: League One (E2, 20 takım, 10 hizalama) ve League Two (E3, 24 takım, 12 hizalama) kabul; 1.12'de 23 EFL maçının 19'u eşli |
 | **Maç sonrası sonuç** (`sohbet sonuc --gun G [--elle DOSYA]`): karar kaydına dokunmadan ayrı kayıt; fd dışı maçlar ≥2 kaynaklı elle sonuçla ([özet] etiketi); yarı marketleri | `sonuc` | 30.11: Craiova–Dinamo 1.Y 1 & Yok tuttu (güçlü aday), Lecce 0 gol tutmadı, Lecce 2.5 üst tuttu, Shakhtar İY X tuttu, Odense KG tuttu |
+| **`otomatik_kural_fd_v1`** (football-data.org eşlemesi: aynı UTC dakika tek fd maçı, rakip kesin/onaylı ve aynı yön, fd adı başka Nesine adına onaylı değil, son maç ≤60 g) | `otomatik-esleme --gun G --uygula` | 02.12: Man. City, Brighton, R. Sociedad fd eşlemesi; ardından v1 ile 5 OpenFootball eşlemesi; Man. City K4 (eşzamanlı benzer yazım) nedeniyle model eşlemesi bekletildi |
 | Hafıza dalı güvenlik kapısı (yetim/ayrışmış dala yazmaz) | `hafiza-dali durum` | test + gerçek durum |
 
 ## Başarısız / düzeltilen denemeler (silinmez)

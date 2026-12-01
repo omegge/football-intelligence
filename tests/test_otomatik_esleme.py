@@ -61,3 +61,31 @@ def test_eszamanli_karsilasmamis_benzer_yazim_bekletir_karsilasmis_ayri_takim():
 
 def test_ters_yon_fikstur_red():
     assert not _d(taraf="ev")["denetimler"]["K5"]["gecti"]
+
+
+class E2:
+    def __init__(self, harita):
+        self.h, self.kayitlar = harita, []
+
+    def eslestir(self, ad, kaynak, adaylar):
+        class R:
+            pass
+        r = R()
+        r.kaynak_adi = self.h.get(ad)
+        r.kullanilabilir = r.kaynak_adi is not None
+        return r
+
+
+FD2 = [{"utc_baslama": "2026-12-02T19:30:00Z", "ev": "Manchester City FC", "dep": "Leeds United FC", "kaynak_id": 1},
+       {"utc_baslama": "2026-12-02T19:30:00Z", "ev": "Chelsea FC", "dep": "Crystal Palace FC", "kaynak_id": 2},
+       {"utc_baslama": "2026-11-20T15:00:00Z", "ev": "Manchester City FC", "dep": "X", "durum": "FINISHED"}]
+M2 = {"ev": "Man. City", "deplasman": "Leeds Utd", "baslama_tr": "2026-12-02T22:30:00+03:00"}
+
+
+def test_fd_kurali_kabul_ve_ret():
+    r = OE.fd_degerlendir(M2, "en.1", FD2, E2({"Leeds Utd": "Leeds United FC"}), SIMDI)
+    assert r["kabul"] and r["kaynak_adi"] == "Manchester City FC"
+    assert not OE.fd_degerlendir(M2, "en.1", FD2, E2({"Leeds Utd": "Crystal Palace FC"}), SIMDI)["kabul"]  # ters yön
+    e = E2({"Leeds Utd": "Leeds United FC"})
+    e.kayitlar = [{"kaynak": "football-data.org:en.1", "kaynak_adi": "Manchester City FC", "nesine_adi": "Man City"}]
+    assert not OE.fd_degerlendir(M2, "en.1", FD2, e, SIMDI)["kabul"]                                       # F3
