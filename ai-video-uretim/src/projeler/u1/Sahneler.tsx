@@ -31,26 +31,29 @@ const Uzay: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 /* ---------- 1. KANCA: yer seviyesi, dev Ay yükseliyor ---------- */
 export const KancaSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  const dk = height > width; // dikey (Shorts) tuval
+  const dy = dk ? 420 : 0;
   const o = useSolma(sure, 18, 8);
-  const ayY = interpolate(f, [0, sure], [1000, 470], { ...kis, easing: Easing.bezier(0.2, 0.1, 0.3, 1) });
-  const ayX = interpolate(f, [0, sure], [1020, 1110], kis);
+  const ayY = interpolate(f, [0, sure], [1000 + dy, 470 + (dk ? 350 : 0)], { ...kis, easing: Easing.bezier(0.2, 0.1, 0.3, 1) });
+  const ayX = dk ? interpolate(f, [0, sure], [width / 2 - 90, width / 2 - 60], kis) : interpolate(f, [0, sure], [1020, 1110], kis);
   const yakin = interpolate(f, [0, sure], [1, 1.07], kis);
   const kars = interpolate(f, [sure * 0.45, sure * 0.55], [0, 1], kis);
   const T = METIN[dil];
   return (
     <AbsoluteFill style={{ opacity: o }}>
       <AbsoluteFill style={{ scale: String(yakin) }}>
-        <UfukSahnesi ayX={ayX} ayY={ayY} ayCap={360} alacakaranlik={interpolate(f, [0, sure], [0.85, 0.35], kis)} karsilastirma={kars} />
+        <UfukSahnesi ayX={ayX} ayY={ayY} ayCap={360} dy={dy} alacakaranlik={interpolate(f, [0, sure], [0.85, 0.35], kis)} karsilastirma={kars} />
       </AbsoluteFill>
-      <div style={{ position: "absolute", left: ayX + 360 * 1.25 * yakin - 150, top: ayY - 36 + 120, width: 300, textAlign: "center", opacity: kars, fontFamily: BASLIK, fontSize: 28, color: "#e6ecf5" }}>
+      <div style={{ position: "absolute", left: Math.min(width - 330, ayX + 360 * 1.25 * yakin - 150), top: ayY - 36 + 120, width: 300, textAlign: "center", opacity: kars, fontFamily: BASLIK, fontSize: 28, color: "#e6ecf5" }}>
         {T.bugunkuAy}
       </div>
-      <div style={{ position: "absolute", right: 120, top: 100, opacity: interpolate(f, [sure * 0.6, sure * 0.7], [0, 1], kis), textAlign: "right" }}>
+      <div style={{ position: "absolute", right: dk ? 70 : 120, top: dk ? 1080 : 100, opacity: interpolate(f, [sure * 0.6, sure * 0.7], [0, 1], kis), textAlign: "right" }}>
         <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil }}>{T.alan}</div>
         <div style={{ fontFamily: MONO, fontSize: 84, fontWeight: 600, color: tema.metin }}>×{M.gorunur_alan_kat.deger}</div>
         <SinifRozeti sinif="ANALITIK" dil={dil} tema={tema} />
       </div>
-      <div style={{ position: "absolute", left: 120, top: 100, fontFamily: MONO, fontSize: 22, letterSpacing: 2, color: tema.ikincil, opacity: kars }}>
+      <div style={{ position: "absolute", left: dk ? 70 : 120, top: dk ? 560 : 100, fontFamily: MONO, fontSize: 22, letterSpacing: 2, color: tema.ikincil, opacity: kars }}>
         <SinifRozeti sinif="GORSEL" dil={dil} tema={tema} /> <span style={{ marginLeft: 10 }}>{T.telefoto}</span>
       </div>
     </AbsoluteFill>
@@ -270,8 +273,10 @@ export const YorungeSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 
 /* ---------- 5. TUTULMA ---------- */
 const TamTutulmaGok: React.FC<{ t: number }> = ({ t }) => {
-  const { width } = useVideoConfig();
-  const cx = width / 2, cy = 470, r = 190;
+  const { width, height } = useVideoConfig();
+  const dy = height - 1080; // dikey tuvalde yer ve Güneş aşağı kayar
+  const cx = width / 2, cy = 470 + (height > width ? 400 : 0), r = 190;
+  const sx = width / 1920;
   const isinlar = useMemo(() => Array.from({ length: 90 }, (_, i) => ({ a: (i / 90) * Math.PI * 2 + Math.sin(i * 12.9898) * 0.05, L: 0.35 + 0.65 * Math.abs(Math.sin(i * 78.233)) })), []);
   return (
     <AbsoluteFill style={{ background: "linear-gradient(to bottom, #050912 0%, #0b1428 60%, #3a2a2a 86%, #7a4a2a 92%, #0a0a0a 93%)" }}>
@@ -289,9 +294,9 @@ const TamTutulmaGok: React.FC<{ t: number }> = ({ t }) => {
             stroke="rgba(235,240,255,0.18)" strokeWidth={2 + 3 * s.L} opacity={t} />
         ))}
         <circle cx={cx} cy={cy} r={r} fill="#020203" />
-        <circle cx={cx - 520} cy={260} r={3} fill="#fff" opacity={t} />
-        <circle cx={cx + 610} cy={330} r={2.4} fill="#ffe8c0" opacity={t} />
-        <path d="M0,1010 L180,985 L360,1000 L520,975 L700,995 L880,970 L1100,992 L1300,978 L1500,996 L1700,980 L1920,995 L1920,1080 L0,1080 Z" fill="#000" />
+        <circle cx={cx - 520 * sx} cy={260 + dy / 3} r={3} fill="#fff" opacity={t} />
+        <circle cx={cx + 610 * sx} cy={330 + dy / 3} r={2.4} fill="#ffe8c0" opacity={t} />
+        <path d={`M0,${1010 + dy} ` + [[180, 985], [360, 1000], [520, 975], [700, 995], [880, 970], [1100, 992], [1300, 978], [1500, 996], [1700, 980], [1920, 995]].map(([x, y]) => `L${x * sx},${y + dy}`).join(" ") + ` L${width},${height} L0,${height} Z`} fill="#000" />
       </svg>
     </AbsoluteFill>
   );
@@ -318,10 +323,13 @@ export const TutulmaSahnesi: React.FC<SahneProps> = ({ sure, dil, tema, stil }) 
     return [p.x, p.y, p.z];
   };
   void tegetY;
-  const kam = kameraYolu(f, [
+  const dk = height > width;
+  const kam0 = kameraYolu(f, [
     { kare: 0, konum: [5.2, 0.8, 1.6], hedef: [0.4, 0, 0], fov: 34 },
     { kare: gecis, konum: [4.2, 0.5, 0.9], hedef: [0.6, 0.0, 0.1], fov: 30 },
   ], 0.01);
+  // dikey tuvalde dünya genişliğe sığsın: dikey görüş açısı büyütülür
+  const kam = dk ? { ...kam0, fov: (2 * Math.atan(Math.tan((kam0.fov * Math.PI) / 360) * 1.65) * 180) / Math.PI } : kam0;
   const a = ekranKonumu(kenar(-1), kam, width, height);
   const b = ekranKonumu(kenar(1), kam, width, height);
   const bugunR = (270 / 2 / R_KM) / yariAci; // bugünkü en fazla gölgenin göreli boyu
@@ -353,7 +361,7 @@ export const TutulmaSahnesi: React.FC<SahneProps> = ({ sure, dil, tema, stil }) 
             </svg>
           </>
         )}
-        <div style={{ position: "absolute", left: 120, top: 100 }}>
+        <div style={{ position: "absolute", left: dk ? 70 : 120, top: dk ? 1140 : 100 }}>
           <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil }}>{T.golge}</div>
           <div style={{ fontFamily: MONO, fontSize: 30, color: tema.sinif.OLCEKLEME, marginTop: 6, opacity: interpolate(f, [sure * 0.36, sure * 0.42], [0, 1], kis) }}>◌ {T.bugunGolge}</div>
           <div style={{ marginTop: 12 }}><SinifRozeti sinif="ANALITIK" dil={dil} tema={tema} /></div>
@@ -361,7 +369,7 @@ export const TutulmaSahnesi: React.FC<SahneProps> = ({ sure, dil, tema, stil }) 
       </AbsoluteFill>
       <AbsoluteFill style={{ opacity: ikinci }}>
         <TamTutulmaGok t={interpolate(f, [gecis, gecis + 30], [0, 1], kis)} />
-        <div style={{ position: "absolute", right: 120, top: 110, textAlign: "right" }}>
+        <div style={{ position: "absolute", right: dk ? 70 : 120, top: dk ? 560 : 110, textAlign: "right" }}>
           <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil }}>{T.tamlik}</div>
           <div style={{ fontFamily: MONO, fontSize: 84, fontWeight: 600, color: tema.metin }}>{sayi(Math.round(M.tam_tutulma.sure_dk_yeni.deger), dil)}{T.dk}</div>
           <div style={{ fontFamily: MONO, fontSize: 24, color: tema.ikincil, margin: "4px 0 10px" }}>±25%</div>

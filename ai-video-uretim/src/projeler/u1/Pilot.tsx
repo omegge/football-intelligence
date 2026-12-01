@@ -9,7 +9,7 @@ import { Kunye } from "../../kit/hud";
 
 export type PilotProps = { zamanlama: Zamanlama; stil: "gercekci" | "stilize"; altyazi: boolean };
 
-const SAHNE: Record<string, React.FC<SahneProps>> = {
+export const SAHNE: Record<string, React.FC<SahneProps>> = {
   kanca: KancaSahnesi, olcek: OlcekSahnesi, gelgit: GelgitSahnesi, ay_suresi: YorungeSahnesi, tutulma: TutulmaSahnesi, fren: FrenSahnesi, kapanis: KapanisSahnesi,
   gokyuzu: GokyuzuSahnesi, aydan_bakis: AydanBakisSahnesi, gelgit_fizik: GelgitFizikSahnesi, kiyilar: KiyilarSahnesi, bahar_olu: BaharOluSahnesi,
   gun_ritmi: GunRitmiSahnesi, ay_tutulmasi: AyTutulmasiSahnesi, lazer: LazerSahnesi, guvenlik: GuvenlikSahnesi, nasil: NasilSahnesi, modellenmeyen: ModellenmeyenSahnesi,

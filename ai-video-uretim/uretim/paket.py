@@ -2,7 +2,7 @@
 SRT, dikey Shorts kesitleri ve sistem/youtube.py için meta_<dil>.json. YÜKLEME YAPMAZ.
 python3 uretim/paket.py <kimlik> <dil>     ör. u1_tam en
 """
-import json, os, shutil, subprocess, sys
+import json, os, re, shutil, subprocess, sys
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(KOK)
@@ -66,20 +66,25 @@ def main(kimlik, dil):
     for bid, baslik in T["shorts"].items():
         b = next((x for x in z["bolumler"] if x["id"] == bid), None)
         if not (b and video): continue
-        sure = min(58.0, b["sure_sn"])
+        # kesim: 58 sn'den önceki son cümle sonu (kelimenin ortasında kesme yok)
+        sonlar = [k["son"] - b["bas_sn"] for k in z["kelimeler"] if b["bas_sn"] <= k["bas"] < b["bas_sn"] + b["sure_sn"] and re.search(r"[.!?]$", k["k"])]
+        uygun = [x for x in sonlar if x + 0.6 <= 58.0]
+        sure = min(b["sure_sn"], (max(uygun) + 0.6) if uygun else 58.0)
         cikti = os.path.join(pk, f"short_{dil}_{bid}.mp4")
         metin = baslik.replace(" #shorts", "").replace(":", "\\:").replace("'", "’")
         vf = ("[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:3,eq=brightness=-0.25[bg];"
               "[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,"
               f"drawtext=text='{metin}':fontcolor=white:fontsize=72:x=(w-text_w)/2:y=300:box=0,"
               "drawtext=text='▲':fontsize=1:fontcolor=black@0:x=0:y=0")
+        if dikey_render(z, b, sure, baslik.replace(" #shorts", ""), dil, d, cikti):
+            shorts.append({"dosya": cikti, "baslik": baslik, "sure_sn": round(sure, 1), "kaynak_bolum": bid, "yontem": "dikey_render"}); continue
         r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(b["bas_sn"]), "-t", str(sure), "-i", video, "-filter_complex", vf,
                             "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "160k", cikti], capture_output=True, text=True)
         if r.returncode != 0:  # drawtext yazı tipi sorunu → başlıksız tekrar
             vf2 = vf.split(",drawtext")[0]
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(b["bas_sn"]), "-t", str(sure), "-i", video, "-filter_complex", vf2,
                             "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "160k", cikti], check=True)
-        shorts.append({"dosya": cikti, "baslik": baslik, "sure_sn": round(sure, 1), "kaynak_bolum": bid})
+        shorts.append({"dosya": cikti, "baslik": baslik, "sure_sn": round(sure, 1), "kaynak_bolum": bid, "yontem": "ffmpeg_cerceve"})
     meta = {"kanal": "kanal1_bilim", "video_id": f"{kimlik}_{dil}", "dil": dil, "baslik": T["basliklar"][0], "baslik_alternatifleri": T["basliklar"],
             "aciklama": aciklama, "etiketler": T["etiket"], "kategori_id": "28", "video": video, "kucuk_resim": kr,
             "altyazilar": [os.path.join(pk, f"altyazi_{dil}.srt")], "ses_izleri": [],
@@ -89,6 +94,25 @@ def main(kimlik, dil):
     json.dump(meta, open(os.path.join(pk, f"meta_{dil}.json"), "w"), ensure_ascii=False, indent=1)
     open(os.path.join(pk, f"aciklama_{dil}.txt"), "w").write(aciklama)
     print(json.dumps({"baslik": meta["baslik"], "aciklama_karakter": len(aciklama), "bolum_sayisi": len(bol), "shorts": len(shorts), "kucuk_resim": kr}, ensure_ascii=False))
+
+
+def dikey_render(z, b, sure, baslik, dil, d, cikti):
+    """Doğal dikey Shorts: U1Dikey kompozisyonu (sahne 1080×1920 tuvalde yeniden render) + bölüm sesi (sonda 0,5 sn sönüm).
+    Başarısız olursa False döner; çağıran ffmpeg çerçeve yöntemine düşer."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from kilit import agir
+    props = os.path.join(d, f"dikey_{b['id']}.json"); sessiz = os.path.join(d, f"dikey_{b['id']}_sessiz.mp4")
+    json.dump({"zamanlama": z, "bolum": b["id"], "baslik": baslik, "sureSn": sure,
+               "ust": "WHAT IF · SIMULATED" if dil == "en" else "DÜŞÜNCE DENEYİ · SİMÜLASYON"}, open(props, "w"), ensure_ascii=False)
+    with agir("render"):
+        r = subprocess.run(["npx", "remotion", "render", "U1Dikey", sessiz, f"--props={props}", f"--browser-executable={TARAYICI}", "--gl=swangle",
+                            "--concurrency=4", "--timeout=180000", "--log=error"], capture_output=True, text=True)
+    if r.returncode != 0:
+        print("dikey render başarısız:", r.stderr[-400:]); return False
+    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", sessiz, "-ss", str(b["bas_sn"]), "-t", str(sure), "-i", os.path.join(d, "final_ses.wav"),
+                        "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-af", f"afade=t=out:st={max(0, sure - 0.5):.2f}:d=0.5",
+                        "-c:a", "aac", "-b:a", "160k", "-shortest", cikti], capture_output=True, text=True)
+    return r.returncode == 0
 
 
 if __name__ == "__main__":

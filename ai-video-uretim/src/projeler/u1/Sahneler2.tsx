@@ -27,13 +27,13 @@ const Uzay: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 };
 
 /** Büyük değer kutusu (başlık + değer + sınıf rozeti). */
-const Deger: React.FC<{ baslik: string; deger: React.ReactNode; sinif: Sinif; dil: string; tema: Tema; giris: number; sag?: boolean; ust?: number; alt?: string; boy?: number }> = ({
-  baslik, deger, sinif, dil, tema, giris, sag = false, ust = 100, alt, boy = 72,
+const Deger: React.FC<{ baslik: string; deger: React.ReactNode; sinif: Sinif; dil: string; tema: Tema; giris: number; sag?: boolean; ust?: number; alt?: string; boy?: number; kenar?: number }> = ({
+  baslik, deger, sinif, dil, tema, giris, sag = false, ust = 100, alt, boy = 72, kenar = 120,
 }) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [giris, giris + 12], [0, 1], kis);
   return (
-    <div style={{ position: "absolute", [sag ? "right" : "left"]: 120, top: ust, textAlign: sag ? "right" : "left", opacity: o, translate: `0px ${(1 - o) * 14}px` }}>
+    <div style={{ position: "absolute", [sag ? "right" : "left"]: kenar, top: ust, textAlign: sag ? "right" : "left", opacity: o, translate: `0px ${(1 - o) * 14}px` }}>
       <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil }}>{baslik}</div>
       <div style={{ fontFamily: MONO, fontSize: boy, fontWeight: 600, color: tema.metin, lineHeight: 1.1 }}>{deger}</div>
       {alt && <div style={{ fontFamily: MONO, fontSize: 24, color: tema.ikincil, margin: "4px 0 6px" }}>{alt}</div>}
@@ -255,11 +255,13 @@ export const BaharOluSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   };
   const gelgitP = (tSyn: number) => 24 / (1 - 1 / tSyn) / 2;
   const A0 = 1, S = M.gunes_ay_gelgit_orani.simdi.deger;
-  const W = 1500, H = 300;
+  const { width, height } = useVideoConfig();
+  const dk = height > width; // dikey (Shorts) tuval
+  const W = dk ? width - 140 : 1500, H = dk ? 230 : 300, sol = dk ? 70 : 210;
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
-      {[{ y: 170, a: A0, s: S, ts: 29.53, ad: t(dil, "Today", "Bugün"), r: "#c9d2e0", olc: 52 }, { y: 520, a: 8 * A0, s: S, ts: M.sinodik_ay_gun.yeni.deger, ad: t(dil, "Moon at half distance", "Ay yarı mesafede"), r: tema.sinif.SAYISAL, olc: 15 }].map((k, i) => (
-        <div key={i} style={{ position: "absolute", left: 210, top: k.y }}>
+      {[{ y: dk ? 720 : 170, a: A0, s: S, ts: 29.53, ad: t(dil, "Today", "Bugün"), r: "#c9d2e0", olc: 52 }, { y: dk ? 1000 : 520, a: 8 * A0, s: S, ts: M.sinodik_ay_gun.yeni.deger, ad: t(dil, "Moon at half distance", "Ay yarı mesafede"), r: tema.sinif.SAYISAL, olc: 15 }].map((k, i) => (
+        <div key={i} style={{ position: "absolute", left: sol, top: k.y }}>
           <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil, marginBottom: 6 }}>{k.ad} · {t(dil, "30 days", "30 gün")}</div>
           <svg width={W} height={H}>
             <line x1={0} y1={H / 2} x2={W} y2={H / 2} stroke="rgba(255,255,255,0.12)" />
@@ -268,8 +270,8 @@ export const BaharOluSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
         </div>
       ))}
       <Deger baslik={t(dil, "Sun's share of the tide", "Gelgitte Güneş'in payı")} deger={<>{sayi(M.gunes_ay_gelgit_orani.simdi.deger * 100, dil, 0)}% → {sayi(M.gunes_ay_gelgit_orani.yeni.deger * 100, dil, 1)}%</>}
-        sinif="ANALITIK" dil={dil} tema={tema} giris={Math.round(sure * 0.6)} sag ust={70} boy={60} />
-      <div style={{ position: "absolute", left: 210, top: 870, fontFamily: MONO, fontSize: 22, color: tema.ikincil }}>
+        sinif="ANALITIK" dil={dil} tema={tema} giris={Math.round(sure * 0.6)} sag ust={dk ? 540 : 70} boy={60} kenar={dk ? 70 : 120} />
+      <div style={{ position: "absolute", left: sol, right: dk ? 70 : undefined, top: dk ? 1290 : 870, fontFamily: MONO, fontSize: dk ? 19 : 22, color: tema.ikincil }}>
         {t(dil, "Idealized equilibrium tide, Moon + Sun only (M2 + S2). Lower curve drawn at ¼ vertical scale.", "İdeal denge gelgiti, yalnızca Ay + Güneş (M2 + S2). Alttaki eğri dikeyde ¼ ölçekli.")}
       </div>
     </AbsoluteFill>

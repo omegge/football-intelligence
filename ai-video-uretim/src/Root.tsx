@@ -9,6 +9,7 @@ import zEn from "./projeler/u1/zamanlama_en.json";
 import zTr from "./projeler/u1/zamanlama_tr.json";
 import { Zamanlama } from "./projeler/u1/ortak";
 import { KucukResim } from "./projeler/u1/KucukResim";
+import { Dikey, dikeyMetadata, DikeyProps } from "./projeler/u1/Dikey";
 
 // U1 test klibi: 15 sn (450 kare). Seslendirme henüz yok.
 const AyTestKlibi: React.FC = () => (
@@ -33,6 +34,8 @@ export const RemotionRoot: React.FC = () => {
     <Composition id="U1PilotTR" component={Pilot} calculateMetadata={pilotMetadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
       defaultProps={{ zamanlama: zTr as Zamanlama, stil: "gercekci", altyazi: true } satisfies PilotProps} />
     <Composition id="U1KucukResim" component={KucukResim} durationInFrames={1} fps={FPS} width={GENISLIK} height={YUKSEKLIK} defaultProps={{ dil: "en" as const }} />
+    <Composition id="U1Dikey" component={Dikey} calculateMetadata={dikeyMetadata} durationInFrames={300} fps={FPS} width={1080} height={1920}
+      defaultProps={{ zamanlama: zEn as Zamanlama, bolum: "kanca", baslik: "The Moon, twice as close" } satisfies DikeyProps} />
     <Composition id="KitTest" component={KitTest} durationInFrames={4} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     <Composition id="AyYariMesafeTest" component={AyTestKlibi} durationInFrames={450} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     </>
