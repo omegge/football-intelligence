@@ -3,7 +3,7 @@
 Son güncelleme: 2026-11-30T02:35Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
 Hafıza dalları: yerel `arastirma-hafizasi` = `68a1c78` (yetim; push edilemez, güvenlik kapısı), uzak = `322f824`.
 Yetim commit çözülmeden hafıza dallarına dokunulmaz (kullanıcı kuralı, 30.11).
-Testler: `python3 -m pytest -q` → 443 geçti, 9 atlandı (01.12 22:05Z).
+Testler: `python3 -m pytest -q` → 451 geçti, 9 atlandı (01.12 22:15Z). Sayım geçmişi: 438 → 442 (kadro kapısı v1, +4) → 443 (sonuç: yalnız devre skoru, +1) → 451 (kadro kapısı v2, +8).
 
 ## Dal durumu ve geri yükleme (kaybı önleme)
 30.11 02:30Z: `claude/football-intelligence-daily-ol6r95` GitHub'a gönderildi (kullanıcı koşullu onayı; `613ba07` → `fe00887`,

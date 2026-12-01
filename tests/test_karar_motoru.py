@@ -112,7 +112,10 @@ class TestKosullar:
 # ------------------------------------------------------------------------------------------ olumlu senaryolar
 class TestOlumlu:
     def test_tam_kanitli_secim_tamamlanir_ama_finansal_oneri_yok(self, ortam):
-        d, s = durum(karar([kanit("a", "destekler"), kanit("b", "destekler", tur="kadro", erisim="tam_sayfa")]))
+        g = karar([kanit("a", "destekler"), kanit("b", "destekler", tur="kadro", erisim="tam_sayfa")])
+        g["kararlar"][0]["kadro_kontrolu"] = {"kaynak": "resmî ilk 11", "yayin_utc": "2026-11-28T01:00:00+00:00",
+                                              "hipotezler": [{"kanit": "b", "durum": "dogrulandi"}]}   # 02.12 kuralı
+        d, s = durum(g)
         assert d["arastirma"] == "tamamlandi" and d["sportif_aday"] is True
         assert d["oneri"] == "finansal_oneri_yok" and d["oynama"] == "kullanici_bildirimi_yok" and d["sonuc"] == "bekliyor"
 
@@ -461,8 +464,10 @@ class TestKadroKapisi:
     def test_kesin_kadroda_kapi_acik(self, ortam):
         g = karar([kanit("a", "destekler"), kanit("k", "destekler", tur="kadro", erisim="tam_sayfa")],
                   kadro="kesin_dogrulandi")
+        g["kararlar"][0]["kadro_kontrolu"] = {"kaynak": "resmî", "yayin_utc": "2026-11-28T01:00:00+00:00",
+                                              "hipotezler": [{"kanit": "k", "durum": "dogrulandi"}]}
         s = K.karar_kaydi(g)["kararlar"][0]["secimler"][0]
-        assert s["karar"] == "guclu_aday" and s["kadro_kapisi"] is None
+        assert s["karar"] == "guclu_aday" and s["kadro_kapisi"]["durum"] == "hipotezler_dogrulandi"
 
     def test_kadro_kaniti_yalnizca_curutuyorsa_kapi_yok(self, ortam):
         g = karar([kanit("a", "destekler"), kanit("k", "curutur", tur="kadro", erisim="ozet")], kadro="tahmini")
@@ -473,3 +478,60 @@ class TestKadroKapisi:
         g = karar([kanit("k", "destekler", tur="kadro", erisim="ozet")], karar_="arastirma_bekliyor", kadro="bilinmiyor")
         s = K.karar_kaydi(g)["kararlar"][0]["secimler"][0]
         assert s["karar"] == "arastirma_bekliyor" and s["kadro_kapisi"]["kadro_durumu"] == "bilinmiyor"
+
+
+def _kesin(g, hipotezler, yayin="2026-11-28T16:00:00+00:00"):
+    g["kararlar"][0]["kadro_durumu"] = "kesin_dogrulandi"
+    g["kararlar"][0]["kadro_kontrolu"] = {"kaynak": "kulüp resmî ilk 11", "yayin_utc": yayin, "hipotezler": hipotezler}
+    return g
+
+
+SONRA = datetime(2026, 11, 28, 16, 30, tzinfo=timezone.utc)
+
+
+class TestKadroKapisiV2:
+    """Kesin kadro sonrası hipotez yeniden değerlendirmesi; otomatik terfi yok; maç başlamışsa kayıt yok."""
+
+    def _g(self, karar_="guclu_aday"):
+        return karar([kanit("a", "destekler"), kanit("k", "destekler", tur="kadro", erisim="ozet")], karar_=karar_,
+                     kadro="kesin_dogrulandi")
+
+    def test_kesin_kadro_kontrolsuz_reddedilir(self, ortam):
+        with pytest.raises(K.KararHatasi, match="kadro_kontrolu"):
+            K.karar_kaydi(self._g(), simdi=SONRA)
+
+    def test_yeniden_degerlendirilmemis_kanit_reddedilir(self, ortam):
+        with pytest.raises(K.KararHatasi, match="yeniden değerlendirilmemiş"):
+            K.karar_kaydi(_kesin(self._g(), []), simdi=SONRA)
+
+    def test_curuyen_hipotez_korunmaz(self, ortam):
+        s = K.karar_kaydi(_kesin(self._g(), [{"kanit": "k", "durum": "curudu", "not": "eksik sanılan oynuyor"}]),
+                          simdi=SONRA)["kararlar"][0]["secimler"][0]
+        assert s["karar"] == "arastirma_bekliyor" and s["kadro_kapisi"]["durum"] == "hipotez_curudu"
+        assert s["kadro_kapisi"]["fiyat"]["oran"] == 2.5 and s["kadro_kapisi"]["karar_utc"].startswith("2026-11-28T16:30")
+
+    def test_zayiflayan_hipotez_en_fazla_dogrulama(self, ortam):
+        s = K.karar_kaydi(_kesin(self._g(), [{"kanit": "k", "durum": "zayifladi"}]), simdi=SONRA)["kararlar"][0]["secimler"][0]
+        assert s["karar"] == "dogrulama_gerekli"
+
+    def test_dogrulanan_hipotez_otomatik_terfi_vermez(self, ortam):
+        s = K.karar_kaydi(_kesin(self._g("dogrulama_gerekli"), [{"kanit": "k", "durum": "dogrulandi"}]),
+                          simdi=SONRA)["kararlar"][0]["secimler"][0]
+        assert s["karar"] == "dogrulama_gerekli" and s["kadro_kapisi"]["durum"] == "hipotezler_dogrulandi"
+        s = K.karar_kaydi(_kesin(self._g(), [{"kanit": "k", "durum": "dogrulandi"}]), simdi=SONRA)["kararlar"][0]["secimler"][0]
+        assert s["karar"] == "guclu_aday"                         # yalnızca araştırmacı açıkça isterse
+
+    def test_kadro_yayini_baslamadan_sonra_reddedilir(self, ortam):
+        with pytest.raises(K.KararHatasi, match="başlamadan"):
+            K.karar_kaydi(_kesin(self._g(), [{"kanit": "k", "durum": "dogrulandi"}], yayin="2026-11-28T17:30:00+00:00"),
+                          simdi=datetime(2026, 11, 28, 16, 50, tzinfo=timezone.utc))
+
+    def test_mac_baslamissa_on_karar_uretilmez(self, ortam):
+        with pytest.raises(K.KararHatasi, match="maç başlamış"):
+            K.karar_kaydi(karar([kanit("a", "destekler")]), simdi=datetime(2026, 11, 28, 17, 1, tzinfo=timezone.utc))
+
+    def test_tahmini_kadroda_aleyhte_kadro_kaniti_kapi_acmaz_ama_lehte_kapatir(self, ortam):
+        g = karar([kanit("a", "destekler"), kanit("k1", "curutur", tur="kadro", erisim="ozet"),
+                   kanit("k2", "destekler", tur="kadro", erisim="ozet")], kadro="tahmini")
+        s = K.karar_kaydi(g)["kararlar"][0]["secimler"][0]
+        assert s["kadro_kapisi"]["kadro_kanitlari"] == ["k2"] and s["karar"] == "dogrulama_gerekli"

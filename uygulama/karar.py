@@ -274,8 +274,34 @@ def _aday_referansi(gun: str, ad: str | None, kesim: datetime | None) -> dict | 
     return {"dosya": son["dosya"], "sha256": k["sha256"], "otomatik": True, "_kayit": k}
 
 
+def _simdi() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+HIPOTEZ_DURUMLARI = ("dogrulandi", "zayifladi", "curudu")
+
+
+def _kadro_kontrolu(k: dict, yol: str, baslama: datetime, simdi: datetime, kadro_ids: list[str]) -> dict | None:
+    """Kesin kadro beyanı: resmî kaynak + yayın zamanı (başlamadan önce) + kadroya dayalı HER kanıt için hipotez durumu."""
+    kk = k.get("kadro_kontrolu")
+    if k.get("kadro_durumu") != "kesin_dogrulandi" or (not kadro_ids and not kk):
+        return None                                       # kadroya dayalı hipotez yoksa yeniden değerlendirme gerekmez
+    if not isinstance(kk, dict) or not kk.get("kaynak") or not kk.get("yayin_utc"):
+        raise KararHatasi(f"{yol}: kesin_dogrulandi için kadro_kontrolu {{kaynak, yayin_utc, hipotezler}} zorunlu")
+    y = datetime.fromisoformat(kk["yayin_utc"])
+    if y >= baslama or y > simdi:
+        raise KararHatasi(f"{yol}: kadro yayını ({kk['yayin_utc']}) başlamadan ve karar zamanından önce olmalı")
+    hz = {h.get("kanit"): h for h in kk.get("hipotezler") or []}
+    eksik = [i for i in kadro_ids if i not in hz]
+    if eksik:
+        raise KararHatasi(f"{yol}: kesin kadroya göre yeniden değerlendirilmemiş kadro kanıtı: {eksik}")
+    if any(h.get("durum") not in HIPOTEZ_DURUMLARI for h in hz.values()):
+        raise KararHatasi(f"{yol}: hipotez durumu ∈ {HIPOTEZ_DURUMLARI}")
+    return kk
+
+
 def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
-    simdi = simdi or datetime.now(timezone.utc)
+    simdi = simdi or _simdi()
     gun = girdi.get("gun")
     if not gun or not isinstance(girdi.get("kararlar"), list) or not girdi["kararlar"]:
         raise KararHatasi("girdi: 'gun' ve boş olmayan 'kararlar' listesi zorunlu")
@@ -306,6 +332,9 @@ def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
         if not all(isinstance(b, dict) and b.get("veri") and isinstance(b.get("kritik", False), bool) for b in bekleyen):
             raise KararHatasi(f"{yol}: bekleyen_veri = [{{'veri': '…', 'kritik': true/false}}]")
         secim_girdileri = k.get("secimler") or []
+        baslama = datetime.fromisoformat(m["baslama_tr"])
+        if secim_girdileri and not kesim and simdi >= baslama:
+            raise KararHatasi(f"{yol}: maç başlamış ({m['baslama_tr']}); maç öncesi seçim kaydı üretilmez")
         kosul_haritasi = {}
         for s in secim_girdileri:
             kl = DU.kosullar(s.get("market", ""), s.get("secenek", ""))
@@ -317,6 +346,9 @@ def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
         idler = [x["id"] for x in kanitlar]
         if len(idler) != len(set(idler)):
             raise KararHatasi(f"{yol}: kanıt id'leri benzersiz olmalı")
+        kadro_kanit_ids = sorted({x["id"] for x in kanitlar if x["tur"] == "kadro"
+                                  and any(r["yon"] == "destekler" for r in x["iliskiler"])})
+        kk_beyan = _kadro_kontrolu(k, yol, baslama, simdi, kadro_kanit_ids)
         secimler = []
         for j, s in enumerate(secim_girdileri):
             sy = f"{yol}.secimler[{j}]"
@@ -370,11 +402,34 @@ def karar_kaydi(girdi: dict, simdi: datetime | None = None) -> dict:
             kadro_destek = [x["id"] for x in kanitlar if x["tur"] == "kadro"
                             and any(r["secim"] == anahtar and r["yon"] == "destekler" for r in x["iliskiler"])]
             kadro_kapisi = None
-            if kadro_destek and kadro != "kesin_dogrulandi":
-                kadro_kapisi = {"durum": "kesin_ilk11_bekleniyor", "kadro_durumu": kadro, "kadro_kanitlari": kadro_destek,
-                                "istenen_karar": sk}
-                if sk == "guclu_aday":
-                    sk = "dogrulama_gerekli"
+            if kadro_destek:
+                istenen = sk
+                sira = {"guclu_aday": 3, "dogrulama_gerekli": 2, "arastirma_bekliyor": 1}
+                def sinirla(ust):
+                    return ust if sira.get(sk, 0) > sira[ust] else sk
+                if kadro != "kesin_dogrulandi":
+                    durum = "kesin_ilk11_bekleniyor"
+                    sk = sinirla("dogrulama_gerekli")
+                    hip = None
+                else:
+                    hip = {i: kk_beyan["hipotezler"] and next(h for h in kk_beyan["hipotezler"] if h["kanit"] == i)
+                           for i in kadro_destek}
+                    dur = {i: h["durum"] for i, h in hip.items()}
+                    if "curudu" in dur.values():
+                        durum = "hipotez_curudu"          # eksik sanılan oyuncu oynuyor: eski gerekçe korunmaz
+                        sk = sinirla("arastirma_bekliyor")
+                    elif "zayifladi" in dur.values():
+                        durum = "hipotez_zayifladi"
+                        sk = sinirla("dogrulama_gerekli")
+                    else:
+                        durum = "hipotezler_dogrulandi"   # otomatik terfi YOK: karar araştırmacının yeni tur beyanıdır
+                kadro_kapisi = {"durum": durum, "kadro_durumu": kadro, "kadro_kanitlari": kadro_destek,
+                                "istenen_karar": istenen, "kayitli_karar": sk, "hipotezler": hip,
+                                "kadro_kaynagi": (kk_beyan or {}).get("kaynak"),
+                                "kadro_yayin_utc": (kk_beyan or {}).get("yayin_utc"),
+                                "kanit_yayin_utc": {x["id"]: x.get("yayin_utc") for x in kanitlar if x["id"] in kadro_destek},
+                                "gerekce": k["gerekce"], "karar_utc": simdi.isoformat(timespec="seconds"),
+                                "fiyat": {"oran": b["oran"], "cekim_utc": b["cekim_utc"], "bulten": s["bulten"]}}
             ds = DU.durumlar(sk, kd, maddi, bekleyen, gv, fiyat, dog_kritik)
             secimler.append({**b, "karar": sk, "kadro_kapisi": kadro_kapisi, "anahtar": anahtar, "basabas": fiyat, "bagimsiz_olasilik": mo,
                              "kosul_denetimi": kd, "guvenlik": gv, "durumlar": ds, "maddilik": maddilikler,

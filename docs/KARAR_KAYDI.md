@@ -36,6 +36,16 @@ Puan ve ağırlık YOK; oransız (MK-1). `takim_eslemesi_dondurma` dondurma kap�
                                 "kosul_id": "k1 (birleşik markette zorunlu: k1, k2 …)"}]}]}]}
 ```
 
+**Kadro kapısı (01–02.12):** seçimi destekleyen `kadro` kanıtı varsa:
+- `kadro_durumu` ≠ `kesin_dogrulandi` → seçim en fazla `dogrulama_gerekli` (`kadro_kapisi.durum = kesin_ilk11_bekleniyor`).
+- `kesin_dogrulandi` → `kadro_kontrolu` zorunlu: `{"kaynak": "...", "yayin_utc": "...(başlamadan ve karar zamanından önce)",
+  "hipotezler": [{"kanit": "<kadro kanıt id>", "durum": "dogrulandi|zayifladi|curudu", "not": "..."}]}` — kadroya dayalı
+  HER kanıt yeniden değerlendirilir. `curudu` → en fazla `arastirma_bekliyor` (eski gerekçe korunmaz); `zayifladi` → en
+  fazla `dogrulama_gerekli`; `dogrulandi` → otomatik terfi YOK (karar araştırmacının yeni tur beyanıdır).
+- Kayıt: `kadro_kapisi` alanında durum, istenen/kayıtlı karar, hipotezler, kadro kaynağı/yayın zamanı, kanıt yayın
+  zamanları, gerekçe, fiyat görüntüsü (oran, çekim, bülten) ve karar zamanı.
+- Maç başlamışsa (karar zamanı ≥ başlama) maç öncesi seçim kaydı üretilmez (geçmiş test kesimi hariç).
+
 Komutun doldurduğu / denetlediği:
 - Oran, çekim zamanı, `oynanabilirlik`: bültenden (yazılan oran uyuşmazsa red). `basabas_esigi` = 1/oran —
   **olasılık değildir**.
