@@ -3,7 +3,7 @@
 Son güncelleme: 2026-11-30T02:35Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
 Hafıza dalları: yerel `arastirma-hafizasi` = `68a1c78` (yetim; push edilemez, güvenlik kapısı), uzak = `322f824`.
 Yetim commit çözülmeden hafıza dallarına dokunulmaz (kullanıcı kuralı, 30.11).
-Testler: `python3 -m pytest -q` → 442 geçti, 9 atlandı (01.12 22:00Z).
+Testler: `python3 -m pytest -q` → 443 geçti, 9 atlandı (01.12 22:05Z).
 
 ## Dal durumu ve geri yükleme (kaybı önleme)
 30.11 02:30Z: `claude/football-intelligence-daily-ol6r95` GitHub'a gönderildi (kullanıcı koşullu onayı; `613ba07` → `fe00887`,
@@ -123,6 +123,9 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 - Bayern: T−60 resmî kadroda Olise ve Díaz döndü; kesin ilk 11 kontrolü yapılmadan kadro-tabanlı seçim 'koşullu'da
   kalmalı. HSV 0-0 mekanizması (kilit eksiklik → düşük üretim) iç saha/kupa/alt lig bağlamına aktarılamadı.
 - Kayıt: `output/arastirma/mac_sonrasi/mac_sonrasi_20261201_20261201T215207Z.json`, `sonuc_20261201T215207Z`.
+- 01.12 22:00Z tamamlama (`sonuc_20261201T220022Z`): Betis 3-1 (İY 1-1, iki kaynak) — İY X tuttu; Bradford İY 1-1 üç
+  kaynakla doğrulandı (İY 0,5 alt tutmadı); Barnsley–Wycombe'de iki takım da gol attı (KG Var gerçekleşti; nihai skor
+  doğrulanmadı); Blackpool 0-2 Luton (KG Var tutmadı; nihai skor tek kaynak); Coventry–Ipswich nihai skor fd'de gecikmeli.
 
 ## Araştırma kayıtları (30.11)
 - **Gerçek günlük araştırma (bülten `bulten_20261130_091449`, 09:14 TR):** kriter `aday_kaydi_20261130T061509Z`;
