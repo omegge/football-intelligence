@@ -107,6 +107,14 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
   hiçbir sinyal 7 golü göstermiyordu → `dogal_belirsizlik`. Athletic kadro duyurusunun yayın saati doğrulanamadı →
   sistem kanıtı `mac_sonrasi`'na düşürdü.
 
+## 2.12 araştırma turu 3 (01.12 22:10Z; ilk 11 henüz yok)
+- Kayıt: `output/kararlar/2026-12-02/karar_20261201T221019Z.json` (SHA c13918f1…; 8 karar).
+- Port–Kashima · Ev 0,5 Alt 2.19 (başabaş %45,7) · `dogrulama_gerekli` · Kashima ACLE 5 maçta 1 gol yedi; karşıt: Kashima ACLE rotasyonu.
+- Jeonbuk–Gamba · MS1 2.03 · `arastirma_bekliyor` · Gamba'da 6 sakat (kaleci dahil, özet); kadro kapısı uyguladı (kadro tahmini).
+- Liverpool–Sunderland · ÇŞ X-2 3.04 · E3 %35,5 vs başabaş %32,9 = doğrulanmamış model–fiyat farkı; hoca değişikliği modelde yok → `arastirma_bekliyor`.
+- Barcelona–Atlético: kayıt yok (yeterli ayrışan kanıt bulunmadı; araştırma bekliyor).
+- Son kadro denetimi T−60'ta, ayrı oturumda yapılmalı; otomasyon kurulmadı.
+
 ## E3 parametre penceresi tanısı (01.12)
 - Eskiliğin kaynağı: E3 γ/δ kayıtları yerel OpenFootball kopyasından (22.09); temel gol modeli ise güncel (fd birleşik).
 - Tanı (`scripts/e3_pencere_tanisi.py`, `output/arastirma/veri/e3_pencere_tanisi_*.json`): aynı temel λ ile yalnız γ/δ
