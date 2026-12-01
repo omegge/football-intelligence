@@ -7,6 +7,7 @@ Her aşamanın duvar saati ve CPU süresi kayit/uretim_olcum_<id>.json'a yazıl�
 from __future__ import annotations
 import argparse, difflib, json, os, re, resource, subprocess, sys, time, unicodedata, wave
 import numpy as np
+from kilit import agir
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(KOK, "ses"))
@@ -129,7 +130,8 @@ def main():
         cmd = [py, "ses/tts.py", a.motor, a.ses, dil_tts, txt, cikti, "--hiz", str(a.hiz)]
         if a.referans: cmd += ["--referans", a.referans]
         if a.motor == "chatterbox": cmd += ["--tohum", str(tohum)]
-        subprocess.run(cmd, check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        with agir("tts"):
+            subprocess.run(cmd, check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     def dinle(wavlar):
         g = os.path.join(d, "kapi_girdi.json"); c = os.path.join(d, "kapi_cikti.json")
         json.dump([{"wav": w, "dil": a.dil} for w in wavlar], open(g, "w"))
@@ -141,7 +143,8 @@ def main():
         lj = os.path.join(d, f"toplu_{int(time.time()*1000)}.json"); json.dump(isler, open(lj, "w"), ensure_ascii=False)
         cmd = [py, "ses/tts.py", a.motor, a.ses, dil_tts, lj, "-", "--toplu", "--hiz", str(a.hiz)]
         if a.referans: cmd += ["--referans", a.referans]
-        subprocess.run(cmd, check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        with agir("tts"):
+            subprocess.run(cmd, check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     # Kokoro bölüm bazında doğal prozodi verir; Chatterbox cümle bazında daha kararlıdır.
     birim = "cumle" if a.motor == "chatterbox" else "bolum"
     parcalar = {}
@@ -275,7 +278,8 @@ def main():
         with Asama("render"):
             props = os.path.join(d, "props.json")
             json.dump({"zamanlama": zam, "stil": a.stil, "altyazi": True}, open(props, "w"), ensure_ascii=False)
-            subprocess.run(["npx", "remotion", "render", comp, sessiz, f"--props={props}", f"--browser-executable={tarayici}", "--gl=swangle", "--concurrency=4", "--log=error"], check=True)
+            with agir("render"):
+                subprocess.run(["npx", "remotion", "render", comp, sessiz, f"--props={props}", f"--browser-executable={tarayici}", "--gl=swangle", "--concurrency=4", "--timeout=180000", "--log=error"], check=True)
         with Asama("mux"):
             son = os.path.join(d, f"{kimlik}_{a.stil}.mp4")
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", sessiz, "-i", final_ses, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", son], check=True)

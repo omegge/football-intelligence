@@ -14,6 +14,7 @@ Sonuç: kayit/ses_yama_<kimlik>.json (her cümle için eski/yeni puan, seçilen 
 from __future__ import annotations
 import argparse, json, os, shutil, subprocess, sys, time, wave
 import numpy as np
+from kilit import agir
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(KOK, "uretim")); sys.path.insert(0, os.path.join(KOK, "ses"))
@@ -83,7 +84,8 @@ def main():
     cmd = [P.PY_CB, "ses/tts.py", "chatterbox", a.ses, a.dil, lj, "-", "--toplu"]
     if a.referans: cmd += ["--referans", a.referans]
     t_tts = time.time()
-    subprocess.run(cmd, check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    with agir("tts"):
+        subprocess.run(cmd, check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     t_tts = time.time() - t_tts
 
     # Adayları eski süreye oturt
@@ -113,6 +115,8 @@ def main():
         if sec:
             shutil.copy(h["eski_m"], h["eski_m"].replace("_m.wav", "_m_yedek.wav"))
             shutil.copy(sec["dosya"], h["eski_m"]); degisen.add(h["bolum"])
+            # ham cümle dosyası da güncellenir: hat yeniden zamanlanırsa (--mevcut-tts) seçilen kayıt kullanılsın
+            shutil.copy(h["dosya"], h["dosya"].replace(".wav", "_eski.wav")); shutil.copy(h["dosya"].replace(".wav", f"_y{sec['tohum']}.wav"), h["dosya"])
         print(f"{h['bolum']}[{h['i']}] eski {h['eski_puan']:.3f} → {'tohum %d %.3f (oran %.2f)' % (sec['tohum'], sec['puan'], sec['oran']) if sec else 'eski kaldı'}")
 
     # Değişen bölümleri yeniden kur (cümleler arası 0,22 sn; uzunluk eski bölümle aynı olmalı)

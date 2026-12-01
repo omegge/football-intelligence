@@ -336,6 +336,8 @@ export const AyTutulmasiSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) =>
     return g;
   }, [umbraR, d]);
   const aE = ekranKonumu(ay, kam, width, height);
+  // Ay'ın ekrandaki yarıçapı: etiket diskin dışına konur (v1'de etiket Ay'ın arkasında kalıyordu)
+  const aR = Math.abs(ekranKonumu([ay[0], ay[1] + 1737.4 / R_KM, ay[2]], kam, width, height).y - aE.y);
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
       <Uzay>
@@ -344,8 +346,8 @@ export const AyTutulmasiSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) =>
         <mesh geometry={koni}><meshBasicMaterial color="#1a2a44" transparent opacity={0.12} depthWrite={false} side={THREE.FrontSide} /></mesh>
         <Ay konum={ay} gunesYon={gunes} pozlama={2.2 * (1 - 0.85 * icerde)} renkCarp={[1, 1 - 0.55 * icerde, 1 - 0.8 * icerde]} />
       </Uzay>
-      <div style={{ position: "absolute", left: aE.x + 90, top: aE.y - 30, fontFamily: MONO, fontSize: 24, color: tema.ikincil, opacity: interpolate(f, [sure * 0.2, sure * 0.3], [0, 1], kis) }}>
-        {t(dil, "Earth's shadow", "Dünya'nın gölgesi")} ←
+      <div style={{ position: "absolute", left: Math.min(width - 420, aE.x + aR + 40), top: Math.max(220, aE.y - aR - 60), fontFamily: MONO, fontSize: 24, color: tema.ikincil, opacity: interpolate(f, [sure * 0.2, sure * 0.3, sure * 0.68, sure * 0.76], [0, 1, 1, 0], kis) * (aE.x > -aR && aE.x < width + aR ? 1 : 0) }}>
+        ↙ {t(dil, "Earth's shadow", "Dünya'nın gölgesi")}
       </div>
       <Deger baslik={t(dil, "Longest total lunar eclipse", "En uzun tam ay tutulması")} deger={<>~{sayi(M.ay_tutulmasi_tamlik_dk.yeni.deger, dil, 0)} {t(dil, "min", "dk")}</>}
         alt={t(dil, `model today ~${sayi(M.ay_tutulmasi_tamlik_dk.simdi.deger, dil, 0)} min · record ~107 min`, `model bugün ~${sayi(M.ay_tutulmasi_tamlik_dk.simdi.deger, dil, 0)} dk · rekor ~107 dk`)}
