@@ -3,7 +3,7 @@
 Son güncelleme: 2026-11-30T02:35Z · çalışma dalı `claude/football-intelligence-daily-ol6r95` (push yok; onay bekler)
 Hafıza dalları: yerel `arastirma-hafizasi` = `68a1c78` (yetim; push edilemez, güvenlik kapısı), uzak = `322f824`.
 Yetim commit çözülmeden hafıza dallarına dokunulmaz (kullanıcı kuralı, 30.11).
-Testler: `python3 -m pytest -q` → 436 geçti, 9 atlandı (30.11 21:35Z).
+Testler: `python3 -m pytest -q` → 437 geçti, 9 atlandı (01.12 01:30Z).
 
 ## Dal durumu ve geri yükleme (kaybı önleme)
 30.11 02:30Z: `claude/football-intelligence-daily-ol6r95` GitHub'a gönderildi (kullanıcı koşullu onayı; `613ba07` → `fe00887`,
@@ -103,6 +103,16 @@ Ana dal birleştirmesi yok; hafıza dalları ve yetim `68a1c78` dokunulmadı.
 - Málaga 3-4 Athletic (6+ gol p=0.043): belirleyiciler maç içi (17 dk'da 4 gol, ikinci yarı oyun durumu); maç öncesi
   hiçbir sinyal 7 golü göstermiyordu → `dogal_belirsizlik`. Athletic kadro duyurusunun yayın saati doğrulanamadı →
   sistem kanıtı `mac_sonrasi`'na düşürdü.
+
+## Eşleme denetimi 01.12 (couk_v2)
+- 44 takım: League One 11/11 maç skoru + saat footballwebpages/EFL ile aynı (20 takım); League Two 10/12 maç iki
+  kaynakla (EFL+FWP; 3'ünde TNT/ESPN farklı, co.uk resmî EFL ile aynı); Fleetwood–Accrington ve Salford–Gillingham tek
+  kaynak → 4 takım `kullanim_disi` (kriter kaydında veri_yok). Düşük ad uyumlu MK Dons / S. Wednesday kısaltma + skor
+  doğrulamasıyla geçerli. Rochdale, York 2025-26'da National League (yükselme ile tutarlı). Kayıt:
+  `output/arastirma/veri/couk_v2_denetim_20261201T012419Z.json`.
+- 30.11 nihai: Getafe 0 gol (güçlü) tuttu; Craiova 1.Y 1&Yok (güçlü) tuttu; Casa Pia 0 gol (koşullu) ve İY X tutmadı
+  (1-1, İY 1-0, 90+4 eşitlik); Cagliari 1-X tutmadı (0-1); Espanyol MS1&Yok tutmadı (0-0); korner/kart co.uk bekliyor.
+  Maç sonrası notlar: `output/arastirma/mac_sonrasi/mac_sonrasi_20261130_20261201T012313Z.json`.
 
 ## Araştırma kayıtları (30.11)
 - **Gerçek günlük araştırma (bülten `bulten_20261130_091449`, 09:14 TR):** kriter `aday_kaydi_20261130T061509Z`;

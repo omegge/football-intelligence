@@ -189,3 +189,12 @@ def test_v2_ulke_uyumsuz_ve_celiski():
 def test_v2_saat_farkli_hizalanmaz():
     m = {**_nm(1, "Wimbledon", "Barnsley"), "baslama_tr": "2026-11-28T18:30:00+03:00"}
     assert K.sonuc_hizalama([m], SN2)["ligler"] == {}
+
+
+def test_kullanim_disi_kriter_veri_yok(monkeypatch):
+    from uygulama import aday as A
+    monkeypatch.setattr(K, "onayli", lambda **kw: {"L": {"couk_lig": "E3", "onay_utc": "2026-11-30T00:00:00+00:00",
+                                                       "takimlar": {"A": "A", "B": "B"},
+                                                       "kullanim_disi": {"B": {"neden": "tek kaynak"}}}})
+    k = A._couk_onayli_kriter({**_m(1, "A", "B", "22:30"), "lig": "L"}, lambda cl: [], SIMDI, None)
+    assert k["durum"] == "veri_yok" and k["deger"]["kullanim_disi"]["dep"]

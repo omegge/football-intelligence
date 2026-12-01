@@ -326,6 +326,10 @@ def _couk_onayli_kriter(m: dict, yukleyici, baslama: datetime, kesim: datetime |
     if kesim is not None or yukleyici is None:
         return _k("veri_yok", {"couk_lig": on["couk_lig"]}, None, "co.uk geçmiş testte kullanılmaz / yüklenmedi")
     cadi = {"ev": on["takimlar"].get(m["ev"]), "dep": on["takimlar"].get(m["deplasman"])}
+    disi = {t: (on.get("kullanim_disi") or {}).get(ad) for t, ad in (("ev", m["ev"]), ("dep", m["deplasman"]))}
+    if any(disi.values()):
+        return _k("veri_yok", {"couk_lig": on["couk_lig"], "kullanim_disi": disi}, None,
+                  "eşleme denetimde kullanım dışı bırakıldı (ikinci kaynak bekliyor)")
     if not all(cadi.values()):
         return _k("veri_yok", {"couk_lig": on["couk_lig"], "couk_adi": cadi}, None, "takım co.uk eşlemesi onaylı değil")
     try:

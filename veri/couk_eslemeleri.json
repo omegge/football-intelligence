@@ -107,7 +107,29 @@
       "Barnet": "Barnet"
      }
     }
-   ]
+   ],
+   "kullanim_disi": {
+    "Fleetwood": {
+     "neden": "28.11 skoru (1-1 Accrington) yalnızca tek kaynakta doğrulandı",
+     "utc": "2026-12-01T01:24:19+00:00",
+     "denetim": "couk_v2_denetim"
+    },
+    "Accrington": {
+     "neden": "28.11 skoru (Fleetwood 1-1) yalnızca tek kaynakta doğrulandı",
+     "utc": "2026-12-01T01:24:19+00:00",
+     "denetim": "couk_v2_denetim"
+    },
+    "Salford City": {
+     "neden": "28.11 skoru (1-2 Gillingham) yalnızca tek kaynakta",
+     "utc": "2026-12-01T01:24:19+00:00",
+     "denetim": "couk_v2_denetim"
+    },
+    "Gillingham": {
+     "neden": "28.11 skoru (Salford 1-2) yalnızca tek kaynakta",
+     "utc": "2026-12-01T01:24:19+00:00",
+     "denetim": "couk_v2_denetim"
+    }
+   }
   },
   "İngiltere 1. Lig": {
    "couk_lig": "E2",
