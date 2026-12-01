@@ -32,8 +32,8 @@ def main():
         subprocess.run(cmd, check=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     duy = P_dinle(d, a.dil, [x["cikti"] for x in isler])
     for h in hedef:
-        h["adaylar"] = [{"tohum": x["tohum"], "duyulan": du, "puan": puan(h, du, a.dil)} for x, du in zip(isler, duy) if x["metin"] == h["metin"] and x["cikti"].startswith(h["dosya"][:-4])]
-        en = min(h["adaylar"], key=lambda k: k["puan"]); h["secilen"] = en["tohum"]
+        h["adaylar"] = [{"tohum": x["tohum"], "duyulan": du, "puan": puan(h, du, a.dil), "cer": round(P.cer(h["metin"], du, a.dil), 4)} for x, du in zip(isler, duy) if x["metin"] == h["metin"] and x["cikti"].startswith(h["dosya"][:-4])]
+        en = min(h["adaylar"], key=lambda k: (k["puan"], k["cer"])); h["secilen"] = en["tohum"]  # eşitlikte ham CER ayırır
         if os.path.exists(h["dosya"]): shutil.copy(h["dosya"], h["dosya"].replace(".wav", "_eski.wav"))
         shutil.copy(h["dosya"].replace(".wav", f"_c{en['tohum']}.wav"), h["dosya"])
         print(f"{h['bolum']}[{h['i']}] tohum {en['tohum']} puan {en['puan']:.3f}: {en['duyulan']}")
