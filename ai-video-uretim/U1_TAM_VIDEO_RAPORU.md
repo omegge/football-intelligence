@@ -12,6 +12,8 @@ Tarih: 2026-12-01 (UTC). Bu rapordaki her sayı `kayit/` altındaki bir ölçüm
 | TR pilot v3 | 87,7 sn | 32 / 5 / 0 | 9.127 sn (v2 TTS, CPU çakışmalı) + 905 sn (v3) | ≈ $0,02 |
 | EN tam video v2 | 850,6 sn (14:11) | 68 / 16 / 0 | 5.493 sn (ilk sürüm) + 7.479 sn yeniden render | $0,015 (ilk sürüm) |
 | TR tam video | 1.058,0 sn (17:38) | 67 / 17 / 0 | 11.779 sn + 5.759 sn ses yaması | $0,032 (+ yama) |
+| **EN tam video v3** | 850,9 sn (14:11) | 69 / 15 / 0 | 5.814 sn (TTS baştan + render) + 899 sn paket | $0,016 + paket |
+| **TR tam video v3** | 1.058,4 sn (17:38) | 69 / 15 / 0 | 368 sn tek cümle + 6.204 sn render + 928 sn paket | $0,017 + paket |
 
 - Para harcanmadı. Elektrik tahmini, 65 W ve $0,15/kWh varsayımıyla duvar saatinden hesaplandı (`sistem/defter.py`).
 - Bütün denetimler otomatik çalıştı. Hiçbir sonuç elle değiştirilmedi. Bazı uyarıların yanlış alarm olduğu aşağıda
@@ -113,6 +115,21 @@ WER/CER'dir. Ölçümler `out/tts_karsilastirma/degerlendirme.json` dosyasındad
   - Fren bölümünde bir kelime ("frenlerine") hâlâ şüpheli.
   - Bunların kulakla kontrol edilmesi gerekir.
 
+### v3 (her iki dil, en güncel sürüm)
+
+Değişenler: fren cümlesi metni ("dönüş enerjisini yavaş yavaş ısıya dönüştürür"), ay tutulması sahnesinde
+"Dünya'nın gölgesi" etiketinin Ay diskinin dışına alınması, gerçek dikey Shorts, ağır iş kilidi (`uretim/kilit.py`).
+
+- EN: TTS baştan (Kokoro, hız 0,87). WER 0,016, -14,0 LUFS, altyazı uyumu %99,6 (`kayit/log_denetim_tam_en.txt`).
+- TR: yalnızca değişen fren cümlesi yeniden seslendirildi (`uretim/cumle_yenile.py`, 4 tohum), geri kalan 163 cümle
+  önceki sürümden. WER 0,050 (önce 0,058), -14,5 LUFS, altyazı uyumu %99,9 (`kayit/log_denetim_tam_tr.txt`).
+  Uyarı veren bölümler: fren 0,082 ve lazer 0,119 (eşik 0,08).
+- Bulunan ve düzeltilen hata: aday seçiminde %3 altı CER puanı sıfırlandığı için eşitlikte ilk aday seçiliyordu; bu
+  aday Whisper'a göre "tabanlarına" yerine "tabanlarımı" diyordu. Eşitlikte artık ham CER karar veriyor; hatasız aday
+  (tohum 1) kullanıldı ve TR render bu kayıtla baştan yapıldı (`kayit/cumle_yenile_u1_tam_tr.json`).
+- Bilinen görsel kusur (v3 render'ında var, kod düzeltildi, sonraki render'da gelecek): TR "Gelgitte Güneş'in payı"
+  değeri "46% → 5,7%" yazıyor; Türkçe biçim "%46 → %5,7" olmalı.
+
 ### Paket (her iki dil)
 
 - Küçük resim: 1080p'de render edilip 1280×720'ye indirildi.
@@ -120,8 +137,11 @@ WER/CER'dir. Ölçümler `out/tts_karsilastirma/degerlendirme.json` dosyasındad
 - SRT altyazı dosyası.
 - 3 Shorts, 1080×1920.
 - `meta_<dil>.json`: YZ beyanı gerekçesiyle birlikte.
-- Shorts sınırlaması: 16:9 görüntü dikey çerçeveye ortalanıyor, bu yüzden içerik küçük kalıyor. Gerçek dikey
-  kompozisyonlar sonraki iş.
+- Shorts (v3): sahne 1080×1920'de yeniden render ediliyor (`U1Dikey` kompozisyonu; kanca, tutulma ve bahar/ölü gelgit
+  sahneleri dikey ekrana uyarlandı). Kesim, 58 sn'den önceki son cümle sonunda. Süreler: EN 26,0 / 57,6 / 49,3 sn;
+  TR 36,5 / 52,0 / 53,9 sn. Kareleri tek tek incelendi: içerik çerçevede, başlık ve altyazı YouTube arayüzünün
+  kapladığı alanların dışında. Dikey render başarısız olursa paket eski bulanık arka plan yöntemine döner;
+  `meta_<dil>.json` içindeki `yontem` alanı hangisinin kullanıldığını yazar (v3'te altısı da `dikey_render`).
 
 ## 6. Süre, donanım ve maliyet
 
@@ -174,8 +194,7 @@ Donanım: bulut kapsayıcısında yalnızca CPU; GPU yok. Render, headless Chrom
 
 ## 9. Sonraki adımlar
 
-1. Kullanıcı dinlemesi; özellikle TR fren, lazer ve kıyılar bölümleri.
-2. Fren metni düzeltmesi (§3) ve "Earth's shadow" etiketinin Ay'ın arkasında kalması (ay tutulması sahnesi).
-3. Shorts için dikey kompozisyonlar.
-4. Ağır işleri sıraya koyan bir iş kuyruğu (orkestratör), render ile TTS çakışmasın diye.
-5. TR TTS hızı: daha hızlı bir yerel motorun ya da GPU'nun değerlendirilmesi. Ücretliyse önce onay alınacak.
+1. Kullanıcı dinlemesi; özellikle TR fren, lazer ve kıyılar ("Fundy") bölümleri, EN kapanıştaki sayılar.
+2. ~~Fren metni, tutulma etiketi, dikey Shorts, ağır iş kilidi~~: v3'te yapıldı.
+3. TR yüzde biçimi düzeltmesinin bir sonraki TR render'ına girmesi (kullanıcı geri bildirimiyle birleştirilecek).
+4. TR TTS hızı: daha hızlı bir yerel motorun ya da GPU'nun değerlendirilmesi. Ücretliyse önce onay alınacak.

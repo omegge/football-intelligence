@@ -269,7 +269,7 @@ export const BaharOluSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
           </svg>
         </div>
       ))}
-      <Deger baslik={t(dil, "Sun's share of the tide", "Gelgitte Güneş'in payı")} deger={<>{sayi(M.gunes_ay_gelgit_orani.simdi.deger * 100, dil, 0)}% → {sayi(M.gunes_ay_gelgit_orani.yeni.deger * 100, dil, 1)}%</>}
+      <Deger baslik={t(dil, "Sun's share of the tide", "Gelgitte Güneş'in payı")} deger={(() => { const a = sayi(M.gunes_ay_gelgit_orani.simdi.deger * 100, dil, 0), b = sayi(M.gunes_ay_gelgit_orani.yeni.deger * 100, dil, 1); return dil === "tr" ? <>%{a} → %{b}</> : <>{a}% → {b}%</>; })()}
         sinif="ANALITIK" dil={dil} tema={tema} giris={Math.round(sure * 0.6)} sag ust={dk ? 540 : 70} boy={60} kenar={dk ? 70 : 120} />
       <div style={{ position: "absolute", left: sol, right: dk ? 70 : undefined, top: dk ? 1290 : 870, fontFamily: MONO, fontSize: dk ? 19 : 22, color: tema.ikincil }}>
         {t(dil, "Idealized equilibrium tide, Moon + Sun only (M2 + S2). Lower curve drawn at ¼ vertical scale.", "İdeal denge gelgiti, yalnızca Ay + Güneş (M2 + S2). Alttaki eğri dikeyde ¼ ölçekli.")}
