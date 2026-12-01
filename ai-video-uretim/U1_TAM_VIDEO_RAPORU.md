@@ -9,7 +9,7 @@ Tarih: 2026-12-01 (UTC). Bu rapordaki her sayı `kayit/` altındaki bir ölçüm
 | Çıktı | Süre | Otomatik denetim (geçti / uyarı / kaldı) | Üretim duvar saati | Elektrik (tahmini) |
 |---|---|---|---|---|
 | EN pilot v2 | 90,1 sn | 32 / 4 / 0 | 821,7 sn | $0,0022 |
-| TR pilot v2 | §4'e bakın | §4'e bakın | §4'e bakın | — |
+| TR pilot v3 | 87,7 sn | 32 / 5 / 0 | 9.127 sn (v2 TTS, CPU çakışmalı) + 905 sn (v3) | ≈ $0,02 |
 | EN tam video v2 | 850,6 sn (14:11) | 68 / 16 / 0 | 5.493 sn (ilk sürüm) + 7.479 sn yeniden render | $0,015 (ilk sürüm) |
 | TR tam video | 1.058,0 sn (17:38) | 67 / 17 / 0 | 11.779 sn + 5.759 sn ses yaması | $0,032 (+ yama) |
 
@@ -55,8 +55,16 @@ WER/CER'dir. Ölçümler `out/tts_karsilastirma/degerlendirme.json` dosyasındad
 - **EN pilot v2:** 90,1 sn. Denetim 32 / 4 / 0. Toplam 821,7 sn: render 693,6 sn, TTS 83,9 sn.
 - **TR pilot v1:** 108,4 sn; 90 sn hedefinin dışında. İlk teslimde bunu belirtmemiştim; sonradan süre kontrolünü
   denetime ekledim.
-- **TR pilot v2:** Metin 142 sözcüğe kısaltıldı ve düzeltilmiş telaffuz sözlüğüyle üretildi. Sonuç:
-  `kayit/denetim_u1_pilot_tr.md` (aşağıdaki ek bölümde).
+- **TR pilot v2:** Metin 142 sözcüğe kısaltıldı ve düzeltilmiş telaffuz sözlüğüyle üretildi. Sonuç 94,1 sn, yine
+  hedef dışı. Denetim 28 / 6 / 3. TTS, render ile aynı anda çalıştığı için 7.806 sn sürdü.
+- **TR pilot v3:** Chatterbox'ın hız parametresi olmadığı için hatta iki seçenek eklendi.
+  - `--tempo 1.08`: perdeyi koruyan atempo.
+  - `--mevcut-tts`: v2'nin seslendirmesini yeniden kullanır.
+  - Sonuç: 87,7 sn, denetim 32 / 5 / 0, yalnızca 905 sn sürdü.
+  - Kulakla kontrol: kancadaki "doğuyor" Whisper'a "doluyor" diye geliyor.
+  - v2 dosyası `out/u1_pilot_tr/u1_pilot_tr_v2_94sn.mp4` olarak saklandı.
+- **Denetim ölçümü düzeltmeleri:** WER artık sözlük uygulanmış seslendirme metnine göre de hesaplanıyor. "Ay da" ile
+  "ayda" sesteşliği normalleştirildi.
 - **Görsel yaklaşım karşılaştırması:** A gerçekçi 3B (NASA dokuları ve özel shader), B stilize d3 küre. Karşılaştırma
   görseli `out/onizleme/karsilastirma_tutulma.png`. B yaklaşık %30 daha hızlı render ediliyor. Kanal kimliği için A
   seçildi; B, harita ağırlıklı sahnelerde kullanılıyor.
