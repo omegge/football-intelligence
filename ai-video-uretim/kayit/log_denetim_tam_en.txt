@@ -1,0 +1,11 @@
+[GEÇTİ ] bilim — kanca:gorunur_alan_kat: senaryo 4 / model 4.0 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — kurallar:mesafe_km.simdi: ölçülen değer 384400 (NASA)
+[GEÇTİ ] bilim — gokyuzu:acisal_cap_derece.ay_yeni: senaryo 1.036 / model 1.036 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — gokyuzu:acisal_cap_derece.gunes: senaryo 0.533 / model 0.533 (fark %0.00, sınıf ANALITIK)
+Traceback (most recent call last):
+  File "/home/user/football-intelligence/ai-video-uretim/uretim/denetim.py", line 137, in <module>
+    main()
+  File "/home/user/football-intelligence/ai-video-uretim/uretim/denetim.py", line 62, in main
+    v = yol(model, i["anahtar"]); fark = abs(v - i["deger"]) / max(abs(v), 1e-9)
+                                             ~~^~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'list' and 'NoneType'

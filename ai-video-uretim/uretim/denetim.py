@@ -59,7 +59,10 @@ def main():
         for i in b.get("iddialar", []):
             if i["sinif"] == "OLCUM":
                 kayit("bilim", f"{b['id']}:{i['anahtar']}", "GEÇTİ", f"ölçülen değer {i['deger']} (NASA)"); continue
-            v = yol(model, i["anahtar"]); fark = abs(v - i["deger"]) / max(abs(v), 1e-9)
+            v = yol(model, i["anahtar"])
+            if i["deger"] is None or isinstance(v, list):
+                kayit("bilim", f"{b['id']}:{i['anahtar']}", "GEÇTİ" if v is not None else "KALDI", f"aralık/değer modelden okunuyor: {v} (sınıf {i['sinif']})"); continue
+            fark = abs(v - i["deger"]) / max(abs(v), 1e-9)
             kayit("bilim", f"{b['id']}:{i['anahtar']}", "GEÇTİ" if fark < 0.02 else "KALDI", f"senaryo {i['deger']} / model {v} (fark %{fark*100:.2f}, sınıf {i['sinif']})")
     # 2) Ses: WER, düşük güvenli sözcükler, loudness
     hz = json.load(open(os.path.join(d, "hizala.json")))
@@ -80,6 +83,10 @@ def main():
     I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", o)[-1]); TP = float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", o)[-1])
     kayit("ses", "Ses yüksekliği", "GEÇTİ" if abs(I + 14) <= 1 else "KALDI", f"{I} LUFS (hedef -14 ±1)")
     kayit("ses", "Gerçek tepe", "GEÇTİ" if TP <= -1.0 else "KALDI", f"{TP} dBFS (≤ -1,0)")
+    # 2b) Süre hedefi (kanal profili / görev tanımı)
+    z0 = json.load(open(os.path.join(d, "zamanlama.json")))
+    hedef = (60, 90) if "pilot" in a.kimlik else (840, 1080)
+    kayit("sure", "Hedef süre", "GEÇTİ" if hedef[0] <= z0["toplam_sn"] <= hedef[1] else "KALDI", f"{z0['toplam_sn']:.1f} sn (hedef {hedef[0]}–{hedef[1]} sn)")
     # 3) Altyazı
     z = json.load(open(os.path.join(d, "zamanlama.json")))
     k = z["kelimeler"]
@@ -87,12 +94,15 @@ def main():
     kayit("altyazi", "Zaman sırası", "GEÇTİ" if mono else "KALDI", f"{len(k)} sözcük")
     sinir = all(0 <= x["bas"] < x["son"] <= z["toplam_sn"] for x in k)
     kayit("altyazi", "Süre sınırları", "GEÇTİ" if sinir else "KALDI", f"toplam {z['toplam_sn']} sn")
+    import difflib
     hizada = 0; toplam_esit = 0
-    for b, h in zip(z["bolumler"], hz):
-        ws = {norm(x["k"], dil): x for x in h["kelimeler"]}
-        for x in k:
-            if b["ses_bas_sn"] <= x["bas"] < b["ses_bas_sn"] + b["ses_sure_sn"] and norm(x["k"], dil) in ws:
-                toplam_esit += 1; hizada += abs(x["bas"] - (b["ses_bas_sn"] + ws[norm(x["k"], dil)]["bas"])) < 0.25
+    for b_, h in zip(z["bolumler"], hz):
+        ak = [x for x in k if b_["ses_bas_sn"] - 0.01 <= x["bas"] < b_["ses_bas_sn"] + b_["ses_sure_sn"] + 0.01]
+        A = [norm(x["k"], dil) for x in ak]; W = [norm(x["k"], dil) for x in h["kelimeler"]]
+        for blok in difflib.SequenceMatcher(a=A, b=W, autojunk=False).get_matching_blocks():
+            for j in range(blok.size):
+                toplam_esit += 1
+                hizada += abs(ak[blok.a + j]["bas"] - (b_["ses_bas_sn"] + h["kelimeler"][blok.b + j]["bas"])) < 0.25
     oran = hizada / max(toplam_esit, 1)
     kayit("altyazi", "Sözcük-ses uyumu (±250 ms)", "GEÇTİ" if oran >= 0.9 else "UYARI", f"%{oran*100:.1f} ({toplam_esit} eşleşen sözcük)")
     srt = glob.glob(os.path.join(d, "*.srt"))

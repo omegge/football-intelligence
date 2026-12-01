@@ -245,7 +245,7 @@ export const YorungeSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
         <Ay konum={eskiAy} gunesYon={gunes} yaricap={0.2727 * 4} pozlama={1.4} renkCarp={[0.75, 0.75, 0.8]} />
       </Uzay>
       <div style={{ position: "absolute", left: yE.x + 40, top: yE.y - 18, fontFamily: MONO, fontSize: 26, color: tema.sinif.SAYISAL, textShadow: "0 2px 8px #000" }}>{T.yeniYorunge}</div>
-      <div style={{ position: "absolute", left: eE.x + 40, top: eE.y - 18, fontFamily: MONO, fontSize: 26, color: tema.ikincil, textShadow: "0 2px 8px #000" }}>{T.eskiYorunge}</div>
+      <div style={{ position: "absolute", left: eE.x + 40, top: eE.y + 22, fontFamily: MONO, fontSize: 26, color: tema.ikincil, textShadow: "0 2px 8px #000" }}>{T.eskiYorunge}</div>
       <div style={{ position: "absolute", left: dE.x - 120, top: dE.y + 70, width: 240, textAlign: "center", fontFamily: MONO, fontSize: 22, color: tema.ikincil }}>{dil === "tr" ? "Dünya" : "Earth"}</div>
       <div style={{ position: "absolute", left: 120, top: 100 }}>
         <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil }}>{T.gun}</div>

@@ -84,8 +84,8 @@ export const GokyuzuSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
       {c === 2 && (
         <AbsoluteFill style={{ backgroundColor: tema.zemin }}>
           <Uzay>
-            <Kamera konum={[0, 0, 0.01]} hedef={[0, 0, -1]} fov={8} uzak={9000} />
-            <Yildizlar sayi={14000} olcek={1.4} />
+            <Kamera konum={[0, 0, 0.01]} hedef={[0, 0, -1]} fov={4.5} uzak={9000} />
+            <Yildizlar sayi={26000} olcek={1.7} parlaklik={1.5} />
             <Ay konum={[interpolate(f, [sure * 0.72, sure], [-0.32, 0.32]) * 6, 0.05 * 6, -6 * 6.0]} yaricap={6 * 6 * Math.tan((M.acisal_cap_derece.ay_yeni / 2) * Math.PI / 180)} gunesYon={[0.2, 0.1, 1]} />
           </Uzay>
           <Deger baslik={t(dil, "Orbital speed", "Yörünge hızı")} deger={<>{sayi(M.yorunge_hizi_kms.simdi.deger, dil, 2)} → {sayi(M.yorunge_hizi_kms.yeni.deger, dil, 2)} km/s</>}
@@ -116,9 +116,12 @@ export const AydanBakisSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => 
   const fov = interpolate(f, [0, sure], [14, 11], kis);
   const d = MESAFE_YENI;
   // Kamera Ay'da; Dünya ufkun biraz üstünde (görüş doğrultusu Dünya'nın hafif altına bakar)
-  const kam = { konum: [0, 0, d] as V3, hedef: [0, 2.2, 0] as V3, fov };
+  const { width, height } = useVideoConfig();
+  const kam = { konum: [0, 0, d] as V3, hedef: [0, -1.1, 0] as V3, fov };
   const pxDerece = 1080 / fov;
-  const dunyaY = 540 - 2.2 / d * (180 / Math.PI) * pxDerece;
+  const dE = ekranKonumu([0, 0, 0], kam, width, height);
+  const dunyaY = dE.y;
+  const dunyaR = (M.dunya_acisal_cap_aydan_derece.yeni.deger / 2) * pxDerece;
   const bugunR = (M.dunya_acisal_cap_aydan_derece.simdi.deger / 2) * pxDerece;
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: "#010205" }}>
@@ -133,10 +136,10 @@ export const AydanBakisSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => 
             <stop offset="0" stopColor="#8c8a86" /><stop offset="0.18" stopColor="#5d5b58" /><stop offset="1" stopColor="#1a1a19" />
           </linearGradient>
         </defs>
-        <path d={ayUfku(1920, 900)} fill="url(#regolit)" />
+        <path d={ayUfku(1920, dunyaY + dunyaR + 120)} fill="url(#regolit)" />
         <g opacity={interpolate(f, [sure * 0.35, sure * 0.45], [0, 1], kis)}>
-          <circle cx={960 + bugunR * 3.4} cy={dunyaY} r={bugunR} fill="none" stroke="rgba(255,255,255,0.8)" strokeWidth={2.5} strokeDasharray="7 6" />
-          <text x={960 + bugunR * 3.4} y={dunyaY + bugunR + 40} fill="#cfd7e6" fontFamily="Space Grotesk" fontSize={26} textAnchor="middle">{t(dil, "Earth today", "Bugünkü Dünya")}</text>
+          <circle cx={dE.x + dunyaR + bugunR * 2.2} cy={dunyaY} r={bugunR} fill="none" stroke="rgba(255,255,255,0.8)" strokeWidth={2.5} strokeDasharray="7 6" />
+          <text x={dE.x + dunyaR + bugunR * 2.2} y={dunyaY + bugunR + 40} fill="#cfd7e6" fontFamily="Space Grotesk" fontSize={26} textAnchor="middle">{t(dil, "Earth today", "Bugünkü Dünya")}</text>
         </g>
       </svg>
       <Deger baslik={t(dil, "Earth seen from the Moon", "Ay'dan görülen Dünya")} deger={<>{sayi(M.dunya_acisal_cap_aydan_derece.simdi.deger, dil, 1)}° → {sayi(M.dunya_acisal_cap_aydan_derece.yeni.deger, dil, 1)}°</>}
@@ -237,7 +240,7 @@ export const KiyilarSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 export const BaharOluSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame();
   const o = useSolma(sure, 10, 10);
-  const ilerle = interpolate(f, [sure * 0.12, sure * 0.75], [0, 1], kis);
+  const ilerle = interpolate(f, [sure * 0.02, sure * 0.7], [0.03, 1], kis);
   const egri = (ayGelgit: number, gunesGelgit: number, tSyn: number, w: number, h: number, olcek: number) => {
     const pts: string[] = [];
     const N = 900;
@@ -255,7 +258,7 @@ export const BaharOluSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const W = 1500, H = 300;
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
-      {[{ y: 230, a: A0, s: S, ts: 29.53, ad: t(dil, "Today", "Bugün"), r: "#c9d2e0", olc: 52 }, { y: 600, a: 8 * A0, s: S, ts: M.sinodik_ay_gun.yeni.deger, ad: t(dil, "Moon at half distance", "Ay yarı mesafede"), r: tema.sinif.SAYISAL, olc: 15 }].map((k, i) => (
+      {[{ y: 170, a: A0, s: S, ts: 29.53, ad: t(dil, "Today", "Bugün"), r: "#c9d2e0", olc: 52 }, { y: 520, a: 8 * A0, s: S, ts: M.sinodik_ay_gun.yeni.deger, ad: t(dil, "Moon at half distance", "Ay yarı mesafede"), r: tema.sinif.SAYISAL, olc: 15 }].map((k, i) => (
         <div key={i} style={{ position: "absolute", left: 210, top: k.y }}>
           <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil, marginBottom: 6 }}>{k.ad} · {t(dil, "30 days", "30 gün")}</div>
           <svg width={W} height={H}>
@@ -266,7 +269,7 @@ export const BaharOluSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
       ))}
       <Deger baslik={t(dil, "Sun's share of the tide", "Gelgitte Güneş'in payı")} deger={<>{sayi(M.gunes_ay_gelgit_orani.simdi.deger * 100, dil, 0)}% → {sayi(M.gunes_ay_gelgit_orani.yeni.deger * 100, dil, 1)}%</>}
         sinif="ANALITIK" dil={dil} tema={tema} giris={Math.round(sure * 0.6)} sag ust={70} boy={60} />
-      <div style={{ position: "absolute", left: 210, bottom: 200, fontFamily: MONO, fontSize: 22, color: tema.ikincil }}>
+      <div style={{ position: "absolute", left: 210, top: 870, fontFamily: MONO, fontSize: 22, color: tema.ikincil }}>
         {t(dil, "Idealized equilibrium tide, Moon + Sun only (M2 + S2). Lower curve drawn at ¼ vertical scale.", "İdeal denge gelgiti, yalnızca Ay + Güneş (M2 + S2). Alttaki eğri dikeyde ¼ ölçekli.")}
       </div>
     </AbsoluteFill>
@@ -324,8 +327,8 @@ export const AyTutulmasiSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) =>
   const ay: V3 = [-d, 0.05, yz];
   const icerde = Math.max(0, Math.min(1, (umbraR - Math.hypot(ay[1], ay[2])) / (1737.4 / R_KM)));
   const kam = kameraYolu(f, [
-    { kare: 0, konum: [-d + 3.2, 1.3, 4.6], hedef: [-d, 0, 0], fov: 38 },
-    { kare: sure, konum: [-d + 2.6, 1.0, 5.2], hedef: [-d, 0, 0.2], fov: 36 },
+    { kare: 0, konum: [-d + 1.6, 0.55, 2.1], hedef: [-d, 0, 0.2], fov: 34 },
+    { kare: sure, konum: [-d + 1.3, 0.45, 2.4], hedef: [-d, 0, 0.4], fov: 32 },
   ], 0.01);
   const koni = useMemo(() => {
     const g = new THREE.CylinderGeometry(umbraR * 0.9, 1, d * 1.15, 64, 1, true);
@@ -365,17 +368,17 @@ export const LazerSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const faz = Math.min(1, ts / rt);
   const konum = faz < 0.5 ? faz * 2 : 2 - faz * 2;
   const ay: V3 = [d, 0, 0];
-  const kam = { konum: [d / 2, 9, 32] as V3, hedef: [d / 2, 0, 0] as V3, fov: ikinci ? 44 : 78 };
-  const a = ekranKonumu([1, 0, 0], kam, width, height);
-  const b = ekranKonumu([d - 0.27, 0, 0], kam, width, height);
+  const kam = { konum: [d / 2, 6, d * 0.62] as V3, hedef: [d / 2, 0, 0] as V3, fov: 72 };
+  const a = ekranKonumu([6, 0, 0], kam, width, height);
+  const b = ekranKonumu([d - 0.27 * 6, 0, 0], kam, width, height);
   const px = a.x + (b.x - a.x) * konum, py = a.y + (b.y - a.y) * konum;
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
       <Uzay>
         <Kamera {...kam} uzak={9000} />
         <Yildizlar />
-        <group scale={3}><Dunya gunesYon={[0.3, 0.4, 1]} ayKonum={[-400, 0, 0]} donus={f * 0.003} /></group>
-        <Ay konum={ay} gunesYon={[0.3, 0.4, 1]} yaricap={0.2727 * 3} />
+        <group scale={6}><Dunya gunesYon={[0.3, 0.4, 1]} ayKonum={[-400, 0, 0]} donus={f * 0.003} /></group>
+        <Ay konum={ay} gunesYon={[0.3, 0.4, 1]} yaricap={0.2727 * 6} />
       </Uzay>
       <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
         {ts > 0 && faz < 1 && <circle cx={px} cy={py} r={9} fill="#7dff8a" />}
@@ -386,7 +389,7 @@ export const LazerSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
       <div style={{ position: "absolute", right: 120, top: 100, textAlign: "right" }}>
         <div style={{ fontFamily: BASLIK, fontSize: 28, color: tema.ikincil }}>Apollo 11 · 21.07.1969</div>
         <div style={{ marginTop: 8 }}><SinifRozeti sinif="OLCUM" dil={dil} tema={tema} /></div>
-        <div style={{ fontFamily: MONO, fontSize: 22, color: tema.ikincil, marginTop: 12 }}>{t(dil, "Earth 3×, Moon 3× enlarged", "Dünya 3×, Ay 3× büyütüldü")}</div>
+        <div style={{ fontFamily: MONO, fontSize: 22, color: tema.ikincil, marginTop: 12 }}>{t(dil, "Earth and Moon enlarged 6×; distance to scale", "Dünya ve Ay 6× büyütüldü; mesafe ölçekli")}</div>
       </div>
     </AbsoluteFill>
   );
