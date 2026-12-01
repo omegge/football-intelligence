@@ -25,7 +25,9 @@ def norm(s, dil):
     s = re.sub(r"\s+'", "'", s.replace("’", "'"))  # Whisper: "Güneş 'in" → "Güneş'in"
     s = s.replace("I", "ı").replace("İ", "i").lower() if dil == "tr" else s.lower()
     s = unicodedata.normalize("NFC", s)
-    if dil == "tr": s = re.sub(r"\bgel[\s,\-]+git", "gelgit", s)  # sözlük "gel git" okutur; Whisper "gel, git" yazar
+    if dil == "tr":
+        s = re.sub(r"\bgel[\s,\-]+git", "gelgit", s)  # sözlük "gel git" okutur; Whisper "gel, git" yazar
+        s = re.sub(r"\bay da\b", "ayda", s)  # sesteş: "Ay da" / "ayda"
     s = re.sub(r"\s+", " ", re.sub(r"[^\w\s']", " ", s)).strip()
     return s.replace("'", "") if dil == "tr" else s
 
@@ -53,6 +55,12 @@ def rakamlar(s):
     return [x.replace(",", "").replace(".", "") for x in re.findall(r"\d[\d.,]*", s)]
 
 
+def sozluk_uygula(m, dil):
+    p = "senaryo/telaffuz.json"
+    for k, v in (json.load(open(p)).get(dil, {}) if os.path.exists(p) else {}).items(): m = m.replace(k, v)
+    return m
+
+
 def ffprobe_sure(p):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout.strip() or 0)
 
@@ -78,7 +86,10 @@ def main():
     toplam_r, toplam_h = [], []
     for b, h in zip(sen["bolumler"], hz):
         r = sayisiz(norm(b[dil]["ses"], dil), dil); y = sayisiz(norm(h["duyulan"], dil), dil)
-        w = jiwer.wer(r, y) if r else 0.0; toplam_r.append(r); toplam_h.append(y)
+        r2 = sayisiz(norm(sozluk_uygula(b[dil]["ses"], dil), dil), dil)  # TTS'e giden (telaffuz sözlüğü uygulanmış) metin
+        w = min(jiwer.wer(r, y), jiwer.wer(r2, y)) if r else 0.0
+        if r2 != r and jiwer.wer(r2, y) < jiwer.wer(r, y): r = r2
+        toplam_r.append(r); toplam_h.append(y)
         supheli = [x["k"] for x in h["kelimeler"] if x["olasilik"] < 0.5]
         kayit("ses", f"WER (sayılar hariç) {b['id']}", "GEÇTİ" if w <= 0.08 else ("UYARI" if w <= 0.15 else "KALDI"), f"{w:.3f}; düşük güvenli: {supheli[:8]}")
         # sayılar: altyazıdaki rakamların Whisper çıktısında (rakam olarak) duyulup duyulmadığı — bilgi amaçlı

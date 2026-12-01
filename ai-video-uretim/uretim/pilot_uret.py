@@ -107,6 +107,8 @@ def main():
     ap.add_argument("--dil", required=True); ap.add_argument("--motor", required=True); ap.add_argument("--ses", required=True)
     ap.add_argument("--referans"); ap.add_argument("--senaryo", default="senaryo/u1_pilot.json"); ap.add_argument("--stil", default="gercekci")
     ap.add_argument("--render", action="store_true"); ap.add_argument("--hiz", type=float, default=1.0)
+    ap.add_argument("--mevcut-tts", action="store_true", help="TTS ve kalite kapısını atla; önceki koşunun cümle wav'larını ve kapı kaydını kullan")
+    ap.add_argument("--tempo", type=float, default=1.0, help="hız parametresi olmayan motorlar (chatterbox) için perdeyi koruyan atempo")
     a = ap.parse_args()
     os.chdir(KOK)
     sen = json.load(open(a.senaryo))
@@ -148,16 +150,22 @@ def main():
         parcalar[b["id"]] = [{"ref": c, "metin": tts_metni(c), "cikti": os.path.join(d, f"{b['id']}_{i:02d}.wav"), "tohum": 0}
                              for i, c in enumerate(cumleler(metin) if birim == "cumle" else [metin])]
     hepsi = [x for v in parcalar.values() for x in v]
+    onceki = f"kayit/uretim_olcum_{kimlik}_{a.stil}.json"
+    if a.mevcut_tts:
+        eksik = [x["cikti"] for x in hepsi if not os.path.exists(x["cikti"])]
+        assert not eksik, f"mevcut TTS eksik: {eksik[:3]}"
+        OLCUM["tts_kalite"] = json.load(open(onceki)).get("tts_kalite") if os.path.exists(onceki) else None
+        OLCUM["tts_yeniden_kullanildi"] = True
     with Asama("tts"):
-        toplu_uret([{"metin": x["metin"], "cikti": x["cikti"], "tohum": 0} for x in hepsi])
+        if not a.mevcut_tts: toplu_uret([{"metin": x["metin"], "cikti": x["cikti"], "tohum": 0} for x in hepsi])
     with Asama("tts_kalite_kapisi"):
         esik = 0.08; kalite = {}
-        duy = dinle([x["cikti"] for x in hepsi])
+        duy = [""] * len(hepsi) if a.mevcut_tts else dinle([x["cikti"] for x in hepsi])
         def puan(x, h):
             w = min(wer(x["ref"], h, a.dil), wer(x["metin"], h, a.dil))
             return 0.0 if cer(x["metin"], h, a.dil) <= 0.03 else w
         for x, h in zip(hepsi, duy): x["wer"] = puan(x, h); x["denemeler"] = [{"tohum": 0, "wer": round(x["wer"], 3), "duyulan": h}]
-        for tur in (1, 2, 3):
+        for tur in (() if a.mevcut_tts else (1, 2, 3)):
             kotu = [x for x in hepsi if x["wer"] > esik] if a.motor == "chatterbox" else []
             if not kotu: break
             adaylar = [{"metin": x["metin"], "cikti": x["cikti"].replace(".wav", f"_t{tur}.wav"), "tohum": tur} for x in kotu]
@@ -172,12 +180,14 @@ def main():
             parca = []
             for x in v:
                 r48 = x["cikti"].replace(".wav", "_m.wav")
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", x["cikti"], "-ac", "1", "-ar", "48000", r48], check=True)
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", x["cikti"], *(["-af", f"atempo={a.tempo}"] if a.tempo != 1.0 else []), "-ac", "1", "-ar", "48000", r48], check=True)
                 with wave.open(r48) as w: parca.append(_np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(_np.float32) / 32767)
                 parca.append(_np.zeros(int(0.22 * 48000)))
             wav_yaz(os.path.join(d, f"{bid}.wav"), _np.concatenate(parca[:-1]), 48000)
-        OLCUM["tts_kalite"] = kalite
-        print("   kötü kalan cümle:", sum(1 for x in hepsi if x["wer"] > esik), "/", len(hepsi), flush=True)
+        if not a.mevcut_tts:
+            OLCUM["tts_kalite"] = kalite
+            print("   kötü kalan cümle:", sum(1 for x in hepsi if x["wer"] > esik), "/", len(hepsi), flush=True)
+        OLCUM["tempo"] = a.tempo
 
     # 2) Zamanlama + birleştirilmiş ses
     with Asama("zamanlama_ve_birlestirme"):

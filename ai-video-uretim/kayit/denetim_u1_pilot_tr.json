@@ -1,9 +1,9 @@
 {
  "kimlik": "u1_pilot_tr",
  "ozet": {
-  "GEÇTİ": 30,
+  "GEÇTİ": 28,
   "UYARI": 6,
-  "KALDI": 0
+  "KALDI": 3
  },
  "kontroller": [
   {
@@ -76,7 +76,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kanca",
    "durum": "GEÇTİ",
-   "detay": "0.000; düşük güvenli: []"
+   "detay": "0.062; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -87,8 +87,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) olcek",
-   "durum": "GEÇTİ",
-   "detay": "0.000; düşük güvenli: []"
+   "durum": "KALDI",
+   "detay": "0.200; düşük güvenli: ['Onu']"
   },
   {
    "alan": "ses",
@@ -100,7 +100,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) gelgit",
    "durum": "GEÇTİ",
-   "detay": "0.061; düşük güvenli: []"
+   "detay": "0.080; düşük güvenli: ['Gel,']"
   },
   {
    "alan": "ses",
@@ -111,8 +111,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) ay_suresi",
-   "durum": "GEÇTİ",
-   "detay": "0.056; düşük güvenli: ['birgül']"
+   "durum": "KALDI",
+   "detay": "0.167; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -124,7 +124,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) tutulma",
    "durum": "GEÇTİ",
-   "detay": "0.037; düşük güvenli: []"
+   "detay": "0.000; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -136,7 +136,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) fren",
    "durum": "UYARI",
-   "detay": "0.115; düşük güvenli: ['fren']"
+   "detay": "0.105; düşük güvenli: ['frangibi']"
   },
   {
    "alan": "ses",
@@ -147,14 +147,14 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kapanis",
-   "durum": "UYARI",
-   "detay": "0.133; düşük güvenli: []"
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: []"
   },
   {
    "alan": "ses",
    "kontrol": "WER toplam (sayılar hariç)",
-   "durum": "GEÇTİ",
-   "detay": "0.059"
+   "durum": "UYARI",
+   "detay": "0.078"
   },
   {
    "alan": "ses",
@@ -169,22 +169,28 @@
    "detay": "-1.5 dBFS (≤ -1,0)"
   },
   {
+   "alan": "sure",
+   "kontrol": "Hedef süre",
+   "durum": "KALDI",
+   "detay": "94.1 sn (hedef 60–90 sn)"
+  },
+  {
    "alan": "altyazi",
    "kontrol": "Zaman sırası",
    "durum": "GEÇTİ",
-   "detay": "167 sözcük"
+   "detay": "131 sözcük"
   },
   {
    "alan": "altyazi",
    "kontrol": "Süre sınırları",
    "durum": "GEÇTİ",
-   "detay": "toplam 115.46 sn"
+   "detay": "toplam 94.08 sn"
   },
   {
    "alan": "altyazi",
    "kontrol": "Sözcük-ses uyumu (±250 ms)",
    "durum": "GEÇTİ",
-   "detay": "%95.2 (147 eşleşen sözcük)"
+   "detay": "%100.0 (106 eşleşen sözcük)"
   },
   {
    "alan": "altyazi",
@@ -196,7 +202,7 @@
    "alan": "goruntu",
    "kontrol": "Video-ses süre uyumu",
    "durum": "GEÇTİ",
-   "detay": "video 115.46 sn / ses 115.46 sn"
+   "detay": "video 94.08 sn / ses 94.08 sn"
   },
   {
    "alan": "goruntu",
