@@ -185,6 +185,59 @@
      }
     }
    ]
+  },
+  "İskoçya Premiership": {
+   "couk_lig": "SC0",
+   "takimlar": {
+    "Aberdeen": "Aberdeen",
+    "Motherwell": "Motherwell",
+    "Hibernian": "Hibernian",
+    "St. Johnstone": "St Johnstone",
+    "Rangers": "Rangers",
+    "Falkirk": "Falkirk",
+    "St. Mirren": "St Mirren",
+    "Kilmarnock": "Kilmarnock"
+   },
+   "onay_utc": "2026-12-01T21:17:45+00:00",
+   "onaylayan": "otomatik_kural_couk_v2 (lig: 5 tek adaylı sonuç hizalaması)",
+   "ek_onaylar": [
+    {
+     "onay_utc": "2026-12-01T21:17:45+00:00",
+     "onaylayan": "otomatik_kural_couk_v2",
+     "takimlar": {
+      "Aberdeen": "Aberdeen",
+      "Motherwell": "Motherwell",
+      "Hibernian": "Hibernian",
+      "St. Johnstone": "St Johnstone",
+      "Rangers": "Rangers",
+      "Falkirk": "Falkirk",
+      "St. Mirren": "St Mirren",
+      "Kilmarnock": "Kilmarnock"
+     }
+    }
+   ],
+   "kullanim_disi": {
+    "Rangers": {
+     "neden": "28.11 skoru yalnızca bir bağımsız kaynakta (Sky) aynı; ESPN farklı → ikinci bağımsız kaynak bekliyor",
+     "utc": "2026-12-01T21:18:00+00:00",
+     "denetim": "couk_v2_denetim SPL"
+    },
+    "Falkirk": {
+     "neden": "28.11 skoru yalnızca bir bağımsız kaynakta (Sky) aynı; ESPN farklı → ikinci bağımsız kaynak bekliyor",
+     "utc": "2026-12-01T21:18:00+00:00",
+     "denetim": "couk_v2_denetim SPL"
+    },
+    "St. Mirren": {
+     "neden": "28.11 skoru yalnızca bir bağımsız kaynakta (Sky) aynı; ESPN farklı → ikinci bağımsız kaynak bekliyor",
+     "utc": "2026-12-01T21:18:00+00:00",
+     "denetim": "couk_v2_denetim SPL"
+    },
+    "Kilmarnock": {
+     "neden": "28.11 skoru yalnızca bir bağımsız kaynakta (Sky) aynı; ESPN farklı → ikinci bağımsız kaynak bekliyor",
+     "utc": "2026-12-01T21:18:00+00:00",
+     "denetim": "couk_v2_denetim SPL"
+    }
+   }
   }
  }
 }
