@@ -67,7 +67,8 @@ class Entegrasyon(unittest.TestCase):
         cls.tmp = Path(tempfile.mkdtemp())
         cls.donmus = fikstur_kur(cls.tmp)
         cls.port = _bos_port()
-        env = {**os.environ, "FI_OUTPUT": str(cls.tmp), "PYTHONPATH": str(KOK / "lib") + os.pathsep + str(KOK)}
+        env = {**os.environ, "FI_OUTPUT": str(cls.tmp), "FI_TEST_SIMDI": "2026-11-30T12:30:00+00:00",
+               "PYTHONPATH": str(KOK / "tests" / "_zaman_kanca") + os.pathsep + str(KOK / "lib") + os.pathsep + str(KOK)}
         cls.surec = subprocess.Popen([sys.executable, "-m", "uygulama", "--port", str(cls.port)], cwd=KOK, env=env,
                                      stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
         for _ in range(50):

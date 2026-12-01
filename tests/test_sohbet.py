@@ -58,7 +58,8 @@ class Komutlar(unittest.TestCase):
         kur(cls.kok)
 
     def calistir(self, *arg):
-        env = {**os.environ, "FI_OUTPUT": str(self.kok), "PYTHONPATH": str(KOK / "lib") + os.pathsep + str(KOK)}
+        env = {**os.environ, "FI_OUTPUT": str(self.kok), "FI_TEST_SIMDI": "2026-11-30T12:30:00+00:00",
+               "PYTHONPATH": str(KOK / "tests" / "_zaman_kanca") + os.pathsep + str(KOK / "lib") + os.pathsep + str(KOK)}
         p = subprocess.run([sys.executable, "-m", "uygulama.sohbet", *arg], cwd=KOK, env=env, capture_output=True,
                            text=True, timeout=60)
         return p.returncode, p.stdout + p.stderr
