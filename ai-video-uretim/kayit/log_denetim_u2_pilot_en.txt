@@ -10,18 +10,18 @@
 [GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.029; düşük güvenli: []
 [GEÇTİ ] ses — WER (sayılar hariç) kurallar: 0.000; düşük güvenli: []
 [GEÇTİ ] ses — WER (sayılar hariç) halka: 0.053; düşük güvenli: ['km']
-[UYARI ] ses — Sayılar halka: altyazı ['1500', '8100'] / duyulan ['1500', '8', '000']
+[UYARI ] ses — Sayılar halka: altyazı ['1500', '8000'] / duyulan ['1500', '8', '000']
 [GEÇTİ ] ses — WER (sayılar hariç) sehirler: 0.000; düşük güvenli: ['Where']
 [GEÇTİ ] ses — WER (sayılar hariç) golge: 0.000; düşük güvenli: ['the']
-[UYARI ] ses — Sayılar golge: altyazı ['6', '41', '61', '89'] / duyulan []
+[UYARI ] ses — Sayılar golge: altyazı ['6', '41', '60', '90'] / duyulan []
 [GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.000; düşük güvenli: ['depending']
 [GEÇTİ ] ses — WER toplam (sayılar hariç): 0.015
 [GEÇTİ ] ses — Ses yüksekliği: -14.0 LUFS (hedef -14 ±1)
 [GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
 [GEÇTİ ] sure — Hedef süre: 84.7 sn (hedef 60–90 sn)
-[GEÇTİ ] altyazi — Zaman sırası: 210 sözcük
+[GEÇTİ ] altyazi — Zaman sırası: 213 sözcük
 [GEÇTİ ] altyazi — Süre sınırları: toplam 84.725 sn
-[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.5 (204 eşleşen sözcük)
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.5 (206 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u2_pilot_en/u2_pilot_en.srt
 [GEÇTİ ] goruntu — Video-ses süre uyumu: video 84.72 sn / ses 84.72 sn
 [GEÇTİ ] goruntu — Siyah kare (>0,5 sn): []

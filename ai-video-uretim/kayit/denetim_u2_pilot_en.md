@@ -16,18 +16,18 @@
 | ses | WER (sayılar hariç) kanca | GEÇTİ | 0.029; düşük güvenli: [] |
 | ses | WER (sayılar hariç) kurallar | GEÇTİ | 0.000; düşük güvenli: [] |
 | ses | WER (sayılar hariç) halka | GEÇTİ | 0.053; düşük güvenli: ['km'] |
-| ses | Sayılar halka | UYARI | altyazı ['1500', '8100'] / duyulan ['1500', '8', '000'] |
+| ses | Sayılar halka | UYARI | altyazı ['1500', '8000'] / duyulan ['1500', '8', '000'] |
 | ses | WER (sayılar hariç) sehirler | GEÇTİ | 0.000; düşük güvenli: ['Where'] |
 | ses | WER (sayılar hariç) golge | GEÇTİ | 0.000; düşük güvenli: ['the'] |
-| ses | Sayılar golge | UYARI | altyazı ['6', '41', '61', '89'] / duyulan [] |
+| ses | Sayılar golge | UYARI | altyazı ['6', '41', '60', '90'] / duyulan [] |
 | ses | WER (sayılar hariç) kapanis | GEÇTİ | 0.000; düşük güvenli: ['depending'] |
 | ses | WER toplam (sayılar hariç) | GEÇTİ | 0.015 |
 | ses | Ses yüksekliği | GEÇTİ | -14.0 LUFS (hedef -14 ±1) |
 | ses | Gerçek tepe | GEÇTİ | -1.5 dBFS (≤ -1,0) |
 | sure | Hedef süre | GEÇTİ | 84.7 sn (hedef 60–90 sn) |
-| altyazi | Zaman sırası | GEÇTİ | 210 sözcük |
+| altyazi | Zaman sırası | GEÇTİ | 213 sözcük |
 | altyazi | Süre sınırları | GEÇTİ | toplam 84.725 sn |
-| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.5 (204 eşleşen sözcük) |
+| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.5 (206 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u2_pilot_en/u2_pilot_en.srt |
 | goruntu | Video-ses süre uyumu | GEÇTİ | video 84.72 sn / ses 84.72 sn |
 | goruntu | Siyah kare (>0,5 sn) | GEÇTİ | [] |

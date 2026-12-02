@@ -82,7 +82,7 @@
    "alan": "ses",
    "kontrol": "Sayılar halka",
    "durum": "UYARI",
-   "detay": "altyazı ['1500', '8100'] / duyulan ['1500', '8', '000']"
+   "detay": "altyazı ['1500', '8000'] / duyulan ['1500', '8', '000']"
   },
   {
    "alan": "ses",
@@ -100,7 +100,7 @@
    "alan": "ses",
    "kontrol": "Sayılar golge",
    "durum": "UYARI",
-   "detay": "altyazı ['6', '41', '61', '89'] / duyulan []"
+   "detay": "altyazı ['6', '41', '60', '90'] / duyulan []"
   },
   {
    "alan": "ses",
@@ -136,7 +136,7 @@
    "alan": "altyazi",
    "kontrol": "Zaman sırası",
    "durum": "GEÇTİ",
-   "detay": "210 sözcük"
+   "detay": "213 sözcük"
   },
   {
    "alan": "altyazi",
@@ -148,7 +148,7 @@
    "alan": "altyazi",
    "kontrol": "Sözcük-ses uyumu (±250 ms)",
    "durum": "GEÇTİ",
-   "detay": "%99.5 (204 eşleşen sözcük)"
+   "detay": "%99.5 (206 eşleşen sözcük)"
   },
   {
    "alan": "altyazi",

@@ -7,25 +7,25 @@
 [GEÇTİ ] bilim — golge:kis_gundonumu_ogle_golge_bandi: senaryo [6.1, 41.1] / model [6.1, 41.1] (fark %0.00, sınıf ANALITIK)
 [GEÇTİ ] bilim — golge:sehirler.Istanbul.kis_gundonumu_isik_kaybi.dusuk: senaryo 0.611 / model 0.611 (fark %0.00, sınıf SAYISAL)
 [GEÇTİ ] bilim — golge:sehirler.Istanbul.kis_gundonumu_isik_kaybi.yuksek: senaryo 0.894 / model 0.894 (fark %0.00, sınıf SAYISAL)
-[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.048; düşük güvenli: ['Bir']
-[GEÇTİ ] ses — WER (sayılar hariç) kurallar: 0.062; düşük güvenli: []
-[GEÇTİ ] ses — WER (sayılar hariç) halka: 0.038; düşük güvenli: ['ve']
-[UYARI ] ses — Sayılar halka: altyazı ['1500', '8100'] / duyulan ['1500', '8000']
-[GEÇTİ ] ses — WER (sayılar hariç) sehirler: 0.033; düşük güvenli: ['güney']
-[GEÇTİ ] ses — WER (sayılar hariç) golge: 0.071; düşük güvenli: ['Ama']
-[UYARI ] ses — Sayılar golge: altyazı ['6', '41', '61', '89'] / duyulan ['41', '60', '90']
-[GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.067; düşük güvenli: []
-[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.051
-[GEÇTİ ] ses — Ses yüksekliği: -14.6 LUFS (hedef -14 ±1)
+[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.000; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) kurallar: 0.000; düşük güvenli: []
+[UYARI ] ses — WER (sayılar hariç) halka: 0.100; düşük güvenli: []
+[GEÇTİ ] ses — Sayılar halka: altyazı ['1500', '8000'] / duyulan ['1500', '8000']
+[UYARI ] ses — WER (sayılar hariç) sehirler: 0.120; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) golge: 0.080; düşük güvenli: ['ile', "'ı"]
+[UYARI ] ses — Sayılar golge: altyazı ['6', '41', '60', '90'] / duyulan ['41', '60', '90']
+[GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.000; düşük güvenli: []
+[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.059
+[GEÇTİ ] ses — Ses yüksekliği: -14.7 LUFS (hedef -14 ±1)
 [GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
-[KALDI ] sure — Hedef süre: 116.7 sn (hedef 60–90 sn)
-[GEÇTİ ] altyazi — Zaman sırası: 150 sözcük
-[GEÇTİ ] altyazi — Süre sınırları: toplam 116.74 sn
-[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.3 (136 eşleşen sözcük)
+[KALDI ] sure — Hedef süre: 94.7 sn (hedef 60–90 sn)
+[GEÇTİ ] altyazi — Zaman sırası: 135 sözcük
+[GEÇTİ ] altyazi — Süre sınırları: toplam 94.745 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %100.0 (119 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u2_pilot_tr/u2_pilot_tr.srt
-[GEÇTİ ] goruntu — Video-ses süre uyumu: video 116.74 sn / ses 116.74 sn
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 94.75 sn / ses 94.75 sn
 [GEÇTİ ] goruntu — Siyah kare (>0,5 sn): []
-[UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['81.7667']
+[GEÇTİ ] goruntu — Donmuş görüntü (>2,5 sn): []
 [GEÇTİ ] goruntu — Kare paftası: out/u2_pilot_tr/pafta.jpg (gözle incelenmeli)
 [GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
 ÖZET {'GEÇTİ': 26, 'UYARI': 3, 'KALDI': 1}

@@ -2,26 +2,26 @@
  "asamalar": [
   {
    "asama": "tts",
-   "duvar_sn": 718.7,
-   "cpu_sn": 1867.4,
-   "tepe_rss_mb_cocuk": 6732
+   "duvar_sn": 444.7,
+   "cpu_sn": 1676.1,
+   "tepe_rss_mb_cocuk": 6740
   },
   {
    "asama": "tts_kalite_kapisi",
-   "duvar_sn": 677.3,
-   "cpu_sn": 2257.5,
+   "duvar_sn": 431.3,
+   "cpu_sn": 1359.4,
    "tepe_rss_mb_cocuk": 6740
   },
   {
    "asama": "zamanlama_ve_birlestirme",
-   "duvar_sn": 0.9,
+   "duvar_sn": 0.8,
    "cpu_sn": 0.8,
    "tepe_rss_mb_cocuk": 6740
   },
   {
    "asama": "whisper_hizalama",
-   "duvar_sn": 30.2,
-   "cpu_sn": 55.6,
+   "duvar_sn": 29.2,
+   "cpu_sn": 53.1,
    "tepe_rss_mb_cocuk": 6740
   },
   {
@@ -32,26 +32,26 @@
   },
   {
    "asama": "muzik_sfx",
-   "duvar_sn": 10.5,
-   "cpu_sn": 10.5,
+   "duvar_sn": 9.3,
+   "cpu_sn": 9.2,
    "tepe_rss_mb_cocuk": 6740
   },
   {
    "asama": "miks_loudness",
-   "duvar_sn": 10.5,
-   "cpu_sn": 9.9,
+   "duvar_sn": 9.2,
+   "cpu_sn": 8.6,
    "tepe_rss_mb_cocuk": 6740
   },
   {
    "asama": "render",
-   "duvar_sn": 595.5,
-   "cpu_sn": 218.0,
+   "duvar_sn": 547.1,
+   "cpu_sn": 204.0,
    "tepe_rss_mb_cocuk": 6740
   },
   {
    "asama": "mux",
-   "duvar_sn": 7.0,
-   "cpu_sn": 7.0,
+   "duvar_sn": 5.8,
+   "cpu_sn": 5.7,
    "tepe_rss_mb_cocuk": 6740
   }
  ],
@@ -59,7 +59,7 @@
  "dil": "tr",
  "motor": "chatterbox",
  "ses": "klon_lewis",
- "basla": "2026-12-02T18:29:56",
+ "basla": "2026-12-02T19:15:00",
  "tts_kalite": {
   "kanca": [
    {
@@ -78,104 +78,79 @@
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Parlak bir kemer, gökyüzünün dörtte birinden fazlasına yükseliyor."
+      "duyulan": "Parlak bir kemer, gökyüzünün dörtte birinden yükseğe çıkıyor."
      }
     ]
    },
    {
-    "cumle": "Ne doğuyor, ne batıyor.",
+    "cumle": "Hiç batmıyor.",
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.5,
-      "duyulan": "Ne doluyors, ne batıyors."
-     },
-     {
-      "tohum": 1,
-      "wer": 0.25,
-      "duyulan": "Ne doluyor, ne batıyor."
-     },
-     {
-      "tohum": 2,
-      "wer": 0.25,
-      "duyulan": "Ne doluyor, ne batıyor."
-     },
-     {
-      "tohum": 3,
-      "wer": 0.25,
-      "duyulan": "Ne doluyor, ne batıyor."
+      "wer": 0.0,
+      "duyulan": "Hiç batmıyor."
      }
     ]
    },
    {
-    "cumle": "Bu, Satürn'ünki gibi halkaları olan Düny",
+    "cumle": "Bu, Satürn gibi halkaları olan bir Dünya",
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.667,
-      "duyulan": "Bu, Saturn 'un ki gibi halkıları olan dünya."
-     },
-     {
-      "tohum": 1,
-      "wer": 0.333,
-      "duyulan": "Bu satürünki gibi halkalara olan dünya."
-     },
-     {
-      "tohum": 2,
-      "wer": 0.333,
-      "duyulan": "Bu, satınunki gibi halkıları olan dünya."
-     },
-     {
-      "tohum": 3,
-      "wer": 0.5,
-      "duyulan": "Bu, satının ki bir halkalar olan dünya."
+      "wer": 0.0,
+      "duyulan": "Bu satürn gibi halkaları olan bir dünya."
      }
     ]
    }
   ],
   "kurallar": [
    {
-    "cumle": "Satürn'ün ana halkalarını aldık ve Dünya",
+    "cumle": "Satürn'ün ana halkalarını Dünya'nın boyu",
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.0,
-      "duyulan": "Satürn 'ün ana halkalarımı aldık ve dünyanın boyutuna küçülttük."
-     }
-    ]
-   },
-   {
-    "cumle": "Aynı oranlar.",
-    "denemeler": [
-     {
-      "tohum": 0,
-      "wer": 0.0,
-      "duyulan": "Aynı oranlar."
-     }
-    ]
-   },
-   {
-    "cumle": "Aynı buz.",
-    "denemeler": [
-     {
-      "tohum": 0,
-      "wer": 1.0,
-      "duyulan": "Aynebuz."
+      "wer": 0.5,
+      "duyulan": "Satürn 'ün ana halkalarını dünyanın boyutuna küçüldük."
      },
      {
       "tohum": 1,
-      "wer": 1.0,
-      "duyulan": "Aynibus."
+      "wer": 0.667,
+      "duyulan": "Saturn 'un ana halkalarına dünyanın boyutuna küçüldük."
      },
      {
       "tohum": 2,
-      "wer": 1.0,
-      "duyulan": "Aynibus"
+      "wer": 0.5,
+      "duyulan": "Satürn 'ün ana halkalarını dünyanın boyutuna küçüldük."
      },
      {
       "tohum": 3,
-      "wer": 0.5,
-      "duyulan": "Aynı busuk."
+      "wer": 0.0,
+      "duyulan": "Satün 'ün ana halkalarını dünyanın boyutuna küçülttük."
+     }
+    ]
+   },
+   {
+    "cumle": "Oranlar ve buz aynı.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.25,
+      "duyulan": "Oranlar ve buz ayna."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.25,
+      "duyulan": "Oranlar ve buz ayna."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.25,
+      "duyulan": "...oranlar ve buz ayna."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.25,
+      "duyulan": "oranlar ve buz ayna."
      }
     ]
    },
@@ -196,43 +171,33 @@
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.222,
-      "duyulan": "Halka yerden yaklaşık 1500 kilometre yukarıda başlar, yaklaşık 8000 kilometre de biterdi."
+      "wer": 0.0,
+      "duyulan": "Halka yerden yaklaşık 1500 kilometrede başlar, 8000 kilometrede biterdi."
+     }
+    ]
+   },
+   {
+    "cumle": "Uzay İstasyonu altından geçerdi.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.25,
+      "duyulan": "uzay istasyona altından geçerdi."
      },
      {
       "tohum": 1,
       "wer": 0.0,
-      "duyulan": "Halka yerden yaklaşık 1500 kilometre yukarıda başlar, yaklaşık 8000 kilometrede biterdi."
+      "duyulan": "uzay istasyonu altından geçerdi."
      }
     ]
    },
    {
-    "cumle": "Uzay İstasyonu onun altından geçerdi.",
+    "cumle": "Bu buz bir aya da toplanamazdı; Dünya'nı",
     "denemeler": [
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Uzay istasyonu onun altından geçerdi."
-     }
-    ]
-   },
-   {
-    "cumle": "Ve bu buz asla bir aya toplanamazdı.",
-    "denemeler": [
-     {
-      "tohum": 0,
-      "wer": 0.0,
-      "duyulan": "Ve bu buz asla bir aya toplanamazdı."
-     }
-    ]
-   },
-   {
-    "cumle": "Fazla yakın; Dünya'nın gel git kuvvetler",
-    "denemeler": [
-     {
-      "tohum": 0,
-      "wer": 0.0,
-      "duyulan": "Fazla yakın dünyanın gelgit kuvvetleri onu bağıtır."
+      "duyulan": "Bu buz bir aya da toplanamazdı. Dünyanın gel git kuvvetleri onu dağıtır."
      }
     ]
    }
@@ -249,57 +214,42 @@
     ]
    },
    {
-    "cumle": "Ekvatordaki Kito'da halka, tam tepeye yü",
+    "cumle": "Ekvatordaki Kito'da halka, tepeye yüksel",
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.125,
-      "duyulan": "Equator'daki kitoda halka, tam tepeye yükselen ince bir çizgidir."
+      "wer": 0.143,
+      "duyulan": "Equator'daki kitoda halka tepeye yükselen ince bir çizgidir."
      },
      {
       "tohum": 1,
-      "wer": 0.125,
-      "duyulan": "Equator'daki kitoda halka, tam tepeye yükselen ince bir çizgidir."
-     },
-     {
-      "tohum": 2,
       "wer": 0.0,
-      "duyulan": "Ekvator'daki kitoda halka, tam tepeye yükselen ince bir çizgidir."
+      "duyulan": "Ekvator'daki kitoda halka, tepeye yükselen ince bir çizgidir."
      }
     ]
    },
    {
-    "cumle": "İstanbul'da güney gökyüzünde bir kemer.",
+    "cumle": "İstanbul'da güneyde bir kemer.",
     "denemeler": [
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "İstanbul'da güney gökyüzünde bir kemer."
+      "duyulan": "İstanbul'da güneyde bir kemer."
      }
     ]
    },
    {
-    "cumle": "Londra'da ufka yakın alçak bir bant.",
+    "cumle": "Londra'da alçak bir bant.",
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.6,
-      "duyulan": "Londra'da Ufkaya 'kın alçak bir band."
+      "wer": 0.333,
+      "duyulan": "alçak bir bant"
      },
      {
       "tohum": 1,
-      "wer": 0.6,
-      "duyulan": "Londra'da Ufkaya 'kın alçak bir band."
-     },
-     {
-      "tohum": 2,
-      "wer": 0.2,
-      "duyulan": "Londra'da Ufka yakın alçak bir band."
-     },
-     {
-      "tohum": 3,
-      "wer": 0.6,
-      "duyulan": "Londra'da Ufkayak 'ın alçak bir band."
+      "wer": 0.0,
+      "duyulan": "Londra'da Alçak bir bant."
      }
     ]
    },
@@ -308,75 +258,45 @@
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.333,
-      "duyulan": "Reykjavik'teyse Ufkun hemen altında kalır."
-     },
-     {
-      "tohum": 1,
       "wer": 0.0,
-      "duyulan": "Reykjavik'te ise Ufkun hemen altında kalır."
-     }
-    ]
-   },
-   {
-    "cumle": "Neredeyse hiç görünmez.",
-    "denemeler": [
-     {
-      "tohum": 0,
-      "wer": 1.0,
-      "duyulan": "Ne dedeyse hiç gidenmez."
-     },
-     {
-      "tohum": 1,
-      "wer": 2.667,
-      "duyulan": "Ne do they see each good and mess?"
-     },
-     {
-      "tohum": 2,
-      "wer": 0.667,
-      "duyulan": "Nerdeyse hiç gülünmez."
-     },
-     {
-      "tohum": 3,
-      "wer": 0.667,
-      "duyulan": "Nerdeyse hiç gülmez."
+      "duyulan": "Reykjavik'te ise, Ufkun hemen altında kalır. Neredeyse görünmez."
      }
     ]
    }
   ],
   "golge": [
    {
-    "cumle": "Ama kışın halka gölgesini üzerinize düşü",
+    "cumle": "Ama kışın halkanın gölgesi üzerinize düş",
     "denemeler": [
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Ama kışın halka gölgesini üzerinize düşürür."
+      "duyulan": "Ama kışın halkanın gölgesi üzerinize düşer."
      }
     ]
    },
    {
-    "cumle": "Kış gündönümünde öğle vakti bu gölge, al",
+    "cumle": "Kış gündönümünde, öğlen, bu gölge altı i",
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.417,
-      "duyulan": "Kış gündürümünde öyle baktı bu gölge, altı ile 41 derece anlamları arasındaki bir kuşağı düşer."
+      "wer": 0.5,
+      "duyulan": "Kış gün dönümünde öğlen bu gölgeye altıyla 41 derece anlamları arasına düşer."
      },
      {
       "tohum": 1,
-      "wer": 0.417,
-      "duyulan": "Kış gün dönümünde öyle vakti, bu gölge altıyla 41 derece enlemleri arasındaki bir kuşa düşer."
+      "wer": 0.3,
+      "duyulan": "Kış gün dönümünde, öğlen bu göğge altı ile 41 derece enlemleri arasına düşer."
      },
      {
       "tohum": 2,
-      "wer": 0.167,
-      "duyulan": "Kış gündönümünde öyle vakti bu gölge, altı ile 41 derece enlemleri arasındaki bir kuşağı düşer."
+      "wer": 0.2,
+      "duyulan": "Kış gündürümünde öğlen bu gölge altı ile 41 derece anlamları arasına düşer."
      },
      {
       "tohum": 3,
-      "wer": 0.5,
-      "duyulan": "Kış gündürümünde öyle vakti bu görge, altıyla 41 derece anlamları arasındaki bir kuşağı düşer."
+      "wer": 0.1,
+      "duyulan": "kış gündünümünde öğlen, bu gölge altı ile 41 derece enlemleri arasına düşer."
      }
     ]
    },
@@ -385,50 +305,45 @@
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.167,
-      "duyulan": "O gün İstanbul, doğrudan güneş ışığının %60 ile 90 'ın arasında bir kısmını kaybederdi."
+      "wer": 0.25,
+      "duyulan": "O gün İstanbul, doğrudan güneş ışığının %60 ile 90 'ı arasını kaybederdi."
      },
      {
       "tohum": 1,
       "wer": 0.25,
-      "duyulan": "O gün İstanbul doğrudan güneş ışığının %60'de 90 'ı arasında bir kısmını kaybederdi."
+      "duyulan": "O gün İstanbul doğrudan güneş ışığının %60 ile 90 arasını kaybederdi."
      },
      {
       "tohum": 2,
-      "wer": 0.167,
-      "duyulan": "O gün İstanbul, doğrudan güneş ışığının %60 ile 90 'ı arasında bir kısmını kaybederdi."
-     },
-     {
-      "tohum": 3,
-      "wer": 0.167,
-      "duyulan": "O gün İstanbul doğrudan güneş ışığının %60 ile 90 'ı arasında bir kısmını kaybederdi."
+      "wer": 0.0,
+      "duyulan": "O gün İstanbul, doğrudan güneş ışığının yüzde altmışı ile doksanı arasını kaybederdi."
      }
     ]
    }
   ],
   "kapanis": [
    {
-    "cumle": "Tek bir halka.",
+    "cumle": "Tek halka.",
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.5,
-      "duyulan": "Tekbil Halka"
+      "wer": 1.0,
+      "duyulan": "TIK HULKUR"
      },
      {
       "tohum": 1,
       "wer": 0.0,
-      "duyulan": "Tek bir halka."
+      "duyulan": "Tek halka."
      }
     ]
    },
    {
-    "cumle": "Nerede yaşadığınıza göre bir çizgi, bir ",
+    "cumle": "Yaşadığınız yere göre bir çizgi, bir kem",
     "denemeler": [
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Nerede yaşadığımıza göre bir çizgi, bir kemer ya da neredeyse hiçbir şey."
+      "duyulan": "Yaşadığınız yere göre bir çizgi, bir kemer ya da neredeyse hiçbir şey."
      }
     ]
    },
@@ -454,13 +369,13 @@
    }
   ]
  },
- "tempo": 1.0,
+ "tempo": 1.08,
  "ses_olcum": {
-  "lufs": -14.6,
+  "lufs": -14.7,
   "tepe_dbfs": -1.5,
-  "lra": 7.2
+  "lra": 6.1
  },
  "cikti": "out/u2_pilot_tr/u2_pilot_tr_gercekci.mp4",
- "toplam_duvar_sn": 2050.7,
- "video_sn": 116.74
+ "toplam_duvar_sn": 1477.4,
+ "video_sn": 94.75
 }

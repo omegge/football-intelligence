@@ -1,4 +1,5 @@
 import { ThreeCanvas } from "@remotion/three";
+import { createContext, useContext } from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { HalkaGokyuzu } from "../../kit/gokyuzu/HalkaGokyuzu";
 import { UfukSahnesi } from "../../kit/gokyuzu/UfukSahnesi";
@@ -12,6 +13,17 @@ import { Yildizlar } from "../../kit/uzay/Yildizlar";
 import { BANTLAR, EGIM, M, METIN, R_KM, sayi, SahneProps, sehir, Sehir } from "./ortak";
 
 const kis = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+
+/** Bölümün kelime zamanlaması: sahneler görüntüyü anlatımla eşlemek için kullanır (ör. şehir adı söylenince panel değişir). */
+type ZB = { kelimeler: { k: string; bas: number; son: number }[]; bas_sn: number; fps: number };
+export const ZamanBaglam = createContext<ZB | null>(null);
+const sade = (x: string) => x.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z]/g, "");
+/** Bölüm içinde, verilen köklerden biriyle başlayan ilk kelimenin kare numarası (yoksa null). */
+const kelimeKaresi = (b: ZB | null, kokler: string[], sure: number) => {
+  if (!b) return null;
+  const w = b.kelimeler.find((x) => x.bas >= b.bas_sn - 0.05 && x.bas < b.bas_sn + sure / b.fps && kokler.some((k) => sade(x.k).startsWith(k)));
+  return w ? Math.round((w.bas - b.bas_sn) * b.fps) : null;
+};
 const E = (EGIM * Math.PI) / 180;
 const IC = BANTLAR[0].ic, DIS = BANTLAR[BANTLAR.length - 1].dis;
 
@@ -150,13 +162,19 @@ const SEHIR_SIRA: { ad: Sehir; az: number; k: number; yon: "guney" | "dogu" }[] 
   { ad: "London", az: 180, k: 13.6, yon: "guney" },
   { ad: "Reykjavik", az: 180, k: 13.6, yon: "guney" },
 ];
+const SEHIR_KOK: Record<string, string[]> = { Quito: ["quito", "kito"], Istanbul: ["istanbul"], London: ["london", "londra"], Reykjavik: ["reykjavik", "reykyavik"] };
 export const SehirlerSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 1, 10);
-  const parca = sure / SEHIR_SIRA.length;
+  const zb = useContext(ZamanBaglam);
+  // Panel başlangıçları: şehir adının söylendiği andan 0,4 sn önce (bulunamazsa eşit bölme). İlk panel 0'da başlar.
+  const esit = sure / SEHIR_SIRA.length;
+  const bas = SEHIR_SIRA.map((s, i) => (i === 0 ? 0 : Math.max(0, (kelimeKaresi(zb, SEHIR_KOK[s.ad], sure) ?? Math.round(i * esit)) - 12)));
+  const bitis = (i: number) => (i + 1 < bas.length ? bas[i + 1] : sure);
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
       {SEHIR_SIRA.map((s, i) => {
-        const yerel = f - i * parca;
+        const parca = Math.max(20, bitis(i) - bas[i]);
+        const yerel = f - bas[i];
         if (yerel < -10 || yerel > parca + 10) return null;
         const op = interpolate(yerel, [-10, 4, parca - 4, parca + 10], [0, 1, 1, 0], kis);
         return (

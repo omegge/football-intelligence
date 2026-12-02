@@ -4,7 +4,7 @@ import { Gecis, Sinematik } from "../../kit/efekt";
 import { TEMALAR } from "../../kit/stil";
 import { Kunye } from "../../kit/hud";
 import { Zamanlama } from "./ortak";
-import { SAHNE_U2 } from "./Sahneler";
+import { SAHNE_U2, ZamanBaglam } from "./Sahneler";
 
 export type U2Props = { zamanlama: Zamanlama; altyazi: boolean };
 
@@ -22,7 +22,9 @@ export const U2Pilot: React.FC<U2Props> = ({ zamanlama, altyazi }) => {
         const S = SAHNE_U2[b.sahne ?? b.id];
         return (
           <Sequence key={b.id} from={Math.round(b.bas_sn * fps)} durationInFrames={Math.round(b.sure_sn * fps)} name={b.id}>
-            <S sure={Math.round(b.sure_sn * fps)} dil={zamanlama.dil} tema={tema} stil="gercekci" />
+            <ZamanBaglam.Provider value={{ kelimeler: zamanlama.kelimeler, bas_sn: b.bas_sn, fps }}>
+              <S sure={Math.round(b.sure_sn * fps)} dil={zamanlama.dil} tema={tema} stil="gercekci" />
+            </ZamanBaglam.Provider>
             {b.baslik && <Kunye ust={`${String(b.no ?? "").padStart(2, "0")}`} alt={b.baslik} tema={tema} giris={4} cikis={Math.round(2.6 * fps)} />}
           </Sequence>
         );

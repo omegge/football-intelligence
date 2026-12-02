@@ -2,64 +2,64 @@
  "asamalar": [
   {
    "asama": "tts",
-   "duvar_sn": 90.4,
-   "cpu_sn": 83.1,
-   "tepe_rss_mb_cocuk": 1715
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 0
   },
   {
    "asama": "tts_kalite_kapisi",
-   "duvar_sn": 43.7,
-   "cpu_sn": 43.4,
-   "tepe_rss_mb_cocuk": 1715
+   "duvar_sn": 0.5,
+   "cpu_sn": 0.7,
+   "tepe_rss_mb_cocuk": 59
   },
   {
    "asama": "zamanlama_ve_birlestirme",
-   "duvar_sn": 0.7,
+   "duvar_sn": 0.8,
    "cpu_sn": 0.7,
-   "tepe_rss_mb_cocuk": 1715
+   "tepe_rss_mb_cocuk": 68
   },
   {
    "asama": "whisper_hizalama",
-   "duvar_sn": 22.5,
-   "cpu_sn": 43.6,
-   "tepe_rss_mb_cocuk": 1715
+   "duvar_sn": 24.2,
+   "cpu_sn": 45.6,
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "altyazi_esleme",
    "duvar_sn": 0.0,
    "cpu_sn": 0.0,
-   "tepe_rss_mb_cocuk": 1715
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "muzik_sfx",
-   "duvar_sn": 7.9,
-   "cpu_sn": 7.8,
-   "tepe_rss_mb_cocuk": 1715
+   "duvar_sn": 8.1,
+   "cpu_sn": 8.0,
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "miks_loudness",
-   "duvar_sn": 7.6,
-   "cpu_sn": 7.2,
-   "tepe_rss_mb_cocuk": 1715
+   "duvar_sn": 7.7,
+   "cpu_sn": 7.3,
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "render",
-   "duvar_sn": 452.3,
-   "cpu_sn": 164.0,
-   "tepe_rss_mb_cocuk": 1715
+   "duvar_sn": 467.2,
+   "cpu_sn": 172.8,
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "mux",
-   "duvar_sn": 4.0,
-   "cpu_sn": 4.0,
-   "tepe_rss_mb_cocuk": 1715
+   "duvar_sn": 4.2,
+   "cpu_sn": 4.1,
+   "tepe_rss_mb_cocuk": 814
   }
  ],
  "kimlik": "u2_pilot_en",
  "dil": "en",
  "motor": "kokoro",
  "ses": "bm_lewis",
- "basla": "2026-12-02T18:19:26",
+ "basla": "2026-12-02T19:06:10",
  "tts_kalite": {
   "kanca": [
    {
@@ -134,6 +134,7 @@
    }
   ]
  },
+ "tts_yeniden_kullanildi": true,
  "tempo": 1.0,
  "ses_olcum": {
   "lufs": -14.0,
@@ -141,6 +142,6 @@
   "lra": 3.2
  },
  "cikti": "out/u2_pilot_en/u2_pilot_en_gercekci.mp4",
- "toplam_duvar_sn": 629.2,
+ "toplam_duvar_sn": 512.7,
  "video_sn": 84.72
 }
