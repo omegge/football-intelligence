@@ -1,0 +1,102 @@
+[
+ {
+  "test": "Satürn halka kütlesi (NASA yoğunlukları) vs Cassini",
+  "gecti": true,
+  "detay": "aralık 6.50e+18–2.29e+19, orta 1.18e+19 kg; Iess 2019 1,54e19 kg"
+ },
+ {
+  "test": "Yerdurur yörünge yarıçapı",
+  "gecti": true,
+  "detay": "hesap 42164 km, referans 42.164 km"
+ },
+ {
+  "test": "Kepler III — ISS dönemi",
+  "gecti": true,
+  "detay": "hesap 92.7 dk, referans ~92,7 dk"
+ },
+ {
+  "test": "Halka dış kenarı buz Roche sınırının içinde",
+  "gecti": true,
+  "detay": "14462 km < 28266 km"
+ },
+ {
+  "test": "Halka ISS ile yerdurur kuşak arasında",
+  "gecti": true,
+  "detay": "ISS 6786 km < iç 7894 km; dış 14462 km < 42164 km"
+ },
+ {
+  "test": "Ekvatorda halka tepeden geçer",
+  "gecti": true,
+  "detay": "90.000°"
+ },
+ {
+  "test": "Görünürlük sınırında dış kenar ufukta",
+  "gecti": true,
+  "detay": "φ = 63.86°, yükseklik 0.0e+00°"
+ },
+ {
+  "test": "Görünürlük sınırında iç kenar ufukta",
+  "gecti": true,
+  "detay": "φ = 36.19°, yükseklik 0.0e+00°"
+ },
+ {
+  "test": "Öğle gölge yarıçapı: ışın = formül (φ=-20, δ=23.44)",
+  "gecti": true,
+  "detay": "ışın 1.728543 R⊕, formül 1.728543 R⊕"
+ },
+ {
+  "test": "Öğle gölge yarıçapı: ışın = formül (φ=-35, δ=23.44)",
+  "gecti": true,
+  "detay": "ışın 2.142074 R⊕, formül 2.142074 R⊕"
+ },
+ {
+  "test": "Öğle gölge yarıçapı: ışın = formül (φ=30, δ=-10)",
+  "gecti": true,
+  "detay": "ışın 3.701666 R⊕, formül 3.701666 R⊕"
+ },
+ {
+  "test": "Dünya gölgesi yay yarım açısı r=1.239",
+  "gecti": true,
+  "detay": "sayısal 53.814°, analitik 53.814°"
+ },
+ {
+  "test": "Dünya gölgesi yay yarım açısı r=2.27",
+  "gecti": true,
+  "detay": "sayısal 26.138°, analitik 26.138°"
+ },
+ {
+  "test": "Gündönümünde Dünya gölgesi yayı r=1.239",
+  "gecti": true,
+  "detay": "sayısal 49.946°, analitik 49.945°"
+ },
+ {
+  "test": "Gündönümünde Dünya gölgesi yayı r=2.27",
+  "gecti": true,
+  "detay": "sayısal 11.907°, analitik 11.906°"
+ },
+ {
+  "test": "Ekinoksta gölge yok",
+  "gecti": true,
+  "detay": "δ = 0"
+ },
+ {
+  "test": "Yaz yarıküresinde gölge yok",
+  "gecti": true,
+  "detay": "φ·δ > 0"
+ },
+ {
+  "test": "Işık kaybı 0–1 arası ve optik derinlikle artar",
+  "gecti": true,
+  "detay": "φ = 10…50°, kış gündönümü"
+ },
+ {
+  "test": "Günlük integral adım sayısına duyarsız",
+  "gecti": true,
+  "detay": "2.881 adım 0.3956, 11.521 adım 0.3959"
+ },
+ {
+  "test": "Şehir görünürlük sonuçları ±0,5°'de kararlı (sınırdakiler listelenir)",
+  "gecti": true,
+  "detay": "sınırda: ['Reykjavik']"
+ }
+]

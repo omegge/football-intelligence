@@ -1,0 +1,318 @@
+{
+ "halka_km": {
+  "ic": 7894,
+  "dis": 14462,
+  "yukseklik_ic": 1523,
+  "yukseklik_dis": 8091,
+  "genislik": 6569,
+  "sinif": "OLCEKLEME",
+  "yontem": "Satürn halka yarıçapları (R♄ oranı) × R⊕"
+ },
+ "roche_buz_km": {
+  "deger": 28266,
+  "birim": "km",
+  "sinif": "ANALITIK",
+  "yontem": "2,44 R⊕ (ρ⊕/ρ_buz)^⅓",
+  "varsayim": "Akışkan cisim; kaya için daha küçük",
+  "belirsizlik": ""
+ },
+ "yerdurur_km": {
+  "deger": 42164,
+  "birim": "km",
+  "sinif": "ANALITIK",
+  "yontem": "Kepler III, T = yıldız günü",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "donem_sa": {
+  "ic": {
+   "deger": 1.94,
+   "birim": "saat",
+   "sinif": "ANALITIK",
+   "yontem": "Kepler III",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "dis": {
+   "deger": 4.81,
+   "birim": "saat",
+   "sinif": "ANALITIK",
+   "yontem": "Kepler III",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "gokte_tur_sa": {
+  "ic": {
+   "deger": 2.11,
+   "birim": "saat",
+   "sinif": "ANALITIK",
+   "yontem": "1/(1/T − 1/yıldız günü)",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "dis": {
+   "deger": 6.02,
+   "birim": "saat",
+   "sinif": "ANALITIK",
+   "yontem": "Aynı",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "gorunurluk_siniri_enlem": {
+  "dis": {
+   "deger": 63.9,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "r cosφ = R⊕",
+   "varsayim": "Kırılma yok",
+   "belirsizlik": ""
+  },
+  "ic": {
+   "deger": 36.2,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "Aynı",
+   "varsayim": "Kırılma yok",
+   "belirsizlik": ""
+  }
+ },
+ "kis_gundonumu_ogle_golge_bandi": {
+  "deger": [
+   6.1,
+   41.1
+  ],
+  "birim": "° enlem (kış yarıküresi)",
+  "sinif": "ANALITIK",
+  "yontem": "ρ = sin(δ+|φ|)/sin δ, δ = 23,44°",
+  "varsayim": "Öğle; gün içinde band kayar",
+  "belirsizlik": ""
+ },
+ "dunya_golgesi_yay_yarim_aci": {
+  "ic": {
+   "deger": 53.8,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "sinθ = R⊕/r",
+   "varsayim": "Ekinoks, silindirik gölge",
+   "belirsizlik": ""
+  },
+  "dis": {
+   "deger": 26.1,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "Aynı",
+   "varsayim": "Aynı",
+   "belirsizlik": ""
+  },
+  "gundonumu_ic": {
+   "deger": 49.9,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "cos²θ > (1 − 1/r²)/cos²δ",
+   "varsayim": "δ = 23,44°",
+   "belirsizlik": ""
+  },
+  "gundonumu_dis": {
+   "deger": 11.9,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "Aynı",
+   "varsayim": "δ = 23,44°",
+   "belirsizlik": ""
+  }
+ },
+ "gorulen_yuz": {
+  "deger": "yaz yarıyılında Güneş'in aydınlattığı yüz, kış yarıyılında Güneş görmeyen yüz",
+  "birim": "",
+  "sinif": "ANALITIK",
+  "yontem": "Gözlemci ve Güneş ekvator düzleminin aynı tarafında mı (φ·δ > 0)",
+  "varsayim": "Ekinoksta Güneş halkayı yandan görür",
+  "belirsizlik": ""
+ },
+ "halka_kutle_kg": {
+  "deger": [
+   7.26314682584894e+16,
+   1.3214012820744744e+17,
+   2.5577856866599846e+17
+  ],
+  "birim": "kg",
+  "sinif": "OLCEKLEME",
+  "yontem": "Σ 2πr σ dr, σ = NASA aralığı",
+  "varsayim": "Satürn'deki yüzey yoğunluğu",
+  "belirsizlik": "Alt–üst ×4"
+ },
+ "es_buz_ay_cap_km": {
+  "deger": [
+   53,
+   65,
+   81
+  ],
+  "birim": "km",
+  "sinif": "ANALITIK",
+  "yontem": "Aynı kütlede buz küre",
+  "varsayim": "ρ = 917 kg/m³",
+  "belirsizlik": ""
+ },
+ "sehirler": {
+  "Quito": {
+   "enlem": -0.18,
+   "dis_kenar_yukseklik": 89.7,
+   "ic_kenar_yukseklik": 89.1,
+   "gorunur": true,
+   "yon": "tepe",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.0,
+    "orta": 0.0,
+    "yuksek": 0.0
+   },
+   "kis_ogle_golgede": false
+  },
+  "Singapore": {
+   "enlem": 1.35,
+   "dis_kenar_yukseklik": 87.6,
+   "ic_kenar_yukseklik": 83.0,
+   "gorunur": true,
+   "yon": "güney",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.0,
+    "orta": 0.0,
+    "yuksek": 0.0
+   },
+   "kis_ogle_golgede": false
+  },
+  "Mexico City": {
+   "enlem": 19.43,
+   "dis_kenar_yukseklik": 56.5,
+   "ic_kenar_yukseklik": 22.2,
+   "gorunur": true,
+   "yon": "güney",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.563,
+    "orta": 0.831,
+    "yuksek": 0.941
+   },
+   "kis_ogle_golgede": true
+  },
+  "Cairo": {
+   "enlem": 30.04,
+   "dis_kenar_yukseklik": 40.3,
+   "ic_kenar_yukseklik": 6.7,
+   "gorunur": true,
+   "yon": "güney",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.26,
+    "orta": 0.392,
+    "yuksek": 0.541
+   },
+   "kis_ogle_golgede": true
+  },
+  "Tokyo": {
+   "enlem": 35.68,
+   "dis_kenar_yukseklik": 32.5,
+   "ic_kenar_yukseklik": 0.5,
+   "gorunur": true,
+   "yon": "güney",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.549,
+    "orta": 0.704,
+    "yuksek": 0.833
+   },
+   "kis_ogle_golgede": true
+  },
+  "New York": {
+   "enlem": 40.71,
+   "dis_kenar_yukseklik": 26.0,
+   "ic_kenar_yukseklik": -4.3,
+   "gorunur": true,
+   "yon": "güney",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.609,
+    "orta": 0.766,
+    "yuksek": 0.892
+   },
+   "kis_ogle_golgede": true
+  },
+  "Istanbul": {
+   "enlem": 41.01,
+   "dis_kenar_yukseklik": 25.6,
+   "ic_kenar_yukseklik": -4.6,
+   "gorunur": true,
+   "yon": "güney",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.611,
+    "orta": 0.769,
+    "yuksek": 0.894
+   },
+   "kis_ogle_golgede": true
+  },
+  "London": {
+   "enlem": 51.51,
+   "dis_kenar_yukseklik": 13.1,
+   "ic_kenar_yukseklik": -13.3,
+   "gorunur": true,
+   "yon": "güney",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.021,
+    "orta": 0.027,
+    "yuksek": 0.031
+   },
+   "kis_ogle_golgede": false
+  },
+  "Moscow": {
+   "enlem": 55.76,
+   "dis_kenar_yukseklik": 8.4,
+   "ic_kenar_yukseklik": -16.5,
+   "gorunur": true,
+   "yon": "güney",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.0,
+    "orta": 0.0,
+    "yuksek": 0.0
+   },
+   "kis_ogle_golgede": false
+  },
+  "Reykjavik": {
+   "enlem": 64.15,
+   "dis_kenar_yukseklik": -0.3,
+   "ic_kenar_yukseklik": -22.4,
+   "gorunur": false,
+   "yon": "güney",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.0,
+    "orta": 0.0,
+    "yuksek": 0.0
+   },
+   "kis_ogle_golgede": false
+  },
+  "Sydney": {
+   "enlem": -33.87,
+   "dis_kenar_yukseklik": 35.0,
+   "ic_kenar_yukseklik": 2.4,
+   "gorunur": true,
+   "yon": "kuzey",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.516,
+    "orta": 0.672,
+    "yuksek": 0.802
+   },
+   "kis_ogle_golgede": true
+  },
+  "Buenos Aires": {
+   "enlem": -34.6,
+   "dis_kenar_yukseklik": 34.0,
+   "ic_kenar_yukseklik": 1.6,
+   "gorunur": true,
+   "yon": "kuzey",
+   "kis_gundonumu_isik_kaybi": {
+    "dusuk": 0.53,
+    "orta": 0.686,
+    "yuksek": 0.815
+   },
+   "kis_ogle_golgede": true
+  }
+ },
+ "sehirler_sinif": "ANALITIK (yükseklik) + SAYISAL (ışık kaybı, 2.881 adımlı günlük integral)",
+ "hesap_suresi_sn": 0.05
+}
