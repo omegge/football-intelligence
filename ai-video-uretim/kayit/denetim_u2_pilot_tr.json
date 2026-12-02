@@ -1,0 +1,190 @@
+{
+ "kimlik": "u2_pilot_tr",
+ "ozet": {
+  "GEÇTİ": 26,
+  "UYARI": 3,
+  "KALDI": 1
+ },
+ "kontroller": [
+  {
+   "alan": "bilim",
+   "kontrol": "kanca:sehirler.Istanbul.dis_kenar_yukseklik",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 25.6 / model 25.6 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "halka:halka_km.yukseklik_ic",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 1523 / model 1523 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "halka:halka_km.yukseklik_dis",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 8091 / model 8091 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "halka:roche_buz_km",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 28266 / model 28266 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "sehirler:sehirler.London.dis_kenar_yukseklik",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 13.1 / model 13.1 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "sehirler:sehirler.Reykjavik.dis_kenar_yukseklik",
+   "durum": "GEÇTİ",
+   "detay": "senaryo -0.3 / model -0.3 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "golge:kis_gundonumu_ogle_golge_bandi",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [6.1, 41.1] / model [6.1, 41.1] (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "golge:sehirler.Istanbul.kis_gundonumu_isik_kaybi.dusuk",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 0.611 / model 0.611 (fark %0.00, sınıf SAYISAL)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "golge:sehirler.Istanbul.kis_gundonumu_isik_kaybi.yuksek",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 0.894 / model 0.894 (fark %0.00, sınıf SAYISAL)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kanca",
+   "durum": "GEÇTİ",
+   "detay": "0.048; düşük güvenli: ['Bir']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kurallar",
+   "durum": "GEÇTİ",
+   "detay": "0.062; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) halka",
+   "durum": "GEÇTİ",
+   "detay": "0.038; düşük güvenli: ['ve']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar halka",
+   "durum": "UYARI",
+   "detay": "altyazı ['1500', '8100'] / duyulan ['1500', '8000']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) sehirler",
+   "durum": "GEÇTİ",
+   "detay": "0.033; düşük güvenli: ['güney']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) golge",
+   "durum": "GEÇTİ",
+   "detay": "0.071; düşük güvenli: ['Ama']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar golge",
+   "durum": "UYARI",
+   "detay": "altyazı ['6', '41', '61', '89'] / duyulan ['41', '60', '90']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kapanis",
+   "durum": "GEÇTİ",
+   "detay": "0.067; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER toplam (sayılar hariç)",
+   "durum": "GEÇTİ",
+   "detay": "0.051"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Ses yüksekliği",
+   "durum": "GEÇTİ",
+   "detay": "-14.6 LUFS (hedef -14 ±1)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Gerçek tepe",
+   "durum": "GEÇTİ",
+   "detay": "-1.5 dBFS (≤ -1,0)"
+  },
+  {
+   "alan": "sure",
+   "kontrol": "Hedef süre",
+   "durum": "KALDI",
+   "detay": "116.7 sn (hedef 60–90 sn)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Zaman sırası",
+   "durum": "GEÇTİ",
+   "detay": "150 sözcük"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Süre sınırları",
+   "durum": "GEÇTİ",
+   "detay": "toplam 116.74 sn"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Sözcük-ses uyumu (±250 ms)",
+   "durum": "GEÇTİ",
+   "detay": "%99.3 (136 eşleşen sözcük)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "SRT dosyası",
+   "durum": "GEÇTİ",
+   "detay": "out/u2_pilot_tr/u2_pilot_tr.srt"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Video-ses süre uyumu",
+   "durum": "GEÇTİ",
+   "detay": "video 116.74 sn / ses 116.74 sn"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Siyah kare (>0,5 sn)",
+   "durum": "GEÇTİ",
+   "detay": "[]"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Donmuş görüntü (>2,5 sn)",
+   "durum": "UYARI",
+   "detay": "['81.7667']"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Kare paftası",
+   "durum": "GEÇTİ",
+   "detay": "out/u2_pilot_tr/pafta.jpg (gözle incelenmeli)"
+  },
+  {
+   "alan": "lisans",
+   "kontrol": "Varlık lisans manifesti",
+   "durum": "GEÇTİ",
+   "detay": "eksik: []"
+  }
+ ]
+}

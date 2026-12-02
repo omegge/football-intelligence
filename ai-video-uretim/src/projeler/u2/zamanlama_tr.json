@@ -1,56 +1,819 @@
 {
  "dil": "tr",
  "fps": 30,
- "toplam_sn": 86,
+ "toplam_sn": 116.74,
  "bolumler": [
   {
    "id": "kanca",
-   "bas_sn": 0,
-   "sure_sn": 14,
    "sahne": "kanca",
    "baslik": null,
-   "no": null
+   "no": null,
+   "bas_sn": 0.0,
+   "sure_sn": 23.19,
+   "ses_bas_sn": 0.6,
+   "ses_sure_sn": 22.34
   },
   {
    "id": "kurallar",
-   "bas_sn": 14,
-   "sure_sn": 10,
    "sahne": "kurallar",
    "baslik": null,
-   "no": null
+   "no": null,
+   "bas_sn": 23.19,
+   "sure_sn": 15.32,
+   "ses_bas_sn": 23.44,
+   "ses_sure_sn": 14.82
   },
   {
    "id": "halka",
-   "bas_sn": 24,
-   "sure_sn": 16,
    "sahne": "halka",
    "baslik": null,
-   "no": null
+   "no": null,
+   "bas_sn": 38.51,
+   "sure_sn": 19.92,
+   "ses_bas_sn": 38.76,
+   "ses_sure_sn": 19.42
   },
   {
    "id": "sehirler",
-   "bas_sn": 40,
-   "sure_sn": 24,
    "sahne": "sehirler",
    "baslik": null,
-   "no": null
+   "no": null,
+   "bas_sn": 58.43,
+   "sure_sn": 26.68,
+   "ses_bas_sn": 58.68,
+   "ses_sure_sn": 26.18
   },
   {
    "id": "golge",
-   "bas_sn": 64,
-   "sure_sn": 14,
    "sahne": "golge",
    "baslik": null,
-   "no": null
+   "no": null,
+   "bas_sn": 85.11,
+   "sure_sn": 17.94,
+   "ses_bas_sn": 85.36,
+   "ses_sure_sn": 17.44
   },
   {
    "id": "kapanis",
-   "bas_sn": 78,
-   "sure_sn": 8,
    "sahne": "kapanis",
    "baslik": null,
-   "no": null
+   "no": null,
+   "bas_sn": 103.05,
+   "sure_sn": 13.69,
+   "ses_bas_sn": 103.3,
+   "ses_sure_sn": 12.54
   }
  ],
- "kelimeler": []
+ "kelimeler": [
+  {
+   "k": "Bir",
+   "bas": 0.6,
+   "son": 0.8
+  },
+  {
+   "k": "yaz",
+   "bas": 0.8,
+   "son": 1.08
+  },
+  {
+   "k": "gecesi",
+   "bas": 1.08,
+   "son": 1.48
+  },
+  {
+   "k": "İstanbul'da",
+   "bas": 1.48,
+   "son": 2.08
+  },
+  {
+   "k": "güneye",
+   "bas": 2.08,
+   "son": 2.38
+  },
+  {
+   "k": "bakın.",
+   "bas": 2.38,
+   "son": 2.54
+  },
+  {
+   "k": "Parlak",
+   "bas": 5.94,
+   "son": 6.86
+  },
+  {
+   "k": "bir",
+   "bas": 6.86,
+   "son": 7.02
+  },
+  {
+   "k": "kemer,",
+   "bas": 7.02,
+   "son": 7.48
+  },
+  {
+   "k": "gökyüzünün",
+   "bas": 7.98,
+   "son": 8.7
+  },
+  {
+   "k": "dörtte",
+   "bas": 8.7,
+   "son": 9.02
+  },
+  {
+   "k": "birinden",
+   "bas": 9.02,
+   "son": 9.42
+  },
+  {
+   "k": "fazlasına",
+   "bas": 9.42,
+   "son": 10.02
+  },
+  {
+   "k": "yükseliyor.",
+   "bas": 10.02,
+   "son": 10.6
+  },
+  {
+   "k": "Ne",
+   "bas": 12.58,
+   "son": 13.04
+  },
+  {
+   "k": "doğuyor,",
+   "bas": 13.04,
+   "son": 13.5
+  },
+  {
+   "k": "ne",
+   "bas": 13.74,
+   "son": 13.8
+  },
+  {
+   "k": "batıyor.",
+   "bas": 13.8,
+   "son": 14.16
+  },
+  {
+   "k": "Bu,",
+   "bas": 18.12,
+   "son": 18.58
+  },
+  {
+   "k": "Satürn'ünki",
+   "bas": 18.76,
+   "son": 19.4
+  },
+  {
+   "k": "gibi",
+   "bas": 19.4,
+   "son": 19.58
+  },
+  {
+   "k": "halkaları",
+   "bas": 19.58,
+   "son": 20.1
+  },
+  {
+   "k": "olan",
+   "bas": 20.1,
+   "son": 20.38
+  },
+  {
+   "k": "Dünya.",
+   "bas": 20.38,
+   "son": 20.86
+  },
+  {
+   "k": "Satürn'ün",
+   "bas": 23.44,
+   "son": 24.68
+  },
+  {
+   "k": "ana",
+   "bas": 24.68,
+   "son": 24.94
+  },
+  {
+   "k": "halkalarını",
+   "bas": 24.94,
+   "son": 25.52
+  },
+  {
+   "k": "aldık",
+   "bas": 25.52,
+   "son": 25.92
+  },
+  {
+   "k": "ve",
+   "bas": 25.92,
+   "son": 26.18
+  },
+  {
+   "k": "Dünya'nın",
+   "bas": 26.18,
+   "son": 26.68
+  },
+  {
+   "k": "boyutuna",
+   "bas": 26.68,
+   "son": 27.14
+  },
+  {
+   "k": "küçülttük.",
+   "bas": 27.14,
+   "son": 27.72
+  },
+  {
+   "k": "Aynı",
+   "bas": 28.18,
+   "son": 30.04
+  },
+  {
+   "k": "oranlar.",
+   "bas": 30.04,
+   "son": 30.66
+  },
+  {
+   "k": "Aynı",
+   "bas": 31.14,
+   "son": 31.72
+  },
+  {
+   "k": "buz.",
+   "bas": 31.72,
+   "son": 32.1
+  },
+  {
+   "k": "Sonra",
+   "bas": 33.38,
+   "son": 34.34
+  },
+  {
+   "k": "ne",
+   "bas": 34.34,
+   "son": 34.82
+  },
+  {
+   "k": "göreceğinizi",
+   "bas": 34.82,
+   "son": 35.4
+  },
+  {
+   "k": "hesapladık.",
+   "bas": 35.4,
+   "son": 36.08
+  },
+  {
+   "k": "Halka",
+   "bas": 38.76,
+   "son": 39.5
+  },
+  {
+   "k": "yerden",
+   "bas": 39.5,
+   "son": 39.9
+  },
+  {
+   "k": "yaklaşık",
+   "bas": 39.9,
+   "son": 40.42
+  },
+  {
+   "k": "1.500",
+   "bas": 40.42,
+   "son": 40.95
+  },
+  {
+   "k": "km",
+   "bas": 40.95,
+   "son": 41.48
+  },
+  {
+   "k": "yukarıda",
+   "bas": 41.48,
+   "son": 41.9
+  },
+  {
+   "k": "başlar,",
+   "bas": 41.9,
+   "son": 42.3
+  },
+  {
+   "k": "yaklaşık",
+   "bas": 42.84,
+   "son": 43.32
+  },
+  {
+   "k": "8.100",
+   "bas": 43.32,
+   "son": 43.87
+  },
+  {
+   "k": "km'de",
+   "bas": 43.87,
+   "son": 44.42
+  },
+  {
+   "k": "biterdi.",
+   "bas": 44.42,
+   "son": 44.94
+  },
+  {
+   "k": "Uzay",
+   "bas": 45.42,
+   "son": 45.78
+  },
+  {
+   "k": "İstasyonu",
+   "bas": 45.78,
+   "son": 46.46
+  },
+  {
+   "k": "onun",
+   "bas": 46.46,
+   "son": 46.64
+  },
+  {
+   "k": "altından",
+   "bas": 46.64,
+   "son": 47.22
+  },
+  {
+   "k": "geçerdi.",
+   "bas": 47.22,
+   "son": 47.78
+  },
+  {
+   "k": "Ve",
+   "bas": 47.78,
+   "son": 49.2
+  },
+  {
+   "k": "bu",
+   "bas": 49.2,
+   "son": 49.38
+  },
+  {
+   "k": "buz",
+   "bas": 49.38,
+   "son": 49.68
+  },
+  {
+   "k": "asla",
+   "bas": 49.68,
+   "son": 50.06
+  },
+  {
+   "k": "bir",
+   "bas": 50.06,
+   "son": 50.26
+  },
+  {
+   "k": "aya",
+   "bas": 50.26,
+   "son": 50.4
+  },
+  {
+   "k": "toplanamazdı.",
+   "bas": 50.4,
+   "son": 51.24
+  },
+  {
+   "k": "Fazla",
+   "bas": 54.36,
+   "son": 54.84
+  },
+  {
+   "k": "yakın;",
+   "bas": 54.84,
+   "son": 55.32
+  },
+  {
+   "k": "Dünya'nın",
+   "bas": 55.32,
+   "son": 55.693
+  },
+  {
+   "k": "gelgit",
+   "bas": 55.693,
+   "son": 56.44
+  },
+  {
+   "k": "kuvvetleri",
+   "bas": 56.44,
+   "son": 57.04
+  },
+  {
+   "k": "onu",
+   "bas": 57.04,
+   "son": 57.26
+  },
+  {
+   "k": "dağıtır.",
+   "bas": 57.26,
+   "son": 57.7
+  },
+  {
+   "k": "Nerede",
+   "bas": 58.68,
+   "son": 59.14
+  },
+  {
+   "k": "durduğunuz",
+   "bas": 59.14,
+   "son": 59.6
+  },
+  {
+   "k": "her",
+   "bas": 59.6,
+   "son": 59.8
+  },
+  {
+   "k": "şeyi",
+   "bas": 59.8,
+   "son": 60.06
+  },
+  {
+   "k": "değiştirir.",
+   "bas": 60.06,
+   "son": 60.68
+  },
+  {
+   "k": "Ekvatordaki",
+   "bas": 62.88,
+   "son": 63.51
+  },
+  {
+   "k": "Quito'da",
+   "bas": 63.51,
+   "son": 64.14
+  },
+  {
+   "k": "halka,",
+   "bas": 64.14,
+   "son": 64.64
+  },
+  {
+   "k": "tam",
+   "bas": 65.12,
+   "son": 65.34
+  },
+  {
+   "k": "tepeye",
+   "bas": 65.34,
+   "son": 65.76
+  },
+  {
+   "k": "yükselen",
+   "bas": 65.76,
+   "son": 66.24
+  },
+  {
+   "k": "ince",
+   "bas": 66.24,
+   "son": 66.56
+  },
+  {
+   "k": "bir",
+   "bas": 66.56,
+   "son": 66.72
+  },
+  {
+   "k": "çizgidir.",
+   "bas": 66.72,
+   "son": 67.18
+  },
+  {
+   "k": "İstanbul'da",
+   "bas": 68.06,
+   "son": 68.98
+  },
+  {
+   "k": "güney",
+   "bas": 68.98,
+   "son": 69.22
+  },
+  {
+   "k": "gökyüzünde",
+   "bas": 69.22,
+   "son": 69.76
+  },
+  {
+   "k": "bir",
+   "bas": 69.76,
+   "son": 69.9
+  },
+  {
+   "k": "kemer.",
+   "bas": 69.9,
+   "son": 70.26
+  },
+  {
+   "k": "Londra'da",
+   "bas": 73.02,
+   "son": 73.94
+  },
+  {
+   "k": "ufka",
+   "bas": 73.94,
+   "son": 74.48
+  },
+  {
+   "k": "yakın",
+   "bas": 74.48,
+   "son": 74.78
+  },
+  {
+   "k": "alçak",
+   "bas": 74.78,
+   "son": 75.16
+  },
+  {
+   "k": "bir",
+   "bas": 75.16,
+   "son": 75.3
+  },
+  {
+   "k": "bant.",
+   "bas": 75.3,
+   "son": 75.64
+  },
+  {
+   "k": "Reykjavik'te",
+   "bas": 76.04,
+   "son": 76.84
+  },
+  {
+   "k": "ise",
+   "bas": 76.84,
+   "son": 77.04
+  },
+  {
+   "k": "ufkun",
+   "bas": 77.04,
+   "son": 77.5
+  },
+  {
+   "k": "hemen",
+   "bas": 77.5,
+   "son": 77.76
+  },
+  {
+   "k": "altında",
+   "bas": 77.76,
+   "son": 78.3
+  },
+  {
+   "k": "kalır.",
+   "bas": 78.3,
+   "son": 78.68
+  },
+  {
+   "k": "Neredeyse",
+   "bas": 79.86,
+   "son": 80.78
+  },
+  {
+   "k": "hiç",
+   "bas": 80.78,
+   "son": 80.92
+  },
+  {
+   "k": "görünmez.",
+   "bas": 80.92,
+   "son": 81.42
+  },
+  {
+   "k": "Ama",
+   "bas": 85.36,
+   "son": 85.6
+  },
+  {
+   "k": "kışın",
+   "bas": 85.6,
+   "son": 86.04
+  },
+  {
+   "k": "halka",
+   "bas": 86.04,
+   "son": 86.52
+  },
+  {
+   "k": "gölgesini",
+   "bas": 86.52,
+   "son": 86.98
+  },
+  {
+   "k": "üzerinize",
+   "bas": 86.98,
+   "son": 87.52
+  },
+  {
+   "k": "düşürür.",
+   "bas": 87.52,
+   "son": 87.98
+  },
+  {
+   "k": "Kış",
+   "bas": 89.68,
+   "son": 90.08
+  },
+  {
+   "k": "gündönümünde",
+   "bas": 90.08,
+   "son": 90.76
+  },
+  {
+   "k": "öğle",
+   "bas": 90.76,
+   "son": 90.98
+  },
+  {
+   "k": "vakti",
+   "bas": 90.98,
+   "son": 91.48
+  },
+  {
+   "k": "bu",
+   "bas": 91.48,
+   "son": 91.52
+  },
+  {
+   "k": "gölge,",
+   "bas": 91.52,
+   "son": 91.9
+  },
+  {
+   "k": "6°",
+   "bas": 92.18,
+   "son": 92.54
+  },
+  {
+   "k": "ile",
+   "bas": 92.54,
+   "son": 92.68
+  },
+  {
+   "k": "41°",
+   "bas": 92.68,
+   "son": 93.56
+  },
+  {
+   "k": "enlemleri",
+   "bas": 93.56,
+   "son": 94.1
+  },
+  {
+   "k": "arasındaki",
+   "bas": 94.1,
+   "son": 94.58
+  },
+  {
+   "k": "bir",
+   "bas": 94.58,
+   "son": 94.8
+  },
+  {
+   "k": "kuşağa",
+   "bas": 94.8,
+   "son": 95.18
+  },
+  {
+   "k": "düşer.",
+   "bas": 95.18,
+   "son": 95.56
+  },
+  {
+   "k": "O",
+   "bas": 96.24,
+   "son": 96.38
+  },
+  {
+   "k": "gün",
+   "bas": 96.38,
+   "son": 96.56
+  },
+  {
+   "k": "İstanbul,",
+   "bas": 96.56,
+   "son": 97.08
+  },
+  {
+   "k": "doğrudan",
+   "bas": 97.48,
+   "son": 97.9
+  },
+  {
+   "k": "güneş",
+   "bas": 97.9,
+   "son": 98.28
+  },
+  {
+   "k": "ışığının",
+   "bas": 98.28,
+   "son": 98.64
+  },
+  {
+   "k": "%61–89'unu",
+   "bas": 98.64,
+   "son": 100.86
+  },
+  {
+   "k": "kaybederdi.",
+   "bas": 100.86,
+   "son": 101.48
+  },
+  {
+   "k": "Tek",
+   "bas": 103.3,
+   "son": 103.54
+  },
+  {
+   "k": "bir",
+   "bas": 103.54,
+   "son": 103.76
+  },
+  {
+   "k": "halka.",
+   "bas": 103.76,
+   "son": 104.24
+  },
+  {
+   "k": "Nerede",
+   "bas": 105.16,
+   "son": 105.76
+  },
+  {
+   "k": "yaşadığınıza",
+   "bas": 105.76,
+   "son": 106.58
+  },
+  {
+   "k": "göre",
+   "bas": 106.58,
+   "son": 106.7
+  },
+  {
+   "k": "bir",
+   "bas": 106.7,
+   "son": 106.94
+  },
+  {
+   "k": "çizgi,",
+   "bas": 106.94,
+   "son": 107.34
+  },
+  {
+   "k": "bir",
+   "bas": 107.56,
+   "son": 107.7
+  },
+  {
+   "k": "kemer",
+   "bas": 107.7,
+   "son": 108.16
+  },
+  {
+   "k": "ya",
+   "bas": 108.16,
+   "son": 108.38
+  },
+  {
+   "k": "da",
+   "bas": 108.38,
+   "son": 108.56
+  },
+  {
+   "k": "neredeyse",
+   "bas": 108.56,
+   "son": 109.36
+  },
+  {
+   "k": "hiçbir",
+   "bas": 109.36,
+   "son": 109.54
+  },
+  {
+   "k": "şey.",
+   "bas": 109.54,
+   "son": 110.04
+  },
+  {
+   "k": "Tahmin",
+   "bas": 110.48,
+   "son": 111.88
+  },
+  {
+   "k": "etmiyoruz.",
+   "bas": 111.88,
+   "son": 113.34
+  },
+  {
+   "k": "Hesaplıyoruz.",
+   "bas": 113.36,
+   "son": 115.26
+  }
+ ]
 }

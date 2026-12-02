@@ -161,7 +161,7 @@ export const SehirlerSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
         const op = interpolate(yerel, [-10, 4, parca - 4, parca + 10], [0, 1, 1, 0], kis);
         return (
           <AbsoluteFill key={s.ad} style={{ opacity: op }}>
-            <Gok ad={s.ad} dek={EGIM} saat={21.3 + (yerel / parca) * 0.3} azMerkez={s.az} k={s.k} ak={0.06} />
+            <Gok ad={s.ad} dek={EGIM} saat={21.3 + (yerel / parca) * 0.3} azMerkez={s.az + (yerel / parca - 0.5) * 6} k={s.k * (1.04 - 0.04 * (yerel / parca))} ak={0.06} />
             <SehirHudYerel ad={s.ad} dil={dil} tema={tema} yon={s.yon} yerel={yerel} />
           </AbsoluteFill>
         );

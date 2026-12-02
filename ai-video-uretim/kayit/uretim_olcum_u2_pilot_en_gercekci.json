@@ -1,0 +1,146 @@
+{
+ "asamalar": [
+  {
+   "asama": "tts",
+   "duvar_sn": 90.4,
+   "cpu_sn": 83.1,
+   "tepe_rss_mb_cocuk": 1715
+  },
+  {
+   "asama": "tts_kalite_kapisi",
+   "duvar_sn": 43.7,
+   "cpu_sn": 43.4,
+   "tepe_rss_mb_cocuk": 1715
+  },
+  {
+   "asama": "zamanlama_ve_birlestirme",
+   "duvar_sn": 0.7,
+   "cpu_sn": 0.7,
+   "tepe_rss_mb_cocuk": 1715
+  },
+  {
+   "asama": "whisper_hizalama",
+   "duvar_sn": 22.5,
+   "cpu_sn": 43.6,
+   "tepe_rss_mb_cocuk": 1715
+  },
+  {
+   "asama": "altyazi_esleme",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 1715
+  },
+  {
+   "asama": "muzik_sfx",
+   "duvar_sn": 7.9,
+   "cpu_sn": 7.8,
+   "tepe_rss_mb_cocuk": 1715
+  },
+  {
+   "asama": "miks_loudness",
+   "duvar_sn": 7.6,
+   "cpu_sn": 7.2,
+   "tepe_rss_mb_cocuk": 1715
+  },
+  {
+   "asama": "render",
+   "duvar_sn": 452.3,
+   "cpu_sn": 164.0,
+   "tepe_rss_mb_cocuk": 1715
+  },
+  {
+   "asama": "mux",
+   "duvar_sn": 4.0,
+   "cpu_sn": 4.0,
+   "tepe_rss_mb_cocuk": 1715
+  }
+ ],
+ "kimlik": "u2_pilot_en",
+ "dil": "en",
+ "motor": "kokoro",
+ "ses": "bm_lewis",
+ "basla": "2026-12-02T18:19:26",
+ "tts_kalite": {
+  "kanca": [
+   {
+    "cumle": "On a summer night in Istanbul, look sout",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "On a summer night in Istanbul, look south. A bright arch climbs more than a quarter of the way up the sky. It never rises and it never sets. This is Earth with rings like satins."
+     }
+    ]
+   }
+  ],
+  "kurallar": [
+   {
+    "cumle": "We took Saturn's main rings and scaled t",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "We took Saturn's main rings and scaled them down to Earth's size. Same proportions, same ice. Then we calculated what you would see."
+     }
+    ]
+   }
+  ],
+  "halka": [
+   {
+    "cumle": "The ring would begin about fifteen hundr",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.053,
+      "duyulan": "The ring would begin about 1500 kilometers above the ground and end about 8 ,000 kilometers up. The space station would fly beneath it, and the ice could never gather into a moon. It sits too close where Earth's tides pull it apart."
+     }
+    ]
+   }
+  ],
+  "sehirler": [
+   {
+    "cumle": "Where you stand changes everything. In Q",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Where you stand changes everything. In Quito on the equator the ring is a thin line rising straight overhead. In Istanbul it is an arch across the southern sky. In London a low band near the horizon. And in Reykjavik it sits just below the horizon. You would barely see it at all."
+     }
+    ]
+   }
+  ],
+  "golge": [
+   {
+    "cumle": "But in winter, the ring turns its shadow",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "But in winter the ring turns its shadow on you. At noon on the winter solstice it falls on a band between 6 and 41 degrees of latitude. That day Istanbul would lose between 60 and 90 percent of its direct sunlight."
+     }
+    ]
+   }
+  ],
+  "kapanis": [
+   {
+    "cumle": "One ring. A line, an arch, or almost not",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "One ring, a line and arch or almost nothing depending on where you live. We don't guess, we compute."
+     }
+    ]
+   }
+  ]
+ },
+ "tempo": 1.0,
+ "ses_olcum": {
+  "lufs": -14.0,
+  "tepe_dbfs": -1.5,
+  "lra": 3.2
+ },
+ "cikti": "out/u2_pilot_en/u2_pilot_en_gercekci.mp4",
+ "toplam_duvar_sn": 629.2,
+ "video_sn": 84.72
+}

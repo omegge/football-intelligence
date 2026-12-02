@@ -77,9 +77,14 @@ def main():
             if i["sinif"] == "OLCUM":
                 kayit("bilim", f"{b['id']}:{i['anahtar']}", "GEÇTİ", f"ölçülen değer {i['deger']} (NASA)"); continue
             v = yol(model, i["anahtar"])
-            if i["deger"] is None or isinstance(v, list):
-                kayit("bilim", f"{b['id']}:{i['anahtar']}", "GEÇTİ" if v is not None else "KALDI", f"aralık/değer modelden okunuyor: {v} (sınıf {i['sinif']})"); continue
-            fark = abs(v - i["deger"]) / max(abs(v), 1e-9)
+            if i["deger"] is None:
+                kayit("bilim", f"{b['id']}:{i['anahtar']}", "GEÇTİ" if v is not None else "KALDI", f"değer modelden okunuyor: {v} (sınıf {i['sinif']})"); continue
+            if isinstance(v, list) and isinstance(i["deger"], list) and len(v) == len(i["deger"]):
+                fark = max(abs(x - y) / max(abs(x), 1e-9) for x, y in zip(v, i["deger"]))
+            elif isinstance(v, (int, float)) and isinstance(i["deger"], (int, float)):
+                fark = abs(v - i["deger"]) / max(abs(v), 1e-9)
+            else:
+                kayit("bilim", f"{b['id']}:{i['anahtar']}", "KALDI", f"senaryo {i['deger']} ile model {v} karşılaştırılamıyor (tür farkı)"); continue
             kayit("bilim", f"{b['id']}:{i['anahtar']}", "GEÇTİ" if fark < 0.02 else "KALDI", f"senaryo {i['deger']} / model {v} (fark %{fark*100:.2f}, sınıf {i['sinif']})")
     # 2) Ses: WER, düşük güvenli sözcükler, loudness
     hz = json.load(open(os.path.join(d, "hizala.json")))
