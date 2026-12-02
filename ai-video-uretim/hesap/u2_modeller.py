@@ -193,6 +193,9 @@ def hesapla():
                                 "Σ 2πr σ dr, σ = NASA aralığı", "Satürn'deki yüzey yoğunluğu", "Alt–üst ×4")
     s["es_buz_ay_cap_km"] = sonuc([round(es_kutle_buz_ay_cap_km(m)) for m in s["halka_kutle_kg"]["deger"]], "km", "ANALITIK",
                                   "Aynı kütlede buz küre", "ρ = 917 kg/m³")
+    s["halka_profili"] = [dict(ad=ad, ic=a, dis=b, tau_dusuk=t0, tau_orta=round(tau((a + b) / 2, "orta"), 4), tau_yuksek=t1)
+                          for ad, a, b, (t0, t1), _ in HALKALAR]
+    s["egim_derece"] = EGIM
     s["sehirler"] = sehir_tablosu()
     s["sehirler_sinif"] = "ANALITIK (yükseklik) + SAYISAL (ışık kaybı, 2.881 adımlı günlük integral)"
     return s

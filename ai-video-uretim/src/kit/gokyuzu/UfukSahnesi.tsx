@@ -22,13 +22,14 @@ const sirt = (tohum: number, taban: number, genlik: number, w: number, adim = 8,
  * Yer seviyesi telefoto sahne. ayY: Ay merkezinin ekran y'si; ayCap: piksel çapı (aynı lens için bugünkü Ay'ın 2 katı).
  * alacakaranlik 0..1: 1 = gün batımı sonrası, 0 = gece. karsilastirma: "bugünkü Ay" kesik çizgili çember (aynı lens).
  */
-export const UfukSahnesi: React.FC<{ ayX: number; ayY: number; ayCap: number; alacakaranlik: number; karsilastirma?: number; tohum?: number; dy?: number }> = ({
-  ayX, ayY, ayCap, alacakaranlik, karsilastirma = 0, tohum = 3, dy = 0,
+export const UfukSahnesi: React.FC<{ ayX: number; ayY: number; ayCap: number; alacakaranlik: number; karsilastirma?: number; tohum?: number; dy?: number;
+  ayYok?: boolean; gokKatmani?: React.ReactNode }> = ({
+  ayX, ayY, ayCap, alacakaranlik, karsilastirma = 0, tohum = 3, dy = 0, ayYok = false, gokKatmani,
 }) => {
   // dy: ufuk ve yer katmanlarını aşağı kaydırır (dikey tuvalde gökyüzü yukarı uzar); 16:9'da 0
   const { width, height } = useVideoConfig();
   const f = useCurrentFrame();
-  const hazir = useDokularHazir([AY_DOKU]);
+  const hazir = useDokularHazir([AY_DOKU]) && !ayYok;
   const ufuk = 820 + dy;
   const yukseklik = Math.max(0, Math.min(1, (ufuk - ayY) / 600)); // 0 = ufukta
   const yildizlar = useMemo(() => {
@@ -52,6 +53,8 @@ export const UfukSahnesi: React.FC<{ ayX: number; ayY: number; ayCap: number; al
           <circle key={i} cx={s.x} cy={s.y} r={s.s / 2} fill="#fff" opacity={s.b * (1 - ak) * (0.6 + 0.4 * Math.sin(f * 0.07 + i)) * Math.min(1, (ufuk - s.y) / 200)} />
         ))}
       </svg>
+      {gokKatmani}
+      {!ayYok && <>
       {/* Ay halesi */}
       <div style={{ position: "absolute", left: ayX - ayCap * 1.6, top: ayY - ayCap * 1.6, width: ayCap * 3.2, height: ayCap * 3.2, borderRadius: "50%",
         background: `radial-gradient(circle, rgba(255,${220 - 60 * kizil},${190 - 110 * kizil},${0.35}) 0%, rgba(255,200,150,0.08) 45%, rgba(0,0,0,0) 70%)` }} />
@@ -62,6 +65,7 @@ export const UfukSahnesi: React.FC<{ ayX: number; ayY: number; ayCap: number; al
           </ThreeCanvas>
         </AbsoluteFill>
       )}
+      </>}
       {karsilastirma > 0 && (
         <svg width={width} height={height} style={{ position: "absolute", inset: 0, opacity: karsilastirma }}>
           <circle cx={ayX + ayCap * 1.25} cy={ayY - ayCap * 0.1} r={ayCap / 4} fill="none" stroke="rgba(255,255,255,0.85)" strokeWidth={2.5} strokeDasharray="8 7" />

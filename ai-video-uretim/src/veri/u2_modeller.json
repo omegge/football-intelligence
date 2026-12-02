@@ -155,6 +155,41 @@
   "varsayim": "ρ = 917 kg/m³",
   "belirsizlik": ""
  },
+ "halka_profili": [
+  {
+   "ad": "C",
+   "ic": 1.239,
+   "dis": 1.526,
+   "tau_dusuk": 0.05,
+   "tau_orta": 0.1323,
+   "tau_yuksek": 0.35
+  },
+  {
+   "ad": "B",
+   "ic": 1.526,
+   "dis": 1.95,
+   "tau_dusuk": 0.4,
+   "tau_orta": 1.0,
+   "tau_yuksek": 2.5
+  },
+  {
+   "ad": "Cassini",
+   "ic": 1.95,
+   "dis": 2.03,
+   "tau_dusuk": 0.0,
+   "tau_orta": 0.01,
+   "tau_yuksek": 0.1
+  },
+  {
+   "ad": "A",
+   "ic": 2.03,
+   "dis": 2.27,
+   "tau_dusuk": 0.4,
+   "tau_orta": 0.6325,
+   "tau_yuksek": 1.0
+  }
+ ],
+ "egim_derece": 23.44,
  "sehirler": {
   "Quito": {
    "enlem": -0.18,

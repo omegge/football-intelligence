@@ -246,6 +246,8 @@ def main():
         zam = {"dil": a.dil, "fps": 30, "toplam_sn": round(toplam, 3), "bolumler": bolumler, "kelimeler": kelimeler}
         if sen["id"] == "u1_pilot":
             json.dump(zam, open(f"src/projeler/u1/zamanlama_{a.dil}.json", "w"), ensure_ascii=False, indent=1)
+        elif sen.get("zamanlama_dosyasi"):  # projenin Studio önizlemesi için varsayılan zamanlama
+            json.dump(zam, open(sen["zamanlama_dosyasi"].format(dil=a.dil), "w"), ensure_ascii=False, indent=1)
         json.dump(zam, open(os.path.join(d, "zamanlama.json"), "w"), ensure_ascii=False, indent=1)
 
     # 5) Müzik + SFX
@@ -272,7 +274,7 @@ def main():
 
     # 7) Render + mux
     if a.render:
-        comp = "U1PilotEN" if a.dil == "en" else "U1PilotTR"
+        comp = sen.get("kompozisyon", {}).get(a.dil) or ("U1PilotEN" if a.dil == "en" else "U1PilotTR")
         tarayici = subprocess.run("find /opt/pw-browsers/chromium_headless_shell-1243 -name chrome-headless-shell -type f | head -1", shell=True, capture_output=True, text=True).stdout.strip()
         sessiz = os.path.join(d, "video_sessiz.mp4")
         with Asama("render"):

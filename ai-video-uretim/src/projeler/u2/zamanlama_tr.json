@@ -1,0 +1,56 @@
+{
+ "dil": "tr",
+ "fps": 30,
+ "toplam_sn": 86,
+ "bolumler": [
+  {
+   "id": "kanca",
+   "bas_sn": 0,
+   "sure_sn": 14,
+   "sahne": "kanca",
+   "baslik": null,
+   "no": null
+  },
+  {
+   "id": "kurallar",
+   "bas_sn": 14,
+   "sure_sn": 10,
+   "sahne": "kurallar",
+   "baslik": null,
+   "no": null
+  },
+  {
+   "id": "halka",
+   "bas_sn": 24,
+   "sure_sn": 16,
+   "sahne": "halka",
+   "baslik": null,
+   "no": null
+  },
+  {
+   "id": "sehirler",
+   "bas_sn": 40,
+   "sure_sn": 24,
+   "sahne": "sehirler",
+   "baslik": null,
+   "no": null
+  },
+  {
+   "id": "golge",
+   "bas_sn": 64,
+   "sure_sn": 14,
+   "sahne": "golge",
+   "baslik": null,
+   "no": null
+  },
+  {
+   "id": "kapanis",
+   "bas_sn": 78,
+   "sure_sn": 8,
+   "sahne": "kapanis",
+   "baslik": null,
+   "no": null
+  }
+ ],
+ "kelimeler": []
+}

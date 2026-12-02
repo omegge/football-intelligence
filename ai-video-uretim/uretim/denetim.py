@@ -67,9 +67,9 @@ def ffprobe_sure(p):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("kimlik"); ap.add_argument("--senaryo", default="senaryo/u1_pilot.json"); ap.add_argument("--video")
-    ap.add_argument("--model", default="src/veri/u1_modeller.json")
+    ap.add_argument("--model", default=None, help="varsayılan: senaryodaki model_dosyasi, yoksa U1 modeli")
     a = ap.parse_args(); os.chdir(KOK)
-    sen = json.load(open(a.senaryo)); model = json.load(open(a.model))
+    sen = json.load(open(a.senaryo)); model = json.load(open(a.model or sen.get("model_dosyasi", "src/veri/u1_modeller.json")))
     d = os.path.join("out", a.kimlik); dil = a.kimlik.rsplit("_", 1)[-1]
     # 1) Bilimsel: iddia ↔ model
     for b in sen["bolumler"]:
