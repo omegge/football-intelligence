@@ -1,6 +1,6 @@
 # Denetim: u2_pilot_tr
 
-Özet: {'GEÇTİ': 26, 'UYARI': 3, 'KALDI': 1}
+Özet: {'GEÇTİ': 25, 'UYARI': 4, 'KALDI': 1}
 
 | Alan | Kontrol | Durum | Ayrıntı |
 |---|---|---|---|
@@ -13,23 +13,23 @@
 | bilim | golge:kis_gundonumu_ogle_golge_bandi | GEÇTİ | senaryo [6.1, 41.1] / model [6.1, 41.1] (fark %0.00, sınıf ANALITIK) |
 | bilim | golge:sehirler.Istanbul.kis_gundonumu_isik_kaybi.dusuk | GEÇTİ | senaryo 0.611 / model 0.611 (fark %0.00, sınıf SAYISAL) |
 | bilim | golge:sehirler.Istanbul.kis_gundonumu_isik_kaybi.yuksek | GEÇTİ | senaryo 0.894 / model 0.894 (fark %0.00, sınıf SAYISAL) |
-| ses | WER (sayılar hariç) kanca | GEÇTİ | 0.000; düşük güvenli: [] |
+| ses | WER (sayılar hariç) kanca | GEÇTİ | 0.053; düşük güvenli: [] |
 | ses | WER (sayılar hariç) kurallar | GEÇTİ | 0.000; düşük güvenli: [] |
 | ses | WER (sayılar hariç) halka | UYARI | 0.100; düşük güvenli: [] |
 | ses | Sayılar halka | GEÇTİ | altyazı ['1500', '8000'] / duyulan ['1500', '8000'] |
-| ses | WER (sayılar hariç) sehirler | UYARI | 0.120; düşük güvenli: [] |
-| ses | WER (sayılar hariç) golge | GEÇTİ | 0.080; düşük güvenli: ['ile', "'ı"] |
+| ses | WER (sayılar hariç) sehirler | KALDI | 0.261; düşük güvenli: [] |
+| ses | WER (sayılar hariç) golge | UYARI | 0.083; düşük güvenli: ['Ama'] |
 | ses | Sayılar golge | UYARI | altyazı ['6', '41', '60', '90'] / duyulan ['41', '60', '90'] |
 | ses | WER (sayılar hariç) kapanis | GEÇTİ | 0.000; düşük güvenli: [] |
-| ses | WER toplam (sayılar hariç) | GEÇTİ | 0.059 |
-| ses | Ses yüksekliği | GEÇTİ | -14.7 LUFS (hedef -14 ±1) |
+| ses | WER toplam (sayılar hariç) | UYARI | 0.097 |
+| ses | Ses yüksekliği | GEÇTİ | -14.6 LUFS (hedef -14 ±1) |
 | ses | Gerçek tepe | GEÇTİ | -1.5 dBFS (≤ -1,0) |
-| sure | Hedef süre | KALDI | 94.7 sn (hedef 60–90 sn) |
-| altyazi | Zaman sırası | GEÇTİ | 135 sözcük |
-| altyazi | Süre sınırları | GEÇTİ | toplam 94.745 sn |
-| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %100.0 (119 eşleşen sözcük) |
+| sure | Hedef süre | GEÇTİ | 88.7 sn (hedef 60–90 sn) |
+| altyazi | Zaman sırası | GEÇTİ | 130 sözcük |
+| altyazi | Süre sınırları | GEÇTİ | toplam 88.695 sn |
+| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %100.0 (112 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u2_pilot_tr/u2_pilot_tr.srt |
-| goruntu | Video-ses süre uyumu | GEÇTİ | video 94.75 sn / ses 94.75 sn |
+| goruntu | Video-ses süre uyumu | GEÇTİ | video 88.69 sn / ses 88.70 sn |
 | goruntu | Siyah kare (>0,5 sn) | GEÇTİ | [] |
 | goruntu | Donmuş görüntü (>2,5 sn) | GEÇTİ | [] |
 | goruntu | Kare paftası | GEÇTİ | out/u2_pilot_tr/pafta.jpg (gözle incelenmeli) |

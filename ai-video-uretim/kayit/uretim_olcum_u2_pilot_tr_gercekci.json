@@ -2,14 +2,14 @@
  "asamalar": [
   {
    "asama": "tts",
-   "duvar_sn": 444.7,
-   "cpu_sn": 1676.1,
+   "duvar_sn": 516.8,
+   "cpu_sn": 1858.7,
    "tepe_rss_mb_cocuk": 6740
   },
   {
    "asama": "tts_kalite_kapisi",
-   "duvar_sn": 431.3,
-   "cpu_sn": 1359.4,
+   "duvar_sn": 946.4,
+   "cpu_sn": 1416.9,
    "tepe_rss_mb_cocuk": 6740
   },
   {
@@ -20,8 +20,8 @@
   },
   {
    "asama": "whisper_hizalama",
-   "duvar_sn": 29.2,
-   "cpu_sn": 53.1,
+   "duvar_sn": 27.7,
+   "cpu_sn": 52.2,
    "tepe_rss_mb_cocuk": 6740
   },
   {
@@ -32,26 +32,26 @@
   },
   {
    "asama": "muzik_sfx",
-   "duvar_sn": 9.3,
-   "cpu_sn": 9.2,
-   "tepe_rss_mb_cocuk": 6740
-  },
-  {
-   "asama": "miks_loudness",
-   "duvar_sn": 9.2,
+   "duvar_sn": 8.7,
    "cpu_sn": 8.6,
    "tepe_rss_mb_cocuk": 6740
   },
   {
+   "asama": "miks_loudness",
+   "duvar_sn": 8.6,
+   "cpu_sn": 8.1,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
    "asama": "render",
-   "duvar_sn": 547.1,
-   "cpu_sn": 204.0,
+   "duvar_sn": 498.3,
+   "cpu_sn": 188.0,
    "tepe_rss_mb_cocuk": 6740
   },
   {
    "asama": "mux",
-   "duvar_sn": 5.8,
-   "cpu_sn": 5.7,
+   "duvar_sn": 5.3,
+   "cpu_sn": 5.2,
    "tepe_rss_mb_cocuk": 6740
   }
  ],
@@ -59,7 +59,7 @@
  "dil": "tr",
  "motor": "chatterbox",
  "ses": "klon_lewis",
- "basla": "2026-12-02T19:15:00",
+ "basla": "2026-12-02T19:40:47",
  "tts_kalite": {
   "kanca": [
    {
@@ -105,52 +105,27 @@
   ],
   "kurallar": [
    {
-    "cumle": "Satürn'ün ana halkalarını Dünya'nın boyu",
+    "cumle": "Satürn'ün ana halkalarını, aynı oranlarl",
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.5,
-      "duyulan": "Satürn 'ün ana halkalarını dünyanın boyutuna küçüldük."
+      "wer": 0.375,
+      "duyulan": "Satürn 'ün ana halkalarını aynı oranlarla dünyanın boyutuna küçüldük."
      },
      {
       "tohum": 1,
-      "wer": 0.667,
-      "duyulan": "Saturn 'un ana halkalarına dünyanın boyutuna küçüldük."
+      "wer": 0.375,
+      "duyulan": "Satürn 'ün ana halkalarını aynı oranlarla dünyanın boyutuna küçüldük."
      },
      {
       "tohum": 2,
+      "wer": 0.375,
+      "duyulan": "Saatü 'nün ana halkalarını aynı oranlarla dünyanın boyutuna küçüldük."
+     },
+     {
+      "tohum": 3,
       "wer": 0.5,
-      "duyulan": "Satürn 'ün ana halkalarını dünyanın boyutuna küçüldük."
-     },
-     {
-      "tohum": 3,
-      "wer": 0.0,
-      "duyulan": "Satün 'ün ana halkalarını dünyanın boyutuna küçülttük."
-     }
-    ]
-   },
-   {
-    "cumle": "Oranlar ve buz aynı.",
-    "denemeler": [
-     {
-      "tohum": 0,
-      "wer": 0.25,
-      "duyulan": "Oranlar ve buz ayna."
-     },
-     {
-      "tohum": 1,
-      "wer": 0.25,
-      "duyulan": "Oranlar ve buz ayna."
-     },
-     {
-      "tohum": 2,
-      "wer": 0.25,
-      "duyulan": "...oranlar ve buz ayna."
-     },
-     {
-      "tohum": 3,
-      "wer": 0.25,
-      "duyulan": "oranlar ve buz ayna."
+      "duyulan": "Saturn 'un ana hokalarını aynı oranlarla dünyanın boyutuna küçüldük."
      }
     ]
    },
@@ -204,12 +179,17 @@
   ],
   "sehirler": [
    {
-    "cumle": "Nerede durduğunuz her şeyi değiştirir.",
+    "cumle": "Nerede olduğunuz önemli.",
     "denemeler": [
      {
       "tohum": 0,
+      "wer": 0.333,
+      "duyulan": "Nerede olduğumuz önemli?"
+     },
+     {
+      "tohum": 1,
       "wer": 0.0,
-      "duyulan": "Nerede durduğunuz her şeyi değiştirir."
+      "duyulan": "Nerede olduğunuz önemli?"
      }
     ]
    },
@@ -276,27 +256,27 @@
     ]
    },
    {
-    "cumle": "Kış gündönümünde, öğlen, bu gölge altı i",
+    "cumle": "Kış gündönümünde öğlen, gölge altı ile k",
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.5,
-      "duyulan": "Kış gün dönümünde öğlen bu gölgeye altıyla 41 derece anlamları arasına düşer."
+      "wer": 0.222,
+      "duyulan": "kış gündürümünde öğlen, gölge altı ile 41 derece inlemleri arasına düşer."
      },
      {
       "tohum": 1,
-      "wer": 0.3,
-      "duyulan": "Kış gün dönümünde, öğlen bu göğge altı ile 41 derece enlemleri arasına düşer."
+      "wer": 0.444,
+      "duyulan": "Kış gün dönümünde öğlen, gölgeye altı ile 41 derece inlemleri arasına düşer."
      },
      {
       "tohum": 2,
-      "wer": 0.2,
-      "duyulan": "Kış gündürümünde öğlen bu gölge altı ile 41 derece anlamları arasına düşer."
+      "wer": 0.111,
+      "duyulan": "Kış gündürümünde öğlen, gölge altı ile 41 derece enlemleri arasına düşer."
      },
      {
       "tohum": 3,
-      "wer": 0.1,
-      "duyulan": "kış gündünümünde öğlen, bu gölge altı ile 41 derece enlemleri arasına düşer."
+      "wer": 0.222,
+      "duyulan": "kış gündünümünde öğlen, gölge altı ile 41 derece anlamları arasına düşer."
      }
     ]
    },
@@ -369,13 +349,13 @@
    }
   ]
  },
- "tempo": 1.08,
+ "tempo": 1.1,
  "ses_olcum": {
-  "lufs": -14.7,
+  "lufs": -14.6,
   "tepe_dbfs": -1.5,
-  "lra": 6.1
+  "lra": 5.9
  },
  "cikti": "out/u2_pilot_tr/u2_pilot_tr_gercekci.mp4",
- "toplam_duvar_sn": 1477.4,
- "video_sn": 94.75
+ "toplam_duvar_sn": 2012.5,
+ "video_sn": 88.7
 }

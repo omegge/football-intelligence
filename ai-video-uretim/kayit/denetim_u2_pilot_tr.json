@@ -1,8 +1,8 @@
 {
  "kimlik": "u2_pilot_tr",
  "ozet": {
-  "GEÇTİ": 26,
-  "UYARI": 3,
+  "GEÇTİ": 25,
+  "UYARI": 4,
   "KALDI": 1
  },
  "kontroller": [
@@ -64,7 +64,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kanca",
    "durum": "GEÇTİ",
-   "detay": "0.000; düşük güvenli: []"
+   "detay": "0.053; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -87,14 +87,14 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sehirler",
-   "durum": "UYARI",
-   "detay": "0.120; düşük güvenli: []"
+   "durum": "KALDI",
+   "detay": "0.261; düşük güvenli: []"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) golge",
-   "durum": "GEÇTİ",
-   "detay": "0.080; düşük güvenli: ['ile', \"'ı\"]"
+   "durum": "UYARI",
+   "detay": "0.083; düşük güvenli: ['Ama']"
   },
   {
    "alan": "ses",
@@ -111,14 +111,14 @@
   {
    "alan": "ses",
    "kontrol": "WER toplam (sayılar hariç)",
-   "durum": "GEÇTİ",
-   "detay": "0.059"
+   "durum": "UYARI",
+   "detay": "0.097"
   },
   {
    "alan": "ses",
    "kontrol": "Ses yüksekliği",
    "durum": "GEÇTİ",
-   "detay": "-14.7 LUFS (hedef -14 ±1)"
+   "detay": "-14.6 LUFS (hedef -14 ±1)"
   },
   {
    "alan": "ses",
@@ -129,26 +129,26 @@
   {
    "alan": "sure",
    "kontrol": "Hedef süre",
-   "durum": "KALDI",
-   "detay": "94.7 sn (hedef 60–90 sn)"
+   "durum": "GEÇTİ",
+   "detay": "88.7 sn (hedef 60–90 sn)"
   },
   {
    "alan": "altyazi",
    "kontrol": "Zaman sırası",
    "durum": "GEÇTİ",
-   "detay": "135 sözcük"
+   "detay": "130 sözcük"
   },
   {
    "alan": "altyazi",
    "kontrol": "Süre sınırları",
    "durum": "GEÇTİ",
-   "detay": "toplam 94.745 sn"
+   "detay": "toplam 88.695 sn"
   },
   {
    "alan": "altyazi",
    "kontrol": "Sözcük-ses uyumu (±250 ms)",
    "durum": "GEÇTİ",
-   "detay": "%100.0 (119 eşleşen sözcük)"
+   "detay": "%100.0 (112 eşleşen sözcük)"
   },
   {
    "alan": "altyazi",
@@ -160,7 +160,7 @@
    "alan": "goruntu",
    "kontrol": "Video-ses süre uyumu",
    "durum": "GEÇTİ",
-   "detay": "video 94.75 sn / ses 94.75 sn"
+   "detay": "video 88.69 sn / ses 88.70 sn"
   },
   {
    "alan": "goruntu",
