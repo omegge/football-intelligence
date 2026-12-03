@@ -8,7 +8,7 @@ KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(KOK)
 TARAYICI = subprocess.run("find /opt/pw-browsers/chromium_headless_shell-1243 -name chrome-headless-shell -type f | head -1", shell=True, capture_output=True, text=True).stdout.strip()
 
-METIN = {
+METIN_U1 = {
     "en": {
         "basliklar": ["What If the Moon Were Twice as Close? We Simulated It", "The Moon at Half the Distance: 8× Tides, 10-Day Months, 30-Minute Eclipses",
                       "We Moved the Moon Twice as Close and Ran the Numbers"],
@@ -35,6 +35,35 @@ METIN = {
 }
 
 
+METIN_U2 = {
+    "en": {
+        "basliklar": ["What If Earth Had Rings Like Saturn? The View From 12 Cities", "Earth With Saturn's Rings: What You'd See From Your City",
+                      "We Gave Earth Saturn's Rings and Calculated the Sky"],
+        "giris": "What would Earth's sky look like with rings like Saturn's? We scaled Saturn's main rings to Earth, then calculated what you would see from 12 cities, how Earth's shadow cuts the ring at night, and how much winter sunlight the ring's shadow would block. Every number is labelled with how it was obtained.",
+        "bolumler": "Chapters",
+        "siniflar": "How to read the labels: MEASURED = published measurement · CALCULATED = closed-form geometry/physics · SIMULATED = our step-by-step numerical calculation (whole-day light loss, 2,881 steps) · ROUGH ESTIMATE = depends on a named assumption (Saturn's ring proportions and density scaled to Earth) · ILLUSTRATION = visual only, no numerical claim.",
+        "varsayim": "Assumptions & limits: Saturn's C, B and A rings and the Cassini Division scaled by planetary radius (R♄/R⊕ ≈ 9.46) and placed in Earth's equatorial plane, with Saturn's measured optical depth and surface density. Light loss counts direct sunlight only (no atmosphere, no sky-scattered light, no light reflected by the ring); ranges reflect the low–high optical depth. Visibility ignores refraction (Reykjavik is borderline). Not modelled: climate, weather, crops, the ring's origin and lifetime, debris hazards, exact night-time brightness.",
+        "kaynak": "Sources: NASA NSSDC Saturnian Rings Fact Sheet and Saturn Fact Sheet (last updated 2022); Iess et al. 2019, Science (Saturn ring mass). Geometry, shadow and light-loss models are ours; 20 reference tests pass (published with the project). Imagery: NASA SVS Blue Marble; maps: Natural Earth.",
+        "yz": "Production note: narration is synthetic (open-source Kokoro TTS); all visuals are computer-generated animation; music and sound effects were synthesised procedurally.",
+        "etiket": ["earth rings", "saturn rings", "what if", "astronomy", "physics", "science", "space", "sky", "simulation", "planetary rings"],
+        "shorts": {"sehirler": "Earth's ring from 12 cities #shorts", "gece": "Earth's shadow on the ring #shorts", "tablo": "The ring's winter shadow, city by city #shorts"},
+    },
+    "tr": {
+        "basliklar": ["Dünya'nın Satürn Gibi Halkaları Olsaydı? 12 Şehirden Görünüm", "Satürn'ün Halkaları Dünya'da: Şehrinizden Ne Görürdünüz?", "Dünya'ya Satürn'ün Halkalarını Verip Gökyüzünü Hesapladık"],
+        "giris": "Dünya'nın Satürn gibi halkaları olsaydı gökyüzü nasıl görünürdü? Satürn'ün ana halkalarını Dünya'ya ölçekledik; 12 şehirden ne görüleceğini, gece Dünya'nın gölgesinin halkayı nasıl kestiğini ve halka gölgesinin kışın ne kadar güneş ışığını keseceğini hesapladık. Her sayının nasıl elde edildiği etiketli.",
+        "bolumler": "Bölümler",
+        "siniflar": "Etiketler: ÖLÇÜLDÜ = yayımlanmış ölçüm · HESAPLANDI = kapalı geometri/fizik formülü · SİMÜLE EDİLDİ = adım adım sayısal hesabımız (günlük ışık kaybı, 2.881 adım) · KABA TAHMİN = adı konmuş bir varsayıma bağlı (Satürn halkalarının oranı ve yoğunluğu Dünya'ya ölçeklendi) · CANLANDIRMA = yalnızca görsel, sayısal iddia yok.",
+        "varsayim": "Varsayımlar ve sınırlar: Satürn'ün C, B, A halkaları ve Cassini boşluğu gezegen yarıçapı oranıyla (≈ 9,46) ölçeklenip Dünya'nın ekvator düzlemine konuldu; optik derinlik ve yüzey yoğunluğu Satürn'deki ölçümler. Işık kaybı yalnızca doğrudan güneş ışığıdır (atmosfer, gökyüzünün saçtığı ışık ve halkanın yansıttığı ışık yok); aralıklar düşük–yüksek optik derinlikten. Görünürlükte kırılma yok (Reykjavik sınırda). Modellenmeyenler: iklim, hava, hasat, halkanın kökeni ve ömrü, parça tehlikesi, gecenin tam parlaklığı.",
+        "kaynak": "Kaynaklar: NASA NSSDC Satürn Halkaları ve Satürn bilgi sayfaları (son güncelleme 2022); Iess vd. 2019, Science (Satürn halka kütlesi). Geometri, gölge ve ışık kaybı modelleri bizim; 20 referans testi geçti (projeyle yayımlanır). Görseller: NASA SVS Blue Marble; haritalar: Natural Earth.",
+        "yz": "Üretim notu: seslendirme yapaydır (açık kaynak TTS, Chatterbox); tüm görseller bilgisayar animasyonudur; müzik ve ses efektleri yordamsal olarak sentezlendi.",
+        "etiket": ["dünyanın halkaları", "satürn halkaları", "ya olsaydı", "astronomi", "fizik", "bilim", "uzay", "gökyüzü", "simülasyon"],
+        "shorts": {"sehirler": "12 şehirden Dünya'nın halkası #shorts", "gece": "Halkada Dünya'nın gölgesi #shorts", "tablo": "Halkanın kış gölgesi, şehir şehir #shorts"},
+    },
+}
+PROJE = {"u1_tam": {"metin": METIN_U1, "kr": "U1KucukResim", "dikey": "U1Dikey"},
+         "u2_tam": {"metin": METIN_U2, "kr": "U2KucukResim", "dikey": None}}
+
+
 def zd(sn):
     m, s = divmod(int(sn), 60); h, m = divmod(m, 60)
     return f"{h}:{m:02d}:{s:02d}" if h else f"{m}:{s:02d}"
@@ -42,7 +71,7 @@ def zd(sn):
 
 def main(kimlik, dil):
     d = os.path.join("out", f"{kimlik}_{dil}"); pk = os.path.join("out", f"{kimlik}_paket"); os.makedirs(pk, exist_ok=True)
-    z = json.load(open(os.path.join(d, "zamanlama.json"))); T = METIN[dil]
+    z = json.load(open(os.path.join(d, "zamanlama.json"))); P = PROJE[kimlik]; T = P["metin"][dil]
     sen = json.load(open(f"senaryo/{kimlik}.json")) if os.path.exists(f"senaryo/{kimlik}.json") else None
     # Bölüm zaman damgaları (YouTube: ilk 0:00, en az 3 bölüm, her biri ≥10 sn)
     bol = [(0.0, sen["baslik"][dil] if sen else "Intro")] if z["bolumler"] else []
@@ -54,7 +83,7 @@ def main(kimlik, dil):
     kr = os.path.join(pk, f"kucuk_resim_{dil}.png")
     props = os.path.join(pk, f"kr_{dil}.json"); json.dump({"dil": dil}, open(props, "w"))
     ham = kr.replace(".png", "_1080.png")
-    subprocess.run(["npx", "remotion", "still", "U1KucukResim", ham, f"--props={props}", f"--browser-executable={TARAYICI}", "--gl=swangle", "--timeout=120000", "--log=error"], check=True)
+    subprocess.run(["npx", "remotion", "still", P["kr"], ham, f"--props={props}", f"--browser-executable={TARAYICI}", "--gl=swangle", "--timeout=120000", "--log=error"], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", ham, "-vf", "scale=1280:720:flags=lanczos", kr], check=True)
     # Video, SRT
     video = next((os.path.join(d, f) for f in os.listdir(d) if f.endswith("_gercekci.mp4")), None)
@@ -76,7 +105,7 @@ def main(kimlik, dil):
               "[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,"
               f"drawtext=text='{metin}':fontcolor=white:fontsize=72:x=(w-text_w)/2:y=300:box=0,"
               "drawtext=text='▲':fontsize=1:fontcolor=black@0:x=0:y=0")
-        if dikey_render(z, b, sure, baslik.replace(" #shorts", ""), dil, d, cikti):
+        if P["dikey"] and dikey_render(z, b, sure, baslik.replace(" #shorts", ""), dil, d, cikti):
             shorts.append({"dosya": cikti, "baslik": baslik, "sure_sn": round(sure, 1), "kaynak_bolum": bid, "yontem": "dikey_render"}); continue
         r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(b["bas_sn"]), "-t", str(sure), "-i", video, "-filter_complex", vf,
                             "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "160k", cikti], capture_output=True, text=True)

@@ -28,8 +28,8 @@ export const halkaNoktasi = (phi: number, r: number, lam: number) => {
 
 export const HalkaGokyuzu: React.FC<{
   enlem: number; dek: number; saat: number; bantlar: Bant[];
-  azMerkez: number; k: number; ufukY?: number; opaklik?: number; ornek?: number; golgeEtiketi?: string;
-}> = ({ enlem, dek, saat, bantlar, azMerkez, k, ufukY = 820, opaklik = 1, ornek = 110, golgeEtiketi }) => {
+  azMerkez: number; k: number; ufukY?: number; opaklik?: number; ornek?: number; golgeEtiketi?: string; kalinlik?: number;
+}> = ({ enlem, dek, saat, bantlar, azMerkez, k, ufukY = 820, opaklik = 1, ornek = 110, golgeEtiketi, kalinlik = 2.4 }) => {
   const { width, height } = useVideoConfig();
   const yollar = useMemo(() => {
     const H = (saat - 12) * 15 * D, d = dek * D;
@@ -49,11 +49,11 @@ export const HalkaGokyuzu: React.FC<{
         if (seg.length > 1) {
           const p = segParlak / n;
           const g = Math.round(255 * Math.min(1, p));
-          out.push({ d: seg.join(" "), renk: `rgba(${Math.min(255, g + 12)},${Math.round(g * 0.93)},${Math.round(g * 0.8)},${Math.min(1, 0.15 + 1.6 * p)})`, w: 2.4 });
+          out.push({ d: seg.join(" "), renk: `rgba(${Math.min(255, g + 12)},${Math.round(g * 0.93)},${Math.round(g * 0.8)},${Math.min(1, 0.15 + 1.6 * p)})`, w: kalinlik });
         }
         seg = []; segParlak = 0; n = 0;
       };
-      for (let j = -180; j <= 180; j += 0.5) {
+      for (let j = -180; j <= 180; j += ornek > 150 ? 0.2 : 0.5) {
         const lam = j * D;
         const { alt, az, q } = halkaNoktasi(enlem, r, lam);
         let daz = az - azMerkez; if (daz > 180) daz -= 360; if (daz < -180) daz += 360;
@@ -74,7 +74,7 @@ export const HalkaGokyuzu: React.FC<{
     }
     const ge = golgeNokta.length ? { x: golgeNokta.reduce((a, b) => a + b.x, 0) / golgeNokta.length, y: Math.min(...golgeNokta.map((g) => g.y)) } : null;
     return { out, ge };
-  }, [enlem, dek, saat, bantlar, azMerkez, k, ufukY, ornek, width]);
+  }, [enlem, dek, saat, bantlar, azMerkez, k, ufukY, ornek, width, kalinlik]);
   return (
     <svg width={width} height={height} style={{ position: "absolute", inset: 0, opacity: opaklik }}>
       <defs>

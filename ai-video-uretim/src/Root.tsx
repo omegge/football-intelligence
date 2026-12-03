@@ -10,6 +10,7 @@ import zTr from "./projeler/u1/zamanlama_tr.json";
 import { Zamanlama } from "./projeler/u1/ortak";
 import { KucukResim } from "./projeler/u1/KucukResim";
 import { Dikey, dikeyMetadata, DikeyProps } from "./projeler/u1/Dikey";
+import { U2KucukResim } from "./projeler/u2/KucukResim";
 import { U2Pilot, u2Metadata, U2Props } from "./projeler/u2/Pilot";
 import z2En from "./projeler/u2/zamanlama_en.json";
 import z2Tr from "./projeler/u2/zamanlama_tr.json";
@@ -49,6 +50,7 @@ export const RemotionRoot: React.FC = () => {
       defaultProps={{ zamanlama: z2TamEn as Zamanlama, altyazi: true } satisfies U2Props} />
     <Composition id="U2TamTR" component={U2Pilot} calculateMetadata={u2Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
       defaultProps={{ zamanlama: z2TamTr as Zamanlama, altyazi: true } satisfies U2Props} />
+    <Composition id="U2KucukResim" component={U2KucukResim} durationInFrames={1} fps={FPS} width={GENISLIK} height={YUKSEKLIK} defaultProps={{ dil: "en" as const }} />
     <Composition id="KitTest" component={KitTest} durationInFrames={4} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     <Composition id="AyYariMesafeTest" component={AyTestKlibi} durationInFrames={450} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     </>

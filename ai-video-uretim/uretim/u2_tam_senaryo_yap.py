@@ -158,6 +158,20 @@ ek("tablo","Near the equator, the solstice shadow misses entirely. Quito and Sin
 json.dump(sen,open("senaryo/u2_tam.json","w"),ensure_ascii=False,indent=1)
 for d in ["en","tr"]: print("son",d, sum(len(b[d]["ses"].split()) for b in sen["bolumler"]), len(sen["bolumler"]))
 
+# --- ek 2 (EN ilk üretim 801 sn < 840 alt sınır) ---
+ek("sehirler","Notice that only latitude matters, not longitude. New York and Istanbul sit on opposite sides of the Atlantic, at almost the same latitude, and they see almost the same arch: twenty-six degrees against twenty-five and a half.",
+   "Dikkat edin: yalnızca enlem önemli, boylam değil. New York ve İstanbul, Atlantik'in iki yakasında ama neredeyse aynı enlemde. Neredeyse aynı kemeri görürler: yirmi altı dereceye karşı yirmi beş buçuk.",
+   "Dikkat edin: yalnızca enlem önemli, boylam değil. New York ve İstanbul, Atlantik'in iki yakasında ama neredeyse aynı enlemde. Neredeyse aynı kemeri görürler: 26°'ye karşı 25,5°.",
+   [("sehirler.Istanbul.dis_kenar_yukseklik",25.6,A)])
+ek("golge","Why winter? In December, the Sun sits below the ring plane for the northern half of the world. Its light has to pass through the ring before it reaches the ground.",
+   "Neden kış? Aralık'ta Güneş, dünyanın kuzey yarısı için halka düzleminin altında kalır. Işığı yere ulaşmadan önce halkanın içinden geçmek zorundadır.")
+ek("yapi","In the thickest parts of the B ring, only about eight percent of the light falling straight down makes it through.",
+   "Be halkasının en kalın yerlerinde, dik düşen ışığın yalnızca yüzde sekizi kadarı geçebilir.",
+   "B halkasının en kalın yerlerinde, dik düşen ışığın yalnızca %8 kadarı geçebilir.")
+ek("modellenmeyen","We also left out Saturn's faint outer rings and the dusty D ring inside. They are far too thin to cast a shadow that matters.",
+   "Satürn'ün soluk dış halkalarını ve içteki tozlu De halkasını da dışarıda bıraktık. Önemli bir gölge düşüremeyecek kadar incedirler.",
+   "Satürn'ün soluk dış halkalarını ve içteki tozlu D halkasını da dışarıda bıraktık. Önemli bir gölge düşüremeyecek kadar incedirler.")
+
 # --- TR seslendirme yazımı (yalnızca ses; altyazı özgün yazımla kalır) ---
 TR_SES = [("C halkası", "Ce halkası"), ("B halkası", "Be halkası"), ("B kadar", "Be kadar"), ("Cassini", "Kasini"),
           ("GPS gibi navigasyon uyduları", "Konum uyduları"), ("New York", "Nyu York"), ("Buenos Aires", "Buenos Ayres")]
