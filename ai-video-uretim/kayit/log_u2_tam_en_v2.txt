@@ -5,3 +5,13 @@
 ▶ zamanlama_ve_birlestirme
   ✓ zamanlama_ve_birlestirme: 6.6 sn (CPU 4.9 sn)
 ▶ whisper_hizalama
+  ✓ whisper_hizalama: 298.0 sn (CPU 395.9 sn)
+▶ altyazi_esleme
+  ✓ altyazi_esleme: 0.0 sn (CPU 0.0 sn)
+▶ muzik_sfx
+  ✓ muzik_sfx: 67.6 sn (CPU 67.0 sn)
+▶ miks_loudness
+  ✓ miks_loudness: 66.4 sn (CPU 66.2 sn)
+▶ render
+   ⏳ render: ağır iş kilidi bekleniyor
+   ⏳ render: kilit alındı (4719 sn beklendi)
