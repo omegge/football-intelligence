@@ -1,6 +1,6 @@
 # Denetim: u2_tam_tr
 
-Özet: {'GEÇTİ': 72, 'UYARI': 18, 'KALDI': 2}
+Özet: {'GEÇTİ': 72, 'UYARI': 20, 'KALDI': 0}
 
 | Alan | Kontrol | Durum | Ayrıntı |
 |---|---|---|---|
@@ -53,7 +53,7 @@
 | ses | Sayılar kanca | UYARI | altyazı ['12'] / duyulan [] |
 | ses | WER (sayılar hariç) kurallar | GEÇTİ | 0.032; düşük güvenli: ['NASA', 'Sonra', 'Dünya', 'ya'] |
 | ses | Sayılar kurallar | UYARI | altyazı ['95', '235'] / duyulan ['9', '5', '23', '5'] |
-| ses | WER (sayılar hariç) duzlem | KALDI | 0.183; düşük güvenli: ['eik'] |
+| ses | WER (sayılar hariç) duzlem | UYARI | 0.131; düşük güvenli: ['eik'] |
 | ses | WER (sayılar hariç) halka | UYARI | 0.086; düşük güvenli: [] |
 | ses | Sayılar halka | GEÇTİ | altyazı ['1500', '8000', '6500', '5', '30'] / duyulan ['1500', '8000', '6500', '5', '30'] |
 | ses | WER (sayılar hariç) yapi | UYARI | 0.096; düşük güvenli: ['İçtekice', 'En', 'Bu', 'be', 'c'] |
@@ -71,8 +71,8 @@
 | ses | WER (sayılar hariç) sinir | GEÇTİ | 0.018; düşük güvenli: [] |
 | ses | Sayılar sinir | GEÇTİ | altyazı ['64', '36'] / duyulan ['64', '36'] |
 | ses | WER (sayılar hariç) gunduz | GEÇTİ | 0.017; düşük güvenli: [] |
-| ses | WER (sayılar hariç) gece | KALDI | 0.225; düşük güvenli: ['Gece', 'sizin', 'on'] |
-| ses | Sayılar gece | UYARI | altyazı ['1', '3', '1', '7', '1', '15'] / duyulan [] |
+| ses | WER (sayılar hariç) gece | UYARI | 0.110; düşük güvenli: ['Gece', 'sizinle'] |
+| ses | Sayılar gece | UYARI | altyazı ['1', '3', '1', '7', '1', '15'] / duyulan ['15'] |
 | ses | WER (sayılar hariç) kis_yuzu | GEÇTİ | 0.059; düşük güvenli: ['Ama'] |
 | ses | WER (sayılar hariç) golge | GEÇTİ | 0.072; düşük güvenli: ['dakika', 'yere'] |
 | ses | Sayılar golge | UYARI | altyazı ['6', '41'] / duyulan [] |
@@ -83,16 +83,16 @@
 | ses | WER (sayılar hariç) nasil | GEÇTİ | 0.067; düşük güvenli: ['kababiyi'] |
 | ses | Sayılar nasil | UYARI | altyazı ['93', '6', '20', '20'] / duyulan ['93', '20', '20'] |
 | ses | WER (sayılar hariç) kapanis | UYARI | 0.100; düşük güvenli: [] |
-| ses | WER toplam (sayılar hariç) | UYARI | 0.079 |
+| ses | WER toplam (sayılar hariç) | UYARI | 0.070 |
 | ses | Ses yüksekliği | GEÇTİ | -14.6 LUFS (hedef -14 ±1) |
 | ses | Gerçek tepe | GEÇTİ | -1.2 dBFS (≤ -1,0) |
-| sure | Hedef süre | GEÇTİ | 1056.3 sn (hedef 840–1080 sn) |
-| altyazi | Zaman sırası | GEÇTİ | 1524 sözcük |
-| altyazi | Süre sınırları | GEÇTİ | toplam 1056.32 sn |
-| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.8 (1369 eşleşen sözcük) |
+| sure | Hedef süre | GEÇTİ | 1059.0 sn (hedef 840–1080 sn) |
+| altyazi | Zaman sırası | GEÇTİ | 1527 sözcük |
+| altyazi | Süre sınırları | GEÇTİ | toplam 1059.049 sn |
+| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.7 (1374 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u2_tam_tr/u2_tam_tr.srt |
-| goruntu | Video-ses süre uyumu | GEÇTİ | video 1056.32 sn / ses 1056.32 sn |
-| goruntu | Siyah kare (>0,5 sn) | UYARI | [('580.333', '581.167'), ('995.2', '997.067'), ('998.133', '998.667'), ('1031.07', '1032.23')] |
-| goruntu | Donmuş görüntü (>2,5 sn) | UYARI | ['93.3667', '217.167', '311.233', '328.6', '334.533'] |
+| goruntu | Video-ses süre uyumu | GEÇTİ | video 1059.05 sn / ses 1059.05 sn |
+| goruntu | Siyah kare (>0,5 sn) | UYARI | [('582.6', '583.433'), ('997.933', '999.8'), ('1000.87', '1001.4'), ('1033.8', '1034.97')] |
+| goruntu | Donmuş görüntü (>2,5 sn) | UYARI | ['744'] |
 | goruntu | Kare paftası | GEÇTİ | out/u2_tam_tr/pafta.jpg (gözle incelenmeli) |
 | lisans | Varlık lisans manifesti | GEÇTİ | eksik: [] |

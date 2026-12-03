@@ -47,7 +47,7 @@
 [UYARI ] ses — Sayılar kanca: altyazı ['12'] / duyulan []
 [GEÇTİ ] ses — WER (sayılar hariç) kurallar: 0.032; düşük güvenli: ['NASA', 'Sonra', 'Dünya', 'ya']
 [UYARI ] ses — Sayılar kurallar: altyazı ['95', '235'] / duyulan ['9', '5', '23', '5']
-[KALDI ] ses — WER (sayılar hariç) duzlem: 0.183; düşük güvenli: ['eik']
+[UYARI ] ses — WER (sayılar hariç) duzlem: 0.131; düşük güvenli: ['eik']
 [UYARI ] ses — WER (sayılar hariç) halka: 0.086; düşük güvenli: []
 [GEÇTİ ] ses — Sayılar halka: altyazı ['1500', '8000', '6500', '5', '30'] / duyulan ['1500', '8000', '6500', '5', '30']
 [UYARI ] ses — WER (sayılar hariç) yapi: 0.096; düşük güvenli: ['İçtekice', 'En', 'Bu', 'be', 'c']
@@ -65,8 +65,8 @@
 [GEÇTİ ] ses — WER (sayılar hariç) sinir: 0.018; düşük güvenli: []
 [GEÇTİ ] ses — Sayılar sinir: altyazı ['64', '36'] / duyulan ['64', '36']
 [GEÇTİ ] ses — WER (sayılar hariç) gunduz: 0.017; düşük güvenli: []
-[KALDI ] ses — WER (sayılar hariç) gece: 0.225; düşük güvenli: ['Gece', 'sizin', 'on']
-[UYARI ] ses — Sayılar gece: altyazı ['1', '3', '1', '7', '1', '15'] / duyulan []
+[UYARI ] ses — WER (sayılar hariç) gece: 0.110; düşük güvenli: ['Gece', 'sizinle']
+[UYARI ] ses — Sayılar gece: altyazı ['1', '3', '1', '7', '1', '15'] / duyulan ['15']
 [GEÇTİ ] ses — WER (sayılar hariç) kis_yuzu: 0.059; düşük güvenli: ['Ama']
 [GEÇTİ ] ses — WER (sayılar hariç) golge: 0.072; düşük güvenli: ['dakika', 'yere']
 [UYARI ] ses — Sayılar golge: altyazı ['6', '41'] / duyulan []
@@ -77,17 +77,17 @@
 [GEÇTİ ] ses — WER (sayılar hariç) nasil: 0.067; düşük güvenli: ['kababiyi']
 [UYARI ] ses — Sayılar nasil: altyazı ['93', '6', '20', '20'] / duyulan ['93', '20', '20']
 [UYARI ] ses — WER (sayılar hariç) kapanis: 0.100; düşük güvenli: []
-[UYARI ] ses — WER toplam (sayılar hariç): 0.079
+[UYARI ] ses — WER toplam (sayılar hariç): 0.070
 [GEÇTİ ] ses — Ses yüksekliği: -14.6 LUFS (hedef -14 ±1)
 [GEÇTİ ] ses — Gerçek tepe: -1.2 dBFS (≤ -1,0)
-[GEÇTİ ] sure — Hedef süre: 1056.3 sn (hedef 840–1080 sn)
-[GEÇTİ ] altyazi — Zaman sırası: 1524 sözcük
-[GEÇTİ ] altyazi — Süre sınırları: toplam 1056.32 sn
-[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.8 (1369 eşleşen sözcük)
+[GEÇTİ ] sure — Hedef süre: 1059.0 sn (hedef 840–1080 sn)
+[GEÇTİ ] altyazi — Zaman sırası: 1527 sözcük
+[GEÇTİ ] altyazi — Süre sınırları: toplam 1059.049 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.7 (1374 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u2_tam_tr/u2_tam_tr.srt
-[GEÇTİ ] goruntu — Video-ses süre uyumu: video 1056.32 sn / ses 1056.32 sn
-[UYARI ] goruntu — Siyah kare (>0,5 sn): [('580.333', '581.167'), ('995.2', '997.067'), ('998.133', '998.667'), ('1031.07', '1032.23')]
-[UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['93.3667', '217.167', '311.233', '328.6', '334.533']
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 1059.05 sn / ses 1059.05 sn
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('582.6', '583.433'), ('997.933', '999.8'), ('1000.87', '1001.4'), ('1033.8', '1034.97')]
+[UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['744']
 [GEÇTİ ] goruntu — Kare paftası: out/u2_tam_tr/pafta.jpg (gözle incelenmeli)
 [GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
-ÖZET {'GEÇTİ': 72, 'UYARI': 18, 'KALDI': 2}
+ÖZET {'GEÇTİ': 72, 'UYARI': 20, 'KALDI': 0}

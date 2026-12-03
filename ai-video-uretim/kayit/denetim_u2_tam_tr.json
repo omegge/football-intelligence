@@ -2,8 +2,8 @@
  "kimlik": "u2_tam_tr",
  "ozet": {
   "GEÇTİ": 72,
-  "UYARI": 18,
-  "KALDI": 2
+  "UYARI": 20,
+  "KALDI": 0
  },
  "kontroller": [
   {
@@ -303,8 +303,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) duzlem",
-   "durum": "KALDI",
-   "detay": "0.183; düşük güvenli: ['eik']"
+   "durum": "UYARI",
+   "detay": "0.131; düşük güvenli: ['eik']"
   },
   {
    "alan": "ses",
@@ -411,14 +411,14 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) gece",
-   "durum": "KALDI",
-   "detay": "0.225; düşük güvenli: ['Gece', 'sizin', 'on']"
+   "durum": "UYARI",
+   "detay": "0.110; düşük güvenli: ['Gece', 'sizinle']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar gece",
    "durum": "UYARI",
-   "detay": "altyazı ['1', '3', '1', '7', '1', '15'] / duyulan []"
+   "detay": "altyazı ['1', '3', '1', '7', '1', '15'] / duyulan ['15']"
   },
   {
    "alan": "ses",
@@ -484,7 +484,7 @@
    "alan": "ses",
    "kontrol": "WER toplam (sayılar hariç)",
    "durum": "UYARI",
-   "detay": "0.079"
+   "detay": "0.070"
   },
   {
    "alan": "ses",
@@ -502,25 +502,25 @@
    "alan": "sure",
    "kontrol": "Hedef süre",
    "durum": "GEÇTİ",
-   "detay": "1056.3 sn (hedef 840–1080 sn)"
+   "detay": "1059.0 sn (hedef 840–1080 sn)"
   },
   {
    "alan": "altyazi",
    "kontrol": "Zaman sırası",
    "durum": "GEÇTİ",
-   "detay": "1524 sözcük"
+   "detay": "1527 sözcük"
   },
   {
    "alan": "altyazi",
    "kontrol": "Süre sınırları",
    "durum": "GEÇTİ",
-   "detay": "toplam 1056.32 sn"
+   "detay": "toplam 1059.049 sn"
   },
   {
    "alan": "altyazi",
    "kontrol": "Sözcük-ses uyumu (±250 ms)",
    "durum": "GEÇTİ",
-   "detay": "%99.8 (1369 eşleşen sözcük)"
+   "detay": "%99.7 (1374 eşleşen sözcük)"
   },
   {
    "alan": "altyazi",
@@ -532,19 +532,19 @@
    "alan": "goruntu",
    "kontrol": "Video-ses süre uyumu",
    "durum": "GEÇTİ",
-   "detay": "video 1056.32 sn / ses 1056.32 sn"
+   "detay": "video 1059.05 sn / ses 1059.05 sn"
   },
   {
    "alan": "goruntu",
    "kontrol": "Siyah kare (>0,5 sn)",
    "durum": "UYARI",
-   "detay": "[('580.333', '581.167'), ('995.2', '997.067'), ('998.133', '998.667'), ('1031.07', '1032.23')]"
+   "detay": "[('582.6', '583.433'), ('997.933', '999.8'), ('1000.87', '1001.4'), ('1033.8', '1034.97')]"
   },
   {
    "alan": "goruntu",
    "kontrol": "Donmuş görüntü (>2,5 sn)",
    "durum": "UYARI",
-   "detay": "['93.3667', '217.167', '311.233', '328.6', '334.533']"
+   "detay": "['744']"
   },
   {
    "alan": "goruntu",
