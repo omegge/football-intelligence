@@ -86,7 +86,7 @@
 | altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.9 (2074 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u2_tam_en/u2_tam_en.srt |
 | goruntu | Video-ses süre uyumu | GEÇTİ | video 865.25 sn / ses 865.25 sn |
-| goruntu | Siyah kare (>0,5 sn) | UYARI | [('158.267', '159'), ('488.1', '492.9'), ('821.633', '824.933'), ('849.5', '850.3')] |
+| goruntu | Siyah kare (>0,5 sn) | UYARI | [('158.267', '159'), ('488.1', '488.867'), ('821.633', '823.1'), ('849.5', '850.3')] |
 | goruntu | Donmuş görüntü (>2,5 sn) | GEÇTİ | [] |
 | goruntu | Kare paftası | GEÇTİ | out/u2_tam_en/pafta.jpg (gözle incelenmeli) |
 | lisans | Varlık lisans manifesti | GEÇTİ | eksik: [] |
