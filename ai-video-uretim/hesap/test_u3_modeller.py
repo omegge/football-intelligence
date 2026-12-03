@@ -1,0 +1,54 @@
+"""U3 modellerinin bağımsız referanslarla ve iç tutarlılıkla testi. Çalıştır: python3 hesap/test_u3_modeller.py"""
+import json, os, sys, math
+import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import u3_modeller as m
+
+SONUC = []
+def test(ad, kosul, detay):
+    SONUC.append(dict(test=ad, gecti=bool(kosul), detay=detay)); print(("GEÇTİ " if kosul else "KALDI ") + ad + " — " + detay)
+
+# --- Bağımsız referanslar ---
+v = m.kacis_hizi()
+test("Kaçış hızı vs NASA 59,5 km/s", abs(v / m.REF_KACIS - 1) < 0.005, f"{v/1e3:.2f} km/s")
+T = m.kepler_donem(m.IO_A) / 86400
+test("Io dönemi (GM + Io uzaklığı) vs 1,769 gün", abs(T / m.REF_IO_DONEM_GUN - 1) < 0.005, f"{T:.3f} gün")
+e = m.ekvator_hizi()
+test("Ekvator dönüş hızı vs 12,6 km/s", abs(e / m.REF_EKV_HIZ - 1) < 0.01, f"{e/1e3:.2f} km/s")
+r = m.yogunluk(1, m.T_1BAR)
+test("1 bar yoğunluğu (ideal gaz) vs NASA 0,16", abs(r / m.RHO_1BAR_REF - 1) < 0.05, f"{r:.3f} kg/m³")
+H = m.olcek_yuksekligi()
+test("Ölçek yüksekliği vs NASA 27 km", abs(H / m.H_REF - 1) < 0.10, f"{H/1e3:.1f} km")
+z = m.derinlik_adyabat(m.REF_SONDA_SON_BAR)
+test("22 bar derinliği (adyabat+hidrostatik) vs Galileo 132 km", abs(z / m.REF_SONDA_SON_DERINLIK - 1) < 0.10, f"{z/1e3:.0f} km")
+g = m.yuzey_cekimi()
+test("GM/R² ekvator ile kutup ölçümü arasında", m.REF_G_EKV < g < m.REF_G_KUTUP, f"{g:.2f} m/s² (23,12–27,01)")
+test("Sonsuzdan düşüş hızı = kaçış hızı", abs(m.varis_hizi(1e15) / v - 1) < 1e-6, "enerji korunumu")
+test("Galileo giriş hızı (48 km/s) kaçış hızının altında", m.REF_GALILEO_GIRIS < v, "sonda Jüpiter'in dönüş yönünde, sığ girdi")
+
+# --- İç tutarlılık ---
+# radyal düşüş: formül vs sayısal integral
+r0 = m.IO_A; rr, vv, t, dt = r0, 0.0, 0.0, 1.0
+while rr > m.R_EKV:
+    a = -m.GM / rr ** 2; vv += a * dt; rr += vv * dt; t += dt
+tf = m.radyal_dusus_suresi(r0)
+test("Radyal düşüş süresi: formül vs sayısal", abs(t / tf - 1) < 0.002, f"{tf/3600:.3f} vs {t/3600:.3f} sa")
+test("Varış hızı: formül vs sayısal", abs(-vv / m.varis_hizi(r0) - 1) < 0.01, f"{-vv/1e3:.2f} km/s")
+vi = m.varis_hizi(m.IO_A); beta = m.M_INSAN / m.CDA_INSAN
+sim = m.giris_sayisal(vi, beta)
+ae = m.allen_eggers_tepe(vi)
+test("Tepe yavaşlama: Allen–Eggers vs sayısal", abs(sim["a_max"] / ae - 1) < 0.03, f"{ae/m.G0:.0f} g vs {sim['a_max']/m.G0:.0f} g")
+s2 = m.giris_sayisal(vi, beta * 4)
+test("Tepe yavaşlama kütleden bağımsız (β ×4)", abs(s2["a_max"] / sim["a_max"] - 1) < 0.03, f"{s2['a_max']/m.G0:.0f} g")
+rho_t = m.yogunluk(1, m.T_1BAR) * math.exp(-sim["h_tepe"] / m.H_REF)
+test("Tepe yoğunluğu ρ* = β/H", abs(rho_t / m.tepe_yogunlugu(beta) - 1) < 0.1, f"{rho_t:.2e} vs {m.tepe_yogunlugu(beta):.2e}")
+test("Giriş sonunda hız < 1 km/s", sim["v_son"] < 1000, f"{sim['v_son']:.0f} m/s")
+t0 = m.inis_suresi(1, 22); tl = m.inis_suresi(1, 22, cda=m.CDA_INSAN * 1.5); th = m.inis_suresi(1, 22, cda=m.CDA_INSAN * 0.5)
+test("İniş süresi CdA ±%50 duyarlılığı ×0,7–1,3", 0.7 < th / t0 < 1.0 < tl / t0 < 1.3, f"{th/60:.1f} / {t0/60:.1f} / {tl/60:.1f} dk")
+test("Bir saat kala yarıçap bırakılma ile yüzey arasında", m.R_EKV < m.yaricap_kala(m.IO_A, 3600) < m.IO_A, "")
+
+g = sum(x["gecti"] for x in SONUC)
+print(f"\n{g}/{len(SONUC)} test geçti")
+kok = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+json.dump(dict(gecen=g, toplam=len(SONUC), testler=SONUC), open(os.path.join(kok, "hesap", "referans", "u3_model_testleri.json"), "w"), ensure_ascii=False, indent=1)
+sys.exit(0 if g == len(SONUC) else 1)

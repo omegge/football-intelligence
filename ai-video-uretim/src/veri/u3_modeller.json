@@ -1,0 +1,308 @@
+{
+ "kacis_hizi_kms": {
+  "deger": 59.53,
+  "birim": "km/s",
+  "sinif": "ANALITIK",
+  "yontem": "√(2GM/R), R = ekvator 1 bar",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "io_varis_hizi_kms": {
+  "deger": 54.3,
+  "birim": "km/s",
+  "sinif": "ANALITIK",
+  "yontem": "enerji korunumu",
+  "varsayim": "Io uzaklığında Jüpiter'e göre durgun bırakılma; sürtünmesiz",
+  "belirsizlik": ""
+ },
+ "io_dusus_suresi_sa": {
+  "deger": 7.3,
+  "birim": "saat",
+  "sinif": "ANALITIK",
+  "yontem": "radyal Kepler düşüşü",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "io_uzaklik_km": {
+  "deger": 421800,
+  "birim": "km",
+  "sinif": "LITERATUR",
+  "yontem": "Wikipedia Io: (periapsis+apoapsis)/2",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "io_uzaklik_R": {
+  "deger": 5.9,
+  "birim": "Jüpiter yarıçapı",
+  "sinif": "ANALITIK",
+  "yontem": "oran",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "bir_saat_kala": {
+  "uzaklik_km": {
+   "deger": 128000.0,
+   "birim": "km (1 bar üstü)",
+   "sinif": "ANALITIK",
+   "yontem": "radyal düşüş tersine çözüm",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "hiz_kms": {
+   "deger": 25.9,
+   "birim": "km/s",
+   "sinif": "ANALITIK",
+   "yontem": "",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "cekim_ms2": {
+  "deger": 24.79,
+  "birim": "m/s²",
+  "sinif": "ANALITIK",
+  "yontem": "GM/R², dönme yok",
+  "varsayim": "ekvatorda dönme ile 23,12; kutupta 27,01 (NASA)",
+  "belirsizlik": ""
+ },
+ "agirlik_kat": {
+  "ekvator": {
+   "deger": 2.36,
+   "birim": "×Dünya",
+   "sinif": "LITERATUR",
+   "yontem": "NASA g_ekv / 9,81",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "kutup": {
+   "deger": 2.75,
+   "birim": "×Dünya",
+   "sinif": "LITERATUR",
+   "yontem": "NASA g_kutup / 9,81",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "agirlik_kg_70": {
+  "ekvator": {
+   "deger": 165,
+   "birim": "kg (tartı)",
+   "sinif": "ANALITIK",
+   "yontem": "70 kg × oran",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "kutup": {
+   "deger": 193,
+   "birim": "kg (tartı)",
+   "sinif": "ANALITIK",
+   "yontem": "70 kg × oran",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "ekvator_hizi_kms": {
+  "deger": 12.6,
+  "birim": "km/s",
+  "sinif": "ANALITIK",
+  "yontem": "2πR / yıldız günü",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "kinetik_enerji_GJ_kg": {
+  "deger": 1.47,
+  "birim": "GJ/kg",
+  "sinif": "ANALITIK",
+  "yontem": "v²/2",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "tnt_kat": {
+  "deger": 352,
+  "birim": "kg TNT / kg",
+  "sinif": "ANALITIK",
+  "yontem": "v²/2 ÷ 4,184 MJ/kg",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "insan_tnt_ton": {
+  "deger": 25,
+  "birim": "ton TNT",
+  "sinif": "ANALITIK",
+  "yontem": "70 kg",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "buharlasma_kat": {
+  "deger": 584,
+  "birim": "×",
+  "sinif": "ANALITIK",
+  "yontem": "v²/2 ÷ (37→100 °C ısıtma + buharlaşma)",
+  "varsayim": "vücut su gibi alınır",
+  "belirsizlik": ""
+ },
+ "olcek_yuksekligi_km": {
+  "deger": 24.9,
+  "birim": "km",
+  "sinif": "ANALITIK",
+  "yontem": "RT/(μg), 165 K",
+  "varsayim": "NASA: 27 km",
+  "belirsizlik": ""
+ },
+ "tepe_g_dikey": {
+  "deger": 2040.0,
+  "birim": "g",
+  "sinif": "KABA",
+  "yontem": "Allen–Eggers, H = 27 km, dikey",
+  "varsayim": "izotermal üstel atmosfer; kütle ve biçimden bağımsız",
+  "belirsizlik": "H 20–35 km → ×0,77–1,35"
+ },
+ "tepe_g_8_5_derece": {
+  "deger": 300.0,
+  "birim": "g",
+  "sinif": "KABA",
+  "yontem": "Allen–Eggers, γ = 8,5°",
+  "varsayim": "karşılaştırma için sığ giriş açısı",
+  "belirsizlik": ""
+ },
+ "giris_sayisal": {
+  "tepe_g": {
+   "deger": 2060.0,
+   "birim": "g",
+   "sinif": "SAYISAL",
+   "yontem": "düz çizgi giriş, üstel atmosfer, yerçekimi dahil",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "tepe_yukseklik_km": {
+   "deger": 102,
+   "birim": "km (1 bar üstü)",
+   "sinif": "KABA",
+   "yontem": "ρ* = β/H",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "10g_ustu_sure_sn": {
+   "deger": 15.7,
+   "birim": "sn",
+   "sinif": "SAYISAL",
+   "yontem": "a > 10 g süresi",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "tepe_yogunluk_kgm3": {
+  "deger": 0.0037,
+  "birim": "kg/m³",
+  "sinif": "KABA",
+  "yontem": "ρ* = β/H",
+  "varsayim": "β = 100 kg/m²",
+  "belirsizlik": ""
+ },
+ "rho_1bar": {
+  "deger": 0.162,
+  "birim": "kg/m³",
+  "sinif": "ANALITIK",
+  "yontem": "ideal gaz, μ = 2,22",
+  "varsayim": "NASA: 0,16",
+  "belirsizlik": ""
+ },
+ "adyabat_us": {
+  "deger": 0.298,
+  "birim": "",
+  "sinif": "ANALITIK",
+  "yontem": "R/cp, H2 %89,8 + He %10,2",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "T_22bar_K": {
+  "deger": 410.0,
+  "birim": "K",
+  "sinif": "KABA",
+  "yontem": "kuru adyabat 165 K·P^κ",
+  "varsayim": "Seiff 1996: 0,41–24 bar kuru adyabata uyar",
+  "belirsizlik": ""
+ },
+ "T_22bar_C": {
+  "deger": 140.0,
+  "birim": "°C",
+  "sinif": "KABA",
+  "yontem": "",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "derinlik_22bar_km": {
+  "deger": 136,
+  "birim": "km",
+  "sinif": "ANALITIK",
+  "yontem": "hidrostatik + adyabat",
+  "varsayim": "g = 23,12 sabit",
+  "belirsizlik": "ölçüm (Seiff 1998): 132 km"
+ },
+ "P_100C_bar": {
+  "deger": 15.4,
+  "birim": "bar",
+  "sinif": "KABA",
+  "yontem": "adyabat tersinir",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "derinlik_100C_km": {
+  "deger": 113,
+  "birim": "km",
+  "sinif": "KABA",
+  "yontem": "",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "limit_hiz_ms": {
+  "1bar": {
+   "deger": 169,
+   "birim": "m/s",
+   "sinif": "ANALITIK",
+   "yontem": "√(2mg/ρCdA)",
+   "varsayim": "70 kg, CdA 0,7 m²",
+   "belirsizlik": ""
+  },
+  "5bar": {
+   "deger": 96,
+   "birim": "m/s",
+   "sinif": "ANALITIK",
+   "yontem": "√(2mg/ρCdA)",
+   "varsayim": "70 kg, CdA 0,7 m²",
+   "belirsizlik": ""
+  },
+  "22bar": {
+   "deger": 57,
+   "birim": "m/s",
+   "sinif": "ANALITIK",
+   "yontem": "√(2mg/ρCdA)",
+   "varsayim": "70 kg, CdA 0,7 m²",
+   "belirsizlik": ""
+  }
+ },
+ "inis_1_22bar_dk": {
+  "deger": 26.1,
+  "birim": "dk",
+  "sinif": "SAYISAL",
+  "yontem": "limit hızda iniş",
+  "varsayim": "70 kg, CdA 0,7 m²",
+  "belirsizlik": "CdA ±%50 → ×0,8–1,2"
+ },
+ "metalik_H_km": {
+  "deger": 10000,
+  "birim": "km (>)",
+  "sinif": "LITERATUR",
+  "yontem": "Wikipedia 'Atmosphere of Jupiter' (Guillot 1999 vd.)",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "metalik_H_yaricap_orani": {
+  "deger": 0.14,
+  "birim": "R",
+  "sinif": "ANALITIK",
+  "yontem": "oran",
+  "varsayim": "",
+  "belirsizlik": ""
+ }
+}
