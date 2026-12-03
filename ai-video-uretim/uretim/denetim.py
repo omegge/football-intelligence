@@ -17,6 +17,8 @@ def kayit(alan, ad, durum, detay):
 
 def yol(d, anahtar):
     for k in anahtar.split("."):
+        if isinstance(d, dict) and k not in d and "deger" in d:
+            d = d["deger"]
         d = d[int(k)] if isinstance(d, list) else d[k]
     return d["deger"] if isinstance(d, dict) and "deger" in d else d
 

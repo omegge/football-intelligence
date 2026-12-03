@@ -141,7 +141,7 @@ export const DuzlemSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 export const YapiSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 10);
   const zb = useContext(ZamanBaglam);
-  const x0 = 220, x1 = 1700, y0 = 860, yUst = 300, tauMax = 2.6;
+  const x0 = 220, x1 = 1700, y0 = 740, yUst = 250, tauMax = 2.6;
   const X = (r: number) => x0 + ((r - IC) / (DIS - IC)) * (x1 - x0);
   const Y = (tau: number) => y0 - (tau / tauMax) * (y0 - yUst);
   const ad = (a: string) => (a === "Cassini" ? t(dil, "Cassini Division", "Cassini boşluğu") : t(dil, `${a} ring`, `${a} halkası`));
@@ -441,12 +441,12 @@ export const GunduzSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 export const SinirSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 10);
   const dis = M.gorunurluk_siniri_enlem.dis.deger, ic = M.gorunurluk_siniri_enlem.ic.deger;
-  const y0 = 560, ky = 5.2; // piksel/derece
+  const y0 = 520, ky = 4.6; // piksel/derece
   const Y = (e: number) => y0 - e * ky;
   const kus = [
-    { a: ic, b: dis, renk: tema.sinif.OLCEKLEME, ad: t(dil, "outer part only", "yalnızca dış kısım"), g: 0.15 },
-    { a: -ic, b: ic, renk: tema.sinif.SAYISAL, ad: t(dil, "whole width can be seen", "bütün genişlik görülebilir"), g: 0.35 },
-    { a: dis, b: 90, renk: "#ff6b6b", ad: t(dil, "no ring in the sky", "gökte halka yok"), g: 0.55 },
+    { a: ic, b: dis, renk: tema.sinif.OLCEKLEME, ad: t(dil, "outer part only", "yalnızca dış kısım"), g: 0.02 },
+    { a: -ic, b: ic, renk: tema.sinif.SAYISAL, ad: t(dil, "whole width can be seen", "bütün genişlik görülebilir"), g: 0.08 },
+    { a: dis, b: 90, renk: "#ff6b6b", ad: t(dil, "no ring in the sky", "gökte halka yok"), g: 0.14 },
   ];
   const sehirler = Object.entries(M.sehirler) as [string, { enlem: number }][];
   return (
@@ -562,7 +562,7 @@ export const TabloSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
       <div style={{ position: "absolute", left: 110, top: 70 }}>
-        <div style={{ fontFamily: BASLIK, fontSize: 40, fontWeight: 600, color: tema.metin }}>{t(dil, "Direct sunlight lost on the winter solstice", "Kış gündönümünde kaybolan doğrudan güneş ışığı")}</div>
+        <div style={{ fontFamily: BASLIK, fontSize: 40, fontWeight: 600, color: tema.metin, maxWidth: 1150 }}>{t(dil, "Direct sunlight lost on the winter solstice", "Kış gündönümünde kaybolan doğrudan güneş ışığı")}</div>
         <div style={{ fontFamily: BASLIK, fontSize: 24, color: tema.ikincil, marginTop: 6 }}>{t(dil, "Whole-day total · bar = low–high ring density · southern cities: June solstice", "Bütün günün toplamı · çubuk = düşük–yüksek halka yoğunluğu · güney şehirleri: Haziran gündönümü")}</div>
       </div>
       <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
@@ -590,8 +590,8 @@ export const TabloSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
           );
         })}
       </svg>
-      <div style={{ position: "absolute", right: 110, bottom: 215, textAlign: "right" }}>
-        <div style={{ fontFamily: BASLIK, fontSize: 22, color: tema.ikincil, marginBottom: 8, maxWidth: 820 }}>{t(dil, "Direct sunlight only · sky-scattered light and light reflected by the ring not included", "Yalnızca doğrudan güneş ışığı · gökyüzünün saçtığı ve halkanın yansıttığı ışık dahil değil")}</div>
+      <div style={{ position: "absolute", right: 110, top: 70, textAlign: "right" }}>
+        <div style={{ fontFamily: BASLIK, fontSize: 22, color: tema.ikincil, marginBottom: 8, maxWidth: 520 }}>{t(dil, "Direct sunlight only · sky-scattered light and light reflected by the ring not included", "Yalnızca doğrudan güneş ışığı · gökyüzünün saçtığı ve halkanın yansıttığı ışık dahil değil")}</div>
         <SinifRozeti sinif="SAYISAL" dil={dil} tema={tema} />
       </div>
     </AbsoluteFill>
@@ -688,7 +688,7 @@ export const NasilU2Sahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
       </div>
       <div style={{ position: "absolute", left: 120, top: 160, width: 1700 }}>
         {liste.map((x, i) => {
-          const a = sure * 0.05 + i * ((sure * 0.65) / liste.length);
+          const a = 4 + i * ((sure * 0.45) / liste.length);
           return (
             <div key={i} style={{ display: "flex", gap: 18, fontFamily: MONO, fontSize: 20, lineHeight: "37px", opacity: giris(f, a, 8), color: tema.metin }}>
               <span style={{ color: x.gecti ? "#9be38f" : "#ff6b6b", width: 28 }}>{x.gecti ? "✓" : "✗"}</span>
