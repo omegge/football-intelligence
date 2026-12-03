@@ -12,29 +12,29 @@ import { DUNYA_DOKU, useDokularHazir } from "../../kit/uzay/dokular";
 import { Yildizlar } from "../../kit/uzay/Yildizlar";
 import { BANTLAR, EGIM, M, METIN, R_KM, sayi, SahneProps, sehir, Sehir } from "./ortak";
 
-const kis = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const kis = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 /** Bölümün kelime zamanlaması: sahneler görüntüyü anlatımla eşlemek için kullanır (ör. şehir adı söylenince panel değişir). */
 type ZB = { kelimeler: { k: string; bas: number; son: number }[]; bas_sn: number; fps: number };
 export const ZamanBaglam = createContext<ZB | null>(null);
-const sade = (x: string) => x.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z]/g, "");
+export const sade = (x: string) => x.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z]/g, "");
 /** Bölüm içinde, verilen köklerden biriyle başlayan ilk kelimenin kare numarası (yoksa null). */
-const kelimeKaresi = (b: ZB | null, kokler: string[], sure: number) => {
+export const kelimeKaresi = (b: ZB | null, kokler: string[], sure: number) => {
   if (!b) return null;
   const w = b.kelimeler.find((x) => x.bas >= b.bas_sn - 0.05 && x.bas < b.bas_sn + sure / b.fps && kokler.some((k) => sade(x.k).startsWith(k)));
   return w ? Math.round((w.bas - b.bas_sn) * b.fps) : null;
 };
-const E = (EGIM * Math.PI) / 180;
-const IC = BANTLAR[0].ic, DIS = BANTLAR[BANTLAR.length - 1].dis;
+export const E = (EGIM * Math.PI) / 180;
+export const IC = BANTLAR[0].ic, DIS = BANTLAR[BANTLAR.length - 1].dis;
 
-const Uzay: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+export const Uzay: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { width, height } = useVideoConfig();
   const hazir = useDokularHazir([DUNYA_DOKU]);
   if (!hazir) return null;
   return <ThreeCanvas width={width} height={height}>{children}</ThreeCanvas>;
 };
 
-const Etiket: React.FC<{ ust: string; deger: React.ReactNode; alt?: string; sinif: Sinif; dil: string; tema: Tema; giris: number; stil?: React.CSSProperties; boy?: number }> = ({
+export const Etiket: React.FC<{ ust: string; deger: React.ReactNode; alt?: string; sinif: Sinif; dil: string; tema: Tema; giris: number; stil?: React.CSSProperties; boy?: number }> = ({
   ust, deger, alt, sinif, dil, tema, giris, stil, boy = 64,
 }) => {
   const f = useCurrentFrame();
@@ -50,7 +50,7 @@ const Etiket: React.FC<{ ust: string; deger: React.ReactNode; alt?: string; sini
 };
 
 /** Yerden gökyüzü: ufuk sahnesi + hesaplanan halka kemeri. */
-const Gok: React.FC<{ ad: Sehir; dek: number; saat: number; azMerkez: number; k: number; ak: number; golgeEtiketi?: string }> = ({ ad, dek, saat, azMerkez, k, ak, golgeEtiketi }) => (
+export const Gok: React.FC<{ ad: Sehir; dek: number; saat: number; azMerkez: number; k: number; ak: number; golgeEtiketi?: string }> = ({ ad, dek, saat, azMerkez, k, ak, golgeEtiketi }) => (
   <UfukSahnesi ayX={0} ayY={0} ayCap={0} alacakaranlik={ak} ayYok tohum={ad.length}
     gokKatmani={<HalkaGokyuzu enlem={sehir(ad).enlem} dek={dek} saat={saat} bantlar={BANTLAR} azMerkez={azMerkez} k={k} golgeEtiketi={golgeEtiketi} />} />
 );

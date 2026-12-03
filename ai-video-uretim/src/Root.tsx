@@ -13,6 +13,8 @@ import { Dikey, dikeyMetadata, DikeyProps } from "./projeler/u1/Dikey";
 import { U2Pilot, u2Metadata, U2Props } from "./projeler/u2/Pilot";
 import z2En from "./projeler/u2/zamanlama_en.json";
 import z2Tr from "./projeler/u2/zamanlama_tr.json";
+import z2TamEn from "./projeler/u2/zamanlama_tam_en.json";
+import z2TamTr from "./projeler/u2/zamanlama_tam_tr.json";
 
 // U1 test klibi: 15 sn (450 kare). Seslendirme henüz yok.
 const AyTestKlibi: React.FC = () => (
@@ -43,6 +45,10 @@ export const RemotionRoot: React.FC = () => {
       defaultProps={{ zamanlama: z2En as Zamanlama, altyazi: true } satisfies U2Props} />
     <Composition id="U2PilotTR" component={U2Pilot} calculateMetadata={u2Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
       defaultProps={{ zamanlama: z2Tr as Zamanlama, altyazi: true } satisfies U2Props} />
+    <Composition id="U2TamEN" component={U2Pilot} calculateMetadata={u2Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: z2TamEn as Zamanlama, altyazi: true } satisfies U2Props} />
+    <Composition id="U2TamTR" component={U2Pilot} calculateMetadata={u2Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: z2TamTr as Zamanlama, altyazi: true } satisfies U2Props} />
     <Composition id="KitTest" component={KitTest} durationInFrames={4} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     <Composition id="AyYariMesafeTest" component={AyTestKlibi} durationInFrames={450} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     </>

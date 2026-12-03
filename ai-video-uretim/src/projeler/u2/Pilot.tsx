@@ -5,6 +5,7 @@ import { TEMALAR } from "../../kit/stil";
 import { Kunye } from "../../kit/hud";
 import { Zamanlama } from "./ortak";
 import { SAHNE_U2, ZamanBaglam } from "./Sahneler";
+import { SAHNE_U2_TAM } from "./Sahneler3";
 
 export type U2Props = { zamanlama: Zamanlama; altyazi: boolean };
 
@@ -19,7 +20,7 @@ export const U2Pilot: React.FC<U2Props> = ({ zamanlama, altyazi }) => {
   return (
     <AbsoluteFill style={{ backgroundColor: tema.zemin }}>
       {zamanlama.bolumler.map((b) => {
-        const S = SAHNE_U2[b.sahne ?? b.id];
+        const S = SAHNE_U2_TAM[b.sahne ?? b.id] ?? SAHNE_U2[b.sahne ?? b.id];
         return (
           <Sequence key={b.id} from={Math.round(b.bas_sn * fps)} durationInFrames={Math.round(b.sure_sn * fps)} name={b.id}>
             <ZamanBaglam.Provider value={{ kelimeler: zamanlama.kelimeler, bas_sn: b.bas_sn, fps }}>
