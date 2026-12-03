@@ -51,7 +51,7 @@ export const OlcekSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
     ["GORSEL", "for your eyes, not a measurement", "görsel amaçlı, ölçüm değil"],
   ];
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <svg width="100%" height="100%" style={{ position: "absolute", inset: 0, opacity: 1 - 0.75 * etiketGor }}>
         <defs>
           <radialGradient id="sat" cx="40%" cy="35%"><stop offset="0%" stopColor="#f1dcae" /><stop offset="100%" stopColor="#9c7d4c" /></radialGradient>
@@ -106,7 +106,7 @@ export const DuzlemSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const halkaGor = interpolate(f, [sure * 0.45, sure * 0.62], [0, 1], kis);
   const yorungeler = [0.55, -0.4, 0.3, -0.6, 0.45];
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <Uzay>
         <Kamera {...kam} />
         <Yildizlar />
@@ -151,7 +151,7 @@ export const YapiSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
     return k ?? Math.round(sure * (0.1 + i * 0.18));
   };
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
         <line x1={x0} y1={y0} x2={x1} y2={y0} stroke={tema.cizgi} strokeWidth={2} />
         <line x1={x0} y1={y0} x2={x0} y2={yUst - 20} stroke={tema.cizgi} strokeWidth={2} />
@@ -194,7 +194,7 @@ export const KutleSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const us = (x: number) => Math.floor(Math.log10(x));
   const pxKm = 3.2; // buz topu ölçeği (piksel/km)
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
         <g opacity={1 - sik}><HalkaSvg cx={960} cy={600} olcek={180 * (1 - 0.6 * sik)} basiklik={0.9} /></g>
         <g opacity={sik}>
@@ -234,7 +234,7 @@ export const RocheSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const rocheG = interpolate(f, [sure * 0.45, sure * 0.55], [0, 1], kis);
   const parca = interpolate(f, [sure * 0.1, sure * 0.4], [0, 1], kis);
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
         <HalkaUstten cx={cx} cy={cy} s={s} />
         <circle cx={cx} cy={cy} r={R_KM * s} fill="#2f6fd6" />
@@ -271,7 +271,7 @@ export const KomsularSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const egikG = interpolate(f, [sure * 0.62, sure * 0.7], [0, 1], kis);
   const nok = (f / 30) * 0.9;
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
         <HalkaUstten cx={cx} cy={cy} s={s} />
         <circle cx={cx} cy={cy} r={R_KM * s} fill="#2f6fd6" />
@@ -313,7 +313,7 @@ export const HizSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   });
   const dunyaA = (2 * Math.PI * saat) / 23.934;
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
         <HalkaUstten cx={cx} cy={cy} s={s} />
         {parcalar.map((p, i) => (
@@ -394,7 +394,7 @@ export const Sehirler12Sahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => 
   });
   const bitis = (i: number) => (i + 1 < bas.length ? bas[i + 1] : sure);
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       {PANELLER.map((p, i) => {
         const parca = Math.max(20, bitis(i) - bas[i]);
         const yerel = f - bas[i];
@@ -450,7 +450,7 @@ export const SinirSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   ];
   const sehirler = Object.entries(M.sehirler) as [string, { enlem: number }][];
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
         {[...kus, { ...kus[0], a: -dis, b: -ic }, { ...kus[2], a: -90, b: -dis }].map((k, i) => {
           const g = interpolate(f, [sure * k.g, sure * k.g + 10], [0, 1], kis);
@@ -534,7 +534,7 @@ export const GolgeTamSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   ], 0.004);
   const bant = M.kis_gundonumu_ogle_golge_bandi.deger;
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <Uzay>
         <Kamera {...kam} />
         <Yildizlar />
@@ -560,7 +560,7 @@ export const TabloSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const kokler: Record<string, string[]> = { Istanbul: ["istanbul"], "New York": ["new"], Tokyo: ["tokyo"], "Mexico City": ["mexico", "meksiko"], Cairo: ["cairo", "kahire"], London: ["london", "londra"], Moscow: ["moscow", "moskova"], Sydney: ["sydney", "sidney"], "Buenos Aires": ["buenos"], Quito: ["quito", "kito"], Singapore: ["singap"] };
   const anKare = (ad: string, i: number) => kelimeKaresi(zb, kokler[ad] ?? [ad.toLowerCase()], sure) ?? Math.round(sure * (0.05 + i * 0.06));
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <div style={{ position: "absolute", left: 110, top: 70 }}>
         <div style={{ fontFamily: BASLIK, fontSize: 40, fontWeight: 600, color: tema.metin, maxWidth: 1150 }}>{t(dil, "Direct sunlight lost on the winter solstice", "Kış gündönümünde kaybolan doğrudan güneş ışığı")}</div>
         <div style={{ fontFamily: BASLIK, fontSize: 24, color: tema.ikincil, marginTop: 6 }}>{t(dil, "Whole-day total · bar = low–high ring density · southern cities: June solstice", "Bütün günün toplamı · çubuk = düşük–yüksek halka yoğunluğu · güney şehirleri: Haziran gündönümü")}</div>
@@ -611,7 +611,7 @@ export const EkinoksSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
     { kare: sure, konum: [5.2, 2.6, 1.6], hedef: [0, 0.1, 0], fov: 33 },
   ], 0.003);
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <Uzay>
         <Kamera {...kam} />
         <Yildizlar />
@@ -633,7 +633,7 @@ export const ModellenmeyenU2Sahnesi: React.FC<SahneProps> = ({ sure, dil, tema }
     t(dil, "Exact night-time brightness (illustration only)", "Gecenin tam parlaklığı (yalnızca canlandırma)"),
   ];
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <Uzay>
         <Kamera konum={[-3.4, 1.6, 4.2]} hedef={[0, 0, 0]} fov={38} />
         <Yildizlar parlaklik={0.6} />
@@ -682,7 +682,7 @@ export const NasilU2Sahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const liste = (testler as { test: string; gecti: boolean; detay: string }[]);
   const gecen = liste.filter((x) => x.gecti).length;
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <div style={{ position: "absolute", left: 120, top: 80, fontFamily: BASLIK, fontSize: 40, fontWeight: 700, color: tema.metin }}>
         {t(dil, "Model tests against independent references", "Modellerin bağımsız referans testleri")} · <span style={{ color: "#9be38f" }}>{gecen}/{liste.length}</span>
       </div>
@@ -713,7 +713,7 @@ export const Kapanis3Sahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   ];
   const sonG = interpolate(f, [sure * 0.62, sure * 0.75], [0, 1], kis);
   return (
-    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
+    <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin, scale: `${1 + (0.035 * f) / sure}` }}>
       <AbsoluteFill style={{ opacity: 1 - 0.75 * sonG }}>
         {ucler.map((c, i) => (
           <div key={c.ad} style={{ position: "absolute", left: i * sutun, top: 0, width: sutun, height: "100%", overflow: "hidden", opacity: giris(f, sure * (0.04 + i * 0.12)), borderRight: i < 2 ? "2px solid rgba(5,7,12,1)" : undefined }}>
