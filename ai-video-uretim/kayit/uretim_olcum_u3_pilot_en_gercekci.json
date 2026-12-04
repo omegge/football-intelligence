@@ -2,52 +2,64 @@
  "asamalar": [
   {
    "asama": "tts",
-   "duvar_sn": 4288.3,
-   "cpu_sn": 290.0,
-   "tepe_rss_mb_cocuk": 1764
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 0
   },
   {
    "asama": "tts_kalite_kapisi",
-   "duvar_sn": 39.4,
-   "cpu_sn": 54.3,
-   "tepe_rss_mb_cocuk": 1764
+   "duvar_sn": 0.7,
+   "cpu_sn": 0.6,
+   "tepe_rss_mb_cocuk": 52
   },
   {
    "asama": "zamanlama_ve_birlestirme",
    "duvar_sn": 1.0,
    "cpu_sn": 0.9,
-   "tepe_rss_mb_cocuk": 1764
+   "tepe_rss_mb_cocuk": 76
   },
   {
    "asama": "whisper_hizalama",
-   "duvar_sn": 39.1,
-   "cpu_sn": 52.4,
-   "tepe_rss_mb_cocuk": 1764
+   "duvar_sn": 42.5,
+   "cpu_sn": 56.4,
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "altyazi_esleme",
    "duvar_sn": 0.0,
    "cpu_sn": 0.0,
-   "tepe_rss_mb_cocuk": 1764
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "muzik_sfx",
-   "duvar_sn": 8.6,
-   "cpu_sn": 8.6,
-   "tepe_rss_mb_cocuk": 1764
+   "duvar_sn": 8.4,
+   "cpu_sn": 8.4,
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "miks_loudness",
-   "duvar_sn": 8.4,
-   "cpu_sn": 7.9,
-   "tepe_rss_mb_cocuk": 1764
+   "duvar_sn": 9.2,
+   "cpu_sn": 8.5,
+   "tepe_rss_mb_cocuk": 814
+  },
+  {
+   "asama": "render",
+   "duvar_sn": 297.2,
+   "cpu_sn": 155.9,
+   "tepe_rss_mb_cocuk": 814
+  },
+  {
+   "asama": "mux",
+   "duvar_sn": 4.2,
+   "cpu_sn": 4.3,
+   "tepe_rss_mb_cocuk": 814
   }
  ],
  "kimlik": "u3_pilot_en",
  "dil": "en",
  "motor": "kokoro",
  "ses": "bm_lewis",
- "basla": "2026-12-04T00:04:23",
+ "basla": "2026-12-04T01:17:36",
  "tts_kalite": {
   "kanca": [
    {
@@ -146,12 +158,14 @@
    }
   ]
  },
+ "tts_yeniden_kullanildi": true,
  "tempo": 1.0,
  "ses_olcum": {
   "lufs": -14.0,
   "tepe_dbfs": -1.5,
   "lra": 3.6
  },
- "toplam_duvar_sn": 4384.8,
+ "cikti": "out/u3_pilot_en/u3_pilot_en_gercekci.mp4",
+ "toplam_duvar_sn": 363.3,
  "video_sn": 89.0
 }
