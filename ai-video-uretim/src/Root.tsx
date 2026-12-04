@@ -22,6 +22,9 @@ import z3TamEn from "./projeler/u3/zamanlama_tam_en.json";
 import z3TamTr from "./projeler/u3/zamanlama_tam_tr.json";
 import z3En from "./projeler/u3/zamanlama_en.json";
 import z3Tr from "./projeler/u3/zamanlama_tr.json";
+import { U4Pilot, u4Metadata, U4Props } from "./projeler/u4/Pilot";
+import z4En from "./projeler/u4/zamanlama_en.json";
+import z4Tr from "./projeler/u4/zamanlama_tr.json";
 
 // U1 test klibi: 15 sn (450 kare). Seslendirme henüz yok.
 const AyTestKlibi: React.FC = () => (
@@ -66,6 +69,10 @@ export const RemotionRoot: React.FC = () => {
       defaultProps={{ zamanlama: z3TamEn as Zamanlama, altyazi: true } satisfies U3Props} />
     <Composition id="U3TamTR" component={U3Tam} calculateMetadata={u3Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
       defaultProps={{ zamanlama: z3TamTr as Zamanlama, altyazi: true } satisfies U3Props} />
+    <Composition id="U4PilotEN" component={U4Pilot} calculateMetadata={u4Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: z4En as Zamanlama, altyazi: true } satisfies U4Props} />
+    <Composition id="U4PilotTR" component={U4Pilot} calculateMetadata={u4Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: z4Tr as Zamanlama, altyazi: true } satisfies U4Props} />
     <Composition id="KitTest" component={KitTest} durationInFrames={4} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     <Composition id="AyYariMesafeTest" component={AyTestKlibi} durationInFrames={450} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     </>

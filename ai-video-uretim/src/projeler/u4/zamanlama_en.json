@@ -1,0 +1,78 @@
+{
+ "dil": "en",
+ "fps": 30,
+ "toplam_sn": 84,
+ "bolumler": [
+  {
+   "id": "kanca",
+   "sahne": "kanca",
+   "baslik": null,
+   "no": null,
+   "bas_sn": 0,
+   "sure_sn": 12,
+   "ses_bas_sn": 0.5,
+   "ses_sure_sn": 11
+  },
+  {
+   "id": "kurallar",
+   "sahne": "kurallar",
+   "baslik": null,
+   "no": null,
+   "bas_sn": 12,
+   "sure_sn": 12,
+   "ses_bas_sn": 12.5,
+   "ses_sure_sn": 11
+  },
+  {
+   "id": "isik",
+   "sahne": "isik",
+   "baslik": null,
+   "no": null,
+   "bas_sn": 24,
+   "sure_sn": 12,
+   "ses_bas_sn": 24.5,
+   "ses_sure_sn": 11
+  },
+  {
+   "id": "yorunge",
+   "sahne": "yorunge",
+   "baslik": null,
+   "no": null,
+   "bas_sn": 36,
+   "sure_sn": 12,
+   "ses_bas_sn": 36.5,
+   "ses_sure_sn": 11
+  },
+  {
+   "id": "soguma",
+   "sahne": "soguma",
+   "baslik": null,
+   "no": null,
+   "bas_sn": 48,
+   "sure_sn": 12,
+   "ses_bas_sn": 48.5,
+   "ses_sure_sn": 11
+  },
+  {
+   "id": "sekiz",
+   "sahne": "sekiz",
+   "baslik": null,
+   "no": null,
+   "bas_sn": 60,
+   "sure_sn": 12,
+   "ses_bas_sn": 60.5,
+   "ses_sure_sn": 11
+  },
+  {
+   "id": "kapanis",
+   "sahne": "kapanis",
+   "baslik": null,
+   "no": null,
+   "bas_sn": 72,
+   "sure_sn": 12,
+   "ses_bas_sn": 72.5,
+   "ses_sure_sn": 11
+  }
+ ],
+ "kelimeler": []
+}

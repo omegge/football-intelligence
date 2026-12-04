@@ -1,0 +1,236 @@
+{
+ "id": "u4_pilot",
+ "baslik": "What If the Sun Vanished?",
+ "model_dosyasi": "src/veri/u4_modeller.json",
+ "kompozisyon": {
+  "en": "U4PilotEN",
+  "tr": "U4PilotTR"
+ },
+ "zamanlama_dosyasi": "src/projeler/u4/zamanlama_{dil}.json",
+ "bolumler": [
+  {
+   "id": "kanca",
+   "sahne": "kanca",
+   "muzik_yogunluk": 0.35,
+   "sfx": [
+    {
+     "tur": "riser",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "The Sun just vanished. For eight minutes and nineteen seconds, nobody on Earth would notice.",
+    "altyazi": "The Sun just vanished. For 8 min 19 s, nobody on Earth would notice."
+   },
+   "tr": {
+    "ses": "Güneş az önce yok oldu. Sekiz dakika on dokuz saniye boyunca, Dünya'da kimse fark etmezdi.",
+    "altyazi": "Güneş az önce yok oldu. 8 dk 19 sn boyunca Dünya'da kimse fark etmezdi."
+   },
+   "iddialar": [
+    {
+     "anahtar": "isik_dk_sn",
+     "deger": [
+      8,
+      19
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "kurallar",
+   "sahne": "kurallar",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "The rules: the Sun disappears, its light and its gravity, in an instant. That is impossible. But what follows can be calculated, and every number is labelled.",
+    "altyazi": "The rules: the Sun disappears, its light and its gravity, in an instant. That is impossible. But what follows can be calculated, and every number is labelled."
+   },
+   "tr": {
+    "ses": "Kurallar: Güneş, ışığı ve çekimiyle birlikte bir anda yok oluyor. Bu imkânsız. Ama sonrası hesaplanabilir ve her sayı etiketli.",
+    "altyazi": "Kurallar: Güneş, ışığı ve çekimiyle birlikte bir anda yok oluyor. Bu imkânsız. Ama sonrası hesaplanabilir ve her sayı etiketli."
+   },
+   "iddialar": [
+    {
+     "anahtar": "isik_suresi_sn",
+     "deger": 499.0,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "isik",
+   "sahne": "isik",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "The last sunlight reaches us, and the sky goes dark. The Moon follows about a second later. Jupiter keeps shining for more than an hour, on light already on its way.",
+    "altyazi": "The last sunlight reaches us, and the sky goes dark. The Moon follows about a second later. Jupiter keeps shining for more than an hour, on light already on its way."
+   },
+   "tr": {
+    "ses": "Son güneş ışığı bize ulaşıyor ve gökyüzü kararıyor. Ay yaklaşık bir saniye sonra sönüyor. Jüpiter ise yolda olan ışıkla bir saatten uzun süre parlamaya devam ediyor.",
+    "altyazi": "Son güneş ışığı bize ulaşıyor ve gökyüzü kararıyor. Ay yaklaşık bir saniye sonra sönüyor. Jüpiter ise yolda olan ışıkla bir saatten uzun süre parlamaya devam ediyor."
+   },
+   "iddialar": [
+    {
+     "anahtar": "ay_karartma_sn",
+     "deger": 1.3,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "gezegen_karartma_dk.Jüpiter",
+     "deger": [
+      69.9,
+      86.6
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "yorunge",
+   "sahne": "yorunge",
+   "muzik_yogunluk": 0.32,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Gravity's change also travels at the speed of light. Then Earth stops curving, and flies off in a straight line, at almost thirty kilometres per second. The Moon comes with us.",
+    "altyazi": "Gravity's change also travels at the speed of light. Then Earth stops curving, and flies off in a straight line, at almost 30 km/s. The Moon comes with us."
+   },
+   "tr": {
+    "ses": "Çekimdeki değişim de ışık hızında yayılıyor. Sonra Dünya kıvrılmayı bırakıp düz bir çizgide, saniyede yaklaşık otuz kilometreyle uzaklaşıyor. Ay da bizimle geliyor.",
+    "altyazi": "Çekimdeki değişim de ışık hızında yayılıyor. Sonra Dünya kıvrılmayı bırakıp düz bir çizgide, saniyede yaklaşık 30 km ile uzaklaşıyor. Ay da bizimle geliyor."
+   },
+   "iddialar": [
+    {
+     "anahtar": "yorunge_hizi_kms",
+     "deger": 29.78,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "hill_km",
+     "deger": 1500000,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "soguma",
+   "sahne": "soguma",
+   "muzik_yogunluk": 0.32,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Then the cold. In our rough model, land drops below freezing in about nine days, and the global average in about a month. After one year, it is between minus twenty-seven and minus ninety-eight degrees, depending on how deep the oceans mix.",
+    "altyazi": "Then the cold. In our rough model, land drops below freezing in about 9 days, and the global average in about a month. After one year, it is between −27 and −98 °C, depending on how deep the oceans mix."
+   },
+   "tr": {
+    "ses": "Sonra soğuk geliyor. Kaba modelimizde kara yaklaşık dokuz günde, küresel ortalama yaklaşık bir ayda donma noktasının altına iniyor. Bir yıl sonra okyanusların ne kadar derin karıştığına bağlı olarak eksi yirmi yedi ile eksi doksan sekiz derece arasında.",
+    "altyazi": "Sonra soğuk geliyor. Kaba modelimizde kara yaklaşık 9 günde, küresel ortalama yaklaşık bir ayda donma noktasının altına iniyor. Bir yıl sonra, okyanusların ne kadar derin karıştığına bağlı olarak −27 ile −98 °C arasında."
+   },
+   "iddialar": [
+    {
+     "anahtar": "kara_donma_gun",
+     "deger": 8.9,
+     "sinif": "KABA"
+    },
+    {
+     "anahtar": "kuresel_donma_gun",
+     "deger": 34,
+     "sinif": "KABA"
+    },
+    {
+     "anahtar": "kuresel_C_H200.1_yil",
+     "deger": -27,
+     "sinif": "KABA"
+    },
+    {
+     "anahtar": "kuresel_C_H30.1_yil",
+     "deger": -98,
+     "sinif": "KABA"
+    }
+   ]
+  },
+  {
+   "id": "sekiz",
+   "sahne": "sekiz",
+   "muzik_yogunluk": 0.32,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "After eight years, we are seven and a half billion kilometres out, past the orbit of Pluto. The surface is near minus one hundred and forty degrees, and the oceans are under about twenty metres of ice.",
+    "altyazi": "After eight years, we are 7.5 billion km out, past the orbit of Pluto. The surface is near −140 °C, and the oceans are under about 20 m of ice."
+   },
+   "tr": {
+    "ses": "Sekiz yıl sonra yedi buçuk milyar kilometre uzaktayız, Plüton'un yörüngesini geçmişiz. Yüzey eksi yüz kırk derece civarında, okyanuslar yaklaşık yirmi metre buzun altında.",
+    "altyazi": "Sekiz yıl sonra 7,5 milyar km uzaktayız, Plüton'un yörüngesini geçmişiz. Yüzey −140 °C civarında, okyanuslar yaklaşık 20 m buzun altında."
+   },
+   "iddialar": [
+    {
+     "anahtar": "uzaklik_8yil_milyar_km",
+     "deger": 7.5,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "gecis_gun.Plüton",
+     "deger": 2295,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "kuresel_C.8_yil",
+     "deger": -143,
+     "sinif": "KABA"
+    },
+    {
+     "anahtar": "buz_m.8_yil",
+     "deger": 20.1,
+     "sinif": "KABA"
+    }
+   ]
+  },
+  {
+   "id": "kapanis",
+   "sahne": "kapanis",
+   "muzik_yogunluk": 0.4,
+   "sfx": [],
+   "en": {
+    "ses": "Below the ice, Earth's own heat, three thousand seven hundred times weaker than sunlight, still keeps the deep ocean liquid. And Earth keeps spinning, with no sunrise, ever again.",
+    "altyazi": "Below the ice, Earth's own heat, 3,700 times weaker than sunlight, still keeps the deep ocean liquid. And Earth keeps spinning, with no sunrise, ever again."
+   },
+   "tr": {
+    "ses": "Buzun altında, güneş ışığından üç bin yedi yüz kat zayıf olan Dünya'nın kendi ısısı, derin okyanusu hâlâ sıvı tutuyor. Ve Dünya dönmeye devam ediyor; bir daha hiç gün doğmadan.",
+    "altyazi": "Buzun altında, güneş ışığından 3.700 kat zayıf olan Dünya'nın kendi ısısı derin okyanusu hâlâ sıvı tutuyor. Ve Dünya dönmeye devam ediyor; bir daha hiç gün doğmadan."
+   },
+   "iddialar": [
+    {
+     "anahtar": "gunes_jeotermal_kat",
+     "deger": 3700,
+     "sinif": "ANALITIK"
+    }
+   ]
+  }
+ ],
+ "not": "U4 pilotu. Sayılar hesap/u4_modeller.py çıktısından (testler 15/15). OLCUM: NASA fact sheet'ler; Wikipedia (erişim 2026-12-04). Soğuma sayıları KABA model; yıl 1 değeri okyanus karışık katmanına çok duyarlı, aralık verilir. Biyoloji modellenmez."
+}

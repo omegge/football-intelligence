@@ -252,7 +252,8 @@ def hepsi():
         "okyanus_ort_derinlik_km": dict(deger=3.7, sinif="OLCUM"),
         "seri": dict(deger=dict(gun=[round(x / 86400, 3) for x in K["t"][::12]], kuresel=[round(x - 273.15, 1) for x in K["kuresel"][::12]],
                                 kara=[round(x - 273.15, 1) for x in K["kara"][::12]], okyanus=[round(x - 273.15, 1) for x in K["okyanus"][::12]],
-                                buz=[round(x, 2) for x in K["buz"][::12]]), sinif="KABA"),
+                                buz=[round(x, 2) for x in K["buz"][::12]],
+                                kuresel_H30=[round(x - 273.15, 1) for x in dusuk["kuresel"][::12]], kuresel_H200=[round(x - 273.15, 1) for x in yuksek["kuresel"][::12]]), sinif="KABA"),
     }
     return o
 
