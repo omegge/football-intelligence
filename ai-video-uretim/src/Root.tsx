@@ -16,6 +16,9 @@ import z2En from "./projeler/u2/zamanlama_en.json";
 import z2Tr from "./projeler/u2/zamanlama_tr.json";
 import z2TamEn from "./projeler/u2/zamanlama_tam_en.json";
 import z2TamTr from "./projeler/u2/zamanlama_tam_tr.json";
+import { U3Pilot, u3Metadata, U3Props } from "./projeler/u3/Pilot";
+import z3En from "./projeler/u3/zamanlama_en.json";
+import z3Tr from "./projeler/u3/zamanlama_tr.json";
 
 // U1 test klibi: 15 sn (450 kare). Seslendirme henüz yok.
 const AyTestKlibi: React.FC = () => (
@@ -51,6 +54,10 @@ export const RemotionRoot: React.FC = () => {
     <Composition id="U2TamTR" component={U2Pilot} calculateMetadata={u2Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
       defaultProps={{ zamanlama: z2TamTr as Zamanlama, altyazi: true } satisfies U2Props} />
     <Composition id="U2KucukResim" component={U2KucukResim} durationInFrames={1} fps={FPS} width={GENISLIK} height={YUKSEKLIK} defaultProps={{ dil: "en" as const }} />
+    <Composition id="U3PilotEN" component={U3Pilot} calculateMetadata={u3Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: z3En as Zamanlama, altyazi: true } satisfies U3Props} />
+    <Composition id="U3PilotTR" component={U3Pilot} calculateMetadata={u3Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: z3Tr as Zamanlama, altyazi: true } satisfies U3Props} />
     <Composition id="KitTest" component={KitTest} durationInFrames={4} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     <Composition id="AyYariMesafeTest" component={AyTestKlibi} durationInFrames={450} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     </>

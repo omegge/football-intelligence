@@ -14,7 +14,7 @@ if (typeof document !== "undefined") {
 export const BASLIK = "'Space Grotesk', sans-serif";
 export const MONO = "'JetBrains Mono', monospace";
 
-export type Sinif = "ANALITIK" | "SAYISAL" | "OLCEKLEME" | "GORSEL" | "OLCUM";
+export type Sinif = "ANALITIK" | "SAYISAL" | "OLCEKLEME" | "GORSEL" | "OLCUM" | "LITERATUR";
 
 /** Görsel kimlik temaları: aynı modüller, farklı tasarım dilleri. */
 export const TEMALAR = {
@@ -24,7 +24,7 @@ export const TEMALAR = {
     metin: "#eef3fa",
     ikincil: "#8e9bb0",
     cizgi: "rgba(238,243,250,0.55)",
-    sinif: { ANALITIK: "#eef3fa", SAYISAL: "#5fd4ff", OLCEKLEME: "#ffb547", GORSEL: "#8e9bb0", OLCUM: "#9be38f" } as Record<Sinif, string>,
+    sinif: { ANALITIK: "#eef3fa", SAYISAL: "#5fd4ff", OLCEKLEME: "#ffb547", GORSEL: "#8e9bb0", OLCUM: "#9be38f", LITERATUR: "#c9a8ff" } as Record<Sinif, string>,
   },
   stilize: {
     ad: "Stilize Harita",
@@ -32,12 +32,12 @@ export const TEMALAR = {
     metin: "#fdf6e3",
     ikincil: "#a9b6c8",
     cizgi: "rgba(253,246,227,0.7)",
-    sinif: { ANALITIK: "#fdf6e3", SAYISAL: "#7fe3ff", OLCEKLEME: "#ffc861", GORSEL: "#a9b6c8", OLCUM: "#a8f0a0" } as Record<Sinif, string>,
+    sinif: { ANALITIK: "#fdf6e3", SAYISAL: "#7fe3ff", OLCEKLEME: "#ffc861", GORSEL: "#a9b6c8", OLCUM: "#a8f0a0", LITERATUR: "#d6bcff" } as Record<Sinif, string>,
   },
 };
 export type Tema = (typeof TEMALAR)["olcum"];
 
 export const SINIF_ETIKET: Record<string, Record<Sinif, string>> = {
-  en: { ANALITIK: "CALCULATED", SAYISAL: "SIMULATED", OLCEKLEME: "ROUGH ESTIMATE", GORSEL: "ILLUSTRATION", OLCUM: "MEASURED" },
-  tr: { ANALITIK: "HESAPLANDI", SAYISAL: "SİMÜLE EDİLDİ", OLCEKLEME: "KABA TAHMİN", GORSEL: "CANLANDIRMA", OLCUM: "ÖLÇÜLDÜ" },
+  en: { ANALITIK: "CALCULATED", SAYISAL: "SIMULATED", OLCEKLEME: "ROUGH ESTIMATE", GORSEL: "ILLUSTRATION", OLCUM: "MEASURED", LITERATUR: "FROM LITERATURE" },
+  tr: { ANALITIK: "HESAPLANDI", SAYISAL: "SİMÜLE EDİLDİ", OLCEKLEME: "KABA TAHMİN", GORSEL: "CANLANDIRMA", OLCUM: "ÖLÇÜLDÜ", LITERATUR: "LİTERATÜR" },
 };

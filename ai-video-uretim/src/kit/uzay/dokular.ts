@@ -41,3 +41,4 @@ export const dokuAl = (yol: string): THREE.Texture | null => onbellek.get(yol) ?
 
 export const DUNYA_DOKU = "doku/dunya_bluemarble_2048.jpg";
 export const AY_DOKU = "doku/ay_lroc.jpg";
+export const JUPITER_DOKU = "doku/jupiter_prosedurel_2048.jpg";

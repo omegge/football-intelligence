@@ -118,7 +118,7 @@ def tepe_yogunlugu(beta, gamma_deg=90.0, H=H_REF):
     return beta * math.sin(math.radians(gamma_deg)) / H
 
 
-def giris_sayisal(v0, beta, gamma_deg=90.0, H=H_REF, dt=2e-5, h0=600e3):
+def giris_sayisal(v0, beta, gamma_deg=90.0, H=H_REF, dt=2e-5, h0=600e3, kayit=None):
     """Üstel (izotermal) atmosferde düz çizgi giriş; yerçekimi dahil. 1 bar düzeyi h=0. Döndürür: tepe a, h(tepe), süreler."""
     s = math.sin(math.radians(gamma_deg)); g = yuzey_cekimi()
     rho0 = yogunluk(1.0, T_1BAR)
@@ -131,6 +131,8 @@ def giris_sayisal(v0, beta, gamma_deg=90.0, H=H_REF, dt=2e-5, h0=600e3):
             amax, h_amax, t_amax = a, h, t
         if a > 10 * G0:
             t_10g += dt
+        if kayit is not None and (not kayit or abs(h - kayit[-1][0]) >= 1000):
+            kayit.append((h, a / G0, v))
         v += (-a + g * s) * dt; h -= v * s * dt; t += dt
         if a < g * 0.5 and t > t_amax > 0 and v < 2000:
             break
@@ -222,7 +224,24 @@ def hesapla():
                                  "70 kg, CdA 0,7 m²", "CdA ±%50 → ×0,8–1,2")
     s["metalik_H_km"] = sonuc(10000, "km (>)", "LITERATUR", "Wikipedia 'Atmosphere of Jupiter' (Guillot 1999 vd.)")
     s["metalik_H_yaricap_orani"] = sonuc(round(REF_METALIK_H_DERINLIK / R_EKV, 2), "R", "ANALITIK", "oran")
+    s["egriler"] = egriler()
     return s
+
+
+def egriler():
+    """Sahneler için çizim verisi (görselleştirme; iddia değil)."""
+    T = radyal_dusus_suresi(IO_A)
+    dus = []
+    for i in range(121):
+        tk = T * (1 - i / 120)
+        r = yaricap_kala(IO_A, tk) if tk > 0 else R_EKV
+        dus.append([round(T - tk, 1), round(r / R_EKV, 4), round(varis_hizi(IO_A, r) / 1e3, 3)])
+    vi = varis_hizi(IO_A); prof = {}
+    for ad, beta in (("insan", M_INSAN / CDA_INSAN), ("sonda", 4 * M_INSAN / CDA_INSAN)):
+        k = []; giris_sayisal(vi, beta, kayit=k, dt=1e-4)
+        prof[ad] = [[round(h / 1e3, 1), round(a, 1), round(v / 1e3, 3)] for h, a, v in k if -20e3 < h < 400e3]
+    ady = [[round(p, 3), round(derinlik_adyabat(p) / 1e3, 2), round(T_adyabat(p), 1)] for p in np.geomspace(1, 22, 40)]
+    return dict(dusus=dus, giris=prof, adyabat=ady)
 
 
 if __name__ == "__main__":
