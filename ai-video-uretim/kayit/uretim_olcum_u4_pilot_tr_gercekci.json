@@ -1,0 +1,343 @@
+{
+ "asamalar": [
+  {
+   "asama": "tts",
+   "duvar_sn": 756.7,
+   "cpu_sn": 1937.1,
+   "tepe_rss_mb_cocuk": 6732
+  },
+  {
+   "asama": "tts_kalite_kapisi",
+   "duvar_sn": 521.7,
+   "cpu_sn": 1749.7,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "zamanlama_ve_birlestirme",
+   "duvar_sn": 0.8,
+   "cpu_sn": 0.8,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "whisper_hizalama",
+   "duvar_sn": 27.6,
+   "cpu_sn": 58.9,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "altyazi_esleme",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "muzik_sfx",
+   "duvar_sn": 6.4,
+   "cpu_sn": 6.4,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "miks_loudness",
+   "duvar_sn": 6.2,
+   "cpu_sn": 6.2,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "render",
+   "duvar_sn": 218.4,
+   "cpu_sn": 107.2,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "mux",
+   "duvar_sn": 4.3,
+   "cpu_sn": 4.4,
+   "tepe_rss_mb_cocuk": 6740
+  }
+ ],
+ "kimlik": "u4_pilot_tr",
+ "dil": "tr",
+ "motor": "chatterbox",
+ "ses": "klon_lewis",
+ "basla": "2026-12-04T18:26:00",
+ "tts_kalite": {
+  "kanca": [
+   {
+    "cumle": "Güneş az önce yok oldu.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Güneş az önce yok oldu."
+     }
+    ]
+   },
+   {
+    "cumle": "Sekiz dakika on dokuz saniye boyunca, Dü",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Sekiz dakika on dokuz saniye boyunca dünyada kimse fark etmezdi."
+     }
+    ]
+   }
+  ],
+  "kurallar": [
+   {
+    "cumle": "Kurallar: Güneş, ışığı ve çekimiyle birl",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Kurallar, güneş, ışığı ve çekimiyle birlikte bir anda yok oluyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Bu imkânsız.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.5,
+      "duyulan": "Bu imkansız."
+     },
+     {
+      "tohum": 1,
+      "wer": 1.0,
+      "duyulan": "Bu in -counses."
+     },
+     {
+      "tohum": 2,
+      "wer": 1.0,
+      "duyulan": "Blin cancıs"
+     },
+     {
+      "tohum": 3,
+      "wer": 0.5,
+      "duyulan": "Bu imkansız."
+     }
+    ]
+   },
+   {
+    "cumle": "Ama sonrası hesaplanabilir ve her sayı e",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Ama sonrası hesaplanabilir ve her sayı etiketli."
+     }
+    ]
+   }
+  ],
+  "isik": [
+   {
+    "cumle": "Son güneş ışığı bize ulaşıyor ve gökyüzü",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Son güneş ışığı bize ulaşıyor ve gökyüzü kararıyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Ay yaklaşık bir saniye sonra sönüyor.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.2,
+      "duyulan": "Ay yaklaşık bir saniye sonra söylüyor."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0,
+      "duyulan": "ay yaklaşık bir saniye sonra sönüyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Jüpiter ise yolda olan ışıkla bir saatte",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.091,
+      "duyulan": "Cepiter ise yolda olan ışıkla bir saatten uzun süre parlamaya devam ediyor."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0,
+      "duyulan": "Jupiter ise yolda olan ışıkla bir saatten uzun süre parlamaya devam ediyor."
+     }
+    ]
+   }
+  ],
+  "yorunge": [
+   {
+    "cumle": "Çekimdeki değişim de ışık hızında yayılı",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "çekimdeki değişin de ışık hızında yayılıyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Sonra Dünya kıvrılmayı bırakıp düz bir ç",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.1,
+      "duyulan": "Sonra dünya kıvılmayı bırakıp düz bir çizgide, saniyede yaklaşık 30 kilometreyle uzaklaşıyor."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.2,
+      "duyulan": "Sonra dünya kıvrılmayı bırakıp düz bir çizgi de saniyede yaklaşık 30 kilometreyle uzaklaşıyor."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.2,
+      "duyulan": "Sonra dünya kıvrılmayı bırakıp düz bir çizgi de saniyede yaklaşık 30 kilometreyle uzaklaşıyor."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.2,
+      "duyulan": "Sonra dünya kıvrılmayı bırakıp düz bir çizgi de saniyede yaklaşık 30 kilometreyle uzaklaşıyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Ay da bizimle geliyor.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Ayda bizimle geliyor."
+     }
+    ]
+   }
+  ],
+  "soguma": [
+   {
+    "cumle": "Sonra soğuk geliyor.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.667,
+      "duyulan": "Sonrası o geliyor."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0,
+      "duyulan": "sonra soğuk geliyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Kaba modelimizde kara yaklaşık dokuz gün",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.077,
+      "duyulan": "Kaba modelimizde kara yaklaşık 9 günde kresel ortalama yaklaşık 1 ayda donma noktasının altına iniyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Bir yıl sonra okyanusların ne kadar deri",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Bir yıl sonra okyanusların ne kadar derin karıştığına bağlı olarak eksi 27 ile eksi 98 derece arasında."
+     }
+    ]
+   }
+  ],
+  "sekiz": [
+   {
+    "cumle": "Sekiz yıl sonra yedi buçuk milyar kilome",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.333,
+      "duyulan": "8 yıl sonra 7 ,5 milyar kilometre uzaktayız, Krypton 'un yörüngesini geçmişiz."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.222,
+      "duyulan": "8 yıl sonra 7 ,5 milyar kilometre uzaktayız. Prütonun yörüngesini geçmişiz."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.333,
+      "duyulan": "8 yıl sonra 7 ,5 milyar kilometre uzaktayız. Plutom 'un yörüngesini geçmişiz."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.333,
+      "duyulan": "8 yıl sonra 7 ,5 milyar kilometre uzaktayız, Puyuton 'un yörüngesini geçmişiz."
+     }
+    ]
+   },
+   {
+    "cumle": "Yüzey eksi yüz kırk derece civarında, ok",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.111,
+      "duyulan": "Yüzey Eksi 140 derece civarında, okyanuslar yaklaşık 20 metre buzum altında."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.111,
+      "duyulan": "Yüze eksi 140 derece civarında, okyanuslar yaklaşık 20 metre buzun altında."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.222,
+      "duyulan": "% -140 derece civarında, okyanuslar yaklaşık 20 metre buzun altında."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.0,
+      "duyulan": "Yüzey Eksi 140 derece civarında. Okyanuslar yaklaşık 20 metre buzun altında."
+     }
+    ]
+   }
+  ],
+  "kapanis": [
+   {
+    "cumle": "Buzun altında, güneş ışığından üç bin ye",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.067,
+      "duyulan": "Buzun altında, güneş ışığından 3700 kat zayıf olan dünyanın kendi ısısı derin okyanusu hala sıvı tutuyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Ve Dünya dönmeye devam ediyor; bir daha ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "ve dünya dönmeye devam ediyor. Bir daha hiç gün doğmadan."
+     }
+    ]
+   }
+  ]
+ },
+ "tempo": 1.15,
+ "ses_olcum": {
+  "lufs": -14.1,
+  "tepe_dbfs": -1.5,
+  "lra": 4.0
+ },
+ "cikti": "out/u4_pilot_tr/u4_pilot_tr_gercekci.mp4",
+ "toplam_duvar_sn": 1542.0,
+ "video_sn": 80.27
+}
