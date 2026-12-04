@@ -111,7 +111,7 @@
 | altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.6 (1792 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u4_tam_en/u4_tam_en.srt |
 | goruntu | Video-ses süre uyumu | GEÇTİ | video 874.10 sn / ses 874.10 sn |
-| goruntu | Siyah kare (>0,5 sn) | UYARI | [('91.1333', '91.8667'), ('95.4', '108.467'), ('170', '182.933'), ('188.8', '190.267'), ('209.467', '240.733')] |
-| goruntu | Donmuş görüntü (>2,5 sn) | UYARI | ['335.5', '376.9', '389.367', '422.7', '426.533'] |
+| goruntu | Siyah kare (>0,5 sn) | UYARI | [('91.1333', '91.8667'), ('95.4', '99.5333'), ('101.933', '103.667'), ('106.033', '107.933'), ('170', '183.067')] |
+| goruntu | Donmuş görüntü (>2,5 sn) | UYARI | ['256.033', '325.267', '335.5', '375', '389.633'] |
 | goruntu | Kare paftası | GEÇTİ | out/u4_tam_en/pafta.jpg (gözle incelenmeli) |
 | lisans | Varlık lisans manifesti | GEÇTİ | eksik: [] |

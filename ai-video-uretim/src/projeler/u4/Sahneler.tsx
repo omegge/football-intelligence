@@ -128,8 +128,8 @@ export const IsikSahnesi: React.FC<SahneProps & { tam?: boolean }> = ({ sure, di
   const tick = [[1, "1 s"], [60, "1 min"], [600, "10 min"], [3600, "1 h"], [6 * 3600, "6 h"]] as [number, string][];
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
-      <Yazi x={G.x} y={120} boy={30} renk={tema.metin}>{t(dil, "Goes dark, counted from the moment Earth goes dark", "Kararma anı, Dünya'nın karardığı andan itibaren")}</Yazi>
-      <Rozet sinif="ANALITIK" dil={dil} tema={tema} stil={{ left: G.x, top: 168 }} />
+      <Yazi x={G.x} y={120} boy={30} renk={tema.metin} o={tam ? ac(f, 84) : 1}>{t(dil, "Goes dark, counted from the moment Earth goes dark", "Kararma anı, Dünya'nın karardığı andan itibaren")}</Yazi>
+      <Rozet sinif="ANALITIK" dil={dil} tema={tema} stil={{ left: G.x, top: 168 }} o={tam ? ac(f, 84) : 1} />
       <svg width={1920} height={1080} style={{ position: "absolute" }}>
         <line x1={G.x} y1={G.y + 640} x2={G.x + G.w} y2={G.y + 640} stroke={tema.cizgi} strokeWidth={1.5} />
         {tick.map(([s, l]) => (
@@ -154,7 +154,7 @@ export const IsikSahnesi: React.FC<SahneProps & { tam?: boolean }> = ({ sure, di
           );
         })}
       </svg>
-      <Yazi x={G.x} y={G.y + 710} boy={21} renk={tema.ikincil}>{t(dil, "Range: planet nearest to us (opposition) → behind the Sun (conjunction). Log time scale.", "Aralık: gezegen bize en yakın (karşı konum) → Güneş'in arkasında (kavuşum). Logaritmik zaman ekseni.")}</Yazi>
+      <Yazi x={tam ? G.x + 210 : G.x} y={tam ? 172 : G.y + 710} boy={21} renk={tema.ikincil} o={tam ? ac(f, 84) : 1}>{t(dil, "Range: planet nearest to us (opposition) → behind the Sun (conjunction). Log time scale.", "Aralık: gezegen bize en yakın (karşı konum) → Güneş'in arkasında (kavuşum). Logaritmik zaman ekseni.")}</Yazi>
     </AbsoluteFill>
   );
 };
