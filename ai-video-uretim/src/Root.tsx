@@ -16,7 +16,9 @@ import z2En from "./projeler/u2/zamanlama_en.json";
 import z2Tr from "./projeler/u2/zamanlama_tr.json";
 import z2TamEn from "./projeler/u2/zamanlama_tam_en.json";
 import z2TamTr from "./projeler/u2/zamanlama_tam_tr.json";
-import { U3Pilot, u3Metadata, U3Props } from "./projeler/u3/Pilot";
+import { U3Pilot, U3Tam, u3Metadata, U3Props } from "./projeler/u3/Pilot";
+import z3TamEn from "./projeler/u3/zamanlama_tam_en.json";
+import z3TamTr from "./projeler/u3/zamanlama_tam_tr.json";
 import z3En from "./projeler/u3/zamanlama_en.json";
 import z3Tr from "./projeler/u3/zamanlama_tr.json";
 
@@ -58,6 +60,10 @@ export const RemotionRoot: React.FC = () => {
       defaultProps={{ zamanlama: z3En as Zamanlama, altyazi: true } satisfies U3Props} />
     <Composition id="U3PilotTR" component={U3Pilot} calculateMetadata={u3Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
       defaultProps={{ zamanlama: z3Tr as Zamanlama, altyazi: true } satisfies U3Props} />
+    <Composition id="U3TamEN" component={U3Tam} calculateMetadata={u3Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: z3TamEn as Zamanlama, altyazi: true } satisfies U3Props} />
+    <Composition id="U3TamTR" component={U3Tam} calculateMetadata={u3Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: z3TamTr as Zamanlama, altyazi: true } satisfies U3Props} />
     <Composition id="KitTest" component={KitTest} durationInFrames={4} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     <Composition id="AyYariMesafeTest" component={AyTestKlibi} durationInFrames={450} fps={FPS} width={GENISLIK} height={YUKSEKLIK} />
     </>

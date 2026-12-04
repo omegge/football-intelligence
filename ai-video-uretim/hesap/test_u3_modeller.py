@@ -4,6 +4,32 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import u3_modeller as m
 
+EN = {
+ "Kaçış hızı vs NASA 59,5 km/s": "Escape velocity vs NASA 59.5 km/s",
+ "Io dönemi (GM + Io uzaklığı) vs 1,769 gün": "Io period (GM + distance) vs 1.769 days",
+ "Ekvator dönüş hızı vs 12,6 km/s": "Equator rotation speed vs 12.6 km/s",
+ "1 bar yoğunluğu (ideal gaz) vs NASA 0,16": "Density at 1 bar (ideal gas) vs NASA 0.16",
+ "Ölçek yüksekliği vs NASA 27 km": "Scale height vs NASA 27 km",
+ "22 bar derinliği (adyabat+hidrostatik) vs Galileo 132 km": "Depth of 22 bar (adiabat + hydrostatic) vs Galileo 132 km",
+ "GM/R² ekvator ile kutup ölçümü arasında": "GM/R² between measured equator and pole values",
+ "Sonsuzdan düşüş hızı = kaçış hızı": "Fall from infinity = escape velocity",
+ "Galileo giriş hızı (48 km/s) kaçış hızının altında": "Galileo entry (48 km/s) below escape velocity",
+ "Radyal düşüş süresi: formül vs sayısal": "Radial fall time: formula vs numerical",
+ "Varış hızı: formül vs sayısal": "Arrival speed: formula vs numerical",
+ "Tepe yavaşlama: Allen–Eggers vs sayısal": "Peak deceleration: Allen–Eggers vs numerical",
+ "Tepe yavaşlama kütleden bağımsız (β ×4)": "Peak deceleration independent of mass (β ×4)",
+ "Tepe yoğunluğu ρ* = β/H": "Density at peak ρ* = β/H",
+ "Giriş sonunda hız < 1 km/s": "Speed after entry < 1 km/s",
+ "İniş süresi CdA ±%50 duyarlılığı ×0,7–1,3": "Descent time, drag ±50% sensitivity",
+ "Bir saat kala yarıçap bırakılma ile yüzey arasında": "One-hour-left radius between start and 1 bar",
+ "Basıklık: (R_ekv − R_kutup)/R_ekv vs NASA 0,06487": "Flattening vs NASA 0.06487",
+ "Bağıl giriş hızı kutupta = düşüş hızı": "Relative entry speed at pole = fall speed",
+ "Bağıl giriş hızı ekvatorda düşüş ile düşüş+dönme arasında": "Relative entry speed at equator within bounds",
+ "13 bar derinliği 1 bar ile 22 bar arasında": "Depth of 13 bar between 1 and 22 bar",
+ "13 bar'da adyabat sıcaklığı > 33 K (süperkritik)": "Adiabat temperature at 13 bar > 33 K",
+ "Io yörünge hızı √(GM/a) vs 2πa/dönem": "Io orbital speed √(GM/a) vs 2πa/period",
+ "Açısal çap düşüş boyunca artar": "Angular size grows during the fall",
+}
 SONUC = []
 def test(ad, kosul, detay):
     SONUC.append(dict(test=ad, gecti=bool(kosul), detay=detay)); print(("GEÇTİ " if kosul else "KALDI ") + ad + " — " + detay)
@@ -63,4 +89,9 @@ g = sum(x["gecti"] for x in SONUC)
 print(f"\n{g}/{len(SONUC)} test geçti")
 kok = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 json.dump(dict(gecen=g, toplam=len(SONUC), testler=SONUC), open(os.path.join(kok, "hesap", "referans", "u3_model_testleri.json"), "w"), ensure_ascii=False, indent=1)
+def en_detay(d):
+    for a, b in ((" sa", " h"), (" dk", " min"), ("gün", "days"), ("dönme bileşeni", "rotation term"), ("23,12–27,01", "23.12–27.01"), ("enerji korunumu", "energy conservation"),
+                 ("sonda Jüpiter'in dönüş yönünde, sığ girdi", "probe entered with the spin, at a shallow angle")): d = d.replace(a, b)
+    return d
+json.dump([dict(ad=x["test"], ad_en=EN.get(x["test"], x["test"]), gecti=x["gecti"], detay=x["detay"], detay_en=en_detay(x["detay"])) for x in SONUC], open(os.path.join(kok, "src", "veri", "u3_testler.json"), "w"), ensure_ascii=False, indent=1)
 sys.exit(0 if g == len(SONUC) else 1)

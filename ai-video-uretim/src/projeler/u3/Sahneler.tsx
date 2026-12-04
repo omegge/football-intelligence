@@ -13,17 +13,17 @@ import { Etiket, kelimeKaresi, kis, ZamanBaglam } from "../u2/Sahneler";
 import veri from "../../veri/u3_modeller.json";
 
 export const M = veri;
-const t = (dil: string, en: string, tr: string) => (dil === "tr" ? tr : en);
-const GUNES: V3 = [1, 0.15, 0.55];
-const TURUNCU = "#ffb06a";
+export const t = (dil: string, en: string, tr: string) => (dil === "tr" ? tr : en);
+export const GUNES: V3 = [1, 0.15, 0.55];
+export const TURUNCU = "#ffb06a";
 
 /** Bölümdeki bir sözcüğün karesi; bulunamazsa yedek kare. */
-const useSoz = (kokler: string[], sure: number, yedek: number) => {
+export const useSoz = (kokler: string[], sure: number, yedek: number) => {
   const zb = useContext(ZamanBaglam);
   return kelimeKaresi(zb, kokler, sure) ?? Math.round(yedek);
 };
 
-const JupUzay: React.FC<{ konum: V3; hedef: V3; fov?: number; kayma: number; isima?: number; pozlama?: number; yildiz?: number }> = ({ konum, hedef, fov = 40, kayma, isima = 0, pozlama, yildiz = 0.9 }) => {
+export const JupUzay: React.FC<{ konum: V3; hedef: V3; fov?: number; kayma: number; isima?: number; pozlama?: number; yildiz?: number }> = ({ konum, hedef, fov = 40, kayma, isima = 0, pozlama, yildiz = 0.9 }) => {
   const { width, height } = useVideoConfig();
   const hazir = useDokularHazir([JUPITER_DOKU]);
   if (!hazir) return null;
@@ -36,11 +36,11 @@ const JupUzay: React.FC<{ konum: V3; hedef: V3; fov?: number; kayma: number; isi
   );
 };
 
-const Rozet: React.FC<{ sinif: Sinif; dil: string; tema: Tema; stil?: React.CSSProperties; o?: number }> = ({ sinif, dil, tema, stil, o = 1 }) => (
+export const Rozet: React.FC<{ sinif: Sinif; dil: string; tema: Tema; stil?: React.CSSProperties; o?: number }> = ({ sinif, dil, tema, stil, o = 1 }) => (
   <div style={{ position: "absolute", opacity: o, ...stil }}><SinifRozeti sinif={sinif} dil={dil} tema={tema} /></div>
 );
 
-const Yazi: React.FC<{ x: number; y: number; boy?: number; renk?: string; o?: number; mono?: boolean; hiza?: "left" | "center" | "right"; children: React.ReactNode; gen?: number }> = ({ x, y, boy = 28, renk = "#eef3fa", o = 1, mono, hiza = "left", children, gen }) => (
+export const Yazi: React.FC<{ x: number; y: number; boy?: number; renk?: string; o?: number; mono?: boolean; hiza?: "left" | "center" | "right"; children: React.ReactNode; gen?: number }> = ({ x, y, boy = 28, renk = "#eef3fa", o = 1, mono, hiza = "left", children, gen }) => (
   <div style={{ position: "absolute", left: hiza === "center" ? x - (gen ?? 800) / 2 : hiza === "right" ? x - (gen ?? 800) : x, top: y, width: gen ?? (hiza === "left" ? undefined : 800), textAlign: hiza, fontFamily: mono ? MONO : BASLIK, fontSize: boy, color: renk, opacity: o, lineHeight: 1.2 }}>{children}</div>
 );
 
@@ -118,7 +118,7 @@ export const KurallarSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 };
 
 // ---------------------------------------------------------------- 3. Düşüş
-const DUS = M.egriler.dusus as number[][]; // [t sn, r/R, v km/s]
+export const DUS = M.egriler.dusus as number[][]; // [t sn, r/R, v km/s]
 export const DususSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
   const T = DUS[DUS.length - 1][0];
@@ -164,7 +164,7 @@ export const DususSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 };
 
 // ---------------------------------------------------------------- 4. Giriş
-const GIR = M.egriler.giris as { insan: number[][]; sonda: number[][] }; // [h km, g, v km/s]
+export const GIR = M.egriler.giris as { insan: number[][]; sonda: number[][] }; // [h km, g, v km/s]
 export const GirisSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
   const kKutle = useSoz(["mass", "kutle"], sure, sure * 0.55);
@@ -214,7 +214,7 @@ export const GirisSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 // ---------------------------------------------------------------- 5. Enerji
 export const EnerjiSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
-  const kAlti = useSoz(["nearly", "yaklasik"], sure, sure * 0.3);
+  const kAlti = useSoz(["nearly", "alti"], sure, sure * 0.3);
   const kMeteor = useSoz(["meteor", "goktas"], sure, sure * 0.8);
   const N = M.buharlasma_kat.deger; const sut = 30; const kare = 20, ara = 5;
   const x0 = 1040, y0 = 230;
@@ -273,19 +273,19 @@ export const GalileoSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 };
 
 // ---------------------------------------------------------------- 7. Derine
-const ADY = M.egriler.adyabat as number[][]; // [P bar, derinlik km, T K]
-export const DerinSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
+export const ADY = M.egriler.adyabat as number[][]; // [P bar, derinlik km, T K]
+export const DerinTemel: React.FC<SahneProps & { sonda132?: boolean }> = ({ sure, dil, tema, sonda132 = true }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
   const kSus = useSoz(["silent", "sustu"], sure, sure * 0.85);
   const kKayn = useSoz(["boiling", "kaynama"], sure, sure * 0.6);
   const zMax = 140; const Y0 = 150, Y1 = 830; const zy = (z: number) => Y0 + (z / zMax) * (Y1 - Y0);
   const son = M.egriler.adyabat.length ? 132 : 132;
-  const zNow = interpolate(f, [10, kSus], [0, son], kis);
+  const zNow = interpolate(f, [10, sonda132 ? kSus : sure * 0.9], [0, son], kis);
   const T = { x: 1000, w: 700 }; const tx = (k: number) => T.x + ((k - 150) / (430 - 150)) * T.w;
   const yol = ADY.filter((p) => p[1] <= zNow + 0.5).map((p, j) => `${j ? "L" : "M"}${tx(p[2]).toFixed(1)},${zy(p[1]).toFixed(1)}`).join(" ");
   const z100 = M.derinlik_100C_km.deger;
   const kO = interpolate(f, [kKayn, kKayn + 12], [0, 1], kis);
-  const sO = interpolate(f, [kSus, kSus + 10], [0, 1], kis);
+  const sO = sonda132 ? interpolate(f, [kSus, kSus + 10], [0, 1], kis) : 0;
   const px = 560, py = zy(zNow);
   return (
     <AbsoluteFill style={{ opacity: o, background: `linear-gradient(180deg, #1b2230 0%, #3a2a1d 55%, #5a2c12 100%)` }}>
@@ -325,8 +325,11 @@ export const DerinSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   );
 };
 
+export const DerinSahnesi: React.FC<SahneProps> = (p) => <DerinTemel {...p} />;
+export const IsinmaSahnesi: React.FC<SahneProps> = (p) => <DerinTemel {...p} sonda132={false} />;
+
 // ---------------------------------------------------------------- 8. Kapanış
-export const KapanisSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
+export const KesitTemel: React.FC<SahneProps & { slogan?: boolean }> = ({ sure, dil, tema, slogan = true }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 1);
   const R = 380, cx = 560, cy = 500;
   const oran = 1 - M.metalik_H_yaricap_orani.deger;
@@ -355,12 +358,15 @@ export const KapanisSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
           <div style={{ fontFamily: BASLIK, fontSize: 20, color: tema.ikincil, marginTop: 10 }}>{t(dil, "inner structure not drawn: no model here", "iç yapı çizilmedi: burada model yok")}</div>
         </div>
       </div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 70, textAlign: "center", opacity: sonG }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 70, textAlign: "center", opacity: slogan ? sonG : 0 }}>
         <div style={{ fontFamily: BASLIK, fontSize: 30, color: tema.ikincil }}>{t(dil, "We don't guess. We compute.", "Tahmin etmiyoruz. Hesaplıyoruz.")}</div>
       </div>
     </AbsoluteFill>
   );
 };
+
+export const KapanisSahnesi: React.FC<SahneProps> = (p) => <KesitTemel {...p} />;
+export const IcSahnesi: React.FC<SahneProps> = (p) => <KesitTemel {...p} slogan={false} />;
 
 export const SAHNE_U3: Record<string, React.FC<SahneProps>> = {
   kanca: KancaSahnesi, kurallar: KurallarSahnesi, dusus: DususSahnesi, giris: GirisSahnesi,
