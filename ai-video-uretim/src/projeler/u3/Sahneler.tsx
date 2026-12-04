@@ -304,7 +304,7 @@ export const DerinSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
         {/* 100 °C çizgisi (kaba) */}
         <g opacity={kO}>
           <line x1={340} y1={zy(z100)} x2={T.x + T.w} y2={zy(z100)} stroke={TURUNCU} strokeDasharray="8 8" strokeWidth={2} />
-          <text x={T.x - 24} y={zy(z100) - 12} textAnchor="end" fill={TURUNCU} fontFamily={BASLIK} fontSize={22}>100 °C ≈ {sayi(z100, dil)} km · {sayi(M.P_100C_bar.deger, dil, 1)} bar</text>
+          <text x={T.x + 10} y={zy(z100) + 34} textAnchor="start" fill={TURUNCU} fontFamily={BASLIK} fontSize={22}>100 °C ≈ {sayi(z100, dil)} km · {sayi(M.P_100C_bar.deger, dil, 1)} bar</text>
         </g>
         {/* sıcaklık eğrisi */}
         <line x1={T.x} y1={Y1} x2={T.x + T.w} y2={Y1} stroke={tema.cizgi} strokeWidth={1.5} />
@@ -316,7 +316,7 @@ export const DerinSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
       </svg>
       <div style={{ position: "absolute", left: T.x, top: Y0 - 50, fontFamily: BASLIK, fontSize: 22, color: tema.ikincil }}>{t(dil, "Temperature · dry adiabat from 165 K at 1 bar", "Sıcaklık · 1 bar'da 165 K'den kuru adyabat")}</div>
       <Rozet sinif="OLCEKLEME" dil={dil} tema={tema} stil={{ left: T.x + T.w - 190, top: Y0 - 56 }} />
-      <div style={{ position: "absolute", left: 640, top: zy(132) - 150, opacity: sO }}>
+      <div style={{ position: "absolute", left: 620, top: zy(z100) - 150, opacity: sO }}>
         <div style={{ fontFamily: MONO, fontSize: 40, fontWeight: 600, color: "#9be38f" }}>132 km · 22 bar</div>
         <div style={{ fontFamily: BASLIK, fontSize: 24, color: tema.metin }}>{t(dil, `signal lost after ${sayi(57.6, dil, 1)} min of data`, `${sayi(57.6, dil, 1)} dk veriden sonra sinyal kesildi`)}</div>
         <div style={{ marginTop: 8 }}><SinifRozeti sinif="OLCUM" dil={dil} tema={tema} /></div>
