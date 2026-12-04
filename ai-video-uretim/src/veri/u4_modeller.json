@@ -212,6 +212,68 @@
   ],
   "sinif": "KABA"
  },
+ "gecis_yil": {
+  "deger": {
+   "Mars": 0.2,
+   "Jüpiter": 0.8,
+   "Satürn": 1.5,
+   "Uranüs": 3.0,
+   "Neptün": 4.8,
+   "Plüton": 6.3
+  },
+  "sinif": "ANALITIK"
+ },
+ "kuresel_K_8yil": {
+  "deger": 130,
+  "sinif": "KABA"
+ },
+ "hava_donma_yil": {
+  "deger": 30,
+  "sinif": "KABA"
+ },
+ "yildiz_gunu_sa": {
+  "deger": 23.9345,
+  "sinif": "OLCUM"
+ },
+ "okyanus_orani": {
+  "deger": 0.708,
+  "sinif": "OLCUM"
+ },
+ "rekor_soguk_C": {
+  "deger": -89.2,
+  "sinif": "OLCUM"
+ },
+ "o2_K": {
+  "deger": 90.2,
+  "sinif": "OLCUM"
+ },
+ "n2_K": {
+  "deger": 77.4,
+  "sinif": "OLCUM"
+ },
+ "emilen_Wm2": {
+  "deger": 240.2,
+  "sinif": "ANALITIK"
+ },
+ "buz_tabana_bin_yil": {
+  "deger": 128,
+  "sinif": "KABA"
+ },
+ "jeotermal_TW": {
+  "deger": 47.0,
+  "sinif": "OLCUM"
+ },
+ "radyojenik_TW": {
+  "deger": [
+   15,
+   41
+  ],
+  "sinif": "LITERATUR"
+ },
+ "nasa_karacisim_K": {
+  "deger": 254.0,
+  "sinif": "OLCUM"
+ },
  "buz_denge_km": {
   "deger": 5.6,
   "sinif": "KABA"

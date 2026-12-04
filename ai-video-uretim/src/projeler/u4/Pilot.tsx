@@ -6,7 +6,7 @@ import { Kunye } from "../../kit/hud";
 import { Zamanlama } from "../u1/ortak";
 import { ZamanBaglam } from "../u2/Sahneler";
 import { SAHNE_U4 } from "./Sahneler";
-const SAHNE_U4_TAM: Record<string, React.FC<import("../u1/ortak").SahneProps>> = {};
+import { SAHNE_U4_TAM } from "./Sahneler2";
 
 export type U4Props = { zamanlama: Zamanlama; altyazi: boolean };
 

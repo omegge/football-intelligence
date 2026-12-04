@@ -43,6 +43,7 @@ REF_HILL_KM = 1.5e6             # "Hill sphere": Dünya için ≈1,5 milyon km
 REF_GELGIT_ORAN = 0.46          # "Tide": Güneş gelgit kuvveti Ay'ınkinin %46'sı
 JEOTERMAL_TW = 47.0             # "Earth's internal heat budget" (Davies & Davies 2010): 47±2 TW
 REF_JEOTERMAL_MW = 91.6         # aynı kaynak: ort. 91,6 mW/m²
+REF_REKOR_SOGUK_C = -89.2       # "Lowest temperature recorded on Earth": Vostok, 21 Tem 1983
 OKYANUS_ORAN = 0.708            # "Earth": %70,8
 KARISIK_KATMAN_ARALIK = (0, 200)  # "Ocean heat content": üst karışık katman 0–200 m
 # --- Madde sabitleri (standart değerler; Wikipedia "Ice", "Nitrogen", "Oxygen") ---
@@ -109,6 +110,13 @@ def olr(T):
 HAVA_C = HAVA_CP * P0 / G0                                  # J/m²K (≈1,04e7)
 HAVA_KUTLE = P0 / G0                                         # kg/m²
 GIZLI = [(O2_K, O2_PAY * HAVA_KUTLE * O2_L), (N2_K, N2_PAY * HAVA_KUTLE * N2_L)]   # J/m², önce O2
+
+def hava_donma_suresi():
+    """Havanın tamamının yoğuşması için ALT SINIR (sn): gizli ısı yalnızca yoğuşma sıcaklığında ışınımla atılır,
+    alttan gelen yer ısısı yok sayılır (jeotermal hariç) → gerçek süre daha uzun olur."""
+    q = jeotermal_aki()
+    return sum(g / (SIGMA * Tk ** 4 - q) for Tk, g in GIZLI)
+
 
 def zaman_izgarasi(t_son=8 * YIL, n=2400, dt0=60.0):
     return np.concatenate([[0.0], np.geomspace(dt0, t_son, n)])
@@ -248,6 +256,17 @@ def hepsi():
         "kuresel_donma_gun_aralik": dict(deger=[round(ilk_zaman(x["t"], x["kuresel"], 273.15) / 86400) for x in (dusuk, yuksek)], sinif="KABA"),
         "buz_baslangic_gun_aralik": dict(deger=[round(float(x["t"][np.argmax(x["buz"] > 0)]) / 86400) for x in (dusuk, yuksek)], sinif="KABA"),
         "buz_8yil_aralik_m": dict(deger=[round(float(x["buz"][-1]), 1) for x in (dusuk, yuksek)], sinif="KABA"),
+        "gecis_yil": dict(deger={k: round(v / 365.25, 1) for k, v in gecis.items()}, sinif="ANALITIK"),
+        "kuresel_K_8yil": dict(deger=round(deger(8 * YIL, K["kuresel"])), sinif="KABA"),
+        "hava_donma_yil": dict(deger=round(hava_donma_suresi() / YIL), sinif="KABA"),
+        "yildiz_gunu_sa": dict(deger=YILDIZ_GUNU_SA, sinif="OLCUM"),
+        "okyanus_orani": dict(deger=OKYANUS_ORAN, sinif="OLCUM"),
+        "rekor_soguk_C": dict(deger=REF_REKOR_SOGUK_C, sinif="OLCUM"),
+        "o2_K": dict(deger=O2_K, sinif="OLCUM"), "n2_K": dict(deger=N2_K, sinif="OLCUM"),
+        "emilen_Wm2": dict(deger=round(GUNES_SABITI * (1 - BOND_ALBEDO) / 4, 1), sinif="ANALITIK"),
+        "buz_tabana_bin_yil": dict(deger=round(BUZ_RHO * BUZ_L * 3700.0 ** 2 / (2 * BUZ_K * (DENIZ_DONMA - jeotermal_denge_T())) / YIL / 1e3), sinif="KABA"),
+        "jeotermal_TW": dict(deger=JEOTERMAL_TW, sinif="OLCUM"), "radyojenik_TW": dict(deger=[15, 41], sinif="LITERATUR"),
+        "nasa_karacisim_K": dict(deger=REF_KARACISIM_K, sinif="OLCUM"),
         "buz_denge_km": dict(deger=round(buz_denge_kalinligi() / 1e3, 1), sinif="KABA"),
         "okyanus_ort_derinlik_km": dict(deger=3.7, sinif="OLCUM"),
         "seri": dict(deger=dict(gun=[round(x / 86400, 3) for x in K["t"][::12]], kuresel=[round(x - 273.15, 1) for x in K["kuresel"][::12]],
