@@ -97,7 +97,7 @@
 [UYARI ] ses — Sayılar isinma: altyazı ['041', '24', '154', '113', '22', '410', '140'] / duyulan ['10', '24', '15', '113', '22', '410', '140']
 [GEÇTİ ] ses — WER (sayılar hariç) sessiz: 0.019; düşük güvenli: ['Galileo']
 [UYARI ] ses — Sayılar sessiz: altyazı ['22', '1', '132', '22', '136', '3', '22', '210'] / duyulan ['22', '132', '22', '136', '3', '22', '210']
-[KALDI ] ses — WER (sayılar hariç) yuzey: 0.180; düşük güvenli: ['Peki,', 'kana']
+[UYARI ] ses — WER (sayılar hariç) yuzey: 0.098; düşük güvenli: ['Peki,', 'bar']
 [GEÇTİ ] ses — Sayılar yuzey: altyazı ['33', '13', '13', '103', '350'] / duyulan ['33', '13', '13', '103', '350', '10']
 [GEÇTİ ] ses — WER (sayılar hariç) derin2: 0.069; düşük güvenli: []
 [UYARI ] ses — Sayılar derin2: altyazı ['10000', '014'] / duyulan ['10', '000', '7']
@@ -109,17 +109,17 @@
 [UYARI ] ses — Sayılar nasil: altyazı ['24', '1769', '1', '22', '3'] / duyulan ['24', '1', '77', '22', '3']
 [UYARI ] ses — WER (sayılar hariç) kapanis: 0.146; düşük güvenli: ['para']
 [UYARI ] ses — Sayılar kapanis: altyazı ['22'] / duyulan []
-[UYARI ] ses — WER toplam (sayılar hariç): 0.111
+[UYARI ] ses — WER toplam (sayılar hariç): 0.107
 [GEÇTİ ] ses — Ses yüksekliği: -14.3 LUFS (hedef -14 ±1)
 [GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
-[GEÇTİ ] sure — Hedef süre: 842.3 sn (hedef 840–1080 sn)
+[GEÇTİ ] sure — Hedef süre: 842.7 sn (hedef 840–1080 sn)
 [GEÇTİ ] altyazi — Zaman sırası: 1480 sözcük
-[KALDI ] altyazi — Süre sınırları: toplam 842.275 sn
-[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.4 (1258 eşleşen sözcük)
+[GEÇTİ ] altyazi — Süre sınırları: toplam 842.735 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.4 (1262 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u3_tam_tr/u3_tam_tr.srt
-[GEÇTİ ] goruntu — Video-ses süre uyumu: video 842.27 sn / ses 842.27 sn
-[UYARI ] goruntu — Siyah kare (>0,5 sn): [('215.967', '235.333'), ('240.267', '244.367'), ('247.667', '250.167'), ('369.7', '382.5'), ('644.767', '659.3')]
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 842.74 sn / ses 842.74 sn
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('215.967', '235.333'), ('240.267', '244.367'), ('247.667', '250.167'), ('369.7', '382.5'), ('749.2', '772.333')]
 [UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['252.9', '272.767', '391.133', '490.2', '542.433']
 [GEÇTİ ] goruntu — Kare paftası: out/u3_tam_tr/pafta.jpg (gözle incelenmeli)
 [GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
-ÖZET {'GEÇTİ': 93, 'UYARI': 26, 'KALDI': 5}
+ÖZET {'GEÇTİ': 94, 'UYARI': 27, 'KALDI': 3}

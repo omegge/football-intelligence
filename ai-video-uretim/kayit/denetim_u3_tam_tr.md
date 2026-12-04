@@ -1,6 +1,6 @@
 # Denetim: u3_tam_tr
 
-Özet: {'GEÇTİ': 93, 'UYARI': 26, 'KALDI': 5}
+Özet: {'GEÇTİ': 94, 'UYARI': 27, 'KALDI': 3}
 
 | Alan | Kontrol | Durum | Ayrıntı |
 |---|---|---|---|
@@ -103,7 +103,7 @@
 | ses | Sayılar isinma | UYARI | altyazı ['041', '24', '154', '113', '22', '410', '140'] / duyulan ['10', '24', '15', '113', '22', '410', '140'] |
 | ses | WER (sayılar hariç) sessiz | GEÇTİ | 0.019; düşük güvenli: ['Galileo'] |
 | ses | Sayılar sessiz | UYARI | altyazı ['22', '1', '132', '22', '136', '3', '22', '210'] / duyulan ['22', '132', '22', '136', '3', '22', '210'] |
-| ses | WER (sayılar hariç) yuzey | KALDI | 0.180; düşük güvenli: ['Peki,', 'kana'] |
+| ses | WER (sayılar hariç) yuzey | UYARI | 0.098; düşük güvenli: ['Peki,', 'bar'] |
 | ses | Sayılar yuzey | GEÇTİ | altyazı ['33', '13', '13', '103', '350'] / duyulan ['33', '13', '13', '103', '350', '10'] |
 | ses | WER (sayılar hariç) derin2 | GEÇTİ | 0.069; düşük güvenli: [] |
 | ses | Sayılar derin2 | UYARI | altyazı ['10000', '014'] / duyulan ['10', '000', '7'] |
@@ -115,16 +115,16 @@
 | ses | Sayılar nasil | UYARI | altyazı ['24', '1769', '1', '22', '3'] / duyulan ['24', '1', '77', '22', '3'] |
 | ses | WER (sayılar hariç) kapanis | UYARI | 0.146; düşük güvenli: ['para'] |
 | ses | Sayılar kapanis | UYARI | altyazı ['22'] / duyulan [] |
-| ses | WER toplam (sayılar hariç) | UYARI | 0.111 |
+| ses | WER toplam (sayılar hariç) | UYARI | 0.107 |
 | ses | Ses yüksekliği | GEÇTİ | -14.3 LUFS (hedef -14 ±1) |
 | ses | Gerçek tepe | GEÇTİ | -1.5 dBFS (≤ -1,0) |
-| sure | Hedef süre | GEÇTİ | 842.3 sn (hedef 840–1080 sn) |
+| sure | Hedef süre | GEÇTİ | 842.7 sn (hedef 840–1080 sn) |
 | altyazi | Zaman sırası | GEÇTİ | 1480 sözcük |
-| altyazi | Süre sınırları | KALDI | toplam 842.275 sn |
-| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.4 (1258 eşleşen sözcük) |
+| altyazi | Süre sınırları | GEÇTİ | toplam 842.735 sn |
+| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.4 (1262 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u3_tam_tr/u3_tam_tr.srt |
-| goruntu | Video-ses süre uyumu | GEÇTİ | video 842.27 sn / ses 842.27 sn |
-| goruntu | Siyah kare (>0,5 sn) | UYARI | [('215.967', '235.333'), ('240.267', '244.367'), ('247.667', '250.167'), ('369.7', '382.5'), ('644.767', '659.3')] |
+| goruntu | Video-ses süre uyumu | GEÇTİ | video 842.74 sn / ses 842.74 sn |
+| goruntu | Siyah kare (>0,5 sn) | UYARI | [('215.967', '235.333'), ('240.267', '244.367'), ('247.667', '250.167'), ('369.7', '382.5'), ('749.2', '772.333')] |
 | goruntu | Donmuş görüntü (>2,5 sn) | UYARI | ['252.9', '272.767', '391.133', '490.2', '542.433'] |
 | goruntu | Kare paftası | GEÇTİ | out/u3_tam_tr/pafta.jpg (gözle incelenmeli) |
 | lisans | Varlık lisans manifesti | GEÇTİ | eksik: [] |
