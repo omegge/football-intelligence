@@ -1,6 +1,6 @@
 {
- "gecen": 22,
- "toplam": 22,
+ "gecen": 24,
+ "toplam": 24,
  "testler": [
   {
    "test": "Kaçış hızı vs NASA 59,5 km/s",
@@ -111,6 +111,16 @@
    "test": "13 bar'da adyabat sıcaklığı > 33 K (süperkritik)",
    "gecti": true,
    "detay": "355 K"
+  },
+  {
+   "test": "Io yörünge hızı √(GM/a) vs 2πa/dönem",
+   "gecti": true,
+   "detay": "17.33 vs 17.34 km/s"
+  },
+  {
+   "test": "Açısal çap düşüş boyunca artar",
+   "gecti": true,
+   "detay": ""
   }
  ]
 }

@@ -1,0 +1,867 @@
+{
+ "id": "u3_tam",
+ "baslik": "What If You Fell Into Jupiter?",
+ "model_dosyasi": "src/veri/u3_modeller.json",
+ "kompozisyon": {
+  "en": "U3TamEN",
+  "tr": "U3TamTR"
+ },
+ "zamanlama_dosyasi": "src/projeler/u3/zamanlama_tam_{dil}.json",
+ "bolumler": [
+  {
+   "id": "kanca",
+   "sahne": "kanca",
+   "muzik_yogunluk": 0.35,
+   "sfx": [
+    {
+     "tur": "riser",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Jupiter has no ground. Fall into it, and the first thing you hit is its air, at fifty-four kilometres per second. In the next fifteen minutes, we'll follow that fall all the way down. Seven hours of falling, a few seconds of fire, and then a long, slow sinking into air that never seems to end. A real spacecraft made this same plunge in 1995, and we'll use its measurements to check ourselves. Every number you see is calculated and labelled, so you always know how far to trust it.",
+    "altyazi": "Jupiter has no ground. Fall into it, and the first thing you hit is its air, at 54 km/s. In the next fifteen minutes, we'll follow that fall all the way down. Seven hours of falling, a few seconds of fire, and then a long, slow sinking into air that never seems to end. A real spacecraft made this same plunge in 1995, and we'll use its measurements to check ourselves. Every number you see is calculated and labelled, so you always know how far to trust it."
+   },
+   "tr": {
+    "ses": "Jüpiter'in yeri yok. İçine düşerseniz ilk çarptığınız şey havası olur. Saniyede elli dört kilometre hızla. Bu videoda o düşüşü sonuna kadar izleyeceğiz. Yedi saatlik bir düşüş, birkaç saniyelik bir ateş, ve ardından hiç bitmeyecekmiş gibi görünen bir havaya yavaş yavaş batış. Gerçek bir uzay aracı bin dokuz yüz doksan beşte aynı dalışı yaptı; onun ölçümleriyle kendimizi sınayacağız. Göreceğiniz her sayı hesaplandı ve etiketlendi. Böylece hangisine ne kadar güvenebileceğinizi hep bileceksiniz.",
+    "altyazi": "Jüpiter'in yeri yok. İçine düşerseniz ilk çarptığınız şey havası olur. Saniyede 54 km hızla. Bu videoda o düşüşü sonuna kadar izleyeceğiz. Yedi saatlik bir düşüş, birkaç saniyelik bir ateş, ve ardından hiç bitmeyecekmiş gibi görünen bir havaya yavaş yavaş batış. Gerçek bir uzay aracı 1995'te aynı dalışı yaptı; onun ölçümleriyle kendimizi sınayacağız. Göreceğiniz her sayı hesaplandı ve etiketlendi. Böylece hangisine ne kadar güvenebileceğinizi hep bileceksiniz."
+   },
+   "iddialar": [
+    {
+     "anahtar": "io_varis_hizi_kms",
+     "deger": 54.3,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "kurallar",
+   "sahne": "kurallar",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Here are the rules. You start at the distance of the moon Eye-oh, about four hundred and twenty-two thousand kilometres from Jupiter's centre, or almost six Jupiter radii. You are not in orbit. Anything orbiting out there moves sideways at about seventeen kilometres per second. You have none of that speed. You are simply held still, and then let go, so you fall straight down. We ignore the moons, we ignore the Sun, and for now, we ignore Jupiter's spin. Every number on screen carries a label. Calculated means a closed formula. Simulated means we integrated it step by step. Rough estimate means the size is right, but not the details. Measured comes from spacecraft and NASA data. And from literature means we are quoting published science, not our own model.",
+    "altyazi": "Here are the rules. You start at the distance of the moon Io, 421,800 km from Jupiter's centre, or 5.9 Jupiter radii. You are not in orbit. Anything orbiting out there moves sideways at about 17.3 km/s. You have none of that speed. You are simply held still, and then let go, so you fall straight down. We ignore the moons, we ignore the Sun, and for now, we ignore Jupiter's spin. Every number on screen carries a label. Calculated means a closed formula. Simulated means we integrated it step by step. Rough estimate means the size is right, but not the details. Measured comes from spacecraft and NASA data. And from literature means we are quoting published science, not our own model."
+   },
+   "tr": {
+    "ses": "Kurallar şöyle. Io uydusunun uzaklığından başlıyorsunuz: Jüpiter'in merkezinden yaklaşık dört yüz yirmi iki bin kilometre, yani altı Jüpiter yarıçapına yakın. Yörüngede değilsiniz. Orada yörüngede dolanan her şey yana doğru saniyede yaklaşık on yedi kilometreyle gider. Sizde bu hızın hiçbiri yok. Yalnızca durgun tutuluyor, sonra bırakılıyorsunuz. Böylece dümdüz aşağı düşüyorsunuz. Uyduları yok sayıyoruz, Güneş'i yok sayıyoruz ve şimdilik Jüpiter'in dönüşünü de yok sayıyoruz. Ekrandaki her sayının bir etiketi var. Hesaplandı: kapalı bir formül. Simüle edildi: adım adım sayısal çözüm. Kaba tahmin: büyüklük doğru, ayrıntılar değil. Ölçüldü: uzay araçları ve NASA verisi. Literatür ise kendi modelimizi değil, yayımlanmış bilimi aktardığımız anlamına geliyor.",
+    "altyazi": "Kurallar şöyle. Io uydusunun uzaklığından başlıyorsunuz: Jüpiter'in merkezinden 421.800 km, yani 5,9 Jüpiter yarıçapı. Yörüngede değilsiniz. Orada yörüngede dolanan her şey yana doğru saniyede yaklaşık 17,3 km ile gider. Sizde bu hızın hiçbiri yok. Yalnızca durgun tutuluyor, sonra bırakılıyorsunuz. Böylece dümdüz aşağı düşüyorsunuz. Uyduları yok sayıyoruz, Güneş'i yok sayıyoruz ve şimdilik Jüpiter'in dönüşünü de yok sayıyoruz. Ekrandaki her sayının bir etiketi var. Hesaplandı: kapalı bir formül. Simüle edildi: adım adım sayısal çözüm. Kaba tahmin: büyüklük doğru, ayrıntılar değil. Ölçüldü: uzay araçları ve NASA verisi. Literatür ise kendi modelimizi değil, yayımlanmış bilimi aktardığımız anlamına geliyor."
+   },
+   "iddialar": [
+    {
+     "anahtar": "io_uzaklik_km",
+     "deger": 421800,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "io_uzaklik_R",
+     "deger": 5.9,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "io_yorunge_hizi_kms",
+     "deger": 17.3,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The rules",
+    "tr": "Kurallar"
+   }
+  },
+  {
+   "id": "buyukluk",
+   "sahne": "buyukluk",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "First, the target. Jupiter's equator is seventy-one thousand five hundred kilometres from its centre, about eleven times Earth's. But Jupiter spins so fast that it bulges. A day there lasts just nine hours and fifty-five minutes, and the equator moves at twelve point six kilometres per second. The poles sit about four thousand six hundred kilometres closer to the centre than the equator does. And notice: that radius is not measured to a surface. It is measured to the height where the air pressure is one bar, about the pressure at sea level on Earth. That is what we'll call zero altitude in this video.",
+    "altyazi": "First, the target. Jupiter's equator is 71,492 km from its centre, about 11 times Earth's. But Jupiter spins so fast that it bulges. A day there lasts just 9 h 55 min, and the equator moves at 12.6 km/s. The poles sit about 4,640 km closer to the centre than the equator does. And notice: that radius is not measured to a surface. It is measured to the height where the air pressure is 1 bar, about the pressure at sea level on Earth. That is what we'll call zero altitude in this video."
+   },
+   "tr": {
+    "ses": "Önce hedef. Jüpiter'in ekvatoru merkezinden yetmiş bir bin beş yüz kilometre uzakta; Dünya'nınkinin yaklaşık on bir katı. Ama Jüpiter o kadar hızlı dönüyor ki şişkinleşmiş. Orada bir gün yalnızca dokuz saat elli beş dakika sürüyor ve ekvator saniyede on iki virgül altı kilometre hızla ilerliyor. Kutuplar, merkeze ekvatordan yaklaşık dört bin altı yüz kilometre daha yakın. Ve dikkat: bu yarıçap bir yüzeye kadar ölçülmüyor. Hava basıncının bir bar olduğu yüksekliğe kadar ölçülüyor. Bu da aşağı yukarı Dünya'da deniz seviyesindeki basınç. Bu videoda sıfır yükseklik dediğimiz yer orası.",
+    "altyazi": "Önce hedef. Jüpiter'in ekvatoru merkezinden 71.492 km uzakta; Dünya'nınkinin yaklaşık 11 katı. Ama Jüpiter o kadar hızlı dönüyor ki şişkinleşmiş. Orada bir gün yalnızca 9 sa 55 dk sürüyor ve ekvator saniyede 12,6 km hızla ilerliyor. Kutuplar, merkeze ekvatordan yaklaşık 4.640 km daha yakın. Ve dikkat: bu yarıçap bir yüzeye kadar ölçülmüyor. Hava basıncının 1 bar olduğu yüksekliğe kadar ölçülüyor. Bu da aşağı yukarı Dünya'da deniz seviyesindeki basınç. Bu videoda sıfır yükseklik dediğimiz yer orası."
+   },
+   "iddialar": [
+    {
+     "anahtar": "ekvator_yaricap_km",
+     "deger": 71492,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "gun_sa_dk",
+     "deger": [
+      9,
+      55
+     ],
+     "sinif": "LITERATUR"
+    },
+    {
+     "anahtar": "ekvator_hizi_kms",
+     "deger": 12.6,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "basiklik_fark_km",
+     "deger": 4638,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The target",
+    "tr": "Hedef"
+   }
+  },
+  {
+   "id": "dusus",
+   "sahne": "dusus",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Now, let go. At first, almost nothing happens. Jupiter's pull is gentle out here, and you drift inward slowly, like a stone at the very top of its arc. The whole fall takes seven hours and seventeen minutes, and for most of it, you could sleep. Then the curve bends. With one hour left, you are still a hundred and twenty-eight thousand kilometres above the clouds, moving at twenty-six kilometres per second. In that final hour alone, your speed doubles. You arrive at fifty-four point three kilometres per second.",
+    "altyazi": "Now, let go. At first, almost nothing happens. Jupiter's pull is gentle out here, and you drift inward slowly, like a stone at the very top of its arc. The whole fall takes 7 h 17 min, and for most of it, you could sleep. Then the curve bends. With one hour left, you are still 128,000 km above the clouds, moving at 26 km/s. In that final hour alone, your speed doubles. You arrive at 54.3 km/s."
+   },
+   "tr": {
+    "ses": "Şimdi bırakın. İlk başta neredeyse hiçbir şey olmuyor. Jüpiter'in çekimi bu uzaklıkta zayıf; içeri doğru yavaşça süzülüyorsunuz. Tıpkı yayının en tepesindeki bir taş gibi. Düşüşün tamamı yedi saat on yedi dakika sürüyor ve çoğunda uyuyabilirdiniz. Sonra eğri bükülüyor. Son bir saat kaldığında hâlâ bulutların yüz yirmi sekiz bin kilometre üstündesiniz ve saniyede yirmi altı kilometreyle gidiyorsunuz. Yalnızca o son saatte hızınız ikiye katlanıyor. Saniyede elli dört virgül üç kilometreyle varıyorsunuz.",
+    "altyazi": "Şimdi bırakın. İlk başta neredeyse hiçbir şey olmuyor. Jüpiter'in çekimi bu uzaklıkta zayıf; içeri doğru yavaşça süzülüyorsunuz. Tıpkı yayının en tepesindeki bir taş gibi. Düşüşün tamamı 7 sa 17 dk sürüyor ve çoğunda uyuyabilirdiniz. Sonra eğri bükülüyor. Son bir saat kaldığında hâlâ bulutların 128.000 km üstündesiniz ve saniyede 26 km ile gidiyorsunuz. Yalnızca o son saatte hızınız ikiye katlanıyor. Saniyede 54,3 km ile varıyorsunuz."
+   },
+   "iddialar": [
+    {
+     "anahtar": "io_dusus_suresi_sa",
+     "deger": 7.3,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "bir_saat_kala.uzaklik_km",
+     "deger": 128000,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "bir_saat_kala.hiz_kms",
+     "deger": 25.9,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "io_varis_hizi_kms",
+     "deger": 54.3,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The fall",
+    "tr": "Düşüş"
+   }
+  },
+  {
+   "id": "manzara",
+   "sahne": "manzara",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "What would you see? At the start, Jupiter already looks huge. It spans almost twenty degrees of your sky, nearly forty times wider than the full Moon looks from Earth. For hours, it swells only slowly. With one hour left, it is forty-two degrees across. With ten minutes left, you are twenty-nine thousand kilometres above the clouds, and Jupiter fills more than ninety degrees, half of everything in front of you. In the last seconds, the striped cloud tops stop looking like a planet at all. They become a flat, endless floor of weather, rushing up at you. A floor that isn't there.",
+    "altyazi": "What would you see? At the start, Jupiter already looks huge. It spans 19.5° of your sky, nearly 38 times wider than the full Moon looks from Earth. For hours, it swells only slowly. With one hour left, it is 42° across. With ten minutes left, you are 29,000 km above the clouds, and Jupiter fills more than 90°, half of everything in front of you. In the last seconds, the striped cloud tops stop looking like a planet at all. They become a flat, endless floor of weather, rushing up at you. A floor that isn't there."
+   },
+   "tr": {
+    "ses": "Ne görürdünüz? Başlangıçta bile Jüpiter devasa görünüyor. Gökyüzünüzün yaklaşık yirmi derecesini kaplıyor; Dünya'dan görülen dolunaydan neredeyse kırk kat geniş. Saatlerce yalnızca yavaşça büyüyor. Son bir saat kaldığında kırk iki derece genişliğinde. Son on dakikada bulutların yirmi dokuz bin kilometre üstündesiniz ve Jüpiter doksan dereceden fazlasını, önünüzdeki her şeyin yarısını dolduruyor. Son saniyelerde çizgili bulut tepeleri artık bir gezegene hiç benzemiyor. Size doğru koşan, dümdüz ve sonsuz bir hava zeminine dönüşüyor. Orada olmayan bir zemine.",
+    "altyazi": "Ne görürdünüz? Başlangıçta bile Jüpiter devasa görünüyor. Gökyüzünüzün 19,5°'sini kaplıyor; Dünya'dan görülen dolunaydan neredeyse 38 kat geniş. Saatlerce yalnızca yavaşça büyüyor. Son bir saat kaldığında 42° genişliğinde. Son on dakikada bulutların 29.000 km üstündesiniz ve Jüpiter 90°'den fazlasını, önünüzdeki her şeyin yarısını dolduruyor. Son saniyelerde çizgili bulut tepeleri artık bir gezegene hiç benzemiyor. Size doğru koşan, dümdüz ve sonsuz bir hava zeminine dönüşüyor. Orada olmayan bir zemine."
+   },
+   "iddialar": [
+    {
+     "anahtar": "gorunum.baslangic_derece",
+     "deger": 19.5,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "gorunum.ay_kat",
+     "deger": 38,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "gorunum.bir_saat_kala_derece",
+     "deger": 42,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "gorunum.on_dk_kala_uzaklik_km",
+     "deger": 29000,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "gorunum.on_dk_kala_derece",
+     "deger": 91,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The view",
+    "tr": "Manzara"
+   }
+  },
+  {
+   "id": "kacis",
+   "sahne": "kacis",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Why fifty-four? Because of a neat piece of physics. Something that falls from infinitely far away, starting at rest, hits Jupiter at exactly its escape velocity. That's the speed you would need to leave Jupiter forever, played in reverse. Our formula gives fifty-nine point five three kilometres per second. NASA's fact sheet lists fifty-nine point five. They agree. You started much closer, at Eye-oh's distance, so you picked up less energy on the way in: fifty-four point three.",
+    "altyazi": "Why 54? Because of a neat piece of physics. Something that falls from infinitely far away, starting at rest, hits Jupiter at exactly its escape velocity. That's the speed you would need to leave Jupiter forever, played in reverse. Our formula gives 59.53 km/s. NASA's fact sheet lists 59.5. They agree. You started much closer, at Io's distance, so you picked up less energy on the way in: 54.3."
+   },
+   "tr": {
+    "ses": "Neden elli dört? Güzel bir fizik yüzünden. Sonsuz uzaktan, durgun başlayarak düşen bir cisim, Jüpiter'e tam olarak kaçış hızıyla çarpar. Kaçış hızı, Jüpiter'den sonsuza dek ayrılmak için gereken hızdır; burada tersine oynatılıyor. Formülümüz saniyede elli dokuz virgül elli üç kilometre veriyor. NASA'nın bilgi sayfasında elli dokuz virgül beş yazıyor. Uyuşuyorlar. Siz çok daha yakından, Io'nun uzaklığından başladınız. Bu yüzden yolda daha az enerji kazandınız: elli dört virgül üç.",
+    "altyazi": "Neden 54? Güzel bir fizik yüzünden. Sonsuz uzaktan, durgun başlayarak düşen bir cisim, Jüpiter'e tam olarak kaçış hızıyla çarpar. Kaçış hızı, Jüpiter'den sonsuza dek ayrılmak için gereken hızdır; burada tersine oynatılıyor. Formülümüz saniyede 59,53 km veriyor. NASA'nın bilgi sayfasında 59,5 yazıyor. Uyuşuyorlar. Siz çok daha yakından, Io'nun uzaklığından başladınız. Bu yüzden yolda daha az enerji kazandınız: 54,3."
+   },
+   "iddialar": [
+    {
+     "anahtar": "kacis_hizi_kms",
+     "deger": 59.53,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "io_varis_hizi_kms",
+     "deger": 54.3,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "donen",
+   "sahne": "donen",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "There's a catch. Jupiter's air is not standing still. At the equator, it turns with the planet, at twelve point six kilometres per second, sideways. You fell straight down, with no sideways speed at all. So relative to the air, you come in at a slant, and a little faster: fifty-five point seven kilometres per second at the equator. Near the poles, where the air barely moves, it is still fifty-four point three. The strongest winds add at most a hundred and fifty metres per second, too little to matter here. Galileo did the opposite. It came in moving the same way as the spin, at a shallow angle, and met the air at only about forty-eight kilometres per second. We couldn't verify its exact entry angle, so we won't quote one.",
+    "altyazi": "There's a catch. Jupiter's air is not standing still. At the equator, it turns with the planet, at 12.6 km/s, sideways. You fell straight down, with no sideways speed at all. So relative to the air, you come in at a slant, and a little faster: 55.7 km/s at the equator. Near the poles, where the air barely moves, it is still 54.3. The strongest winds add at most 150 m/s, too little to matter here. Galileo did the opposite. It came in moving the same way as the spin, at a shallow angle, and met the air at only about 48 km/s. We couldn't verify its exact entry angle, so we won't quote one."
+   },
+   "tr": {
+    "ses": "Bir püf noktası var. Jüpiter'in havası durmuyor. Ekvatorda gezegenle birlikte, yana doğru, saniyede on iki virgül altı kilometre hızla dönüyor. Siz ise hiç yan hızınız olmadan dümdüz düştünüz. Bu yüzden havaya göre eğik ve biraz daha hızlı giriyorsunuz: ekvatorda saniyede elli beş virgül yedi kilometre. Havanın neredeyse hiç hareket etmediği kutuplarda ise yine elli dört virgül üç. En güçlü rüzgârlar en fazla saniyede yüz elli metre ekliyor; burada önemsenmeyecek kadar az. Galileo tersini yaptı. Dönüşle aynı yönde, sığ bir açıyla girdi ve havayla yalnızca saniyede yaklaşık kırk sekiz kilometrede buluştu. Tam giriş açısını doğrulayamadık; bu yüzden bir açı vermiyoruz.",
+    "altyazi": "Bir püf noktası var. Jüpiter'in havası durmuyor. Ekvatorda gezegenle birlikte, yana doğru, saniyede 12,6 km hızla dönüyor. Siz ise hiç yan hızınız olmadan dümdüz düştünüz. Bu yüzden havaya göre eğik ve biraz daha hızlı giriyorsunuz: ekvatorda saniyede 55,7 km. Havanın neredeyse hiç hareket etmediği kutuplarda ise yine 54,3. En güçlü rüzgârlar en fazla saniyede 150 m ekliyor; burada önemsenmeyecek kadar az. Galileo tersini yaptı. Dönüşle aynı yönde, sığ bir açıyla girdi ve havayla yalnızca saniyede yaklaşık 48 km'de buluştu. Tam giriş açısını doğrulayamadık; bu yüzden bir açı vermiyoruz."
+   },
+   "iddialar": [
+    {
+     "anahtar": "ekvator_hizi_kms",
+     "deger": 12.6,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "bagil_giris_kms.ekvator",
+     "deger": 55.7,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "bagil_giris_kms.kutup",
+     "deger": 54.3,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "ruzgar_ms",
+     "deger": 150,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "galileo_giris_kms",
+     "deger": 48,
+     "sinif": "OLCUM"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "A spinning sky",
+    "tr": "Dönen gökyüzü"
+   }
+  },
+  {
+   "id": "giris",
+   "sahne": "giris",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "impact",
+     "zaman": 0.2
+    }
+   ],
+   "en": {
+    "ses": "About a hundred kilometres above the one-bar level, the air begins to push back. It is still far thinner than the air you are breathing now, but at fifty-four kilometres per second, every cubic metre hits like a hammer. The peak deceleration is roughly two thousand g. That's a rough estimate from a classic re-entry formula, and our step-by-step simulation agrees with it. Here is the strange part. The peak does not depend on your mass. A heavier object simply reaches it deeper down, where the air is thicker. At the same speed and angle, a person and a probe feel the same peak.",
+    "altyazi": "About 100 km above the 1-bar level, the air begins to push back. It is still far thinner than the air you are breathing now, but at 54 km/s, every cubic metre hits like a hammer. The peak deceleration is roughly 2,000 g. That's a rough estimate from a classic re-entry formula, and our step-by-step simulation agrees with it. Here is the strange part. The peak does not depend on your mass. A heavier object simply reaches it deeper down, where the air is thicker. At the same speed and angle, a person and a probe feel the same peak."
+   },
+   "tr": {
+    "ses": "Bir bar düzeyinin yaklaşık yüz kilometre üstünde hava karşı koymaya başlıyor. Hâlâ şu an soluduğunuz havadan çok daha seyrek. Ama saniyede elli dört kilometrede her metreküp hava bir çekiç gibi vuruyor. En yüksek yavaşlama kabaca iki bin gé. Bu, klasik bir atmosfere giriş formülünden kaba bir tahmin; adım adım simülasyonumuz da aynı sonucu veriyor. İşin tuhafı şu: bu tepe değer kütlenize bağlı değil. Daha ağır bir cisim ona yalnızca daha derinde, havanın daha yoğun olduğu yerde ulaşıyor. Aynı hız ve açıda bir insan da bir sonda da aynı tepe değeri yaşar.",
+    "altyazi": "1 bar düzeyinin yaklaşık 100 km üstünde hava karşı koymaya başlıyor. Hâlâ şu an soluduğunuz havadan çok daha seyrek. Ama saniyede 54 km'de her metreküp hava bir çekiç gibi vuruyor. En yüksek yavaşlama kabaca 2.000 g. Bu, klasik bir atmosfere giriş formülünden kaba bir tahmin; adım adım simülasyonumuz da aynı sonucu veriyor. İşin tuhafı şu: bu tepe değer kütlenize bağlı değil. Daha ağır bir cisim ona yalnızca daha derinde, havanın daha yoğun olduğu yerde ulaşıyor. Aynı hız ve açıda bir insan da bir sonda da aynı tepe değeri yaşar."
+   },
+   "iddialar": [
+    {
+     "anahtar": "giris_sayisal.tepe_yukseklik_km",
+     "deger": 102,
+     "sinif": "KABA"
+    },
+    {
+     "anahtar": "tepe_g_dikey",
+     "deger": 2040,
+     "sinif": "KABA"
+    },
+    {
+     "anahtar": "giris_sayisal.tepe_g",
+     "deger": 2060,
+     "sinif": "SAYISAL"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The wall of air",
+    "tr": "Hava duvarı"
+   }
+  },
+  {
+   "id": "sure",
+   "sahne": "sure",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "How long does it last? Our simulation says you spend about fifteen and a half seconds above ten g. In those seconds, you lose almost all of your speed. By the end of them, you are moving at less than one kilometre per second. And straight down is the harshest way in. At a shallow angle, the way spacecraft enter, the peak drops to roughly three hundred g. The braking is gentler, but it lasts longer, and so does the heating.",
+    "altyazi": "How long does it last? Our simulation says you spend about 15.7 s above 10 g. In those seconds, you lose almost all of your speed. By the end of them, you are moving at less than 1 km/s. And straight down is the harshest way in. At a shallow angle, the way spacecraft enter, the peak drops to roughly 300 g. The braking is gentler, but it lasts longer, and so does the heating."
+   },
+   "tr": {
+    "ses": "Ne kadar sürüyor? Simülasyonumuza göre on gé'nin üstünde yaklaşık on beş buçuk saniye geçiriyorsunuz. O saniyelerde hızınızın neredeyse tamamını kaybediyorsunuz. Sonunda saniyede bir kilometreden daha yavaş gidiyorsunuz. Dümdüz aşağı girmek de en sert yol. Uzay araçlarının yaptığı gibi sığ bir açıyla girilirse tepe değer kabaca üç yüz gé'ye iner. Frenleme daha yumuşak olur ama daha uzun sürer; ısınma da öyle.",
+    "altyazi": "Ne kadar sürüyor? Simülasyonumuza göre 10 g'nin üstünde yaklaşık 15,7 sn geçiriyorsunuz. O saniyelerde hızınızın neredeyse tamamını kaybediyorsunuz. Sonunda saniyede 1 km'den daha yavaş gidiyorsunuz. Dümdüz aşağı girmek de en sert yol. Uzay araçlarının yaptığı gibi sığ bir açıyla girilirse tepe değer kabaca 300 g'ye iner. Frenleme daha yumuşak olur ama daha uzun sürer; ısınma da öyle."
+   },
+   "iddialar": [
+    {
+     "anahtar": "giris_sayisal.10g_ustu_sure_sn",
+     "deger": 15.7,
+     "sinif": "SAYISAL"
+    },
+    {
+     "anahtar": "tepe_g_8_5_derece",
+     "deger": 300,
+     "sinif": "KABA"
+    }
+   ]
+  },
+  {
+   "id": "enerji",
+   "sahne": "enerji",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Now, the energy. At fifty-four kilometres per second, every kilogram of you carries one point four seven billion joules. Energy of motion grows with the square of speed, so going twice as fast means carrying four times the energy. That is about three hundred and fifty times the energy in a kilogram of TNT. For a seventy-kilogram person, it adds up to twenty-five tonnes of TNT. To boil a body away, you would heat it to a hundred degrees, then turn it all to steam. Your energy of motion is nearly six hundred times that. Not all of it goes into you. Most of it heats the air around you. But even a small share is far more than enough. You do not land. You become a meteor, a streak of light in Jupiter's sky.",
+    "altyazi": "Now, the energy. At 54 km/s, every kilogram of you carries 1.47 billion joules. Energy of motion grows with the square of speed, so going twice as fast means carrying four times the energy. That is about 352 times the energy in a kilogram of TNT. For a 70 kg person, it adds up to 25 tonnes of TNT. To boil a body away, you would heat it to 100 °C, then turn it all to steam. Your energy of motion is nearly 600 times that (584×). Not all of it goes into you. Most of it heats the air around you. But even a small share is far more than enough. You do not land. You become a meteor, a streak of light in Jupiter's sky."
+   },
+   "tr": {
+    "ses": "Şimdi enerji. Saniyede elli dört kilometrede vücudunuzun her kilogramı bir virgül dört yedi milyar jul taşıyor. Hareket enerjisi hızın karesiyle büyür; iki kat hızlı gitmek, dört kat enerji taşımak demektir. Bu, bir kilogram TNT'deki enerjinin yaklaşık üç yüz elli katı. Yetmiş kiloluk bir insan için toplam yirmi beş ton TNT ediyor. Bir bedeni buharlaştırmak için önce yüz dereceye ısıtmak, sonra tamamını buhara çevirmek gerekir. Hareket enerjiniz bunun yaklaşık altı yüz katı. Bunun hepsi size gitmiyor; çoğu çevrenizdeki havayı ısıtıyor. Ama küçük bir payı bile fazlasıyla yetiyor. Yere inmiyorsunuz. Jüpiter'in göğünde bir ışık çizgisine, bir göktaşına dönüşüyorsunuz.",
+    "altyazi": "Şimdi enerji. Saniyede 54 km'de vücudunuzun her kilogramı 1,47 milyar jul taşıyor. Hareket enerjisi hızın karesiyle büyür; iki kat hızlı gitmek, dört kat enerji taşımak demektir. Bu, bir kilogram TNT'deki enerjinin yaklaşık 352 katı. 70 kg'lık bir insan için toplam 25 ton TNT ediyor. Bir bedeni buharlaştırmak için önce 100 °C'ye ısıtmak, sonra tamamını buhara çevirmek gerekir. Hareket enerjiniz bunun yaklaşık 600 katı (584×). Bunun hepsi size gitmiyor; çoğu çevrenizdeki havayı ısıtıyor. Ama küçük bir payı bile fazlasıyla yetiyor. Yere inmiyorsunuz. Jüpiter'in göğünde bir ışık çizgisine, bir göktaşına dönüşüyorsunuz."
+   },
+   "iddialar": [
+    {
+     "anahtar": "kinetik_enerji_GJ_kg",
+     "deger": 1.47,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "tnt_kat",
+     "deger": 352,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "insan_tnt_ton",
+     "deger": 25,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "buharlasma_kat",
+     "deger": 584,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Energy",
+    "tr": "Enerji"
+   }
+  },
+  {
+   "id": "galileo",
+   "sahne": "galileo",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "We know this isn't just theory, because it has been done. On the seventh of December, 1995, NASA's Galileo probe, a cone of three hundred and thirty-nine kilograms, plunged into Jupiter at about forty-eight kilometres per second. Its heat shield was built for exactly this moment. At the front, it started fourteen point six centimetres thick. When the fire was over, five point one centimetres were left. The rest had burned away, and carried the heat off with it. Temperatures during entry reached around sixteen thousand degrees Celsius. The shield was made of carbon phenolic, and NASA built a special laboratory, the Giant Planet Facility, just to recreate that heating on the ground. That's how this kind of shield works. It is destroyed slowly, on purpose, so that what's behind it survives.",
+    "altyazi": "We know this isn't just theory, because it has been done. On 7 December 1995, NASA's Galileo probe, a cone of 339 kg, plunged into Jupiter at about 48 km/s. Its heat shield was built for exactly this moment. At the front, it started 14.6 cm thick. When the fire was over, 5.1 cm were left. The rest had burned away, and carried the heat off with it. Temperatures during entry reached around 16,000 °C. The shield was made of carbon phenolic, and NASA built a special laboratory, the Giant Planet Facility, just to recreate that heating on the ground. That's how this kind of shield works. It is destroyed slowly, on purpose, so that what's behind it survives."
+   },
+   "tr": {
+    "ses": "Bunun yalnızca kuram olmadığını biliyoruz, çünkü yapıldı. Yedi Aralık bin dokuz yüz doksan beşte NASA'nın Galileo sondası, üç yüz otuz dokuz kilogramlık bir koni, Jüpiter'e saniyede yaklaşık kırk sekiz kilometreyle daldı. Isı kalkanı tam bu an için yapılmıştı. Ön kısmı on dört virgül altı santimetre kalınlığında başladı. Ateş bittiğinde geriye beş virgül bir santimetre kalmıştı. Gerisi yanıp gitmiş, ısıyı da beraberinde götürmüştü. Giriş sırasında sıcaklık yaklaşık on altı bin santigrat dereceye ulaştı. Kalkan karbon fenolikten yapılmıştı ve NASA bu ısınmayı yerde yeniden yaratmak için özel bir laboratuvar kurmuştu: Dev Gezegen Tesisi. Bu tür kalkanlar böyle çalışır: arkasındakini korumak için bilerek, yavaş yavaş yok olur.",
+    "altyazi": "Bunun yalnızca kuram olmadığını biliyoruz, çünkü yapıldı. 7 Aralık 1995'te NASA'nın Galileo sondası, 339 kg'lık bir koni, Jüpiter'e saniyede yaklaşık 48 km ile daldı. Isı kalkanı tam bu an için yapılmıştı. Ön kısmı 14,6 cm kalınlığında başladı. Ateş bittiğinde geriye 5,1 cm kalmıştı. Gerisi yanıp gitmiş, ısıyı da beraberinde götürmüştü. Giriş sırasında sıcaklık yaklaşık 16.000 °C'ye ulaştı. Kalkan karbon fenolikten yapılmıştı ve NASA bu ısınmayı yerde yeniden yaratmak için özel bir laboratuvar kurmuştu: Giant Planet Facility (Dev Gezegen Tesisi). Bu tür kalkanlar böyle çalışır: arkasındakini korumak için bilerek, yavaş yavaş yok olur."
+   },
+   "iddialar": [
+    {
+     "anahtar": "galileo_kutle_kg",
+     "deger": 339,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "galileo_giris_kms",
+     "deger": 48,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "galileo_kalkan_cm",
+     "deger": [
+      14.6,
+      5.1
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "galileo_plazma_C",
+     "deger": 16000,
+     "sinif": "OLCUM"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Galileo",
+    "tr": "Galileo"
+   }
+  },
+  {
+   "id": "bulut",
+   "sahne": "bulut",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Then the probe opened its parachute and drifted down into the clouds. What would you find there? At the one-bar level, it is a hundred and sixty-five kelvin. That's minus a hundred and eight degrees Celsius. The air is almost ninety percent hydrogen, and most of the rest is helium. Its density is about zero point one six kilograms per cubic metre. Above you, the air gets colder still, up to the tropopause, about fifty kilometres higher, at around a hundred and ten kelvin. Below you, it only gets warmer. And near the equator, winds reach up to a hundred and fifty metres per second.",
+    "altyazi": "Then the probe opened its parachute and drifted down into the clouds. What would you find there? At the 1-bar level, it is 165 K. That's −108 °C. The air is 89.8% hydrogen, and most of the rest is helium. Its density is about 0.16 kg/m³. Above you, the air gets colder still, up to the tropopause, about 50 km higher, at around 110 K. Below you, it only gets warmer. And near the equator, winds reach up to 150 m/s."
+   },
+   "tr": {
+    "ses": "Sonra sonda paraşütünü açtı ve bulutların içine süzüldü. Orada ne bulurdunuz? Bir bar düzeyinde sıcaklık yüz altmış beş kelvin. Yani eksi yüz sekiz santigrat derece. Havanın yüzde doksana yakını hidrojen, geri kalanın çoğu helyum. Yoğunluğu metreküpte yaklaşık sıfır virgül on altı kilogram. Yukarınızda hava daha da soğuyor. Yaklaşık elli kilometre yukarıdaki tropopozda yüz on kelvin kadar. Aşağınızda ise yalnızca ısınıyor. Ekvator yakınında rüzgârlar saniyede yüz elli metreye kadar çıkıyor.",
+    "altyazi": "Sonra sonda paraşütünü açtı ve bulutların içine süzüldü. Orada ne bulurdunuz? 1 bar düzeyinde sıcaklık 165 K. Yani −108 °C. Havanın %89,8'i hidrojen, geri kalanın çoğu helyum. Yoğunluğu metreküpte yaklaşık 0,16 kg. Yukarınızda hava daha da soğuyor. Yaklaşık 50 km yukarıdaki tropopozda 110 K kadar. Aşağınızda ise yalnızca ısınıyor. Ekvator yakınında rüzgârlar saniyede 150 m'ye kadar çıkıyor."
+   },
+   "iddialar": [
+    {
+     "anahtar": "T_1bar_K",
+     "deger": 165,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "H2_yuzde",
+     "deger": 89.8,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "rho_1bar",
+     "deger": 0.162,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "tropopoz.km",
+     "deger": 50,
+     "sinif": "LITERATUR"
+    },
+    {
+     "anahtar": "tropopoz.K",
+     "deger": 110,
+     "sinif": "LITERATUR"
+    },
+    {
+     "anahtar": "ruzgar_ms",
+     "deger": 150,
+     "sinif": "OLCUM"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Inside the clouds",
+    "tr": "Bulutların içi"
+   }
+  },
+  {
+   "id": "limit",
+   "sahne": "limit",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Now imagine you had somehow survived the fire. That is a very big if. Near the one-bar level, you'd fall at about a hundred and seventy metres per second. But the air thickens quickly. At five bar, your top speed drops to about a hundred metres per second. At twenty-two bar, to fifty-seven. That's because thicker air pushes back harder, so it takes less speed for the drag to match your weight. Sinking from one bar down to twenty-two takes about twenty-six minutes. We don't know your body's drag exactly, so we tested it. Change it by half in either direction, and the answer becomes eighteen to thirty-two minutes. Galileo, under its parachute, kept sending data for almost an hour.",
+    "altyazi": "Now imagine you had somehow survived the fire. That is a very big if. Near the 1-bar level, you'd fall at about 169 m/s. But the air thickens quickly. At 5 bar, your top speed drops to about 96 m/s. At 22 bar, to 57. That's because thicker air pushes back harder, so it takes less speed for the drag to match your weight. Sinking from 1 bar down to 22 takes about 26 minutes. We don't know your body's drag exactly, so we tested it. Change it by half in either direction, and the answer becomes 18 to 32 minutes. Galileo, under its parachute, kept sending data for almost an hour."
+   },
+   "tr": {
+    "ses": "Şimdi bir şekilde o ateşten sağ çıktığınızı düşünün. Bu çok büyük bir varsayım. Bir bar düzeyi yakınında saniyede yaklaşık yüz yetmiş metreyle düşerdiniz. Ama hava hızla yoğunlaşıyor. Beş barda en yüksek hızınız saniyede yaklaşık yüz metreye iniyor. Yirmi iki barda elli yediye. Çünkü yoğun hava daha sert iter; bu yüzden direncin ağırlığınızı dengelemesi için daha az hız yeter. Bir bardan yirmi iki bara batmak yaklaşık yirmi altı dakika sürüyor. Bedeninizin hava direncini tam bilmiyoruz; bu yüzden test ettik. Onu iki yönde de yarı yarıya değiştirirseniz sonuç on sekiz ile otuz iki dakika arası oluyor. Galileo paraşütünün altında neredeyse bir saat boyunca veri göndermeyi sürdürdü.",
+    "altyazi": "Şimdi bir şekilde o ateşten sağ çıktığınızı düşünün. Bu çok büyük bir varsayım. 1 bar düzeyi yakınında saniyede yaklaşık 169 m ile düşerdiniz. Ama hava hızla yoğunlaşıyor. 5 barda en yüksek hızınız saniyede yaklaşık 96 m'ye iniyor. 22 barda 57'ye. Çünkü yoğun hava daha sert iter; bu yüzden direncin ağırlığınızı dengelemesi için daha az hız yeter. 1 bardan 22 bara batmak yaklaşık 26 dakika sürüyor. Bedeninizin hava direncini tam bilmiyoruz; bu yüzden test ettik. Onu iki yönde de yarı yarıya değiştirirseniz sonuç 18 ile 32 dakika arası oluyor. Galileo paraşütünün altında neredeyse bir saat boyunca veri göndermeyi sürdürdü."
+   },
+   "iddialar": [
+    {
+     "anahtar": "limit_hiz_ms.1bar",
+     "deger": 169,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "limit_hiz_ms.5bar",
+     "deger": 96,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "limit_hiz_ms.22bar",
+     "deger": 57,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "inis_1_22bar_dk",
+     "deger": 26.1,
+     "sinif": "SAYISAL"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Sinking",
+    "tr": "Batış"
+   }
+  },
+  {
+   "id": "isinma",
+   "sahne": "derin",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "As you sink, the air is squeezed, and squeezed air gets hot. Galileo found that, from about four tenths of a bar down to twenty-four bar, the deep air follows a simple rule called a dry adiabat. Using that rule, the temperature passes the boiling point of water at about fifteen bar, roughly a hundred and thirteen kilometres down. By twenty-two bar, it is around four hundred and ten kelvin, about a hundred and forty degrees Celsius. That is our rough estimate. We couldn't find the probe's measured temperature at that depth in an open source, so we are not quoting one.",
+    "altyazi": "As you sink, the air is squeezed, and squeezed air gets hot. Galileo found that, from 0.41 bar down to 24 bar, the deep air follows a simple rule called a dry adiabat. Using that rule, the temperature passes the boiling point of water at about 15.4 bar, roughly 113 km down. By 22 bar, it is around 410 K, about 140 °C. That is our rough estimate. We couldn't find the probe's measured temperature at that depth in an open source, so we are not quoting one."
+   },
+   "tr": {
+    "ses": "Battıkça hava sıkışıyor ve sıkışan hava ısınıyor. Galileo, barın yaklaşık onda dördünden yirmi dört bara kadar derin havanın kuru adyabat denen basit bir kurala uyduğunu buldu. Bu kuralla sıcaklık, suyun kaynama noktasını yaklaşık on beş barda, yani kabaca yüz on üç kilometre derinde geçiyor. Yirmi iki barda dört yüz on kelvin civarında; yaklaşık yüz kırk santigrat derece. Bu bizim kaba tahminimiz. Sondanın o derinlikte ölçtüğü sıcaklığı açık bir kaynakta bulamadık; bu yüzden bir ölçüm değeri vermiyoruz.",
+    "altyazi": "Battıkça hava sıkışıyor ve sıkışan hava ısınıyor. Galileo, 0,41 bardan 24 bara kadar derin havanın kuru adyabat denen basit bir kurala uyduğunu buldu. Bu kuralla sıcaklık, suyun kaynama noktasını yaklaşık 15,4 barda, yani kabaca 113 km derinde geçiyor. 22 barda 410 K civarında; yaklaşık 140 °C. Bu bizim kaba tahminimiz. Sondanın o derinlikte ölçtüğü sıcaklığı açık bir kaynakta bulamadık; bu yüzden bir ölçüm değeri vermiyoruz."
+   },
+   "iddialar": [
+    {
+     "anahtar": "P_100C_bar",
+     "deger": 15.4,
+     "sinif": "KABA"
+    },
+    {
+     "anahtar": "derinlik_100C_km",
+     "deger": 113,
+     "sinif": "KABA"
+    },
+    {
+     "anahtar": "T_22bar_K",
+     "deger": 410,
+     "sinif": "KABA"
+    },
+    {
+     "anahtar": "T_22bar_C",
+     "deger": 140,
+     "sinif": "KABA"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Heat",
+    "tr": "Isınma"
+   }
+  },
+  {
+   "id": "sessiz",
+   "sahne": "sessiz",
+   "muzik_yogunluk": 0.25,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Galileo's last signal came from twenty-two bar, a hundred and thirty-two kilometres below the one-bar level. Our simple model puts twenty-two bar at a hundred and thirty-six kilometres. That's within three percent of the measurement, a good sign that the rule we're using is close to reality, at least that far down. Twenty-two bar, by the way, is the pressure you would feel about two hundred and ten metres under water on Earth. Then the signal stopped. The probe never hit a floor. It just kept sinking, into air that kept getting thicker and hotter.",
+    "altyazi": "Galileo's last signal came from 22 bar, 132 km below the 1-bar level. Our simple model puts 22 bar at 136 km. That's within 3% of the measurement, a good sign that the rule we're using is close to reality, at least that far down. 22 bar, by the way, is the pressure you would feel about 210 m under water on Earth. Then the signal stopped. The probe never hit a floor. It just kept sinking, into air that kept getting thicker and hotter."
+   },
+   "tr": {
+    "ses": "Galileo'nun son sinyali yirmi iki bardan, bir bar düzeyinin yüz otuz iki kilometre altından geldi. Basit modelimiz yirmi iki barı yüz otuz altı kilometreye koyuyor. Bu, ölçümün yüzde üçü içinde. Kullandığımız kuralın, en azından o derinliğe kadar, gerçeğe yakın olduğunun iyi bir işareti. Bu arada yirmi iki bar, Dünya'da suyun yaklaşık iki yüz on metre altında hissedeceğiniz basınç. Sonra sinyal kesildi. Sonda hiçbir zemine çarpmadı. Giderek yoğunlaşan ve ısınan havanın içinde batmaya devam etti.",
+    "altyazi": "Galileo'nun son sinyali 22 bardan, 1 bar düzeyinin 132 km altından geldi. Basit modelimiz 22 barı 136 km'ye koyuyor. Bu, ölçümün %3'ü içinde. Kullandığımız kuralın, en azından o derinliğe kadar, gerçeğe yakın olduğunun iyi bir işareti. Bu arada 22 bar, Dünya'da suyun yaklaşık 210 m altında hissedeceğiniz basınç. Sonra sinyal kesildi. Sonda hiçbir zemine çarpmadı. Giderek yoğunlaşan ve ısınan havanın içinde batmaya devam etti."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sonda_derinlik_km",
+     "deger": 132,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "derinlik_22bar_km",
+     "deger": 136,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "su_derinligi_22bar_m",
+     "deger": 210,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Silence",
+    "tr": "Sessizlik"
+   }
+  },
+  {
+   "id": "yuzey",
+   "sahne": "superkritik",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "So where is the surface? There isn't one. On Earth, the ocean has a sharp top: liquid below, gas above. But hydrogen that is warmer than thirty-three kelvin and under more than thirteen bar becomes a supercritical fluid. It is neither a gas nor a liquid. In our model, the thirteen-bar level lies about a hundred and three kilometres down, and the temperature there is around three hundred and fifty kelvin, ten times warmer than that threshold. So the air just gets thicker and thicker, smoothly, until it behaves more like an ocean, without ever crossing a boundary you could stand on, or splash into.",
+    "altyazi": "So where is the surface? There isn't one. On Earth, the ocean has a sharp top: liquid below, gas above. But hydrogen that is warmer than 33 K and under more than 13 bar becomes a supercritical fluid. It is neither a gas nor a liquid. In our model, the 13-bar level lies about 103 km down, and the temperature there is around 350 K, ten times warmer than that threshold. So the air just gets thicker and thicker, smoothly, until it behaves more like an ocean, without ever crossing a boundary you could stand on, or splash into."
+   },
+   "tr": {
+    "ses": "Peki yüzey nerede? Yok. Dünya'da okyanusun keskin bir üst sınırı var: altta sıvı, üstte gaz. Ama otuz üç kelvinden sıcak ve on üç bardan yüksek basınç altındaki hidrojen, süperkritik bir akışkana dönüşür. Ne gazdır ne sıvı. Modelimizde on üç bar düzeyi yaklaşık yüz üç kilometre derinde ve oradaki sıcaklık üç yüz elli kelvin civarında; o eşiğin on katı. Bu yüzden hava, üzerinde durabileceğiniz ya da içine dalabileceğiniz hiçbir sınırı geçmeden, kesintisizce koyulaşıp sonunda bir okyanus gibi davranmaya başlar.",
+    "altyazi": "Peki yüzey nerede? Yok. Dünya'da okyanusun keskin bir üst sınırı var: altta sıvı, üstte gaz. Ama 33 K'den sıcak ve 13 bardan yüksek basınç altındaki hidrojen, süperkritik bir akışkana dönüşür. Ne gazdır ne sıvı. Modelimizde 13 bar düzeyi yaklaşık 103 km derinde ve oradaki sıcaklık 350 K civarında; o eşiğin on katı. Bu yüzden hava, üzerinde durabileceğiniz ya da içine dalabileceğiniz hiçbir sınırı geçmeden, kesintisizce koyulaşıp sonunda bir okyanus gibi davranmaya başlar."
+   },
+   "iddialar": [
+    {
+     "anahtar": "superkritik.K",
+     "deger": 33,
+     "sinif": "LITERATUR"
+    },
+    {
+     "anahtar": "superkritik.bar",
+     "deger": 13,
+     "sinif": "LITERATUR"
+    },
+    {
+     "anahtar": "derinlik_13bar_km",
+     "deger": 103,
+     "sinif": "KABA"
+    },
+    {
+     "anahtar": "T_13bar_K",
+     "deger": 350,
+     "sinif": "KABA"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "No surface",
+    "tr": "Yüzey yok"
+   }
+  },
+  {
+   "id": "derin2",
+   "sahne": "ic",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Deeper still, more than ten thousand kilometres down, the pressure is so great that hydrogen becomes a metal. That's about a seventh of the way to the centre. We stop our own calculations long before this. We don't have a verified model of Jupiter's deep interior, so we won't put numbers on the temperatures or pressures down there. What we can say, quoting the literature, is that the hydrogen keeps changing as you go down, and that nowhere along the way is there a clear floor.",
+    "altyazi": "Deeper still, more than 10,000 km down, the pressure is so great that hydrogen becomes a metal. That's about a seventh of the way to the centre (0.14 R). We stop our own calculations long before this. We don't have a verified model of Jupiter's deep interior, so we won't put numbers on the temperatures or pressures down there. What we can say, quoting the literature, is that the hydrogen keeps changing as you go down, and that nowhere along the way is there a clear floor."
+   },
+   "tr": {
+    "ses": "Daha da derinde, on bin kilometreden fazla aşağıda, basınç o kadar büyük ki hidrojen bir metale dönüşüyor. Bu, merkeze giden yolun yaklaşık yedide biri. Kendi hesaplarımızı bundan çok önce bırakıyoruz. Jüpiter'in derin iç yapısı için doğrulanmış bir modelimiz yok; bu yüzden oradaki sıcaklık ve basınçlara sayı vermiyoruz. Literatüre dayanarak söyleyebileceğimiz şu: hidrojen aşağı indikçe değişmeye devam ediyor ve yol boyunca hiçbir yerde belirgin bir zemin yok.",
+    "altyazi": "Daha da derinde, 10.000 km'den fazla aşağıda, basınç o kadar büyük ki hidrojen bir metale dönüşüyor. Bu, merkeze giden yolun yaklaşık yedide biri (0,14 R). Kendi hesaplarımızı bundan çok önce bırakıyoruz. Jüpiter'in derin iç yapısı için doğrulanmış bir modelimiz yok; bu yüzden oradaki sıcaklık ve basınçlara sayı vermiyoruz. Literatüre dayanarak söyleyebileceğimiz şu: hidrojen aşağı indikçe değişmeye devam ediyor ve yol boyunca hiçbir yerde belirgin bir zemin yok."
+   },
+   "iddialar": [
+    {
+     "anahtar": "metalik_H_km",
+     "deger": 10000,
+     "sinif": "LITERATUR"
+    },
+    {
+     "anahtar": "metalik_H_yaricap_orani",
+     "deger": 0.14,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Deeper",
+    "tr": "Daha derin"
+   }
+  },
+  {
+   "id": "agirlik",
+   "sahne": "agirlik",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "One more strange fact. Suppose you could somehow stand still at the one-bar level. If you weigh seventy kilograms on Earth, a bathroom scale would read a hundred and sixty-five at the equator, and a hundred and ninety-three at the poles. Two things make the difference. The poles are closer to Jupiter's centre, so gravity pulls harder there. And at the equator, the fast spin flings you slightly outward. NASA lists both values: twenty-three point one metres per second squared at the equator, and twenty-seven point zero at the poles.",
+    "altyazi": "One more strange fact. Suppose you could somehow stand still at the 1-bar level. If you weigh 70 kg on Earth, a bathroom scale would read 165 kg at the equator, and 193 kg at the poles. Two things make the difference. The poles are closer to Jupiter's centre, so gravity pulls harder there. And at the equator, the fast spin flings you slightly outward. NASA lists both values: 23.12 m/s² at the equator, and 27.01 m/s² at the poles."
+   },
+   "tr": {
+    "ses": "Bir tuhaf bilgi daha. Bir şekilde bir bar düzeyinde kıpırdamadan durabildiğinizi varsayalım. Dünya'da yetmiş kilo geliyorsanız, bir banyo tartısı ekvatorda yüz altmış beş, kutuplarda yüz doksan üç gösterirdi. Farkı iki şey yaratıyor. Kutuplar Jüpiter'in merkezine daha yakın; bu yüzden çekim orada daha güçlü. Ekvatorda ise hızlı dönüş sizi biraz dışarı doğru savuruyor. NASA iki değeri de veriyor: ekvatorda saniye kare başına yirmi üç virgül bir metre, kutuplarda yirmi yedi virgül sıfır.",
+    "altyazi": "Bir tuhaf bilgi daha. Bir şekilde 1 bar düzeyinde kıpırdamadan durabildiğinizi varsayalım. Dünya'da 70 kg geliyorsanız, bir banyo tartısı ekvatorda 165 kg, kutuplarda 193 kg gösterirdi. Farkı iki şey yaratıyor. Kutuplar Jüpiter'in merkezine daha yakın; bu yüzden çekim orada daha güçlü. Ekvatorda ise hızlı dönüş sizi biraz dışarı doğru savuruyor. NASA iki değeri de veriyor: ekvatorda 23,12 m/s², kutuplarda 27,01 m/s²."
+   },
+   "iddialar": [
+    {
+     "anahtar": "agirlik_kg_70.ekvator",
+     "deger": 165,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "agirlik_kg_70.kutup",
+     "deger": 193,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "g_ekvator_ms2",
+     "deger": 23.12,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "g_kutup_ms2",
+     "deger": 27.01,
+     "sinif": "OLCUM"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Your weight",
+    "tr": "Ağırlığınız"
+   }
+  },
+  {
+   "id": "modellenmeyen",
+   "sahne": "liste",
+   "muzik_yogunluk": 0.25,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Here is what we did not model. We didn't calculate how a body, or a heat shield, wears away. We didn't model the glowing plasma around you, or the light and heat it gives off. We didn't model the biology in any detail. Jupiter's powerful radiation belts are left out too, even though they would be a serious danger long before you reached the clouds. And below twenty-two bar, where no probe has measured, we don't extend our temperature curve. Where we had no data, we said so.",
+    "altyazi": "Here is what we did not model. We didn't calculate how a body, or a heat shield, wears away. We didn't model the glowing plasma around you, or the light and heat it gives off. We didn't model the biology in any detail. Jupiter's powerful radiation belts are left out too, even though they would be a serious danger long before you reached the clouds. And below 22 bar, where no probe has measured, we don't extend our temperature curve. Where we had no data, we said so."
+   },
+   "tr": {
+    "ses": "Modellemediklerimiz şunlar. Bir bedenin ya da ısı kalkanının nasıl aşındığını hesaplamadık. Çevrenizde parlayan plazmayı ve onun yaydığı ışığı ve ısıyı modellemedik. Biyolojiyi ayrıntılı olarak modellemedik. Jüpiter'in güçlü ışınım kuşaklarını da dışarıda bıraktık; oysa bulutlara varmadan çok önce ciddi bir tehlike olurlardı. Ve hiçbir sondanın ölçmediği yirmi iki barın altına sıcaklık eğrimizi uzatmıyoruz. Verimiz olmayan yerde bunu açıkça söyledik.",
+    "altyazi": "Modellemediklerimiz şunlar. Bir bedenin ya da ısı kalkanının nasıl aşındığını hesaplamadık. Çevrenizde parlayan plazmayı ve onun yaydığı ışığı ve ısıyı modellemedik. Biyolojiyi ayrıntılı olarak modellemedik. Jüpiter'in güçlü ışınım kuşaklarını da dışarıda bıraktık; oysa bulutlara varmadan çok önce ciddi bir tehlike olurlardı. Ve hiçbir sondanın ölçmediği 22 barın altına sıcaklık eğrimizi uzatmıyoruz. Verimiz olmayan yerde bunu açıkça söyledik."
+   },
+   "iddialar": [],
+   "bolum_basligi": {
+    "en": "What we didn't model",
+    "tr": "Modellemediklerimiz"
+   }
+  },
+  {
+   "id": "nasil",
+   "sahne": "nasil",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "How did we check ourselves? We wrote twenty-four automatic tests. Our escape velocity matches NASA's within a tenth of a percent. The orbit of Eye-oh, worked out from Jupiter's mass alone, matches its real period of one point seven seven days. Our air density at one bar matches NASA's value. And our depth for twenty-two bar lands within three percent of Galileo's measurement. The full list of checks and sources is in the description.",
+    "altyazi": "How did we check ourselves? We wrote 24 automatic tests. Our escape velocity matches NASA's within 0.1%. The orbit of Io, worked out from Jupiter's mass alone, matches its real period of 1.769 days. Our air density at 1 bar matches NASA's value. And our depth for 22 bar lands within 3% of Galileo's measurement. The full list of checks and sources is in the description."
+   },
+   "tr": {
+    "ses": "Kendimizi nasıl sınadık? Yirmi dört otomatik test yazdık. Kaçış hızımız NASA'nınkiyle binde bir içinde uyuşuyor. Yalnızca Jüpiter'in kütlesinden hesaplanan Io yörüngesi, gerçek dönemi olan bir virgül yetmiş yedi günle örtüşüyor. Bir bardaki hava yoğunluğumuz NASA'nın değeriyle uyuşuyor. Yirmi iki bar derinliğimiz de Galileo ölçümünün yüzde üçü içinde. Testlerin ve kaynakların tam listesi açıklamada.",
+    "altyazi": "Kendimizi nasıl sınadık? 24 otomatik test yazdık. Kaçış hızımız NASA'nınkiyle binde bir içinde uyuşuyor. Yalnızca Jüpiter'in kütlesinden hesaplanan Io yörüngesi, gerçek dönemi olan 1,769 günle örtüşüyor. 1 bardaki hava yoğunluğumuz NASA'nın değeriyle uyuşuyor. 22 bar derinliğimiz de Galileo ölçümünün %3'ü içinde. Testlerin ve kaynakların tam listesi açıklamada."
+   },
+   "iddialar": [
+    {
+     "anahtar": "io_donem_gun",
+     "deger": 1.769,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "kacis_hizi_kms",
+     "deger": 59.53,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "rho_1bar",
+     "deger": 0.162,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "derinlik_22bar_km",
+     "deger": 136,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "How we checked",
+    "tr": "Nasıl sınadık"
+   }
+  },
+  {
+   "id": "kapanis",
+   "sahne": "kapanis",
+   "muzik_yogunluk": 0.4,
+   "sfx": [],
+   "en": {
+    "ses": "So, what if you fell into Jupiter? You would fall for seven hours, burn for a few seconds, and then sink, and sink, through air that turns slowly into something like an ocean. You would never land. Everything we know about that air, down to twenty-two bar, comes from one small probe that spent about an hour inside it. Everything below that is still waiting to be measured. Jupiter does not have a floor.",
+    "altyazi": "So, what if you fell into Jupiter? You would fall for seven hours, burn for a few seconds, and then sink, and sink, through air that turns slowly into something like an ocean. You would never land. Everything we know about that air, down to 22 bar, comes from one small probe that spent about an hour inside it. Everything below that is still waiting to be measured. Jupiter does not have a floor."
+   },
+   "tr": {
+    "ses": "Peki Jüpiter'e düşseydiniz ne olurdu? Yedi saat düşer, birkaç saniye yanar, sonra yavaş yavaş bir okyanusa dönüşen bir havanın içinde batar da batardınız. Hiç yere inmezdiniz. O hava hakkında yirmi iki bara kadar bildiğimiz her şey, içinde yaklaşık bir saat kalmış tek bir küçük sondadan geliyor. Onun altındaki her şey hâlâ ölçülmeyi bekliyor. Jüpiter'in tabanı yok.",
+    "altyazi": "Peki Jüpiter'e düşseydiniz ne olurdu? Yedi saat düşer, birkaç saniye yanar, sonra yavaş yavaş bir okyanusa dönüşen bir havanın içinde batar da batardınız. Hiç yere inmezdiniz. O hava hakkında 22 bara kadar bildiğimiz her şey, içinde yaklaşık bir saat kalmış tek bir küçük sondadan geliyor. Onun altındaki her şey hâlâ ölçülmeyi bekliyor. Jüpiter'in tabanı yok."
+   },
+   "iddialar": [
+    {
+     "anahtar": "io_dusus_suresi_sa",
+     "deger": 7.3,
+     "sinif": "ANALITIK"
+    }
+   ]
+  }
+ ],
+ "not": "U3 tam video. Sayılar hesap/u3_modeller.py (24/24 test). OLCUM: NASA NSSDC Jupiter Fact Sheet (2 Eki 2024), Wikipedia Galileo/Jupiter/Atmosphere of Jupiter/Io (erişim 2026-12-03), Seiff vd. 1996 özeti (OpenAlex). Galileo'nun ölçülen tepe g'si, giriş açısı ve 22 bar ölçülen sıcaklığı: veri yok, kullanılmadı."
+}

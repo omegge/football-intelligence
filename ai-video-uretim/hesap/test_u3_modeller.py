@@ -55,6 +55,9 @@ test("Bağıl giriş hızı ekvatorda düşüş ile düşüş+dönme arasında",
 z13 = m.derinlik_adyabat(m.REF_SUPERKRITIK_BAR)
 test("13 bar derinliği 1 bar ile 22 bar arasında", 0 < z13 < m.derinlik_adyabat(22), f"{z13/1e3:.0f} km")
 test("13 bar'da adyabat sıcaklığı > 33 K (süperkritik)", m.T_adyabat(13) > m.REF_SUPERKRITIK_K, f"{m.T_adyabat(13):.0f} K")
+vy = math.sqrt(m.GM / m.IO_A); vg = 2 * math.pi * m.IO_A / (m.REF_IO_DONEM_GUN * 86400)
+test("Io yörünge hızı √(GM/a) vs 2πa/dönem", abs(vy / vg - 1) < 0.005, f"{vy/1e3:.2f} vs {vg/1e3:.2f} km/s")
+test("Açısal çap düşüş boyunca artar", m.acisal_cap(m.IO_A) < m.acisal_cap(m.yaricap_kala(m.IO_A, 3600)) < m.acisal_cap(m.yaricap_kala(m.IO_A, 600)) < 180, "")
 
 g = sum(x["gecti"] for x in SONUC)
 print(f"\n{g}/{len(SONUC)} test geçti")

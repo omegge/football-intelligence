@@ -418,6 +418,72 @@
   "varsayim": "",
   "belirsizlik": ""
  },
+ "io_yorunge_hizi_kms": {
+  "deger": 17.3,
+  "birim": "km/s",
+  "sinif": "ANALITIK",
+  "yontem": "√(GM/a), dairesel yörünge",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "gorunum": {
+  "baslangic_derece": {
+   "deger": 19.5,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "2·asin(R/r)",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "bir_saat_kala_derece": {
+   "deger": 42,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "on_dk_kala_derece": {
+   "deger": 91,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "on_dk_kala_uzaklik_km": {
+   "deger": 29000.0,
+   "birim": "km (1 bar üstü)",
+   "sinif": "ANALITIK",
+   "yontem": "",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "ay_derece": {
+   "deger": 0.52,
+   "birim": "°",
+   "sinif": "ANALITIK",
+   "yontem": "Dünya'dan dolunay",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "ay_kat": {
+   "deger": 38,
+   "birim": "×",
+   "sinif": "ANALITIK",
+   "yontem": "",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "su_derinligi_22bar_m": {
+  "deger": 210.0,
+  "birim": "m",
+  "sinif": "ANALITIK",
+  "yontem": "ΔP/(ρ_su·g)",
+  "varsayim": "Dünya'da tatlı suda, 1 bar atmosfer üstüne 21 bar",
+  "belirsizlik": ""
+ },
  "egriler": {
   "dusus": [
    [

@@ -47,6 +47,8 @@ REF_METALIK_H_DERINLIK = 10000e3   # m, ">10.000 km" (literatür)
 R_KUTUP = 66854e3                  # m (NASA)
 REF_TROPOPOZ_BAR, REF_TROPOPOZ_K, REF_TROPOPOZ_KM = 0.1, 110.0, 50.0   # Wikipedia "Atmosphere of Jupiter"
 REF_SUPERKRITIK_K, REF_SUPERKRITIK_BAR = 33.0, 13.0                    # aynı kaynak (H2 kritik noktası)
+# --- Karşılaştırma için Ay (NASA NSSDC Moon Fact Sheet; U1 kaynakları) ---
+AY_CAP, AY_UZAKLIK = 3474.8e3, 384400e3
 # --- Fizik sabitleri ---
 R_GAZ = 8.314462618
 G0 = 9.80665
@@ -175,6 +177,11 @@ def bagil_giris_hizi(v_dusus, enlem_deg=0.0):
     return math.hypot(v_dusus, v_don)
 
 
+def acisal_cap(r_merkez, R=R_EKV):
+    """Merkezden r uzaklıktan görülen ekvator çapı (derece)."""
+    return math.degrees(2 * math.asin(min(1.0, R / r_merkez)))
+
+
 def hesapla():
     s = {}
     s["kacis_hizi_kms"] = sonuc(round(kacis_hizi() / 1e3, 2), "km/s", "ANALITIK", "√(2GM/R), R = ekvator 1 bar")
@@ -249,6 +256,16 @@ def hesapla():
     s["derinlik_13bar_km"] = sonuc(round(derinlik_adyabat(REF_SUPERKRITIK_BAR) / 1e3), "km", "KABA",
                                    "adyabat + hidrostatik", "13 bar düzeyi; sıcaklık 33 K'nin çok üstünde")
     s["T_13bar_K"] = sonuc(round(T_adyabat(REF_SUPERKRITIK_BAR), -1), "K", "KABA", "kuru adyabat")
+    s["io_yorunge_hizi_kms"] = sonuc(round(math.sqrt(GM / IO_A) / 1e3, 1), "km/s", "ANALITIK", "√(GM/a), dairesel yörünge")
+    r10 = yaricap_kala(IO_A, 600)
+    s["gorunum"] = {"baslangic_derece": sonuc(round(acisal_cap(IO_A), 1), "°", "ANALITIK", "2·asin(R/r)"),
+                    "bir_saat_kala_derece": sonuc(round(acisal_cap(r_1sa)), "°", "ANALITIK", ""),
+                    "on_dk_kala_derece": sonuc(round(acisal_cap(r10)), "°", "ANALITIK", ""),
+                    "on_dk_kala_uzaklik_km": sonuc(round((r10 - R_EKV) / 1e3, -3), "km (1 bar üstü)", "ANALITIK", ""),
+                    "ay_derece": sonuc(round(math.degrees(2 * math.atan(AY_CAP / 2 / AY_UZAKLIK)), 2), "°", "ANALITIK", "Dünya'dan dolunay"),
+                    "ay_kat": sonuc(round(acisal_cap(IO_A) / math.degrees(2 * math.atan(AY_CAP / 2 / AY_UZAKLIK))), "×", "ANALITIK", "")}
+    s["su_derinligi_22bar_m"] = sonuc(round((22 - 1) * 1e5 / (1000 * G0), -1), "m", "ANALITIK",
+                                      "ΔP/(ρ_su·g)", "Dünya'da tatlı suda, 1 bar atmosfer üstüne 21 bar")
     s["egriler"] = egriler()
     return s
 
