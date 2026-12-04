@@ -1,1 +1,8 @@
 ▶ tts
+  ✓ tts: 391.4 sn (CPU 1275.3 sn)
+▶ tts_kalite_kapisi
+   kötü kalan cümle: 1 / 21
+  ✓ tts_kalite_kapisi: 325.5 sn (CPU 397.4 sn)
+▶ zamanlama_ve_birlestirme
+  ✓ zamanlama_ve_birlestirme: 7.4 sn (CPU 6.5 sn)
+▶ whisper_hizalama

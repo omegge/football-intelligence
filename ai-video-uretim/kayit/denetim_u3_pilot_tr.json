@@ -1,9 +1,9 @@
 {
  "kimlik": "u3_pilot_tr",
  "ozet": {
-  "GEÇTİ": 30,
-  "UYARI": 3,
-  "KALDI": 8
+  "GEÇTİ": 33,
+  "UYARI": 2,
+  "KALDI": 6
  },
  "kontroller": [
   {
@@ -87,8 +87,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kanca",
-   "durum": "KALDI",
-   "detay": "0.154; düşük güvenli: ['if']"
+   "durum": "GEÇTİ",
+   "detay": "0.077; düşük güvenli: ['ilk']"
   },
   {
    "alan": "ses",
@@ -117,8 +117,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) giris",
-   "durum": "UYARI",
-   "detay": "0.138; düşük güvenli: []"
+   "durum": "GEÇTİ",
+   "detay": "0.069; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -130,7 +130,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) enerji",
    "durum": "KALDI",
-   "detay": "0.200; düşük güvenli: []"
+   "detay": "0.333; düşük güvenli: ['tehditye']"
   },
   {
    "alan": "ses",
@@ -142,7 +142,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) galileo",
    "durum": "KALDI",
-   "detay": "0.429; düşük güvenli: []"
+   "detay": "0.357; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -166,7 +166,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kapanis",
    "durum": "KALDI",
-   "detay": "0.231; düşük güvenli: ['ve', 'metale', 'Jupiter']"
+   "detay": "0.222; düşük güvenli: ['Jupiter']"
   },
   {
    "alan": "ses",
@@ -178,13 +178,13 @@
    "alan": "ses",
    "kontrol": "WER toplam (sayılar hariç)",
    "durum": "KALDI",
-   "detay": "0.181"
+   "detay": "0.163"
   },
   {
    "alan": "ses",
    "kontrol": "Ses yüksekliği",
    "durum": "GEÇTİ",
-   "detay": "-15.0 LUFS (hedef -14 ±1)"
+   "detay": "-14.4 LUFS (hedef -14 ±1)"
   },
   {
    "alan": "ses",
@@ -195,26 +195,26 @@
   {
    "alan": "sure",
    "kontrol": "Hedef süre",
-   "durum": "KALDI",
-   "detay": "117.1 sn (hedef 60–90 sn)"
+   "durum": "GEÇTİ",
+   "detay": "88.1 sn (hedef 60–90 sn)"
   },
   {
    "alan": "altyazi",
    "kontrol": "Zaman sırası",
    "durum": "GEÇTİ",
-   "detay": "148 sözcük"
+   "detay": "144 sözcük"
   },
   {
    "alan": "altyazi",
    "kontrol": "Süre sınırları",
    "durum": "GEÇTİ",
-   "detay": "toplam 117.139 sn"
+   "detay": "toplam 88.115 sn"
   },
   {
    "alan": "altyazi",
    "kontrol": "Sözcük-ses uyumu (±250 ms)",
    "durum": "GEÇTİ",
-   "detay": "%97.4 (117 eşleşen sözcük)"
+   "detay": "%99.1 (113 eşleşen sözcük)"
   },
   {
    "alan": "altyazi",
@@ -226,13 +226,13 @@
    "alan": "goruntu",
    "kontrol": "Video-ses süre uyumu",
    "durum": "GEÇTİ",
-   "detay": "video 117.14 sn / ses 117.14 sn"
+   "detay": "video 88.11 sn / ses 88.11 sn"
   },
   {
    "alan": "goruntu",
    "kontrol": "Siyah kare (>0,5 sn)",
    "durum": "UYARI",
-   "detay": "[('53.1333', '57.5')]"
+   "detay": "[('44.3333', '47.8333')]"
   },
   {
    "alan": "goruntu",

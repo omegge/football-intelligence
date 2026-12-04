@@ -1,6 +1,6 @@
 # Denetim: u3_pilot_tr
 
-Özet: {'GEÇTİ': 30, 'UYARI': 3, 'KALDI': 8}
+Özet: {'GEÇTİ': 33, 'UYARI': 2, 'KALDI': 6}
 
 | Alan | Kontrol | Durum | Ayrıntı |
 |---|---|---|---|
@@ -17,31 +17,31 @@
 | bilim | derin:sonda_derinlik_km | GEÇTİ | ölçülen değer 132 (NASA) |
 | bilim | derin:derinlik_100C_km | GEÇTİ | senaryo 113 / model 113 (fark %0.00, sınıf KABA) |
 | bilim | kapanis:metalik_H_km | GEÇTİ | senaryo 10000 / model 10000 (fark %0.00, sınıf LITERATUR) |
-| ses | WER (sayılar hariç) kanca | KALDI | 0.154; düşük güvenli: ['if'] |
+| ses | WER (sayılar hariç) kanca | GEÇTİ | 0.077; düşük güvenli: ['ilk'] |
 | ses | Sayılar kanca | GEÇTİ | altyazı ['54'] / duyulan ['54'] |
 | ses | WER (sayılar hariç) kurallar | KALDI | 0.167; düşük güvenli: ['yo'] |
 | ses | WER (sayılar hariç) dusus | KALDI | 0.167; düşük güvenli: ['2'] |
 | ses | Sayılar dusus | GEÇTİ | altyazı ['7', '17', '26', '54'] / duyulan ['7', '17', '2', '26', '54'] |
-| ses | WER (sayılar hariç) giris | UYARI | 0.138; düşük güvenli: [] |
+| ses | WER (sayılar hariç) giris | GEÇTİ | 0.069; düşük güvenli: [] |
 | ses | Sayılar giris | GEÇTİ | altyazı ['100', '2000'] / duyulan ['100', '2000'] |
-| ses | WER (sayılar hariç) enerji | KALDI | 0.200; düşük güvenli: [] |
+| ses | WER (sayılar hariç) enerji | KALDI | 0.333; düşük güvenli: ['tehditye'] |
 | ses | Sayılar enerji | GEÇTİ | altyazı ['25', '600'] / duyulan ['25', '600'] |
-| ses | WER (sayılar hariç) galileo | KALDI | 0.429; düşük güvenli: [] |
+| ses | WER (sayılar hariç) galileo | KALDI | 0.357; düşük güvenli: [] |
 | ses | Sayılar galileo | UYARI | altyazı ['1995', '48', '146', '51'] / duyulan ['1995', '48', '14', '6', '5', '1'] |
 | ses | WER (sayılar hariç) derin | GEÇTİ | 0.053; düşük güvenli: ['hiç'] |
 | ses | Sayılar derin | GEÇTİ | altyazı ['132'] / duyulan ['132'] |
-| ses | WER (sayılar hariç) kapanis | KALDI | 0.231; düşük güvenli: ['ve', 'metale', 'Jupiter'] |
+| ses | WER (sayılar hariç) kapanis | KALDI | 0.222; düşük güvenli: ['Jupiter'] |
 | ses | Sayılar kapanis | GEÇTİ | altyazı ['10000'] / duyulan ['10', '000'] |
-| ses | WER toplam (sayılar hariç) | KALDI | 0.181 |
-| ses | Ses yüksekliği | GEÇTİ | -15.0 LUFS (hedef -14 ±1) |
+| ses | WER toplam (sayılar hariç) | KALDI | 0.163 |
+| ses | Ses yüksekliği | GEÇTİ | -14.4 LUFS (hedef -14 ±1) |
 | ses | Gerçek tepe | GEÇTİ | -1.5 dBFS (≤ -1,0) |
-| sure | Hedef süre | KALDI | 117.1 sn (hedef 60–90 sn) |
-| altyazi | Zaman sırası | GEÇTİ | 148 sözcük |
-| altyazi | Süre sınırları | GEÇTİ | toplam 117.139 sn |
-| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %97.4 (117 eşleşen sözcük) |
+| sure | Hedef süre | GEÇTİ | 88.1 sn (hedef 60–90 sn) |
+| altyazi | Zaman sırası | GEÇTİ | 144 sözcük |
+| altyazi | Süre sınırları | GEÇTİ | toplam 88.115 sn |
+| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.1 (113 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u3_pilot_tr/u3_pilot_tr.srt |
-| goruntu | Video-ses süre uyumu | GEÇTİ | video 117.14 sn / ses 117.14 sn |
-| goruntu | Siyah kare (>0,5 sn) | UYARI | [('53.1333', '57.5')] |
+| goruntu | Video-ses süre uyumu | GEÇTİ | video 88.11 sn / ses 88.11 sn |
+| goruntu | Siyah kare (>0,5 sn) | UYARI | [('44.3333', '47.8333')] |
 | goruntu | Donmuş görüntü (>2,5 sn) | GEÇTİ | [] |
 | goruntu | Kare paftası | GEÇTİ | out/u3_pilot_tr/pafta.jpg (gözle incelenmeli) |
 | lisans | Varlık lisans manifesti | GEÇTİ | eksik: [] |
