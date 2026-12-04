@@ -58,10 +58,11 @@ export const CekimSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
       <svg width={1920} height={1080} style={{ position: "absolute" }}>
         {Array.from({ length: 9 }, (_, i) => {
           const r = ((f * 2.2 + i * 60) % 540);
-          return <circle key={i} cx={cx} cy={cy} r={r} fill="none" stroke={MOR} strokeWidth={2} opacity={(1 - r / 540) * 0.7 * ac(f, kGor)} />;
+          return <circle key={i} cx={cx} cy={cy} r={r} fill="none" stroke={MOR} strokeWidth={2} opacity={(1 - r / 540) * 0.7 * (0.45 + 0.55 * ac(f, kGor))} />;
         })}
         <circle cx={cx - 10} cy={cy} r={8} fill={KREM} /><circle cx={cx + 10} cy={cy} r={8} fill={KREM} />
       </svg>
+      <Yazi x={140} y={140} boy={40} renk={tema.metin} o={1 - ac(f, kGor)}>{t(dil, "Does gravity act instantly?", "Çekim anında mı etki eder?")}</Yazi>
       <Etiket ust={t(dil, "Speed of a change in gravity", "Çekimdeki değişimin hızı")} deger={t(dil, "= speed of light", "= ışık hızı")} alt={t(dil, "general relativity", "genel görelilik")} sinif="LITERATUR" dil={dil} tema={tema} giris={kGor} stil={{ left: 140, top: 200 }} boy={56} />
       <Etiket ust={t(dil, "GW170817 · 17 Aug 2017", "GW170817 · 17 Ağu 2017")} deger={t(dil, "134 million light-years", "134 milyon ışık yılı")} alt={t(dil, "gravitational waves and gamma rays from one neutron-star merger arrived 1.7 s apart", "tek bir nötron yıldızı birleşmesinden gelen çekim dalgaları ve gama ışınları 1,7 sn arayla geldi")} sinif="OLCUM" dil={dil} tema={tema} giris={k2017} stil={{ left: 140, top: 520 }} boy={48} />
       <Yazi x={cx} y={960} hiza="center" gen={700} boy={20} renk={tema.ikincil}>{t(dil, "Ripples: illustration", "Dalgalar: canlandırma")}</Yazi>
@@ -490,7 +491,7 @@ export const NasilSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 
 export const SAHNE_U4_TAM: Record<string, React.FC<SahneProps>> = {
   kanca: KancaSahnesi, kurallar: KurallarSahnesi, sekizdk: SekizdkSahnesi, cekim: CekimSahnesi, karanlik: KaranlikSahnesi,
-  isik: IsikSahnesi, yorunge: YorungeSahnesi, gelgit: GelgitSahnesi, gun: GunSahnesi, denge: DengeSahnesi, enerji: EnerjiSahnesi,
+  isik: (p) => <IsikSahnesi {...p} tam />, yorunge: YorungeSahnesi, gelgit: GelgitSahnesi, gun: GunSahnesi, denge: DengeSahnesi, enerji: EnerjiSahnesi,
   kaynak: KaynakSahnesi, hafta: HaftaSahnesi, okyanus: OkyanusSahnesi, biryil: BiryilSahnesi, buz: BuzSahnesi, hava: HavaSahnesi,
   yolculuk: YolculukSahnesi, sekiz: SekizSahnesi, gelecek: GelecekSahnesi, liste: ListeSahnesi, nasil: NasilSahnesi, kapanis: KapanisSahnesi,
 };

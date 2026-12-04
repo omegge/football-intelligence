@@ -110,9 +110,13 @@ export const KurallarSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 };
 
 // ---------------------------------------------------------------- 3. Işık: kim ne zaman kararır (log zaman)
-export const IsikSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
+export const IsikSahnesi: React.FC<SahneProps & { tam?: boolean }> = ({ sure, dil, tema, tam = false }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
-  const kAy = useSoz(["moon", "ay"], sure, sure * 0.3);
+  const kAy0 = useSoz(["moon", "ay"], sure, sure * 0.3);
+  const kAy = tam ? 8 : kAy0;
+  // Tam sürüm: her gezegen anlatıda adı geçince belirir (sıra sabit, hook sırası değişmez)
+  const kAd = [useSoz(["mars"], sure, sure * 0.3), useSoz(["jupiter"], sure, sure * 0.45), useSoz(["saturn", "saturn"], sure, sure * 0.55),
+    useSoz(["neptune", "neptun"], sure, sure * 0.65), useSoz(["neptune", "neptun"], sure, sure * 0.65)];
   const kJup = useSoz(["jupiter", "jupiter"], sure, sure * 0.6);
   const G = { x: 330, y: 250, w: 1300 };
   const lmin = Math.log10(0.5), lmax = Math.log10(12 * 3600);
@@ -140,7 +144,7 @@ export const IsikSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
           <text x={gx(M.ay_karartma_sn.deger) + 22} y={G.y + 50} fill={KREM} fontFamily={MONO} fontSize={24}>≤ {sayi(M.ay_karartma_sn.deger, dil, 1)} {t(dil, "s", "sn")}</text>
         </g>
         {satir.map((k, i) => {
-          const [a, b] = gz[k]; const y = G.y + 140 + i * 110; const g0 = Math.max(kAy + 15 + i * 6, k === "Jüpiter" ? kJup : 0);
+          const [a, b] = gz[k]; const y = G.y + 140 + i * 110; const g0 = tam ? kAd[i] : Math.max(kAy + 15 + i * 6, k === "Jüpiter" ? kJup : 0);
           return (
             <g key={k} opacity={ac(f, g0)}>
               <text x={G.x - 20} y={y + 10} textAnchor="end" fill={k === "Jüpiter" ? SICAK : tema.metin} fontFamily={BASLIK} fontSize={28}>{ad(k)}</text>
