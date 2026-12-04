@@ -1,6 +1,6 @@
 # U3 — "What If You Fell Into Jupiter?" senaryo taslağı
 
-Durum: modeller + 17 test hazır (`hesap/u3_modeller.py`, `hesap/test_u3_modeller.py`, 17/17 GEÇTİ). Pilot (60–90 sn) üretimde.
+Durum: modeller + 17 test hazır (`hesap/u3_modeller.py`, `hesap/test_u3_modeller.py`, 22/22 GEÇTİ; tam video ekleri: bağıl giriş hızı 55,7 km/s, basıklık, tropopoz, süperkritik eşik → 13 bar ≈ 103 km). Pilot (60–90 sn) üretimde.
 Kaynak dökümü: `hesap/referans/indirilen_u3/KAYNAKLAR.md`. Yükleme/yayın yok; her video ayrı açık onay ister.
 
 ## Varsayım

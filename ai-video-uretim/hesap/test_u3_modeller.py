@@ -47,6 +47,15 @@ t0 = m.inis_suresi(1, 22); tl = m.inis_suresi(1, 22, cda=m.CDA_INSAN * 1.5); th 
 test("İniş süresi CdA ±%50 duyarlılığı ×0,7–1,3", 0.7 < th / t0 < 1.0 < tl / t0 < 1.3, f"{th/60:.1f} / {t0/60:.1f} / {tl/60:.1f} dk")
 test("Bir saat kala yarıçap bırakılma ile yüzey arasında", m.R_EKV < m.yaricap_kala(m.IO_A, 3600) < m.IO_A, "")
 
+# --- Tam video ekleri ---
+test("Basıklık: (R_ekv − R_kutup)/R_ekv vs NASA 0,06487", abs((m.R_EKV - m.R_KUTUP) / m.R_EKV / 0.06487 - 1) < 0.002, f"{(m.R_EKV - m.R_KUTUP)/m.R_EKV:.5f}")
+test("Bağıl giriş hızı kutupta = düşüş hızı", abs(m.bagil_giris_hizi(vi, 90) / vi - 1) < 1e-9, "dönme bileşeni cos 90° = 0")
+be = m.bagil_giris_hizi(vi)
+test("Bağıl giriş hızı ekvatorda düşüş ile düşüş+dönme arasında", vi < be < vi + m.ekvator_hizi(), f"{be/1e3:.1f} km/s")
+z13 = m.derinlik_adyabat(m.REF_SUPERKRITIK_BAR)
+test("13 bar derinliği 1 bar ile 22 bar arasında", 0 < z13 < m.derinlik_adyabat(22), f"{z13/1e3:.0f} km")
+test("13 bar'da adyabat sıcaklığı > 33 K (süperkritik)", m.T_adyabat(13) > m.REF_SUPERKRITIK_K, f"{m.T_adyabat(13):.0f} K")
+
 g = sum(x["gecti"] for x in SONUC)
 print(f"\n{g}/{len(SONUC)} test geçti")
 kok = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

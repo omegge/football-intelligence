@@ -305,6 +305,119 @@
   "varsayim": "",
   "belirsizlik": ""
  },
+ "kutup_yaricap_km": {
+  "deger": 66854,
+  "birim": "km",
+  "sinif": "LITERATUR",
+  "yontem": "NASA NSSDC",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "basiklik_fark_km": {
+  "deger": 4638,
+  "birim": "km",
+  "sinif": "ANALITIK",
+  "yontem": "ekvator − kutup yarıçapı",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "gun_sa_dk": {
+  "deger": [
+   9,
+   55
+  ],
+  "birim": "sa, dk",
+  "sinif": "LITERATUR",
+  "yontem": "9,9250 sa (9 sa 55 dk 30 sn)",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
+ "bagil_giris_kms": {
+  "ekvator": {
+   "deger": 55.7,
+   "birim": "km/s",
+   "sinif": "ANALITIK",
+   "yontem": "√(v² + v_dönme²)",
+   "varsayim": "katı dönen atmosfer; rüzgâr ihmal",
+   "belirsizlik": ""
+  },
+  "enlem45": {
+   "deger": 55.0,
+   "birim": "km/s",
+   "sinif": "ANALITIK",
+   "yontem": "",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "kutup": {
+   "deger": 54.3,
+   "birim": "km/s",
+   "sinif": "ANALITIK",
+   "yontem": "",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "tropopoz": {
+  "bar": {
+   "deger": 0.1,
+   "birim": "bar",
+   "sinif": "LITERATUR",
+   "yontem": "Wikipedia",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "K": {
+   "deger": 110.0,
+   "birim": "K",
+   "sinif": "LITERATUR",
+   "yontem": "Wikipedia",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "km": {
+   "deger": 50.0,
+   "birim": "km (1 bar üstü)",
+   "sinif": "LITERATUR",
+   "yontem": "Wikipedia",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "superkritik": {
+  "K": {
+   "deger": 33.0,
+   "birim": "K",
+   "sinif": "LITERATUR",
+   "yontem": "H2 kritik sıcaklığı",
+   "varsayim": "",
+   "belirsizlik": ""
+  },
+  "bar": {
+   "deger": 13.0,
+   "birim": "bar",
+   "sinif": "LITERATUR",
+   "yontem": "H2 kritik basıncı",
+   "varsayim": "",
+   "belirsizlik": ""
+  }
+ },
+ "derinlik_13bar_km": {
+  "deger": 103,
+  "birim": "km",
+  "sinif": "KABA",
+  "yontem": "adyabat + hidrostatik",
+  "varsayim": "13 bar düzeyi; sıcaklık 33 K'nin çok üstünde",
+  "belirsizlik": ""
+ },
+ "T_13bar_K": {
+  "deger": 350.0,
+  "birim": "K",
+  "sinif": "KABA",
+  "yontem": "kuru adyabat",
+  "varsayim": "",
+  "belirsizlik": ""
+ },
  "egriler": {
   "dusus": [
    [

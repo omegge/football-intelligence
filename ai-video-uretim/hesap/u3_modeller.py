@@ -44,6 +44,9 @@ REF_SONDA_SON_DERINLIK = 132e3     # m, 1 bar altı (Seiff vd. 1998)
 REF_GALILEO_GIRIS = 48e3           # m/s (yuvarlak)
 REF_GALILEO_VERI_DK = 57.6
 REF_METALIK_H_DERINLIK = 10000e3   # m, ">10.000 km" (literatür)
+R_KUTUP = 66854e3                  # m (NASA)
+REF_TROPOPOZ_BAR, REF_TROPOPOZ_K, REF_TROPOPOZ_KM = 0.1, 110.0, 50.0   # Wikipedia "Atmosphere of Jupiter"
+REF_SUPERKRITIK_K, REF_SUPERKRITIK_BAR = 33.0, 13.0                    # aynı kaynak (H2 kritik noktası)
 # --- Fizik sabitleri ---
 R_GAZ = 8.314462618
 G0 = 9.80665
@@ -166,6 +169,12 @@ def inis_suresi(P1, P2, n=4000, **kw):
     return float(np.sum(np.diff(z) / (0.5 * (v[1:] + v[:-1]))))
 
 
+def bagil_giris_hizi(v_dusus, enlem_deg=0.0):
+    """Dikey düşen (açısal momentumu sıfır) cismin, katı dönen atmosfere göre hızı. Rüzgâr (≤150 m/s) ihmal."""
+    v_don = ekvator_hizi() * math.cos(math.radians(enlem_deg))
+    return math.hypot(v_dusus, v_don)
+
+
 def hesapla():
     s = {}
     s["kacis_hizi_kms"] = sonuc(round(kacis_hizi() / 1e3, 2), "km/s", "ANALITIK", "√(2GM/R), R = ekvator 1 bar")
@@ -224,6 +233,22 @@ def hesapla():
                                  "70 kg, CdA 0,7 m²", "CdA ±%50 → ×0,8–1,2")
     s["metalik_H_km"] = sonuc(10000, "km (>)", "LITERATUR", "Wikipedia 'Atmosphere of Jupiter' (Guillot 1999 vd.)")
     s["metalik_H_yaricap_orani"] = sonuc(round(REF_METALIK_H_DERINLIK / R_EKV, 2), "R", "ANALITIK", "oran")
+    # --- Tam video ekleri ---
+    s["kutup_yaricap_km"] = sonuc(66854, "km", "LITERATUR", "NASA NSSDC")
+    s["basiklik_fark_km"] = sonuc(round((R_EKV - R_KUTUP) / 1e3), "km", "ANALITIK", "ekvator − kutup yarıçapı")
+    s["gun_sa_dk"] = sonuc([int(T_DONME // 3600), int(T_DONME % 3600 // 60)], "sa, dk", "LITERATUR", "9,9250 sa (9 sa 55 dk 30 sn)")
+    s["bagil_giris_kms"] = {"ekvator": sonuc(round(bagil_giris_hizi(v_io) / 1e3, 1), "km/s", "ANALITIK",
+                                             "√(v² + v_dönme²)", "katı dönen atmosfer; rüzgâr ihmal"),
+                            "enlem45": sonuc(round(bagil_giris_hizi(v_io, 45) / 1e3, 1), "km/s", "ANALITIK", ""),
+                            "kutup": sonuc(round(bagil_giris_hizi(v_io, 90) / 1e3, 1), "km/s", "ANALITIK", "")}
+    s["tropopoz"] = {"bar": sonuc(REF_TROPOPOZ_BAR, "bar", "LITERATUR", "Wikipedia"),
+                     "K": sonuc(REF_TROPOPOZ_K, "K", "LITERATUR", "Wikipedia"),
+                     "km": sonuc(REF_TROPOPOZ_KM, "km (1 bar üstü)", "LITERATUR", "Wikipedia")}
+    s["superkritik"] = {"K": sonuc(REF_SUPERKRITIK_K, "K", "LITERATUR", "H2 kritik sıcaklığı"),
+                        "bar": sonuc(REF_SUPERKRITIK_BAR, "bar", "LITERATUR", "H2 kritik basıncı")}
+    s["derinlik_13bar_km"] = sonuc(round(derinlik_adyabat(REF_SUPERKRITIK_BAR) / 1e3), "km", "KABA",
+                                   "adyabat + hidrostatik", "13 bar düzeyi; sıcaklık 33 K'nin çok üstünde")
+    s["T_13bar_K"] = sonuc(round(T_adyabat(REF_SUPERKRITIK_BAR), -1), "K", "KABA", "kuru adyabat")
     s["egriler"] = egriler()
     return s
 
