@@ -561,7 +561,7 @@ for dil, a, y in (("en", "twenty-two automatic tests", "twenty-four automatic te
                   ("tr", "Yirmi iki otomatik test", "Yirmi dört otomatik test"), ("tr", "22 otomatik test", "24 otomatik test")):
     for alan in ("ses", "altyazi"): bul("nasil")[dil][alan] = bul("nasil")[dil][alan].replace(a, y)
 
-sen = dict(id="u3_tam", baslik="What If You Fell Into Jupiter?", model_dosyasi="src/veri/u3_modeller.json",
+sen = dict(id="u3_tam", baslik=dict(en="What If You Fell Into Jupiter? We Calculated Every Second", tr="Jüpiter'e Düşseydiniz Ne Olurdu? Her Saniyeyi Hesapladık"), model_dosyasi="src/veri/u3_modeller.json",
            kompozisyon=dict(en="U3TamEN", tr="U3TamTR"), zamanlama_dosyasi="src/projeler/u3/zamanlama_tam_{dil}.json",
            not_=None, bolumler=bol)
 del sen["not_"]

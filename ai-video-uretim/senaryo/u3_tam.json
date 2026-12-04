@@ -1,6 +1,9 @@
 {
  "id": "u3_tam",
- "baslik": "What If You Fell Into Jupiter?",
+ "baslik": {
+  "en": "What If You Fell Into Jupiter? We Calculated Every Second",
+  "tr": "Jüpiter'e Düşseydiniz Ne Olurdu? Her Saniyeyi Hesapladık"
+ },
  "model_dosyasi": "src/veri/u3_modeller.json",
  "kompozisyon": {
   "en": "U3TamEN",
