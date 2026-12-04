@@ -53,8 +53,8 @@ bolumler = [
  B("kapanis", "kapanis", 0.4, [],
    "And it keeps going. More than ten thousand kilometres down, hydrogen turns into a metal. Jupiter does not have a floor.",
    "And it keeps going. More than 10,000 km down, hydrogen turns into a metal. Jupiter does not have a floor.",
-   "Ve böyle sürüp gidiyor. On bin kilometreden daha derinde hidrojen metale dönüşüyor. Jüpiter'in tabanı yok.",
-   "Ve böyle sürüp gidiyor. 10.000 km'den daha derinde hidrojen metale dönüşüyor. Jüpiter'in tabanı yok.",
+   "On bin kilometreden daha derinde hidrojen metale dönüşüyor. Jüpiter'in tabanı yok.",
+   "10.000 km'den daha derinde hidrojen metale dönüşüyor. Jüpiter'in tabanı yok.",
    [("metalik_H_km", 10000, "LITERATUR")]),
 ]
 sen = dict(id="u3_pilot", baslik="What If You Fell Into Jupiter?", model_dosyasi="src/veri/u3_modeller.json",

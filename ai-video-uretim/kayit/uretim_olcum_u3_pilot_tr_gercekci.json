@@ -1,0 +1,520 @@
+{
+ "asamalar": [
+  {
+   "asama": "tts",
+   "duvar_sn": 963.3,
+   "cpu_sn": 2601.6,
+   "tepe_rss_mb_cocuk": 6732
+  },
+  {
+   "asama": "tts_kalite_kapisi",
+   "duvar_sn": 1062.8,
+   "cpu_sn": 3789.7,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "zamanlama_ve_birlestirme",
+   "duvar_sn": 1.1,
+   "cpu_sn": 1.1,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "whisper_hizalama",
+   "duvar_sn": 29.4,
+   "cpu_sn": 64.5,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "altyazi_esleme",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "muzik_sfx",
+   "duvar_sn": 10.4,
+   "cpu_sn": 10.3,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "miks_loudness",
+   "duvar_sn": 11.6,
+   "cpu_sn": 11.7,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "render",
+   "duvar_sn": 359.8,
+   "cpu_sn": 202.9,
+   "tepe_rss_mb_cocuk": 6740
+  },
+  {
+   "asama": "mux",
+   "duvar_sn": 6.9,
+   "cpu_sn": 6.9,
+   "tepe_rss_mb_cocuk": 6740
+  }
+ ],
+ "kimlik": "u3_pilot_tr",
+ "dil": "tr",
+ "motor": "chatterbox",
+ "ses": "klon_lewis",
+ "basla": "2026-12-04T01:23:56",
+ "tts_kalite": {
+  "kanca": [
+   {
+    "cumle": "Jüpiter'in yeri yok.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.667,
+      "duyulan": "Jupiter 'ın yeri yok."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.333,
+      "duyulan": "Şipiterin yeri yok."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.333,
+      "duyulan": "jupiterin yeri yok."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.667,
+      "duyulan": "Drip dedin yedi yok."
+     }
+    ]
+   },
+   {
+    "cumle": "İçine düşerseniz ilk çarptığınız şey hav",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.143,
+      "duyulan": "İçine düşerseniz, if çarptığınız şey havası olur."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.143,
+      "duyulan": "İçine düşerseniz it çarptığınız şey havası olur."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.143,
+      "duyulan": "İçine düşerseniz, it çarptığınız şey havası olur."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.143,
+      "duyulan": "İçine düşerseniz, ilk çaktığınız şey havası olur."
+     }
+    ]
+   },
+   {
+    "cumle": "Saniyede elli dört kilometre hızla.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Saniyede 54 kilometre hızla."
+     }
+    ]
+   }
+  ],
+  "kurallar": [
+   {
+    "cumle": "Kurallar: Io uydusunun uzaklığında, durg",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.429,
+      "duyulan": "kurallar, iyi o uydusunun uzaklığında durgun halde bırakılıyorsunuz."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.286,
+      "duyulan": "kurallar, yo uydusunun uzaklığında durgun havda bırakılıyorsunuz."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.286,
+      "duyulan": "kurallar, iyi uydusunun uzaklığında durgun halde bırakılıyorsunuz."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.429,
+      "duyulan": "kurallar iyi uylusunun uzaklığında durgun halde bırakılıyorsunuz."
+     }
+    ]
+   },
+   {
+    "cumle": "Her sayı hesaplandı ve etiketli.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "her sayı hesaplandı ve etiketli."
+     }
+    ]
+   }
+  ],
+  "dusus": [
+   {
+    "cumle": "Düşüş yedi saat on yedi dakika sürüyor.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Düşüş yedi saat on yedi dakika sürüyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Yalnızca son saatte hızınız ikiye katlan",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.167,
+      "duyulan": "Yalnızca son saati hızınız ikiye katlanıyor."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.333,
+      "duyulan": "Yalnızca son saati hızınız ikiye kaplanıyor."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.333,
+      "duyulan": "Yalnızca son saati hızımız ikiye katlanıyor."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.333,
+      "duyulan": "Yalnızca son saati hızımız ikiye katlanıyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Saniyede yirmi altı kilometreden, elli d",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.333,
+      "duyulan": "Saniyede 26 kilometreden 54'de."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.333,
+      "duyulan": "Saniyede 26 kilometreden 54'de."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.667,
+      "duyulan": "Saniyede 26 km'den 54'de."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.333,
+      "duyulan": "Saniyede 26 kilometreden 54'de."
+     }
+    ]
+   }
+  ],
+  "giris": [
+   {
+    "cumle": "Bulutların yaklaşık yüz kilometre üstünd",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "bulutların yaklaşık 100 kilometre üstünde hava karşı koyuyor."
+     }
+    ]
+   },
+   {
+    "cumle": "En yüksek yavaşlama: kabaca iki bin gé.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.2,
+      "duyulan": "En yüksek yavaşlama. Kabaca 2000G."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.6,
+      "duyulan": "En yüksek ye başlama, Kabaca 2000G"
+     },
+     {
+      "tohum": 2,
+      "wer": 0.2,
+      "duyulan": "En yüksek yavaşlama. Kabaca 2000G."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.2,
+      "duyulan": "En yüksek yavaşlama, kabaca iki binge."
+     }
+    ]
+   },
+   {
+    "cumle": "İşin tuhafı, bu değer kütlenize bağlı de",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "İşin tuhafı bu değer kütlenize bağlı değil."
+     }
+    ]
+   },
+   {
+    "cumle": "Aynı hız ve açıda, bir insan da bir sond",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Aynı hız ve açıda bir insan da bir sonda da aynısını yaşar."
+     }
+    ]
+   }
+  ],
+  "enerji": [
+   {
+    "cumle": "Enerjiniz yirmi beş ton TNT'ye eşit.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.5,
+      "duyulan": "Enerjiniz 25 ton tia tia eşit."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.25,
+      "duyulan": "Enerjiniz 25 ton tehditye eşit."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.25,
+      "duyulan": "enerjiniz 25 ton tiyetiye eşit."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.25,
+      "duyulan": "Enerjiniz 25 ton tiyetiye eşit."
+     }
+    ]
+   },
+   {
+    "cumle": "Bu, sizi buharlaştırmaya yetecek enerjin",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Bu sizi buharlaştırmaya yetecek enerjinin yaklaşık 600 katı."
+     }
+    ]
+   },
+   {
+    "cumle": "Yere inmiyorsunuz.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "yere inmiyorsunuz."
+     }
+    ]
+   },
+   {
+    "cumle": "Bir göktaşına dönüşüyorsunuz.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.5,
+      "duyulan": "bir gökdeşine dönüşüyorsunuz."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.5,
+      "duyulan": "Bir göktaşına dönüşürsünüz."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.0,
+      "duyulan": "Bir gök taşına dönüşüyorsunuz."
+     }
+    ]
+   }
+  ],
+  "galileo": [
+   {
+    "cumle": "Bin dokuz yüz doksan beşte NASA'nın Gali",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.571,
+      "duyulan": "1995'te NASA 'nın Galleo sonrası bunu bilerek yaptı."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.571,
+      "duyulan": "1995'te NASA 'nın galile o sondası bunu bilerek yaptı."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.429,
+      "duyulan": "1995'de NASA 'nın Galileo sonrası bunu bilerek yaptı."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.286,
+      "duyulan": "1995'de NASA 'nın Galileo sondası bunu bilerek yaptı."
+     }
+    ]
+   },
+   {
+    "cumle": "Saniyede yaklaşık kırk sekiz kilometreyl",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Saniyede yaklaşık 48 kilometreyle."
+     }
+    ]
+   },
+   {
+    "cumle": "Isı kalkanı on dört virgül altı santimet",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.5,
+      "duyulan": "İsi kalkanı 14 ,6 cm'den 5 ,1 'e kadar yandı."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.5,
+      "duyulan": "İyisi kalkanı 14 ,6 cm'den 5 ,1 'e kadar yandı."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.5,
+      "duyulan": "İsi kalkanı 14 .6 cm'den 5 .1 'e kadar yandı."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.5,
+      "duyulan": "Ayısı kalkanı 14 ,6 cm'den 5 ,1 'e kadar yandı."
+     }
+    ]
+   }
+  ],
+  "derin": [
+   {
+    "cumle": "Paraşütüyle inen sonda hiçbir yüzey bulm",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "paraşütüyle inen sonda hiçbir yüzey bulmadı."
+     }
+    ]
+   },
+   {
+    "cumle": "Yalnızca daha yoğun, daha sıcak hava.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Yalnızca, daha yoğun, daha sıcak hava."
+     }
+    ]
+   },
+   {
+    "cumle": "Yüz otuz iki kilometre battı, suyun kayn",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.25,
+      "duyulan": "132 km battı. Suyum kaynama sıcaklığını geçti ve sustu."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0,
+      "duyulan": "132 kilometre battı, suyun kaynama sıcaklığını geçti ve sustu."
+     }
+    ]
+   }
+  ],
+  "kapanis": [
+   {
+    "cumle": "Ve böyle sürüp gidiyor.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.25,
+      "duyulan": "ve böyle sülüp gidiyor."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.5,
+      "duyulan": "Ve böylesülüp gidiyor."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.75,
+      "duyulan": "...their böylesi udup gidiyor."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.0,
+      "duyulan": "ve böyle sürüp gidiyor."
+     }
+    ]
+   },
+   {
+    "cumle": "On bin kilometreden daha derinde hidroje",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "10 bin kilometreden daha derinde hidrojen metale dönüşüyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Jüpiter'in tabanı yok.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 1.0,
+      "duyulan": "Jepiter 'in tabani yok."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.667,
+      "duyulan": "Şipiterin Tavanı yok."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.667,
+      "duyulan": "Jupiter 'ın tabanı yok."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.667,
+      "duyulan": "Chipiter 'in tabanı yok."
+     }
+    ]
+   }
+  ]
+ },
+ "tempo": 1.08,
+ "ses_olcum": {
+  "lufs": -15.0,
+  "tepe_dbfs": -1.5,
+  "lra": 6.3
+ },
+ "cikti": "out/u3_pilot_tr/u3_pilot_tr_gercekci.mp4",
+ "toplam_duvar_sn": 2445.4,
+ "video_sn": 117.14
+}

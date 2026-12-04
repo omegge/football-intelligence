@@ -183,7 +183,10 @@ def main():
             parca = []
             for x in v:
                 r48 = x["cikti"].replace(".wav", "_m.wav")
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", x["cikti"], *(["-af", f"atempo={a.tempo}"] if a.tempo != 1.0 else []), "-ac", "1", "-ar", "48000", r48], check=True)
+                # Chatterbox cümle içinde/sonunda 1–4 sn durak bırakabiliyor: kırp, sonra tempo
+                kirp = ("silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.05:stop_periods=-1:stop_duration=0.3:stop_threshold=-40dB:stop_silence=0.3"
+                        if a.motor == "chatterbox" else "anull")  # Chatterbox: 0,3 sn'den uzun durakları 0,3 sn'ye indir
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", x["cikti"], "-af", kirp + (f",atempo={a.tempo}" if a.tempo != 1.0 else ""), "-ac", "1", "-ar", "48000", r48], check=True)
                 with wave.open(r48) as w: parca.append(_np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(_np.float32) / 32767)
                 parca.append(_np.zeros(int(0.22 * 48000)))
             wav_yaz(os.path.join(d, f"{bid}.wav"), _np.concatenate(parca[:-1]), 48000)

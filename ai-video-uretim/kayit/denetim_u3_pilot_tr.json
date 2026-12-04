@@ -1,0 +1,256 @@
+{
+ "kimlik": "u3_pilot_tr",
+ "ozet": {
+  "GEÇTİ": 30,
+  "UYARI": 3,
+  "KALDI": 8
+ },
+ "kontroller": [
+  {
+   "alan": "bilim",
+   "kontrol": "kanca:io_varis_hizi_kms",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 54.3 / model 54.3 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "kurallar:io_uzaklik_km",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 421800 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "dusus:io_dusus_suresi_sa",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 7.3 / model 7.3 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "dusus:bir_saat_kala.hiz_kms",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 25.9 / model 25.9 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "giris:giris_sayisal.tepe_yukseklik_km",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 102 / model 102 (fark %0.00, sınıf KABA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "giris:tepe_g_dikey",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 2040 / model 2040.0 (fark %0.00, sınıf KABA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "enerji:insan_tnt_ton",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 25 / model 25 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "enerji:buharlasma_kat",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 584 / model 584 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "galileo:galileo_giris_kms",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 48 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "galileo:galileo_kalkan_cm",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer [14.6, 5.1] (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "derin:sonda_derinlik_km",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 132 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "derin:derinlik_100C_km",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 113 / model 113 (fark %0.00, sınıf KABA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "kapanis:metalik_H_km",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 10000 / model 10000 (fark %0.00, sınıf LITERATUR)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kanca",
+   "durum": "KALDI",
+   "detay": "0.154; düşük güvenli: ['if']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar kanca",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['54'] / duyulan ['54']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kurallar",
+   "durum": "KALDI",
+   "detay": "0.167; düşük güvenli: ['yo']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) dusus",
+   "durum": "KALDI",
+   "detay": "0.167; düşük güvenli: ['2']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar dusus",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['7', '17', '26', '54'] / duyulan ['7', '17', '2', '26', '54']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) giris",
+   "durum": "UYARI",
+   "detay": "0.138; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar giris",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['100', '2000'] / duyulan ['100', '2000']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) enerji",
+   "durum": "KALDI",
+   "detay": "0.200; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar enerji",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['25', '600'] / duyulan ['25', '600']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) galileo",
+   "durum": "KALDI",
+   "detay": "0.429; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar galileo",
+   "durum": "UYARI",
+   "detay": "altyazı ['1995', '48', '146', '51'] / duyulan ['1995', '48', '14', '6', '5', '1']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) derin",
+   "durum": "GEÇTİ",
+   "detay": "0.053; düşük güvenli: ['hiç']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar derin",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['132'] / duyulan ['132']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kapanis",
+   "durum": "KALDI",
+   "detay": "0.231; düşük güvenli: ['ve', 'metale', 'Jupiter']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar kapanis",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['10000'] / duyulan ['10', '000']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER toplam (sayılar hariç)",
+   "durum": "KALDI",
+   "detay": "0.181"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Ses yüksekliği",
+   "durum": "GEÇTİ",
+   "detay": "-15.0 LUFS (hedef -14 ±1)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Gerçek tepe",
+   "durum": "GEÇTİ",
+   "detay": "-1.5 dBFS (≤ -1,0)"
+  },
+  {
+   "alan": "sure",
+   "kontrol": "Hedef süre",
+   "durum": "KALDI",
+   "detay": "117.1 sn (hedef 60–90 sn)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Zaman sırası",
+   "durum": "GEÇTİ",
+   "detay": "148 sözcük"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Süre sınırları",
+   "durum": "GEÇTİ",
+   "detay": "toplam 117.139 sn"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Sözcük-ses uyumu (±250 ms)",
+   "durum": "GEÇTİ",
+   "detay": "%97.4 (117 eşleşen sözcük)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "SRT dosyası",
+   "durum": "GEÇTİ",
+   "detay": "out/u3_pilot_tr/u3_pilot_tr.srt"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Video-ses süre uyumu",
+   "durum": "GEÇTİ",
+   "detay": "video 117.14 sn / ses 117.14 sn"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Siyah kare (>0,5 sn)",
+   "durum": "UYARI",
+   "detay": "[('53.1333', '57.5')]"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Donmuş görüntü (>2,5 sn)",
+   "durum": "GEÇTİ",
+   "detay": "[]"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Kare paftası",
+   "durum": "GEÇTİ",
+   "detay": "out/u3_pilot_tr/pafta.jpg (gözle incelenmeli)"
+  },
+  {
+   "alan": "lisans",
+   "kontrol": "Varlık lisans manifesti",
+   "durum": "GEÇTİ",
+   "detay": "eksik: []"
+  }
+ ]
+}
