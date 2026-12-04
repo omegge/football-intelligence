@@ -60,8 +60,35 @@ METIN_U2 = {
         "shorts": {"sehirler": "12 şehirden Dünya'nın halkası #shorts", "gece": "Halkada Dünya'nın gölgesi #shorts", "tablo": "Halkanın kış gölgesi, şehir şehir #shorts"},
     },
 }
+METIN_U3 = {
+    "en": {
+        "basliklar": ["What If You Fell Into Jupiter? We Calculated Every Second", "Falling Into Jupiter: 7 Hours, 2,000 g, and No Floor",
+                      "We Dropped a Person Into Jupiter and Ran the Numbers"],
+        "giris": "What would happen if you fell into Jupiter? We dropped a person from the distance of Io and calculated the fall, the entry, the heat and the sinking, then checked our models against NASA data and the Galileo probe's 1995 plunge. Every number is labelled with how it was obtained.",
+        "bolumler": "Chapters",
+        "siniflar": "How to read the labels: MEASURED = published measurement (NASA, Galileo probe) · CALCULATED = closed-form physics · SIMULATED = our step-by-step numerical integration · ROUGH ESTIMATE = simplified atmosphere (isothermal for entry, dry adiabat below 1 bar), order of magnitude only · FROM LITERATURE = quoted from published science, not our model · ILLUSTRATION = visual only, no numerical claim.",
+        "varsayim": "Assumptions & limits: a 70 kg person (drag area ≈ 0.7 m², an assumption tested ±50%) is released at rest at Io's orbital distance (421,800 km) and falls straight down. Entry uses an isothermal exponential atmosphere (scale height 27 km); temperatures below 1 bar use a dry adiabat, which Galileo found to hold from 0.41 to 24 bar. Not modelled: ablation, plasma and radiative heating, biology, radiation belts, anything below 22 bar. Galileo's measured peak deceleration, entry angle and measured 22-bar temperature were not verifiable in open sources, so they are not quoted.",
+        "kaynak": "Sources: NASA NSSDC Jupiter Fact Sheet (updated 2 Oct 2024); Wikipedia: Galileo (spacecraft), Jupiter, Atmosphere of Jupiter, Io (moon) (accessed 2026-12-03), citing Seiff et al. 1996/1998 and Magalhães 1996; Seiff et al. 1996, Science 272:844 (abstract). Jupiter imagery is an original procedural texture (illustration). Models and 24 reference tests are published with the project.",
+        "yz": "Production note: narration is synthetic (open-source Kokoro TTS); all visuals are computer-generated animation; music and sound effects were synthesised procedurally.",
+        "etiket": ["jupiter", "what if", "galileo probe", "physics", "astronomy", "space", "science", "atmospheric entry", "gas giant", "simulation"],
+        "shorts": {"kanca": "Jupiter has no ground #shorts", "enerji": "25 tonnes of TNT: you become a meteor #shorts", "yuzey": "Why Jupiter has no surface #shorts"},
+    },
+    "tr": {
+        "basliklar": ["Jüpiter'e Düşseydiniz Ne Olurdu? Her Saniyeyi Hesapladık", "Jüpiter'e Düşmek: 7 Saat, 2.000 g ve Tabanı Olmayan Bir Dünya", "Jüpiter'e Bir İnsan Bıraktık ve Hesapladık"],
+        "giris": "Jüpiter'e düşseydiniz ne olurdu? Bir insanı Io'nun uzaklığından bıraktık; düşüşü, girişi, ısınmayı ve batışı hesapladık, sonra modellerimizi NASA verileri ve Galileo sondasının 1995 dalışıyla sınadık. Her sayının nasıl elde edildiği etiketli.",
+        "bolumler": "Bölümler",
+        "siniflar": "Etiketler: ÖLÇÜLDÜ = yayımlanmış ölçüm (NASA, Galileo sondası) · HESAPLANDI = kapalı fizik formülü · SİMÜLE EDİLDİ = adım adım sayısal çözümümüz · KABA TAHMİN = basitleştirilmiş atmosfer (giriş için izotermal, 1 bar altı kuru adyabat), yalnızca büyüklük mertebesi · LİTERATÜR = yayımlanmış bilimden aktarım, bizim modelimiz değil · CANLANDIRMA = yalnızca görsel, sayısal iddia yok.",
+        "varsayim": "Varsayımlar ve sınırlar: 70 kg bir insan (direnç alanı ≈ 0,7 m², ±%50 sınandı) Io'nun yörünge uzaklığında (421.800 km) durgun bırakılıp dümdüz düşer. Giriş için izotermal üstel atmosfer (ölçek yüksekliği 27 km); 1 bar altı sıcaklıklar için kuru adyabat (Galileo bunun 0,41–24 bar arasında geçerli olduğunu buldu). Modellenmeyenler: ablasyon, plazma ve ışınımla ısınma, biyoloji, ışınım kuşakları, 22 bar altı. Galileo'nun ölçülen tepe yavaşlaması, giriş açısı ve 22 bar'da ölçülen sıcaklık açık kaynaklarda doğrulanamadı; bu yüzden verilmedi.",
+        "kaynak": "Kaynaklar: NASA NSSDC Jüpiter bilgi sayfası (güncelleme 2 Eki 2024); Wikipedia: Galileo (spacecraft), Jupiter, Atmosphere of Jupiter, Io (moon) (erişim 2026-12-03; Seiff vd. 1996/1998 ve Magalhães 1996 kaynaklı); Seiff vd. 1996, Science 272:844 (özet). Jüpiter görüntüsü özgün prosedürel dokudur (canlandırma). Modeller ve 24 referans testi projeyle birlikte yayımlanır.",
+        "yz": "Üretim notu: seslendirme yapaydır (açık kaynak TTS, Chatterbox); tüm görseller bilgisayar animasyonudur; müzik ve ses efektleri yordamsal olarak sentezlendi.",
+        "etiket": ["jüpiter", "ya olsaydı", "galileo sondası", "fizik", "astronomi", "uzay", "bilim", "atmosfere giriş", "gaz devi", "simülasyon"],
+        "shorts": {"kanca": "Jüpiter'in yeri yok #shorts", "enerji": "25 ton TNT: göktaşına dönüşürsünüz #shorts", "yuzey": "Jüpiter'in neden yüzeyi yok #shorts"},
+    },
+}
+
 PROJE = {"u1_tam": {"metin": METIN_U1, "kr": "U1KucukResim", "dikey": "U1Dikey"},
-         "u2_tam": {"metin": METIN_U2, "kr": "U2KucukResim", "dikey": None}}
+         "u2_tam": {"metin": METIN_U2, "kr": "U2KucukResim", "dikey": None},
+         "u3_tam": {"metin": METIN_U3, "kr": "U3KucukResim", "dikey": None}}
 
 
 def zd(sn):
