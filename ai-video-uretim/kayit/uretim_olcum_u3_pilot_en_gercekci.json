@@ -2,61 +2,61 @@
  "asamalar": [
   {
    "asama": "tts",
-   "duvar_sn": 110.4,
-   "cpu_sn": 138.1,
-   "tepe_rss_mb_cocuk": 1822
+   "duvar_sn": 4288.3,
+   "cpu_sn": 290.0,
+   "tepe_rss_mb_cocuk": 1764
   },
   {
    "asama": "tts_kalite_kapisi",
-   "duvar_sn": 30.3,
-   "cpu_sn": 53.5,
-   "tepe_rss_mb_cocuk": 1822
+   "duvar_sn": 39.4,
+   "cpu_sn": 54.3,
+   "tepe_rss_mb_cocuk": 1764
   },
   {
    "asama": "zamanlama_ve_birlestirme",
-   "duvar_sn": 1.9,
-   "cpu_sn": 1.8,
-   "tepe_rss_mb_cocuk": 1822
+   "duvar_sn": 1.0,
+   "cpu_sn": 0.9,
+   "tepe_rss_mb_cocuk": 1764
   },
   {
    "asama": "whisper_hizalama",
-   "duvar_sn": 38.1,
-   "cpu_sn": 62.3,
-   "tepe_rss_mb_cocuk": 1822
+   "duvar_sn": 39.1,
+   "cpu_sn": 52.4,
+   "tepe_rss_mb_cocuk": 1764
   },
   {
    "asama": "altyazi_esleme",
    "duvar_sn": 0.0,
    "cpu_sn": 0.0,
-   "tepe_rss_mb_cocuk": 1822
+   "tepe_rss_mb_cocuk": 1764
   },
   {
    "asama": "muzik_sfx",
-   "duvar_sn": 8.5,
-   "cpu_sn": 8.5,
-   "tepe_rss_mb_cocuk": 1822
+   "duvar_sn": 8.6,
+   "cpu_sn": 8.6,
+   "tepe_rss_mb_cocuk": 1764
   },
   {
    "asama": "miks_loudness",
    "duvar_sn": 8.4,
    "cpu_sn": 7.9,
-   "tepe_rss_mb_cocuk": 1822
+   "tepe_rss_mb_cocuk": 1764
   }
  ],
  "kimlik": "u3_pilot_en",
  "dil": "en",
  "motor": "kokoro",
  "ses": "bm_lewis",
- "basla": "2026-12-03T23:59:01",
+ "basla": "2026-12-04T00:04:23",
  "tts_kalite": {
   "kanca": [
    {
-    "cumle": "Jupiter has no ground. So if you fell in",
+    "cumle": "Jupiter has no ground. Fall into it, and",
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.043,
-      "duyulan": "Jupiter has no ground. So if you fell into it, the first thing you would hit is its air, at 54 km per second."
+      "wer": 0.053,
+      "duyulan": "Jupiter has no ground, fall into it, and the first thing you hit is its air at 54 km per second."
      }
     ]
    }
@@ -67,8 +67,8 @@
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.053,
-      "duyulan": "The rules, you are dropped from rest at the distance of the Moon Eye. Every number is calculated and labelled."
+      "wer": 0.1,
+      "duyulan": "The rules, you are dropped from rest at the distance of the moon I .O. Every number is calculated and labelled."
      }
     ]
    }
@@ -91,8 +91,8 @@
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.057,
-      "duyulan": "About 100 km above the clouds, the air pushes back. Peak deceleration, roughly 2 ,000 g strangely, that peak does not depend on your mass. At the same speed and angle, a person and a spacecraft feel the same."
+      "wer": 0.0,
+      "duyulan": "About a hundred kilometres above the clouds, the air pushes back. Peak deceleration, roughly 2 ,000 g strangely, it does not depend on your mass. At the same speed and angle, a person and a probe feel the same."
      }
     ]
    }
@@ -103,8 +103,8 @@
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.04,
-      "duyulan": "Your energy equals 25 tons of TNT. That is nearly 600 times what it takes to boil you away. You do not land. You become a meteor."
+      "wer": 0.043,
+      "duyulan": "Your energy equals 25 tons of TNT, nearly 600 times what it takes to boil you away. You do not land. You become a meteor."
      }
     ]
    }
@@ -115,8 +115,8 @@
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.095,
-      "duyulan": "In 1995, NASA's Galileo probe did this on purpose at about 48 km per second. Its heat shield burned from 14 .6 cm down to 5."
+      "wer": 0.1,
+      "duyulan": "In 1995, NASA's Galileo probe did this on purpose at about 48 km per second. Its heat shield burned from 14 .6 cm to 5 .1."
      }
     ]
    }
@@ -127,8 +127,8 @@
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.08,
-      "duyulan": "Under its parachute, the probe found no surface, only thicker, hotter air. It sank 132 km past the boiling point of water and fell silent after 57 minutes."
+      "wer": 0.083,
+      "duyulan": "Under its parachute, the probe found no surface, only thicker, hotter air. It sank 132 kilometers past the boiling point of water, then fell silent."
      }
     ]
    }
@@ -150,8 +150,8 @@
  "ses_olcum": {
   "lufs": -14.0,
   "tepe_dbfs": -1.5,
-  "lra": 3.5
+  "lra": 3.6
  },
- "toplam_duvar_sn": 197.6,
- "video_sn": 93.38
+ "toplam_duvar_sn": 4384.8,
+ "video_sn": 89.0
 }

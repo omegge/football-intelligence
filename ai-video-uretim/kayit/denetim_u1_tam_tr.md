@@ -8,7 +8,7 @@
 | bilim | kurallar:mesafe_km.simdi | GEÇTİ | ölçülen değer 384400 (NASA) |
 | bilim | gokyuzu:acisal_cap_derece.ay_yeni | GEÇTİ | senaryo 1.036 / model 1.036 (fark %0.00, sınıf ANALITIK) |
 | bilim | gokyuzu:acisal_cap_derece.gunes | GEÇTİ | senaryo 0.533 / model 0.533 (fark %0.00, sınıf ANALITIK) |
-| bilim | gokyuzu:dolunay_aydinlatma_luks | GEÇTİ | aralık/değer modelden okunuyor: [0.2, 0.4] (sınıf OLCEKLEME) |
+| bilim | gokyuzu:dolunay_aydinlatma_luks | GEÇTİ | değer modelden okunuyor: [0.2, 0.4] (sınıf OLCEKLEME) |
 | bilim | gokyuzu:yorunge_hizi_kms.yeni | GEÇTİ | senaryo 1.449 / model 1.449 (fark %0.00, sınıf ANALITIK) |
 | bilim | aydan_bakis:dunya_acisal_cap_aydan_derece.simdi | GEÇTİ | senaryo 1.9 / model 1.9 (fark %0.00, sınıf ANALITIK) |
 | bilim | aydan_bakis:dunya_acisal_cap_aydan_derece.yeni | GEÇTİ | senaryo 3.8 / model 3.8 (fark %0.00, sınıf ANALITIK) |
