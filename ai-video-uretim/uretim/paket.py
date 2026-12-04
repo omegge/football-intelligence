@@ -71,7 +71,7 @@ METIN_U3 = {
         "kaynak": "Sources: NASA NSSDC Jupiter Fact Sheet (updated 2 Oct 2024); Wikipedia: Galileo (spacecraft), Jupiter, Atmosphere of Jupiter, Io (moon) (accessed 2026-12-03), citing Seiff et al. 1996/1998 and Magalhães 1996; Seiff et al. 1996, Science 272:844 (abstract). Jupiter imagery is an original procedural texture (illustration). Models and 24 reference tests are published with the project.",
         "yz": "Production note: narration is synthetic (open-source Kokoro TTS); all visuals are computer-generated animation; music and sound effects were synthesised procedurally.",
         "etiket": ["jupiter", "what if", "galileo probe", "physics", "astronomy", "space", "science", "atmospheric entry", "gas giant", "simulation"],
-        "shorts": {"kanca": "Jupiter has no ground #shorts", "enerji": "25 tonnes of TNT: you become a meteor #shorts", "yuzey": "Why Jupiter has no surface #shorts"},
+        "shorts": {"kanca": "Jupiter has no ground #shorts", "enerji": "You become a meteor #shorts", "yuzey": "Why Jupiter has no surface #shorts"},
     },
     "tr": {
         "basliklar": ["Jüpiter'e Düşseydiniz Ne Olurdu? Her Saniyeyi Hesapladık", "Jüpiter'e Düşmek: 7 Saat, 2.000 g ve Tabanı Olmayan Bir Dünya", "Jüpiter'e Bir İnsan Bıraktık ve Hesapladık"],
@@ -82,7 +82,7 @@ METIN_U3 = {
         "kaynak": "Kaynaklar: NASA NSSDC Jüpiter bilgi sayfası (güncelleme 2 Eki 2024); Wikipedia: Galileo (spacecraft), Jupiter, Atmosphere of Jupiter, Io (moon) (erişim 2026-12-03; Seiff vd. 1996/1998 ve Magalhães 1996 kaynaklı); Seiff vd. 1996, Science 272:844 (özet). Jüpiter görüntüsü özgün prosedürel dokudur (canlandırma). Modeller ve 24 referans testi projeyle birlikte yayımlanır.",
         "yz": "Üretim notu: seslendirme yapaydır (açık kaynak TTS, Chatterbox); tüm görseller bilgisayar animasyonudur; müzik ve ses efektleri yordamsal olarak sentezlendi.",
         "etiket": ["jüpiter", "ya olsaydı", "galileo sondası", "fizik", "astronomi", "uzay", "bilim", "atmosfere giriş", "gaz devi", "simülasyon"],
-        "shorts": {"kanca": "Jüpiter'in yeri yok #shorts", "enerji": "25 ton TNT: göktaşına dönüşürsünüz #shorts", "yuzey": "Jüpiter'in neden yüzeyi yok #shorts"},
+        "shorts": {"kanca": "Jüpiter'in yeri yok #shorts", "enerji": "Göktaşına dönüşürsünüz #shorts", "yuzey": "Jüpiter'in neden yüzeyi yok #shorts"},
     },
 }
 
