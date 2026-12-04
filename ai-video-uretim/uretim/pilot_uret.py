@@ -103,6 +103,21 @@ def srt_zaman(t):
     return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s - int(s)) * 1000)):03d}"
 
 
+def sifir_sureleri_yay(za, en_az=0.04):
+    """Eşlenemeyen sözcükler sıfır süre alabiliyor (ör. TR metnindeki İngilizce özel ad). Böyle bir dizi ile
+    ardındaki (yoksa önündeki) sözcüğün aralığını eşit paylaştırır; altyazı süre sınırı denetimi için."""
+    za = [list(x) for x in za]; i = 0
+    while i < len(za):
+        if za[i][1] - za[i][0] >= en_az: i += 1; continue
+        j = i
+        while j < len(za) and za[j][1] - za[j][0] < en_az: j += 1
+        a, b = (i, j) if j < len(za) else (max(i - 1, 0), j - 1)
+        t0, t1 = za[a][0], za[b][1]; n = b - a + 1
+        if t1 - t0 >= en_az * n:
+            for k in range(n): za[a + k] = [t0 + (t1 - t0) * k / n, t0 + (t1 - t0) * (k + 1) / n]
+        i = j + 1
+    return [tuple(x) for x in za]
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dil", required=True); ap.add_argument("--motor", required=True); ap.add_argument("--ses", required=True)
@@ -231,7 +246,7 @@ def main():
             wz = [(x["bas"], x["son"]) for x in w]
             ses_tok = b[a.dil]["ses"].split(); alt_tok = b[a.dil]["altyazi"].split()
             zs = zaman_aktar(ses_tok, [x["k"] for x in w], wz, a.dil, 0, z["ses_sure_sn"]) if w else [(0, z["ses_sure_sn"])] * len(ses_tok)
-            za = zaman_aktar(alt_tok, ses_tok, zs, a.dil, 0, z["ses_sure_sn"])
+            za = sifir_sureleri_yay(zaman_aktar(alt_tok, ses_tok, zs, a.dil, 0, z["ses_sure_sn"]))
             for tok, (t0, t1) in zip(alt_tok, za):
                 kelimeler.append({"k": tok, "bas": round(z["ses_bas_sn"] + t0, 3), "son": round(z["ses_bas_sn"] + t1, 3)})
         # SRT: ~42 karakterlik sayfalar

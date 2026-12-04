@@ -344,7 +344,7 @@ export const SuperkritikSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) =>
           <circle cx={tx(Tk)} cy={py(Pk)} r={9} fill={MOR} />
           <text x={tx(Tk) + 16} y={py(Pk) + 34} fill={MOR} fontFamily={MONO} fontSize={24}>{Tk} K · {Pk} bar</text>
         </g>
-        <path d={yol(ady.slice(0, Math.floor(ciz)))} fill="none" stroke={KREM} strokeWidth={4} />
+        <path d={yol(ady.slice(0, Math.floor(ciz)))} fill="none" stroke={KREM} strokeWidth={4} opacity={ac(f, kModel, 4)} />
         <g opacity={ac(f, kModel + 40)}>
           <circle cx={tx(M.T_13bar_K.deger)} cy={py(13)} r={9} fill={TURUNCU} />
           <text x={tx(M.T_13bar_K.deger) - 16} y={py(13) + 44} textAnchor="end" fill={TURUNCU} fontFamily={MONO} fontSize={24}>≈ {M.derinlik_13bar_km.deger} km · ≈ {M.T_13bar_K.deger} K</text>
@@ -353,6 +353,17 @@ export const SuperkritikSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) =>
       <div style={{ position: "absolute", left: 1330, top: 220, width: 520, fontFamily: BASLIK, fontSize: 24, color: tema.metin, lineHeight: 1.5 }}>
         <div style={{ opacity: ac(f, kKrit) }}><SinifRozeti sinif="LITERATUR" dil={dil} tema={tema} /><div>{t(dil, "Critical point of hydrogen: above it, no gas–liquid boundary", "Hidrojenin kritik noktası: üstünde gaz–sıvı sınırı yok")}</div></div>
         <div style={{ opacity: ac(f, kModel), marginTop: 30 }}><SinifRozeti sinif="OLCEKLEME" dil={dil} tema={tema} /><div>{t(dil, "Jupiter's path: dry adiabat from 1 bar, 165 K", "Jüpiter'in yolu: 1 bar, 165 K'den kuru adyabat")}</div></div>
+      </div>
+      <div style={{ position: "absolute", left: 1330, top: 640, width: 480, opacity: ac(f, 10) }}>
+        <div style={{ fontFamily: BASLIK, fontSize: 22, color: tema.ikincil, marginBottom: 10 }}>{t(dil, "Earth's ocean: a sharp boundary", "Dünya'da okyanus: keskin bir sınır")}</div>
+        <svg width={480} height={200}>
+          <rect x={0} y={0} width={480} height={90} fill="rgba(200,225,255,0.06)" stroke={tema.cizgi} />
+          <rect x={0} y={90} width={480} height={110} fill="rgba(70,140,220,0.35)" stroke={tema.cizgi} />
+          <line x1={0} y1={90} x2={480} y2={90} stroke={MAVI} strokeWidth={4} />
+          <text x={16} y={52} fill={tema.ikincil} fontFamily={BASLIK} fontSize={22}>{t(dil, "gas", "gaz")}</text>
+          <text x={16} y={150} fill={KREM} fontFamily={BASLIK} fontSize={22}>{t(dil, "liquid", "sıvı")}</text>
+        </svg>
+        <div style={{ marginTop: 8 }}><SinifRozeti sinif="GORSEL" dil={dil} tema={tema} /></div>
       </div>
     </AbsoluteFill>
   );
