@@ -2,64 +2,64 @@
  "asamalar": [
   {
    "asama": "tts",
-   "duvar_sn": 756.7,
-   "cpu_sn": 1937.1,
-   "tepe_rss_mb_cocuk": 6732
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 0
   },
   {
    "asama": "tts_kalite_kapisi",
-   "duvar_sn": 521.7,
-   "cpu_sn": 1749.7,
-   "tepe_rss_mb_cocuk": 6740
+   "duvar_sn": 1.4,
+   "cpu_sn": 1.1,
+   "tepe_rss_mb_cocuk": 69
   },
   {
    "asama": "zamanlama_ve_birlestirme",
    "duvar_sn": 0.8,
-   "cpu_sn": 0.8,
-   "tepe_rss_mb_cocuk": 6740
+   "cpu_sn": 0.6,
+   "tepe_rss_mb_cocuk": 71
   },
   {
    "asama": "whisper_hizalama",
-   "duvar_sn": 27.6,
-   "cpu_sn": 58.9,
-   "tepe_rss_mb_cocuk": 6740
+   "duvar_sn": 56.4,
+   "cpu_sn": 64.2,
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "altyazi_esleme",
    "duvar_sn": 0.0,
    "cpu_sn": 0.0,
-   "tepe_rss_mb_cocuk": 6740
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "muzik_sfx",
-   "duvar_sn": 6.4,
-   "cpu_sn": 6.4,
-   "tepe_rss_mb_cocuk": 6740
+   "duvar_sn": 5.7,
+   "cpu_sn": 5.7,
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "miks_loudness",
-   "duvar_sn": 6.2,
-   "cpu_sn": 6.2,
-   "tepe_rss_mb_cocuk": 6740
+   "duvar_sn": 8.2,
+   "cpu_sn": 7.4,
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "render",
-   "duvar_sn": 218.4,
-   "cpu_sn": 107.2,
-   "tepe_rss_mb_cocuk": 6740
+   "duvar_sn": 467.4,
+   "cpu_sn": 104.7,
+   "tepe_rss_mb_cocuk": 814
   },
   {
    "asama": "mux",
-   "duvar_sn": 4.3,
-   "cpu_sn": 4.4,
-   "tepe_rss_mb_cocuk": 6740
+   "duvar_sn": 3.9,
+   "cpu_sn": 3.9,
+   "tepe_rss_mb_cocuk": 814
   }
  ],
  "kimlik": "u4_pilot_tr",
  "dil": "tr",
  "motor": "chatterbox",
  "ses": "klon_lewis",
- "basla": "2026-12-04T18:26:00",
+ "basla": "2026-12-04T18:54:57",
  "tts_kalite": {
   "kanca": [
    {
@@ -331,6 +331,7 @@
    }
   ]
  },
+ "tts_yeniden_kullanildi": true,
  "tempo": 1.15,
  "ses_olcum": {
   "lufs": -14.1,
@@ -338,6 +339,6 @@
   "lra": 4.0
  },
  "cikti": "out/u4_pilot_tr/u4_pilot_tr_gercekci.mp4",
- "toplam_duvar_sn": 1542.0,
- "video_sn": 80.27
+ "toplam_duvar_sn": 543.9,
+ "video_sn": 80.72
 }

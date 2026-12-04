@@ -1,6 +1,6 @@
 # Denetim: u4_pilot_tr
 
-Özet: {'GEÇTİ': 35, 'UYARI': 4, 'KALDI': 1}
+Özet: {'GEÇTİ': 37, 'UYARI': 3, 'KALDI': 0}
 
 | Alan | Kontrol | Durum | Ayrıntı |
 |---|---|---|---|
@@ -27,20 +27,20 @@
 | ses | Sayılar yorunge | GEÇTİ | altyazı ['30'] / duyulan ['30'] |
 | ses | WER (sayılar hariç) soguma | GEÇTİ | 0.034; düşük güvenli: ['sonra'] |
 | ses | Sayılar soguma | GEÇTİ | altyazı ['9', '27', '98'] / duyulan ['9', '27', '98'] |
-| ses | WER (sayılar hariç) sekiz | KALDI | 0.200; düşük güvenli: ['mi', 'Pruto'] |
-| ses | Sayılar sekiz | UYARI | altyazı ['75', '140', '20'] / duyulan ['8', '7', '5', '1', '140', '20'] |
+| ses | WER (sayılar hariç) sekiz | GEÇTİ | 0.067; düşük güvenli: [] |
+| ses | Sayılar sekiz | UYARI | altyazı ['75', '140', '20'] / duyulan ['8', '7', '5', '140', '20'] |
 | ses | WER (sayılar hariç) kapanis | GEÇTİ | 0.043; düşük güvenli: ['ve'] |
 | ses | Sayılar kapanis | GEÇTİ | altyazı ['3700'] / duyulan ['3700'] |
-| ses | WER toplam (sayılar hariç) | UYARI | 0.064 |
+| ses | WER toplam (sayılar hariç) | GEÇTİ | 0.050 |
 | ses | Ses yüksekliği | GEÇTİ | -14.1 LUFS (hedef -14 ±1) |
 | ses | Gerçek tepe | GEÇTİ | -1.5 dBFS (≤ -1,0) |
-| sure | Hedef süre | GEÇTİ | 80.3 sn (hedef 60–90 sn) |
+| sure | Hedef süre | GEÇTİ | 80.7 sn (hedef 60–90 sn) |
 | altyazi | Zaman sırası | GEÇTİ | 161 sözcük |
-| altyazi | Süre sınırları | GEÇTİ | toplam 80.274 sn |
+| altyazi | Süre sınırları | GEÇTİ | toplam 80.716 sn |
 | altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %97.8 (139 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u4_pilot_tr/u4_pilot_tr.srt |
-| goruntu | Video-ses süre uyumu | GEÇTİ | video 80.27 sn / ses 80.27 sn |
-| goruntu | Siyah kare (>0,5 sn) | UYARI | [('15.8333', '21.2333'), ('28.2333', '45.3667'), ('46.7', '48.4333'), ('55.8667', '60.9333'), ('64', '65.2667')] |
+| goruntu | Video-ses süre uyumu | GEÇTİ | video 80.72 sn / ses 80.72 sn |
+| goruntu | Siyah kare (>0,5 sn) | UYARI | [('15.8333', '21.2333'), ('28.2333', '45.3667'), ('46.7', '48.4333'), ('55.8667', '61.3333'), ('64.9667', '65.7')] |
 | goruntu | Donmuş görüntü (>2,5 sn) | GEÇTİ | [] |
 | goruntu | Kare paftası | GEÇTİ | out/u4_pilot_tr/pafta.jpg (gözle incelenmeli) |
 | lisans | Varlık lisans manifesti | GEÇTİ | eksik: [] |

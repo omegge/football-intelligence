@@ -1,3 +1,10 @@
 ▶ tts
    ⏳ tts: ağır iş kilidi bekleniyor
    ⏳ tts: kilit alındı (134 sn beklendi)
+  ✓ tts: 428.9 sn (CPU 952.2 sn)
+▶ tts_kalite_kapisi
+   kötü kalan cümle: 2 / 23
+  ✓ tts_kalite_kapisi: 275.6 sn (CPU 321.7 sn)
+▶ zamanlama_ve_birlestirme
+  ✓ zamanlama_ve_birlestirme: 4.7 sn (CPU 4.1 sn)
+▶ whisper_hizalama

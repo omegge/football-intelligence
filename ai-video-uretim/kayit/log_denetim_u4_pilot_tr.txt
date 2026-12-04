@@ -21,21 +21,21 @@
 [GEÇTİ ] ses — Sayılar yorunge: altyazı ['30'] / duyulan ['30']
 [GEÇTİ ] ses — WER (sayılar hariç) soguma: 0.034; düşük güvenli: ['sonra']
 [GEÇTİ ] ses — Sayılar soguma: altyazı ['9', '27', '98'] / duyulan ['9', '27', '98']
-[KALDI ] ses — WER (sayılar hariç) sekiz: 0.200; düşük güvenli: ['mi', 'Pruto']
-[UYARI ] ses — Sayılar sekiz: altyazı ['75', '140', '20'] / duyulan ['8', '7', '5', '1', '140', '20']
+[GEÇTİ ] ses — WER (sayılar hariç) sekiz: 0.067; düşük güvenli: []
+[UYARI ] ses — Sayılar sekiz: altyazı ['75', '140', '20'] / duyulan ['8', '7', '5', '140', '20']
 [GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.043; düşük güvenli: ['ve']
 [GEÇTİ ] ses — Sayılar kapanis: altyazı ['3700'] / duyulan ['3700']
-[UYARI ] ses — WER toplam (sayılar hariç): 0.064
+[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.050
 [GEÇTİ ] ses — Ses yüksekliği: -14.1 LUFS (hedef -14 ±1)
 [GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
-[GEÇTİ ] sure — Hedef süre: 80.3 sn (hedef 60–90 sn)
+[GEÇTİ ] sure — Hedef süre: 80.7 sn (hedef 60–90 sn)
 [GEÇTİ ] altyazi — Zaman sırası: 161 sözcük
-[GEÇTİ ] altyazi — Süre sınırları: toplam 80.274 sn
+[GEÇTİ ] altyazi — Süre sınırları: toplam 80.716 sn
 [GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %97.8 (139 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u4_pilot_tr/u4_pilot_tr.srt
-[GEÇTİ ] goruntu — Video-ses süre uyumu: video 80.27 sn / ses 80.27 sn
-[UYARI ] goruntu — Siyah kare (>0,5 sn): [('15.8333', '21.2333'), ('28.2333', '45.3667'), ('46.7', '48.4333'), ('55.8667', '60.9333'), ('64', '65.2667')]
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 80.72 sn / ses 80.72 sn
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('15.8333', '21.2333'), ('28.2333', '45.3667'), ('46.7', '48.4333'), ('55.8667', '61.3333'), ('64.9667', '65.7')]
 [GEÇTİ ] goruntu — Donmuş görüntü (>2,5 sn): []
 [GEÇTİ ] goruntu — Kare paftası: out/u4_pilot_tr/pafta.jpg (gözle incelenmeli)
 [GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
-ÖZET {'GEÇTİ': 35, 'UYARI': 4, 'KALDI': 1}
+ÖZET {'GEÇTİ': 37, 'UYARI': 3, 'KALDI': 0}
