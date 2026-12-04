@@ -1,0 +1,17 @@
+▶ tts
+  ✓ tts: 0.0 sn (CPU 0.0 sn)
+▶ tts_kalite_kapisi
+  ✓ tts_kalite_kapisi: 19.3 sn (CPU 11.2 sn)
+▶ zamanlama_ve_birlestirme
+  ✓ zamanlama_ve_birlestirme: 6.0 sn (CPU 6.3 sn)
+▶ whisper_hizalama
+  ✓ whisper_hizalama: 282.8 sn (CPU 511.3 sn)
+▶ altyazi_esleme
+  ✓ altyazi_esleme: 0.0 sn (CPU 0.0 sn)
+▶ muzik_sfx
+  ✓ muzik_sfx: 100.0 sn (CPU 99.0 sn)
+▶ miks_loudness
+  ✓ miks_loudness: 101.5 sn (CPU 99.3 sn)
+▶ render
+   ⏳ render: ağır iş kilidi bekleniyor
+   ⏳ render: kilit alındı (26 sn beklendi)
