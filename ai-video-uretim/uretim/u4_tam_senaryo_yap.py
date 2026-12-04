@@ -69,10 +69,10 @@ B("sekizdk", "sekizdk",
 
 B("cekim", "cekim",
  "And gravity? For centuries, people assumed gravity acted instantly. General relativity says it does not: a change in gravity travels as a wave, at the speed of light. "
- "In 2017, astronomers caught gravitational waves and light from the same neutron star collision, arriving within seconds of each other after a hundred and thirty million years. "
+ "In 2017, astronomers caught gravitational waves and light from the same neutron star collision, arriving within seconds of each other after a hundred and thirty-four million years. "
  "So for those same eight minutes, Earth keeps curving around a Sun that is no longer there. The light and the pull stop together.",
  "Peki çekim? Yüzyıllarca çekimin anında etki ettiği sanıldı. Genel görelilik öyle olmadığını söylüyor: çekimdeki bir değişim, ışık hızında yayılan bir dalga olarak ilerler. "
- "Gökbilimciler iki bin on yedide aynı nötron yıldızı çarpışmasından gelen çekim dalgalarını ve ışığı yakaladı; ikisi yüz otuz milyon yıllık yolculuktan sonra birkaç saniye arayla geldi. "
+ "Gökbilimciler iki bin on yedide aynı nötron yıldızı çarpışmasından gelen çekim dalgalarını ve ışığı yakaladı; ikisi yüz otuz dört milyon yıllık yolculuktan sonra birkaç saniye arayla geldi. "
  "Yani aynı sekiz dakika boyunca Dünya, artık orada olmayan bir Güneş'in etrafında kıvrılmaya devam eder. Işık ve çekim birlikte biter.",
  [], baslik=("Gravity's speed", "Çekimin hızı")),
 

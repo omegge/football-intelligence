@@ -25,3 +25,12 @@
 - Güneş'in yok olmasından sonra Dünya'nın soğuma eğrisi için hakemli, açık erişimli bir birincil hesap bu ortamda bulunamadı.
   Popüler sitelerdeki "bir haftada 0 °C / bir yılda −73 °C" türü sayılar kaynağı belirsiz olduğu için **kullanılmaz**;
   videodaki soğuma sayıları yalnızca kendi KABA modelimizdir ve aralıkla verilir.
+
+## Tam video için ek kaynaklar (doğrulama: 2026-12-04)
+| Dosya | Kaynak | Kullanılan değerler |
+|---|---|---|
+| `wiki_GW170817.txt` | Wikipedia "GW170817" | 17 Ağu 2017; NGC 4993, ~134 milyon ışık yılı; gama ışınları birleşmeden 1,7 sn (1,74±0,05) sonra |
+| `wiki_Lowest_temperature.txt` | Wikipedia "Lowest temperature recorded on Earth" | −89,2 °C, Vostok, 21 Tem 1983 |
+| `wiki_Ocean.txt` | Wikipedia "Ocean" (NOAA kaynaklı) | ortalama derinlik 3.688 m |
+| `wiki_Oxygen.txt` | Wikipedia "Oxygen" | O₂ 90,20 K'de yoğuşur |
+| `../nasa_earthfact.html` | NASA NSSDC Earth Fact Sheet | yıldız günü 23,9345 sa (= 23 sa 56 dk) |

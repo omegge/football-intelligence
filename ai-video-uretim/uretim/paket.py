@@ -86,9 +86,36 @@ METIN_U3 = {
     },
 }
 
+METIN_U4 = {
+    "en": {
+        "basliklar": ["What If the Sun Vanished? The First 8 Minutes, Then 8 Years", "The Sun Disappears: What Happens to Earth, Minute by Minute, Year by Year",
+                      "We Deleted the Sun and Ran the Numbers"],
+        "giris": "What would happen if the Sun vanished? Light and gravity both need 8 minutes 19 seconds to tell us. Then Earth flies off in a straight line, the sky goes dark, and the planet starts to cool. We calculated the light delay, the orbit, the tides and the cooling, and tested every model against NASA data. Every number is labelled with how it was obtained.",
+        "bolumler": "Chapters",
+        "siniflar": "How to read the labels: MEASURED = published measurement (NASA, Wikipedia-cited studies) · CALCULATED = closed-form physics · SIMULATED = our step-by-step numerical solution (ice growth) · ROUGH ESTIMATE = simplified cooling model (global averages, no winds or clouds), given as a range · FROM LITERATURE = quoted from published science, not our model · ILLUSTRATION = visual only, no numerical claim.",
+        "varsayim": "Assumptions & limits: the Sun's light and gravity vanish at once (physically impossible; a thought experiment). Cooling uses global averages: start 288 K, ocean mixed layer 70 m (30–200 m tested), rock k = 2.5 W/mK (±50% tested), a crude greenhouse that fades as water vapour freezes, Earth's inner heat 47 TW. Not modelled: winds, clouds, snow, currents, salt, poles vs equator, pressure-dependent condensation, life. We found no open-access peer-reviewed cooling curve for this scenario, so the popular figures that circulate online are not used; our cooling numbers are rough and shown as ranges.",
+        "kaynak": "Sources: NASA NSSDC Earth, Sun, Moon and Planetary Fact Sheets (updated 2024–2026); Wikipedia (accessed 2026-12-04): Astronomical unit, Speed of gravity, GW170817, Hill sphere, Tide, Earth's internal heat budget (Davies & Davies 2010), Earth, Ocean heat content, Ocean (NOAA mean depth), Lowest temperature recorded on Earth, Nitrogen, Oxygen, Ice. Earth imagery: NASA Blue Marble. Models and 15 reference tests are published with the project.",
+        "yz": "Production note: narration is synthetic (open-source Kokoro TTS); all visuals are computer-generated animation; music and sound effects were synthesised procedurally.",
+        "etiket": ["what if the sun vanished", "sun disappears", "what if", "physics", "astronomy", "space", "science", "earth", "gravity", "simulation"],
+        "shorts": {"kanca": "8 minutes without a Sun #shorts", "enerji": "Earth's heat vs sunlight #shorts", "yolculuk": "Past Pluto in 6 years #shorts"},
+    },
+    "tr": {
+        "basliklar": ["Güneş Yok Olsaydı? İlk 8 Dakika, Sonra 8 Yıl", "Güneş Kaybolursa Dünya'ya Ne Olur? Dakika Dakika, Yıl Yıl", "Güneş'i Sildik ve Hesapladık"],
+        "giris": "Güneş yok olsaydı ne olurdu? Işık da çekim de bunu bize 8 dakika 19 saniyede haber verir. Sonra Dünya düz bir çizgide uzaklaşır, gökyüzü kararır ve gezegen soğumaya başlar. Işık gecikmesini, yörüngeyi, gelgitleri ve soğumayı hesapladık, her modeli NASA verileriyle sınadık. Her sayının nasıl elde edildiği etiketli.",
+        "bolumler": "Bölümler",
+        "siniflar": "Etiketler: ÖLÇÜLDÜ = yayımlanmış ölçüm (NASA, Wikipedia'nın aktardığı çalışmalar) · HESAPLANDI = kapalı fizik formülü · SİMÜLE EDİLDİ = adım adım sayısal çözümümüz (buz büyümesi) · KABA TAHMİN = basitleştirilmiş soğuma modeli (küresel ortalamalar, rüzgâr ve bulut yok), aralıkla verilir · LİTERATÜR = yayımlanmış bilimden aktarım, bizim modelimiz değil · CANLANDIRMA = yalnızca görsel, sayısal iddia yok.",
+        "varsayim": "Varsayımlar ve sınırlar: Güneş'in ışığı ve çekimi aynı anda yok olur (fiziksel olarak imkânsız; bir düşünce deneyi). Soğuma küresel ortalamalarla: başlangıç 288 K, okyanus karışık katmanı 70 m (30–200 m sınandı), kaya k = 2,5 W/mK (±%50 sınandı), su buharı donarken sönen kaba bir sera etkisi, Dünya'nın iç ısısı 47 TW. Modellenmeyenler: rüzgâr, bulut, kar, akıntılar, tuz, kutup–ekvator farkı, basınca bağlı yoğuşma, yaşam. Bu senaryo için açık erişimli hakemli bir soğuma eğrisi bulamadık; internette dolaşan popüler sayıları kullanmadık. Soğuma sayılarımız kabadır ve aralıkla verilir.",
+        "kaynak": "Kaynaklar: NASA NSSDC Dünya, Güneş, Ay ve Gezegen bilgi sayfaları (güncelleme 2024–2026); Wikipedia (erişim 2026-12-04): Astronomical unit, Speed of gravity, GW170817, Hill sphere, Tide, Earth's internal heat budget (Davies & Davies 2010), Earth, Ocean heat content, Ocean (NOAA ortalama derinlik), Lowest temperature recorded on Earth, Nitrogen, Oxygen, Ice. Dünya görüntüsü: NASA Blue Marble. Modeller ve 15 referans testi projeyle birlikte yayımlanır.",
+        "yz": "Üretim notu: seslendirme yapaydır (açık kaynak TTS, Chatterbox); tüm görseller bilgisayar animasyonudur; müzik ve ses efektleri yordamsal olarak sentezlendi.",
+        "etiket": ["güneş yok olsaydı", "güneş kaybolursa", "ya olsaydı", "fizik", "astronomi", "uzay", "bilim", "dünya", "yerçekimi", "simülasyon"],
+        "shorts": {"kanca": "Güneşsiz 8 dakika #shorts", "enerji": "Dünya'nın ısısı ve güneş ışığı #shorts", "yolculuk": "6 yılda Plüton'u geçmek #shorts"},
+    },
+}
+
 PROJE = {"u1_tam": {"metin": METIN_U1, "kr": "U1KucukResim", "dikey": "U1Dikey"},
          "u2_tam": {"metin": METIN_U2, "kr": "U2KucukResim", "dikey": None},
-         "u3_tam": {"metin": METIN_U3, "kr": "U3KucukResim", "dikey": None}}
+         "u3_tam": {"metin": METIN_U3, "kr": "U3KucukResim", "dikey": None},
+         "u4_tam": {"metin": METIN_U4, "kr": "U4KucukResim", "dikey": None}}
 
 
 def zd(sn):
