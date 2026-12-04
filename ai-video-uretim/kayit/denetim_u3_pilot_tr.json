@@ -100,7 +100,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kurallar",
    "durum": "KALDI",
-   "detay": "0.167; düşük güvenli: ['yo']"
+   "detay": "0.167; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -130,7 +130,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) enerji",
    "durum": "KALDI",
-   "detay": "0.333; düşük güvenli: ['tehditye']"
+   "detay": "0.400; düşük güvenli: ['T.', 'Nete']"
   },
   {
    "alan": "ses",
@@ -166,7 +166,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kapanis",
    "durum": "KALDI",
-   "detay": "0.222; düşük güvenli: ['Jupiter']"
+   "detay": "0.222; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -178,7 +178,7 @@
    "alan": "ses",
    "kontrol": "WER toplam (sayılar hariç)",
    "durum": "KALDI",
-   "detay": "0.163"
+   "detay": "0.171"
   },
   {
    "alan": "ses",
@@ -196,7 +196,7 @@
    "alan": "sure",
    "kontrol": "Hedef süre",
    "durum": "GEÇTİ",
-   "detay": "88.1 sn (hedef 60–90 sn)"
+   "detay": "87.2 sn (hedef 60–90 sn)"
   },
   {
    "alan": "altyazi",
@@ -208,13 +208,13 @@
    "alan": "altyazi",
    "kontrol": "Süre sınırları",
    "durum": "GEÇTİ",
-   "detay": "toplam 88.115 sn"
+   "detay": "toplam 87.195 sn"
   },
   {
    "alan": "altyazi",
    "kontrol": "Sözcük-ses uyumu (±250 ms)",
    "durum": "GEÇTİ",
-   "detay": "%99.1 (113 eşleşen sözcük)"
+   "detay": "%99.1 (115 eşleşen sözcük)"
   },
   {
    "alan": "altyazi",
@@ -226,13 +226,13 @@
    "alan": "goruntu",
    "kontrol": "Video-ses süre uyumu",
    "durum": "GEÇTİ",
-   "detay": "video 88.11 sn / ses 88.11 sn"
+   "detay": "video 87.19 sn / ses 87.20 sn"
   },
   {
    "alan": "goruntu",
    "kontrol": "Siyah kare (>0,5 sn)",
    "durum": "UYARI",
-   "detay": "[('44.3333', '47.8333')]"
+   "detay": "[('44.2', '47.7')]"
   },
   {
    "alan": "goruntu",

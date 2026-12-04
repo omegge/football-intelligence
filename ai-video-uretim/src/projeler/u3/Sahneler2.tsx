@@ -7,7 +7,7 @@ import { BASLIK, MONO } from "../../kit/stil";
 import { sayi, SahneProps } from "../u1/ortak";
 import { Etiket, kis } from "../u2/Sahneler";
 import testler from "../../veri/u3_testler.json";
-import { ADY, DUS, GIR, IcSahnesi, IsinmaSahnesi, JupUzay, M, Rozet, t, TURUNCU, useSoz, Yazi } from "./Sahneler";
+import { ADY, DUS, EnerjiSahnesi, GIR, IcSahnesi, IsinmaSahnesi, JupUzay, M, Rozet, t, TURUNCU, useSoz, Yazi } from "./Sahneler";
 
 const MAVI = "#5fd4ff", YESIL = "#9be38f", KREM = "#fff6e0", MOR = "#c9a8ff";
 const ac = (f: number, k: number, d = 12) => interpolate(f, [k, k + d], [0, 1], kis);
@@ -454,8 +454,57 @@ export const KapanisTamSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => 
   );
 };
 
+// ---------------------------------------------------------------- Enerji (tam): önce E ∝ v² eğrisi, sonra karelerle ×584
+export const EnerjiTamSahnesi: React.FC<SahneProps> = (p) => {
+  const { sure, dil, tema } = p;
+  const f = useCurrentFrame();
+  const kKare = useSoz(["square", "karesi"], p.sure, sure * 0.18);
+  const kTnt = useSoz(["three", "uc"], sure, sure * 0.3);
+  const kAlti = useSoz(["nearly", "alti"], sure, sure * 0.6);
+  const G = { x: 1120, y: 300, w: 640, h: 420 }; const vMax = 60, eMax = 1.8;
+  const gx = (v: number) => G.x + (v / vMax) * G.w, gy = (e: number) => G.y + G.h - (e / eMax) * G.h;
+  const E = (v: number) => (v * 1e3) ** 2 / 2 / 1e9; // GJ/kg
+  const nok: number[][] = []; for (let i = 0; i <= 120; i++) { const v = (i / 120) * vMax; nok.push([gx(v), gy(E(v))]); }
+  const ciz = interpolate(f, [8, 8 + 60], [2, nok.length], kis);
+  const v2 = M.io_varis_hizi_kms.deger, v1 = v2 / 2;
+  const panel = 1 - ac(f, kAlti - 20, 18);
+  return (
+    <AbsoluteFill>
+      <EnerjiSahnesi {...p} />
+      <AbsoluteFill style={{ opacity: panel }}>
+        <AbsoluteFill style={{ background: tema.zemin, left: 1000, top: 200, width: 920, height: 640 }} />
+        <svg width={1920} height={1080} style={{ position: "absolute" }}>
+          <line x1={G.x} y1={G.y + G.h} x2={G.x + G.w} y2={G.y + G.h} stroke={tema.cizgi} strokeWidth={1.5} />
+          <line x1={G.x} y1={G.y} x2={G.x} y2={G.y + G.h} stroke={tema.cizgi} strokeWidth={1.5} />
+          {[0, 20, 40, 60].map((v) => <text key={v} x={gx(v)} y={G.y + G.h + 30} textAnchor="middle" fill={tema.ikincil} fontFamily={MONO} fontSize={20}>{v}</text>)}
+          {[0, 0.5, 1, 1.5].map((e) => <text key={e} x={G.x - 12} y={gy(e) + 7} textAnchor="end" fill={tema.ikincil} fontFamily={MONO} fontSize={20}>{sayi(e, dil, 1)}</text>)}
+          <text x={G.x + G.w / 2} y={G.y + G.h + 66} textAnchor="middle" fill={tema.ikincil} fontFamily={BASLIK} fontSize={22}>{t(dil, "Speed (km/s)", "Hız (km/s)")}</text>
+          <text x={G.x - 50} y={G.y - 28} fill={tema.ikincil} fontFamily={BASLIK} fontSize={22}>{t(dil, "Energy per kg (GJ) · E = v²/2", "Kg başına enerji (GJ) · E = v²/2")}</text>
+          <path d={yol(nok.slice(0, Math.floor(ciz)))} fill="none" stroke={KREM} strokeWidth={4} />
+          <g opacity={ac(f, kKare)}>
+            {[[v1, MAVI, "×1"], [v2, TURUNCU, "×4"]].map(([v, r, y]) => (
+              <g key={String(y)}>
+                <line x1={gx(v as number)} y1={gy(0)} x2={gx(v as number)} y2={gy(E(v as number))} stroke={r as string} strokeDasharray="5 6" strokeWidth={2} />
+                <line x1={G.x} y1={gy(E(v as number))} x2={gx(v as number)} y2={gy(E(v as number))} stroke={r as string} strokeDasharray="5 6" strokeWidth={2} />
+                <circle cx={gx(v as number)} cy={gy(E(v as number))} r={9} fill={r as string} />
+                <text x={gx(v as number) - 16} y={gy(E(v as number)) - 18} textAnchor="end" fill={r as string} fontFamily={MONO} fontSize={26}>{sayi(v as number, dil, 1)} km/s · {y}</text>
+              </g>
+            ))}
+          </g>
+        </svg>
+        <div style={{ position: "absolute", left: 120, top: 480, opacity: ac(f, kTnt) }}>
+          <div style={{ fontFamily: BASLIK, fontSize: 24, color: tema.ikincil }}>{t(dil, "vs. 1 kg of TNT", "1 kg TNT'ye göre")}</div>
+          <div style={{ fontFamily: MONO, fontSize: 52, fontWeight: 600, color: tema.metin }}>× {sayi(M.tnt_kat.deger, dil)}</div>
+          <SinifRozeti sinif="ANALITIK" dil={dil} tema={tema} />
+        </div>
+      </AbsoluteFill>
+      <div style={{ position: "absolute", left: G.x, top: G.y + G.h + 90, opacity: panel * ac(f, kKare) }}><SinifRozeti sinif="ANALITIK" dil={dil} tema={tema} /></div>
+    </AbsoluteFill>
+  );
+};
+
 export const SAHNE_U3_TAM: Record<string, React.FC<SahneProps>> = {
-  buyukluk: BuyuklukSahnesi, manzara: ManzaraSahnesi, kacis: KacisSahnesi, donen: DonenSahnesi, sure: SureSahnesi,
+  buyukluk: BuyuklukSahnesi, enerji: EnerjiTamSahnesi, manzara: ManzaraSahnesi, kacis: KacisSahnesi, donen: DonenSahnesi, sure: SureSahnesi,
   bulut: BulutSahnesi, limit: LimitSahnesi, derin: IsinmaSahnesi, sessiz: SessizSahnesi, superkritik: SuperkritikSahnesi,
   ic: IcSahnesi, agirlik: AgirlikSahnesi, liste: ListeSahnesi, nasil: NasilSahnesi, kapanis: KapanisTamSahnesi,
 };
