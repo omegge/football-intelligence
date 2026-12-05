@@ -1,6 +1,6 @@
 # Denetim: u4_tam_tr
 
-Özet: {'GEÇTİ': 88, 'UYARI': 18, 'KALDI': 4}
+Özet: {'GEÇTİ': 89, 'UYARI': 19, 'KALDI': 2}
 
 | Alan | Kontrol | Durum | Ayrıntı |
 |---|---|---|---|
@@ -58,59 +58,59 @@
 | bilim | nasil:hill_km | GEÇTİ | senaryo 1500000 / model 1500000.0 (fark %0.00, sınıf ANALITIK) |
 | bilim | nasil:gelgit_orani | GEÇTİ | senaryo 0.46 / model 0.46 (fark %0.00, sınıf ANALITIK) |
 | bilim | kapanis:gunes_jeotermal_kat | GEÇTİ | senaryo 3700 / model 3700.0 (fark %0.00, sınıf ANALITIK) |
-| ses | WER (sayılar hariç) kanca | GEÇTİ | 0.037; düşük güvenli: ['ve'] |
-| ses | Sayılar kanca | UYARI | altyazı ['8', '19'] / duyulan [] |
-| ses | WER (sayılar hariç) kurallar | UYARI | 0.081; düşük güvenli: [] |
-| ses | WER (sayılar hariç) sekizdk | GEÇTİ | 0.000; düşük güvenli: ['Sonra'] |
+| ses | WER (sayılar hariç) kanca | GEÇTİ | 0.037; düşük güvenli: ['ve', 'dakika'] |
+| ses | Sayılar kanca | GEÇTİ | altyazı ['8', '19'] / duyulan ['8', '19', '15', '8'] |
+| ses | WER (sayılar hariç) kurallar | UYARI | 0.113; düşük güvenli: ['formu'] |
+| ses | WER (sayılar hariç) sekizdk | GEÇTİ | 0.018; düşük güvenli: ['Sonra'] |
 | ses | Sayılar sekizdk | GEÇTİ | altyazı ['150', '499', '8', '19'] / duyulan ['8', '150', '499', '8', '8', '19'] |
-| ses | WER (sayılar hariç) cekim | GEÇTİ | 0.036; düşük güvenli: ['Peki,'] |
-| ses | WER (sayılar hariç) karanlik | GEÇTİ | 0.054; düşük güvenli: ['çünkü'] |
+| ses | WER (sayılar hariç) cekim | GEÇTİ | 0.036; düşük güvenli: [] |
+| ses | WER (sayılar hariç) karanlik | GEÇTİ | 0.036; düşük güvenli: [] |
 | ses | Sayılar karanlik | UYARI | altyazı ['8', '19'] / duyulan [] |
-| ses | WER (sayılar hariç) gezegenler | UYARI | 0.092; düşük güvenli: ['Jupiter'] |
+| ses | WER (sayılar hariç) gezegenler | UYARI | 0.092; düşük güvenli: ['kararitan', 'Jupiter'] |
 | ses | Sayılar gezegenler | GEÇTİ | altyazı ['9', '25', '70', '87'] / duyulan ['9', '25', '70', '87', '2', '5', '8'] |
-| ses | WER (sayılar hariç) yorunge | UYARI | 0.150; düşük güvenli: ['km', 'yani', 'birlikte'] |
+| ses | WER (sayılar hariç) yorunge | UYARI | 0.133; düşük güvenli: ['ile'] |
 | ses | Sayılar yorunge | UYARI | altyazı ['2978', '25', '1', '145'] / duyulan ['29', '7', '8', '2', '5', '1', '1', '45'] |
-| ses | WER (sayılar hariç) gelgit | GEÇTİ | 0.020; düşük güvenli: [] |
+| ses | WER (sayılar hariç) gelgit | GEÇTİ | 0.000; düşük güvenli: [] |
 | ses | Sayılar gelgit | GEÇTİ | altyazı ['46'] / duyulan ['46'] |
-| ses | WER (sayılar hariç) gun | UYARI | 0.098; düşük güvenli: ['tuğr.', 'ekliği'] |
+| ses | WER (sayılar hariç) gun | GEÇTİ | 0.059; düşük güvenli: ['tur.'] |
 | ses | Sayılar gun | GEÇTİ | altyazı ['23', '56'] / duyulan ['23', '56'] |
-| ses | WER (sayılar hariç) denge | GEÇTİ | 0.014; düşük güvenli: ['watt', 'ısıyı'] |
+| ses | WER (sayılar hariç) denge | UYARI | 0.086; düşük güvenli: ['Wt', 'sivir'] |
 | ses | Sayılar denge | GEÇTİ | altyazı ['240', '254', '19', '15'] / duyulan ['240', '254', '19', '15'] |
-| ses | WER (sayılar hariç) enerji | GEÇTİ | 0.075; düşük güvenli: ['teravat', 'yanı'] |
+| ses | WER (sayılar hariç) enerji | UYARI | 0.094; düşük güvenli: ['TWh', 'KV', 'yero', 'rızı.'] |
 | ses | Sayılar enerji | GEÇTİ | altyazı ['174000', '47', '0092', '3700', '36', '237'] / duyulan ['174', '000', '47', '92', '3700', '36', '237'] |
-| ses | WER (sayılar hariç) kaynak | KALDI | 0.169; düşük güvenli: ['teravat', 'Ve'] |
-| ses | Sayılar kaynak | UYARI | altyazı ['45', '15', '41', '47', '38000'] / duyulan ['4', '5', '15', '400', '47', '38', '000'] |
-| ses | WER (sayılar hariç) hafta | GEÇTİ | 0.014; düşük güvenli: ['watt.', 'ısıyi'] |
-| ses | Sayılar hafta | UYARI | altyazı ['240', '9', '27'] / duyulan ['240', '9', '77'] |
-| ses | WER (sayılar hariç) okyanus | GEÇTİ | 0.048; düşük güvenli: ['eksi', '1'] |
+| ses | WER (sayılar hariç) kaynak | KALDI | 0.153; düşük güvenli: ['teravat', 'teravat'] |
+| ses | Sayılar kaynak | UYARI | altyazı ['45', '15', '41', '47', '38000'] / duyulan ['4', '5', '15', '41', '47', '38', '000'] |
+| ses | WER (sayılar hariç) hafta | GEÇTİ | 0.029; düşük güvenli: ['watt.', 'eksik'] |
+| ses | Sayılar hafta | GEÇTİ | altyazı ['240', '9', '27'] / duyulan ['240', '9', '27'] |
+| ses | WER (sayılar hariç) okyanus | GEÇTİ | 0.063; düşük güvenli: ['200', '2'] |
 | ses | Sayılar okyanus | UYARI | altyazı ['71', '200', '18', '30', '111', '200'] / duyulan ['70', '10', '200', '1', '8', '30', '111', '200', '2'] |
-| ses | WER (sayılar hariç) biryil | GEÇTİ | 0.036; düşük güvenli: ['kara', 'domba', 'yine', 'kara', '1.'] |
+| ses | WER (sayılar hariç) biryil | GEÇTİ | 0.036; düşük güvenli: ['kara', 'domba', 'yine', '1.'] |
 | ses | Sayılar biryil | GEÇTİ | altyazı ['29', '38', '27', '98', '106', '89'] / duyulan ['29', '38', '27', '98', '106', '89', '1'] |
-| ses | WER (sayılar hariç) buz | UYARI | 0.132; düşük güvenli: ['2'] |
+| ses | WER (sayılar hariç) buz | GEÇTİ | 0.075; düşük güvenli: ['2'] |
 | ses | Sayılar buz | GEÇTİ | altyazı ['3', '20', '2'] / duyulan ['3', '8', '20', '2'] |
-| ses | WER (sayılar hariç) hava | UYARI | 0.095; düşük güvenli: ['Peki,', 'Azot', '%', 'kar'] |
+| ses | WER (sayılar hariç) hava | UYARI | 0.095; düşük güvenli: ['Azort'] |
 | ses | Sayılar hava | GEÇTİ | altyazı ['90', '77', '130', '36'] / duyulan ['90', '77', '8', '130', '36', '10'] |
-| ses | WER (sayılar hariç) yolculuk | KALDI | 0.189; düşük güvenli: ['Jupiter', 'Beputon'] |
+| ses | WER (sayılar hariç) yolculuk | UYARI | 0.132; düşük güvenli: ['Jupiter', 'Ve'] |
 | ses | Sayılar yolculuk | UYARI | altyazı ['67', '48', '63', '75', '50'] / duyulan ['67', '10', '1', '5', '4', '8', '6', '3', '8', '7', '5', '50'] |
 | ses | WER (sayılar hariç) sekiz | KALDI | 0.151; düşük güvenli: [] |
 | ses | Sayılar sekiz | UYARI | altyazı ['50', '140', '20'] / duyulan ['140', '20'] |
-| ses | WER (sayılar hariç) gelecek | GEÇTİ | 0.054; düşük güvenli: ['Peki', 'km.'] |
-| ses | Sayılar gelecek | UYARI | altyazı ['56', '37', '128000'] / duyulan ['5', '6', '3', '7', '128', '000'] |
-| ses | WER (sayılar hariç) modellenmeyen | GEÇTİ | 0.031; düşük güvenli: ['Bu'] |
-| ses | WER (sayılar hariç) nasil | GEÇTİ | 0.055; düşük güvenli: ['Kendimizi', '1'] |
-| ses | Sayılar nasil | GEÇTİ | altyazı ['15', '499', '2978', '15', '46'] / duyulan ['15', '499', '29', '078', '1', '5', '46'] |
-| ses | WER (sayılar hariç) kapanis | GEÇTİ | 0.041; düşük güvenli: ['8'] |
-| ses | Sayılar kapanis | GEÇTİ | altyazı ['3700'] / duyulan ['8', '3700'] |
-| ses | WER toplam (sayılar hariç) | UYARI | 0.072 |
+| ses | WER (sayılar hariç) gelecek | GEÇTİ | 0.041; düşük güvenli: ['hiç'] |
+| ses | Sayılar gelecek | UYARI | altyazı ['56', '37', '128000'] / duyulan ['5', '6', '3', '7', '128'] |
+| ses | WER (sayılar hariç) modellenmeyen | GEÇTİ | 0.047; düşük güvenli: ['Ve'] |
+| ses | WER (sayılar hariç) nasil | GEÇTİ | 0.073; düşük güvenli: ['kendimizi', 'NASA', 'Ve'] |
+| ses | Sayılar nasil | GEÇTİ | altyazı ['15', '499', '2978', '15', '46'] / duyulan ['15', '499', '29', '78', '46'] |
+| ses | WER (sayılar hariç) kapanis | UYARI | 0.082; düşük güvenli: ['8', '3'] |
+| ses | Sayılar kapanis | UYARI | altyazı ['3700'] / duyulan ['8', '3', '700'] |
+| ses | WER toplam (sayılar hariç) | UYARI | 0.073 |
 | ses | Ses yüksekliği | GEÇTİ | -14.4 LUFS (hedef -14 ±1) |
 | ses | Gerçek tepe | GEÇTİ | -1.5 dBFS (≤ -1,0) |
-| sure | Hedef süre | KALDI | 831.7 sn (hedef 840–1080 sn) |
+| sure | Hedef süre | GEÇTİ | 852.0 sn (hedef 840–1080 sn) |
 | altyazi | Zaman sırası | GEÇTİ | 1518 sözcük |
-| altyazi | Süre sınırları | GEÇTİ | toplam 831.691 sn |
-| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.2 (1338 eşleşen sözcük) |
+| altyazi | Süre sınırları | GEÇTİ | toplam 851.974 sn |
+| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.1 (1327 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u4_tam_tr/u4_tam_tr.srt |
-| goruntu | Video-ses süre uyumu | GEÇTİ | video 831.69 sn / ses 831.69 sn |
-| goruntu | Siyah kare (>0,5 sn) | UYARI | [('86.4667', '88.5333'), ('92.3333', '99.5667'), ('101.933', '103.433'), ('105.533', '106.967'), ('169.167', '179.6')] |
-| goruntu | Donmuş görüntü (>2,5 sn) | UYARI | ['358.767', '452.167', '459.433', '726.467'] |
+| goruntu | Video-ses süre uyumu | GEÇTİ | video 851.97 sn / ses 851.97 sn |
+| goruntu | Siyah kare (>0,5 sn) | UYARI | [('88.5667', '90.6667'), ('94.6', '102'), ('104.367', '105.967'), ('108.067', '109.5'), ('173.2', '183.9')] |
+| goruntu | Donmuş görüntü (>2,5 sn) | UYARI | ['341.667', '364.767', '464.067', '470.467', '744.067'] |
 | goruntu | Kare paftası | GEÇTİ | out/u4_tam_tr/pafta.jpg (gözle incelenmeli) |
 | lisans | Varlık lisans manifesti | GEÇTİ | eksik: [] |

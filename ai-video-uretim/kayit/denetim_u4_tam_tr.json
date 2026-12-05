@@ -1,9 +1,9 @@
 {
  "kimlik": "u4_tam_tr",
  "ozet": {
-  "GEÇTİ": 88,
-  "UYARI": 18,
-  "KALDI": 4
+  "GEÇTİ": 89,
+  "UYARI": 19,
+  "KALDI": 2
  },
  "kontroller": [
   {
@@ -334,25 +334,25 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kanca",
    "durum": "GEÇTİ",
-   "detay": "0.037; düşük güvenli: ['ve']"
+   "detay": "0.037; düşük güvenli: ['ve', 'dakika']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar kanca",
-   "durum": "UYARI",
-   "detay": "altyazı ['8', '19'] / duyulan []"
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['8', '19'] / duyulan ['8', '19', '15', '8']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kurallar",
    "durum": "UYARI",
-   "detay": "0.081; düşük güvenli: []"
+   "detay": "0.113; düşük güvenli: ['formu']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sekizdk",
    "durum": "GEÇTİ",
-   "detay": "0.000; düşük güvenli: ['Sonra']"
+   "detay": "0.018; düşük güvenli: ['Sonra']"
   },
   {
    "alan": "ses",
@@ -364,13 +364,13 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) cekim",
    "durum": "GEÇTİ",
-   "detay": "0.036; düşük güvenli: ['Peki,']"
+   "detay": "0.036; düşük güvenli: []"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) karanlik",
    "durum": "GEÇTİ",
-   "detay": "0.054; düşük güvenli: ['çünkü']"
+   "detay": "0.036; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -382,7 +382,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) gezegenler",
    "durum": "UYARI",
-   "detay": "0.092; düşük güvenli: ['Jupiter']"
+   "detay": "0.092; düşük güvenli: ['kararitan', 'Jupiter']"
   },
   {
    "alan": "ses",
@@ -394,7 +394,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) yorunge",
    "durum": "UYARI",
-   "detay": "0.150; düşük güvenli: ['km', 'yani', 'birlikte']"
+   "detay": "0.133; düşük güvenli: ['ile']"
   },
   {
    "alan": "ses",
@@ -406,7 +406,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) gelgit",
    "durum": "GEÇTİ",
-   "detay": "0.020; düşük güvenli: []"
+   "detay": "0.000; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -417,8 +417,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) gun",
-   "durum": "UYARI",
-   "detay": "0.098; düşük güvenli: ['tuğr.', 'ekliği']"
+   "durum": "GEÇTİ",
+   "detay": "0.059; düşük güvenli: ['tur.']"
   },
   {
    "alan": "ses",
@@ -429,8 +429,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) denge",
-   "durum": "GEÇTİ",
-   "detay": "0.014; düşük güvenli: ['watt', 'ısıyı']"
+   "durum": "UYARI",
+   "detay": "0.086; düşük güvenli: ['Wt', 'sivir']"
   },
   {
    "alan": "ses",
@@ -441,8 +441,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) enerji",
-   "durum": "GEÇTİ",
-   "detay": "0.075; düşük güvenli: ['teravat', 'yanı']"
+   "durum": "UYARI",
+   "detay": "0.094; düşük güvenli: ['TWh', 'KV', 'yero', 'rızı.']"
   },
   {
    "alan": "ses",
@@ -454,31 +454,31 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kaynak",
    "durum": "KALDI",
-   "detay": "0.169; düşük güvenli: ['teravat', 'Ve']"
+   "detay": "0.153; düşük güvenli: ['teravat', 'teravat']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar kaynak",
    "durum": "UYARI",
-   "detay": "altyazı ['45', '15', '41', '47', '38000'] / duyulan ['4', '5', '15', '400', '47', '38', '000']"
+   "detay": "altyazı ['45', '15', '41', '47', '38000'] / duyulan ['4', '5', '15', '41', '47', '38', '000']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) hafta",
    "durum": "GEÇTİ",
-   "detay": "0.014; düşük güvenli: ['watt.', 'ısıyi']"
+   "detay": "0.029; düşük güvenli: ['watt.', 'eksik']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar hafta",
-   "durum": "UYARI",
-   "detay": "altyazı ['240', '9', '27'] / duyulan ['240', '9', '77']"
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['240', '9', '27'] / duyulan ['240', '9', '27']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) okyanus",
    "durum": "GEÇTİ",
-   "detay": "0.048; düşük güvenli: ['eksi', '1']"
+   "detay": "0.063; düşük güvenli: ['200', '2']"
   },
   {
    "alan": "ses",
@@ -490,7 +490,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) biryil",
    "durum": "GEÇTİ",
-   "detay": "0.036; düşük güvenli: ['kara', 'domba', 'yine', 'kara', '1.']"
+   "detay": "0.036; düşük güvenli: ['kara', 'domba', 'yine', '1.']"
   },
   {
    "alan": "ses",
@@ -501,8 +501,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) buz",
-   "durum": "UYARI",
-   "detay": "0.132; düşük güvenli: ['2']"
+   "durum": "GEÇTİ",
+   "detay": "0.075; düşük güvenli: ['2']"
   },
   {
    "alan": "ses",
@@ -514,7 +514,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) hava",
    "durum": "UYARI",
-   "detay": "0.095; düşük güvenli: ['Peki,', 'Azot', '%', 'kar']"
+   "detay": "0.095; düşük güvenli: ['Azort']"
   },
   {
    "alan": "ses",
@@ -525,8 +525,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) yolculuk",
-   "durum": "KALDI",
-   "detay": "0.189; düşük güvenli: ['Jupiter', 'Beputon']"
+   "durum": "UYARI",
+   "detay": "0.132; düşük güvenli: ['Jupiter', 'Ve']"
   },
   {
    "alan": "ses",
@@ -550,49 +550,49 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) gelecek",
    "durum": "GEÇTİ",
-   "detay": "0.054; düşük güvenli: ['Peki', 'km.']"
+   "detay": "0.041; düşük güvenli: ['hiç']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar gelecek",
    "durum": "UYARI",
-   "detay": "altyazı ['56', '37', '128000'] / duyulan ['5', '6', '3', '7', '128', '000']"
+   "detay": "altyazı ['56', '37', '128000'] / duyulan ['5', '6', '3', '7', '128']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) modellenmeyen",
    "durum": "GEÇTİ",
-   "detay": "0.031; düşük güvenli: ['Bu']"
+   "detay": "0.047; düşük güvenli: ['Ve']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) nasil",
    "durum": "GEÇTİ",
-   "detay": "0.055; düşük güvenli: ['Kendimizi', '1']"
+   "detay": "0.073; düşük güvenli: ['kendimizi', 'NASA', 'Ve']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar nasil",
    "durum": "GEÇTİ",
-   "detay": "altyazı ['15', '499', '2978', '15', '46'] / duyulan ['15', '499', '29', '078', '1', '5', '46']"
+   "detay": "altyazı ['15', '499', '2978', '15', '46'] / duyulan ['15', '499', '29', '78', '46']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kapanis",
-   "durum": "GEÇTİ",
-   "detay": "0.041; düşük güvenli: ['8']"
+   "durum": "UYARI",
+   "detay": "0.082; düşük güvenli: ['8', '3']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar kapanis",
-   "durum": "GEÇTİ",
-   "detay": "altyazı ['3700'] / duyulan ['8', '3700']"
+   "durum": "UYARI",
+   "detay": "altyazı ['3700'] / duyulan ['8', '3', '700']"
   },
   {
    "alan": "ses",
    "kontrol": "WER toplam (sayılar hariç)",
    "durum": "UYARI",
-   "detay": "0.072"
+   "detay": "0.073"
   },
   {
    "alan": "ses",
@@ -609,8 +609,8 @@
   {
    "alan": "sure",
    "kontrol": "Hedef süre",
-   "durum": "KALDI",
-   "detay": "831.7 sn (hedef 840–1080 sn)"
+   "durum": "GEÇTİ",
+   "detay": "852.0 sn (hedef 840–1080 sn)"
   },
   {
    "alan": "altyazi",
@@ -622,13 +622,13 @@
    "alan": "altyazi",
    "kontrol": "Süre sınırları",
    "durum": "GEÇTİ",
-   "detay": "toplam 831.691 sn"
+   "detay": "toplam 851.974 sn"
   },
   {
    "alan": "altyazi",
    "kontrol": "Sözcük-ses uyumu (±250 ms)",
    "durum": "GEÇTİ",
-   "detay": "%99.2 (1338 eşleşen sözcük)"
+   "detay": "%99.1 (1327 eşleşen sözcük)"
   },
   {
    "alan": "altyazi",
@@ -640,19 +640,19 @@
    "alan": "goruntu",
    "kontrol": "Video-ses süre uyumu",
    "durum": "GEÇTİ",
-   "detay": "video 831.69 sn / ses 831.69 sn"
+   "detay": "video 851.97 sn / ses 851.97 sn"
   },
   {
    "alan": "goruntu",
    "kontrol": "Siyah kare (>0,5 sn)",
    "durum": "UYARI",
-   "detay": "[('86.4667', '88.5333'), ('92.3333', '99.5667'), ('101.933', '103.433'), ('105.533', '106.967'), ('169.167', '179.6')]"
+   "detay": "[('88.5667', '90.6667'), ('94.6', '102'), ('104.367', '105.967'), ('108.067', '109.5'), ('173.2', '183.9')]"
   },
   {
    "alan": "goruntu",
    "kontrol": "Donmuş görüntü (>2,5 sn)",
    "durum": "UYARI",
-   "detay": "['358.767', '452.167', '459.433', '726.467']"
+   "detay": "['341.667', '364.767', '464.067', '470.467', '744.067']"
   },
   {
    "alan": "goruntu",

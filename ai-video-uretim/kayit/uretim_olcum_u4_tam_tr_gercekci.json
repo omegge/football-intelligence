@@ -2,64 +2,64 @@
  "asamalar": [
   {
    "asama": "tts",
-   "duvar_sn": 4483.4,
-   "cpu_sn": 17540.6,
-   "tepe_rss_mb_cocuk": 6942
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 0
   },
   {
    "asama": "tts_kalite_kapisi",
-   "duvar_sn": 4157.1,
-   "cpu_sn": 15064.5,
-   "tepe_rss_mb_cocuk": 6942
+   "duvar_sn": 10.5,
+   "cpu_sn": 10.5,
+   "tepe_rss_mb_cocuk": 139
   },
   {
    "asama": "zamanlama_ve_birlestirme",
-   "duvar_sn": 4.9,
-   "cpu_sn": 5.3,
-   "tepe_rss_mb_cocuk": 6942
+   "duvar_sn": 4.4,
+   "cpu_sn": 4.5,
+   "tepe_rss_mb_cocuk": 381
   },
   {
    "asama": "whisper_hizalama",
-   "duvar_sn": 205.6,
-   "cpu_sn": 436.7,
-   "tepe_rss_mb_cocuk": 6942
+   "duvar_sn": 201.9,
+   "cpu_sn": 421.3,
+   "tepe_rss_mb_cocuk": 2409
   },
   {
    "asama": "altyazi_esleme",
    "duvar_sn": 0.0,
    "cpu_sn": 0.0,
-   "tepe_rss_mb_cocuk": 6942
+   "tepe_rss_mb_cocuk": 2409
   },
   {
    "asama": "muzik_sfx",
-   "duvar_sn": 61.6,
-   "cpu_sn": 61.4,
-   "tepe_rss_mb_cocuk": 6942
+   "duvar_sn": 59.2,
+   "cpu_sn": 59.0,
+   "tepe_rss_mb_cocuk": 2409
   },
   {
    "asama": "miks_loudness",
-   "duvar_sn": 61.2,
-   "cpu_sn": 61.8,
-   "tepe_rss_mb_cocuk": 6942
+   "duvar_sn": 59.5,
+   "cpu_sn": 60.0,
+   "tepe_rss_mb_cocuk": 3996
   },
   {
    "asama": "render",
-   "duvar_sn": 1766.7,
-   "cpu_sn": 980.1,
-   "tepe_rss_mb_cocuk": 6942
+   "duvar_sn": 1732.2,
+   "cpu_sn": 961.8,
+   "tepe_rss_mb_cocuk": 3996
   },
   {
    "asama": "mux",
-   "duvar_sn": 38.1,
-   "cpu_sn": 39.0,
-   "tepe_rss_mb_cocuk": 6942
+   "duvar_sn": 36.1,
+   "cpu_sn": 36.8,
+   "tepe_rss_mb_cocuk": 3996
   }
  ],
  "kimlik": "u4_tam_tr",
  "dil": "tr",
  "motor": "chatterbox",
  "ses": "klon_lewis",
- "basla": "2026-12-04T19:42:22",
+ "basla": "2026-12-04T23:24:03",
  "tts_kalite": {
   "kanca": [
    {
@@ -2443,13 +2443,14 @@
    }
   ]
  },
- "tempo": 1.12,
+ "tts_yeniden_kullanildi": true,
+ "tempo": 1.09,
  "ses_olcum": {
   "lufs": -14.4,
   "tepe_dbfs": -1.5,
   "lra": 5.1
  },
  "cikti": "out/u4_tam_tr/u4_tam_tr_gercekci.mp4",
- "toplam_duvar_sn": 10778.5,
- "video_sn": 831.69
+ "toplam_duvar_sn": 2103.9,
+ "video_sn": 851.97
 }

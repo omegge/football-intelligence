@@ -52,60 +52,60 @@
 [GEÇTİ ] bilim — nasil:hill_km: senaryo 1500000 / model 1500000.0 (fark %0.00, sınıf ANALITIK)
 [GEÇTİ ] bilim — nasil:gelgit_orani: senaryo 0.46 / model 0.46 (fark %0.00, sınıf ANALITIK)
 [GEÇTİ ] bilim — kapanis:gunes_jeotermal_kat: senaryo 3700 / model 3700.0 (fark %0.00, sınıf ANALITIK)
-[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.037; düşük güvenli: ['ve']
-[UYARI ] ses — Sayılar kanca: altyazı ['8', '19'] / duyulan []
-[UYARI ] ses — WER (sayılar hariç) kurallar: 0.081; düşük güvenli: []
-[GEÇTİ ] ses — WER (sayılar hariç) sekizdk: 0.000; düşük güvenli: ['Sonra']
+[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.037; düşük güvenli: ['ve', 'dakika']
+[GEÇTİ ] ses — Sayılar kanca: altyazı ['8', '19'] / duyulan ['8', '19', '15', '8']
+[UYARI ] ses — WER (sayılar hariç) kurallar: 0.113; düşük güvenli: ['formu']
+[GEÇTİ ] ses — WER (sayılar hariç) sekizdk: 0.018; düşük güvenli: ['Sonra']
 [GEÇTİ ] ses — Sayılar sekizdk: altyazı ['150', '499', '8', '19'] / duyulan ['8', '150', '499', '8', '8', '19']
-[GEÇTİ ] ses — WER (sayılar hariç) cekim: 0.036; düşük güvenli: ['Peki,']
-[GEÇTİ ] ses — WER (sayılar hariç) karanlik: 0.054; düşük güvenli: ['çünkü']
+[GEÇTİ ] ses — WER (sayılar hariç) cekim: 0.036; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) karanlik: 0.036; düşük güvenli: []
 [UYARI ] ses — Sayılar karanlik: altyazı ['8', '19'] / duyulan []
-[UYARI ] ses — WER (sayılar hariç) gezegenler: 0.092; düşük güvenli: ['Jupiter']
+[UYARI ] ses — WER (sayılar hariç) gezegenler: 0.092; düşük güvenli: ['kararitan', 'Jupiter']
 [GEÇTİ ] ses — Sayılar gezegenler: altyazı ['9', '25', '70', '87'] / duyulan ['9', '25', '70', '87', '2', '5', '8']
-[UYARI ] ses — WER (sayılar hariç) yorunge: 0.150; düşük güvenli: ['km', 'yani', 'birlikte']
+[UYARI ] ses — WER (sayılar hariç) yorunge: 0.133; düşük güvenli: ['ile']
 [UYARI ] ses — Sayılar yorunge: altyazı ['2978', '25', '1', '145'] / duyulan ['29', '7', '8', '2', '5', '1', '1', '45']
-[GEÇTİ ] ses — WER (sayılar hariç) gelgit: 0.020; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) gelgit: 0.000; düşük güvenli: []
 [GEÇTİ ] ses — Sayılar gelgit: altyazı ['46'] / duyulan ['46']
-[UYARI ] ses — WER (sayılar hariç) gun: 0.098; düşük güvenli: ['tuğr.', 'ekliği']
+[GEÇTİ ] ses — WER (sayılar hariç) gun: 0.059; düşük güvenli: ['tur.']
 [GEÇTİ ] ses — Sayılar gun: altyazı ['23', '56'] / duyulan ['23', '56']
-[GEÇTİ ] ses — WER (sayılar hariç) denge: 0.014; düşük güvenli: ['watt', 'ısıyı']
+[UYARI ] ses — WER (sayılar hariç) denge: 0.086; düşük güvenli: ['Wt', 'sivir']
 [GEÇTİ ] ses — Sayılar denge: altyazı ['240', '254', '19', '15'] / duyulan ['240', '254', '19', '15']
-[GEÇTİ ] ses — WER (sayılar hariç) enerji: 0.075; düşük güvenli: ['teravat', 'yanı']
+[UYARI ] ses — WER (sayılar hariç) enerji: 0.094; düşük güvenli: ['TWh', 'KV', 'yero', 'rızı.']
 [GEÇTİ ] ses — Sayılar enerji: altyazı ['174000', '47', '0092', '3700', '36', '237'] / duyulan ['174', '000', '47', '92', '3700', '36', '237']
-[KALDI ] ses — WER (sayılar hariç) kaynak: 0.169; düşük güvenli: ['teravat', 'Ve']
-[UYARI ] ses — Sayılar kaynak: altyazı ['45', '15', '41', '47', '38000'] / duyulan ['4', '5', '15', '400', '47', '38', '000']
-[GEÇTİ ] ses — WER (sayılar hariç) hafta: 0.014; düşük güvenli: ['watt.', 'ısıyi']
-[UYARI ] ses — Sayılar hafta: altyazı ['240', '9', '27'] / duyulan ['240', '9', '77']
-[GEÇTİ ] ses — WER (sayılar hariç) okyanus: 0.048; düşük güvenli: ['eksi', '1']
+[KALDI ] ses — WER (sayılar hariç) kaynak: 0.153; düşük güvenli: ['teravat', 'teravat']
+[UYARI ] ses — Sayılar kaynak: altyazı ['45', '15', '41', '47', '38000'] / duyulan ['4', '5', '15', '41', '47', '38', '000']
+[GEÇTİ ] ses — WER (sayılar hariç) hafta: 0.029; düşük güvenli: ['watt.', 'eksik']
+[GEÇTİ ] ses — Sayılar hafta: altyazı ['240', '9', '27'] / duyulan ['240', '9', '27']
+[GEÇTİ ] ses — WER (sayılar hariç) okyanus: 0.063; düşük güvenli: ['200', '2']
 [UYARI ] ses — Sayılar okyanus: altyazı ['71', '200', '18', '30', '111', '200'] / duyulan ['70', '10', '200', '1', '8', '30', '111', '200', '2']
-[GEÇTİ ] ses — WER (sayılar hariç) biryil: 0.036; düşük güvenli: ['kara', 'domba', 'yine', 'kara', '1.']
+[GEÇTİ ] ses — WER (sayılar hariç) biryil: 0.036; düşük güvenli: ['kara', 'domba', 'yine', '1.']
 [GEÇTİ ] ses — Sayılar biryil: altyazı ['29', '38', '27', '98', '106', '89'] / duyulan ['29', '38', '27', '98', '106', '89', '1']
-[UYARI ] ses — WER (sayılar hariç) buz: 0.132; düşük güvenli: ['2']
+[GEÇTİ ] ses — WER (sayılar hariç) buz: 0.075; düşük güvenli: ['2']
 [GEÇTİ ] ses — Sayılar buz: altyazı ['3', '20', '2'] / duyulan ['3', '8', '20', '2']
-[UYARI ] ses — WER (sayılar hariç) hava: 0.095; düşük güvenli: ['Peki,', 'Azot', '%', 'kar']
+[UYARI ] ses — WER (sayılar hariç) hava: 0.095; düşük güvenli: ['Azort']
 [GEÇTİ ] ses — Sayılar hava: altyazı ['90', '77', '130', '36'] / duyulan ['90', '77', '8', '130', '36', '10']
-[KALDI ] ses — WER (sayılar hariç) yolculuk: 0.189; düşük güvenli: ['Jupiter', 'Beputon']
+[UYARI ] ses — WER (sayılar hariç) yolculuk: 0.132; düşük güvenli: ['Jupiter', 'Ve']
 [UYARI ] ses — Sayılar yolculuk: altyazı ['67', '48', '63', '75', '50'] / duyulan ['67', '10', '1', '5', '4', '8', '6', '3', '8', '7', '5', '50']
 [KALDI ] ses — WER (sayılar hariç) sekiz: 0.151; düşük güvenli: []
 [UYARI ] ses — Sayılar sekiz: altyazı ['50', '140', '20'] / duyulan ['140', '20']
-[GEÇTİ ] ses — WER (sayılar hariç) gelecek: 0.054; düşük güvenli: ['Peki', 'km.']
-[UYARI ] ses — Sayılar gelecek: altyazı ['56', '37', '128000'] / duyulan ['5', '6', '3', '7', '128', '000']
-[GEÇTİ ] ses — WER (sayılar hariç) modellenmeyen: 0.031; düşük güvenli: ['Bu']
-[GEÇTİ ] ses — WER (sayılar hariç) nasil: 0.055; düşük güvenli: ['Kendimizi', '1']
-[GEÇTİ ] ses — Sayılar nasil: altyazı ['15', '499', '2978', '15', '46'] / duyulan ['15', '499', '29', '078', '1', '5', '46']
-[GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.041; düşük güvenli: ['8']
-[GEÇTİ ] ses — Sayılar kapanis: altyazı ['3700'] / duyulan ['8', '3700']
-[UYARI ] ses — WER toplam (sayılar hariç): 0.072
+[GEÇTİ ] ses — WER (sayılar hariç) gelecek: 0.041; düşük güvenli: ['hiç']
+[UYARI ] ses — Sayılar gelecek: altyazı ['56', '37', '128000'] / duyulan ['5', '6', '3', '7', '128']
+[GEÇTİ ] ses — WER (sayılar hariç) modellenmeyen: 0.047; düşük güvenli: ['Ve']
+[GEÇTİ ] ses — WER (sayılar hariç) nasil: 0.073; düşük güvenli: ['kendimizi', 'NASA', 'Ve']
+[GEÇTİ ] ses — Sayılar nasil: altyazı ['15', '499', '2978', '15', '46'] / duyulan ['15', '499', '29', '78', '46']
+[UYARI ] ses — WER (sayılar hariç) kapanis: 0.082; düşük güvenli: ['8', '3']
+[UYARI ] ses — Sayılar kapanis: altyazı ['3700'] / duyulan ['8', '3', '700']
+[UYARI ] ses — WER toplam (sayılar hariç): 0.073
 [GEÇTİ ] ses — Ses yüksekliği: -14.4 LUFS (hedef -14 ±1)
 [GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
-[KALDI ] sure — Hedef süre: 831.7 sn (hedef 840–1080 sn)
+[GEÇTİ ] sure — Hedef süre: 852.0 sn (hedef 840–1080 sn)
 [GEÇTİ ] altyazi — Zaman sırası: 1518 sözcük
-[GEÇTİ ] altyazi — Süre sınırları: toplam 831.691 sn
-[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.2 (1338 eşleşen sözcük)
+[GEÇTİ ] altyazi — Süre sınırları: toplam 851.974 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.1 (1327 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u4_tam_tr/u4_tam_tr.srt
-[GEÇTİ ] goruntu — Video-ses süre uyumu: video 831.69 sn / ses 831.69 sn
-[UYARI ] goruntu — Siyah kare (>0,5 sn): [('86.4667', '88.5333'), ('92.3333', '99.5667'), ('101.933', '103.433'), ('105.533', '106.967'), ('169.167', '179.6')]
-[UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['358.767', '452.167', '459.433', '726.467']
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 851.97 sn / ses 851.97 sn
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('88.5667', '90.6667'), ('94.6', '102'), ('104.367', '105.967'), ('108.067', '109.5'), ('173.2', '183.9')]
+[UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['341.667', '364.767', '464.067', '470.467', '744.067']
 [GEÇTİ ] goruntu — Kare paftası: out/u4_tam_tr/pafta.jpg (gözle incelenmeli)
 [GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
-ÖZET {'GEÇTİ': 88, 'UYARI': 18, 'KALDI': 4}
+ÖZET {'GEÇTİ': 89, 'UYARI': 19, 'KALDI': 2}
