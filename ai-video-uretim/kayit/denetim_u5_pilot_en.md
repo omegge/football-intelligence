@@ -35,7 +35,7 @@
 | altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %98.8 (173 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u5_pilot_en/u5_pilot_en.srt |
 | goruntu | Video-ses süre uyumu | GEÇTİ | video 86.17 sn / ses 86.17 sn |
-| goruntu | Siyah kare (>0,5 sn) | UYARI | [('38.5', '43.9'), ('48.1', '48.6667'), ('62.1', '69.1333'), ('76.1667', '77.8'), ('78.9667', '80.3')] |
+| goruntu | Siyah kare (>0,5 sn) | UYARI | [('38.5', '43.9'), ('48.1', '53.1'), ('62.1', '69.0667'), ('79', '80.3')] |
 | goruntu | Donmuş görüntü (>2,5 sn) | UYARI | ['65.6333'] |
 | goruntu | Kare paftası | GEÇTİ | out/u5_pilot_en/pafta.jpg (gözle incelenmeli) |
 | lisans | Varlık lisans manifesti | GEÇTİ | eksik: [] |

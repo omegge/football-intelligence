@@ -29,7 +29,7 @@
 [GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %98.8 (173 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u5_pilot_en/u5_pilot_en.srt
 [GEÇTİ ] goruntu — Video-ses süre uyumu: video 86.17 sn / ses 86.17 sn
-[UYARI ] goruntu — Siyah kare (>0,5 sn): [('38.5', '43.9'), ('48.1', '48.6667'), ('62.1', '69.1333'), ('76.1667', '77.8'), ('78.9667', '80.3')]
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('38.5', '43.9'), ('48.1', '53.1'), ('62.1', '69.0667'), ('79', '80.3')]
 [UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['65.6333']
 [GEÇTİ ] goruntu — Kare paftası: out/u5_pilot_en/pafta.jpg (gözle incelenmeli)
 [GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
