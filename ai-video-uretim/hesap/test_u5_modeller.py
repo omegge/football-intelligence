@@ -16,6 +16,7 @@ EN = {
  "2020 VT4 yaklaşmadan SONRA keşfedildi (SBDB ilk gözlem)": "2020 VT4 discovered AFTER the approach (SBDB first observation)",
  "1 LD kayıt sayısı: CAD sorgusu vs veri satırları": "1 LD record count: CAD query vs data rows",
  "Kütleçekim odaklaması: v∞→∞ iken çarpan → 1": "Gravitational focusing: factor → 1 as v∞ → ∞",
+ "Apophis Sentry risk listesinde değil (100 yıl çarpma dışlandı)": "Apophis not on Sentry risk list (impact ruled out for 100 years)",
 }
 SONUC = []
 def test(ad, kosul, detay):
@@ -49,11 +50,12 @@ j = m.yukle("cad_1LD_gecmis.json")
 test("1 LD kayıt sayısı: CAD sorgusu vs veri satırları", int(j["count"]) == len(j["data"]), f"{j['count']} = {len(j['data'])}")
 test("Kütleçekim odaklaması: v∞→∞ iken çarpan → 1", abs(m.odak_carpani(1e6) - 1) < 1e-6 and m.odak_carpani(5) > m.odak_carpani(20), f"5 km/s: {m.odak_carpani(5):.2f}, 20 km/s: {m.odak_carpani(20):.2f}")
 
+test("Apophis Sentry risk listesinde değil (100 yıl çarpma dışlandı)", o["apophis_sentryde"]["deger"] is False, f"Sentry {o['sentry_sayisi']['deger']} cisim, 99942 yok")
 gc = sum(x["gecti"] for x in SONUC)
 print(f"\n{gc}/{len(SONUC)} test geçti")
 kok = m.KOK
 json.dump(dict(gecen=gc, toplam=len(SONUC), testler=SONUC), open(os.path.join(kok, "hesap", "referans", "u5_model_testleri.json"), "w"), ensure_ascii=False, indent=1)
-en_d = lambda s: s.replace("yoğunluk 3300 kg/m³ varsayımı", "density 3,300 kg/m³ assumed").replace("kayıtta v∞ yok", "records without v∞").replace("kayıt", "records").replace("en büyük fark", "largest difference").replace("yaklaşma", "approach").replace("ilk gözlem", "first observation").replace("merkezden", "from centre")
+en_d = lambda s: s.replace("yoğunluk 3300 kg/m³ varsayımı", "density 3,300 kg/m³ assumed").replace("kayıtta v∞ yok", "records without v∞").replace("kayıt", "records").replace("en büyük fark", "largest difference").replace("yaklaşma", "approach").replace("ilk gözlem", "first observation").replace("merkezden", "from centre").replace("cisim, 99942 yok", "objects, 99942 absent")
 json.dump([dict(ad=x["test"], ad_en=EN.get(x["test"], x["test"]), gecti=x["gecti"], detay=x["detay"], detay_en=en_d(x["detay"])) for x in SONUC],
           open(os.path.join(kok, "src", "veri", "u5_testler.json"), "w"), ensure_ascii=False, indent=1)
 sys.exit(0 if gc == len(SONUC) else 1)

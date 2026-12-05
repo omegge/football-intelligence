@@ -304,5 +304,32 @@
   "sinif": "OLCUM",
   "aciklama": "ilk gözlem tarihleri",
   "kaynak": "JPL SBDB"
+ },
+ "vt4_yukseklik_km": {
+  "deger": 375,
+  "sinif": "OLCUM",
+  "aciklama": "2020-11-13",
+  "kaynak": "JPL CAD"
+ },
+ "vt4_kesif_saat_sonra": {
+  "deger": 15,
+  "sinif": "OLCUM",
+  "aciklama": "ATLAS-MLO, en yakın geçişten 15 saat sonra",
+  "kaynak": "Wikipedia 2020 VT4"
+ },
+ "uc11_cap_m": {
+  "deger": [
+   0.4,
+   0.9
+  ],
+  "sinif": "KABA",
+  "aciklama": "H=34,06; yansıtıcılık 0,05–0,25",
+  "kaynak": "hesap"
+ },
+ "apophis_sentryde": {
+  "deger": false,
+  "sinif": "OLCUM",
+  "aciklama": "2021'de risk listesinden çıkarıldı (Wikipedia)",
+  "kaynak": "JPL Sentry"
  }
 }

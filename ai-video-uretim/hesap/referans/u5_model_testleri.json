@@ -1,6 +1,6 @@
 {
- "gecen": 12,
- "toplam": 12,
+ "gecen": 13,
+ "toplam": 13,
  "testler": [
   {
    "test": "Apophis 2029 yüzey uzaklığı vs Wikipedia 31.600 km",
@@ -61,6 +61,11 @@
    "test": "Kütleçekim odaklaması: v∞→∞ iken çarpan → 1",
    "gecti": true,
    "detay": "5 km/s: 2.45, 20 km/s: 1.15"
+  },
+  {
+   "test": "Apophis Sentry risk listesinde değil (100 yıl çarpma dışlandı)",
+   "gecti": true,
+   "detay": "Sentry 2265 cisim, 99942 yok"
   }
  ]
 }

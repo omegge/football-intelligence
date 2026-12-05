@@ -29,7 +29,7 @@ LD_KM = 384399.0                 # Ay'ın ortalama uzaklığı (JPL CAD "LD")
 KT_J = 4.184e12                  # 1 kiloton TNT
 # --- Wikipedia (erişim 2026-12-05) ---
 REF_GEO_YUKSEKLIK = 35786.0      # "Geostationary orbit"
-REF_ISS_YUKSEKLIK = (370.0, 460.0)  # "International Space Station": yörünge yüksekliği aralığı (tipik ~400–420 km)
+REF_ISS_YUKSEKLIK = (413.0, 423.0)  # "International Space Station": perige 413, apoje 423 km (erişim 2026-12-05)
 REF_APOPHIS_YUZEY = 31600.0      # "99942 Apophis": 13 Nis 2029, yüzeyden ~31.600 km
 REF_APOPHIS_ALBEDO = (0.35, 0.10)
 REF_VT4_YUZEY = 370.0            # "2020 VT4": yüzeyden 370 km (Wikipedia, yuvarlanmış)
@@ -146,8 +146,20 @@ def hepsi():
         sentry_sayisi=D(int(s["count"]), "OLCUM", "Sentry risk listesindeki cisim sayısı (erişim anı)", "JPL Sentry"),
         yr4_max=D(REF_YR4_MAX, "OLCUM", "18 Şub 2025, 23 Şub'da dışlandı", "Wikipedia"),
         olaylar=D(olay, "OLCUM", "ilk gözlem tarihleri", "JPL SBDB"),
+        vt4_yukseklik_km=D(round(next(x for x in g if x["des"] == "2020 VT4")["yuk"]), "OLCUM", "2020-11-13", "JPL CAD"),
+        vt4_kesif_saat_sonra=D(15, "OLCUM", "ATLAS-MLO, en yakın geçişten 15 saat sonra", "Wikipedia 2020 VT4"),
+        uc11_cap_m=D(yakin10[0]["cap_m"], "KABA", "H=34,06; yansıtıcılık 0,05–0,25", "hesap"),
+        apophis_sentryde=D(any(x["des"] == "99942" for x in s["data"]), "OLCUM", "2021'de risk listesinden çıkarıldı (Wikipedia)", "JPL Sentry"),
     )
     json.dump(o, open(os.path.join(KOK, "src", "veri", "u5_modeller.json"), "w"), ensure_ascii=False, indent=1)
+    # Sahne noktaları: [yıl+yıl kesri, LD cinsinden yer merkezi uzaklığı, H] — tüm 1 LD kayıtları
+    import datetime as _dt
+    ay = {m: i for i, m in enumerate(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}
+    def kesir(cd):
+        t = _dt.datetime(int(cd[:4]), ay[cd[5:8]], int(cd[9:11])); y0 = _dt.datetime(t.year, 1, 1)
+        return round(t.year + (t - y0).days / 365.25, 4)
+    nok = sorted([[kesir(x["cd"]), round(x["km"] / LD_KM, 4), float(x["h"])] for x in g])
+    json.dump(nok, open(os.path.join(KOK, "src", "veri", "u5_noktalar.json"), "w"), separators=(",", ":"))
     return o
 
 
