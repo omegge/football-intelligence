@@ -1,0 +1,244 @@
+{
+ "id": "u3_pilot",
+ "baslik": "What If You Fell Into Jupiter?",
+ "model_dosyasi": "src/veri/u3_modeller.json",
+ "kompozisyon": {
+  "en": "U3PilotEN",
+  "tr": "U3PilotTR"
+ },
+ "zamanlama_dosyasi": "src/projeler/u3/zamanlama_{dil}.json",
+ "bolumler": [
+  {
+   "id": "kanca",
+   "sahne": "kanca",
+   "muzik_yogunluk": 0.35,
+   "sfx": [
+    {
+     "tur": "riser",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Jupiter has no ground. Fall into it, and the first thing you hit is its air, at fifty-four kilometres per second.",
+    "altyazi": "Jupiter has no ground. Fall into it, and the first thing you hit is its air, at 54 km/s."
+   },
+   "tr": {
+    "ses": "Jüpiter'in yeri yok. İçine düşerseniz ilk çarptığınız şey havası olur. Saniyede elli dört kilometre hızla.",
+    "altyazi": "Jüpiter'in yeri yok. İçine düşerseniz ilk çarptığınız şey havası olur. Saniyede 54 km hızla."
+   },
+   "iddialar": [
+    {
+     "anahtar": "io_varis_hizi_kms",
+     "deger": 54.3,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "kurallar",
+   "sahne": "kurallar",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "The rules: you are dropped from rest, at the distance of the moon Eye-oh. Every number is calculated, and labelled.",
+    "altyazi": "The rules: you are dropped from rest, at the distance of the moon Io. Every number is calculated, and labelled."
+   },
+   "tr": {
+    "ses": "Kurallar: Io uydusunun uzaklığında, durgun hâlde bırakılıyorsunuz. Her sayı hesaplandı ve etiketli.",
+    "altyazi": "Kurallar: Io uydusunun uzaklığında, durgun hâlde bırakılıyorsunuz. Her sayı hesaplandı ve etiketli."
+   },
+   "iddialar": [
+    {
+     "anahtar": "io_uzaklik_km",
+     "deger": 421800,
+     "sinif": "OLCUM"
+    }
+   ]
+  },
+  {
+   "id": "dusus",
+   "sahne": "dusus",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "The fall takes seven hours and seventeen minutes. In the final hour alone, your speed doubles, from twenty-six to fifty-four kilometres per second.",
+    "altyazi": "The fall takes 7 h 17 min. In the final hour alone, your speed doubles, from 26 to 54 km/s."
+   },
+   "tr": {
+    "ses": "Düşüş yedi saat on yedi dakika sürüyor. Yalnızca son saatte hızınız ikiye katlanıyor. Saniyede yirmi altı kilometreden, elli dörde.",
+    "altyazi": "Düşüş 7 sa 17 dk sürüyor. Yalnızca son saatte hızınız ikiye katlanıyor: saniyede 26 km'den 54'e."
+   },
+   "iddialar": [
+    {
+     "anahtar": "io_dusus_suresi_sa",
+     "deger": 7.3,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "bir_saat_kala.hiz_kms",
+     "deger": 25.9,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "giris",
+   "sahne": "giris",
+   "muzik_yogunluk": 0.32,
+   "sfx": [
+    {
+     "tur": "impact",
+     "zaman": 0.2
+    }
+   ],
+   "en": {
+    "ses": "About a hundred kilometres above the clouds, the air pushes back. Peak deceleration: roughly two thousand g. Strangely, it does not depend on your mass. At the same speed and angle, a person and a probe feel the same.",
+    "altyazi": "About 100 km above the clouds, the air pushes back. Peak deceleration: roughly 2,000 g. Strangely, it does not depend on your mass. At the same speed and angle, a person and a probe feel the same."
+   },
+   "tr": {
+    "ses": "Bulutların yaklaşık yüz kilometre üstünde hava karşı koyuyor. En yüksek yavaşlama: kabaca iki bin gé. İşin tuhafı, bu değer kütlenize bağlı değil. Aynı hız ve açıda, bir insan da bir sonda da aynısını yaşar.",
+    "altyazi": "Bulutların yaklaşık 100 km üstünde hava karşı koyuyor. En yüksek yavaşlama: kabaca 2.000 g. İşin tuhafı, bu değer kütlenize bağlı değil. Aynı hız ve açıda, bir insan da bir sonda da aynısını yaşar."
+   },
+   "iddialar": [
+    {
+     "anahtar": "giris_sayisal.tepe_yukseklik_km",
+     "deger": 102,
+     "sinif": "KABA"
+    },
+    {
+     "anahtar": "tepe_g_dikey",
+     "deger": 2040,
+     "sinif": "KABA"
+    }
+   ]
+  },
+  {
+   "id": "enerji",
+   "sahne": "enerji",
+   "muzik_yogunluk": 0.32,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Your energy equals twenty-five tonnes of TNT, nearly six hundred times what it takes to boil you away. You do not land. You become a meteor.",
+    "altyazi": "Your energy equals 25 tonnes of TNT, nearly 600 times what it takes to boil you away. You do not land. You become a meteor."
+   },
+   "tr": {
+    "ses": "Enerjiniz yirmi beş ton TNT'ye eşit. Bu, sizi buharlaştırmaya yetecek enerjinin yaklaşık altı yüz katı. Yere inmiyorsunuz. Bir göktaşına dönüşüyorsunuz.",
+    "altyazi": "Enerjiniz 25 ton TNT'ye eşit. Bu, sizi buharlaştırmaya yetecek enerjinin yaklaşık 600 katı. Yere inmiyorsunuz. Bir göktaşına dönüşüyorsunuz."
+   },
+   "iddialar": [
+    {
+     "anahtar": "insan_tnt_ton",
+     "deger": 25,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "buharlasma_kat",
+     "deger": 584,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "galileo",
+   "sahne": "galileo",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "In 1995, NASA's Galileo probe did this on purpose, at about forty-eight kilometres per second. Its heat shield burned from fourteen point six centimetres, to five point one.",
+    "altyazi": "In 1995, NASA's Galileo probe did this on purpose, at about 48 km/s. Its heat shield burned from 14.6 cm to 5.1 cm."
+   },
+   "tr": {
+    "ses": "Bin dokuz yüz doksan beşte NASA'nın Galileo sondası bunu bilerek yaptı. Saniyede yaklaşık kırk sekiz kilometreyle. Isı kalkanı on dört virgül altı santimetreden, beş virgül bire kadar yandı.",
+    "altyazi": "1995'te NASA'nın Galileo sondası bunu bilerek yaptı, saniyede yaklaşık 48 km ile. Isı kalkanı 14,6 cm'den 5,1 cm'ye kadar yandı."
+   },
+   "iddialar": [
+    {
+     "anahtar": "galileo_giris_kms",
+     "deger": 48,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "galileo_kalkan_cm",
+     "deger": [
+      14.6,
+      5.1
+     ],
+     "sinif": "OLCUM"
+    }
+   ]
+  },
+  {
+   "id": "derin",
+   "sahne": "derin",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Under its parachute, the probe found no surface. Only thicker, hotter air. It sank a hundred and thirty-two kilometres, past the boiling point of water, then fell silent.",
+    "altyazi": "Under its parachute, the probe found no surface. Only thicker, hotter air. It sank 132 km, past the boiling point of water, then fell silent."
+   },
+   "tr": {
+    "ses": "Paraşütüyle inen sonda hiçbir yüzey bulmadı. Yalnızca daha yoğun, daha sıcak hava. Yüz otuz iki kilometre battı, suyun kaynama sıcaklığını geçti ve sustu.",
+    "altyazi": "Paraşütüyle inen sonda hiçbir yüzey bulmadı. Yalnızca daha yoğun, daha sıcak hava. 132 km battı, suyun kaynama sıcaklığını geçti ve sustu."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sonda_derinlik_km",
+     "deger": 132,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "derinlik_100C_km",
+     "deger": 113,
+     "sinif": "KABA"
+    }
+   ]
+  },
+  {
+   "id": "kapanis",
+   "sahne": "kapanis",
+   "muzik_yogunluk": 0.4,
+   "sfx": [],
+   "en": {
+    "ses": "And it keeps going. More than ten thousand kilometres down, hydrogen turns into a metal. Jupiter does not have a floor.",
+    "altyazi": "And it keeps going. More than 10,000 km down, hydrogen turns into a metal. Jupiter does not have a floor."
+   },
+   "tr": {
+    "ses": "On bin kilometreden daha derinde hidrojen metale dönüşüyor. Jüpiter'in tabanı yok.",
+    "altyazi": "10.000 km'den daha derinde hidrojen metale dönüşüyor. Jüpiter'in tabanı yok."
+   },
+   "iddialar": [
+    {
+     "anahtar": "metalik_H_km",
+     "deger": 10000,
+     "sinif": "LITERATUR"
+    }
+   ]
+  }
+ ],
+ "not": "U3 pilotu. Sayılar hesap/u3_modeller.py çıktısından (testler 17/17). OLCUM: NASA Jupiter Fact Sheet, Wikipedia Galileo/Jupiter/Atmosphere of Jupiter/Io (erişim 2026-12-03). Galileo ölçülen tepe g: veri yok, kullanılmadı."
+}

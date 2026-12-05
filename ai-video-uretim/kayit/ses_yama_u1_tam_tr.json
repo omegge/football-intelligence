@@ -1,0 +1,804 @@
+{
+ "kimlik": "u1_tam_tr",
+ "tarih": "2026-12-01T06:21:39",
+ "duvar_sn": 5758.9,
+ "tts_sn": 5262.5,
+ "hedef": 18,
+ "degisen_cumle": 9,
+ "degisen_bolum": [
+  "ay_tutulmasi",
+  "aydan_bakis",
+  "bahar_olu",
+  "fren",
+  "gelgit_fizik",
+  "kapanis",
+  "kiyilar",
+  "lazer"
+ ],
+ "ses_olcum": {
+  "lufs": -14.5,
+  "tepe_dbfs": -1.4,
+  "lra": 7.3
+ },
+ "cumleler": [
+  {
+   "bolum": "gokyuzu",
+   "i": 5,
+   "ref": "Bugün yaklaşık yüzde beş ile yüzde on lüks ışık verir.",
+   "metin": "Bugün yaklaşık yüzde beş ile yüzde on lüks ışık verir.",
+   "neden": [
+    "kapı 0.250"
+   ],
+   "eski_kapi": 0.25,
+   "eski_sure": 4.56,
+   "eski_puan": 0.25,
+   "eski_duyulan": "Bugün yaklaşık %5 ile %10 lüks ışık verir.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 1.307,
+     "dosya": "out/u1_tam_tr/gokyuzu_05_y4_fit.wav",
+     "red": "süre oranı"
+    },
+    {
+     "tohum": 5,
+     "oran": 1.0,
+     "dosya": "out/u1_tam_tr/gokyuzu_05_y5_fit.wav",
+     "puan": 0.25,
+     "duyulan": "Bugün yaklaşık %5 ile %10 lüks ışık verir."
+    },
+    {
+     "tohum": 6,
+     "oran": 1.298,
+     "dosya": "out/u1_tam_tr/gokyuzu_05_y6_fit.wav",
+     "red": "süre oranı"
+    },
+    {
+     "tohum": 7,
+     "oran": 1.044,
+     "dosya": "out/u1_tam_tr/gokyuzu_05_y7_fit.wav",
+     "puan": 0.375,
+     "duyulan": "Bugün yaklaşık %5 ile %10 nüks ışık verir."
+    }
+   ],
+   "secilen": null
+  },
+  {
+   "bolum": "gokyuzu",
+   "i": 6,
+   "ref": "Bizim dolunayımız ise yaklaşık onda iki ile onda dört lüks verirdi.",
+   "metin": "Bizim dolunayımız ise yaklaşık onda iki ile onda dört lüks verirdi.",
+   "neden": [
+    "kapı 0.222"
+   ],
+   "eski_kapi": 0.222,
+   "eski_sure": 5.72,
+   "eski_puan": 0.2222222222222222,
+   "eski_duyulan": "Bizim dolunayımız ise yaklaşık 10'da 2 ile 10'da 4 lüks verirdi.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 1.231,
+     "dosya": "out/u1_tam_tr/gokyuzu_06_y4_fit.wav",
+     "puan": 0.2222222222222222,
+     "duyulan": "Bizim dolunayımız ise yaklaşık 10'da 2 ile 10'da 4 lüks verirdi."
+    },
+    {
+     "tohum": 5,
+     "oran": 1.063,
+     "dosya": "out/u1_tam_tr/gokyuzu_06_y5_fit.wav",
+     "puan": 0.3333333333333333,
+     "duyulan": "Bizim dolunayımız ise yaklaşık 10'da, 2'de 10'da 4 lüks verirdi."
+    },
+    {
+     "tohum": 6,
+     "oran": 1.007,
+     "dosya": "out/u1_tam_tr/gokyuzu_06_y6_fit.wav",
+     "puan": 0.2222222222222222,
+     "duyulan": "Bizim dolunayımız ise yaklaşık 10'da, 2 ile 10'da 4 lüks verirdi."
+    },
+    {
+     "tohum": 7,
+     "oran": 1.042,
+     "dosya": "out/u1_tam_tr/gokyuzu_06_y7_fit.wav",
+     "puan": 0.3333333333333333,
+     "duyulan": "Bizim dolunayımız ise yaklaşık 10'da, 2 ile 10'da 4 lüks verildi."
+    }
+   ],
+   "secilen": null
+  },
+  {
+   "bolum": "aydan_bakis",
+   "i": 3,
+   "ref": "Yarı mesafede neredeyse dört derece olurdu.",
+   "metin": "Mesafenin yarısında neredeyse dört derece olurdu.",
+   "neden": [
+    "sözlük"
+   ],
+   "eski_kapi": 0.0,
+   "eski_sure": 5.36,
+   "eski_puan": 0.2,
+   "eski_duyulan": "Yarın mesafede neredeyse 4 derece olurdu.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 0.858,
+     "dosya": "out/u1_tam_tr/aydan_bakis_03_y4_fit.wav",
+     "puan": 0.0,
+     "duyulan": "mesafenin yarısında neredeyse 4 derece olurdu."
+    },
+    {
+     "tohum": 5,
+     "oran": 0.91,
+     "dosya": "out/u1_tam_tr/aydan_bakis_03_y5_fit.wav",
+     "puan": 0.0,
+     "duyulan": "mesafenin yarısında neredeyse 4 derece olurdu."
+    },
+    {
+     "tohum": 6,
+     "oran": 0.866,
+     "dosya": "out/u1_tam_tr/aydan_bakis_03_y6_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Misafenin yarısında neredeyse dört derece olurdu."
+    },
+    {
+     "tohum": 7,
+     "oran": 1.172,
+     "dosya": "out/u1_tam_tr/aydan_bakis_03_y7_fit.wav",
+     "puan": 0.0,
+     "duyulan": "mesafenin yarısında neredeyse 4 derece olurdu."
+    }
+   ],
+   "secilen": 5
+  },
+  {
+   "bolum": "gelgit_fizik",
+   "i": 10,
+   "ref": "Ay'a doğru düşen, bir sıra hâlinde üç yüzücü düşünün.",
+   "metin": "Ay'a doğru düşen, bir sıra hâlinde üç yüzücü düşünün.",
+   "neden": [
+    "kapı 0.286"
+   ],
+   "eski_kapi": 0.286,
+   "eski_sure": 5.52,
+   "eski_puan": 0.2857142857142857,
+   "eski_duyulan": "Aya dolu düşen bir sıra halinde üç yüzücü düşünün.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 0.899,
+     "dosya": "out/u1_tam_tr/gelgit_fizik_10_y4_fit.wav",
+     "puan": 0.0,
+     "duyulan": "aya doğru düşen bir sıra halinde üç yüzücü düşünün."
+    },
+    {
+     "tohum": 5,
+     "oran": 0.877,
+     "dosya": "out/u1_tam_tr/gelgit_fizik_10_y5_fit.wav",
+     "puan": 0.0,
+     "duyulan": "aya doğru düşen, bir sıra halinde üç yüzücü düşünün."
+    },
+    {
+     "tohum": 6,
+     "oran": 0.826,
+     "dosya": "out/u1_tam_tr/gelgit_fizik_10_y6_fit.wav",
+     "puan": 0.2857142857142857,
+     "duyulan": "aya doğru düşen bir sıra halinde 300 'ü düşünün."
+    },
+    {
+     "tohum": 7,
+     "oran": 0.688,
+     "dosya": "out/u1_tam_tr/gelgit_fizik_10_y7_fit.wav",
+     "red": "süre oranı"
+    }
+   ],
+   "secilen": 4
+  },
+  {
+   "bolum": "gelgit",
+   "i": 3,
+   "ref": "Ay yarı mesafedeyken aynı model, şişkinlik boyunca her yerde, günde iki kez, yaklaşık dört virgül üç metre veriyor.",
+   "metin": "Ay mesafenin yarısındayken aynı model, şişkinlik boyunca her yerde, günde iki kez, yaklaşık dört virgül üç metre veriyor.",
+   "neden": [
+    "sözlük"
+   ],
+   "eski_kapi": 0.0,
+   "eski_sure": 9.76,
+   "eski_puan": 0.0,
+   "eski_duyulan": "Ay mesafenin yarısıdayken aynı model şişkinlik boyunca her yerde günde iki kez yaklaşık dört bir gül üç metre veriyor.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 0.93,
+     "dosya": "out/u1_tam_tr/gelgit_03_y4_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Ay mesafenin yarısındayken aynı model, şişkinlik boyunca her yerde günde iki kez yaklaşık dört bir gün üç metre veriyor."
+    },
+    {
+     "tohum": 5,
+     "oran": 0.984,
+     "dosya": "out/u1_tam_tr/gelgit_03_y5_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Ay mesafenin yarısındayken aynı model, şişkinlik boyunca her yerde günde iki kez yaklaşık 4 ,3 metre veriyor."
+    },
+    {
+     "tohum": 6,
+     "oran": 0.951,
+     "dosya": "out/u1_tam_tr/gelgit_03_y6_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Ay mesafenin yarısındayken aynı model şişkinlik boyunca her yerde günde iki kez yaklaşık 4 ,3 metre veriyor."
+    },
+    {
+     "tohum": 7,
+     "oran": 0.902,
+     "dosya": "out/u1_tam_tr/gelgit_03_y7_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Ay mesafenin yarısındayken aynı model, şişkinlik boyunca her yerde günde iki kez yaklaşık 4 ,3 metre veriyor."
+    }
+   ],
+   "secilen": null
+  },
+  {
+   "bolum": "kiyilar",
+   "i": 2,
+   "ref": "Akdeniz'de ise çoğu zaman yalnızca birkaç on santimetredir.",
+   "metin": "Akdeniz'de ise çoğu zaman yalnızca birkaç on santimetredir.",
+   "neden": [
+    "kapı 0.143"
+   ],
+   "eski_kapi": 0.143,
+   "eski_sure": 6.04,
+   "eski_puan": 0.14285714285714285,
+   "eski_duyulan": "Akdenizde ise çoğu zaman yalnızca birkaç 10 cm'dir.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 0.947,
+     "dosya": "out/u1_tam_tr/kiyilar_02_y4_fit.wav",
+     "puan": 0.14285714285714285,
+     "duyulan": "Akdenizde ise çoğu zaman yalnızca birkaç 10 cm'dir."
+    },
+    {
+     "tohum": 5,
+     "oran": 0.947,
+     "dosya": "out/u1_tam_tr/kiyilar_02_y5_fit.wav",
+     "puan": 0.14285714285714285,
+     "duyulan": "Akdeniz'de ise çoğu zaman yalnızca birkaç 10 cm'dir."
+    },
+    {
+     "tohum": 6,
+     "oran": 0.914,
+     "dosya": "out/u1_tam_tr/kiyilar_02_y6_fit.wav",
+     "puan": 0.14285714285714285,
+     "duyulan": "Akdenizde ise çoğu zaman yalnızca birkaç 10 cm'dir."
+    },
+    {
+     "tohum": 7,
+     "oran": 0.874,
+     "dosya": "out/u1_tam_tr/kiyilar_02_y7_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Akdenizde ise çoğu zaman yalnızca birkaç on santimetredir."
+    }
+   ],
+   "secilen": 7
+  },
+  {
+   "bolum": "bahar_olu",
+   "i": 6,
+   "ref": "Ay yarı mesafedeyken onun çekimi sekiz kat artar, ama Güneş'inki aynı kalır.",
+   "metin": "Ay mesafenin yarısındayken onun çekimi sekiz kat artar, ama Güneş'inki aynı kalır.",
+   "neden": [
+    "sözlük",
+    "kapı 0.182"
+   ],
+   "eski_kapi": 0.182,
+   "eski_sure": 7.52,
+   "eski_puan": 0.18181818181818182,
+   "eski_duyulan": "Ay mesafenin yarısı değilken, onun çekimi 8 kat artar. Ama güneşinki aynı kalır.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 1.032,
+     "dosya": "out/u1_tam_tr/bahar_olu_06_y4_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Ay mesafenin yarısındayken onun çekimi sekiz kat artar ama güneş inki aynı kalır."
+    },
+    {
+     "tohum": 5,
+     "oran": 0.979,
+     "dosya": "out/u1_tam_tr/bahar_olu_06_y5_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Ay mesafenin yarısındayken onun çekimi sekiz kat artar ama güneş in ki aynı kalır."
+    },
+    {
+     "tohum": 6,
+     "oran": 0.979,
+     "dosya": "out/u1_tam_tr/bahar_olu_06_y6_fit.wav",
+     "puan": 0.18181818181818182,
+     "duyulan": "Ay mesafenin yarısındayken, onun çekimi 8 kat artar ama güneş inki aynı kalır."
+    },
+    {
+     "tohum": 7,
+     "oran": 0.989,
+     "dosya": "out/u1_tam_tr/bahar_olu_06_y7_fit.wav",
+     "puan": 0.2727272727272727,
+     "duyulan": "Ay mesafenin yarısındayken onun çekimi 8 kat artar ama güneş in ki aynı kalır."
+    }
+   ],
+   "secilen": 5
+  },
+  {
+   "bolum": "bahar_olu",
+   "i": 7,
+   "ref": "Güneş'in payı yaklaşık yüzde kırk altıdan yüzde altının altına düşer.",
+   "metin": "Güneş'in payı yaklaşık yüzde kırk altıdan yüzde altının altına düşer.",
+   "neden": [
+    "kapı 0.444"
+   ],
+   "eski_kapi": 0.444,
+   "eski_sure": 5.96,
+   "eski_puan": 0.4444444444444444,
+   "eski_duyulan": "Güneşin payı yaklaşık %46'dan %6 'ın altına düşer.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 0.96,
+     "dosya": "out/u1_tam_tr/bahar_olu_07_y4_fit.wav",
+     "puan": 0.5555555555555556,
+     "duyulan": "Küneşin payı yaklaşık %46'dan %6 'ın altına düşer."
+    },
+    {
+     "tohum": 5,
+     "oran": 0.826,
+     "dosya": "out/u1_tam_tr/bahar_olu_07_y5_fit.wav",
+     "puan": 0.4444444444444444,
+     "duyulan": "Güneşin payı yaklaşık %46'dan %6 'ının altına düşer."
+    },
+    {
+     "tohum": 6,
+     "oran": 1.06,
+     "dosya": "out/u1_tam_tr/bahar_olu_07_y6_fit.wav",
+     "puan": 0.3333333333333333,
+     "duyulan": "Güneşin payı yaklaşık %40 altıdan %6 'nın altına düşer."
+    },
+    {
+     "tohum": 7,
+     "oran": 0.852,
+     "dosya": "out/u1_tam_tr/bahar_olu_07_y7_fit.wav",
+     "puan": 0.6666666666666666,
+     "duyulan": "Güneş 'in payı yaklaşık %46'dan %6 'ının altına düşer."
+    }
+   ],
+   "secilen": 6
+  },
+  {
+   "bolum": "tutulma",
+   "i": 6,
+   "ref": "Bugün Ay'ın gölgesinin en karanlık kısmı en fazla yaklaşık iki yüz yetmiş kilometre genişliğindedir.",
+   "metin": "Bugün Ay'ın gölgesinin en karanlık kısmı en fazla yaklaşık iki yüz yetmiş kilometre genişliğindedir.",
+   "neden": [
+    "kapı 0.091"
+   ],
+   "eski_kapi": 0.091,
+   "eski_sure": 7.32,
+   "eski_puan": 0.09090909090909091,
+   "eski_duyulan": "Bugün ayın gölgesinin en karanlık kısmı en fazla yaklaşık 270 km genişliğindedir.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 0.88,
+     "dosya": "out/u1_tam_tr/tutulma_06_y4_fit.wav",
+     "puan": 0.2727272727272727,
+     "duyulan": "Bugün Ay 'ın gölgesinin en karanlık kısmı en fazla yaklaşık 270 km genişliğindedir."
+    },
+    {
+     "tohum": 5,
+     "oran": 1.016,
+     "dosya": "out/u1_tam_tr/tutulma_06_y5_fit.wav",
+     "puan": 0.18181818181818182,
+     "duyulan": "Bugün Ayıngölgesinin en karanlık kısmı, en fazla yaklaşık 270 kilometre genişliğindedir."
+    },
+    {
+     "tohum": 6,
+     "oran": 0.984,
+     "dosya": "out/u1_tam_tr/tutulma_06_y6_fit.wav",
+     "puan": 0.2727272727272727,
+     "duyulan": "Bugün Ay 'ın gölgesinin en karanlık kısmı en fazla yaklaşık 270 km genişliğindedir."
+    },
+    {
+     "tohum": 7,
+     "oran": 0.989,
+     "dosya": "out/u1_tam_tr/tutulma_06_y7_fit.wav",
+     "puan": 0.18181818181818182,
+     "duyulan": "Bugün Ay 'ın gölgesinin en karanlık kısmı en fazla yaklaşık 270 kilometre genişliğindedir."
+    }
+   ],
+   "secilen": null
+  },
+  {
+   "bolum": "ay_tutulmasi",
+   "i": 5,
+   "ref": "Hesabı yaptığımızda en uzun tam ay tutulması yaklaşık seksen dokuz dakika sürüyor.",
+   "metin": "Hesabı yaptığımızda en uzun tam ay tutulması yaklaşık seksen dokuz dakika sürüyor.",
+   "neden": [
+    "kapı 0.300"
+   ],
+   "eski_kapi": 0.3,
+   "eski_sure": 4.96,
+   "eski_puan": 0.3,
+   "eski_duyulan": "Hesabı yaptığımızda en üvün tamay tutulması yaklaşık 89 dakika sürüyor.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 1.218,
+     "dosya": "out/u1_tam_tr/ay_tutulmasi_05_y4_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Hesabı yaptığımızda en uzun tam ay tutulması, yaklaşık 89 dakika sürüyor."
+    },
+    {
+     "tohum": 5,
+     "oran": 1.363,
+     "dosya": "out/u1_tam_tr/ay_tutulmasi_05_y5_fit.wav",
+     "red": "süre oranı"
+    },
+    {
+     "tohum": 6,
+     "oran": 1.121,
+     "dosya": "out/u1_tam_tr/ay_tutulmasi_05_y6_fit.wav",
+     "puan": 0.3,
+     "duyulan": "Hesabi yaptığımızda en uzun tamay tutulması yaklaşık 89 dakika sürüyor."
+    },
+    {
+     "tohum": 7,
+     "oran": 1.29,
+     "dosya": "out/u1_tam_tr/ay_tutulmasi_05_y7_fit.wav",
+     "red": "süre oranı"
+    }
+   ],
+   "secilen": 4
+  },
+  {
+   "bolum": "fren",
+   "i": 3,
+   "ref": "Fren kuvveti yakınlığın altıncı kuvvetiyle artar; yani yarı mesafede kabaca altmış kat güçlüdür.",
+   "metin": "Fren kuvveti yakınlığın altıncı kuvvetiyle artar; yani mesafenin yarısında kabaca altmış kat güçlüdür.",
+   "neden": [
+    "sözlük"
+   ],
+   "eski_kapi": 0.0,
+   "eski_sure": 7.68,
+   "eski_puan": 0.0,
+   "eski_duyulan": "Fran kuvveti yakınlığın altıncı kuvvetiyle artar, yani mesafenin yarısı da kabaca altmış kat güçlüdür.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 1.005,
+     "dosya": "out/u1_tam_tr/fren_03_y4_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Frank kuvveti yakınlığın altıncı kuvvetiyle artar, yani mesafenin yarısında kabaca altmış kat güçlüdür."
+    },
+    {
+     "tohum": 5,
+     "oran": 0.958,
+     "dosya": "out/u1_tam_tr/fren_03_y5_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Frank kuvveti yakınlığın altıncı kuvvetiyle artar, yani mesafenin yarısında kabaca altmış kat güçlüdür."
+    },
+    {
+     "tohum": 6,
+     "oran": 0.865,
+     "dosya": "out/u1_tam_tr/fren_03_y6_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Frank kuvveti yakınlığın altıncı kuvvetiyle artar, yani mesafenin yarısında kabaca altmış kat güçlüdür."
+    },
+    {
+     "tohum": 7,
+     "oran": 0.99,
+     "dosya": "out/u1_tam_tr/fren_03_y7_fit.wav",
+     "puan": 0.0,
+     "duyulan": "Fren kuvveti yakınlığın altıncı kuvvetiyle artar, yani mesafenin yarısında kabaca altmış kat güçlülür."
+    }
+   ],
+   "secilen": null
+  },
+  {
+   "bolum": "fren",
+   "i": 6,
+   "ref": "Bu uyarıyla: bugün gelgitler yüzünden yüzyılda yaklaşık iki milisaniye uzayan günler, yüz elli milisaniye civarında uzayabilirdi.",
+   "metin": "Bu uyarıyla: bugün gel gitler yüzünden yüzyılda yaklaşık iki milisaniye uzayan günler, yüz elli milisaniye civarında uzayabilirdi.",
+   "neden": [
+    "kapı 0.231"
+   ],
+   "eski_kapi": 0.231,
+   "eski_sure": 9.88,
+   "eski_puan": 0.23076923076923078,
+   "eski_duyulan": "Bu uyarı ile bugün gelgitler yüzünden 100 yılda yaklaşık 2 milisaniye uzayan günler 150 milisaniye civarında uzayabilirdi.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 1.065,
+     "dosya": "out/u1_tam_tr/fren_06_y4_fit.wav",
+     "puan": 0.23076923076923078,
+     "duyulan": "Bu uyarı ile bugün gelgitler yüzünden 100 yılda yaklaşık 2 milisaniye uzayan günler 150 milisaniye civarında uzayabilirdi."
+    },
+    {
+     "tohum": 5,
+     "oran": 1.012,
+     "dosya": "out/u1_tam_tr/fren_06_y5_fit.wav",
+     "puan": 0.23076923076923078,
+     "duyulan": "Bu uyarı ile bugün gelgitler yüzünden 100 yılda yaklaşık 2 milisaniye uzayan günler 150 milisaniye civarında uzayabilirdi."
+    },
+    {
+     "tohum": 6,
+     "oran": 1.089,
+     "dosya": "out/u1_tam_tr/fren_06_y6_fit.wav",
+     "puan": 0.21428571428571427,
+     "duyulan": "Bu uyarı ile bugün gel gitler yüzünden 100 yılda yaklaşık 2 milisaniye uzayan günler 150 milisaniye civarında uzayabilirdi."
+    },
+    {
+     "tohum": 7,
+     "oran": 1.065,
+     "dosya": "out/u1_tam_tr/fren_06_y7_fit.wav",
+     "puan": 0.23076923076923078,
+     "duyulan": "Bu uyarı ile bugün gelgitler yüzünden, 100 yılda yaklaşık 2 milisaniye uzayan günler, 150 milisaniye civarında uzayabilirdi."
+    }
+   ],
+   "secilen": 6
+  },
+  {
+   "bolum": "lazer",
+   "i": 1,
+   "ref": "Yirmi bir Temmuz bin dokuz yüz altmış dokuzda Apollo on bir mürettebatı Ay yüzeyine küçük bir ayna paneli bıraktı.",
+   "metin": "Yirmi bir Temmuz bin dokuz yüz altmış dokuzda Apollo on bir mürettebatı Ay yüzeyine küçük bir ayna paneli bıraktı.",
+   "neden": [
+    "kapı 0.100"
+   ],
+   "eski_kapi": 0.1,
+   "eski_sure": 10.68,
+   "eski_puan": 0.1,
+   "eski_duyulan": "21 Temmuz 1969'da Apollo 11 mürettebatı ay yüzeyine küçük bir ayna paneli bıraktı.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 1.367,
+     "dosya": "out/u1_tam_tr/lazer_01_y4_fit.wav",
+     "red": "süre oranı"
+    },
+    {
+     "tohum": 5,
+     "oran": 0.884,
+     "dosya": "out/u1_tam_tr/lazer_01_y5_fit.wav",
+     "puan": 0.1,
+     "duyulan": "21 Temmuz 1969'da Apollo 11 mürettebatı ay yüzeyine küçük bir ayna paneli bıraktı."
+    },
+    {
+     "tohum": 6,
+     "oran": 3.745,
+     "dosya": "out/u1_tam_tr/lazer_01_y6_fit.wav",
+     "red": "süre oranı"
+    },
+    {
+     "tohum": 7,
+     "oran": 1.382,
+     "dosya": "out/u1_tam_tr/lazer_01_y7_fit.wav",
+     "red": "süre oranı"
+    }
+   ],
+   "secilen": null
+  },
+  {
+   "bolum": "lazer",
+   "i": 4,
+   "ref": "Bugün ışığın gidip gelmesi yaklaşık iki buçuk saniye sürüyor.",
+   "metin": "Bugün ışığın gidip gelmesi yaklaşık iki buçuk saniye sürüyor.",
+   "neden": [
+    "kapı 0.125"
+   ],
+   "eski_kapi": 0.125,
+   "eski_sure": 5.6,
+   "eski_puan": 0.125,
+   "eski_duyulan": "Bugün ışığın gidip gelmesi yaklaşık 2 ,5 saniye sürüyor.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 0.743,
+     "dosya": "out/u1_tam_tr/lazer_04_y4_fit.wav",
+     "red": "süre oranı"
+    },
+    {
+     "tohum": 5,
+     "oran": 1.021,
+     "dosya": "out/u1_tam_tr/lazer_04_y5_fit.wav",
+     "puan": 0.125,
+     "duyulan": "Bugün ışığın gidip gelmesi yaklaşık 2 ,5 saniye sürüyor."
+    },
+    {
+     "tohum": 6,
+     "oran": 0.993,
+     "dosya": "out/u1_tam_tr/lazer_04_y6_fit.wav",
+     "puan": 0.125,
+     "duyulan": "Bugün ışığın gidip gelmesi yaklaşık 2 ,5 saniye sürüyor."
+    },
+    {
+     "tohum": 7,
+     "oran": 0.7,
+     "dosya": "out/u1_tam_tr/lazer_04_y7_fit.wav",
+     "red": "süre oranı"
+    }
+   ],
+   "secilen": null
+  },
+  {
+   "bolum": "lazer",
+   "i": 5,
+   "ref": "Milimetre hassasiyetindeki bu yankılar, Ay'ın her yıl yaklaşık üç virgül sekiz santimetre uzaklaştığını gösteriyor.",
+   "metin": "Milimetre hassasiyetindeki bu yankılar, Ay'ın her yıl yaklaşık üç virgül sekiz santimetre uzaklaştığını gösteriyor.",
+   "neden": [
+    "kapı 0.182"
+   ],
+   "eski_kapi": 0.182,
+   "eski_sure": 8.04,
+   "eski_puan": 0.2727272727272727,
+   "eski_duyulan": "Millimetre hasasiyetindeki bu yankılar ayın her yıl yaklaşık 3 ,8 cm uzaklaştığını gösteriyor.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 1.02,
+     "dosya": "out/u1_tam_tr/lazer_05_y4_fit.wav",
+     "puan": 0.36363636363636365,
+     "duyulan": "Millimetre hızsasiyetindeki bu yankılar ayın her yıl yaklaşık 3 ,1 gün 8 cm uzaklaştığını gösteriyor."
+    },
+    {
+     "tohum": 5,
+     "oran": 1.06,
+     "dosya": "out/u1_tam_tr/lazer_05_y5_fit.wav",
+     "puan": 0.18181818181818182,
+     "duyulan": "Millimetre hassasiyetindeki bu yankılar, ayın her yıl yaklaşık 3 ,8 cm uzaklaştığını gösteriyor."
+    },
+    {
+     "tohum": 6,
+     "oran": 1.07,
+     "dosya": "out/u1_tam_tr/lazer_05_y6_fit.wav",
+     "puan": 0.18181818181818182,
+     "duyulan": "Millimetre hassasiyetindeki bu yankılar, ayın her yıl yaklaşık 3 ,8 cm uzaklaştığını gösteriyor."
+    },
+    {
+     "tohum": 7,
+     "oran": 0.965,
+     "dosya": "out/u1_tam_tr/lazer_05_y7_fit.wav",
+     "puan": 0.18181818181818182,
+     "duyulan": "Millimetre hassasiyetindeki bu yankılar, ayın her yıl yaklaşık 3 ,8 cm uzaklaştığını gösteriyor."
+    }
+   ],
+   "secilen": 7
+  },
+  {
+   "bolum": "nasil",
+   "i": 2,
+   "ref": "İki aylık simülasyon süresi boyunca toplam enerji yüz trilyonda birden az değişti.",
+   "metin": "İki aylık simülasyon süresi boyunca toplam enerji yüz trilyonda birden az değişti.",
+   "neden": [
+    "kapı 0.100"
+   ],
+   "eski_kapi": 0.1,
+   "eski_sure": 7.08,
+   "eski_puan": 0.1,
+   "eski_duyulan": "İki aylık simülasyon süresi boyunca toplam enerji 100 triliyonda birden az değişti.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 1.169,
+     "dosya": "out/u1_tam_tr/nasil_02_y4_fit.wav",
+     "puan": 0.1,
+     "duyulan": "İki aylık simülasyon süresi boyunca toplam enerji 100 triliyonda birden az değişti."
+    },
+    {
+     "tohum": 5,
+     "oran": 0.977,
+     "dosya": "out/u1_tam_tr/nasil_02_y5_fit.wav",
+     "puan": 0.1,
+     "duyulan": "İki aylık simülasyon süresi boyunca toplam enerji 100 tridyonda birden az değişti."
+    },
+    {
+     "tohum": 6,
+     "oran": 1.147,
+     "dosya": "out/u1_tam_tr/nasil_02_y6_fit.wav",
+     "puan": 0.1,
+     "duyulan": "İki aylık simülasyon süresi boyunca toplam enerji 100 triliyonda birden az değişti."
+    },
+    {
+     "tohum": 7,
+     "oran": 1.017,
+     "dosya": "out/u1_tam_tr/nasil_02_y7_fit.wav",
+     "puan": 0.2,
+     "duyulan": "İki aylık simülasyon süresi boyunca toplam enerji 100 trilyon da birden az değişti."
+    }
+   ],
+   "secilen": null
+  },
+  {
+   "bolum": "nasil",
+   "i": 4,
+   "ref": "On dokuz test, on dokuzu da başarılı.",
+   "metin": "On dokuz test, on dokuzu da başarılı.",
+   "neden": [
+    "kapı 0.250"
+   ],
+   "eski_kapi": 0.25,
+   "eski_sure": 7.08,
+   "eski_puan": 0.25,
+   "eski_duyulan": "19 test, 19 'u da başarılı.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 0.525,
+     "dosya": "out/u1_tam_tr/nasil_04_y4_fit.wav",
+     "red": "süre oranı"
+    },
+    {
+     "tohum": 5,
+     "oran": 0.836,
+     "dosya": "out/u1_tam_tr/nasil_04_y5_fit.wav",
+     "puan": 0.25,
+     "duyulan": "19 test, 19 'u da başarılı."
+    },
+    {
+     "tohum": 6,
+     "oran": 0.525,
+     "dosya": "out/u1_tam_tr/nasil_04_y6_fit.wav",
+     "red": "süre oranı"
+    },
+    {
+     "tohum": 7,
+     "oran": 0.774,
+     "dosya": "out/u1_tam_tr/nasil_04_y7_fit.wav",
+     "red": "süre oranı"
+    }
+   ],
+   "secilen": null
+  },
+  {
+   "bolum": "kapanis",
+   "i": 0,
+   "ref": "İşte yarı mesafedeki Ay'ımız.",
+   "metin": "İşte mesafenin yarısındaki Ay'ımız.",
+   "neden": [
+    "sözlük",
+    "kapı 0.250"
+   ],
+   "eski_kapi": 0.25,
+   "eski_sure": 4.36,
+   "eski_puan": 0.25,
+   "eski_duyulan": "İşte mesafenin yarısıdaki ayımız.",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "oran": 0.798,
+     "dosya": "out/u1_tam_tr/kapanis_00_y4_fit.wav",
+     "red": "süre oranı"
+    },
+    {
+     "tohum": 5,
+     "oran": 1.257,
+     "dosya": "out/u1_tam_tr/kapanis_00_y5_fit.wav",
+     "red": "süre oranı"
+    },
+    {
+     "tohum": 6,
+     "oran": 1.119,
+     "dosya": "out/u1_tam_tr/kapanis_00_y6_fit.wav",
+     "puan": 0.0,
+     "duyulan": "İşte mesafenin yarısındaki ayımız."
+    },
+    {
+     "tohum": 7,
+     "oran": 1.119,
+     "dosya": "out/u1_tam_tr/kapanis_00_y7_fit.wav",
+     "puan": 0.0,
+     "duyulan": "İşte mesafenin yarısındaki ayımız."
+    }
+   ],
+   "secilen": 6
+  }
+ ]
+}

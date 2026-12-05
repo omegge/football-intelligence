@@ -1,0 +1,40 @@
+{
+ "kimlik": "u4_pilot_tr",
+ "duvar_sn": 156.3,
+ "hedefler": [
+  {
+   "bolum": "sekiz",
+   "i": 0,
+   "ref": "Sekiz yıl sonra yedi buçuk milyar kilometre uzaktayız, Plüton'un yörüngesini geçmişiz.",
+   "metin": "Sekiz yıl sonra yedi buçuk milyar kilometre uzaktayız, Plüton'un yörüngesini geçmişiz.",
+   "dosya": "out/u4_pilot_tr/sekiz_00.wav",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "duyulan": "8 yıl sonra 7 ,5 milyar kilometre uzaktayız. Pluto 'nun yörüngesini geçmişiz.",
+     "puan": 0.3333333333333333,
+     "cer": 0.2055
+    },
+    {
+     "tohum": 5,
+     "duyulan": "8 yıl sonra 7 ,5 milyar kilometre uzaktayız, Pluton 'un yörüngesini geçmişiz.",
+     "puan": 0.3333333333333333,
+     "cer": 0.2055
+    },
+    {
+     "tohum": 6,
+     "duyulan": "8 yıl sonra 7 ,5 milyar kilometre uzaktayız. Prüton 'un yörüngesini geçmişiz.",
+     "puan": 0.3333333333333333,
+     "cer": 0.2055
+    },
+    {
+     "tohum": 7,
+     "duyulan": "8 yıl sonra 7 ,5 milyar kilometre uzaktayız. Prüton 'un yörüngesini geçmişiz.",
+     "puan": 0.3333333333333333,
+     "cer": 0.2055
+    }
+   ],
+   "secilen": 4
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "doku/dunya_bluemarble_2048.jpg": {"kaynak": "NASA Scientific Visualization Studio, Blue Marble (svs.gsfc.nasa.gov/2915)", "lisans": "NASA medya kullanım kuralları — kamu malı; NASA logosu kullanılmaz, onay ima edilmez", "atif": "NASA/Goddard Space Flight Center Scientific Visualization Studio"},
+  "doku/ay_lroc.jpg": {"kaynak": "NASA SVS CGI Moon Kit (svs.gsfc.nasa.gov/4720), LRO LROC renk mozaiği", "lisans": "NASA medya kullanım kuralları — kamu malı", "atif": "NASA's Scientific Visualization Studio; LRO LROC (NASA/GSFC/Arizona State University)"},
+  "harita/ne_110m_land.geojson": {"kaynak": "Natural Earth (github.com/nvkelso/natural-earth-vector)", "lisans": "Kamu malı", "atif": "Made with Natural Earth (önerilir)"},
+  "harita/ne_50m_land.geojson": {"kaynak": "Natural Earth", "lisans": "Kamu malı", "atif": "Made with Natural Earth"},
+  "harita/ne_110m_admin_0_countries.geojson": {"kaynak": "Natural Earth", "lisans": "Kamu malı", "atif": "Made with Natural Earth"},
+  "fontlar/*": {"kaynak": "Google Fonts — Space Grotesk, JetBrains Mono", "lisans": "SIL Open Font License 1.1", "atif": "gerekmez"},
+  "ses/muzik ve sfx": {"kaynak": "ses/sentez.py ile prosedürel olarak üretildi", "lisans": "Kendi üretimimiz", "atif": "gerekmez"},
+  "seslendirme/en": {"kaynak": "Kokoro-82M (hexgrad), ses: bm_lewis", "lisans": "Apache-2.0", "atif": "gerekmez"},
+  "seslendirme/tr": {"kaynak": "Chatterbox Multilingual (Resemble AI), Kokoro çıktısı referans alınarak", "lisans": "MIT; çıktıda Perth görünmez filigranı", "atif": "gerekmez"},
+  "altyazi_hizalama": {"kaynak": "faster-whisper (OpenAI Whisper small)", "lisans": "MIT", "atif": "gerekmez"}
+}

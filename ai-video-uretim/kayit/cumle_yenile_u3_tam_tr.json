@@ -1,0 +1,142 @@
+{
+ "kimlik": "u3_tam_tr",
+ "duvar_sn": 898.9,
+ "hedefler": [
+  {
+   "bolum": "donen",
+   "i": 0,
+   "ref": "Bir püf noktası var.",
+   "metin": "Bir püf noktası var.",
+   "dosya": "out/u3_tam_tr/donen_00.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Bir prüf noktası var.",
+     "puan": 0.3333333333333333,
+     "cer": 0.0625
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Bir puf noktası var.",
+     "puan": 0.3333333333333333,
+     "cer": 0.0625
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Birer prüf noktası var.",
+     "puan": 0.6666666666666666,
+     "cer": 0.1875
+    },
+    {
+     "tohum": 3,
+     "duyulan": "...bir puf noktası var.",
+     "puan": 0.3333333333333333,
+     "cer": 0.0625
+    }
+   ],
+   "secilen": 0
+  },
+  {
+   "bolum": "donen",
+   "i": 4,
+   "ref": "Bu yüzden havaya göre eğik ve biraz daha hızlı giriyorsunuz: ekvatorda saniyede elli beş virgül yedi kilometre.",
+   "metin": "Bu yüzden havaya göre eğik ve biraz daha hızlı giriyorsunuz: ekvatorda saniyede elli beş virgül yedi kilometre.",
+   "dosya": "out/u3_tam_tr/donen_04.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Bu yüzden havaya göre eğik ve biraz daha hızlı giriyorsunuz. Equator'da saniyede 55 ,7 kilometre.",
+     "puan": 0.07692307692307693,
+     "cer": 0.2043
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Bu yüzden havaya göre eğik ve biraz daha hızlı giriyorsunuz. Equator'da saniyede 50 -500 gül 7 kilometre.",
+     "puan": 0.15384615384615385,
+     "cer": 0.172
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Bu yüzden havaya göre eylik ve biraz daha hızlı giriyorsunuz. Ekvator da saniyede 55 ,7 km.",
+     "puan": 0.3076923076923077,
+     "cer": 0.2796
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Bu yüzden havaya göre eğik ve biraz daha hızlı giriyorsunuz. Equator da saniyede 55 ,7 kilometre.",
+     "puan": 0.15384615384615385,
+     "cer": 0.2043
+    }
+   ],
+   "secilen": 0
+  },
+  {
+   "bolum": "donen",
+   "i": 9,
+   "ref": "Tam giriş açısını doğrulayamadık; bu yüzden bir açı vermiyoruz.",
+   "metin": "Tam giriş açısını doğrulayamadık; bu yüzden bir açı vermiyoruz.",
+   "dosya": "out/u3_tam_tr/donen_09.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Tam giriş açısını doğrulayamadık. Bu yüzden bir açı vermiyoruz.",
+     "puan": 0.0,
+     "cer": 0.0
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Tam giriş açısını doğrullayamadık, bu yüzden bir açı vermiyoruz.",
+     "puan": 0.0,
+     "cer": 0.0189
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Tam giriş açısını doğrulayamadık. Bu yüzden bir açı vermiyoruz.",
+     "puan": 0.0,
+     "cer": 0.0
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Tam giriş acısını doğrulayamadık. Bu yüzden bir açı vermiyoruz.",
+     "puan": 0.0,
+     "cer": 0.0189
+    }
+   ],
+   "secilen": 0
+  },
+  {
+   "bolum": "yuzey",
+   "i": 2,
+   "ref": "Dünya'da okyanusun keskin bir üst sınırı var: altta sıvı, üstte gaz.",
+   "metin": "Dünya'da okyanusun keskin bir üst sınırı var: altta sıvı, üstte gaz.",
+   "dosya": "out/u3_tam_tr/yuzey_02.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Dünyada okyalusun keskin bir üst sınırı var. Altta sıvı üstte gaz.",
+     "puan": 0.0,
+     "cer": 0.0185
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Dünyada okyalusun keskin bir üst sınırı var, altta sıvı üstte gaz.",
+     "puan": 0.0,
+     "cer": 0.0185
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Dünyada okyanusun keskin bir üst sınırı var, altta sıvı, üstte gaz.",
+     "puan": 0.0,
+     "cer": 0.0
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Dünyada okyanusun keskin bir üst sınırı var, altlı sıvı üstte gaz.",
+     "puan": 0.1,
+     "cer": 0.037
+    }
+   ],
+   "secilen": 2
+  }
+ ]
+}

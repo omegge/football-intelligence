@@ -1,0 +1,158 @@
+{
+ "asamalar": [
+  {
+   "asama": "tts",
+   "duvar_sn": 91.9,
+   "cpu_sn": 89.9,
+   "tepe_rss_mb_cocuk": 1764
+  },
+  {
+   "asama": "tts_kalite_kapisi",
+   "duvar_sn": 43.2,
+   "cpu_sn": 48.1,
+   "tepe_rss_mb_cocuk": 1764
+  },
+  {
+   "asama": "zamanlama_ve_birlestirme",
+   "duvar_sn": 0.8,
+   "cpu_sn": 0.8,
+   "tepe_rss_mb_cocuk": 1764
+  },
+  {
+   "asama": "whisper_hizalama",
+   "duvar_sn": 20.4,
+   "cpu_sn": 44.8,
+   "tepe_rss_mb_cocuk": 1764
+  },
+  {
+   "asama": "altyazi_esleme",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 1764
+  },
+  {
+   "asama": "muzik_sfx",
+   "duvar_sn": 6.4,
+   "cpu_sn": 6.3,
+   "tepe_rss_mb_cocuk": 1764
+  },
+  {
+   "asama": "miks_loudness",
+   "duvar_sn": 7.2,
+   "cpu_sn": 7.2,
+   "tepe_rss_mb_cocuk": 1764
+  },
+  {
+   "asama": "render",
+   "duvar_sn": 232.3,
+   "cpu_sn": 110.6,
+   "tepe_rss_mb_cocuk": 1764
+  },
+  {
+   "asama": "mux",
+   "duvar_sn": 3.1,
+   "cpu_sn": 3.2,
+   "tepe_rss_mb_cocuk": 1764
+  }
+ ],
+ "kimlik": "u4_pilot_en",
+ "dil": "en",
+ "motor": "kokoro",
+ "ses": "bm_lewis",
+ "basla": "2026-12-04T18:19:01",
+ "tts_kalite": {
+  "kanca": [
+   {
+    "cumle": "The Sun just vanished. For eight minutes",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "The sun just vanished. For 8 minutes and 19 seconds, nobody on Earth would notice."
+     }
+    ]
+   }
+  ],
+  "kurallar": [
+   {
+    "cumle": "The rules: the Sun disappears, its light",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "The rules, the sun disappears its light and its gravity in an instant. That is impossible, but what follows can be calculated and every number is labeled."
+     }
+    ]
+   }
+  ],
+  "isik": [
+   {
+    "cumle": "The last sunlight reaches us, and the sk",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "The last sunlight reaches us and the sky goes dark. The moon follows about a second later. Jupiter keeps shining for more than an hour on light already on its way."
+     }
+    ]
+   }
+  ],
+  "yorunge": [
+   {
+    "cumle": "Gravity's change also travels at the spe",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.034,
+      "duyulan": "Gravity's change also travels at the speed of light. Then Earth stops curving and flies off in a straight line at almost 30 km per second. The moon comes with us."
+     }
+    ]
+   }
+  ],
+  "soguma": [
+   {
+    "cumle": "Then the cold. In our rough model, land ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Then the cold. In our rough model, land drops below freezing in about nine days and the global average in about a month. After one year, it is between minus 27 and minus 98 degrees, depending on how deep the oceans mix."
+     }
+    ]
+   }
+  ],
+  "sekiz": [
+   {
+    "cumle": "After eight years, we are seven and a ha",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "After eight years, we are seven and a half billion kilometres out past the orbit of Pluto. The surface is near minus 140 degrees and the oceans are under about 20 metres of ice."
+     }
+    ]
+   }
+  ],
+  "kapanis": [
+   {
+    "cumle": "Below the ice, Earth's own heat, three t",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Below the ice, Earth's own heat, 3 ,700 times weaker than sunlight, still keeps the deep ocean liquid, and Earth keeps spinning with no sunrise ever again."
+     }
+    ]
+   }
+  ]
+ },
+ "tempo": 1.0,
+ "ses_olcum": {
+  "lufs": -14.0,
+  "tepe_dbfs": -1.5,
+  "lra": 3.1
+ },
+ "cikti": "out/u4_pilot_en/u4_pilot_en_gercekci.mp4",
+ "toplam_duvar_sn": 405.2,
+ "video_sn": 85.62
+}

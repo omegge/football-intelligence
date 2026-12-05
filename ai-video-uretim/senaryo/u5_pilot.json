@@ -1,0 +1,191 @@
+{
+ "id": "u5_pilot",
+ "baslik": "1,669 Asteroids Passed Closer Than the Moon",
+ "model_dosyasi": "src/veri/u5_modeller.json",
+ "kompozisyon": {
+  "en": "U5PilotEN",
+  "tr": "U5PilotTR"
+ },
+ "zamanlama_dosyasi": "src/projeler/u5/zamanlama_{dil}.json",
+ "bolumler": [
+  {
+   "id": "kanca",
+   "sahne": "kanca",
+   "muzik_yogunluk": 0.35,
+   "sfx": [
+    {
+     "tur": "riser",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "On the thirteenth of November, twenty twenty, a rock passed three hundred and seventy-five kilometres above the Earth. That is about as high as the Space Station flies. Nobody saw it coming. A telescope found it fifteen hours later.",
+    "altyazi": "On 13 November 2020, a rock passed 375 km above the Earth. That is about as high as the Space Station flies. Nobody saw it coming. A telescope found it 15 hours later."
+   },
+   "tr": {
+    "ses": "On üç Kasım iki bin yirmide bir kaya, Dünya'nın üç yüz yetmiş beş kilometre üstünden geçti. Bu, Uzay İstasyonu'nun uçtuğu yükseklik kadar. Kimse gelişini görmedi. Bir teleskop onu on beş saat sonra buldu.",
+    "altyazi": "13 Kasım 2020'de bir kaya, Dünya'nın 375 km üstünden geçti. Bu, Uzay İstasyonu'nun uçtuğu yükseklik kadar. Kimse gelişini görmedi. Bir teleskop onu 15 saat sonra buldu."
+   },
+   "iddialar": [
+    {
+     "anahtar": "vt4_yukseklik_km",
+     "deger": 375,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "vt4_kesif_saat_sonra",
+     "deger": 15,
+     "sinif": "OLCUM"
+    }
+   ]
+  },
+  {
+   "id": "sayac",
+   "sahne": "sayac",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Every dot here is a real NASA record: an asteroid that passed closer than the Moon. Since nineteen hundred, there are one thousand six hundred and sixty-nine. In the nineteen nineties, thirteen. In the twenty twenties so far, more than a thousand. But the early ones were never seen at the time. They were calculated backwards, from rocks discovered later.",
+    "altyazi": "Every dot here is a real NASA record: an asteroid that passed closer than the Moon. Since 1900, there are 1,669. In the 1990s, 13. In the 2020s so far, more than 1,000. But the early ones were never seen at the time. They were calculated backwards, from rocks discovered later."
+   },
+   "tr": {
+    "ses": "Buradaki her nokta gerçek bir NASA kaydı: Ay'dan daha yakından geçmiş bir asteroit. Bin dokuz yüzden bu yana bin altı yüz altmış dokuz tane. Bin dokuz yüz doksanlarda on üç. İki bin yirmilerde şimdiden binden fazla. Ama ilk kayıtları o zaman kimse görmedi. Sonradan keşfedilen kayaların yörüngesinden geriye doğru hesaplandılar.",
+    "altyazi": "Buradaki her nokta gerçek bir NASA kaydı: Ay'dan daha yakından geçmiş bir asteroit. 1900'den bu yana 1.669 tane. 1990'larda 13. 2020'lerde şimdiden 1.000'den fazla. Ama ilk kayıtları o zaman kimse görmedi. Sonradan keşfedilen kayaların yörüngesinden geriye doğru hesaplandılar."
+   },
+   "iddialar": [
+    {
+     "anahtar": "kayit_sayisi_1LD",
+     "deger": 1669,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "on_yil_sayisi.1990",
+     "deger": 13,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "on_yil_sayisi.2020",
+     "deger": 1026,
+     "sinif": "OLCUM"
+    }
+   ]
+  },
+  {
+   "id": "enyakin",
+   "sahne": "enyakin",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "The closest of all came last year: two hundred and twenty-eight kilometres up. It was less than a metre across. The air would have burned it up.",
+    "altyazi": "The closest of all came last year: 228 km up. It was less than 1 m across. The air would have burned it up."
+   },
+   "tr": {
+    "ses": "Hepsinin en yakını geçen yıl geldi: iki yüz yirmi sekiz kilometre yukarıda. Bir metreden küçüktü. Hava onu yakıp bitirirdi.",
+    "altyazi": "Hepsinin en yakını geçen yıl geldi: 228 km yukarıda. 1 m'den küçüktü. Hava onu yakıp bitirirdi."
+   },
+   "iddialar": [
+    {
+     "anahtar": "en_yakin_km",
+     "deger": 228,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "uc11_cap_m",
+     "deger": [
+      0.4,
+      0.9
+     ],
+     "sinif": "KABA"
+    }
+   ]
+  },
+  {
+   "id": "celyabinsk",
+   "sahne": "celyabinsk",
+   "muzik_yogunluk": 0.32,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Bigger ones do get through. In twenty thirteen, a rock about eighteen metres wide exploded over Chelyabinsk, with the energy of four hundred and forty kilotons. Nobody saw that one coming either.",
+    "altyazi": "Bigger ones do get through. In 2013, a rock about 18 m wide exploded over Chelyabinsk, with the energy of 440 kilotons. Nobody saw that one coming either."
+   },
+   "tr": {
+    "ses": "Daha büyükleri geçebiliyor. İki bin on üçte, yaklaşık on sekiz metrelik bir kaya Çelyabinsk üzerinde dört yüz kırk kilotonluk bir enerjiyle patladı. Onun gelişini de kimse görmedi.",
+    "altyazi": "Daha büyükleri geçebiliyor. 2013'te yaklaşık 18 m'lik bir kaya Çelyabinsk üzerinde 440 kilotonluk bir enerjiyle patladı. Onun gelişini de kimse görmedi."
+   },
+   "iddialar": [
+    {
+     "anahtar": "cel_cap_m",
+     "deger": 18.3,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "cel_carpma_kt",
+     "deger": 441,
+     "sinif": "OLCUM"
+    }
+   ]
+  },
+  {
+   "id": "apophis",
+   "sahne": "apophis",
+   "muzik_yogunluk": 0.32,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "The next big one, we can see coming. Apophis is three hundred and forty metres wide. On the thirteenth of April, twenty twenty-nine, it will pass thirty-one thousand six hundred kilometres up, inside the ring of geostationary satellites. It will not hit.",
+    "altyazi": "The next big one, we can see coming. Apophis is 340 m wide. On 13 April 2029, it will pass 31,600 km up, inside the ring of geostationary satellites. It will not hit."
+   },
+   "tr": {
+    "ses": "Sıradaki büyüğün gelişini görebiliyoruz. Apophis üç yüz kırk metre genişliğinde. On üç Nisan iki bin yirmi dokuzda, otuz bir bin altı yüz kilometre yukarıdan, sabit yörüngedeki uyduların halkasının içinden geçecek. Çarpmayacak.",
+    "altyazi": "Sıradaki büyüğün gelişini görebiliyoruz. Apophis 340 m genişliğinde. 13 Nisan 2029'da 31.600 km yukarıdan, sabit yörüngedeki uyduların halkasının içinden geçecek. Çarpmayacak."
+   },
+   "iddialar": [
+    {
+     "anahtar": "apophis_yuzey_km",
+     "deger": 31633,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "apophis_cap_km",
+     "deger": 0.34,
+     "sinif": "OLCUM"
+    }
+   ]
+  },
+  {
+   "id": "kapanis",
+   "sahne": "kapanis",
+   "muzik_yogunluk": 0.4,
+   "sfx": [],
+   "en": {
+    "ses": "The number keeps climbing. Not because there are more asteroids. Because we are finally looking.",
+    "altyazi": "The number keeps climbing. Not because there are more asteroids. Because we are finally looking."
+   },
+   "tr": {
+    "ses": "Sayı artmaya devam ediyor. Asteroitler çoğaldığı için değil. Sonunda baktığımız için.",
+    "altyazi": "Sayı artmaya devam ediyor. Asteroitler çoğaldığı için değil. Sonunda baktığımız için."
+   },
+   "iddialar": []
+  }
+ ],
+ "not": "U5 pilotu. Kayıtlar NASA/JPL CAD/SBDB/Fireball/Sentry (erişim 2026-12-05T02:48Z); testler 13/13. 1900–1999 yaklaşmaları geriye hesap. Boyutlar H'den, yansıtıcılık 0,05–0,25 (KABA). Hasar tahmini yapılmaz."
+}

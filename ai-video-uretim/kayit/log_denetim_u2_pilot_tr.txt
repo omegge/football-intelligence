@@ -1,0 +1,31 @@
+[GEÇTİ ] bilim — kanca:sehirler.Istanbul.dis_kenar_yukseklik: senaryo 25.6 / model 25.6 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — halka:halka_km.yukseklik_ic: senaryo 1523 / model 1523 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — halka:halka_km.yukseklik_dis: senaryo 8091 / model 8091 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — halka:roche_buz_km: senaryo 28266 / model 28266 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — sehirler:sehirler.London.dis_kenar_yukseklik: senaryo 13.1 / model 13.1 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — sehirler:sehirler.Reykjavik.dis_kenar_yukseklik: senaryo -0.3 / model -0.3 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — golge:kis_gundonumu_ogle_golge_bandi: senaryo [6.1, 41.1] / model [6.1, 41.1] (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — golge:sehirler.Istanbul.kis_gundonumu_isik_kaybi.dusuk: senaryo 0.611 / model 0.611 (fark %0.00, sınıf SAYISAL)
+[GEÇTİ ] bilim — golge:sehirler.Istanbul.kis_gundonumu_isik_kaybi.yuksek: senaryo 0.894 / model 0.894 (fark %0.00, sınıf SAYISAL)
+[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.053; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) kurallar: 0.000; düşük güvenli: []
+[UYARI ] ses — WER (sayılar hariç) halka: 0.100; düşük güvenli: []
+[GEÇTİ ] ses — Sayılar halka: altyazı ['1500', '8000'] / duyulan ['1500', '8000']
+[KALDI ] ses — WER (sayılar hariç) sehirler: 0.261; düşük güvenli: []
+[UYARI ] ses — WER (sayılar hariç) golge: 0.083; düşük güvenli: ['Ama']
+[UYARI ] ses — Sayılar golge: altyazı ['6', '41', '60', '90'] / duyulan ['41', '60', '90']
+[GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.000; düşük güvenli: []
+[UYARI ] ses — WER toplam (sayılar hariç): 0.097
+[GEÇTİ ] ses — Ses yüksekliği: -14.6 LUFS (hedef -14 ±1)
+[GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
+[GEÇTİ ] sure — Hedef süre: 88.7 sn (hedef 60–90 sn)
+[GEÇTİ ] altyazi — Zaman sırası: 130 sözcük
+[GEÇTİ ] altyazi — Süre sınırları: toplam 88.695 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %100.0 (112 eşleşen sözcük)
+[GEÇTİ ] altyazi — SRT dosyası: out/u2_pilot_tr/u2_pilot_tr.srt
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 88.69 sn / ses 88.70 sn
+[GEÇTİ ] goruntu — Siyah kare (>0,5 sn): []
+[GEÇTİ ] goruntu — Donmuş görüntü (>2,5 sn): []
+[GEÇTİ ] goruntu — Kare paftası: out/u2_pilot_tr/pafta.jpg (gözle incelenmeli)
+[GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
+ÖZET {'GEÇTİ': 25, 'UYARI': 4, 'KALDI': 1}

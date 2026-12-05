@@ -1,0 +1,178 @@
+{
+ "id": "u2_pilot",
+ "baslik": "What If Earth Had Rings Like Saturn?",
+ "model_dosyasi": "src/veri/u2_modeller.json",
+ "kompozisyon": {
+  "en": "U2PilotEN",
+  "tr": "U2PilotTR"
+ },
+ "zamanlama_dosyasi": "src/projeler/u2/zamanlama_{dil}.json",
+ "not": "U2 pilotu. Her sayı hesap/u2_modeller.py çıktısından; testler hesap/test_u2_modeller.py (20/20). Şehir bazlı iklim/hava iddiası yok.",
+ "bolumler": [
+  {
+   "id": "kanca",
+   "sahne": "kanca",
+   "muzik_yogunluk": 0.35,
+   "sfx": [
+    {
+     "tur": "riser",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "On a summer night in Istanbul, look south. A bright arch climbs more than a quarter of the way up the sky. It never rises, and it never sets. This is Earth, with rings like Saturn's.",
+    "altyazi": "On a summer night in Istanbul, look south. A bright arch climbs more than a quarter of the way up the sky. It never rises, and it never sets. This is Earth, with rings like Saturn's."
+   },
+   "tr": {
+    "ses": "Bir yaz gecesi İstanbul'da güneye bakın. Parlak bir kemer, gökyüzünün dörtte birinden yükseğe çıkıyor. Hiç batmıyor. Bu, Satürn gibi halkaları olan bir Dünya.",
+    "altyazi": "Bir yaz gecesi İstanbul'da güneye bakın. Parlak bir kemer, gökyüzünün dörtte birinden yükseğe çıkıyor. Hiç batmıyor. Bu, Satürn gibi halkaları olan bir Dünya."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.Istanbul.dis_kenar_yukseklik",
+     "deger": 25.6,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "kurallar",
+   "sahne": "kurallar",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "We took Saturn's main rings and scaled them down to Earth's size. Same proportions. Same ice. Then we calculated what you would see.",
+    "altyazi": "We took Saturn's main rings and scaled them down to Earth's size. Same proportions. Same ice. Then we calculated what you would see."
+   },
+   "tr": {
+    "ses": "Satürn'ün ana halkalarını, aynı oranlarla Dünya'nın boyutuna küçülttük. Sonra ne göreceğinizi hesapladık.",
+    "altyazi": "Satürn'ün ana halkalarını, aynı oranlarla Dünya'nın boyutuna küçülttük. Sonra ne göreceğinizi hesapladık."
+   }
+  },
+  {
+   "id": "halka",
+   "sahne": "halka",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "The ring would begin about fifteen hundred kilometres above the ground and end about eight thousand kilometres up. The Space Station would fly beneath it. And the ice could never gather into a moon. It sits too close, where Earth's tides pull it apart.",
+    "altyazi": "The ring would begin about 1,500 km above the ground and end about 8,000 km up. The Space Station would fly beneath it. And the ice could never gather into a moon. It sits too close, where Earth's tides pull it apart."
+   },
+   "tr": {
+    "ses": "Halka yerden yaklaşık bin beş yüz kilometrede başlar, sekiz bin kilometrede biterdi. Uzay İstasyonu altından geçerdi. Bu buz bir aya da toplanamazdı; Dünya'nın gel git kuvvetleri onu dağıtır.",
+    "altyazi": "Halka yerden yaklaşık 1.500 km'de başlar, 8.000 km'de biterdi. Uzay İstasyonu altından geçerdi. Bu buz bir aya da toplanamazdı; Dünya'nın gelgit kuvvetleri onu dağıtır."
+   },
+   "iddialar": [
+    {
+     "anahtar": "halka_km.yukseklik_ic",
+     "deger": 1523,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "halka_km.yukseklik_dis",
+     "deger": 8091,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "roche_buz_km",
+     "deger": 28266,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "sehirler",
+   "sahne": "sehirler",
+   "muzik_yogunluk": 0.32,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Where you stand changes everything. In Quito, on the equator, the ring is a thin line rising straight overhead. In Istanbul, it is an arch across the southern sky. In London, a low band near the horizon. And in Reykjavik, it sits just below the horizon. You would barely see it at all.",
+    "altyazi": "Where you stand changes everything. In Quito, on the equator, the ring is a thin line rising straight overhead. In Istanbul, it is an arch across the southern sky. In London, a low band near the horizon. And in Reykjavik, it sits just below the horizon. You would barely see it at all."
+   },
+   "tr": {
+    "ses": "Nerede olduğunuz önemli. Ekvatordaki Kito'da halka, tepeye yükselen ince bir çizgidir. İstanbul'da güneyde bir kemer. Londra'da alçak bir bant. Reykyavik'te ise ufkun hemen altında kalır; neredeyse görünmez.",
+    "altyazi": "Nerede olduğunuz önemli. Ekvatordaki Quito'da halka, tepeye yükselen ince bir çizgidir. İstanbul'da güneyde bir kemer. Londra'da alçak bir bant. Reykjavik'te ise ufkun hemen altında kalır; neredeyse görünmez."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.London.dis_kenar_yukseklik",
+     "deger": 13.1,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.Reykjavik.dis_kenar_yukseklik",
+     "deger": -0.3,
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "golge",
+   "sahne": "golge",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "impact",
+     "zaman": 0.3
+    }
+   ],
+   "en": {
+    "ses": "But in winter, the ring turns its shadow on you. At noon on the winter solstice, it falls on a band between six and forty-one degrees of latitude. That day, Istanbul would lose between sixty and ninety percent of its direct sunlight.",
+    "altyazi": "But in winter, the ring turns its shadow on you. At noon on the winter solstice, it falls on a band between 6° and 41° of latitude. That day, Istanbul would lose between 60% and 90% of its direct sunlight."
+   },
+   "tr": {
+    "ses": "Ama kışın halkanın gölgesi üzerinize düşer. Kış gündönümünde öğlen, gölge altı ile kırk bir derece enlemleri arasına düşer. O gün İstanbul, doğrudan güneş ışığının yüzde altmışı ile doksanı arasını kaybederdi.",
+    "altyazi": "Ama kışın halkanın gölgesi üzerinize düşer. Kış gündönümünde öğlen, gölge 6° ile 41° enlemleri arasına düşer. O gün İstanbul, doğrudan güneş ışığının %60 ile %90'ı arasını kaybederdi."
+   },
+   "iddialar": [
+    {
+     "anahtar": "kis_gundonumu_ogle_golge_bandi",
+     "deger": [
+      6.1,
+      41.1
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.Istanbul.kis_gundonumu_isik_kaybi.dusuk",
+     "deger": 0.611,
+     "sinif": "SAYISAL"
+    },
+    {
+     "anahtar": "sehirler.Istanbul.kis_gundonumu_isik_kaybi.yuksek",
+     "deger": 0.894,
+     "sinif": "SAYISAL"
+    }
+   ]
+  },
+  {
+   "id": "kapanis",
+   "sahne": "kapanis",
+   "muzik_yogunluk": 0.4,
+   "sfx": [],
+   "en": {
+    "ses": "One ring. A line, an arch, or almost nothing, depending on where you live. We don't guess. We compute.",
+    "altyazi": "One ring. A line, an arch, or almost nothing, depending on where you live. We don't guess. We compute."
+   },
+   "tr": {
+    "ses": "Tek halka. Yaşadığınız yere göre bir çizgi, bir kemer ya da neredeyse hiçbir şey. Tahmin etmiyoruz. Hesaplıyoruz.",
+    "altyazi": "Tek halka. Yaşadığınız yere göre bir çizgi, bir kemer ya da neredeyse hiçbir şey. Tahmin etmiyoruz. Hesaplıyoruz."
+   }
+  }
+ ]
+}

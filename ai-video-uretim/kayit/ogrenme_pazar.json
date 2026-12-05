@@ -1,0 +1,361 @@
+{
+ "kaynak": "pazar",
+ "video_sayisi": 2361,
+ "yontem": "log(izlenme / kanal-format medyanı); bootstrap %90 GA; korelasyon, nedensellik değil",
+ "etkiler": [
+  {
+   "ozellik": "sure_bandi",
+   "deger": "12-20dk",
+   "n": 365,
+   "medyan_kat": 1.04,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.1,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "sure_bandi",
+   "deger": "20-40dk",
+   "n": 330,
+   "medyan_kat": 1.06,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.17,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "sure_bandi",
+   "deger": "3-8dk",
+   "n": 296,
+   "medyan_kat": 1.0,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.18,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "sure_bandi",
+   "deger": "8-12dk",
+   "n": 313,
+   "medyan_kat": 1.0,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.09,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "sure_bandi",
+   "deger": "<3dk",
+   "n": 113,
+   "medyan_kat": 1.0,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.13,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "sure_bandi",
+   "deger": ">40dk",
+   "n": 162,
+   "medyan_kat": 1.23,
+   "gu90_alt": 1.06,
+   "gu90_ust": 1.4,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "sure_bandi",
+   "deger": "shorts",
+   "n": 749,
+   "medyan_kat": 1.03,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.08,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kanca",
+   "deger": "buyuk_harf",
+   "n": 133,
+   "medyan_kat": 1.0,
+   "gu90_alt": 0.94,
+   "gu90_ust": 1.1,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kanca",
+   "deger": "duz_bilgi",
+   "n": 713,
+   "medyan_kat": 1.01,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.05,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kanca",
+   "deger": "karsilastirma",
+   "n": 234,
+   "medyan_kat": 1.115,
+   "gu90_alt": 1.005,
+   "gu90_ust": 1.235,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kanca",
+   "deger": "merak_gizem",
+   "n": 112,
+   "medyan_kat": 1.0,
+   "gu90_alt": 0.94,
+   "gu90_ust": 1.139,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kanca",
+   "deger": "neden_nasil",
+   "n": 342,
+   "medyan_kat": 1.045,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.175,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kanca",
+   "deger": "sayi",
+   "n": 881,
+   "medyan_kat": 1.0,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.05,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kanca",
+   "deger": "soru",
+   "n": 446,
+   "medyan_kat": 1.03,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.115,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kanca",
+   "deger": "superlatif",
+   "n": 110,
+   "medyan_kat": 1.04,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.38,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kanca",
+   "deger": "varsayim_sorusu",
+   "n": 73,
+   "medyan_kat": 1.0,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.18,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "anatomi",
+   "n": 108,
+   "medyan_kat": 1.015,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.279,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "animasyon_komedi",
+   "n": 137,
+   "medyan_kat": 1.0,
+   "gu90_alt": 0.98,
+   "gu90_ust": 1.09,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "ekonomi_finans",
+   "n": 97,
+   "medyan_kat": 1.08,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.23,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "fizik_simulasyon",
+   "n": 93,
+   "medyan_kat": 1.0,
+   "gu90_alt": 0.99,
+   "gu90_ust": 1.15,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "gizem_korku",
+   "n": 136,
+   "medyan_kat": 1.0,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.07,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "gorsel_karsilastirma",
+   "n": 144,
+   "medyan_kat": 1.135,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.43,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "harita_cografya",
+   "n": 128,
+   "medyan_kat": 1.035,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.2,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "hayatta_kalma",
+   "n": 164,
+   "medyan_kat": 1.015,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.295,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "hayvanlar",
+   "n": 124,
+   "medyan_kat": 1.17,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.37,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "matematik_gorsel",
+   "n": 89,
+   "medyan_kat": 1.18,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.26,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "muhendislik_makine",
+   "n": 95,
+   "medyan_kat": 1.0,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.16,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "okyanus_derin_deniz",
+   "n": 110,
+   "medyan_kat": 1.0,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.419,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "otomobil",
+   "n": 88,
+   "medyan_kat": 1.03,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.46,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "psikoloji",
+   "n": 157,
+   "medyan_kat": 1.06,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.17,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "tarih_alternatif",
+   "n": 117,
+   "medyan_kat": 1.25,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.45,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "tarih_oncesi_dinozor",
+   "n": 83,
+   "medyan_kat": 1.0,
+   "gu90_alt": 0.95,
+   "gu90_ust": 1.011,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "tatmin_edici",
+   "n": 153,
+   "medyan_kat": 1.04,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.16,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "teknoloji",
+   "n": 50,
+   "medyan_kat": 1.0,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.076,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "uzay",
+   "n": 88,
+   "medyan_kat": 1.0,
+   "gu90_alt": 1.0,
+   "gu90_ust": 1.12,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "what_if",
+   "n": 67,
+   "medyan_kat": 1.01,
+   "gu90_alt": 0.94,
+   "gu90_ust": 1.2,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kategori",
+   "deger": "yz_video_genel",
+   "n": 133,
+   "medyan_kat": 1.0,
+   "gu90_alt": 0.97,
+   "gu90_ust": 1.22,
+   "durum": "yeterli"
+  }
+ ],
+ "guclu_olumlu": [
+  {
+   "ozellik": "sure_bandi",
+   "deger": ">40dk",
+   "n": 162,
+   "medyan_kat": 1.23,
+   "gu90_alt": 1.06,
+   "gu90_ust": 1.4,
+   "durum": "yeterli"
+  },
+  {
+   "ozellik": "kanca",
+   "deger": "karsilastirma",
+   "n": 234,
+   "medyan_kat": 1.115,
+   "gu90_alt": 1.005,
+   "gu90_ust": 1.235,
+   "durum": "yeterli"
+  }
+ ],
+ "guclu_olumsuz": []
+}

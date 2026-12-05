@@ -1,0 +1,37 @@
+[GEÇTİ ] bilim — kanca:gorunur_alan_kat: senaryo 4 / model 4.0 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — olcek:mesafe_km.simdi: ölçülen değer 384400 (NASA)
+[GEÇTİ ] bilim — gelgit:gelgit_kuvveti_kat: senaryo 8 / model 8.0 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — gelgit:teorik_gelgit_m.simdi: senaryo 0.535 / model 0.535 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — gelgit:teorik_gelgit_m.yeni: senaryo 4.281 / model 4.281 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — ay_suresi:nbody_yeni.donem_ort_gun: senaryo 9.65 / model 9.64857422369776 (fark %0.01, sınıf SAYISAL)
+[GEÇTİ ] bilim — ay_suresi:sinodik_ay_gun.yeni: senaryo 9.91 / model 9.91 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — tutulma:tam_tutulma.genislik_km_yeni: senaryo 1749 / model 1749 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — tutulma:tam_tutulma.sure_dk_yeni: senaryo 31.1 / model 31.1 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — fren:gelgit_torku_kat: senaryo 64 / model 64 (fark %0.00, sınıf OLCEKLEME)
+[GEÇTİ ] bilim — fren:ay_uzaklasma_m_yil: senaryo 1.72 / model 1.72 (fark %0.00, sınıf OLCEKLEME)
+[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.000; düşük güvenli: []
+[UYARI ] ses — Sayılar kanca: altyazı ['4'] / duyulan []
+[GEÇTİ ] ses — WER (sayılar hariç) olcek: 0.000; düşük güvenli: []
+[GEÇTİ ] ses — Sayılar olcek: altyazı ['384400'] / duyulan ['384', '000']
+[GEÇTİ ] ses — WER (sayılar hariç) gelgit: 0.061; düşük güvenli: []
+[UYARI ] ses — Sayılar gelgit: altyazı ['8', '05', '4'] / duyulan []
+[GEÇTİ ] ses — WER (sayılar hariç) ay_suresi: 0.056; düşük güvenli: ['birgül']
+[UYARI ] ses — Sayılar ay_suresi: altyazı ['965', '10'] / duyulan ['9', '65', '10']
+[GEÇTİ ] ses — WER (sayılar hariç) tutulma: 0.037; düşük güvenli: []
+[GEÇTİ ] ses — Sayılar tutulma: altyazı ['270', '1700'] / duyulan ['270', '1700']
+[UYARI ] ses — WER (sayılar hariç) fren: 0.115; düşük güvenli: ['fren']
+[UYARI ] ses — Sayılar fren: altyazı ['60'] / duyulan []
+[UYARI ] ses — WER (sayılar hariç) kapanis: 0.133; düşük güvenli: []
+[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.059
+[GEÇTİ ] ses — Ses yüksekliği: -14.4 LUFS (hedef -14 ±1)
+[GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
+[GEÇTİ ] altyazi — Zaman sırası: 167 sözcük
+[GEÇTİ ] altyazi — Süre sınırları: toplam 115.46 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %95.2 (147 eşleşen sözcük)
+[GEÇTİ ] altyazi — SRT dosyası: out/u1_pilot_tr/u1_pilot_tr.srt
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 115.46 sn / ses 115.46 sn
+[GEÇTİ ] goruntu — Siyah kare (>0,5 sn): []
+[GEÇTİ ] goruntu — Donmuş görüntü (>2,5 sn): []
+[GEÇTİ ] goruntu — Kare paftası: out/u1_pilot_tr/pafta.jpg (gözle incelenmeli)
+[GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
+ÖZET {'GEÇTİ': 30, 'UYARI': 6, 'KALDI': 0}

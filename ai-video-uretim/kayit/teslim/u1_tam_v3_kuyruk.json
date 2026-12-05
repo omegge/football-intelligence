@@ -1,0 +1,68 @@
+{
+ "girdiler": {
+  "u1_tam_en": {
+   "durum": "onay_bekliyor",
+   "meta": "meta_u1_tam_en.json",
+   "dil": "en",
+   "tur": "uzun",
+   "baslik": "What If the Moon Were Twice as Close? We Simulated It",
+   "video_sha256": "c065650dd26ea9c76cf8727e60b7ff53de1a6261459d09c637b58d765b675a65"
+  },
+  "u1_tam_en_short_kanca": {
+   "durum": "onay_bekliyor",
+   "meta": "meta_u1_tam_en_short_kanca.json",
+   "dil": "en",
+   "tur": "short",
+   "baslik": "The Moon, twice as close #shorts",
+   "video_sha256": "49efa75f5b7f8b82e75998939a5b0c61bd6fe5d350541d11611ee94009539f70"
+  },
+  "u1_tam_en_short_tutulma": {
+   "durum": "onay_bekliyor",
+   "meta": "meta_u1_tam_en_short_tutulma.json",
+   "dil": "en",
+   "tur": "short",
+   "baslik": "A 1,750 km wide total eclipse #shorts",
+   "video_sha256": "fd3c6716d75d853765a43d417b9a01de4ddbee94ed170ee0024b416496155de4"
+  },
+  "u1_tam_en_short_bahar_olu": {
+   "durum": "onay_bekliyor",
+   "meta": "meta_u1_tam_en_short_bahar_olu.json",
+   "dil": "en",
+   "tur": "short",
+   "baslik": "Why spring tides would vanish #shorts",
+   "video_sha256": "16b28b2e90eeba44bf52c2d986a2dd16c750c8a12179045713a602b33c71e308"
+  },
+  "u1_tam_tr": {
+   "durum": "onay_bekliyor",
+   "meta": "meta_u1_tam_tr.json",
+   "dil": "tr",
+   "tur": "uzun",
+   "baslik": "Ay İki Kat Yakın Olsaydı? Simüle Ettik",
+   "video_sha256": "ae6d068c77e564bb1e227bde0d7d8216897ec222216715393911be05bfa974dc"
+  },
+  "u1_tam_tr_short_kanca": {
+   "durum": "onay_bekliyor",
+   "meta": "meta_u1_tam_tr_short_kanca.json",
+   "dil": "tr",
+   "tur": "short",
+   "baslik": "Ay iki kat yakın olsaydı #shorts",
+   "video_sha256": "6a7631888406657558e85d195188cd6655de7771a24f3d4edce0c16a2f96a5e8"
+  },
+  "u1_tam_tr_short_tutulma": {
+   "durum": "onay_bekliyor",
+   "meta": "meta_u1_tam_tr_short_tutulma.json",
+   "dil": "tr",
+   "tur": "short",
+   "baslik": "1.750 km genişliğinde tam tutulma #shorts",
+   "video_sha256": "71fa75617290c88c3c0a5df11d65a3e4fd9fb80ee02ad27e242075d1bcbde7fc"
+  },
+  "u1_tam_tr_short_bahar_olu": {
+   "durum": "onay_bekliyor",
+   "meta": "meta_u1_tam_tr_short_bahar_olu.json",
+   "dil": "tr",
+   "tur": "short",
+   "baslik": "Bahar gelgitleri neden kaybolurdu #shorts",
+   "video_sha256": "71b287752d7a8149e1bf25277089cabbfa847d74f939b363dea7431eb7c95f84"
+  }
+ }
+}
