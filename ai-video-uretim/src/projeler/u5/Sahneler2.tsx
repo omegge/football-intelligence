@@ -37,7 +37,7 @@ const Disk: React.FC<{ cx: number; cy: number; R: number; o?: number; ince?: boo
 // ---------------------------------------------------------------- Kurallar
 export const KurallarSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
-  const kKayit = useSoz(["record", "kayit"], sure, sure * 0.12);
+  const kKayit = useSoz(["record", "kayt"], sure, sure * 0.12);
   const kEtiket = useSoz(["label", "etiketi"], sure, sure * 0.4);
   const kSehir = useSoz(["city", "sehre"], sure, sure * 0.75);
   const kart = (giris: number, ust: string, alt: React.ReactNode, y: number, renk = tema.metin) => (
@@ -62,7 +62,7 @@ export const KurallarSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 export const OlcekSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
   const kAy = useSoz(["orbits", "donuyor"], sure, sure * 0.15);
-  const kGeo = useSoz(["ring", "halkasi"], sure, sure * 0.3);
+  const kGeo = useSoz(["ring", "halkas"], sure, sure * 0.3);
   const kIss = useSoz(["station", "istasyonu"], sure, sure * 0.5);
   const kDunya = useSoz(["itself", "kendisi"], sure, sure * 0.65);
   const kBahce = useSoz(["yard", "bahcemiz"], sure, sure * 0.8);
@@ -103,8 +103,8 @@ export const OlcekSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 export const GeriyeSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
   const kBos = useSoz(["hollow", "bos"], sure, sure * 0.1);
-  const k97 = useSoz(["ninety", "doksan"], sure, sure * 0.2);
-  const kBak = useSoz(["watching", "bakmiyordu"], sure, sure * 0.55);
+  const k97 = useSoz(["never", "oldugu"], sure, sure * 0.2);
+  const kBak = useSoz(["watching", "bakmyor"], sure, sure * 0.55);
   const kDikkat = useSoz(["attention", "dikkatimizin"], sure, sure * 0.9);
   const L = M.once2000_liste.deger as number[][];
   const X = (y: number) => 180 + ((y - 1900) / 100) * 900;
@@ -184,7 +184,7 @@ export const IsimlerSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const kYil = useSoz(["discovery", "kesif"], sure, sure * 0.22);
   const kHarf = useSoz(["first", "ilk"], sure, sure * 0.32);
   const kSira = useSoz(["second", "ikinci"], sure, sure * 0.5);
-  const kKalici = useSoz(["permanent", "kalici"], sure, sure * 0.8);
+  const kKalici = useSoz(["permanent", "kalc"], sure, sure * 0.8);
   const AYLAR_EN = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
   const AYLAR_TR = "Oca Şub Mar Nis May Haz Tem Ağu Eyl Eki Kas Ara".split(" ");
   const sira = 4 * 25 + SIRA.indexOf("T") + 1;
@@ -263,9 +263,9 @@ export const EnyakinTamSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => 
 export const BoyutSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
   const kKoyu = useSoz(["dark", "koyu"], sure, sure * 0.25);
-  const kAralik = useSoz(["range", "aralik"], sure, sure * 0.4);
-  const kUc = useSoz(["forty", "kirk"], sure, sure * 0.5);
-  const kVt = useSoz(["five", "bes"], sure, sure * 0.6);
+  const kAralik = useSoz(["range", "aralk"], sure, sure * 0.4);
+  const kUc = useSoz(["somewhere", "yakn"], sure, sure * 0.5);
+  const kVt = useSoz(["from", "deki"], sure, sure * 0.6);
   const kApo = useSoz(["apophis"], sure, sure * 0.85);
   const X = (m: number) => 820 + ((Math.log10(m) + 1) / 4) * 940; // 0,1 m – 1.000 m log
   const satir = (y: number, ad: string, lo: number, hi: number, g: number, nokta?: number) => (
@@ -345,9 +345,9 @@ export const AtmosferSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 // ---------------------------------------------------------------- Harita: ateş topu konumları
 export const HaritaSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
-  const kSina = useSoz(["tested", "sinadik"], sure, sure * 0.35);
+  const kSina = useSoz(["tested", "snad"], sure, sure * 0.35);
   const k708 = useSoz(["ocean", "okyanus"], sure, sure * 0.5);
-  const k73 = useSoz(["record", "kaydi"], sure, sure * 0.65);
+  const k73 = useSoz(["record", "kayd"], sure, sure * 0.65);
   const kara = useKara();
   const W = 1400, H = 700;
   const proj = useMemo(() => geoEquirectangular().scale(W / (2 * Math.PI)).translate([80 + W / 2, 140 + H / 2]), []);
@@ -391,7 +391,7 @@ export const HizSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const kIlk = useSoz(["first", "birincisi"], sure, sure * 0.12);
   const kIki = useSoz(["second", "ikincisi"], sure, sure * 0.35);
   const k11 = useSoz(["guarantees", "garanti"], sure, sure * 0.55);
-  const kTest = useSoz(["checked", "sinadik"], sure, sure * 0.7);
+  const kTest = useSoz(["checked", "snad"], sure, sure * 0.7);
   const x0 = 160, y0 = 820, w = 1000, h = 600;
   const X = (r: number) => x0 + ((60 - r) / 59) * w; // r: Dünya yarıçapı, 60 → 1
   const Y = (v: number) => y0 - (v / 25) * h;
@@ -439,8 +439,8 @@ const yorunge = (b: number, vinf: number) => {
 };
 export const OdakSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
-  const k12 = useSoz(["twelve", "on"], sure, sure * 0.2);
-  const k5 = useSoz(["five", "bes"], sure, sure * 0.55);
+  const k12 = useSoz(["arriving", "gelen"], sure, sure * 0.2);
+  const k5 = useSoz(["slower", "yavas"], sure, sure * 0.55);
   const yavas = f >= k5;
   const v = yavas ? 5 : 12;
   const yollar = useMemo(() => ({
@@ -474,7 +474,7 @@ export const OncedenSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
   const k20 = useSoz(["hours", "saat"], sure, sure * 0.15);
   const kSudan = useSoz(["sudanese", "sudan"], sure, sure * 0.45);
-  const k13 = useSoz(["thirteen", "uc"], sure, sure * 0.75);
+  const k13 = useSoz(["since", "gunden"], sure, sure * 0.75);
   const met = M.tc3_meteorit.deger as number[];
   const x0 = 160, w = 1100;
   const imle = interpolate(f, [k20, k20 + sure * 0.3], [0, 1], kis);
@@ -504,8 +504,8 @@ export const OncedenSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 // ---------------------------------------------------------------- 2024 YR4: belirsizlik bulutu (şema)
 export const Yr4Sahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
-  const k31 = useSoz(["three", "uc"], sure, sure * 0.15);
-  const kSifir = useSoz(["zero", "sifira"], sure, sure * 0.32);
+  const k31 = useSoz(["briefly", "ksa"], sure, sure * 0.15);
+  const kSifir = useSoz(["zero", "sfr"], sure, sure * 0.32);
   const kBulut = useSoz(["cloud", "bulutu"], sure, sure * 0.55);
   const kKuc = useSoz(["shrink", "kucult"], sure, sure * 0.7);
   const kKay = useSoz(["slides", "kayar"], sure, sure * 0.88);
@@ -578,7 +578,7 @@ export const GelecekSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
   const kWn5 = useSoz(["june", "haziran"], sure, sure * 0.15);
   const kRisk = useSoz(["risk"], sure, sure * 0.45);
-  const kBin = useSoz(["ninety", "doksan"], sure, sure * 0.55);
+  const kBin = useSoz(["more", "fazlas"], sure, sure * 0.55);
   const kEn = useSoz(["highest", "yuksek"], sure, sure * 0.68);
   const kTor = useSoz(["torino"], sure, sure * 0.93);
   const G = M.gelecek_liste.deger as number[][];
@@ -634,9 +634,9 @@ export const GelecekSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 export const ModellenmeyenSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
   const maddeler: [string, string, string[]][] = [
-    ["Our own impact probabilities (only NASA's)", "Kendi çarpma olasılıklarımız (yalnızca NASA'nınkiler)", ["probabilities", "olasiligi"]],
+    ["Our own impact probabilities (only NASA's)", "Kendi çarpma olasılıklarımız (yalnızca NASA'nınkiler)", ["probabilities", "olasl"]],
     ["Damage, casualties, craters", "Hasar, kayıp, krater", ["damage", "hasar"]],
-    ["Exact sizes (×2 uncertain unless measured)", "Kesin boyutlar (ölçülmediyse ×2 belirsiz)", ["factor", "yansiticilik"]],
+    ["Exact sizes (×2 uncertain unless measured)", "Kesin boyutlar (ölçülmediyse ×2 belirsiz)", ["factor", "yanst"]],
     ["Rocks that passed unseen and were never found", "Görülmeden geçip hiç bulunamayan kayalar", ["incomplete", "eksik"]],
   ];
   const kSon = useSoz(["certainly", "kesinlikle"], sure, sure * 0.85);
@@ -679,7 +679,7 @@ export const NasilSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 const CelyabinskTam: React.FC<SahneProps> = (p) => {
   const f = useCurrentFrame();
   const kKor = useSoz(["blind", "kor"], p.sure, p.sure * 0.7);
-  const k16 = useSoz(["sixteen", "carpti"], p.sure, p.sure * 0.88);
+  const k16 = useSoz(["struck", "carpt"], p.sure, p.sure * 0.88);
   return (
     <AbsoluteFill>
       <CelyabinskSahnesi {...p} />
@@ -690,7 +690,7 @@ const CelyabinskTam: React.FC<SahneProps> = (p) => {
 };
 const ApophisTam: React.FC<SahneProps> = (p) => {
   const f = useCurrentFrame();
-  const kGoz = useSoz(["naked", "ciplak"], p.sure, p.sure * 0.85);
+  const kGoz = useSoz(["naked", "cplak"], p.sure, p.sure * 0.85);
   return (
     <AbsoluteFill>
       <ApophisSahnesi {...p} />

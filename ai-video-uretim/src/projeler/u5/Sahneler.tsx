@@ -108,7 +108,7 @@ export const SayacSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 // ---------------------------------------------------------------- 3. En yakın: 2025 UC11
 export const EnyakinSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
-  const kBoy = useSoz(["metre", "metreden"], sure, sure * 0.55);
+  const kBoy = useSoz(["across", "kucuk"], sure, sure * 0.55);
   const kHava = useSoz(["air", "hava"], sure, sure * 0.8);
   const cap = M.uc11_cap_m.deger as number[];
   return (
@@ -135,8 +135,8 @@ export const EnyakinSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 // ---------------------------------------------------------------- 4. Çelyabinsk
 export const CelyabinskSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
-  const k18 = useSoz(["eighteen", "sekiz"], sure, sure * 0.35);
-  const kEn = useSoz(["kilotons", "kilotonluk"], sure, sure * 0.6);
+  const k18 = useSoz(["wide", "genisliginde", "mlik"], sure, sure * 0.35);
+  const kEn = useSoz(["kilotons", "kiloton"], sure, sure * 0.6);
   const olc = 14; // px / m
   const cubuk = [
     { ad: "2025 UC11", m: (M.uc11_cap_m.deger as number[])[1], renk: SOLUK },
@@ -199,7 +199,7 @@ export const ApophisSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
 // ---------------------------------------------------------------- 6. Kapanış: yıllık sayılar
 export const KapanisSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 14);
-  const kBak = useSoz(["looking", "baktigimiz"], sure, sure * 0.7);
+  const kBak = useSoz(["looking", "baktg", "bakyor"], sure, sure * 0.7);
   const y = M.yil_sayisi_2000.deger as Record<string, number>;
   const x0 = 260, w = 50, h0 = 820, olc = 2.6;
   return (
