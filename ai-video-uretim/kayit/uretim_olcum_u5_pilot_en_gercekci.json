@@ -1,0 +1,146 @@
+{
+ "asamalar": [
+  {
+   "asama": "tts",
+   "duvar_sn": 95.7,
+   "cpu_sn": 90.3,
+   "tepe_rss_mb_cocuk": 1735
+  },
+  {
+   "asama": "tts_kalite_kapisi",
+   "duvar_sn": 45.8,
+   "cpu_sn": 42.7,
+   "tepe_rss_mb_cocuk": 1735
+  },
+  {
+   "asama": "zamanlama_ve_birlestirme",
+   "duvar_sn": 0.8,
+   "cpu_sn": 0.8,
+   "tepe_rss_mb_cocuk": 1735
+  },
+  {
+   "asama": "whisper_hizalama",
+   "duvar_sn": 19.6,
+   "cpu_sn": 43.3,
+   "tepe_rss_mb_cocuk": 1735
+  },
+  {
+   "asama": "altyazi_esleme",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 1735
+  },
+  {
+   "asama": "muzik_sfx",
+   "duvar_sn": 6.6,
+   "cpu_sn": 6.6,
+   "tepe_rss_mb_cocuk": 1735
+  },
+  {
+   "asama": "miks_loudness",
+   "duvar_sn": 7.2,
+   "cpu_sn": 7.4,
+   "tepe_rss_mb_cocuk": 1735
+  },
+  {
+   "asama": "render",
+   "duvar_sn": 206.5,
+   "cpu_sn": 104.7,
+   "tepe_rss_mb_cocuk": 1735
+  },
+  {
+   "asama": "mux",
+   "duvar_sn": 3.2,
+   "cpu_sn": 3.2,
+   "tepe_rss_mb_cocuk": 1735
+  }
+ ],
+ "kimlik": "u5_pilot_en",
+ "dil": "en",
+ "motor": "kokoro",
+ "ses": "bm_lewis",
+ "basla": "2026-12-05T02:56:26",
+ "tts_kalite": {
+  "kanca": [
+   {
+    "cumle": "On the thirteenth of November, twenty tw",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.031,
+      "duyulan": "On the 13th of November, 2020, a rock passed 375 kilometres above the Earth. That is about as high as the space station flies. Nobody saw it coming. A telescope found it 15 hours later."
+     }
+    ]
+   }
+  ],
+  "sayac": [
+   {
+    "cumle": "Every dot here is a real NASA record: an",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.042,
+      "duyulan": "Every dot here is a real NASA record, an asteroid that passed closer than the moon. Since 1900, there are 1 ,669. In the 1990s, 13. In the 2020s, so far, more than a thousand. But the early ones were never seen at the time. They were calculated backwards from rocks discovered later."
+     }
+    ]
+   }
+  ],
+  "enyakin": [
+   {
+    "cumle": "The closest of all came last year: two h",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "The closest of all came last year, 228 kilometres up. It was less than a metre across. The air would have burned it up."
+     }
+    ]
+   }
+  ],
+  "celyabinsk": [
+   {
+    "cumle": "Bigger ones do get through. In twenty th",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.042,
+      "duyulan": "Bigger ones do get through. In 2013 a rock about 18 meters wide exploded over Chelyabinsk with the energy of 440 kilotons. Nobody saw that one coming either."
+     }
+    ]
+   }
+  ],
+  "apophis": [
+   {
+    "cumle": "The next big one, we can see coming. Apo",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.097,
+      "duyulan": "The next big one we can see coming. Apophis is 340 meters wide. On the 13th of April, 2029, it will pass 31 ,600 km up inside the ring of geostationary satellites. It will not hit."
+     }
+    ]
+   }
+  ],
+  "kapanis": [
+   {
+    "cumle": "The number keeps climbing. Not because t",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "The number keeps climbing, not because there are more asteroids, because we are finally looking."
+     }
+    ]
+   }
+  ]
+ },
+ "tempo": 1.0,
+ "ses_olcum": {
+  "lufs": -14.0,
+  "tepe_dbfs": -1.5,
+  "lra": 3.2
+ },
+ "cikti": "out/u5_pilot_en/u5_pilot_en_gercekci.mp4",
+ "toplam_duvar_sn": 385.4,
+ "video_sn": 86.17
+}
