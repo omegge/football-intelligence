@@ -1,0 +1,86 @@
+[
+ {
+  "ad": "Apophis 2029 yüzey uzaklığı vs Wikipedia 31.600 km",
+  "ad_en": "Apophis 2029 surface distance vs Wikipedia 31,600 km",
+  "gecti": true,
+  "detay": "31633 km",
+  "detay_en": "31633 km"
+ },
+ {
+  "ad": "Apophis 2029 GEO yörüngesinin içinden geçer",
+  "ad_en": "Apophis 2029 passes inside geostationary orbit",
+  "gecti": true,
+  "detay": "38011 < 42164 km (merkezden)",
+  "detay_en": "38011 < 42164 km (from centre)"
+ },
+ {
+  "ad": "2020 VT4 yüksekliği vs Wikipedia 370 km",
+  "ad_en": "2020 VT4 altitude vs Wikipedia 370 km",
+  "gecti": true,
+  "detay": "375 km",
+  "detay_en": "375 km"
+ },
+ {
+  "ad": "H→çap formülü + ölçülmüş albedo vs JPL Apophis çapı",
+  "ad_en": "H→diameter formula + measured albedo vs JPL Apophis diameter",
+  "gecti": true,
+  "detay": "342 m vs 340 m",
+  "detay_en": "342 m vs 340 m"
+ },
+ {
+  "ad": "H→çap formülü vs JPL 2001 WN5 çapı (albedo aralığı içinde)",
+  "ad_en": "H→diameter vs JPL 2001 WN5 diameter (within albedo range)",
+  "gecti": true,
+  "detay": "587–1312 m ∋ 932 m",
+  "detay_en": "587–1312 m ∋ 932 m"
+ },
+ {
+  "ad": "Enerji korunumu: JPL v_rel vs √(v∞²+2GM/r), tüm 1 LD kayıtları",
+  "ad_en": "Energy conservation: JPL v_rel vs √(v∞²+2GM/r), all 1 LD records",
+  "gecti": true,
+  "detay": "1655 kayıt (14 kayıtta v∞ yok), en büyük fark %0.00",
+  "detay_en": "1655 records (14 records without v∞), largest difference %0.00"
+ },
+ {
+  "ad": "Ateş topu: ampirik formül vs JPL Chelyabinsk 441 kt",
+  "ad_en": "Fireball: empirical formula vs JPL Chelyabinsk 441 kt",
+  "gecti": true,
+  "detay": "441 kt",
+  "detay_en": "441 kt"
+ },
+ {
+  "ad": "Chelyabinsk çapı (enerji+hızdan) vs Wikipedia 17–20 m",
+  "ad_en": "Chelyabinsk diameter (from energy+speed) vs Wikipedia 17–20 m",
+  "gecti": true,
+  "detay": "18.3 m (yoğunluk 3300 kg/m³ varsayımı)",
+  "detay_en": "18.3 m (density 3,300 kg/m³ assumed)"
+ },
+ {
+  "ad": "Chelyabinsk kütlesi vs Wikipedia ~10.000 t",
+  "ad_en": "Chelyabinsk mass vs Wikipedia ~10,000 t",
+  "gecti": true,
+  "detay": "10.667 t",
+  "detay_en": "10.667 t"
+ },
+ {
+  "ad": "2020 VT4 yaklaşmadan SONRA keşfedildi (SBDB ilk gözlem)",
+  "ad_en": "2020 VT4 discovered AFTER the approach (SBDB first observation)",
+  "gecti": true,
+  "detay": "yaklaşma 2020-11-13, ilk gözlem 2020-11-14",
+  "detay_en": "approach 2020-11-13, first observation 2020-11-14"
+ },
+ {
+  "ad": "1 LD kayıt sayısı: CAD sorgusu vs veri satırları",
+  "ad_en": "1 LD record count: CAD query vs data rows",
+  "gecti": true,
+  "detay": "1669 = 1669",
+  "detay_en": "1669 = 1669"
+ },
+ {
+  "ad": "Kütleçekim odaklaması: v∞→∞ iken çarpan → 1",
+  "ad_en": "Gravitational focusing: factor → 1 as v∞ → ∞",
+  "gecti": true,
+  "detay": "5 km/s: 2.45, 20 km/s: 1.15",
+  "detay_en": "5 km/s: 2.45, 20 km/s: 1.15"
+ }
+]

@@ -1,0 +1,59 @@
+"""U5 modellerinin bağımsız referanslarla ve JPL verisinin iç tutarlılığıyla testi. Çalıştır: python3 hesap/test_u5_modeller.py"""
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import u5_modeller as m
+
+EN = {
+ "Apophis 2029 yüzey uzaklığı vs Wikipedia 31.600 km": "Apophis 2029 surface distance vs Wikipedia 31,600 km",
+ "Apophis 2029 GEO yörüngesinin içinden geçer": "Apophis 2029 passes inside geostationary orbit",
+ "2020 VT4 yüksekliği vs Wikipedia 370 km": "2020 VT4 altitude vs Wikipedia 370 km",
+ "H→çap formülü + ölçülmüş albedo vs JPL Apophis çapı": "H→diameter formula + measured albedo vs JPL Apophis diameter",
+ "H→çap formülü vs JPL 2001 WN5 çapı (albedo aralığı içinde)": "H→diameter vs JPL 2001 WN5 diameter (within albedo range)",
+ "Enerji korunumu: JPL v_rel vs √(v∞²+2GM/r), tüm 1 LD kayıtları": "Energy conservation: JPL v_rel vs √(v∞²+2GM/r), all 1 LD records",
+ "Ateş topu: ampirik formül vs JPL Chelyabinsk 441 kt": "Fireball: empirical formula vs JPL Chelyabinsk 441 kt",
+ "Chelyabinsk çapı (enerji+hızdan) vs Wikipedia 17–20 m": "Chelyabinsk diameter (from energy+speed) vs Wikipedia 17–20 m",
+ "Chelyabinsk kütlesi vs Wikipedia ~10.000 t": "Chelyabinsk mass vs Wikipedia ~10,000 t",
+ "2020 VT4 yaklaşmadan SONRA keşfedildi (SBDB ilk gözlem)": "2020 VT4 discovered AFTER the approach (SBDB first observation)",
+ "1 LD kayıt sayısı: CAD sorgusu vs veri satırları": "1 LD record count: CAD query vs data rows",
+ "Kütleçekim odaklaması: v∞→∞ iken çarpan → 1": "Gravitational focusing: factor → 1 as v∞ → ∞",
+}
+SONUC = []
+def test(ad, kosul, detay):
+    SONUC.append(dict(test=ad, gecti=bool(kosul), detay=detay)); print(("GEÇTİ " if kosul else "KALDI ") + ad + " — " + detay)
+
+o = m.hepsi()
+a = o["apophis_yuzey_km"]["deger"]
+test("Apophis 2029 yüzey uzaklığı vs Wikipedia 31.600 km", abs(a / m.REF_APOPHIS_YUZEY - 1) < 0.01, f"{a} km")
+test("Apophis 2029 GEO yörüngesinin içinden geçer", o["apophis_merkez_km"]["deger"] < o["geo_merkez_km"]["deger"], f"{o['apophis_merkez_km']['deger']} < {o['geo_merkez_km']['deger']:.0f} km (merkezden)")
+g = {x["des"]: x for x in m.gecmis()}
+v = g["2020 VT4"]["yuk"]
+test("2020 VT4 yüksekliği vs Wikipedia 370 km", abs(v - m.REF_VT4_YUZEY) < 15, f"{v:.0f} km")
+d = m.cap_H(19.09, m.REF_APOPHIS_ALBEDO[0])
+test("H→çap formülü + ölçülmüş albedo vs JPL Apophis çapı", abs(d / 0.34 - 1) < 0.05, f"{d*1000:.0f} m vs 340 m")
+lo, hi = m.cap_aralik_m(18.28)
+test("H→çap formülü vs JPL 2001 WN5 çapı (albedo aralığı içinde)", lo <= 932 <= hi, f"{lo:.0f}–{hi:.0f} m ∋ 932 m")
+r = m.tablo("cad_1LD_gecmis.json"); hata = []; bos = sum(x["v_inf"] is None for x in r)
+for x in [x for x in r if x["v_inf"] is not None]:
+    rk = float(x["dist"]) * m.AU_KM; hata.append(abs(m.v_rel_enerjiden(float(x["v_inf"]), rk) / float(x["v_rel"]) - 1))
+test("Enerji korunumu: JPL v_rel vs √(v∞²+2GM/r), tüm 1 LD kayıtları", max(hata) < 0.01, f"{len(hata)} kayıt ({bos} kayıtta v∞ yok), en büyük fark %{max(hata)*100:.2f}")
+fb = max(m.tablo("fireball.json"), key=lambda x: float(x["impact-e"]))
+e = m.ateştopu_carpma_kt(float(fb["energy"]) * 1e10)
+test("Ateş topu: ampirik formül vs JPL Chelyabinsk 441 kt", abs(e / 441 - 1) < 0.02, f"{e:.0f} kt")
+c = o["cel_cap_m"]["deger"]
+test("Chelyabinsk çapı (enerji+hızdan) vs Wikipedia 17–20 m", m.REF_CEL_CAP[0] <= c <= m.REF_CEL_CAP[1], f"{c} m (yoğunluk 3300 kg/m³ varsayımı)")
+km = m.kutle_enerjiden(441, 18.6) / 1000
+test("Chelyabinsk kütlesi vs Wikipedia ~10.000 t", abs(km / m.REF_CEL_KUTLE_T - 1) < 0.15, f"{km:,.0f} t".replace(",", "."))
+ilk = o["olaylar"]["deger"]["2020 VT4"]["ilk_gozlem"]
+test("2020 VT4 yaklaşmadan SONRA keşfedildi (SBDB ilk gözlem)", ilk > "2020-11-13", f"yaklaşma 2020-11-13, ilk gözlem {ilk}")
+j = m.yukle("cad_1LD_gecmis.json")
+test("1 LD kayıt sayısı: CAD sorgusu vs veri satırları", int(j["count"]) == len(j["data"]), f"{j['count']} = {len(j['data'])}")
+test("Kütleçekim odaklaması: v∞→∞ iken çarpan → 1", abs(m.odak_carpani(1e6) - 1) < 1e-6 and m.odak_carpani(5) > m.odak_carpani(20), f"5 km/s: {m.odak_carpani(5):.2f}, 20 km/s: {m.odak_carpani(20):.2f}")
+
+gc = sum(x["gecti"] for x in SONUC)
+print(f"\n{gc}/{len(SONUC)} test geçti")
+kok = m.KOK
+json.dump(dict(gecen=gc, toplam=len(SONUC), testler=SONUC), open(os.path.join(kok, "hesap", "referans", "u5_model_testleri.json"), "w"), ensure_ascii=False, indent=1)
+en_d = lambda s: s.replace("yoğunluk 3300 kg/m³ varsayımı", "density 3,300 kg/m³ assumed").replace("kayıtta v∞ yok", "records without v∞").replace("kayıt", "records").replace("en büyük fark", "largest difference").replace("yaklaşma", "approach").replace("ilk gözlem", "first observation").replace("merkezden", "from centre")
+json.dump([dict(ad=x["test"], ad_en=EN.get(x["test"], x["test"]), gecti=x["gecti"], detay=x["detay"], detay_en=en_d(x["detay"])) for x in SONUC],
+          open(os.path.join(kok, "src", "veri", "u5_testler.json"), "w"), ensure_ascii=False, indent=1)
+sys.exit(0 if gc == len(SONUC) else 1)

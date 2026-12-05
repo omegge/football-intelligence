@@ -1,0 +1,157 @@
+"""U5 — "Every Asteroid That Nearly Hit Earth" bilimsel model kütüphanesi.
+
+Veri: NASA/JPL SBDB Close Approach Data API (cad.api), SBDB (sbdb.api), Fireball API, Sentry API.
+İndirme: hesap/referans/indirilen_u5/ (erişim zamanı erisim_zamani.txt). Hiçbir yaklaşma uydurulmaz; tümü JPL kaydıdır.
+
+Sınıflar:
+  OLCUM     : JPL kaydı ya da yayımlanmış ölçüm (mesafe, hız, H, ateş topu enerjisi)
+  ANALITIK  : kapalı formül (yükseklik, enerji korunumu, kütleçekim odaklaması, kinetik enerji)
+  KABA      : varsayıma duyarlı tahmin (H'den çap: yansıtıcılık bilinmiyorsa 0,05–0,25 aralığı verilir)
+Bilinçli olarak YAPILMAYANLAR:
+  - "Çarpsaydı şehri yok ederdi" türü hasar/kayıp tahmini yapılmaz (doğrulanmamış felaket senaryosu).
+  - Gelecekteki çarpma olasılığı hesaplanmaz; yalnızca JPL Sentry'nin yayımladığı değerler aktarılır.
+  - 1900–1999 yaklaşmaları sonradan keşfedilen cisimlerin yörüngesinden GERİYE hesaplanmıştır; o yıllarda kimse görmedi.
+    Yıllık sayıdaki artış asteroit sayısının değil, gözlem kapasitesinin artışıdır.
+Kaynaklar: hesap/referans/indirilen_u5/KAYNAKLAR.md
+"""
+from __future__ import annotations
+import collections, json, math, os
+
+KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+VERI = os.path.join(KOK, "hesap", "referans", "indirilen_u5")
+
+# --- Sabitler (NASA NSSDC Earth fact sheet; IAU) ---
+AU_KM = 149597870.7
+GM_DUNYA = 398600.4418           # km³/s²
+R_DUNYA = 6371.0                 # km, ortalama
+R_EKVATOR = 6378.137             # km
+LD_KM = 384399.0                 # Ay'ın ortalama uzaklığı (JPL CAD "LD")
+KT_J = 4.184e12                  # 1 kiloton TNT
+# --- Wikipedia (erişim 2026-12-05) ---
+REF_GEO_YUKSEKLIK = 35786.0      # "Geostationary orbit"
+REF_ISS_YUKSEKLIK = (370.0, 460.0)  # "International Space Station": yörünge yüksekliği aralığı (tipik ~400–420 km)
+REF_APOPHIS_YUZEY = 31600.0      # "99942 Apophis": 13 Nis 2029, yüzeyden ~31.600 km
+REF_APOPHIS_ALBEDO = (0.35, 0.10)
+REF_VT4_YUZEY = 370.0            # "2020 VT4": yüzeyden 370 km (Wikipedia, yuvarlanmış)
+REF_CEL_CAP = (17.0, 20.0)       # "Chelyabinsk meteor": NASA tahmini 17–20 m
+REF_CEL_KUTLE_T = 10000.0        # aynı sayfa: son tahmin ~10.000 ton
+REF_YR4_MAX = 0.031              # "2024 YR4": 18 Şub 2025'te %3,1, 23 Şub'da dışlandı
+ALBEDO_ARALIK = (0.05, 0.25)     # VARSAYIM: tipik NEO geometrik yansıtıcılık aralığı (C türü koyu → S türü parlak)
+YOGUNLUK = 3300.0                # kg/m³ — VARSAYIM: taşlı (LL kondrit benzeri); Chelyabinsk için literatür ~3,3 g/cm³
+
+
+def yukle(ad):
+    return json.load(open(os.path.join(VERI, ad)))
+
+
+def tablo(ad):
+    j = yukle(ad); return [dict(zip(j["fields"], r)) for r in j["data"]]
+
+
+# ---------------------------------------------------------------- formüller
+def yukseklik_km(dist_au, r=R_DUNYA):
+    """JPL CAD 'dist' yer merkezinden (nominal) uzaklıktır; yüzeyden yükseklik = d − R."""
+    return float(dist_au) * AU_KM - r
+
+
+def kacis_hizi(r_km):
+    return math.sqrt(2 * GM_DUNYA / r_km)
+
+
+def v_rel_enerjiden(v_inf, r_km):
+    """Enerji korunumu: v² = v∞² + 2GM/r (iki cisim, Dünya'ya göre)."""
+    return math.sqrt(v_inf ** 2 + 2 * GM_DUNYA / r_km)
+
+
+def odak_carpani(v_inf):
+    """Kütleçekim odaklaması: etkin hedef yarıçapı R·√(1 + v_esc²/v∞²)."""
+    return math.sqrt(1 + kacis_hizi(R_DUNYA) ** 2 / v_inf ** 2)
+
+
+def cap_H(H, p):
+    """Wikipedia 'Absolute magnitude': D(km) = 1329/√p · 10^(−H/5)."""
+    return 1329.0 / math.sqrt(p) * 10 ** (-H / 5)
+
+
+def cap_aralik_m(H):
+    return tuple(cap_H(H, p) * 1000 for p in (ALBEDO_ARALIK[1], ALBEDO_ARALIK[0]))  # parlak → küçük, koyu → büyük
+
+
+def ateştopu_carpma_kt(e_isinim_J):
+    """JPL Fireball sayfasındaki ampirik ilişki (Brown vd. 2002): E_çarpma(kt) = 8,2508 · E_ışınım(kt)^0,885."""
+    return 8.2508 * (e_isinim_J / KT_J) ** 0.885
+
+
+def kutle_enerjiden(e_kt, v_kms):
+    return 2 * e_kt * KT_J / (v_kms * 1e3) ** 2
+
+
+def cap_kutleden(m, rho=YOGUNLUK):
+    return (6 * m / (math.pi * rho)) ** (1 / 3)
+
+
+def kinetik_kt(cap_m, v_kms, rho=YOGUNLUK):
+    m = rho * math.pi / 6 * cap_m ** 3
+    return 0.5 * m * (v_kms * 1e3) ** 2 / KT_J
+
+
+# ---------------------------------------------------------------- veri özetleri
+def gecmis():
+    r = tablo("cad_1LD_gecmis.json")
+    for x in r:
+        x["km"] = float(x["dist"]) * AU_KM; x["yuk"] = x["km"] - R_DUNYA; x["yil"] = int(x["cd"][:4])
+    return r
+
+
+def sbdb(des):
+    f = os.path.join(VERI, "sbdb", des.replace(" ", "_") + ".json"); j = json.load(open(f))
+    return {"ad": j["object"]["fullname"].strip(), "ilk_gozlem": j["orbit"]["first_obs"], "son_gozlem": j["orbit"]["last_obs"]}
+
+
+def hepsi():
+    g = gecmis(); en = sorted(g, key=lambda x: x["km"])
+    yil = collections.Counter(x["yil"] for x in g)
+    on_yil = collections.Counter(x["yil"] // 10 * 10 for x in g)
+    gel = tablo("cad_1LD_gelecek.json")
+    apo = next(x for x in gel if x["des"] == "99942")
+    apo_km = float(apo["dist"]) * AU_KM
+    fb = tablo("fireball.json"); cel = max(fb, key=lambda x: float(x["impact-e"]))
+    cel_m = kutle_enerjiden(float(cel["impact-e"]), float(cel["vel"]))
+    yakin10 = []
+    for x in en[:10]:
+        H = float(x["h"]); a, b = cap_aralik_m(H)
+        yakin10.append(dict(ad=x["des"], tarih=x["cd"], yukseklik_km=round(x["yuk"]), v_kms=round(float(x["v_rel"]), 1), H=H, cap_m=[round(a, 1), round(b, 1)]))
+    olay = {}
+    for des in ("2020 VT4", "2025 UC11", "2025 TF", "2020 QG", "2024 XA", "2008 TC3", "2019 MO", "99942", "2024 YR4"):
+        try: olay[des] = sbdb(des)
+        except Exception: pass
+    s = yukle("sentry.json")
+    D = lambda d, s_, a="", k="": dict(deger=d, sinif=s_, aciklama=a, kaynak=k)
+    o = dict(
+        kayit_sayisi_1LD=D(len(g), "OLCUM", "1900-01-01 – 2026-12-05 arası Ay mesafesinin içinden geçişler", "JPL CAD"),
+        on_yil_sayisi=D(dict(sorted(on_yil.items())), "OLCUM", "1900–1999 kayıtları geriye hesap", "JPL CAD"),
+        yil_sayisi_2000=D({y: yil[y] for y in range(2000, 2027)}, "OLCUM", "2026 kısmi yıl (5 Ara'ya kadar)", "JPL CAD"),
+        en_yakin10=D(yakin10, "OLCUM", "yükseklik = yer merkezi uzaklığı − 6371 km; çap H'den, yansıtıcılık 0,05–0,25 (KABA)", "JPL CAD"),
+        en_yakin_km=D(round(en[0]["yuk"]), "OLCUM", en[0]["des"] + " " + en[0]["cd"], "JPL CAD"),
+        apophis_merkez_km=D(round(apo_km), "OLCUM", apo["cd"], "JPL CAD"),
+        apophis_yuzey_km=D(round(apo_km - R_EKVATOR), "ANALITIK", "merkez − ekvator yarıçapı", "JPL CAD"),
+        apophis_cap_km=D(0.34, "OLCUM", "JPL SBDB", "JPL SBDB"),
+        geo_merkez_km=D(R_EKVATOR + REF_GEO_YUKSEKLIK, "ANALITIK", "", "Wikipedia"),
+        gelecek_1LD_sayisi=D(len(gel), "OLCUM", "2026-12-05 – 2100 arası, bilinen cisimler", "JPL CAD"),
+        cel_carpma_kt=D(float(cel["impact-e"]), "OLCUM", cel["date"], "JPL Fireball"),
+        cel_hiz_kms=D(float(cel["vel"]), "OLCUM", "", "JPL Fireball"),
+        cel_cap_m=D(round(cap_kutleden(cel_m), 1), "ANALITIK", "kütle = 2E/v², yoğunluk 3300 kg/m³ (VARSAYIM)", "hesap"),
+        ateştopu_sayisi=D(len(fb), "OLCUM", "1988'den beri hükümet sensörlerinin kaydettiği ateş topları", "JPL Fireball"),
+        odak_carpani_12kms=D(round(odak_carpani(12.0), 2), "ANALITIK", "v∞ = 12 km/s için etkin hedef yarıçapı / R", "hesap"),
+        sentry_sayisi=D(int(s["count"]), "OLCUM", "Sentry risk listesindeki cisim sayısı (erişim anı)", "JPL Sentry"),
+        yr4_max=D(REF_YR4_MAX, "OLCUM", "18 Şub 2025, 23 Şub'da dışlandı", "Wikipedia"),
+        olaylar=D(olay, "OLCUM", "ilk gözlem tarihleri", "JPL SBDB"),
+    )
+    json.dump(o, open(os.path.join(KOK, "src", "veri", "u5_modeller.json"), "w"), ensure_ascii=False, indent=1)
+    return o
+
+
+if __name__ == "__main__":
+    o = hepsi()
+    for k, v in o.items():
+        d = v["deger"]; print(k, "=", json.dumps(d, ensure_ascii=False)[:300], f"[{v['sinif']}]")

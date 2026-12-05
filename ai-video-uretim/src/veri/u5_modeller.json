@@ -1,0 +1,308 @@
+{
+ "kayit_sayisi_1LD": {
+  "deger": 1669,
+  "sinif": "OLCUM",
+  "aciklama": "1900-01-01 – 2026-12-05 arası Ay mesafesinin içinden geçişler",
+  "kaynak": "JPL CAD"
+ },
+ "on_yil_sayisi": {
+  "deger": {
+   "1910": 9,
+   "1920": 8,
+   "1930": 7,
+   "1940": 6,
+   "1950": 15,
+   "1960": 11,
+   "1970": 17,
+   "1980": 14,
+   "1990": 13,
+   "2000": 101,
+   "2010": 442,
+   "2020": 1026
+  },
+  "sinif": "OLCUM",
+  "aciklama": "1900–1999 kayıtları geriye hesap",
+  "kaynak": "JPL CAD"
+ },
+ "yil_sayisi_2000": {
+  "deger": {
+   "2000": 1,
+   "2001": 2,
+   "2002": 2,
+   "2003": 5,
+   "2004": 13,
+   "2005": 7,
+   "2006": 12,
+   "2007": 18,
+   "2008": 21,
+   "2009": 20,
+   "2010": 25,
+   "2011": 32,
+   "2012": 23,
+   "2013": 24,
+   "2014": 33,
+   "2015": 27,
+   "2016": 53,
+   "2017": 58,
+   "2018": 81,
+   "2019": 86,
+   "2020": 114,
+   "2021": 160,
+   "2022": 143,
+   "2023": 115,
+   "2024": 145,
+   "2025": 189,
+   "2026": 160
+  },
+  "sinif": "OLCUM",
+  "aciklama": "2026 kısmi yıl (5 Ara'ya kadar)",
+  "kaynak": "JPL CAD"
+ },
+ "en_yakin10": {
+  "deger": [
+   {
+    "ad": "2025 UC11",
+    "tarih": "2025-Oct-30 12:11",
+    "yukseklik_km": 228,
+    "v_kms": 11.4,
+    "H": 34.06,
+    "cap_m": [
+     0.4,
+     0.9
+    ]
+   },
+   {
+    "ad": "2020 VT4",
+    "tarih": "2020-Nov-13 17:21",
+    "yukseklik_km": 375,
+    "v_kms": 13.4,
+    "H": 28.61,
+    "cap_m": [
+     5.0,
+     11.3
+    ]
+   },
+   {
+    "ad": "2025 TF",
+    "tarih": "2025-Oct-01 00:49",
+    "yukseklik_km": 409,
+    "v_kms": 20.9,
+    "H": 31.7,
+    "cap_m": [
+     1.2,
+     2.7
+    ]
+   },
+   {
+    "ad": "2026 TP128",
+    "tarih": "2026-Oct-15 14:38",
+    "yukseklik_km": 1119,
+    "v_kms": 21.5,
+    "H": 31.978,
+    "cap_m": [
+     1.1,
+     2.4
+    ]
+   },
+   {
+    "ad": "2024 XA",
+    "tarih": "2024-Dec-01 09:46",
+    "yukseklik_km": 1355,
+    "v_kms": 13.6,
+    "H": 31.64,
+    "cap_m": [
+     1.2,
+     2.8
+    ]
+   },
+   {
+    "ad": "2024 LH1",
+    "tarih": "2024-Jun-06 14:02",
+    "yukseklik_km": 1727,
+    "v_kms": 17.4,
+    "H": 30.79,
+    "cap_m": [
+     1.8,
+     4.1
+    ]
+   },
+   {
+    "ad": "2024 UG9",
+    "tarih": "2024-Oct-30 12:42",
+    "yukseklik_km": 2479,
+    "v_kms": 20.3,
+    "H": 32.61,
+    "cap_m": [
+     0.8,
+     1.8
+    ]
+   },
+   {
+    "ad": "2020 QG",
+    "tarih": "2020-Aug-16 04:09",
+    "yukseklik_km": 2946,
+    "v_kms": 12.3,
+    "H": 29.9,
+    "cap_m": [
+     2.8,
+     6.2
+    ]
+   },
+   {
+    "ad": "2021 UA1",
+    "tarih": "2021-Oct-25 03:07",
+    "yukseklik_km": 3056,
+    "v_kms": 15.8,
+    "H": 31.84,
+    "cap_m": [
+     1.1,
+     2.5
+    ]
+   },
+   {
+    "ad": "2025 BP6",
+    "tarih": "2025-Jan-26 01:10",
+    "yukseklik_km": 3341,
+    "v_kms": 21.0,
+    "H": 31.82,
+    "cap_m": [
+     1.1,
+     2.6
+    ]
+   }
+  ],
+  "sinif": "OLCUM",
+  "aciklama": "yükseklik = yer merkezi uzaklığı − 6371 km; çap H'den, yansıtıcılık 0,05–0,25 (KABA)",
+  "kaynak": "JPL CAD"
+ },
+ "en_yakin_km": {
+  "deger": 228,
+  "sinif": "OLCUM",
+  "aciklama": "2025 UC11 2025-Oct-30 12:11",
+  "kaynak": "JPL CAD"
+ },
+ "apophis_merkez_km": {
+  "deger": 38011,
+  "sinif": "OLCUM",
+  "aciklama": "2029-Apr-13 21:46",
+  "kaynak": "JPL CAD"
+ },
+ "apophis_yuzey_km": {
+  "deger": 31633,
+  "sinif": "ANALITIK",
+  "aciklama": "merkez − ekvator yarıçapı",
+  "kaynak": "JPL CAD"
+ },
+ "apophis_cap_km": {
+  "deger": 0.34,
+  "sinif": "OLCUM",
+  "aciklama": "JPL SBDB",
+  "kaynak": "JPL SBDB"
+ },
+ "geo_merkez_km": {
+  "deger": 42164.137,
+  "sinif": "ANALITIK",
+  "aciklama": "",
+  "kaynak": "Wikipedia"
+ },
+ "gelecek_1LD_sayisi": {
+  "deger": 71,
+  "sinif": "OLCUM",
+  "aciklama": "2026-12-05 – 2100 arası, bilinen cisimler",
+  "kaynak": "JPL CAD"
+ },
+ "cel_carpma_kt": {
+  "deger": 441.0,
+  "sinif": "OLCUM",
+  "aciklama": "2013-02-15 03:20:26",
+  "kaynak": "JPL Fireball"
+ },
+ "cel_hiz_kms": {
+  "deger": 18.6,
+  "sinif": "OLCUM",
+  "aciklama": "",
+  "kaynak": "JPL Fireball"
+ },
+ "cel_cap_m": {
+  "deger": 18.3,
+  "sinif": "ANALITIK",
+  "aciklama": "kütle = 2E/v², yoğunluk 3300 kg/m³ (VARSAYIM)",
+  "kaynak": "hesap"
+ },
+ "ateştopu_sayisi": {
+  "deger": 1074,
+  "sinif": "OLCUM",
+  "aciklama": "1988'den beri hükümet sensörlerinin kaydettiği ateş topları",
+  "kaynak": "JPL Fireball"
+ },
+ "odak_carpani_12kms": {
+  "deger": 1.37,
+  "sinif": "ANALITIK",
+  "aciklama": "v∞ = 12 km/s için etkin hedef yarıçapı / R",
+  "kaynak": "hesap"
+ },
+ "sentry_sayisi": {
+  "deger": 2265,
+  "sinif": "OLCUM",
+  "aciklama": "Sentry risk listesindeki cisim sayısı (erişim anı)",
+  "kaynak": "JPL Sentry"
+ },
+ "yr4_max": {
+  "deger": 0.031,
+  "sinif": "OLCUM",
+  "aciklama": "18 Şub 2025, 23 Şub'da dışlandı",
+  "kaynak": "Wikipedia"
+ },
+ "olaylar": {
+  "deger": {
+   "2020 VT4": {
+    "ad": "(2020 VT4)",
+    "ilk_gozlem": "2020-11-14",
+    "son_gozlem": "2020-11-19"
+   },
+   "2025 UC11": {
+    "ad": "(2025 UC11)",
+    "ilk_gozlem": "2025-10-30",
+    "son_gozlem": "2025-10-30"
+   },
+   "2025 TF": {
+    "ad": "(2025 TF)",
+    "ilk_gozlem": "2025-10-01",
+    "son_gozlem": "2025-10-02"
+   },
+   "2020 QG": {
+    "ad": "(2020 QG)",
+    "ilk_gozlem": "2020-08-16",
+    "son_gozlem": "2020-08-18"
+   },
+   "2024 XA": {
+    "ad": "(2024 XA)",
+    "ilk_gozlem": "2024-12-01",
+    "son_gozlem": "2024-12-01"
+   },
+   "2008 TC3": {
+    "ad": "(2008 TC3)",
+    "ilk_gozlem": "2008-10-06",
+    "son_gozlem": "2008-10-07"
+   },
+   "2019 MO": {
+    "ad": "(2019 MO)",
+    "ilk_gozlem": "2019-06-22",
+    "son_gozlem": "2019-06-22"
+   },
+   "99942": {
+    "ad": "99942 Apophis (2004 MN4)",
+    "ilk_gozlem": "2004-03-15",
+    "son_gozlem": "2022-04-09"
+   },
+   "2024 YR4": {
+    "ad": "(2024 YR4)",
+    "ilk_gozlem": "2024-12-25",
+    "son_gozlem": "2026-02-26"
+   }
+  },
+  "sinif": "OLCUM",
+  "aciklama": "ilk gözlem tarihleri",
+  "kaynak": "JPL SBDB"
+ }
+}
