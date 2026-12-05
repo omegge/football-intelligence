@@ -1,1 +1,18 @@
 ▶ tts
+  ✓ tts: 95.7 sn (CPU 90.3 sn)
+▶ tts_kalite_kapisi
+   kötü kalan cümle: 1 / 6
+  ✓ tts_kalite_kapisi: 45.8 sn (CPU 42.7 sn)
+▶ zamanlama_ve_birlestirme
+  ✓ zamanlama_ve_birlestirme: 0.8 sn (CPU 0.8 sn)
+▶ whisper_hizalama
+  ✓ whisper_hizalama: 19.6 sn (CPU 43.3 sn)
+▶ altyazi_esleme
+  ✓ altyazi_esleme: 0.0 sn (CPU 0.0 sn)
+▶ muzik_sfx
+  ✓ muzik_sfx: 6.6 sn (CPU 6.6 sn)
+▶ miks_loudness
+  ✓ miks_loudness: 7.2 sn (CPU 7.4 sn)
+▶ render
+  ✓ render: 206.5 sn (CPU 104.7 sn)
+▶ mux
