@@ -19,7 +19,11 @@ EN = {
  "Büyük (H≤22) 1 LD geçişlerin hepsinde SBDB ilk gözlem kaydı var": "Every large (H≤22) pass within 1 LD has an SBDB first-observation date",
  "10 büyük geçişten 9'u ancak geçtikten sonra görüldü (yalnız 2005 YU55 önceden)": "9 of 10 large passes were seen only afterwards (only 2005 YU55 in advance)",
  "H=22 → ≈140 m (yansıtıcılık 0,14; «potansiyel tehlikeli» tanımındaki 140 m)": "H=22 → ≈140 m (reflectivity 0.14; the 140 m «potentially hazardous» threshold)",
+ "Ateş topları rastgele düşer: okyanus payı vs yüzey payı %70,8 (±2σ)": "Fireballs fall at random: ocean share vs 70.8% of surface (±2σ)",
+ "Nokta-poligon: Ankara ve Sahra kara, Pasifik ve Atlas ortası okyanus": "Point-in-polygon: Ankara and Sahara land, mid-Pacific and mid-Atlantic ocean",
+ "2000 öncesi 100 geçişin 97'si o anda görülmedi (geriye hesap)": "97 of 100 pre-2000 passes were not seen at the time (back-calculated)",
  "Apophis Sentry risk listesinde değil (100 yıl çarpma dışlandı)": "Apophis not on Sentry risk list (impact ruled out for 100 years)",
+ "Sentry: ≥140 m cisimlerin hepsinde olasılık < 1/1000, en yüksek olasılık küçük bir kayada, Torino hepsi 0": "Sentry: every ≥140 m object below 1 in 1,000; highest chance on a small rock; Torino all 0",
 }
 SONUC = []
 def test(ad, kosul, detay):
@@ -54,15 +58,24 @@ test("1 LD kayıt sayısı: CAD sorgusu vs veri satırları", int(j["count"]) ==
 test("Kütleçekim odaklaması: v∞→∞ iken çarpan → 1", abs(m.odak_carpani(1e6) - 1) < 1e-6 and m.odak_carpani(5) > m.odak_carpani(20), f"5 km/s: {m.odak_carpani(5):.2f}, 20 km/s: {m.odak_carpani(20):.2f}")
 
 test("Apophis Sentry risk listesinde değil (100 yıl çarpma dışlandı)", o["apophis_sentryde"]["deger"] is False, f"Sentry {o['sentry_sayisi']['deger']} cisim, 99942 yok")
+ss = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "hesap", "referans", "indirilen_u5", "sentry.json")))["data"]
+sb_ = [float(x["ip"]) for x in ss if float(x["diameter"] or 0) >= 0.14]; smx = max(ss, key=lambda x: float(x["ip"]))
+test("Sentry: ≥140 m cisimlerin hepsinde olasılık < 1/1000, en yüksek olasılık küçük bir kayada, Torino hepsi 0", max(sb_) < 1e-3 and float(smx["diameter"]) < 0.02 and all(x["ts_max"] in ("0", None) for x in ss) and sum(float(x["ip"]) < 1e-3 for x in ss) / len(ss) > 0.98,
+     f"{len(sb_)} büyük cisim, en yüksek {max(sb_):.1e}; tepe {smx['des']} {float(smx['ip']):.3f}, {float(smx['diameter'])*1000:.0f} m; <1/1000 payı %{sum(float(x['ip']) < 1e-3 for x in ss) / len(ss)*100:.1f}")
 b = o["buyuk_1LD"]["deger"]; gec = [x for x in b if x["yil"] < 2027]
 test("Büyük (H≤22) 1 LD geçişlerin hepsinde SBDB ilk gözlem kaydı var", all("ilk_gozlem" in x for x in gec), f"{len(gec)} geçiş")
 test("10 büyük geçişten 9'u ancak geçtikten sonra görüldü (yalnız 2005 YU55 önceden)", len(o["buyuk_sonradan"]["deger"]) == 9 and "308635" not in o["buyuk_sonradan"]["deger"], f"{len(o['buyuk_sonradan']['deger'])}/{len(gec)}")
 test("H=22 → ≈140 m (yansıtıcılık 0,14; «potansiyel tehlikeli» tanımındaki 140 m)", abs(o["h22_cap_m"]["deger"] - 140) < 5, f"{o['h22_cap_m']['deger']} m")
+import math as _m
+op = o["atestopu_okyanus_payi"]["deger"]; n = o["atestopu_konumlu"]["deger"]; se = _m.sqrt(m.OKYANUS_PAYI * (1 - m.OKYANUS_PAYI) / n)
+test("Ateş topları rastgele düşer: okyanus payı vs yüzey payı %70,8 (±2σ)", abs(op - m.OKYANUS_PAYI) < 2 * se, f"{n} konum: %{op*100:.1f} (beklenen %70,8 ± {2*se*100:.1f})")
+test("Nokta-poligon: Ankara ve Sahra kara, Pasifik ve Atlas ortası okyanus", m.kara_mi(32.85, 39.93) and m.kara_mi(10.0, 23.0) and not m.kara_mi(-150.0, 0.0) and not m.kara_mi(-30.0, 30.0), "4/4 nokta doğru")
+test("2000 öncesi 100 geçişin 97'si o anda görülmedi (geriye hesap)", o["once2000"]["deger"] == 100 and len(o["once2000_aninda"]["deger"]) == 3, f"o anda görülen: {', '.join(o['once2000_aninda']['deger'])}")
 gc = sum(x["gecti"] for x in SONUC)
 print(f"\n{gc}/{len(SONUC)} test geçti")
 kok = m.KOK
 json.dump(dict(gecen=gc, toplam=len(SONUC), testler=SONUC), open(os.path.join(kok, "hesap", "referans", "u5_model_testleri.json"), "w"), ensure_ascii=False, indent=1)
-en_d = lambda s: s.replace("yoğunluk 3300 kg/m³ varsayımı", "density 3,300 kg/m³ assumed").replace("kayıtta v∞ yok", "records without v∞").replace("kayıt", "records").replace("en büyük fark", "largest difference").replace("yaklaşma", "approach").replace("ilk gözlem", "first observation").replace("merkezden", "from centre").replace("cisim, 99942 yok", "objects, 99942 absent").replace(" geçiş", " passes")
+en_d = lambda s: s.replace("yoğunluk 3300 kg/m³ varsayımı", "density 3,300 kg/m³ assumed").replace("kayıtta v∞ yok", "records without v∞").replace("kayıt", "records").replace("en büyük fark", "largest difference").replace("yaklaşma", "approach").replace("ilk gözlem", "first observation").replace("merkezden", "from centre").replace("cisim, 99942 yok", "objects, 99942 absent").replace(" geçiş", " passes").replace("konum:", "locations:").replace("beklenen", "expected").replace("nokta doğru", "points correct").replace("o anda görülen", "seen at the time")
 json.dump([dict(ad=x["test"], ad_en=EN.get(x["test"], x["test"]), gecti=x["gecti"], detay=x["detay"], detay_en=en_d(x["detay"])) for x in SONUC],
           open(os.path.join(kok, "src", "veri", "u5_testler.json"), "w"), ensure_ascii=False, indent=1)
 sys.exit(0 if gc == len(SONUC) else 1)

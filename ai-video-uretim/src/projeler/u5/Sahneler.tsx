@@ -98,7 +98,7 @@ export const SayacSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
       </svg>
       <div style={{ position: "absolute", left: 1120, top: 880, opacity: ac(f, kGeri), fontFamily: BASLIK, fontSize: 22, color: tema.ikincil, width: 700, lineHeight: 1.4 }}>
         <span style={{ display: "inline-block", width: 14, height: 14, border: `1.5px solid ${SOLUK}`, borderRadius: 7, marginRight: 10 }} />
-        {t(dil, "before 2000: calculated backwards from orbits found later — nobody saw them", "2000 öncesi: sonradan bulunan yörüngelerden geriye hesap — kimse görmedi")}
+        {t(dil, "before 2000: 97 of 100 calculated backwards from orbits found later — not seen at the time", "2000 öncesi: 100 geçişin 97'si sonradan bulunan yörüngelerden geriye hesap — o anda görülmedi")}
       </div>
       <Yazi x={220} y={1000} boy={18} renk={tema.ikincil}>{t(dil, "Distance from Earth's centre to scale · angle = day of year (illustration) · NASA/JPL CAD", "Dünya merkezinden uzaklık ölçekli · açı = yılın günü (canlandırma) · NASA/JPL CAD")}</Yazi>
     </AbsoluteFill>

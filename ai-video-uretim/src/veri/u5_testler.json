@@ -91,6 +91,13 @@
   "detay_en": "Sentry 2265 objects, 99942 absent"
  },
  {
+  "ad": "Sentry: ≥140 m cisimlerin hepsinde olasılık < 1/1000, en yüksek olasılık küçük bir kayada, Torino hepsi 0",
+  "ad_en": "Sentry: every ≥140 m object below 1 in 1,000; highest chance on a small rock; Torino all 0",
+  "gecti": true,
+  "detay": "25 büyük cisim, en yüksek 5.7e-04; tepe 2010 RF12 0.103, 7 m; <1/1000 payı %98.6",
+  "detay_en": "25 büyük cisim, en yüksek 5.7e-04; tepe 2010 RF12 0.103, 7 m; <1/1000 payı %98.6"
+ },
+ {
   "ad": "Büyük (H≤22) 1 LD geçişlerin hepsinde SBDB ilk gözlem kaydı var",
   "ad_en": "Every large (H≤22) pass within 1 LD has an SBDB first-observation date",
   "gecti": true,
@@ -110,5 +117,26 @@
   "gecti": true,
   "detay": "141 m",
   "detay_en": "141 m"
+ },
+ {
+  "ad": "Ateş topları rastgele düşer: okyanus payı vs yüzey payı %70,8 (±2σ)",
+  "ad_en": "Fireballs fall at random: ocean share vs 70.8% of surface (±2σ)",
+  "gecti": true,
+  "detay": "888 konum: %73.0 (beklenen %70,8 ± 3.1)",
+  "detay_en": "888 locations: %73.0 (expected %70,8 ± 3.1)"
+ },
+ {
+  "ad": "Nokta-poligon: Ankara ve Sahra kara, Pasifik ve Atlas ortası okyanus",
+  "ad_en": "Point-in-polygon: Ankara and Sahara land, mid-Pacific and mid-Atlantic ocean",
+  "gecti": true,
+  "detay": "4/4 nokta doğru",
+  "detay_en": "4/4 points correct"
+ },
+ {
+  "ad": "2000 öncesi 100 geçişin 97'si o anda görülmedi (geriye hesap)",
+  "ad_en": "97 of 100 pre-2000 passes were not seen at the time (back-calculated)",
+  "gecti": true,
+  "detay": "o anda görülen: 1994 XM1, 1991 BA, 1994 ES1",
+  "detay_en": "seen at the time: 1994 XM1, 1991 BA, 1994 ES1"
  }
 ]

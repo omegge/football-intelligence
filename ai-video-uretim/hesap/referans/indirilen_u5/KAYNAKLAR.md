@@ -33,3 +33,8 @@ Yıllık sayıdaki artış asteroit sayısının değil, tarama teleskoplarını
 - Wikipedia "2008 TC3": Mount Lemmon, 6 Eki 2008 06:39 UTC, çarpmadan 20 saat önce; ~600 meteorit, toplam 10,5 kg.
 - Wikipedia "Near-Earth object": 140 m üstü ve Dünya yörüngesini kesen cisim "potansiyel tehlikeli"; H = 22 ≈ 140 m (albedo %14).
 - JPL SBDB first_obs (sbdb/*.json): ≤1 LD geçen 10 büyük (H ≤ 22) cismin 9'u ancak geçişten sonra gözlendi; yalnız 308635 (2005 YU55, 2011 geçişi) önceden biliniyordu.
+
+## Ek doğrulamalar (2026-12-05T03:25Z)
+- 2005 YU55 radar takibi: Wikipedia "(308635) 2005 YU55" ham metni (`wiki/2005_YU55.txt`) — Goldstone radar görüntüleri, 9 Kasım 2011. Senaryodaki "telescopes and radar" iddiası DOĞRULANDI.
+- Sentry istatistikleri (`sentry.json`): 2.265 cisim; %98,6'sı < 1/1000; en yüksek 2010 RF12 (≈0,103, ≈7 m, 2095–2122); ≥140 m 25 cisim, en yüksek 5,7e-4; Torino > 0 olan yok.
+  Önceki taslaktaki "neredeyse hepsi milyonda birden küçük" iddiası YANLIŞTI (yalnızca %39'u < 1e-6) ve düzeltildi.

@@ -1,0 +1,477 @@
+{{short description|Designation of an astronomical body after its discovery and before its official name}}
+{{Image frame
+ |width = 350
+ |align=right
+ |pos=bottom
+ |content=
+ <div style="margin: 15px 5px 0 -25px; font-size: 0.85em;">
+ {{ #invoke:Chart
+  | bar-chart
+  | width = 330
+  | height = 330
+  | group 1 = 4962 : 5507 : 4914 : 7096 : 6374 : 10949 : 10331 : 12303 : 32481 : 49167 : 72737 : 75369 : 72808 : 54930 : 58730 : 83788 : 78284 : 62963 : 68643 : 49771 : 84008 : 54890 : 45593 : 52861 : 94054 : 106008 : 57179 : 32149 : 10789 : 2735
+  | colors = maroon
+  | group names =
+  | units suffix = _designations
+  | x legends = '90 : : : : : '95 : : : : : 2000 : : : : : '05 : : : : : '10 : : : : : '15 : : : :
+ }}
+ </div>
+|caption = Yearly number of provisional [[#Minor planets|minor planet designations]] assigned by the [[Minor Planet Center|MPC]] since 1990. {{Asof|2019|05}}, a total of 1,426,477 designations have been assigned since 1869.<ref name="MPC-Provisional-Designations" />}}
+
+'''Provisional designation''' is the internationally standardized [[astronomical naming conventions|naming convention]] applied to [[astronomical object]]s immediately following their discovery announcement. 
+
+In the case of [[minor planet]]s, more than one provisional designation may be assigned to independent discoveries of an object. Once they are recognized as denoting the same object, one of these (not necessarily the earliest) will be chosen as the primary designation for the object, based on who will get credit for the discovery.{{cn|date=June 2026}} The provisional designation is augmented by a permanent designation &ndash; a catalog number &ndash; once a reliable orbit has been calculated. Provisional designations are superseded by a name in the minority of cases where one is given. {{As of|2019}}, approximately 47% of the more than 1,100,000 known [[minor planet]]s<ref name="MPC-Running-Tallies" /> remain unnumbered, as hundreds of thousands had been discovered in the previous two decades, and 4% of numbered objects have been assigned a name.<ref name="MPC-statistics" /> This system is overseen by the [[Minor Planet Center]] of the [[International Astronomical Union]].
+
+== <span class="anchor" id="Asteroids"></span>Minor planets ==
+{{For|permanent designations of minor planets|Minor-planet designation}}
+
+The current system of provisional designation of [[minor planet]]s ([[asteroid]]s, [[centaur (minor planet)|centaurs]] and [[trans-Neptunian object]]s) has been in place since 1925. It superseded several previous conventions, each of which was in turn rendered obsolete by the increasing numbers of minor planet discoveries. A modern or new-style provisional designation consists of the year of discovery, followed by two letters and, possibly, a suffixed number.<ref name="MPC-New-And-Old-Style-Designations" />
+
+=== Modern provisional designations ===
+The modern convention for designating bodies was established in 1925. It includes the year of discovery, a two-letter code that indicates the (half) month and order of discovery within that month, and optionally a numerical suffix once those codes have been used up. 
+For example, the provisional designation <code>{{mp|1992 QB|1}}</code> (corresponding to [[15760 Albion]]) stands for the 27th body identified during 16–31 Aug 1992:
+* '''1992''' – the first element indicates the year of discovery.
+* '''Q''' – the first letter indicates the [[half-month]] of the object's discovery within that year and ranges from <code>A</code> (first half of January) to <code>Y</code> (second half of December), while the letters <code>I</code> and <code>Z</code> are not used ''(see table below)''. The first half is always the 1st through to the 15th of the month, regardless of the numbers of days in the second "half". Thus, <code>Q</code> indicates the period from Aug 16 to 31.<ref name="MPC-New-And-Old-Style-Designations" /><ref name="IPA-minor-planet-names" />
+* '''B<sub>1</sub>''' – the second letter and a numerical suffix indicate the order of discovery within that half-month. The first 25 discoveries of the half-month receive a letter A to Z (excluding the letter <code>I</code>, which is not used to avoid confusion with the digit 1). Because modern techniques typically yield hundreds if not thousands of discoveries per half-month, a subscript number is appended to subsequent discoveries within that half-month to indicate the number of times that the letters A to Z have been cycled through. Thus the suffix <code>1</code> indicates discoveries after one completed cycle, namely the 26th through 50th discoveries. Combined with the letter <code>B</code> designating the 2nd discovery in that cycle, B<sub>1</sub> indicates the 27th minor planet discovered in the half-month.
+* The [[#Packed designation|packed form]] of {{mp|1992 QB|1}} is {{mp|J92Q01B}}.
+{| class="wikitable" style="margin: auto; width: 100%; text-align: center;"
+|-
+! colspan=25 | First letter<ref name="MPC-New-And-Old-Style-Designations" /><ref name="IPA-minor-planet-names" />
+|-
+! A || B || C || D || E || F || G || H || J || K || L || M || N || O || P || Q || R || S || T || U || V || W || X || Y || —
+|-
+| colspan=2 style="background:#ccb0f4;" | January || colspan=2 style="background:#b0b0f4;" | February || colspan=2 style="background:#b0f4b0;" | March || colspan=2 style="background:#f4f4b0;" | April || colspan=2 style="background:#f4ccb0;" | May || colspan=2 style="background:#f4b0b0;" |June || colspan=2 style="background:#ccb0f4;" | July || colspan=2 style="background:#b0b0f4;" | August || colspan=2 style="background:#b0f4b0;" | September || colspan=2 style="background:#f4f4b0;" | October || colspan=2 style="background:#f4ccb0;" | November || colspan=2 style="background:#f4b0b0;" | December || style="background:#e2e2e2;" | —
+|-
+| style="background:#ccb0f4;" | 1–15 || style="background:#ccb0f4;" | 16–31 || style="background:#b0b0f4;" | 1–15 || style="background:#b0b0f4;" | 16–29 || style="background:#b0f4b0;" | 1–15 || style="background:#b0f4b0;" | 16–31 || style="background:#f4f4b0;" | 1–15 || style="background:#f4f4b0;" | 16–30 || style="background:#f4ccb0;" | 1–15 || style="background:#f4ccb0;" | 16–31 || style="background:#f4b0b0;" | 1–15 || style="background:#f4b0b0;" | 16–30 || style="background:#ccb0f4;" | 1–15 || style="background:#ccb0f4;" | 16–31 || style="background:#b0b0f4;" | 1–15 || style="background:#b0b0f4;" | 16–31 || style="background:#b0f4b0;" | 1–15 || style="background:#b0f4b0;" | 16–30 || style="background:#f4f4b0;" | 1–15 || style="background:#f4f4b0;" | 16–31 || style="background:#f4ccb0;" | 1–15 || style="background:#f4ccb0;" | 16–30 || style="background:#f4b0b0;" | 1–15 || style="background:#f4b0b0;" | 16–31 || style="background:#e2e2e2;" | —
+|-
+! colspan=25 style="background:#edf3fe; font-size: 0.85em;" | Second letter
+|-
+! A|| B|| C|| D|| E|| F|| G|| H|| J|| K|| L|| M|| N|| O|| P|| Q|| R|| S|| T|| U|| V|| W|| X|| Y|| Z
+|-
+| 1|| 2|| 3|| 4|| 5|| 6|| 7|| 8|| 9|| 10|| 11|| 12|| 13|| 14|| 15|| 16|| 17|| 18|| 19|| 20|| 21|| 22|| 23|| 24|| 25
+|}
+{| class="wikitable" style="margin: 22px auto 10px auto; text-align: center;"
+|-
+! colspan=15 | Subscript
+|-
+! none || 1 || 2 || 3 || 4 || 5 || 6 || 7 || 8 || 9 || 10 || 11 || 12 || ... || ''n''
+|-
+|| 0|| 25 || 50 || 75 || 100 || 125 || 150 || 175 || 200 || 225 || 250 || 275 || 300 || || 25''n''
+|}
+
+This scheme is now also used retrospectively for pre-1925 discoveries. For these, the first digit of the year is replaced by an A.<ref name="MPC-New-And-Old-Style-Designations"/> For example, '''A'''801 AA indicates the first object discovered in the first half of January 1801 ([[Ceres (dwarf planet)|1 Ceres]]).<ref name="jplssd-1">{{cite web
+  |title=JPL Small-Body Database Browser: 1 Ceres (A801 AA)
+  |url=https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=1&view=A
+  |access-date=3 October 2024}}</ref>
+
+=== Further explanations ===
+* During the first half-month of January 2014, the first minor planet identification was assigned the provisional designation {{mp|[[2014 AA]]}}. Then the assignment continued to the end of the cycle at {{mp|2014 AZ}}, which was in turn followed by the first identification of the second cycle, {{mp|2014 AA|1}}. The assignment in this second cycle continued with {{mp|2014 AB|1}}, {{mp|2014 AC|1}}, {{mp|2014 AD|1}}... until {{mp|2014 AZ|1}}, and then was continued with {{mp|2014 AA|2}} the first item in the third cycle. With the beginning of a new half-month on 16 January 2014, the first letter changed to "B", and the series started with {{mp|2014 BA}}.
+* An idiosyncrasy of this system is that the second letter is listed before the number, even though the second letter is considered "least-significant". This is in contrast to most of the world's numbering systems. This idiosyncrasy is not seen, however, in the so-called [[#Packed designation|packed form]] (packed designation).
+* A [[#Packed designation|packed designation]] has no spaces. It may also use letters to codify for the designation's year and subscript number. It is frequently used in online and electronic documents. For example, the provisional designation {{mp|2007 TA|418}} is written as <code>K07Tf8A</code> in the packed form, where "K07" stands for the year 2007, and "f8" for the subscript number 418.
+* [[90377 Sedna]], a large trans-Neptunian object, had the provisional designation {{mp|2003 VB|12}}, meaning it was identified in the first half of November 2003 (as indicated by the letter "V"), and that it was the 302nd object identified during that time, as 12 cycles of 25 letters give 300, and the letter "B" is the second position in the current cycle.
+* [[#Survey designations|Survey designations]] do not follow the rules for new-style provisional designations.
+* For technical reasons, such as [[ASCII]] limitations, the numerical suffix is not always subscripted, but sometimes "flattened out", so that {{mp|1989 SG|1}} can also be written as {{mp|1989&nbsp;SG1}}.
+* A very busy half month was the second half of January 2015 (letter "B"), which saw a total of 15,502 new minor planet identifications {{asof|2025|November|lc=y}}. One of the last assignments in this period was {{mp|2015 BB|620}} and corresponds to the 15,502nd position in the sequence.<ref name="MPC-Provisional-Designations" /><ref name=":0">{{Cite web |title=IAU Minor Planet Center |url=https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2015+BB620 |access-date=2025-11-19 |website=minorplanetcenter.net}}</ref>
+
+===Effective numbering limit===
+Because of the limits of the [[#packed designation]], which is the format used in databases, the number of provisional designations was effectively capped at 15,500 per half-month until 2025. This corresponded to an upper limit in the index of 619. January 2015 exceeded this limit; the last assignable designation was {{mp|2015 BZ|619}} (the 15,500th object). 
+The [[Vera Rubin LSST]] was expected to find a quarter million minor planets in its most productive months, far beyond the capacity of the packed notation. The MPC therefore developed an extended packed notation, which has allowed them to assign higher provisional designations.<ref>New packed provisional designations. [https://minorplanetcenter.net/media/newsletters/MPC_Newsletter_Oct2023.pdf Minor Planet Center Newsletter: October 2023.] Accessed 2026-03-31.</ref>
+The first provisional designations beyond the new limit were announced in November 2025: {{mp|2015 BA|620}} and {{mp|2015 BB|620}}.
+
+=== <span class="anchor" id="PLS designations"></span> Survey designations ===
+{{For|the packed notation|#Packed survey designations}}
+
+Minor planets discovered during the [[Palomar–Leiden survey]] and three subsequent Trojan-campaigns, which altogether discovered more than 4,000 asteroids and Jupiter trojans between 1960 and 1977,<ref name="MPC-discoverers" /> have custom designations that consist of a number (order in the survey) followed by a space and one of the following identifiers:<ref name="MPC-New-And-Old-Style-Designations" /><ref name="IPA-minor-planet-names" />
+* '''P-L'''&nbsp;&nbsp;Palomar–Leiden survey (1960–1970)
+* '''T-1'''&nbsp;&nbsp;Palomar–Leiden Trojan survey (1971)
+* '''T-2'''&nbsp;&nbsp;Palomar–Leiden Trojan survey (1973)
+* '''T-3'''&nbsp;&nbsp;Palomar–Leiden Trojan survey (1977)
+
+For example, the asteroid [[6344 P-L]] is the 6344th minor planet in the original Palomar–Leiden survey, while the asteroid [[20936 Nemrut Dagi|4835 T-1]] (now 20936 Nemrut Dagi) was discovered during the first Trojan-campaign. The majority of these bodies have since been assigned a number and many are already named.
+
+=== Historical designations ===
+{{more|Astronomical symbol#Symbols for asteroids|Astronomical symbol#Symbols for trans-Neptunian objects}}
+The first four [[minor planet]]s were discovered in the early 19th century, after which there was a lengthy gap before the discovery of the fifth. Astronomers initially had no reason to believe that there would be countless thousands of minor planets, and so assigned a [[Astronomical symbol#Symbols for dwarf planets and asteroids|planetary symbol]] to each new discovery, in the tradition of the symbols used for the major planets. For example, [[Ceres (dwarf planet)|1 Ceres]] was assigned a stylized sickle (⚳), [[2 Pallas]] a stylized lance or spear (⚴), [[3 Juno]] a scepter (⚵), and [[4 Vesta]] an altar with a sacred fire ([[File:Vesta symbol (original, fixed width).svg|🝷]]).<ref name="USNO-Naming-History" /> All had various graphic forms, some of considerable complexity.
+
+It soon became apparent, though, that continuing to assign pictorial symbols was impractical when the number of known minor planets was in the dozens. [[Johann Franz Encke]] introduced a new system in the ''Berliner Astronomisches Jahrbuch'' (BAJ) for 1854, published in 1851, in which he used numbered planetary disks as symbols. Encke's system began the numbering with Astraea, which was given the numbered symbol ①, and went through Eunomia with ⑪, while Ceres, Pallas, Juno and Vesta continued to be denoted by the original symbols ⚳ ⚴ ⚵ [[File:Vesta symbol (original, fixed width).svg|🝷]], but in the following year's BAJ, the numbering was reset to start with Ceres, so that Astraea's symbol was changed to ⑤.
+
+The new system found popularity among astronomers, and since then, the permanent designation of a minor planet is a number indicating its order of discovery. Even after the adoption of this system, though, several more minor planets received pictorial symbols, including [[File:Bellona symbol (fixed width).svg|𜻎]] for [[28 Bellona]] (the morning star and lance of Mars's martial sister);<ref>{{cite web|url=http://adsbit.harvard.edu/cgi-bin/nph-iarticle_query?1854AN.....38..143 |title=1854AN 38..143 Page 143/144 |publisher=Adsbit.harvard.edu |access-date=2014-06-13}}</ref> [[File:Leukothea symbol (fixed width).svg|𜻐]] for [[35 Leukothea]] (an ancient lighthouse);<ref>{{cite web|url=http://adsbit.harvard.edu/cgi-bin/nph-iarticle_query?1855AN.....40..373K |title=1855AN 40..373K Page 373/374 |publisher=Adsbit.harvard.edu |access-date=2014-06-13}}</ref> and [[File:Fides symbol (fixed width).svg|✝]] for [[37 Fides]] (a Latin cross).<ref>[http://adsbit.harvard.edu/cgi-bin/nph-iarticle_query?1856AN.....42..107L]{{dead link|date=June 2014}}</ref> (See [[Astronomical_symbols#Asteroid_table]] for more.)
+
+[[134340 Pluto]] is an exception: it received a graphical symbol with significant astronomical use (♇), because it was considered a major planet upon discovery, and did not receive a minor-planet number until 2006.
+
+Graphical symbols continue to be used for some minor planets, and assigned for some recently discovered larger ones, mostly by astrologers (see [[astronomical symbol]] and [[astrological symbol]]). Three [[centaur (small Solar System body)|centaurs]] – [[2060 Chiron]], [[5145 Pholus]], and [[7066 Nessus]] – and the largest trans-Neptunian objects – [[50000 Quaoar]], [[90377 Sedna]], [[90482 Orcus]], [[136108 Haumea]], [[136199 Eris]], [[136472 Makemake]], and [[225088 Gonggong]] – have relatively standard symbols among astrologers: the symbols for Haumea, Makemake, and Eris have even been occasionally used in astronomy.<ref name=DP>{{cite web |url= https://www.jpl.nasa.gov/infographics/what-is-a-dwarf-planet |author= JPL/NASA |date= April 22, 2015  |website= Jet Propulsion Laboratory |title= What is a Dwarf Planet? |accessdate= 2021-09-24}}</ref> However, such symbols are generally not in use among astronomers.<ref name=miller>{{cite web|url=https://www.unicode.org/L2/L2021/21224-dwarf-planet-syms.pdf|title=Unicode request for dwarf-planet symbols|last=Miller|first=Kirk|date=26 October 2021|website=unicode.org}}</ref>
+
+=== Genesis of the current system ===
+
+Several different notation and symbolic schemes were used during the latter half of the nineteenth century, but the present form first appeared in the journal ''[[Astronomische Nachrichten]]'' (AN) in 1892. New numbers were assigned by the AN on receipt of a discovery announcement, and a [[Minor planet designation|permanent designation]] was then assigned once an orbit had been calculated for the new object.
+
+At first, the provisional designation consisted of the year of discovery followed by a letter indicating the sequence of the discovery, but omitting the letter I (historically, sometimes J was omitted instead). Under this scheme, [[333 Badenia]] was initially designated {{mp|1892 A}}, [[163 Erigone]] was {{mp|1892 B}}, etc. In 1893, though, increasing numbers of discoveries forced the revision of the system to use double letters instead, in the sequence AA, AB... AZ, BA and so on. The sequence of double letters was not restarted each year, so that {{mp|[[379 Huenna|1894 AQ]]}} followed {{mp|[[378 Holmia|1893 AP]]}} and so on. In 1916, the letters reached [[830 Petropolitana|ZZ]] and, rather than starting a series of triple-letter designations, the double-letter series was restarted with {{mp|[[831 Stateira|1916 AA]]}}.<ref name="MPC-New-And-Old-Style-Designations" />
+
+Because a considerable amount of time could sometimes elapse between exposing the photographic plates of an [[astronomical survey]] and actually spotting a small Solar System object on them (witness the story of [[Phoebe (moon)|Phoebe]]'s discovery), or even between the actual discovery and the delivery of the message (from some far-flung observatory) to the central authority, it became necessary to retrofit discoveries into the sequence — to this day, discoveries are still dated based on when the images were taken, and not on when a human realised they were looking at something new. In the double-letter scheme, this was not generally possible once designations had been assigned in a subsequent year. The scheme used to get around this problem was rather clumsy and used a designation consisting of the year and a lower-case letter in a manner similar to the old provisional-designation scheme for comets. For example, {{mp|[[6484 Barthibbs|1915 a]]}} (note that there is a space between the year and the letter to distinguish this designation from the old-style comet designation [[C/1915 C1|1915a]], [[John E. Mellish|Mellish's]] first comet of 1915), [[886 Washingtonia|1917 b]]. In 1914 designations of the form year plus Greek letter were used in addition.
+
+=== Temporary minor planet designations ===
+
+Temporary designations are custom designations given by an observer or discovering observatory prior to the assignment of a provisional designation by the MPC.<ref name="MPC-Temp-Designations" /> These intricate designations were used prior to the [[Digital Age]], when communication was slow or even impossible (e.g. during WWI). The listed temporary designations by observatory or observer use uppercase and lowercase letters (<code>LETTER</code>, <code>letter</code>), digits, numbers and years, as well [[Roman numerals]] (<code>ROM</code>) and [[Greek letters]] (<code>greek</code>).<ref name="MPC-Temp-Designations" />
+
+{| class="wikitable" style="font-size: 0.9em;"
+! Observatory !! Temp. designation !! Examples
+|-
+| rowspan="2" | [[Algiers Observatory|Algiers Obs.]] || Alger <code>LETTER</code> || Alger A, Alger CM
+|-
+| Alg <code>LETTER</code> || Alg A, Alg CM
+|-
+| rowspan="2" | Alma-Ata || Alma-Ata [Nr.] <code>number</code> || Alma-Ata Nr. 1
+|-
+| <code>year</code> A <code>number</code> || 1952 A1, A1
+|-
+| rowspan="4" | Arequipa || Arequipa <code>letter</code> || Arequipa a
+|-
+| Areq <code>letter</code> || Areq a
+|-
+| Arequipa <code>number</code> || Arequipa 17
+|-
+| Areq <code>number</code> || Areq 17
+|-
+| rowspan="2" | [[Belgrade Observatory|Belgrade Obs.]] || <code>year</code> <code>letter</code> [(Beograd)] || 1956 x (Beograd), 1956 x
+|-
+| <code>letter</code> || x
+|-
+| rowspan="1" | [[Lowell Observatory|Lowell Obs.]]<br />{{small|(Flagstaff)}} || A <code>number</code> || A0, A7
+|-
+| rowspan="4" | [[Heidelberg Observatory|Heidelberg Obs.]] (director [[Max Wolf]]) || Wolf [Nr.] <code>number</code> || Wolf Nr. 18, Wolf 18
+|-
+| Wolf <code>letter</code> || Wolf u
+|-
+| Wolf <code>greek</code> || Wolf alpha
+|-
+| Heid <code>number</code> || Heid 1, Heid 234
+|-
+| rowspan="3" | [[Johannesburg Observatory|Johannesburg Obs.]] || <code>LETTER</code> || A, E
+|-
+| G <code>number</code> || G 1, G 21
+|-
+| T <code>number</code> || T 9, T 16
+|-
+| rowspan="2" | Kyoto-Kwasan || <code>number</code> || 1, 6
+|-
+| <code>letter</code> || d
+|-
+| rowspan="2" | [[La Plata Astronomical Observatory|La Plata Obs.]] || [La Plata] <code>year</code> <code>ROM</code> || La Plata 1951 I, 1951 I
+|-
+| [La Plata] <code>year</code> <code>LETTER</code> || La Plata 1950 G, 1950 G
+|-
+| rowspan="1" | Lick || [Asteroid] <code>LETTER</code> || Asteroid B, B
+|-
+| rowspan="2" | [[Mount Wilson Observatory|Mount Wilson Obs.]] || [Asteroid] <code>LETTER</code> || Asteroid A, A
+|-
+| <code>LETTER</code> || D
+|-
+| rowspan="2" | [[Purple Mountain Observatory|Purple Mountain Obs.]]<br />{{small|(Nanking)}} || P.O. <code>number</code> || P.O. 32, P.O. 189
+|-
+| PO <code>number</code> || PO 32, PO 189
+|-
+| rowspan="2" | [[Crimean Astrophysical Observatory|Crimean Astrophysical Obs.]]<br />{{small|(Nauchnij)}} || N <code>number</code> || N1
+|-
+| K <code>number</code> || K1, K3423
+|-
+| rowspan="3" | [[Simeiz Observatory|Simeiz Obs.]] || [1942] SIGMA K <code>number</code> || 1942 SIGMA K1, SIGMA K1
+|-
+| [1942] SIG K <code>number</code> || 1942 SIG K1, SIG K1
+|-
+| sigma <code>number</code> || sigma 1, sigma 229
+|-
+| rowspan="1" | Taunton Obs. || Taunton <code>digit</code> || Taunton 83
+|-
+| rowspan="4" | Tokyo-Mitaka || Tokyo <code>LETTER</code> || Tokyo B
+|-
+| Tokyo <code>letter</code> || Tokyo b
+|-
+| Tokyo <code>number</code> || Tokyo 20
+|-
+| Tokyo <code>year</code> <code>LETTER</code> || Tokyo 1954 D
+|-
+| rowspan="1" | [[Turku Observatory|Turku Obs.]] || T- <code>number</code> || T-1, T-774
+|-
+| rowspan="3" | [[Uccle Observatory|Uccle Obs.]] || <code>letter</code> [(Uccle)] || p (Uccle), p
+|-
+| <code>letter</code> <code>number</code> [(Uccle)] || x2 (Uccle), x2
+|-
+| [ <code>year</code>] U <code>number</code> || 1945 U 12, U 12
+|-
+| rowspan="1" | Washington || <code>year</code> W <code>digit</code> || 1917 W 15, 1923 W 21
+|-
+| rowspan="2" | [[Yerkes Observatory|Yerkes Obs.]] || Y.O. <code>number</code> || Y.O. 23
+|-
+| YO <code>number</code> || YO 23
+|}
+
+=== Traces in the permanent name ===
+In some cases the provisional designation may carry over into the permanent name. For example, the asteroid [[572 Rebekka]] had had the provisional designation 1905 RB, and similarly with the subsequently numbered asteroids [[573 Recha]] (1905 RC), [[574 Reginhild]] (1905 RD), [[575 Renate]] (1905 RE), [[577 Rhea]] (1905 RH), [[579 Sidonia]] (1905 SD) and [[580 Selene]] (1905 SE). This pattern appeared sporadically over the next few years' discoveries up to [[769 Tatjana]] (1913 TA; see [[Meanings of minor-planet names: 1–1000]]) and occasionally later.<ref>{{cite book|title=Dictionary of Minor Planet Names|last=Schmadel|first=Lutz D.|publisher=[[Springer Berlin Heidelberg]]|page=94|date=1999|edition=4|chapter = (580) Selene}}</ref> In 2025 it appeared again when the IAU named the largest unnamed numbered trans-Neptunian objects [[208996 Achlys]] (2003 AZ<sub>84</sub>), [[55565 Aya]] (2002 AW<sub>197</sub>), [[90568 Goibniu]] (2004 GV<sub>9</sub>), [[307261 Máni]] (2002 MS<sub>4</sub>), [[145452 Ritona]] (2005 RN<sub>43</sub>), [[145451 Rumina]] (2005 RM<sub>43</sub>), [[55637 Uni]] (2002 UX<sub>25</sub>) and [[78799 Xewioso]] (2002 XW<sub>93</sub>).{{cn|date=October 2025}} 
+
+There are hundreds if not thousands of such names. In recent years, the index sometimes plays a role, typically commemorating an anniversary date. Just among objects named by the [[Catalina Sky Survey]] in 2025, there are 22955 Tibees = {{mp|1999 TH|251}}, named after [[Toby Hendy]]; 147745 Novemberkelly = {{mp|2005 NK|67}}, after podcaster [[November Kelly]]; 175397 Oumousangaré = {{mp|2006 OS|6}}, after [[Oumou Sangaré]]; 180932 Luciegreen = {{mp|2005 LG|31}}, after [[Lucie Green]]; 227711 Dailyminorplanet = {{mp|2006 DP|114}}, after ''[[The Daily Minor Planet]]''; 262825 Dianearbus = {{mp|2007 AD|'''23'''}}, after [[Diane Arbus]] and the year of her birth, 1923; 331298 Eunicefoote = {{mp|2011 EN|'''19'''}}, after [[Eunice Newton Foote]] (born 1819); 346666 Knorozov = {{mp|2008 YK|'''22'''}}, after [[Yuri Knorozov]] (born 1922); 412536 Farquharson = {{mp|2014 MF|'''46'''}}, after [[Marian Farquharson]] (born 1846); 426524 Rainerhannig = {{mp|2013 RH|'''52'''}}, after [[Rainer Hannig]] (born 1952); and 543061 Ruthsager = {{mp|2013 RS|'''97'''}}, after [[Ruth Sager]] (died 1997). Also among names proposed by the Catalina Sky Survey and accepted that year, there is 508440 Lewishamilton = {{mp|2016 LH|'''7'''}} after [[Lewis Hamilton]], where the digit commemorates him being a seven-time Formula One world champion, and 17944 Lansbury = {{mp|1999 JF|7}}, after [[Angela Lansbury]], where the provisional designation connects her to the character she played on television, [[Jessica Fletcher]].<ref>Some of these are announced in the WGSN ''Bulletin'' 5: 28 (2025 December 1).[https://www.wgsbn-iau.org/files/Bulletins/V005/WGSBNBull_V005_028.pdf]</ref> A particularly indirect example is 284054 Keeling = {{mp|2005 CO|2}}, where the provisional designation is the chemical formula of [[carbon dioxide]], and the object is named after [[Charles Keeling]], who developed the first reliable instrument for measuring atmospheric carbon dioxide and who died in 2005, the year in the provisional designation.
+
+== Comets ==
+{{main|Naming of comets}}
+
+The system used for [[comet]]s was complex previous to 1995. Originally, the year was followed by a space and then a Roman numeral (indicating the sequence of discovery) in most cases, but difficulties always arose when an object needed to be placed between previous discoveries. For example, after Comet 1881 III and Comet 1881 IV might be reported, an object discovered in between the discovery dates but reported much later could not be designated "Comet 1881 III{{frac|1|2}}". More commonly comets were known by the discoverer's name and the year. An alternate scheme also listed comets in order of time of [[perihelion]] passage, using lower-case letters; thus "Comet Faye" (modern designation [[4P/Faye]]) was both [[Comet 1881 I]] (first comet to pass perihelion in 1881) and [[Comet 1880c]] (third comet to be discovered in 1880).
+
+The system since 1995 is similar to the provisional designation of minor planets.<ref>[http://www.minorplanetcenter.org/iau/lists/CometResolution.html Cometary Designation System]</ref> For comets, the provisional designation consists of the year of discovery, a space, ''one'' letter (unlike the minor planets with two) indicating the [[half-month]] of discovery within that year (A=first half of January, B=second half of January, etc. skipping I (to avoid confusion with the number 1 or the numeral I) and not reaching Z), and finally a number (not subscripted as with minor planets), indicating the sequence of discovery within the half-month. Thus, the eighth comet discovered in the second half of March 2006 would be given the provisional designation 2006 F8, whilst the tenth comet of late March would be 2006 F10.
+
+If a comet splits, its segments are given the same provisional designation with a suffixed letter A, B, C, ..., Z, AA, AB, AC...
+
+If an object is originally found asteroidal, and later develops a cometary tail, it retains its asteroidal designation. For example, minor planet 1954 PC turned out to be Comet Faye, and we thus have "4P/1954 PC" as one of the designations of said comet. Similarly, minor planet {{mpl|1999 RE|70}} was reclassified as a comet, and because it was discovered by [[LINEAR]], it is now known as [[176P/LINEAR]] (LINEAR 52) ''and'' [[(118401) LINEAR]].
+
+Provisional designations for comets are given condensed or "packed form" in the same manner as minor planets. 2006 F8, if a periodic comet, would be listed in the IAU Minor Planet Database as PK06F080. The last character is purposely a zero, as that allows comet and minor planet designations not to overlap.
+
+=== Periodic comets ===
+
+Comets are assigned one of four possible prefixes as a rough classification. The prefix "P" (as in, for example, [[P/1997 C1]], a.k.a. Comet Gehrels 4) designates a "periodic comet", one which has an orbital period of less than 200&nbsp;years or which has been observed during more than a single perihelion passage (e.g. [[153P/Ikeya–Zhang]], whose period is 367&nbsp;years). They receive a permanent number prefix after their second observed perihelion passage ''(see [[List of periodic comets]])''.<ref name="non-periodic">{{cite web |title=Cometary Designation System |publisher=[[Minor Planet Center]] |url=https://minorplanetcenter.net/iau/lists/CometResolution.html |access-date=2011-07-03 }}</ref>
+
+=== Non-periodic comets ===
+Comets which do not fulfill the "periodic" requirements receive the "C" prefix (e.g. [[C/2006 P1]], the Great Comet of 2007). Comets initially labeled as "non-periodic" may, however, switch to "P" if they later fulfill the requirements.
+
+Comets which have been lost or have disintegrated are prefixed "D" (e.g. [[D/1993 F2]], Comet Shoemaker–Levy 9).
+
+Finally, comets for which no reliable orbit could be calculated, but are known from historical records, are prefixed "X" as in, for example, [[X/1106 C1]]. ''(Also see [[List of non-periodic comets]] and [[List of hyperbolic comets]].)''
+
+== Satellites and rings of planets ==
+
+When satellites or [[planetary ring|rings]] are first discovered, they are given provisional designations such as "{{nowrap|S/2000 J 11}}" (the 11th new satellite of [[Jupiter]] discovered in 2000), "{{nowrap|S/2005 P 1}}" (the first new satellite of [[Pluto]] discovered in 2005), or "{{nowrap|R/2004 S 2}}" (the second new ring of [[Saturn]] discovered in 2004). The initial "S/" or "R/" stands for "satellite" or "ring", respectively, distinguishing the designation from the prefixes "C/", "D/", "P/", and "X/" used for [[#Comets|comet]]s. These designations are sometimes written as "{{nowrap|S/2005 P1}}", dropping the second space.
+
+The prefix "S/" indicates a natural satellite, and is followed by a year (using the year when the [[discovery image]] was acquired, not necessarily the date of discovery). A one-letter code written in upper case identifies the planet such as J and S for Jupiter and Saturn, respectively ''(see [[Astronomical naming conventions#Natural satellites|list of one-letter abbreviations]])'', and then a number identifies sequentially the observation. For example, [[Naiad (moon)|Naiad]], the innermost moon of Neptune, was at first designated "{{nowrap|S/1989 N 6}}". Later, once its existence and orbit were confirmed, it received its full designation, "{{nowrap|Neptune III Naiad}}".
+
+The [[Roman numeral designation|Roman numbering system]] arose with the very first discovery of natural satellites other than Earth's Moon: [[Galileo]] referred to the [[Galilean moons]] as '''I''' through '''IV''' (counting from Jupiter outward), in part to spite his rival [[Simon Marius]], who had proposed the names now adopted. Similar numbering schemes naturally arose with the discovery of moons around Saturn and Uranus. Although the numbers initially designated the moons in orbital sequence, new discoveries soon failed to conform with this scheme (e.g. "{{nowrap|Jupiter V}}" is [[Amalthea (moon)|Amalthea]], which orbits closer to Jupiter than does [[Io (moon)|Io]]). The unstated convention then became, at the close of the 19th century, that the numbers more or less reflected the order of discovery, except for prior historical exceptions ''(see the [[Timeline of discovery of Solar System planets and their natural satellites]])''. The convention has been extended to natural satellites of minor planets, such as "{{nowrap|[[(87) Sylvia I Romulus]]}}".
+
+=== Moons of minor planets ===
+
+Most [[minor-planet moon]]s do not receive a provisional designation; they remain undesignated, like the [[moon of 38628 Huya]]. Provisional designations are only given when there are observations showing the satellite as a distinct entity separate from the primary. In those cases, the provisional designation system follows that established for the satellites of the major planets. With minor planets, the planet letter code is replaced by the minor planet number in parentheses. Thus, the first observed moon of [[87 Sylvia]], discovered in 2001, was at first designated S/2001 (87) 1, later receiving its permanent designation of (87) Sylvia I Romulus. Where more than one moon has been discovered, Roman numerals specify the discovery sequence, so that Sylvia's second moon is designated (87) Sylvia II Remus.
+
+Since Pluto was reclassified in 2006, discoveries of Plutonian moons since then follow the minor-planet system: thus [[Nix (moon)|Nix]] and [[Hydra (moon)|Hydra]], discovered in 2005, were S/2005 P 2 and S/2005 P 1, but [[Kerberos (moon)|Kerberos]] and [[Styx (moon)|Styx]], discovered in 2011 and 2012 respectively, were S/2011 (134340) 1 and S/2012 (134340) 1. That said, there has been some unofficial use of the formats "S/2011 P 1" and "S/2012 P 1".<ref>[[Scott S. Sheppard]], [https://sites.google.com/carnegiescience.edu/sheppard/moons/plutomoons Pluto Moons]</ref><ref name="NewHorizons">''New Horizons'' news, Johns Hopkins University Applied Physics Laboratory, [http://pluto.jhuapl.edu/news_center/news/20110720.php "Fourth Moon Adds to Pluto's Appeal"] {{Webarchive|url=https://web.archive.org/web/20141113224845/http://pluto.jhuapl.edu/news_center/news/20110720.php |date=2014-11-13 }}, 20 July 2011</ref>
+
+== <span class="anchor" id="Packed form"></span> Packed designation ==
+
+Packed designations are used in online and electronic documents as well as databases.
+
+=== Packed minor planet designation ===
+
+The Orbit Database (MPCORB)<ref name="MPC-MPCORB" /> of the [[Minor Planet Center]] (MPC) uses the "packed form" to refer to all provisionally designated minor planets.<ref name="MPC-MPCORB-dataformats" /> The idiosyncrasy found in the new-style provisional designations no longer exists in this packed-notation system, as the second letter is now listed ''after'' the subscript number, or its equivalent 2-digit code. For an introduction on provisional minor planet designations in the "un-packed" form, see {{section link||New-style provisional designation}}.
+
+=== Provisional packed designations ===
+
+The system of packed provisional minor planet designations:<ref name="MPC-Packed-Provisional-Designations" />
+* uses exactly 7&nbsp;characters with no spaces for all designations
+* compacts 4&nbsp;digit years to a 3-character code, e.g. <code>2014</code> is written as <code>K14</code> ''(see tables below)''
+* converts all subscript numbers to a 2-character code (<code>00</code> is used when there is no following subscript, <code>99</code> is used for subscript 99, <code>A0</code> is used for subscript 100, and <code>A1</code> is used for 101)
+* the packed 2&nbsp;character subscript code is placed ''between'' the half-month letter and the second (discovery order) letter (e.g. {{mp|2016 EK|102}} has discovery order K{{sub|102}} so the last three characters for its packed form are <code>A2K</code>)
+
+Contrary to the new-style system, the letter "i" is used in the packed form both for the year and the numeric suffix.<ref name="MPC-Packed-Provisional-Designations" /> The compacting system provides upper and lowercase letters to encode up to 619&nbsp;"cycles". This means that 15,500&nbsp;designations ({{nowrap| {{=}} 619×25 + 25}}) within a half-month can be packed, which as of November 2025, only two objects have passed the limit: {{mp|2015 BA|620}} and {{mp|2015 BB|620}}.<ref name="MPC-Provisional-Designations" /><ref>{{Cite web |title=IAU Minor Planet Center |url=https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2015+BA620 |access-date=2025-11-19 |website=minorplanetcenter.net}}</ref><ref name=":0" /> 
+
+The [[Minor Planet Center]] has extended the packed designation in preparation of the [[Vera C. Rubin Observatory]], which is estimated to discover 250,000 objects will be discovered during its most productive months. With the new scheme, the 15,500th object and all prior ones will still have the usual packed designation (e.g. {{mp|2026 CZ|619}} will still be <code>K26Cz9Z</code>), but the 15,501st object and any following ones will have the new designation, in which the first character is a [[underscore]], the second character is a letter symbolizing the last two digits of the year of discovery (starting with 2010 as <code>A</code>, and ending with 2035 as <code>Z</code>; the scheme is not expected to last until 2035 though),{{clarify|date=June 2026}} the third character being the half month, and the next four being the order of designation after 15,500, using characters from 0 to 9, A to Z, then a to z.<ref name=":1">{{Cite web |title=IAU Minor Planet Center |url=https://www.minorplanetcenter.net/mpcops/documentation/provisional-designation-definition/#:~:text=We%20are%20the%20official%20body%20that%20deals,orbits%20of%20minor%20planets%20(asteroids)%20and%20comets. |access-date=2025-11-19 |website=www.minorplanetcenter.net}}</ref> 
+
+With this scheme, {{mp|2026 CA|620}} would be _QC0000, while the last designation possible for the first half of February would be {{mp|2026 CL|591673}} (the 14,791,836th object discovered in that half month), which would be _QCzzzz, but because of the large amount of objects needed to be discovered in one half-month to surpass this limit, this scheme appears to be sufficient. The only two objects that currently have this new designation are {{mp|2015 BA|620}} and {{mp|2015 BB|620}}, which are _FB0000 and _FB0001, respectively.<ref name=":1" />
+
+; Examples:
+{{Div col|colwidth=18em}}
+# {{mp|1995 XA}} is written as <code>J95X00A</code>
+# {{mp|1995 XL|1}} is written as <code>J95X01L</code>
+# {{mp|2016 EK|156}} is written as <code>K16EF6K</code>
+# {{mp|2007 TA|418}} is written as <code>K07Tf8A</code>
+{{div col end}}
+
+; Description
+# The year 1995 is compacted to <code>J95</code>. As it has no subscript number, <code>00</code> is used as placeholder instead, and directly placed after the half-month letter "X".
+# The year 1995 is compacted to <code>J95</code>. Subscript number "1" is padded to <code>01</code> to maintain the length of 7 characters, and placed after the first letter.
+# The year 2016 is compacted to <code>K16</code>. The subscript number "156" exceeds 2&nbsp;digits and is converted to <code>F6</code>, ''(see table below)''
+# The year 2007 is compacted to <code>K07</code>. The subscript number "418" exceeds 2&nbsp;digits and is converted to <code>f8</code>, ''(see table below)''
+
+; Conversion tables
+{| class="wikitable" style="margin: 20px; text-align: center; min-width: 50%;"
+! colspan=5 style="background:#edf3fe; font-size: 0.85em; text-align: left; padding-left: 100px;" | Compacting first two digits of year<ref name="MPC-Packed-Provisional-Designations" />
+|-
+! I || J || K || L || ...
+|-
+| 1800s || 1900s || 2000s || 2100s || ...
+|}
+
+{| class="wikitable" style="margin: 20px; text-align: center;"
+! colspan=18 style="background:#edf3fe; font-size: 0.85em; text-align: left; padding-left: 100px;" | Compacting 3-digit subscript numbers<ref name="MPC-Packed-Provisional-Designations" />
+|-
+! A || B || C || D || E || F || G || H || I || J || K || L || M || N || O || P || Q || R 
+|-
+| 100s || 110s || 120s || 130s || 140s || 150s || 160s || 170s || 180s || 190s || 200s || 210s || 220s || 230s || 240s || 250s || 260s || 270s 
+|-
+! S || T || U || V || W || X || Y || Z || a || b || c || d || e || f || g || h || i || j
+|-
+| 280s || 290s || 300s || 310s || 320s || 330s || 340s || 350s || 360s || 370s || 380s || 390s || 400s || 410s || 420s || 430s || 440s || 450s
+|-
+! k || l || m || n || o || p || q || r || s || t || u || v || w || x || y || z 
+|-
+| 460s || 470s || 480s || 490s || 500s || 510s || 520s || 530s || 540s || 550s || 560s || 570s || 580s || 590s || 600s || 610s 
+|}
+
+Comets follow the minor-planet scheme for their first four characters. The fifth and sixth characters encode the number. The seventh character is usually 0, unless it is a component of a split comet, in which case it encodes in lowercase the letter of the fragment.<ref name="MPC-Packed-Provisional-Designations" />
+
+; Examples:
+# 1995 A1 is written as <code>J95A010</code>
+# 1995 P1-B is written as <code>J95P01b</code> (i.e. fragment B of comet 1995 P1)
+# 2088 A103 is written as <code>K88AA30</code> (as the subscript number exceeds two digits and is converted according to the above table).
+
+There is also an extended form that adds five characters to the front. The fifth character is one of "C", "D", "P", or "X", according to the status of the comet. If the comet is periodic, then the first four characters are the periodic-comet number (padded to the left with zeroes); otherwise, they are blank.<ref name="MPC-Packed-Provisional-Designations" />
+
+Natural satellites use the format for comets, except that the last column is always 0.<ref name="MPC-Packed-Provisional-Designations" />
+
+=== Packed survey designations ===
+[[#Survey designations|Survey designations]] used during the [[Palomar–Leiden Survey]] (PLS) have a simpler packed form, as for example:<ref name="MPC-Provisional-Designations" /> 
+* {{mp|[[6344 P-L]]}} is written as <code>PLS6344</code>
+* {{mp|[[20936 Nemrut Dagi|4835 T-1]]}} is written as <code>T1S4835</code>
+* {{mp|1010 T-2}} is written as <code>T2S1010</code>
+* {{mp|4101 T-3}} is written as <code>T3S4101</code>
+
+Note that the survey designations are distinguished from provisional designations by having the letter <code>S</code> in the third character, which contains a decimal digit in provisional designations and permanent numbers.
+
+=== Permanent packed designations ===
+{{For|an introduction on permanent designations|Minor planet designation}}
+
+A packed form for [[Minor planet designation|permanent designations]] also exists (these are numbered minor planets, with or without a name). In this case, only the designation's number is used and converted to a 5-character string. The rest of the permanent designation is ignored. Minor planet numbers below 100,000 are simply zero-padded to 5&nbsp;digits from the left side. For minor planets between 100,000 and 619,999 inclusive, a single letter (A–Z and a–z) is used, similar as for the provisional subscript number ''(also see table above)'':<ref name="MPC-Packed-Provisional-Designations" />
+* <code>A</code> covers the number range 100,000–109,999
+* <code>B</code> covers the number range 110,000–119,999
+* <code>a</code> covers the number range 360,000–369,999
+* <code>z</code> covers the number range 610,000–619,999
+
+; Examples:
+* <code>00001</code> encodes [[1 Ceres]]
+* <code>99999</code> encodes {{LoMP|99999|(99999) 1981 FP}}
+* <code>A0000</code> encodes [[100000 Astronautica]] (as <code>A0</code>{{=}} 100K) 
+* <code>A9999</code> encodes {{LoMP|109999|{{mp|(109999) 2001 SZ|62}}}} (as <code>A9</code>{{=}} 109K)
+* <code>B0000</code> encodes {{LoMP|110000|{{mp|(110000) 2001 SM|63}}}} (as <code>B0</code>{{=}} 110K)
+* <code>G3693</code> encodes [[163693 Atira]] (as <code>G3</code>{{=}} 163K)
+* <code>Y2843</code> encodes [[342843 Davidbowie]] (as <code>Y2</code>{{=}} 342K)
+* <code>g0356</code> encodes [[420356 Praamžius]] (as <code>g0</code>{{=}} 420K)
+* <code>z9999</code> encodes {{LoMP|619999|{{mp|(619999) 2006 UP|363}}}} (as <code>z9</code>{{=}} 619K)
+
+For minor planets numbered 620,000 or higher, a tilde <code>"~"</code> is used as the first character. The subsequent 4 characters encoded in [[Base62]] (using 0–9, then A–Z, and a–z, in this specific order) are used to store the difference of the object's number minus 620,000. This extended system allows for the encoding of more than 15 million minor planet numbers. For example:<ref name="MPC-Packed-Provisional-Designations" />
+* {{LoMP|620000|{{mp|(620000) 2019 YS|4}}}} is represented as <code>~0000</code>
+*:620,000 − 620,000 {{=}} 0 {{=}} 0 × {{math|62<sup>3</sup>}} + 0 × {{math|62<sup>2</sup>}} + 0 × {{math|62<sup>1</sup>}} + 0 × {{math|62<sup>0</sup>}}
+* {{LoMP|620061|{{mp|(620061) 2006 UB|64}}}} is represented as <code>~000z</code>
+*:620,061 − 620,000 {{=}} 61 {{=}} 0 × {{math|62<sup>3</sup>}} + 0 × {{math|62<sup>2</sup>}} + 0 × {{math|62<sup>1</sup>}} + 61 × {{math|62<sup>0</sup>}}
+* (3140113) will be represented as <code>~AZaz</code>
+*:3,140,113 − 620,000 {{=}} 2,520,113 {{=}} 10 × {{math|62<sup>3</sup>}} + 35 × {{math|62<sup>2</sup>}} + 36 × {{math|62<sup>1</sup>}} + 61 × {{math|62<sup>0</sup>}}
+* (15396335) will be represented as <code>~zzzz</code>
+*:15,396,335 − 620,000 {{=}} 14,776,335 {{=}} 61 × {{math|62<sup>3</sup>}} + 61 × {{math|62<sup>2</sup>}} + 61 × {{math|62<sup>1</sup>}} + 61 × {{math|62<sup>0</sup>}}
+
+For comets, permanent designations only apply to periodic comets that are seen to return. The first four characters are the  number of the comet (left-padded with zeroes). The fifth character is "P", unless the periodic comet is lost or defunct, in which case it is "D".<ref name="MPC-Packed-Provisional-Designations" />
+
+For natural satellites, permanent packed designations take the form of the planet letter, then three digits containing the converted Roman numeral (left-padded with zeroes), and finally an "S". For example, Jupiter XIII [[Leda (moon)|Leda]] is <code>J013S</code>, and Neptune II [[Nereid (moon)|Nereid]] is <code>N002S</code>.<ref name="MPC-Packed-Provisional-Designations" />
+
+== See also ==
+* [[Minor-planet designation]]
+* [[Naming of moons]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name="MPC-Provisional-Designations">{{cite web
+  |title      = Provisional Designations – (statistics)
+  |work       = IAU Minor Planet Center
+  |url        = https://minorplanetcenter.net//iau/lists/Desigs.html
+  |date       = 23 May 2019
+  |access-date= 5 February 2020}}</ref>
+
+<ref name="MPC-Running-Tallies">{{cite web
+  |title      = Running Tallies – Minor Planets Discovered
+  |work       = IAU Minor Planet Center
+  |url        = https://www.minorplanetcenter.net/
+  |access-date= 5 February 2020}}</ref>
+
+<ref name="MPC-discoverers">{{cite web
+  |title      = Minor Planet Discoverers
+  |work       = Minor Planet Center
+  |url        = https://www.minorplanetcenter.net/iau/lists/MPDiscsNum.html
+  |date       = 28 December 2015
+  |access-date= 1 January 2016}}</ref>
+
+<ref name="MPC-New-And-Old-Style-Designations">{{cite web
+  |title      = New- And Old-Style Minor Planet Designations
+  |work       = IAU Minor Planet Center
+  |url        = https://www.minorplanetcenter.net/iau/info/DesDoc.html
+  |access-date= 5 January 2017}}</ref>
+
+<ref name="IPA-minor-planet-names">{{cite web
+  |title      = Minor Planet Names: Readme
+  |work       = Institute of Applied Astronomy of the Russian Academy of Sciences
+  |url        = http://www.ipa.nw.ru/PAGE/FUNDAMENTAL/LSBSS/engthelp.htm
+  |date       = 17 January 2013
+  |access-date= 5 April 2016
+  |archive-url= https://web.archive.org/web/20160416091124/http://www.ipa.nw.ru/PAGE/FUNDAMENTAL/LSBSS/engthelp.htm
+  |archive-date= 16 April 2016
+  |url-status = dead}}</ref>
+
+<ref name="MPC-Temp-Designations">{{cite web
+  |title      = Temporary Minor Planet Designations
+  |work       = IAU Minor Planet Center
+  |url        = https://www.minorplanetcenter.net/iau/info/TempDesDoc.html
+  |access-date= 5 January 2017}}</ref>
+
+
+
+<ref name="USNO-Naming-History">{{cite web
+  |title      = When Did the Asteroids Become Minor Planets?
+  |author     = J. Hilton
+  |work       = US Naval Observatory (USNO)
+  |date       = 2001
+  |url        = http://www.usno.navy.mil/USNO/astronomical-applications/astronomical-information-center/minor-planets
+  |archive-date= 13 November 2011
+  |url-status = dead
+  |archive-url= https://web.archive.org/web/20111113212301/http://www.usno.navy.mil/USNO/astronomical-applications/astronomical-information-center/minor-planets}}</ref>
+
+<ref name="MPC-Packed-Provisional-Designations">{{cite web
+  |title      = Packed Provisional and Permanent Designations
+  |work       = IAU Minor Planet Center
+  |url        = https://www.minorplanetcenter.net/iau/info/PackedDes.html
+  |access-date= 30 August 2021}}</ref>
+
+<ref name="MPC-MPCORB-dataformats">{{cite web
+  |title      = Export Format for Minor-Planet Orbits
+  |work       = IAU Minor Planet Center
+  |url        = https://www.minorplanetcenter.org/iau/info/MPOrbitFormat.html
+  |access-date= 8 January 2017}}</ref>
+
+<ref name="MPC-MPCORB">{{cite web
+  |title      = The MPC Orbit (MPCORB) Database
+  |work       = IAU Minor Planet Center
+  |url        = https://www.minorplanetcenter.net/iau/MPCORB.html
+  |access-date= 8 January 2017}}</ref>
+
+<ref name="MPC-statistics">{{cite web
+  |title      = Minor Planet Statistics – Orbits And Names
+  |publisher  = Minor Planet Center
+  |url        = https://www.minorplanetcenter.org/iau/lists/ArchiveStatistics.html
+  |date       = 10 July 2017
+  |access-date= 6 September 2017}}</ref>
+
+}} <!-- end of reflist -->
+
+{{Refbegin}}
+* {{cite journal
+ | author = Benjamin A. Gould
+ | author-link = Benjamin A. Gould
+ | title = On the symbolic notation of the asteroids | journal = Astronomical Journal
+ | volume = 2
+ | issue = 34
+ | page = 80
+ | date = 1852
+ | doi = 10.1086/100212
+ | bibcode=1852AJ......2...80G}}
+{{Refend}}
+
+== External links ==
+* [http://www.minorplanetcenter.org/iau/info/OldDesDoc.html New- And Old-Style Minor Planet Designations] (Minor Planet Center)
+
+{{DEFAULTSORT:Provisional Designation In Astronomy}}
+[[Category:Astronomical nomenclature]]
+[[Category:Comets]]
+[[Category:Minor planets]]
+[[Category:Moons]]
+[[Category:Planetary rings|*]]
+[[Category:Planetary satellite systems|*]]
+[[Category:Minor planet satellites|*]]

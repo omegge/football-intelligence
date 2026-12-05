@@ -1,6 +1,6 @@
 # U5 — "Every Asteroid That Passed Closer Than the Moon" senaryo taslağı
 
-Durum: veri + modeller + 12 test hazır (`hesap/u5_modeller.py`, `hesap/test_u5_modeller.py`, 12/12 GEÇTİ).
+Durum: veri + modeller + 20 test hazır (`hesap/u5_modeller.py`, `hesap/test_u5_modeller.py`, 20/20 GEÇTİ).
 Veri: NASA/JPL CAD, SBDB, Fireball, Sentry API'leri (erişim 2026-12-05T02:48Z). Kaynak dökümü: `hesap/referans/indirilen_u5/KAYNAKLAR.md`.
 Yükleme/yayın yok; her video ayrı açık onay ister.
 
@@ -35,7 +35,7 @@ Kayıt sayısı yıldan yıla patlıyor: 1990'larda on yılda 13, 2020'lerde 1.0
 | 2024 YR4 | çarpma olasılığı tepe %3,1 (18 Şub 2025), 23 Şub'da 2032 dışlandı | ÖLÇÜLDÜ | Wikipedia |
 | 2008 TC3 | önceden tahmin edilen ilk çarpma (7 Eki 2008) | ÖLÇÜLDÜ | Wikipedia |
 | Bilinen cisimlerin gelecek ≤ 1 LD geçişleri (2100'e kadar) | 71 | ÖLÇÜLDÜ | JPL CAD |
-| Sentry risk listesi | 2.265 cisim (erişim anı) | ÖLÇÜLDÜ | JPL Sentry |
+| Sentry risk listesi | 2.265 cisim; %98,6 < 1/1000; en yüksek 2010 RF12 ≈ 0,10 (≈7 m); ≥140 m hepsi < 1/1000; Torino > 0 yok | ÖLÇÜLDÜ | JPL Sentry, test GEÇTİ |
 
 **Yapılmayacak / veri yok:** hasar ve kayıp tahmini; kendi çarpma olasılığı hesabı; tüm kayıtlar için "kaç tanesi geçtikten sonra keşfedildi" oranı
 (her cisim için ayrı SBDB sorgusu gerekir; yalnızca örnek olaylar gösterilir).

@@ -1,6 +1,6 @@
 {
- "gecen": 16,
- "toplam": 16,
+ "gecen": 20,
+ "toplam": 20,
  "testler": [
   {
    "test": "Apophis 2029 yüzey uzaklığı vs Wikipedia 31.600 km",
@@ -68,6 +68,11 @@
    "detay": "Sentry 2265 cisim, 99942 yok"
   },
   {
+   "test": "Sentry: ≥140 m cisimlerin hepsinde olasılık < 1/1000, en yüksek olasılık küçük bir kayada, Torino hepsi 0",
+   "gecti": true,
+   "detay": "25 büyük cisim, en yüksek 5.7e-04; tepe 2010 RF12 0.103, 7 m; <1/1000 payı %98.6"
+  },
+  {
    "test": "Büyük (H≤22) 1 LD geçişlerin hepsinde SBDB ilk gözlem kaydı var",
    "gecti": true,
    "detay": "10 geçiş"
@@ -81,6 +86,21 @@
    "test": "H=22 → ≈140 m (yansıtıcılık 0,14; «potansiyel tehlikeli» tanımındaki 140 m)",
    "gecti": true,
    "detay": "141 m"
+  },
+  {
+   "test": "Ateş topları rastgele düşer: okyanus payı vs yüzey payı %70,8 (±2σ)",
+   "gecti": true,
+   "detay": "888 konum: %73.0 (beklenen %70,8 ± 3.1)"
+  },
+  {
+   "test": "Nokta-poligon: Ankara ve Sahra kara, Pasifik ve Atlas ortası okyanus",
+   "gecti": true,
+   "detay": "4/4 nokta doğru"
+  },
+  {
+   "test": "2000 öncesi 100 geçişin 97'si o anda görülmedi (geriye hesap)",
+   "gecti": true,
+   "detay": "o anda görülen: 1994 XM1, 1991 BA, 1994 ES1"
   }
  ]
 }

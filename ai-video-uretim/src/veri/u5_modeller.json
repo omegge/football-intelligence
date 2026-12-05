@@ -448,6 +448,22 @@
   "aciklama": "H ≤ 22 (yansıtıcılık 0,14 ile ≈ 140 m ve üstü) ve ≤ 1 Ay mesafesi, 1900–2100",
   "kaynak": "JPL CAD"
  },
+ "once2000": {
+  "deger": 100,
+  "sinif": "OLCUM",
+  "aciklama": "1900–1999 ≤1 LD geçişleri",
+  "kaynak": "JPL CAD"
+ },
+ "once2000_aninda": {
+  "deger": [
+   "1994 XM1",
+   "1991 BA",
+   "1994 ES1"
+  ],
+  "sinif": "OLCUM",
+  "aciklama": "SBDB ilk gözlemi geçiş gününde ya da önce olanlar",
+  "kaynak": "JPL SBDB first_obs"
+ },
  "buyuk_sonradan": {
   "deger": [
    "152680",
@@ -530,6 +546,53 @@
   "sinif": "OLCUM",
   "aciklama": "",
   "kaynak": "JPL CAD/SBDB"
+ },
+ "atestopu_konumlu": {
+  "deger": 888,
+  "sinif": "OLCUM",
+  "aciklama": "konumu verilmiş ateş topu kayıtları",
+  "kaynak": "JPL Fireball"
+ },
+ "atestopu_okyanus_payi": {
+  "deger": 0.73,
+  "sinif": "ANALITIK",
+  "aciklama": "Natural Earth 1:50m kara poligonlarıyla nokta-poligon testi",
+  "kaynak": "hesap"
+ },
+ "sentry_binde_bir_alti": {
+  "deger": 0.986,
+  "sinif": "ANALITIK",
+  "aciklama": "kümülatif olasılığı 1/1000'in altında olanların payı",
+  "kaynak": "JPL Sentry"
+ },
+ "sentry_en_yuksek": {
+  "deger": {
+   "ad": "2010 RF12",
+   "olasilik": 0.103,
+   "cap_m": 7,
+   "aralik": "2095-2122"
+  },
+  "sinif": "OLCUM",
+  "aciklama": "",
+  "kaynak": "JPL Sentry"
+ },
+ "sentry_buyuk_sayi": {
+  "deger": 25,
+  "sinif": "OLCUM",
+  "aciklama": "tahmini çapı ≥ 140 m olanlar",
+  "kaynak": "JPL Sentry"
+ },
+ "sentry_buyuk_en_yuksek": {
+  "deger": 0.00057,
+  "sinif": "OLCUM",
+  "aciklama": "",
+  "kaynak": "JPL Sentry"
+ },
+ "sentry_torino_sifir_ustu": {
+  "deger": 0,
+  "sinif": "OLCUM",
+  "aciklama": "Torino ölçeği > 0 olan cisim sayısı",
+  "kaynak": "JPL Sentry"
  },
  "apophis_sentryde": {
   "deger": false,

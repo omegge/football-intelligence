@@ -95,6 +95,44 @@ def kinetik_kt(cap_m, v_kms, rho=YOGUNLUK):
     return 0.5 * m * (v_kms * 1e3) ** 2 / KT_J
 
 
+# ---------------------------------------------------------------- ateş topu konumları
+OKYANUS_PAYI = 0.708             # Wikipedia "Earth": yüzeyin %70,8'i okyanus
+
+
+def _kara_poligonlari():
+    g = json.load(open(os.path.join(KOK, "public", "harita", "ne_50m_land.geojson")))  # Natural Earth 1:50m kara (kamu malı)
+    P = []
+    for f in g["features"]:
+        geo = f["geometry"]; cs = geo["coordinates"] if geo["type"] == "MultiPolygon" else [geo["coordinates"]]
+        for p in cs:
+            xs = [q[0] for q in p[0]]; ys = [q[1] for q in p[0]]
+            P.append((min(xs), max(xs), min(ys), max(ys), p[0], p[1:]))
+    return P
+
+
+def _halka_icinde(x, y, r):
+    c = False; j = len(r) - 1
+    for i in range(len(r)):
+        xi, yi = r[i]; xj, yj = r[j]
+        if (yi > y) != (yj > y) and x < (xj - xi) * (y - yi) / (yj - yi) + xi: c = not c
+        j = i
+    return c
+
+
+def kara_mi(lon, lat, P=None):
+    P = P or _kara_poligonlari()
+    return any(a <= lon <= b and c <= lat <= d and _halka_icinde(lon, lat, r) and not any(_halka_icinde(lon, lat, h) for h in hs) for a, b, c, d, r, hs in P)
+
+
+def atestopu_konumlari():
+    out = []
+    for x in tablo("fireball.json"):
+        if not (x["lat"] and x["lon"]): continue
+        la = float(x["lat"]) * (1 if x["lat-dir"] == "N" else -1); lo = float(x["lon"]) * (1 if x["lon-dir"] == "E" else -1)
+        out.append([round(lo, 1), round(la, 1), float(x["impact-e"]), int(x["date"][:4])])
+    return out
+
+
 # ---------------------------------------------------------------- veri özetleri
 def gecmis():
     r = tablo("cad_1LD_gecmis.json")
@@ -125,12 +163,21 @@ def hepsi():
     for des in ("2020 VT4", "2025 UC11", "2025 TF", "2020 QG", "2024 XA", "2008 TC3", "2019 MO", "99942", "2024 YR4"):
         try: olay[des] = sbdb(des)
         except Exception: pass
+    fk = atestopu_konumlari(); P = _kara_poligonlari()
+    kara_n = sum(kara_mi(x[0], x[1], P) for x in fk)
+    json.dump(fk, open(os.path.join(KOK, "src", "veri", "u5_atestopu.json"), "w"), separators=(",", ":"))
     s = yukle("sentry.json")
+    sm = max(s["data"], key=lambda x: float(x["ip"])); sb = [x for x in s["data"] if float(x["diameter"] or 0) >= 0.14]
     buyuk = []
     for x in tablo("cad_buyuk_005au.json"):
         km = float(x["dist"]) * AU_KM
         if km < LD_KM: buyuk.append(dict(ad=x["des"], tarih=x["cd"], yil=int(x["cd"][:4]), ld=round(km / LD_KM, 3), H=float(x["h"])))
     buyuk.sort(key=lambda x: x["tarih"][:4] + x["tarih"][4:])
+    AY = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
+    once2000 = [x for x in g if x["yil"] < 2000]; aninda = []
+    for x in once2000:
+        fo = json.load(open(os.path.join(VERI, "sbdb", x["des"].replace(" ", "_") + ".json")))["orbit"]["first_obs"]
+        if fo <= f'{x["cd"][:4]}-{AY[x["cd"][5:8]]:02d}-{x["cd"][9:11]}': aninda.append(x["des"])
     sonradan = []
     for x in buyuk:
         if x["yil"] >= 2027: continue
@@ -163,6 +210,8 @@ def hepsi():
         vt4_kesif_saat_sonra=D(15, "OLCUM", "ATLAS-MLO, en yakın geçişten 15 saat sonra", "Wikipedia 2020 VT4"),
         uc11_cap_m=D(yakin10[0]["cap_m"], "KABA", "H=34,06; yansıtıcılık 0,05–0,25", "hesap"),
         buyuk_1LD=D(buyuk, "OLCUM", "H ≤ 22 (yansıtıcılık 0,14 ile ≈ 140 m ve üstü) ve ≤ 1 Ay mesafesi, 1900–2100", "JPL CAD"),
+        once2000=D(len(once2000), "OLCUM", "1900–1999 ≤1 LD geçişleri", "JPL CAD"),
+        once2000_aninda=D(aninda, "OLCUM", "SBDB ilk gözlemi geçiş gününde ya da önce olanlar", "JPL SBDB first_obs"),
         buyuk_sonradan=D(sonradan, "OLCUM", "1900–2026 büyük geçişlerden ilk gözlemi geçişten SONRA olanlar", "JPL SBDB first_obs"),
         buyuk_1LD_gecmis_sayi=D(sum(1 for x in buyuk if x["yil"] < 2027), "OLCUM", "1900–2026", "JPL CAD"),
         buyuk_1LD_gelecek_sayi=D(sum(1 for x in buyuk if x["yil"] >= 2027), "OLCUM", "2027–2100", "JPL CAD"),
@@ -174,6 +223,13 @@ def hepsi():
         uc11_kesif_saat_once=D(7, "OLCUM", "", "Wikipedia 2025 UC11"),
         duende_saat_sonra=D(16, "OLCUM", "Chelyabinsk, 367943 Duende geçişinden 16 saat önce", "Wikipedia Asteroid impact prediction"),
         wn5_2028=D(dict(km=round(float(next(x for x in gel if x["des"] == "153814")["dist"]) * AU_KM), cap_km=0.932, tarih="2028-Jun-26"), "OLCUM", "", "JPL CAD/SBDB"),
+        atestopu_konumlu=D(len(fk), "OLCUM", "konumu verilmiş ateş topu kayıtları", "JPL Fireball"),
+        atestopu_okyanus_payi=D(round(1 - kara_n / len(fk), 3), "ANALITIK", "Natural Earth 1:50m kara poligonlarıyla nokta-poligon testi", "hesap"),
+        sentry_binde_bir_alti=D(round(sum(float(x["ip"]) < 1e-3 for x in s["data"]) / len(s["data"]), 3), "ANALITIK", "kümülatif olasılığı 1/1000'in altında olanların payı", "JPL Sentry"),
+        sentry_en_yuksek=D(dict(ad=sm["des"], olasilik=round(float(sm["ip"]), 3), cap_m=round(float(sm["diameter"]) * 1000), aralik=sm["range"]), "OLCUM", "", "JPL Sentry"),
+        sentry_buyuk_sayi=D(len(sb), "OLCUM", "tahmini çapı ≥ 140 m olanlar", "JPL Sentry"),
+        sentry_buyuk_en_yuksek=D(round(max(float(x["ip"]) for x in sb), 5), "OLCUM", "", "JPL Sentry"),
+        sentry_torino_sifir_ustu=D(sum(1 for x in s["data"] if x["ts_max"] not in ("0", None)), "OLCUM", "Torino ölçeği > 0 olan cisim sayısı", "JPL Sentry"),
         apophis_sentryde=D(any(x["des"] == "99942" for x in s["data"]), "OLCUM", "2021'de risk listesinden çıkarıldı (Wikipedia)", "JPL Sentry"),
     )
     json.dump(o, open(os.path.join(KOK, "src", "veri", "u5_modeller.json"), "w"), ensure_ascii=False, indent=1)
