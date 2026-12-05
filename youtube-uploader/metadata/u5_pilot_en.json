@@ -3,11 +3,21 @@
  "video": "ai-video-uretim/out/u5_pilot_en/u5_pilot_en_gercekci.mp4",
  "title": "1,669 Asteroids Passed Closer Than the Moon",
  "description": "NASA's Jet Propulsion Laboratory has recorded 1,669 asteroids passing closer than the Moon since 1900. In 2020, one passed 375 km above the Earth, about as high as the Space Station flies, and was found 15 hours later. The closest of all, in 2025, passed 228 km up. Chelyabinsk, 2013: about 18 m, 441 kilotons, unseen. Apophis, 13 April 2029: 340 m, 31,600 km up, will not hit.\n\nThe count keeps climbing, not because there are more asteroids, but because we are finally looking. Passes before 2000 were mostly calculated backwards from orbits found later (97 of 100).\n\nHow to read the labels: MEASURED = NASA/JPL record or published measurement · CALCULATED = closed-form physics from those records · ROUGH ESTIMATE = size range from brightness with unknown reflectivity (0.05–0.25).\n\nSources: NASA/JPL CNEOS APIs (Close-Approach Data, Small-Body Database, Fireball, Sentry), accessed 2026-12-05 02:48 UTC; Wikipedia (accessed 2026-12-05): 2020 VT4, 2025 UC11, Chelyabinsk meteor, 99942 Apophis. Earth imagery: NASA Blue Marble.\n\nProduction note: narration is synthetic (open-source Kokoro TTS); all visuals are computer-generated; music and sound effects were synthesised procedurally.",
- "tags": ["asteroid", "near earth asteroid", "asteroid close approach", "apophis", "chelyabinsk", "2020 VT4", "nasa data", "planetary defense"],
- "synthetic": "yes",
+ "tags": [
+  "asteroid",
+  "near earth asteroid",
+  "asteroid close approach",
+  "apophis",
+  "chelyabinsk",
+  "2020 VT4",
+  "nasa data",
+  "planetary defense"
+ ],
+ "synthetic": true,
  "_synthetic_gerekce": "Açılış sahnesinde NASA Blue Marble dokulu fotogerçekçi 3D Dünya var (kural 3). Olay gerçek ama sahne fotogerçekçi 3D; ihtiyatlı seçim. Kullanıcı 'no' derse değiştirilir.",
  "thumbnail": "ai-video-uretim/out/u5_pilot_paket/kucuk_resim_en.png",
  "privacy": "private",
  "language": "en",
- "category": "28"
+ "category_id": "28",
+ "audio_language": "en"
 }

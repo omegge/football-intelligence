@@ -19,7 +19,11 @@
 - `upload_youtube.py`: yükleme betiği. Token başka bir kanala aitse yüklemeyi reddeder; **bu kontrol kaldırılmaz**.
 - `get_token.py`: yalnızca kullanıcının Mac'inde çalışır, token üretir.
 - `KURULUM.md`: kurulum notu.
-- Durum: bu üç dosya kullanıcı tarafından ek olarak gönderildi ama bulut oturumuna ulaşmadı; depoya henüz eklenmedi.
+- Durum (2026-12-05): `upload_youtube.py` ve `get_token.py` depoda. `KURULUM.md` henüz gelmedi.
+- Bu oturumda sistem `python3` içinde google-api-python-client 2.202.0 ve google-auth 2.63.1 kurulu (paket yüklemeye gerek yok).
+- **Dikkat:** metadata JSON'da `synthetic` gerçek JSON boolean olmalı (`true`/`false`). Betik `bool(...)` uyguladığı için
+  `"no"` dizgesi `True` olur ve AI etiketini yanlışlıkla açar. Kategori anahtarı `category_id`.
+- Kuru çalışma: `python3 youtube-uploader/upload_youtube.py --file <video> --meta youtube-uploader/metadata/<id>.json --dry-run`
 
 ## Kimlik bilgileri
 - `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` yalnızca ortama **gizli değişken** olarak eklenir.
@@ -44,8 +48,7 @@
 - Kota: günde 100 yükleme; plan (haftada 1 uzun + 2–3 Shorts) bunun çok altında.
 
 ## Sıradaki adımlar
-1. `upload_youtube.py` depoya eklenecek, U5 pilotu için metadata JSON taslağı (`youtube-uploader/metadata/u5_pilot_en.json`)
-   hazır; `--dry-run` çıktısı betik gelince gösterilecek.
+1. Tamam: betik eklendi, U5 pilot metadata taslağı hazır, `--dry-run` başarılı (2026-12-05).
 2. Kullanıcı token'ı ekleyince tek bir private test yüklemesi yapılıp sonucu raporlanacak.
 
 ---
