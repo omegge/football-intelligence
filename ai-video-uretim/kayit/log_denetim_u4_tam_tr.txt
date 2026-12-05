@@ -104,7 +104,7 @@
 [GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.1 (1327 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u4_tam_tr/u4_tam_tr.srt
 [GEÇTİ ] goruntu — Video-ses süre uyumu: video 851.97 sn / ses 851.97 sn
-[UYARI ] goruntu — Siyah kare (>0,5 sn): [('88.5667', '90.6667'), ('94.6', '102'), ('104.367', '105.967'), ('108.067', '109.5'), ('173.2', '183.9')]
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('88.5667', '90.6667'), ('94.6', '105.967'), ('108.067', '109.5'), ('170.533', '183.9'), ('189.3', '190.567')]
 [UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['341.667', '364.767', '464.067', '470.467', '744.067']
 [GEÇTİ ] goruntu — Kare paftası: out/u4_tam_tr/pafta.jpg (gözle incelenmeli)
 [GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
