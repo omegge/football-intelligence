@@ -39,7 +39,7 @@
   "ad_en": "Energy conservation: JPL v_rel vs √(v∞²+2GM/r), all 1 LD records",
   "gecti": true,
   "detay": "1655 kayıt (14 kayıtta v∞ yok), en büyük fark %0.00",
-  "detay_en": "1655 records (14 records without v∞), largest difference %0.00"
+  "detay_en": "1655 records (14 records without v∞), largest difference 0.00%"
  },
  {
   "ad": "Ateş topu: ampirik formül vs JPL Chelyabinsk 441 kt",
@@ -95,7 +95,7 @@
   "ad_en": "Sentry: every ≥140 m object below 1 in 1,000; highest chance on a small rock; Torino all 0",
   "gecti": true,
   "detay": "25 büyük cisim, en yüksek 5.7e-04; tepe 2010 RF12 0.103, 7 m; <1/1000 payı %98.6",
-  "detay_en": "25 büyük cisim, en yüksek 5.7e-04; tepe 2010 RF12 0.103, 7 m; <1/1000 payı %98.6"
+  "detay_en": "25 large objects, highest 5.7e-04; top 2010 RF12 0.103, 7 m; <1/1000 share 98.6%"
  },
  {
   "ad": "Büyük (H≤22) 1 LD geçişlerin hepsinde SBDB ilk gözlem kaydı var",
@@ -123,7 +123,7 @@
   "ad_en": "Fireballs fall at random: ocean share vs 70.8% of surface (±2σ)",
   "gecti": true,
   "detay": "888 konum: %73.0 (beklenen %70,8 ± 3.1)",
-  "detay_en": "888 locations: %73.0 (expected %70,8 ± 3.1)"
+  "detay_en": "888 locations: 73.0% (expected 70.8% ± 3.1)"
  },
  {
   "ad": "Nokta-poligon: Ankara ve Sahra kara, Pasifik ve Atlas ortası okyanus",

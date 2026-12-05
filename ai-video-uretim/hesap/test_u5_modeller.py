@@ -75,7 +75,9 @@ gc = sum(x["gecti"] for x in SONUC)
 print(f"\n{gc}/{len(SONUC)} test geçti")
 kok = m.KOK
 json.dump(dict(gecen=gc, toplam=len(SONUC), testler=SONUC), open(os.path.join(kok, "hesap", "referans", "u5_model_testleri.json"), "w"), ensure_ascii=False, indent=1)
-en_d = lambda s: s.replace("yoğunluk 3300 kg/m³ varsayımı", "density 3,300 kg/m³ assumed").replace("kayıtta v∞ yok", "records without v∞").replace("kayıt", "records").replace("en büyük fark", "largest difference").replace("yaklaşma", "approach").replace("ilk gözlem", "first observation").replace("merkezden", "from centre").replace("cisim, 99942 yok", "objects, 99942 absent").replace(" geçiş", " passes").replace("konum:", "locations:").replace("beklenen", "expected").replace("nokta doğru", "points correct").replace("o anda görülen", "seen at the time")
+import re
+en_d0 = lambda s: s.replace("yoğunluk 3300 kg/m³ varsayımı", "density 3,300 kg/m³ assumed").replace("kayıtta v∞ yok", "records without v∞").replace("kayıt", "records").replace("en büyük fark", "largest difference").replace("yaklaşma", "approach").replace("ilk gözlem", "first observation").replace("merkezden", "from centre").replace("cisim, 99942 yok", "objects, 99942 absent").replace(" geçiş", " passes").replace("konum:", "locations:").replace("beklenen", "expected").replace("nokta doğru", "points correct").replace("o anda görülen", "seen at the time").replace("büyük cisim", "large objects").replace("en yüksek", "highest").replace("tepe", "top").replace("payı", "share").replace("70,8", "70.8")
+en_d = lambda s: re.sub(r"%(\d+(?:[.,]\d+)?)", r"\1%", en_d0(s))
 json.dump([dict(ad=x["test"], ad_en=EN.get(x["test"], x["test"]), gecti=x["gecti"], detay=x["detay"], detay_en=en_d(x["detay"])) for x in SONUC],
           open(os.path.join(kok, "src", "veri", "u5_testler.json"), "w"), ensure_ascii=False, indent=1)
 sys.exit(0 if gc == len(SONUC) else 1)

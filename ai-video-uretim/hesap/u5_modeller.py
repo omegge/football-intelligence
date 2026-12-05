@@ -174,10 +174,11 @@ def hepsi():
         if km < LD_KM: buyuk.append(dict(ad=x["des"], tarih=x["cd"], yil=int(x["cd"][:4]), ld=round(km / LD_KM, 3), H=float(x["h"])))
     buyuk.sort(key=lambda x: x["tarih"][:4] + x["tarih"][4:])
     AY = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
-    once2000 = [x for x in g if x["yil"] < 2000]; aninda = []
+    once2000 = [x for x in g if x["yil"] < 2000]; aninda = []; gk_liste = []
     for x in once2000:
         fo = json.load(open(os.path.join(VERI, "sbdb", x["des"].replace(" ", "_") + ".json")))["orbit"]["first_obs"]
         if fo <= f'{x["cd"][:4]}-{AY[x["cd"][5:8]]:02d}-{x["cd"][9:11]}': aninda.append(x["des"])
+        gk_liste.append([x["yil"], round(int(fo[:4]) + (int(fo[5:7]) - 1) / 12, 2), round(float(x["dist"]) * AU_KM / LD_KM, 3)])
     sonradan = []
     for x in buyuk:
         if x["yil"] >= 2027: continue
@@ -197,6 +198,9 @@ def hepsi():
         apophis_yuzey_km=D(round(apo_km - R_EKVATOR), "ANALITIK", "merkez − ekvator yarıçapı", "JPL CAD"),
         apophis_cap_km=D(0.34, "OLCUM", "JPL SBDB", "JPL SBDB"),
         geo_merkez_km=D(R_EKVATOR + REF_GEO_YUKSEKLIK, "ANALITIK", "", "Wikipedia"),
+        gelecek_liste=D(sorted([[round(int(x["cd"][:4]) + (AY[x["cd"][5:8]] - 1) / 12, 2), round(float(x["dist"]) * AU_KM / LD_KM, 3), float(x["h"])] for x in gel]), "OLCUM", "[yıl, uzaklık Ay mesafesi, H]", "JPL CAD"),
+        sentry_dagilim=D({str(k): sum(1 for x in s["data"] if math.floor(math.log10(float(x["ip"]))) == k) for k in range(-11, 0)}, "OLCUM", "log10(kümülatif olasılık) tabanına göre cisim sayısı", "JPL Sentry"),
+        sentry_buyuk_olasiliklar=D(sorted(float(x["ip"]) for x in sb), "OLCUM", "tahmini çapı ≥ 140 m olanların kümülatif olasılıkları", "JPL Sentry"),
         gelecek_1LD_sayisi=D(len(gel), "OLCUM", "2026-12-05 – 2100 arası, bilinen cisimler", "JPL CAD"),
         cel_carpma_kt=D(float(cel["impact-e"]), "OLCUM", cel["date"], "JPL Fireball"),
         cel_hiz_kms=D(float(cel["vel"]), "OLCUM", "", "JPL Fireball"),
@@ -211,6 +215,7 @@ def hepsi():
         uc11_cap_m=D(yakin10[0]["cap_m"], "KABA", "H=34,06; yansıtıcılık 0,05–0,25", "hesap"),
         buyuk_1LD=D(buyuk, "OLCUM", "H ≤ 22 (yansıtıcılık 0,14 ile ≈ 140 m ve üstü) ve ≤ 1 Ay mesafesi, 1900–2100", "JPL CAD"),
         once2000=D(len(once2000), "OLCUM", "1900–1999 ≤1 LD geçişleri", "JPL CAD"),
+        once2000_liste=D(sorted(gk_liste), "OLCUM", "[geçiş yılı, SBDB ilk gözlem yılı (ay kesri), uzaklık Ay mesafesi]", "JPL CAD + SBDB"),
         once2000_aninda=D(aninda, "OLCUM", "SBDB ilk gözlemi geçiş gününde ya da önce olanlar", "JPL SBDB first_obs"),
         buyuk_sonradan=D(sonradan, "OLCUM", "1900–2026 büyük geçişlerden ilk gözlemi geçişten SONRA olanlar", "JPL SBDB first_obs"),
         buyuk_1LD_gecmis_sayi=D(sum(1 for x in buyuk if x["yil"] < 2027), "OLCUM", "1900–2026", "JPL CAD"),

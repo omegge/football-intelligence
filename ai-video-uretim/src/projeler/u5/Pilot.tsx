@@ -6,6 +6,7 @@ import { Kunye } from "../../kit/hud";
 import { Zamanlama } from "../u1/ortak";
 import { ZamanBaglam } from "../u2/Sahneler";
 import { SAHNE_U5 } from "./Sahneler";
+import { SAHNE_U5_TAM } from "./Sahneler2";
 
 export type U5Props = { zamanlama: Zamanlama; altyazi: boolean };
 
@@ -14,13 +15,13 @@ export const u5Metadata: CalculateMetadataFunction<U5Props> = ({ props }) => ({
   fps: props.zamanlama.fps,
 });
 
-export const U5Pilot: React.FC<U5Props> = ({ zamanlama, altyazi }) => {
+export const U5Pilot: React.FC<U5Props & { tam?: boolean }> = ({ zamanlama, altyazi, tam = false }) => {
   const fps = zamanlama.fps;
   const tema = TEMALAR.olcum;
   return (
     <AbsoluteFill style={{ backgroundColor: tema.zemin }}>
       {zamanlama.bolumler.map((b) => {
-        const S = SAHNE_U5[b.sahne ?? b.id] ?? (() => null);
+        const S = (tam ? SAHNE_U5_TAM[b.sahne ?? b.id] : undefined) ?? SAHNE_U5[b.sahne ?? b.id] ?? (() => null);
         return (
           <Sequence key={b.id} from={Math.round(b.bas_sn * fps)} durationInFrames={Math.round(b.sure_sn * fps)} name={b.id}>
             <ZamanBaglam.Provider value={{ kelimeler: zamanlama.kelimeler, bas_sn: b.bas_sn, fps }}>
@@ -37,3 +38,5 @@ export const U5Pilot: React.FC<U5Props> = ({ zamanlama, altyazi }) => {
   );
 };
 
+
+export const U5Tam: React.FC<U5Props> = (p) => <U5Pilot {...p} tam />;
