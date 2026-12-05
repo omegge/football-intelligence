@@ -1,0 +1,180 @@
+{{Short description|Project to discover comets, asteroids, and near-Earth objects}}
+{{Infobox astronomical survey}}
+{| class="wikitable floatright" style="font-size: 0.9em; width: 270px;"
+|+ [[Minor planet]]s discovered: 25602<ref name="MPC-Discoverers" />
+|-
+| ''see {{section link||List of discovered minor planets}}''
+|}
+
+'''Catalina Sky Survey''' ('''CSS'''; [[List of observatory codes|obs. codes]]: [[IAU code#703|703]] and [[List of observatory codes#G96|G96]]) is an [[astronomical survey]] to discover [[comet]]s and [[asteroid]]s. It is conducted at the [[Steward Observatory]]'s [[Catalina Station]], located near [[Tucson, Arizona]], in the United States.
+
+The Catalina Sky Survey (CSS) is an astronomical survey conducted at the Steward Observatory's Catalina Station near Tucson, Arizona, United States. It searches primarily for near‑Earth objects (NEOs), including potentially hazardous asteroids and comets, in support of NASA's Near‑Earth Object Observations Program and a 1998 Congressional directive to identify large Earth‑crossing bodies. The survey uses three telescopes on Mount Lemmon and Mount Bigelow: a 1.5‑meter telescope (MPC code G96), a 0.68‑meter Schmidt telescope (MPC code 703), and a 1‑meter follow‑up telescope (MPC code I52), which together scan large areas of the sky each night to detect faint, moving minor planets. Since 2005 CSS has been the most prolific NEO‑discovery program, credited with the detection of over 25,000 minor planets and a large fraction of the known near‑Earth asteroid population.
+
+== Mission ==
+[[File:NEA by survey.png|thumb|300px|Number of [[near-Earth object|NEO]]s detected by various projects:
+{| style="width: 100%; margin-bottom: 8px;"
+|-
+| valign=top width=40% |
+{{legend2|#0000FF|border=1px solid #0000B3|[[LINEAR]]}}<br />
+{{legend2|#FFA500|border=1px solid #B37400|[[Near Earth Asteroid Tracking|NEAT]]}}<br />
+{{legend2|#FF0000|border=1px solid #800000|[[Spacewatch]]}}<br />
+{{legend2|#FFFF00|border=1px solid #B3B300|[[LONEOS]]}}
+| valign=top |
+{{legend2|#008B00|border=1px solid #003D00|CSS}}<br />
+{{legend2|#FF00FF|border=1px solid #390052|[[Pan-STARRS]]}}<br />
+{{legend2|#00CCCC|border=1px solid #333|[[NEOWISE]]}}<br />
+{{legend2|#993300|border=1px solid #333|All others}}
+|}
+]]
+
+The NEO Observations Program is a result of a United States 1998 congressional directive to [[NASA]] to begin a program to identify objects {{convert|1|km|mi|abbr=off|sp=us}} or larger to a confidence level of 90% or better. The Catalina Sky Survey, located at the [[Mount Lemmon Observatory]] in the [[Catalina Mountains]] north of [[Tucson]], carries out searches for near-earth objects (NEOs), contributing to the congressionally-mandated goal.
+
+In addition to identifying impact risks, the project also obtains other scientific information, including: improving the known population distribution in the main belt, finding the cometary distribution at larger [[perihelion]] distances, determining the distribution of NEOs as a product of collisional history and transport to the [[inner Solar System]], and identifying potential targets for flight projects.
+
+== Techniques ==
+The Catalina Sky Survey (CSS) uses three telescopes, a {{convert|1.5|m|in|sp=us|adj=on}} f/1.6 telescope on the peak of [[Mount Lemmon]] (MPC code G96), a {{convert|68|cm|in|round=0.5|abbr=on|adj=on}} f/1.7 [[Schmidt camera|Schmidt]] telescope near [[Mount Bigelow (Arizona)|Mount Bigelow]] (MPC code 703), and a {{convert|1|m|in|sp=us|adj=on}} f/2.6 follow-up telescope also on [[Mount Lemmon]] (MPC code I52). The three telescopes are located in the [[Santa Catalina Mountains]] near Tucson, Arizona. The CSS southern hemisphere counterpart, the [[Siding Spring Survey]] (SSS), used a {{convert|0.5|m|in|sp=us|adj=on}} f/3 [[Uppsala Southern Schmidt Telescope|Uppsala Schmidt telescope]] at [[Siding Spring Observatory]] in Australia. The 1.5-meter and 68-cm survey telescopes use identical, [[Thermoelectric cooling|thermo-electrically cooled]] cameras and common software written by the CSS team. The cameras are cooled to approximately {{convert|-100|°C|°F|abbr=on}} so their [[Dark current (physics)|dark current]] is about 1 electron per hour. These 10,560×10,560-pixel cameras provide a [[field of view]] of 5 square degrees with the 1.5-m telescope and nearly 20 square degrees with the Catalina Schmidt. Nominal [[Exposure (photography)|exposures]] are 30 seconds and the 1.5-m can reach objects fainter than 21.5 [[UBV photometric system|V]] in that time.<ref>{{cite web|url=http://tech.groups.yahoo.com/group/mpml/message/23792|title=Last night at G96 I have very good conditions, high transparency and sub-arcsecond seeing and for at least one NEO candidate at 21.8 V|website=yahoo.com|access-date=5 April 2018}}{{dead link|date=December 2023|bot=medic}}{{cbignore|bot=medic}}</ref> The 1-meter follow-up telescope uses a 2000×2000-pixel CCD detector which provides a [[field of view]] of 0.3 square degrees. Starting in 2019, CSS started using the {{convert|1.54|m|in|sp=us|adj=on}} Kuiper telescope situated on Mt. Bigelow for targeted follow-up for 7–12 nights per lunation.
+
+CSS typically operates every clear night with the exception of a few nights centered on the [[full moon]]. The southern hemispheres' SSS in Australia ended in 2013 after funding was discontinued.<ref name=guard-closure>{{cite news |last1=Safi|first1=Michael |title=Earth at risk after cuts close comet-spotting program, scientists warn |url=https://www.theguardian.com/science/2014/oct/20/funding-cuts-leave-earth-with-blind-spot-for-potentially-catastrophic-comets |access-date=25 November 2015 |work=[[The Guardian]] |date=20 October 2014}}</ref>
+
+== Discoveries ==
+
+In 2005, CSS became the most prolific NEO survey, surpassing [[Lincoln Near-Earth Asteroid Research]] (LINEAR) in total number of NEOs and potentially hazardous asteroids discovered each year since. As of 2020, the Catalina Sky Survey is responsible for the discovery of 47% of the total known NEO population.<ref>[http://neo.jpl.nasa.gov/stats/ NEO discovery statistics] {{Webarchive|url=https://web.archive.org/web/20170403231111/http://neo.jpl.nasa.gov/stats/ |date=2017-04-03 }} from JPL.
+ Shows the number of asteroids of various types (potentially hazardous, size > 1 km, etc.) that different programs have discovered, by year.</ref>
+
+=== Notable discoveries ===
+{| class="wikitable"
+|-
+! Minor planet !! Discovery date !! Description
+|-
+| {{mpl|2006 JY|26}}
+| May 6, 2006
+| Nearly missed the [[Moon]] and the [[Earth]] on May 9–10, 2006, and may impact the Earth on May 3, 2073.<ref name=impact>{{cite web
+ |date=September 15, 2011
+ |title=2006 JY26 Earth Impact Risk Summary
+ |publisher=NASA/JPL Near-Earth Object Program Office
+ |author=Steve Chesley, Paul Chodas and Don Yeomans
+ |url=http://neo.jpl.nasa.gov/risk/2006jy26.html
+ |access-date=2013-05-11
+ |archive-date=2016-12-15
+ |archive-url=https://web.archive.org/web/20161215193546/http://neo.jpl.nasa.gov/risk/2006jy26.html
+ |url-status=dead
+ }}</ref>
+|-
+| {{mpl|2007 WD|5}}
+| November 20, 2007
+| Nearly missed [[Mars]] on January 9, 2008 <ref>{{cite web|title=Catalina Sky Survey Discovers Space Rock That Could Hit Mars|url=http://uanews.org/node/17415|archive-url=https://web.archive.org/web/20080510115105/http://uanews.org/node/17415|url-status=usurped|archive-date=May 10, 2008|access-date=2007-12-22}}</ref><ref name=NEO0109>{{cite web
+ |date=January 9, 2008
+ |title=2007 WD5 Mars Collision Effectively Ruled Out – Impact Odds now 1 in 10,000
+ |publisher=NASA/JPL Near-Earth Object Program Office
+ |author=Steve Chesley, Paul Chodas and Don Yeomans
+ |url=http://neo.jpl.nasa.gov/news/news156.html
+ |access-date=2008-01-09
+ |archive-date=2008-01-11
+ |archive-url=https://web.archive.org/web/20080111142119/http://neo.jpl.nasa.gov/news/news156.html
+ |url-status=dead
+ }}</ref>
+|-
+| {{mpl|2008 TC|3}}
+| October 6, 2008
+| Struck Earth on October 7, 2008 <ref>{{cite news|title=Asteroid to be harmless fireball over Earth|publisher=[[CNN]]|url=http://www.cnn.com/2008/TECH/space/10/06/asteroid.fireball/index.html|access-date=2008-10-07 | date=October 6, 2008}}</ref>
+|-
+| {{mpl|2012 XE|133}}
+| December 12, 2012
+| Currently a temporary [[co-orbital]] of [[Venus]].<ref name=dynamics>{{Cite journal | title=Asteroid 2012 XE133, a transient companion to Venus |first1=Carlos |last1=de la Fuente Marcos |last2=de la Fuente Marcos |first2=Raúl |journal=[[Monthly Notices of the Royal Astronomical Society]]|volume=432|issue=2|pages=886–893|doi=10.1093/mnras/stt454|arxiv = 1303.3705 |bibcode = 2013MNRAS.432..886D |date=June 2013 |doi-access=free }}</ref>
+|-
+| {{mpl|2014 AA}}
+| January 1, 2014
+| Struck Earth on January 2, 2014.<ref>{{cite news|title=The First Discovered Asteroid of 2014 Collides With The Earth|publisher=[[NASA JPL]]|url=http://neo.jpl.nasa.gov/news/news182a.html|date=April 27, 2014|access-date=April 28, 2014|archive-date=February 11, 2017|archive-url=https://web.archive.org/web/20170211170917/http://neo.jpl.nasa.gov/news/news182a.html|url-status=dead}}</ref><ref name="Farnocchia2016">{{cite journal|title=The trajectory and atmospheric impact of asteroid 2014 AA|first1=Davide|last1=Farnocchia|first2=Steven R.|last2=Chesley|first3=Peter G.|last3=Brown|first4=Paul W.|last4=Chodas|date=August 1, 2016|journal=[[Icarus (journal)|Icarus]] |volume=274|pages=327–333|bibcode=2016Icar..274..327F|doi=10.1016/j.icarus.2016.02.056 }}</ref><ref name="Marcos2016">{{cite journal|title=Homing in for New Year: impact parameters and pre-impact orbital evolution of meteoroid 2014 AA|first1=C.|last1=de la Fuente Marcos|first2=R.|last2=de la Fuente Marcos|first3=P.|last3=Mialle|date=October 13, 2016|journal=[[Astrophysics and Space Science]]|volume=361|issue=11|pages=358 (33 pp.)|arxiv=1610.01055|bibcode=2016Ap&SS.361..358D |doi=10.1007/s10509-016-2945-3|s2cid=119251345 }}</ref>
+|-
+| {{mpl|2018 LA}}
+| June 2, 2018
+| Struck Earth on June 2, 2018.<ref name="JPL-new-discovery">{{cite news|title=Tiny Asteroid Discovered Saturday Disintegrates Hours Later Over Southern Africa|work=NASA/JPL|publisher=Jet Propulsion Laboratory|url=https://www.jpl.nasa.gov/news/news.php?feature=7148|access-date=14 Mar 2019}}</ref>
+|-
+| {{mpl|2024 RW|1}}
+| September 4, 2024
+| Struck Earth on September 4, 2024.<ref name=Tingley>{{cite web|website=[[Space.com]]|title=Tiny asteroid will hit Earth today, burn up over Philippines. 'Discovered this morning,' ESA says|first= Brett |last=Tingley|date=September 4, 2024|url=https://www.space.com/asteroid-earth-impact-september-2024-rw1}}</ref>
+|}
+
+=== List of comets discovered ===
+{{main|List of comets discovered by the Catalina Sky Survey}}
+
+=== List of discovered minor planets ===
+
+For a complete listing of all minor planets discovered by the Catalina Sky Survey, ''see the [[LOMP|index]] section in [[list of minor planets]]''.
+
+== CSS/SSS team ==
+The CSS team is headed by D. Carson Fuls of the [[Lunar and Planetary Laboratory]] of the [[University of Arizona]].<ref>{{cite web| title=Catalina Sky Survey – Directory |publisher=Lunar and Planetary Laboratory |url=https://catalina.lpl.arizona.edu/people |access-date=3 February 2020}}</ref>
+
+The full CSS team is:
+{{Div col|colwidth=20em}}
+* D. Carson Fuls (principal investigator)
+* [[Stephen M. Larson]]
+* [[Alex R. Gibbs]]
+* [[Albert D. Grauer]]
+* [[Richard E. Hill]] (Retired)
+* [[Richard A. Kowalski]]
+* Joshua Hogan
+* Hannes Gröller
+* Frank Shelly
+* Cameron Loewen
+* [[David Rankin (astronomer)|David Rankin]]
+* [[Gregory J. Leonard]]
+* Rob Seaman
+* Vivian Carvajal
+* Tracie Beuden
+* Savannah Smith
+* Alessandra Serrano
+* Kacper Wierzchos
+{{Div col end}}
+
+=== SSS ===
+* [[Robert H. McNaught]]
+* [[Gordon J. Garradd]]
+
+== Educational outreach ==
+The CSS has helped with [[Astronomy Camp]] by showing campers how they detect NEOs. They even played a role in an astrophotography exercise with the 2006 Adult Astronomy Camp ending up with a picture that was featured on Astronomy Picture of the Day.<ref>{{cite web|url=http://antwrp.gsfc.nasa.gov/apod/ap060831.html|title=APOD: 2006 August 31 – Extra Galaxies|website=antwrp.gsfc.nasa.gov|access-date=5 April 2018}}</ref>
+
+=== Catalina Outer Solar System Survey ===
+The [[Zooniverse]] project [[Catalina Outer Solar System Survey]]<ref>{{Cite web|last=Fuls|first=Carson|title=Catalina Outer Solar System Survey|url=https://www.zooniverse.org/projects/fulsdavid/catalina-outer-solar-system-survey|access-date=2020-08-25|website=www.zooniverse.org}}</ref> is a [[citizen science]] project and is listed as a [[NASA]] citizen science project.<ref>{{Cite web|title=Citizen Science {{!}} Science Mission Directorate|url=https://science.nasa.gov/citizenscience|access-date=2020-08-25|website=science.nasa.gov}}</ref> In this project, the volunteers search for [[trans-Neptunian objects]] (TNOs) in pre-processed images of the Catalina Sky Survey. Computers can detect the motion of TNOs, but humans must check whether this motion is real.<ref>{{Cite web|last=Fuls|first=Carson|title=Catalina Outer Solar System Survey >> Research – Zooniverse|url=https://www.zooniverse.org/projects/fulsdavid/catalina-outer-solar-system-survey/about/research|access-date=2020-08-25|website=www.zooniverse.org}}</ref><ref>{{Cite web|title=Comb the Edges of the Solar System with the Catalina Outer Solar System Survey {{!}} Science Mission Directorate|url=https://science.nasa.gov/citizenscience/news/catalina-outer-solar-system-survey|access-date=2020-08-25|website=science.nasa.gov|archive-date=2020-09-29|archive-url=https://web.archive.org/web/20200929165411/https://science.nasa.gov/citizenscience/news/catalina-outer-solar-system-survey|url-status=dead}}</ref> Upon agreement with the volunteers, they will be cited as "measurers" in the submission of the [[astrometry]] to the [[Minor Planet Center]].<ref>{{Cite web|last=Fuls|first=Carson|title=Catalina Outer Solar System Survey >> FAQ – Zooniverse|url=https://www.zooniverse.org/projects/fulsdavid/catalina-outer-solar-system-survey/about/faq|access-date=2020-08-25|website=www.zooniverse.org}}</ref> The project already found previously known TNOs, including [[47171 Lempo]], {{mpl|(445473) 2010 VZ|98}}, and {{mpl|(144897) 2004 UX|10}}.<ref>{{Cite web|last=Fuls|first=Carson|title=Catalina Outer Solar System Survey >> Results – Zooniverse|url=https://www.zooniverse.org/projects/fulsdavid/catalina-outer-solar-system-survey/about/results|access-date=2020-08-25|website=www.zooniverse.org}}</ref>
+
+=== The Daily Minor Planet ===
+The [[Zooniverse]] project [[The Daily Minor Planet]]<ref>{{Cite web|last=Fuls|first=Carson|title=The Daily Minor Planet|url=https://www.zooniverse.org/projects/fulsdavid/the-daily-minor-planet|access-date=2025-05-12|website=www.zooniverse.org}}</ref> is a [[citizen science]] project that is funded by a grant from [[NASA]].<ref>{{Cite web|title=Citizen Science {{!}} Science Mission Directorate|url=https://science.nasa.gov/citizenscience|access-date=2020-08-25|website=science.nasa.gov}}</ref> In this project volunteers search for [[asteroids]] in images from the Catalina Sky Survey's 1.5-m survey telescope. Computer algorithms detect the motion of asteroids, but volunteers must check whether this motion is of a real object.<ref>{{Cite web|last=Fuls|first=Carson|title=The Daily Minor Planet >> Research – Zooniverse|url=https://www.zooniverse.org/projects/fulsdavid/the-daily-minor-planet/about/research|access-date=2025-05-12|website=www.zooniverse.org}}</ref><ref>{{Cite web|title=Extra! Extra! The Daily Minor Planet Needs Your Help Spotting Asteroids {{!}} Science Mission Directorate|url=https://science.nasa.gov/get-involved/citizen-science/the-daily-minor-planet-needs-your-help-spotting-asteroids/|access-date=2025-05-12|website=science.nasa.gov}}</ref> Volunteers can be cited as "measurers" in the submission of the [[astrometry]] to the [[Minor Planet Center]].<ref>{{Cite web|last=Fuls|first=Carson|title=The Daily Minor Planet >> FAQ – Zooniverse|url=https://www.zooniverse.org/projects/fulsdavid/the-daily-minor-planet/about/faq|access-date=2025-05-12|website=www.zooniverse.org}}</ref> The project has already found several new [[near earth objects]], including 2023 VN3, 2023 TW, 2024 SN3, 2025 HD3, and 2025 KU1.<ref>{{Cite web|last=Fuls|first=Carson|title=Catalina Outer Solar System Survey >> Results – Zooniverse|url=https://www.zooniverse.org/projects/fulsdavid/the-daily-minor-planet/about/results|access-date=2025-05-12|website=www.zooniverse.org}}</ref>
+
+== See also ==
+{{Div col|colwidth=28em}}
+* [[Asteroid Zoo]]
+* [[Astronomical survey]]
+* [[Large Synoptic Survey Telescope]]
+* [[Minor Planet Center]] (MPC)
+* [[Planetary Data System]] (PDS)
+* [[Spaceguard]]
+* [[Asteroid Terrestrial-impact Last Alert System]]
+* [[List of near-Earth object observation projects]]
+
+{{Div col end}}
+
+== References ==
+<references>
+<ref name="MPC-Discoverers">{{cite web
+  |title      = Minor Planet Discoverers (by number)
+  |work       = Minor Planet Center
+  |url        = http://www.minorplanetcenter.net/iau/lists/MPDiscsNum.html
+  |date       = 12 January 2017
+  |access-date = 2 February 2017}}</ref>
+</references> <!-- end of reflist -->
+
+{{refbegin}}
+{{refend}}
+
+== External links ==
+* [https://catalina.lpl.arizona.edu/ Catalina Sky Survey Website]
+* [https://catalina.lpl.arizona.edu/about Overview and history]
+
+{{Planetary defense}}
+{{Portal bar|Astronomy|Stars|Spaceflight|Outer space|Solar System}}
+
+[[Category:Catalina Sky Survey| ]]
+[[Category:Astronomical surveys]]
+[[Category:Discoverers of asteroids]]
+[[Category:Near-Earth object tracking]]
+[[Category:Discoveries by the Catalina Sky Survey]]

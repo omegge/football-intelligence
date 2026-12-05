@@ -1,6 +1,6 @@
 {
- "gecen": 13,
- "toplam": 13,
+ "gecen": 16,
+ "toplam": 16,
  "testler": [
   {
    "test": "Apophis 2029 yüzey uzaklığı vs Wikipedia 31.600 km",
@@ -66,6 +66,21 @@
    "test": "Apophis Sentry risk listesinde değil (100 yıl çarpma dışlandı)",
    "gecti": true,
    "detay": "Sentry 2265 cisim, 99942 yok"
+  },
+  {
+   "test": "Büyük (H≤22) 1 LD geçişlerin hepsinde SBDB ilk gözlem kaydı var",
+   "gecti": true,
+   "detay": "10 geçiş"
+  },
+  {
+   "test": "10 büyük geçişten 9'u ancak geçtikten sonra görüldü (yalnız 2005 YU55 önceden)",
+   "gecti": true,
+   "detay": "9/10"
+  },
+  {
+   "test": "H=22 → ≈140 m (yansıtıcılık 0,14; «potansiyel tehlikeli» tanımındaki 140 m)",
+   "gecti": true,
+   "detay": "141 m"
   }
  ]
 }

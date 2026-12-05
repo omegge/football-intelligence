@@ -25,3 +25,11 @@
 ## Önemli yorum notu
 1900–1999 kayıtları o yıllarda gözlenmedi; 2000 sonrası keşfedilen cisimlerin yörüngesinden geriye hesaplandı.
 Yıllık sayıdaki artış asteroit sayısının değil, tarama teleskoplarının (ATLAS, Catalina, Pan-STARRS, ZTF…) gücünün artışıdır.
+
+## Ek kaynaklar (erişim 2026-12-05, ikinci indirme)
+- Wikipedia "Asteroid impact prediction": başarıyla önceden tahmin edilen 13 çarpma (2008-10-07 … 2026-09-06); ortalama tespit→çarpma ≈ 9 saat;
+  Chelyabinsk, 367943 Duende'nin yakın geçişinden 16 saat önce, Güneş yönünden ve görülmeden geldi; yer teleskoplarının Güneş çevresinde kör noktası var;
+  olasılık deseni: hata elipsi küçüldükçe olasılık önce yükselir, çoğu zaman sonra sıfıra iner; NASA %1'in üstünde uyarı verir.
+- Wikipedia "2008 TC3": Mount Lemmon, 6 Eki 2008 06:39 UTC, çarpmadan 20 saat önce; ~600 meteorit, toplam 10,5 kg.
+- Wikipedia "Near-Earth object": 140 m üstü ve Dünya yörüngesini kesen cisim "potansiyel tehlikeli"; H = 22 ≈ 140 m (albedo %14).
+- JPL SBDB first_obs (sbdb/*.json): ≤1 LD geçen 10 büyük (H ≤ 22) cismin 9'u ancak geçişten sonra gözlendi; yalnız 308635 (2005 YU55, 2011 geçişi) önceden biliniyordu.

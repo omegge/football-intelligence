@@ -16,6 +16,9 @@ EN = {
  "2020 VT4 yaklaşmadan SONRA keşfedildi (SBDB ilk gözlem)": "2020 VT4 discovered AFTER the approach (SBDB first observation)",
  "1 LD kayıt sayısı: CAD sorgusu vs veri satırları": "1 LD record count: CAD query vs data rows",
  "Kütleçekim odaklaması: v∞→∞ iken çarpan → 1": "Gravitational focusing: factor → 1 as v∞ → ∞",
+ "Büyük (H≤22) 1 LD geçişlerin hepsinde SBDB ilk gözlem kaydı var": "Every large (H≤22) pass within 1 LD has an SBDB first-observation date",
+ "10 büyük geçişten 9'u ancak geçtikten sonra görüldü (yalnız 2005 YU55 önceden)": "9 of 10 large passes were seen only afterwards (only 2005 YU55 in advance)",
+ "H=22 → ≈140 m (yansıtıcılık 0,14; «potansiyel tehlikeli» tanımındaki 140 m)": "H=22 → ≈140 m (reflectivity 0.14; the 140 m «potentially hazardous» threshold)",
  "Apophis Sentry risk listesinde değil (100 yıl çarpma dışlandı)": "Apophis not on Sentry risk list (impact ruled out for 100 years)",
 }
 SONUC = []
@@ -51,11 +54,15 @@ test("1 LD kayıt sayısı: CAD sorgusu vs veri satırları", int(j["count"]) ==
 test("Kütleçekim odaklaması: v∞→∞ iken çarpan → 1", abs(m.odak_carpani(1e6) - 1) < 1e-6 and m.odak_carpani(5) > m.odak_carpani(20), f"5 km/s: {m.odak_carpani(5):.2f}, 20 km/s: {m.odak_carpani(20):.2f}")
 
 test("Apophis Sentry risk listesinde değil (100 yıl çarpma dışlandı)", o["apophis_sentryde"]["deger"] is False, f"Sentry {o['sentry_sayisi']['deger']} cisim, 99942 yok")
+b = o["buyuk_1LD"]["deger"]; gec = [x for x in b if x["yil"] < 2027]
+test("Büyük (H≤22) 1 LD geçişlerin hepsinde SBDB ilk gözlem kaydı var", all("ilk_gozlem" in x for x in gec), f"{len(gec)} geçiş")
+test("10 büyük geçişten 9'u ancak geçtikten sonra görüldü (yalnız 2005 YU55 önceden)", len(o["buyuk_sonradan"]["deger"]) == 9 and "308635" not in o["buyuk_sonradan"]["deger"], f"{len(o['buyuk_sonradan']['deger'])}/{len(gec)}")
+test("H=22 → ≈140 m (yansıtıcılık 0,14; «potansiyel tehlikeli» tanımındaki 140 m)", abs(o["h22_cap_m"]["deger"] - 140) < 5, f"{o['h22_cap_m']['deger']} m")
 gc = sum(x["gecti"] for x in SONUC)
 print(f"\n{gc}/{len(SONUC)} test geçti")
 kok = m.KOK
 json.dump(dict(gecen=gc, toplam=len(SONUC), testler=SONUC), open(os.path.join(kok, "hesap", "referans", "u5_model_testleri.json"), "w"), ensure_ascii=False, indent=1)
-en_d = lambda s: s.replace("yoğunluk 3300 kg/m³ varsayımı", "density 3,300 kg/m³ assumed").replace("kayıtta v∞ yok", "records without v∞").replace("kayıt", "records").replace("en büyük fark", "largest difference").replace("yaklaşma", "approach").replace("ilk gözlem", "first observation").replace("merkezden", "from centre").replace("cisim, 99942 yok", "objects, 99942 absent")
+en_d = lambda s: s.replace("yoğunluk 3300 kg/m³ varsayımı", "density 3,300 kg/m³ assumed").replace("kayıtta v∞ yok", "records without v∞").replace("kayıt", "records").replace("en büyük fark", "largest difference").replace("yaklaşma", "approach").replace("ilk gözlem", "first observation").replace("merkezden", "from centre").replace("cisim, 99942 yok", "objects, 99942 absent").replace(" geçiş", " passes")
 json.dump([dict(ad=x["test"], ad_en=EN.get(x["test"], x["test"]), gecti=x["gecti"], detay=x["detay"], detay_en=en_d(x["detay"])) for x in SONUC],
           open(os.path.join(kok, "src", "veri", "u5_testler.json"), "w"), ensure_ascii=False, indent=1)
 sys.exit(0 if gc == len(SONUC) else 1)

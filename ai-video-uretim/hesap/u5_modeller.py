@@ -126,6 +126,19 @@ def hepsi():
         try: olay[des] = sbdb(des)
         except Exception: pass
     s = yukle("sentry.json")
+    buyuk = []
+    for x in tablo("cad_buyuk_005au.json"):
+        km = float(x["dist"]) * AU_KM
+        if km < LD_KM: buyuk.append(dict(ad=x["des"], tarih=x["cd"], yil=int(x["cd"][:4]), ld=round(km / LD_KM, 3), H=float(x["h"])))
+    buyuk.sort(key=lambda x: x["tarih"][:4] + x["tarih"][4:])
+    sonradan = []
+    for x in buyuk:
+        if x["yil"] >= 2027: continue
+        f = os.path.join(VERI, "sbdb", x["ad"].replace(" ", "_") + ".json")
+        if os.path.exists(f):
+            ilk = json.load(open(f))["orbit"]["first_obs"]; x["ilk_gozlem"] = ilk
+            if int(ilk[:4]) > x["yil"] or (int(ilk[:4]) == x["yil"] and ilk[5:7] > {"Jan":"01","Feb":"02","Mar":"03","Apr":"04","May":"05","Jun":"06","Jul":"07","Aug":"08","Sep":"09","Oct":"10","Nov":"11","Dec":"12"}[x["tarih"][5:8]]):
+                sonradan.append(x["ad"])
     D = lambda d, s_, a="", k="": dict(deger=d, sinif=s_, aciklama=a, kaynak=k)
     o = dict(
         kayit_sayisi_1LD=D(len(g), "OLCUM", "1900-01-01 – 2026-12-05 arası Ay mesafesinin içinden geçişler", "JPL CAD"),
@@ -149,6 +162,18 @@ def hepsi():
         vt4_yukseklik_km=D(round(next(x for x in g if x["des"] == "2020 VT4")["yuk"]), "OLCUM", "2020-11-13", "JPL CAD"),
         vt4_kesif_saat_sonra=D(15, "OLCUM", "ATLAS-MLO, en yakın geçişten 15 saat sonra", "Wikipedia 2020 VT4"),
         uc11_cap_m=D(yakin10[0]["cap_m"], "KABA", "H=34,06; yansıtıcılık 0,05–0,25", "hesap"),
+        buyuk_1LD=D(buyuk, "OLCUM", "H ≤ 22 (yansıtıcılık 0,14 ile ≈ 140 m ve üstü) ve ≤ 1 Ay mesafesi, 1900–2100", "JPL CAD"),
+        buyuk_sonradan=D(sonradan, "OLCUM", "1900–2026 büyük geçişlerden ilk gözlemi geçişten SONRA olanlar", "JPL SBDB first_obs"),
+        buyuk_1LD_gecmis_sayi=D(sum(1 for x in buyuk if x["yil"] < 2027), "OLCUM", "1900–2026", "JPL CAD"),
+        buyuk_1LD_gelecek_sayi=D(sum(1 for x in buyuk if x["yil"] >= 2027), "OLCUM", "2027–2100", "JPL CAD"),
+        h22_cap_m=D(round(cap_H(22, 0.14) * 1000), "ANALITIK", "H = 22, yansıtıcılık 0,14", "hesap"),
+        tahmin_edilen_carpma=D(13, "OLCUM", "2008 TC3 (7 Eki 2008) – 2026-09-06; ortalama tespit→çarpma ≈ 9 saat", "Wikipedia Asteroid impact prediction (erişim 2026-12-05)"),
+        tahmin_ort_saat=D(9, "OLCUM", "", "Wikipedia Asteroid impact prediction"),
+        tc3_kesif_saat_once=D(20, "OLCUM", "Mount Lemmon, 6 Eki 2008 06:39 UTC", "Wikipedia 2008 TC3"),
+        tc3_meteorit=D([600, 10.5], "OLCUM", "yaklaşık 600 meteorit, toplam 10,5 kg (Almahata Sitta)", "Wikipedia 2008 TC3"),
+        uc11_kesif_saat_once=D(7, "OLCUM", "", "Wikipedia 2025 UC11"),
+        duende_saat_sonra=D(16, "OLCUM", "Chelyabinsk, 367943 Duende geçişinden 16 saat önce", "Wikipedia Asteroid impact prediction"),
+        wn5_2028=D(dict(km=round(float(next(x for x in gel if x["des"] == "153814")["dist"]) * AU_KM), cap_km=0.932, tarih="2028-Jun-26"), "OLCUM", "", "JPL CAD/SBDB"),
         apophis_sentryde=D(any(x["des"] == "99942" for x in s["data"]), "OLCUM", "2021'de risk listesinden çıkarıldı (Wikipedia)", "JPL Sentry"),
     )
     json.dump(o, open(os.path.join(KOK, "src", "veri", "u5_modeller.json"), "w"), ensure_ascii=False, indent=1)

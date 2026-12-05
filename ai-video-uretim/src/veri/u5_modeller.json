@@ -326,6 +326,211 @@
   "aciklama": "H=34,06; yansıtıcılık 0,05–0,25",
   "kaynak": "hesap"
  },
+ "buyuk_1LD": {
+  "deger": [
+   {
+    "ad": "152680",
+    "tarih": "1914-Dec-31 12:00",
+    "yil": 1914,
+    "ld": 0.607,
+    "H": 19.49,
+    "ilk_gozlem": "1990-01-01"
+   },
+   {
+    "ad": "458732",
+    "tarih": "1918-Sep-17 22:24",
+    "yil": 1918,
+    "ld": 0.911,
+    "H": 17.81,
+    "ilk_gozlem": "2011-06-30"
+   },
+   {
+    "ad": "2021 MK1",
+    "tarih": "1923-Jun-26 01:06",
+    "yil": 1923,
+    "ld": 0.954,
+    "H": 21.32,
+    "ilk_gozlem": "2016-05-28"
+   },
+   {
+    "ad": "163132",
+    "tarih": "1925-Aug-30 23:38",
+    "yil": 1925,
+    "ld": 0.902,
+    "H": 18.61,
+    "ilk_gozlem": "2002-02-07"
+   },
+   {
+    "ad": "2019 CD2",
+    "tarih": "1957-Feb-01 12:15",
+    "yil": 1957,
+    "ld": 0.196,
+    "H": 20.02,
+    "ilk_gozlem": "2019-02-04"
+   },
+   {
+    "ad": "612358",
+    "tarih": "1971-Apr-11 02:36",
+    "yil": 1971,
+    "ld": 0.686,
+    "H": 21.4,
+    "ilk_gozlem": "2001-05-30"
+   },
+   {
+    "ad": "2012 TY52",
+    "tarih": "1982-Nov-04 08:07",
+    "yil": 1982,
+    "ld": 0.818,
+    "H": 21.3,
+    "ilk_gozlem": "2012-10-07"
+   },
+   {
+    "ad": "2017 VW13",
+    "tarih": "2001-Nov-08 10:53",
+    "yil": 2001,
+    "ld": 0.313,
+    "H": 20.63,
+    "ilk_gozlem": "2017-08-02"
+   },
+   {
+    "ad": "2025 ME90",
+    "tarih": "2004-Jun-30 10:24",
+    "yil": 2004,
+    "ld": 0.715,
+    "H": 21.01,
+    "ilk_gozlem": "2011-04-02"
+   },
+   {
+    "ad": "308635",
+    "tarih": "2011-Nov-08 23:29",
+    "yil": 2011,
+    "ld": 0.845,
+    "H": 21.91,
+    "ilk_gozlem": "2005-12-24"
+   },
+   {
+    "ad": "153814",
+    "tarih": "2028-Jun-26 05:23",
+    "yil": 2028,
+    "ld": 0.647,
+    "H": 18.28
+   },
+   {
+    "ad": "2024 QP2",
+    "tarih": "2028-Oct-15 17:32",
+    "yil": 2028,
+    "ld": 0.574,
+    "H": 21.52
+   },
+   {
+    "ad": "99942",
+    "tarih": "2029-Apr-13 21:46",
+    "yil": 2029,
+    "ld": 0.099,
+    "H": 19.09
+   },
+   {
+    "ad": "2005 WY55",
+    "tarih": "2065-May-28 01:12",
+    "yil": 2065,
+    "ld": 0.866,
+    "H": 20.7
+   },
+   {
+    "ad": "308635",
+    "tarih": "2075-Nov-08 07:27",
+    "yil": 2075,
+    "ld": 0.525,
+    "H": 21.91
+   }
+  ],
+  "sinif": "OLCUM",
+  "aciklama": "H ≤ 22 (yansıtıcılık 0,14 ile ≈ 140 m ve üstü) ve ≤ 1 Ay mesafesi, 1900–2100",
+  "kaynak": "JPL CAD"
+ },
+ "buyuk_sonradan": {
+  "deger": [
+   "152680",
+   "458732",
+   "2021 MK1",
+   "163132",
+   "2019 CD2",
+   "612358",
+   "2012 TY52",
+   "2017 VW13",
+   "2025 ME90"
+  ],
+  "sinif": "OLCUM",
+  "aciklama": "1900–2026 büyük geçişlerden ilk gözlemi geçişten SONRA olanlar",
+  "kaynak": "JPL SBDB first_obs"
+ },
+ "buyuk_1LD_gecmis_sayi": {
+  "deger": 10,
+  "sinif": "OLCUM",
+  "aciklama": "1900–2026",
+  "kaynak": "JPL CAD"
+ },
+ "buyuk_1LD_gelecek_sayi": {
+  "deger": 5,
+  "sinif": "OLCUM",
+  "aciklama": "2027–2100",
+  "kaynak": "JPL CAD"
+ },
+ "h22_cap_m": {
+  "deger": 141,
+  "sinif": "ANALITIK",
+  "aciklama": "H = 22, yansıtıcılık 0,14",
+  "kaynak": "hesap"
+ },
+ "tahmin_edilen_carpma": {
+  "deger": 13,
+  "sinif": "OLCUM",
+  "aciklama": "2008 TC3 (7 Eki 2008) – 2026-09-06; ortalama tespit→çarpma ≈ 9 saat",
+  "kaynak": "Wikipedia Asteroid impact prediction (erişim 2026-12-05)"
+ },
+ "tahmin_ort_saat": {
+  "deger": 9,
+  "sinif": "OLCUM",
+  "aciklama": "",
+  "kaynak": "Wikipedia Asteroid impact prediction"
+ },
+ "tc3_kesif_saat_once": {
+  "deger": 20,
+  "sinif": "OLCUM",
+  "aciklama": "Mount Lemmon, 6 Eki 2008 06:39 UTC",
+  "kaynak": "Wikipedia 2008 TC3"
+ },
+ "tc3_meteorit": {
+  "deger": [
+   600,
+   10.5
+  ],
+  "sinif": "OLCUM",
+  "aciklama": "yaklaşık 600 meteorit, toplam 10,5 kg (Almahata Sitta)",
+  "kaynak": "Wikipedia 2008 TC3"
+ },
+ "uc11_kesif_saat_once": {
+  "deger": 7,
+  "sinif": "OLCUM",
+  "aciklama": "",
+  "kaynak": "Wikipedia 2025 UC11"
+ },
+ "duende_saat_sonra": {
+  "deger": 16,
+  "sinif": "OLCUM",
+  "aciklama": "Chelyabinsk, 367943 Duende geçişinden 16 saat önce",
+  "kaynak": "Wikipedia Asteroid impact prediction"
+ },
+ "wn5_2028": {
+  "deger": {
+   "km": 248711,
+   "cap_km": 0.932,
+   "tarih": "2028-Jun-26"
+  },
+  "sinif": "OLCUM",
+  "aciklama": "",
+  "kaynak": "JPL CAD/SBDB"
+ },
  "apophis_sentryde": {
   "deger": false,
   "sinif": "OLCUM",

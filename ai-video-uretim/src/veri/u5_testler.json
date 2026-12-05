@@ -89,5 +89,26 @@
   "gecti": true,
   "detay": "Sentry 2265 cisim, 99942 yok",
   "detay_en": "Sentry 2265 objects, 99942 absent"
+ },
+ {
+  "ad": "Büyük (H≤22) 1 LD geçişlerin hepsinde SBDB ilk gözlem kaydı var",
+  "ad_en": "Every large (H≤22) pass within 1 LD has an SBDB first-observation date",
+  "gecti": true,
+  "detay": "10 geçiş",
+  "detay_en": "10 passes"
+ },
+ {
+  "ad": "10 büyük geçişten 9'u ancak geçtikten sonra görüldü (yalnız 2005 YU55 önceden)",
+  "ad_en": "9 of 10 large passes were seen only afterwards (only 2005 YU55 in advance)",
+  "gecti": true,
+  "detay": "9/10",
+  "detay_en": "9/10"
+ },
+ {
+  "ad": "H=22 → ≈140 m (yansıtıcılık 0,14; «potansiyel tehlikeli» tanımındaki 140 m)",
+  "ad_en": "H=22 → ≈140 m (reflectivity 0.14; the 140 m «potentially hazardous» threshold)",
+  "gecti": true,
+  "detay": "141 m",
+  "detay_en": "141 m"
  }
 ]
