@@ -137,7 +137,7 @@ export const CelyabinskSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => 
   const f = useCurrentFrame(); const o = useSolma(sure, 8, 6);
   const k18 = useSoz(["eighteen", "sekiz"], sure, sure * 0.35);
   const kEn = useSoz(["kilotons", "kilotonluk"], sure, sure * 0.6);
-  const olc = 26; // px / m
+  const olc = 14; // px / m
   const cubuk = [
     { ad: "2025 UC11", m: (M.uc11_cap_m.deger as number[])[1], renk: SOLUK },
     { ad: "2020 VT4", m: 11.3, renk: SOLUK },
@@ -158,7 +158,7 @@ export const CelyabinskSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => 
           );
         })}
       </svg>
-      <Yazi x={140} y={940} boy={18} renk={tema.ikincil}>{t(dil, "Same scale · small ones: upper end of the size range", "Aynı ölçek · küçükler: boyut aralığının üst ucu")}</Yazi>
+      <Yazi x={140} y={1010} boy={18} renk={tema.ikincil}>{t(dil, "Same scale · small ones: upper end of the size range", "Aynı ölçek · küçükler: boyut aralığının üst ucu")}</Yazi>
       <Etiket ust={t(dil, "Chelyabinsk · 15 Feb 2013", "Çelyabinsk · 15 Şub 2013")} deger={`${sayi(M.cel_carpma_kt.deger, dil)} kt`} alt={t(dil, `entry speed ${sayi(M.cel_hiz_kms.deger, dil, 1)} km/s · NASA/JPL fireball record`, `giriş hızı ${sayi(M.cel_hiz_kms.deger, dil, 1)} km/s · NASA/JPL ateş topu kaydı`)} sinif="OLCUM" dil={dil} tema={tema} giris={kEn} stil={{ left: 1180, top: 260 }} boy={64} />
       <Etiket ust={t(dil, "Size from energy + speed", "Enerji + hızdan boyut")} deger={`≈ ${sayi(M.cel_cap_m.deger, dil, 1)} m`} alt={t(dil, "stony density 3,300 kg/m³ assumed · NASA estimate 17–20 m", "taşlı yoğunluk 3.300 kg/m³ varsayımı · NASA tahmini 17–20 m")} sinif="ANALITIK" dil={dil} tema={tema} giris={k18} stil={{ left: 1180, top: 560 }} boy={48} />
     </AbsoluteFill>
@@ -174,7 +174,7 @@ export const ApophisSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const s = 300 / 42164; // px/km
   const cx = 700, cy = 540;
   const d = M.apophis_merkez_km.deger * s;
-  const ilerle = interpolate(f, [kNis, sure * 0.95], [-1, 1], kis);
+  const ilerle = interpolate(f, [kNis, sure * 0.95], [-1, 0.78], kis);
   const ax = cx + ilerle * 700, ay = cy - d;
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
@@ -182,11 +182,13 @@ export const ApophisSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
         <circle cx={cx} cy={cy} r={6378 * s} fill={MAVI} opacity={0.9} />
         <circle cx={cx} cy={cy} r={42164 * s} fill="none" stroke={MAVI} strokeWidth={1.5} strokeDasharray="3 6" opacity={0.4 + 0.6 * ac(f, kGeo)} />
         <text x={cx + 42164 * s * 0.72} y={cy + 42164 * s * 0.72 + 30} fill={MAVI} fontFamily={BASLIK} fontSize={22} opacity={ac(f, kGeo)}>{t(dil, "geostationary satellites · 35,786 km up", "sabit yörünge uyduları · 35.786 km")}</text>
-        <line x1={cx - 700} y1={cy - d} x2={cx + 700} y2={cy - d} stroke={TAS} strokeWidth={1.5} strokeDasharray="8 6" opacity={ac(f, kNis)} />
+        <line x1={cx - 700} y1={cy - d} x2={cx + 560} y2={cy - d} stroke={TAS} strokeWidth={1.5} strokeDasharray="8 6" opacity={ac(f, kNis)} />
         <circle cx={ax} cy={ay} r={6} fill={TAS} opacity={ac(f, kNis)} />
         <line x1={cx} y1={cy - 6378 * s} x2={cx} y2={cy - d} stroke={tema.ikincil} strokeWidth={1} opacity={ac(f, kNis + 20)} />
         <text x={cx + 10} y={cy - d / 2} fill={tema.metin} fontFamily={MONO} fontSize={20} opacity={ac(f, kNis + 20)}>{sayi(31600, dil)} km</text>
       </svg>
+      <Yazi x={80} y={120} boy={44} renk={KREM} o={ac(f, 8)}>99942 Apophis</Yazi>
+      <Yazi x={80} y={178} boy={24} renk={tema.ikincil} o={ac(f, 16)}>{t(dil, "≈ 340 m · discovered 2004", "≈ 340 m · 2004'te keşfedildi")}</Yazi>
       <Etiket ust={t(dil, "99942 Apophis · 13 Apr 2029", "99942 Apophis · 13 Nis 2029")} deger={`${sayi(31600, dil)} km`} alt={t(dil, "above the surface · 340 m wide", "yüzeyden · 340 m genişliğinde")} sinif="OLCUM" dil={dil} tema={tema} giris={kNis} stil={{ left: 1300, top: 220 }} boy={60} />
       <Etiket ust={t(dil, "Impact risk", "Çarpma riski")} deger={t(dil, "ruled out", "dışlandı")} alt={t(dil, "removed from NASA's Sentry list in 2021 (next 100 years)", "2021'de NASA Sentry listesinden çıkarıldı (önümüzdeki 100 yıl)")} sinif="OLCUM" dil={dil} tema={tema} giris={kVur} stil={{ left: 1300, top: 560 }} boy={48} />
       <Yazi x={80} y={1000} boy={18} renk={tema.ikincil}>{t(dil, "True scale: Earth, geostationary ring, Apophis pass · the Moon is 9× farther, far off-screen", "Gerçek ölçek: Dünya, sabit yörünge halkası, Apophis geçişi · Ay 9 kat uzakta, ekranın çok dışında")}</Yazi>
