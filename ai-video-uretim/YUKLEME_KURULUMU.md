@@ -1,3 +1,55 @@
+# YouTube yükleme: GÜNCEL DURUM (2026-12-05)
+
+> Bu bölüm aşağıdaki eski planın (2026-12-02, `sistem/yukleme.py` + Remote Control akışı) yerini alır.
+> Kanal ve Google Cloud kurulumu kullanıcı tarafından ayrı bir sohbette yapıldı.
+
+## Kanal
+- Ad: **Computed Science**, handle **@ComputedScience**, kanal ID `UCn35zbzr_Bne-UIOHeDVbeQ`.
+- Sinemastika Google hesabının altında **marka kanalı**. Sinemastika ayrı bir kanaldır; ona **yükleme yapılmaz**.
+- Açıklama, profil fotoğrafı (turuncu ızgaralı gezegen + veri noktalı camgöbeği halka) ve banner
+  ("COMPUTED SCIENCE / We don't guess. We run the numbers.") yayında.
+
+## Google Cloud
+- Proje `computed-science-uploader`, YouTube Data API v3 etkin.
+- OAuth: External, durum **Testing**, test kullanıcısı Sinemastika hesabı, Desktop istemcisi.
+- Testing durumunda refresh token **7 günde bir** sona erer. "In production" için doğrulanmış alan adında ana sayfa +
+  gizlilik politikası gerekir (şimdilik yok). Token haftada bir kullanıcının Mac'inde `get_token.py` ile yenilenir.
+
+## Dosyalar (`youtube-uploader/`, depo kökünde)
+- `upload_youtube.py`: yükleme betiği. Token başka bir kanala aitse yüklemeyi reddeder; **bu kontrol kaldırılmaz**.
+- `get_token.py`: yalnızca kullanıcının Mac'inde çalışır, token üretir.
+- `KURULUM.md`: kurulum notu.
+- Durum: bu üç dosya kullanıcı tarafından ek olarak gönderildi ama bulut oturumuna ulaşmadı; depoya henüz eklenmedi.
+
+## Kimlik bilgileri
+- `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` yalnızca ortama **gizli değişken** olarak eklenir.
+  Asla dosyaya, loga, commit'e ya da sohbete yazılmaz. `client_secret*.json`, `token.json`, `.env*` git dışıdır.
+- Gereken ağ izinleri: `oauth2.googleapis.com`, `www.googleapis.com`, `youtube.googleapis.com`.
+
+## Yükleme kuralları
+1. Her video için metadata bir JSON dosyasına yazılır (`title`, `description`, `tags`, `synthetic`, `thumbnail`);
+   önce `--dry-run` çalıştırılır ve çıktı kullanıcıya gösterilir. **Kullanıcının açık onayı olmadan gerçek yükleme yok.**
+2. Gizlilik **her zaman private**. `--privacy public` kullanılmaz; yayına alma kullanıcı tarafından Studio'dan yapılır.
+3. AI etiketi (`--synthetic`): fotogerçekçi 3D sahne içeren videolarda (ör. NASA dokulu Dünya'da yaşanmamış bir olay,
+   halkalı Dünya) `yes`; yalnızca grafik/diyagram olanlarda `no`. Etiket para kazanmayı etkilemez.
+4. Varsayılan dil `en`, kategori `28` (Bilim ve Teknoloji). Varsayılan 10 etiket betikte tanımlı; videoya özel
+   etiketler JSON'da verilir.
+
+## Bilinen sınırlar
+- Doğrulanmamış API projesinden yüklenen videolar YouTube tarafından private'a kısıtlanır; `publishAt` zamanlaması da
+  denetim geçilene kadar çalışmayabilir.
+- Özel küçük resim için kanalın telefonla doğrulanması gerekir (youtube.com/verify); yoksa betik videoyu yükler,
+  küçük resmi atlar.
+- Türkçe ek ses parçası API ile eklenemez; Studio'dan elle eklenir.
+- Kota: günde 100 yükleme; plan (haftada 1 uzun + 2–3 Shorts) bunun çok altında.
+
+## Sıradaki adımlar
+1. `upload_youtube.py` depoya eklenecek, U5 pilotu için metadata JSON taslağı (`youtube-uploader/metadata/u5_pilot_en.json`)
+   hazır; `--dry-run` çıktısı betik gelince gösterilecek.
+2. Kullanıcı token'ı ekleyince tek bir private test yüklemesi yapılıp sonucu raporlanacak.
+
+---
+
 # YouTube yükleme sistemi ve video arşivi: kurulum
 
 Tarih: 2026-12-02. Durum: kod hazır ve kuru çalışmada test edildi; **gerçek yükleme henüz yapılmadı** (YouTube

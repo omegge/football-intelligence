@@ -1,3 +1,14 @@
+# Computed Science: video üretim hattı
+
+- Kanal: **Computed Science** (@ComputedScience, `UCn35zbzr_Bne-UIOHeDVbeQ`), Sinemastika hesabı altında marka kanalı.
+  Sinemastika kanalına yükleme yapılmaz.
+- Yükleme: `../youtube-uploader/upload_youtube.py`. Kurulum, kurallar ve sınırlar: [YUKLEME_KURULUMU.md](YUKLEME_KURULUMU.md).
+- Özet kurallar: her video için metadata JSON + önce `--dry-run`; açık onay olmadan gerçek yükleme yok; gizlilik her zaman
+  `private`; fotogerçekçi 3D sahne varsa `synthetic: yes`, yalnızca grafik/diyagramsa `no`; kanal kimliği kontrolü kaldırılmaz;
+  `YT_*` sırları yalnızca ortamda, asla dosyada/logda/commit'te.
+
+---
+
 # Remotion video
 
 <p align="center">
