@@ -1,0 +1,580 @@
+{
+ "kimlik": "u5_tam_en",
+ "ozet": {
+  "GEÇTİ": 81,
+  "UYARI": 14,
+  "KALDI": 0
+ },
+ "kontroller": [
+  {
+   "alan": "bilim",
+   "kontrol": "kanca:vt4_yukseklik_km",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 375 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "kanca:vt4_kesif_saat_sonra",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 15 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "kanca:kayit_sayisi_1LD",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 1669 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "sayac:on_yil_sayisi.1990",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 13 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "sayac:on_yil_sayisi.2000",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 101 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "sayac:on_yil_sayisi.2010",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 442 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "sayac:on_yil_sayisi.2020",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 1026 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "sayac:yil_sayisi_2000.2025",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 189 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "geriye:once2000",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 100 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "enyakin:en_yakin_km",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 228 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "enyakin:uc11_kesif_saat_once",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 7 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "boyut:uc11_cap_m",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [0.4, 0.9] / model [0.4, 0.9] (fark %0.00, sınıf KABA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "boyut:en_yakin10.1.cap_m",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [5.0, 11.3] / model [5.0, 11.3] (fark %0.00, sınıf KABA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "atmosfer:ateştopu_sayisi",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 1074 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "harita:atestopu_konumlu",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 888 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "harita:atestopu_okyanus_payi",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 0.73 / model 0.73 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "celyabinsk:cel_carpma_kt",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 441 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "celyabinsk:cel_hiz_kms",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 18.6 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "celyabinsk:cel_cap_m",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 18.3 / model 18.3 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "celyabinsk:duende_saat_sonra",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 16 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "odak:odak_carpani_12kms",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 1.37 / model 1.37 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "onceden:tc3_kesif_saat_once",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 20 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "onceden:tc3_meteorit",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer [600, 10.5] (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "onceden:tahmin_edilen_carpma",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 13 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "onceden:tahmin_ort_saat",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 9 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "yr4:yr4_max",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 0.031 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "buyukler:h22_cap_m",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 141 / model 141 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "buyukler:buyuk_1LD_gecmis_sayi",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 10 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "apophis:apophis_yuzey_km",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 31633 / model 31633 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "apophis:apophis_cap_km",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 0.34 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gelecek:gelecek_1LD_sayisi",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 71 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gelecek:buyuk_1LD_gelecek_sayi",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 5 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gelecek:sentry_sayisi",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 2265 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gelecek:sentry_binde_bir_alti",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 0.986 / model 0.986 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gelecek:sentry_en_yuksek.olasilik",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 0.103 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gelecek:sentry_en_yuksek.cap_m",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 7 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gelecek:sentry_buyuk_en_yuksek",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 0.00057 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gelecek:sentry_torino_sifir_ustu",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 0 (NASA)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kanca",
+   "durum": "GEÇTİ",
+   "detay": "0.053; düşük güvenli: ['km', 'Moon.', 'This']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar kanca",
+   "durum": "UYARI",
+   "detay": "altyazı ['13', '2020', '375', '15', '1669'] / duyulan ['13', '2020', '375', '15', '1', '669']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kurallar",
+   "durum": "GEÇTİ",
+   "detay": "0.032; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar kurallar",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['5', '2026'] / duyulan ['5', '2026']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) olcek",
+   "durum": "GEÇTİ",
+   "detay": "0.024; düşük güvenli: ['Moon?', 'satellites']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar olcek",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['384000', '36000'] / duyulan ['384', '000', '36', '000']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) sayac",
+   "durum": "GEÇTİ",
+   "detay": "0.068; düşük güvenli: ['13', 'more']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar sayac",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['1900', '1990', '13', '2000', '101', '2010', '442', '2020', '1000', '2025', '189'] / duyulan ['1900', '1990', '13', '2000', '101', '2010', '442', '2020', '2025', '189']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) geriye",
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: ['We']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar geriye",
+   "durum": "UYARI",
+   "detay": "altyazı ['100', '2000', '97', '1914', '1957', '1982'] / duyulan ['2000', '97', '1914', '1957', '1982']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) teleskop",
+   "durum": "GEÇTİ",
+   "detay": "0.012; düşük güvenli: ['on']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar teleskop",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['1990'] / duyulan ['1990']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) isimler",
+   "durum": "GEÇTİ",
+   "detay": "0.036; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar isimler",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['2020', '4', '2020', '2020', '99942'] / duyulan ['2020', '4', '2020', '2020', '99', '942']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) enyakin",
+   "durum": "GEÇTİ",
+   "detay": "0.060; düşük güvenli: ['ten', 'km', 'over', 'Third', 'TF,']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar enyakin",
+   "durum": "UYARI",
+   "detay": "altyazı ['10', '10', '2020', '30', '228', '7', '2025', '10', '11'] / duyulan ['2020', '30', '228', '2025', '11']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) boyut",
+   "durum": "GEÇTİ",
+   "detay": "0.036; düşük güvenli: ['How', 'We', '300', 'meters.']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar boyut",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['40', '90', '2020', '5', '11', '342', '340'] / duyulan ['40', '90', '2020', '5', '11', '300', '42', '340']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) atmosfer",
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: ['kilometres']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar atmosfer",
+   "durum": "UYARI",
+   "detay": "altyazı ['11', '1074', '1988'] / duyulan ['11', '1', '074', '1988']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) harita",
+   "durum": "GEÇTİ",
+   "detay": "0.026; düşük güvenli: ['Most']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar harita",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['888', '708', '73'] / duyulan ['888', '70', '8', '73']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) celyabinsk",
+   "durum": "GEÇTİ",
+   "detay": "0.036; düşük güvenli: ['per', 'metres', 'Sun']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar celyabinsk",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['15', '2013', '441', '186', '18', '10000', '17', '20', '16'] / duyulan ['15', '2013', '441', '18', '6', '18', '10', '000', '17', '20', '16']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) hiz",
+   "durum": "GEÇTİ",
+   "detay": "0.013; düşük güvenli: ['per']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar hiz",
+   "durum": "UYARI",
+   "detay": "altyazı ['11', '1655'] / duyulan ['11', '1', '655']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) odak",
+   "durum": "GEÇTİ",
+   "detay": "0.024; düşük güvenli: ['km', 'per', 'two', 'thousand', 'kilometres']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar odak",
+   "durum": "UYARI",
+   "detay": "altyazı ['12', '14', '5', '25'] / duyulan ['12', '1', '4', '5']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) onceden",
+   "durum": "GEÇTİ",
+   "detay": "0.027; düşük güvenli: ['and', 'ten', 'in', 'nine']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar onceden",
+   "durum": "UYARI",
+   "detay": "altyazı ['6', '2008', '20', '600', '105', '13', '9'] / duyulan ['6', '2008', '20', '600', '13']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) yr4",
+   "durum": "GEÇTİ",
+   "detay": "0.037; düşük güvenli: ['And', 'sits']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar yr4",
+   "durum": "UYARI",
+   "detay": "altyazı ['2025', '2024', '4', '31', '2032'] / duyulan ['2025', '2024', '4', '3', '1', '2032']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) buyukler",
+   "durum": "GEÇTİ",
+   "detay": "0.013; düşük güvenli: ['meters', 'Only']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar buyukler",
+   "durum": "UYARI",
+   "detay": "altyazı ['140', '1900', '10', '9', '10', '1', '2011'] / duyulan ['140', '1900', '2011']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) apophis",
+   "durum": "GEÇTİ",
+   "detay": "0.013; düşük güvenli: ['metres']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar apophis",
+   "durum": "UYARI",
+   "detay": "altyazı ['20', '340', '13', '2029', '31600', '100', '2021'] / duyulan ['20', '340', '13', '2029', '31', '600', '2021']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) gelecek",
+   "durum": "GEÇTİ",
+   "detay": "0.069; düşük güvenli: ['kilometers.', 'is,', 'one', 'Every', 'meters', 'one']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar gelecek",
+   "durum": "UYARI",
+   "detay": "altyazı ['2100', '71', '5', '2028', '1', '249000', '10', '2265', '98', '1', '1000', '1', '10', '7', '2095', '2122', '140', '1', '1000', '0'] / duyulan ['2100', '71', '2028', '249', '000', '10', '2', '265', '98', '2095', '2122', '140']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) modellenmeyen",
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: ['or', 'Small']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar modellenmeyen",
+   "durum": "UYARI",
+   "detay": "altyazı ['2', '1669'] / duyulan ['1', '669']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) nasil",
+   "durum": "GEÇTİ",
+   "detay": "0.027; düşük güvenli: ['rock', 'In']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar nasil",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['2020', '1', '15', '20', '20'] / duyulan ['2020', '1', '15', '20', '20']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kapanis",
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar kapanis",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['1669'] / duyulan ['1669']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER toplam (sayılar hariç)",
+   "durum": "GEÇTİ",
+   "detay": "0.029"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Ses yüksekliği",
+   "durum": "GEÇTİ",
+   "detay": "-14.1 LUFS (hedef -14 ±1)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Gerçek tepe",
+   "durum": "GEÇTİ",
+   "detay": "-1.5 dBFS (≤ -1,0)"
+  },
+  {
+   "alan": "sure",
+   "kontrol": "Hedef süre",
+   "durum": "GEÇTİ",
+   "detay": "906.9 sn (hedef 840–1080 sn)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Zaman sırası",
+   "durum": "GEÇTİ",
+   "detay": "1899 sözcük"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Süre sınırları",
+   "durum": "GEÇTİ",
+   "detay": "toplam 906.875 sn"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Sözcük-ses uyumu (±250 ms)",
+   "durum": "GEÇTİ",
+   "detay": "%99.3 (1829 eşleşen sözcük)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "SRT dosyası",
+   "durum": "GEÇTİ",
+   "detay": "out/u5_tam_en/u5_tam_en.srt"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Video-ses süre uyumu",
+   "durum": "GEÇTİ",
+   "detay": "video 906.88 sn / ses 906.88 sn"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Siyah kare (>0,5 sn)",
+   "durum": "UYARI",
+   "detay": "[('37.3333', '44.3333'), ('76.8667', '97.1333'), ('105.133', '106'), ('157.567', '166.067'), ('199.767', '224.733')]"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Donmuş görüntü (>2,5 sn)",
+   "durum": "UYARI",
+   "detay": "['278.033', '359.767', '363.233', '576.567', '617.367']"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Kare paftası",
+   "durum": "GEÇTİ",
+   "detay": "out/u5_tam_en/pafta.jpg (gözle incelenmeli)"
+  },
+  {
+   "alan": "lisans",
+   "kontrol": "Varlık lisans manifesti",
+   "durum": "GEÇTİ",
+   "detay": "eksik: []"
+  }
+ ]
+}

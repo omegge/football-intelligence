@@ -48,7 +48,7 @@ export const KurallarSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   );
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
-      <Disk cx={1400} cy={520} R={400} o={0.25 + 0.5 * ac(f, kKayit, 30)} ince />
+      <Disk cx={1400} cy={520} R={400} o={0.45 + 0.4 * ac(f, kKayit, 30)} ince />
       {kart(kKayit, t(dil, "1 dot = 1 NASA/JPL record", "1 nokta = 1 NASA/JPL kaydı"), t(dil, "downloaded 5 Dec 2026 · nothing invented, nothing moved", "5 Ara 2026'da indirildi · hiçbiri uydurulmadı, hiçbiri kaydırılmadı"), 220)}
       {kart(kEtiket, t(dil, "Every number is labelled", "Her sayı etiketli"), (
         <div style={{ display: "flex", gap: 12, marginTop: 8 }}>{(["OLCUM", "ANALITIK", "OLCEKLEME"] as const).map((s) => <SinifRozeti key={s} sinif={s} dil={dil} tema={tema} />)}</div>
@@ -73,9 +73,9 @@ export const OlcekSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
       <svg width={1920} height={1080} style={{ position: "absolute" }}>
         <circle cx={x0} cy={y0} r={1520} fill={TAS} opacity={0.06 * ac(f, kBahce, 20)} />
-        <circle cx={x0} cy={y0} r={1520} fill="none" stroke={tema.cizgi} strokeDasharray="4 8" opacity={ac(f, kAy)} />
-        <circle cx={x0 + 1520} cy={y0} r={Math.max(4, 1737 * s)} fill={KREM} opacity={ac(f, kAy)} />
-        <text x={x0 + 1520} y={y0 - 30} fill={KREM} fontFamily={BASLIK} fontSize={26} textAnchor="middle" opacity={ac(f, kAy)}>{t(dil, "Moon", "Ay")}</text>
+        <circle cx={x0} cy={y0} r={1520} fill="none" stroke={tema.cizgi} strokeDasharray="4 8" opacity={0.4 + 0.6 * ac(f, kAy)} />
+        <circle cx={x0 + 1520} cy={y0} r={Math.max(4, 1737 * s)} fill={KREM} opacity={0.5 + 0.5 * ac(f, kAy)} />
+        <text x={x0 + 1520} y={y0 - 30} fill={KREM} fontFamily={BASLIK} fontSize={26} textAnchor="middle" opacity={0.5 + 0.5 * ac(f, kAy)}>{t(dil, "Moon", "Ay")}</text>
         <text x={x0 + 1520} y={y0 + 46} fill={tema.ikincil} fontFamily={MONO} fontSize={20} textAnchor="middle" opacity={ac(f, kAy)}>{sayi(384399, dil)} km</text>
         <circle cx={x0} cy={y0} r={42164 * s} fill="none" stroke={MAVI} strokeDasharray="3 5" opacity={ac(f, kGeo)} />
         <text x={x0 + 42164 * s + 12} y={y0 - 120} fill={MAVI} fontFamily={BASLIK} fontSize={22} opacity={ac(f, kGeo)}>{t(dil, "geostationary ring · 35,786 km up", "sabit yörünge halkası · 35.786 km")}</text>
@@ -93,7 +93,9 @@ export const OlcekSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
           <text x={zx + zr + 16} y={zy + 40 + 6} fill={tema.ikincil} fontFamily={BASLIK} fontSize={18}>{t(dil, "surface (magnified ×50)", "yüzey (×50 büyütülmüş)")}</text>
         </g>
       </svg>
-      <Rozet sinif="OLCUM" dil={dil} tema={tema} stil={{ left: 120, top: 120 }} />
+      <Rozet sinif="OLCUM" dil={dil} tema={tema} stil={{ left: 120, top: 240 }} />
+      <Yazi x={120} y={170} boy={40} renk={tema.metin} o={ac(f, 84)}>{t(dil, "Earth to Moon, one scale", "Dünya’dan Ay’a, tek ölçek")}</Yazi>
+      <Yazi x={x0 + 1520} y={y0 + 80} hiza="center" gen={400} boy={48} mono renk={KREM} o={ac(f, kAy)}>{t(dil, "1 lunar distance", "1 Ay mesafesi")}</Yazi>
       <Yazi x={120} y={1010} boy={18} renk={tema.ikincil}>{t(dil, "Linear scale: Earth, geostationary ring and Moon's distance all to scale", "Doğrusal ölçek: Dünya, sabit yörünge halkası ve Ay uzaklığı aynı ölçekte")}</Yazi>
     </AbsoluteFill>
   );
@@ -160,7 +162,7 @@ export const TeleskopSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
           <circle cx={px + 250 + poz * 60} cy={py + 260 - poz * 22} r={14} fill="none" stroke={TAS} strokeWidth={2} />
           <text x={px} y={py - 16} fill={tema.ikincil} fontFamily={MONO} fontSize={20}>{t(dil, `exposure ${poz + 1} / 3`, `poz ${poz + 1} / 3`)}</text>
         </g>
-        <g opacity={ac(f, kKor)}>
+        <g opacity={0.3 + 0.7 * ac(f, kKor)}>
           <circle cx={1880} cy={ey} r={120} fill="#ffd27a" opacity={ac(f, kGunes)} />
           <path d={`M ${ex} ${ey} L ${ex + 380} ${ey - 260} A 470 470 0 0 1 ${ex + 380} ${ey + 260} Z`} fill={KIRMIZI} opacity={0.18} />
           <path d={`M ${ex} ${ey} L ${ex - 420} ${ey - 300} A 520 520 0 0 0 ${ex - 420} ${ey + 300} Z`} fill={MAVI} opacity={0.12} />
@@ -517,7 +519,7 @@ export const Yr4Sahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
       <Etiket ust={t(dil, "2024 YR4 · peak impact chance for 2032", "2024 YR4 · 2032 için tepe çarpma olasılığı")} deger={yuzde((M.yr4_max.deger as number) * 100, dil)} alt={t(dil, "18 Feb 2025 · ruled out a week later (NASA)", "18 Şub 2025 · bir hafta sonra dışlandı (NASA)")} sinif="OLCUM" dil={dil} tema={tema} giris={k31} stil={{ left: 120, top: 120 }} boy={64} />
       <Yazi x={120} y={350} boy={44} mono renk={YESIL} o={ac(f, kSifir)}>→ ≈ 0</Yazi>
-      <svg width={1920} height={1080} style={{ position: "absolute" }} opacity={ac(f, kBulut)}>
+      <svg width={1920} height={1080} style={{ position: "absolute" }} opacity={0.35 + 0.65 * ac(f, kBulut)}>
         <ellipse cx={ex + dx} cy={ey} rx={rx} ry={ry} fill={TAS} opacity={0.18} stroke={TAS} strokeDasharray="5 5" transform={`rotate(-8 ${ex + dx} ${ey})`} />
         <circle cx={ex} cy={ey} r={er} fill={MAVI} />
         <text x={ex} y={ey + 180} fill={tema.metin} fontFamily={BASLIK} fontSize={26} textAnchor="middle">

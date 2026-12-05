@@ -1,4 +1,4 @@
-import { AbsoluteFill, CalculateMetadataFunction, Sequence } from "remotion";
+import { AbsoluteFill, CalculateMetadataFunction, interpolate, Sequence, useCurrentFrame } from "remotion";
 import { Altyazi } from "../../kit/Altyazi";
 import { Gecis, Sinematik } from "../../kit/efekt";
 import { TEMALAR } from "../../kit/stil";
@@ -7,6 +7,13 @@ import { Zamanlama } from "../u1/ortak";
 import { ZamanBaglam } from "../u2/Sahneler";
 import { SAHNE_U5 } from "./Sahneler";
 import { SAHNE_U5_TAM } from "./Sahneler2";
+
+/** Bölüm künyesinin arkasında, künyeyle aynı zamanlamada sönen koyu zemin: sahnenin sol üst yazılarıyla çakışmayı önler. */
+const KunyeZemin: React.FC<{ zemin: string; giris: number; cikis: number }> = ({ zemin, giris, cikis }) => {
+  const f = useCurrentFrame(); const k = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+  const o = Math.min(interpolate(f, [giris, giris + 12], [0, 1], k), interpolate(f, [cikis - 12, cikis], [1, 0], k));
+  return <AbsoluteFill style={{ opacity: o, background: `radial-gradient(ellipse 1500px 280px at 560px 150px, ${zemin} 55%, transparent 100%)` }} />;
+};
 
 export type U5Props = { zamanlama: Zamanlama; altyazi: boolean };
 
@@ -27,6 +34,7 @@ export const U5Pilot: React.FC<U5Props & { tam?: boolean }> = ({ zamanlama, alty
             <ZamanBaglam.Provider value={{ kelimeler: zamanlama.kelimeler, bas_sn: b.bas_sn, fps }}>
               <S sure={Math.round(b.sure_sn * fps)} dil={zamanlama.dil} tema={tema} stil="gercekci" />
             </ZamanBaglam.Provider>
+            {b.baslik && tam && <KunyeZemin zemin={tema.zemin} giris={4} cikis={Math.round(2.6 * fps)} />}
             {b.baslik && <Kunye ust={`${String(b.no ?? "").padStart(2, "0")}`} alt={b.baslik} tema={tema} giris={4} cikis={Math.round(2.6 * fps)} />}
           </Sequence>
         );
