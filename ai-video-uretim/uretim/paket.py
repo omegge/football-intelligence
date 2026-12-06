@@ -123,7 +123,7 @@ METIN_U5 = {
         "kaynak": "Sources: NASA/JPL Center for Near-Earth Object Studies APIs, accessed 2026-12-05 02:48 UTC: Close-Approach Data (1900–2100, ≤ 1 lunar distance), Small-Body Database (first observations), Fireball and Bolide Data, Sentry impact-risk list. Wikipedia (accessed 2026-12-05): 2020 VT4, 2025 UC11, Chelyabinsk meteor, 2008 TC3, 2024 YR4, 99942 Apophis, (308635) 2005 YU55, Near-Earth object, Asteroid impact prediction. Map: Natural Earth. Earth imagery: NASA Blue Marble.",
         "yz": "Production note: narration is synthetic (open-source Kokoro TTS); all visuals are computer-generated charts and animation; music and sound effects were synthesised procedurally.",
         "etiket": ["asteroid", "near earth asteroid", "nasa data", "asteroid close approach", "apophis", "chelyabinsk", "space", "astronomy", "science explained", "data visualization"],
-        "shorts": {"kanca": "It passed at Space Station height #shorts", "harita": "Where fireballs explode #shorts", "apophis": "Apophis, 13 April 2029 #shorts"},
+        "shorts": {"kanca": "It passed at Space Station height #shorts", "harita": "Where fireballs explode #shorts", "apophis": "Apophis, 13 April 2029 #shorts", "celyabinsk": "Chelyabinsk: nobody saw it coming #shorts", "onceden": "The first impact ever predicted #shorts", "yr4": "Why 2024 YR4's odds rose, then fell #shorts"},
     },
     "tr": {
         "basliklar": ["Ay'dan Daha Yakından Geçen 1.669 Asteroit. Hepsi, Tek Tek.", "NASA Kayıtlarında Ay'dan Yakın Geçen Her Asteroit", "NASA'nın Asteroit Veritabanındaki Her Yakın Geçişi Çizdik"],
@@ -134,7 +134,7 @@ METIN_U5 = {
         "kaynak": "Kaynaklar: NASA/JPL Yer Yakını Cisim Çalışmaları Merkezi API'leri, erişim 2026-12-05 02:48 UTC: Close-Approach Data (1900–2100, ≤ 1 Ay mesafesi), Small-Body Database (ilk gözlemler), Fireball and Bolide Data, Sentry çarpma riski listesi. Wikipedia (erişim 2026-12-05): 2020 VT4, 2025 UC11, Chelyabinsk meteor, 2008 TC3, 2024 YR4, 99942 Apophis, (308635) 2005 YU55, Near-Earth object, Asteroid impact prediction. Harita: Natural Earth. Dünya görüntüsü: NASA Blue Marble.",
         "yz": "Üretim notu: seslendirme yapaydır (açık kaynak TTS, Chatterbox); tüm görseller bilgisayarla üretilmiş grafik ve animasyondur; müzik ve ses efektleri yordamsal olarak sentezlendi.",
         "etiket": ["asteroit", "dünyaya yakın asteroit", "nasa verisi", "asteroit yakın geçiş", "apophis", "çelyabinsk", "uzay", "astronomi", "bilim", "veri görselleştirme"],
-        "shorts": {"kanca": "Uzay İstasyonu yüksekliğinden geçti #shorts", "harita": "Ateş topları nerede patlıyor #shorts", "apophis": "Apophis, 13 Nisan 2029 #shorts"},
+        "shorts": {"kanca": "Uzay İstasyonu yüksekliğinden geçti #shorts", "harita": "Ateş topları nerede patlıyor #shorts", "apophis": "Apophis, 13 Nisan 2029 #shorts", "celyabinsk": "Çelyabinsk: kimse görmedi #shorts", "onceden": "Önceden bilinen ilk çarpma #shorts", "yr4": "2024 YR4'ün olasılığı neden önce arttı #shorts"},
     },
 }
 
@@ -178,9 +178,11 @@ def main(kimlik, dil):
         b = next((x for x in z["bolumler"] if x["id"] == bid), None)
         if not (b and video): continue
         # kesim: 58 sn'den önceki son cümle sonu (kelimenin ortasında kesme yok)
-        sonlar = [k["son"] - b["bas_sn"] for k in z["kelimeler"] if b["bas_sn"] <= k["bas"] < b["bas_sn"] + b["sure_sn"] and re.search(r"[.!?]$", k["k"])]
+        # başlangıç: konuşmanın başı (bölüm kartı sessizliği ve önceki bölümün altyazısı Short'a girmesin)
+        st = max(b["bas_sn"], b.get("ses_bas_sn", b["bas_sn"]) - 0.15); bitis = b["bas_sn"] + b["sure_sn"]
+        sonlar = [k["son"] - st for k in z["kelimeler"] if st <= k["bas"] < bitis and re.search(r"[.!?]$", k["k"])]
         uygun = [x for x in sonlar if x + 0.6 <= 58.0]
-        sure = min(b["sure_sn"], (max(uygun) + 0.6) if uygun else 58.0)
+        sure = min(bitis - st, (max(uygun) + 0.6) if uygun else 58.0)
         cikti = os.path.join(pk, f"short_{dil}_{bid}.mp4")
         metin = baslik.replace(" #shorts", "").replace(":", "\\:").replace("'", "’")
         def satirlar(m, en_cok=22):  # 1080 px'e 72 pt ile güvenle sığan satırlar (sözcük ortasından bölmeden)
@@ -196,11 +198,11 @@ def main(kimlik, dil):
               "drawtext=text='▲':fontsize=1:fontcolor=black@0:x=0:y=0")
         if P["dikey"] and dikey_render(z, b, sure, baslik.replace(" #shorts", ""), dil, d, cikti):
             shorts.append({"dosya": cikti, "baslik": baslik, "sure_sn": round(sure, 1), "kaynak_bolum": bid, "yontem": "dikey_render"}); continue
-        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(b["bas_sn"]), "-t", str(sure), "-i", video, "-filter_complex", vf,
+        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(st), "-t", str(sure), "-i", video, "-filter_complex", vf,
                             "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "160k", cikti], capture_output=True, text=True)
         if r.returncode != 0:  # drawtext yazı tipi sorunu → başlıksız tekrar
             vf2 = vf.split(",drawtext")[0]
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(b["bas_sn"]), "-t", str(sure), "-i", video, "-filter_complex", vf2,
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(st), "-t", str(sure), "-i", video, "-filter_complex", vf2,
                             "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "160k", cikti], check=True)
         shorts.append({"dosya": cikti, "baslik": baslik, "sure_sn": round(sure, 1), "kaynak_bolum": bid, "yontem": "ffmpeg_cerceve"})
     meta = {"kanal": "kanal1_bilim", "video_id": f"{kimlik}_{dil}", "dil": dil, "baslik": T["basliklar"][0], "baslik_alternatifleri": T["basliklar"],
@@ -227,7 +229,7 @@ def dikey_render(z, b, sure, baslik, dil, d, cikti):
                             "--concurrency=4", "--timeout=180000", "--log=error"], capture_output=True, text=True)
     if r.returncode != 0:
         print("dikey render başarısız:", r.stderr[-400:]); return False
-    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", sessiz, "-ss", str(b["bas_sn"]), "-t", str(sure), "-i", os.path.join(d, "final_ses.wav"),
+    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", sessiz, "-ss", str(st), "-t", str(sure), "-i", os.path.join(d, "final_ses.wav"),
                         "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-af", f"afade=t=out:st={max(0, sure - 0.5):.2f}:d=0.5",
                         "-c:a", "aac", "-b:a", "160k", "-shortest", cikti], capture_output=True, text=True)
     return r.returncode == 0
