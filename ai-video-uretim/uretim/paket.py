@@ -155,7 +155,8 @@ def main(kimlik, dil):
     z = json.load(open(os.path.join(d, "zamanlama.json"))); P = PROJE[kimlik]; T = P["metin"][dil]
     sen = json.load(open(f"senaryo/{kimlik}.json")) if os.path.exists(f"senaryo/{kimlik}.json") else None
     # Bölüm zaman damgaları (YouTube: ilk 0:00, en az 3 bölüm, her biri ≥10 sn)
-    bol = [(0.0, sen["baslik"][dil] if sen else "Intro")] if z["bolumler"] else []
+    ilk = sen["baslik"][dil] if sen and isinstance(sen.get("baslik"), dict) else (z["bolumler"][0].get("baslik") if z["bolumler"] else None) or ("Giriş" if dil == "tr" else "Intro")
+    bol = [(0.0, ilk)] if z["bolumler"] else []
     for b in z["bolumler"][1:]:
         if b.get("baslik"): bol.append((b["bas_sn"], b["baslik"]))
     bolum_metni = "\n".join(f"{zd(t)} {a}" for t, a in bol)

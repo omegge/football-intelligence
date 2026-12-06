@@ -96,6 +96,6 @@
 | altyazi | SRT dosyası | GEÇTİ | out/u5_tam_tr/u5_tam_tr.srt |
 | goruntu | Video-ses süre uyumu | GEÇTİ | video 854.32 sn / ses 854.32 sn |
 | goruntu | Siyah kare (>0,5 sn) | UYARI | [('31.3333', '43.3'), ('70.0333', '88.4333'), ('150.1', '159.867'), ('232.433', '234.133'), ('234.5', '247.367')] |
-| goruntu | Donmuş görüntü (>2,5 sn) | UYARI | ['241.667', '313.867', '501.033', '763.6'] |
+| goruntu | Donmuş görüntü (>2,5 sn) | UYARI | ['241.667', '501.033', '763.6', '845.233'] |
 | goruntu | Kare paftası | GEÇTİ | out/u5_tam_tr/pafta.jpg (gözle incelenmeli) |
 | lisans | Varlık lisans manifesti | GEÇTİ | eksik: [] |
