@@ -6,7 +6,17 @@
   "gizlilik": "private",
   "synthetic": true,
   "zaman_utc": "2026-12-06",
-  "kucuk_resim": "ayarlanamadı (kanal telefon doğrulaması gerekli)",
+  "kucuk_resim": "ayarlandı (thumbnails.set, kanal doğrulandıktan sonra)",
   "onay": "kullanıcı: 'Pilotu yükle.'"
+ },
+ {
+  "video": "u5_tam_en",
+  "youtube_id": "pHDA6talFmo",
+  "kanal": "Computed Science",
+  "gizlilik": "private",
+  "synthetic": true,
+  "zaman_utc": "2026-12-06",
+  "kucuk_resim": "ayarlandı",
+  "onay": "kullanıcı: 'Başarılı olursa tam videoyu private yükle.'"
  }
 ]
