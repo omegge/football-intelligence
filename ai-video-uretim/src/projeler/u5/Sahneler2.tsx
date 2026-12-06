@@ -281,9 +281,11 @@ export const BoyutSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
       <svg width={1920} height={1080} style={{ position: "absolute" }}>
-        <g opacity={ac(f, kKoyu)}>
+        <g opacity={ac(f, 12)}>
           <circle cx={260} cy={420} r={130} fill="#3a3f48" />
           <circle cx={560} cy={420} r={58} fill="#e8e2d2" />
+        </g>
+        <g opacity={ac(f, kKoyu)}>
           <text x={410} y={630} fill={tema.metin} fontFamily={BASLIK} fontSize={26} textAnchor="middle">{t(dil, "same brightness in a telescope", "teleskopta aynı parlaklık")}</text>
           <text x={260} y={590} fill={tema.ikincil} fontFamily={BASLIK} fontSize={20} textAnchor="middle">{t(dil, "large, dark", "büyük, koyu")}</text>
           <text x={560} y={590} fill={tema.ikincil} fontFamily={BASLIK} fontSize={20} textAnchor="middle">{t(dil, "small, shiny", "küçük, parlak")}</text>

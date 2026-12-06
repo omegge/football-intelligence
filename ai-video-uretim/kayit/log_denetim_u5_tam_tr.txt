@@ -36,61 +36,61 @@
 [GEÇTİ ] bilim — gelecek:sentry_en_yuksek.cap_m: ölçülen değer 7 (NASA)
 [GEÇTİ ] bilim — gelecek:sentry_buyuk_en_yuksek: ölçülen değer 0.00057 (NASA)
 [GEÇTİ ] bilim — gelecek:sentry_torino_sifir_ustu: ölçülen değer 0 (NASA)
-[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.061; düşük güvenli: ['10', 've']
-[GEÇTİ ] ses — Sayılar kanca: altyazı ['13', '2020', '375', '15', '1669'] / duyulan ['13', '2021', '375', '10', '15', '1669']
-[GEÇTİ ] ses — WER (sayılar hariç) kurallar: 0.000; düşük güvenli: ['NASA']
+[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.041; düşük güvenli: ['13', 'Ve']
+[GEÇTİ ] ses — Sayılar kanca: altyazı ['13', '2020', '375', '15', '1669'] / duyulan ['13', '2021', '375', '15', '1669']
+[GEÇTİ ] ses — WER (sayılar hariç) kurallar: 0.000; düşük güvenli: ['gerçek']
 [GEÇTİ ] ses — Sayılar kurallar: altyazı ['5', '2026'] / duyulan ['5', '2026']
-[UYARI ] ses — WER (sayılar hariç) olcek: 0.098; düşük güvenli: ['Peki,', 'Aay']
+[GEÇTİ ] ses — WER (sayılar hariç) olcek: 0.049; düşük güvenli: ['Peki,', "'y", 'A', "'yın"]
 [GEÇTİ ] ses — Sayılar olcek: altyazı ['384000', '36000'] / duyulan ['384', '36']
-[GEÇTİ ] ses — WER (sayılar hariç) sayac: 0.051; düşük güvenli: ['Şimdi,', 'üst', 'Sonra', '2000']
+[GEÇTİ ] ses — WER (sayılar hariç) sayac: 0.051; düşük güvenli: ['üst', '10', 'Sonra,']
 [GEÇTİ ] ses — Sayılar sayac: altyazı ['1900', '1990', '13', '2000', '101', '2010', '442', '2020', '1000', '2025', '189'] / duyulan ['1900', '10', '1990', '10', '13', '2000', '101', '2010', '442', '2020', '2025', '189']
-[UYARI ] ses — WER (sayılar hariç) geriye: 0.093; düşük güvenli: ['Peki,', 'Biz']
-[UYARI ] ses — Sayılar geriye: altyazı ['2000', '100', '97', '1914', '1957', '1982'] / duyulan ['2000', '97']
-[GEÇTİ ] ses — WER (sayılar hariç) teleskop: 0.058; düşük güvenli: ['değişen']
+[GEÇTİ ] ses — WER (sayılar hariç) geriye: 0.056; düşük güvenli: ['1913,']
+[UYARI ] ses — Sayılar geriye: altyazı ['2000', '100', '97', '1914', '1957', '1982'] / duyulan ['2000', '97', '1913', '1957', '1982']
+[GEÇTİ ] ses — WER (sayılar hariç) teleskop: 0.029; düşük güvenli: ['çünkü']
 [GEÇTİ ] ses — Sayılar teleskop: altyazı ['1990'] / duyulan ['1990']
-[UYARI ] ses — WER (sayılar hariç) isimler: 0.125; düşük güvenli: ['Rusge', 'Rüte', 'Bir']
+[UYARI ] ses — WER (sayılar hariç) isimler: 0.125; düşük güvenli: ['Rustgele', 'Rüte', 've', 'Bir']
 [GEÇTİ ] ses — Sayılar isimler: altyazı ['2020', '4', '2020', '2020', '99942'] / duyulan ['2020', '4', '2020', '2020', '99', '942']
-[GEÇTİ ] ses — WER (sayılar hariç) enyakin: 0.000; düşük güvenli: ['İşte', '7']
+[GEÇTİ ] ses — WER (sayılar hariç) enyakin: 0.000; düşük güvenli: ['İşte', '30']
 [GEÇTİ ] ses — Sayılar enyakin: altyazı ['10', '10', '2020', '30', '228', '7', '2025', '10', '11'] / duyulan ['10', '2020', '30', '228', '7', '2025', '10', '11']
-[GEÇTİ ] ses — WER (sayılar hariç) boyut: 0.077; düşük güvenli: ['Ne', 'NASA']
+[GEÇTİ ] ses — WER (sayılar hariç) boyut: 0.031; düşük güvenli: ['küçük', 'NASA']
 [GEÇTİ ] ses — Sayılar boyut: altyazı ['40', '90', '2020', '5', '11', '342', '340'] / duyulan ['40', '90', '2020', '5', '11', '342', '340']
-[GEÇTİ ] ses — WER (sayılar hariç) atmosfer: 0.000; düşük güvenli: ['11']
+[GEÇTİ ] ses — WER (sayılar hariç) atmosfer: 0.000; düşük güvenli: ['ve']
 [GEÇTİ ] ses — Sayılar atmosfer: altyazı ['11', '1988', '1074'] / duyulan ['11', '1988', '1074']
-[GEÇTİ ] ses — WER (sayılar hariç) harita: 0.035; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) harita: 0.018; düşük güvenli: ['İşte', ',8.']
 [GEÇTİ ] ses — Sayılar harita: altyazı ['888', '708', '73'] / duyulan ['888', '70', '8', '73']
-[GEÇTİ ] ses — WER (sayılar hariç) celyabinsk: 0.078; düşük güvenli: ['daha', 'gör', 'asteroid', 'ondan']
+[GEÇTİ ] ses — WER (sayılar hariç) celyabinsk: 0.078; düşük güvenli: ['gök', 'ondan']
 [GEÇTİ ] ses — Sayılar celyabinsk: altyazı ['15', '2013', '441', '186', '18', '10000', '17', '20', '16'] / duyulan ['15', '2013', '441', '18', '6', '18', '10', '17', '20', '16']
-[GEÇTİ ] ses — WER (sayılar hariç) hiz: 0.053; düşük güvenli: ['Neden']
-[GEÇTİ ] ses — Sayılar hiz: altyazı ['11', '1655'] / duyulan ['11', '1655']
-[GEÇTİ ] ses — WER (sayılar hariç) odak: 0.038; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) hiz: 0.070; düşük güvenli: ['Neden', '-15']
+[UYARI ] ses — Sayılar hiz: altyazı ['11', '1655'] / duyulan ['10', '15', '1655']
+[GEÇTİ ] ses — WER (sayılar hariç) odak: 0.000; düşük güvenli: ['Çekim']
 [UYARI ] ses — Sayılar odak: altyazı ['12', '14', '5', '25'] / duyulan ['12', '4', '5', '2', '5']
-[GEÇTİ ] ses — WER (sayılar hariç) onceden: 0.070; düşük güvenli: ['kilogram.', '9']
+[UYARI ] ses — WER (sayılar hariç) onceden: 0.088; düşük güvenli: ['6', 'kilogram.']
 [UYARI ] ses — Sayılar onceden: altyazı ['6', '2008', '20', '600', '105', '13', '9'] / duyulan ['6', '2008', '20', '600', '15', '13', '9']
-[GEÇTİ ] ses — WER (sayılar hariç) yr4: 0.048; düşük güvenli: ['2025', '-2024']
-[UYARI ] ses — Sayılar yr4: altyazı ['2025', '2024', '4', '2032', '31'] / duyulan ['2025', '2024', '2024', '2032', '3']
-[GEÇTİ ] ses — WER (sayılar hariç) buyukler: 0.075; düşük güvenli: ['biri', 'Bir']
+[GEÇTİ ] ses — WER (sayılar hariç) yr4: 0.048; düşük güvenli: ['2025', 'yıl']
+[UYARI ] ses — Sayılar yr4: altyazı ['2025', '2024', '4', '2032', '31'] / duyulan ['2025', '2024', '4', '2032', '3']
+[GEÇTİ ] ses — WER (sayılar hariç) buyukler: 0.075; düşük güvenli: ['Şimdi', 'biri']
 [GEÇTİ ] ses — Sayılar buyukler: altyazı ['140', '1900', '10', '10', '9', '2011'] / duyulan ['140', '1900', '10', '10', '9', '2011']
-[GEÇTİ ] ses — WER (sayılar hariç) apophis: 0.038; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) apophis: 0.038; düşük güvenli: ['onu']
 [GEÇTİ ] ses — Sayılar apophis: altyazı ['20', '340', '13', '2029', '31600', '100', '2021'] / duyulan ['20', '340', '13', '2029', '31', '600', '100', '2021']
-[UYARI ] ses — WER (sayılar hariç) gelecek: 0.128; düşük güvenli: ['iki', 'bir', '-i', 'NASA', 'iki', 'bin', 'ile', 'M']
+[GEÇTİ ] ses — WER (sayılar hariç) gelecek: 0.077; düşük güvenli: ['iki', 'NASA', 'iki', 'bin', 'ile', 'torino']
 [UYARI ] ses — Sayılar gelecek: altyazı ['2100', '71', '5', '2028', '1', '249000', '10', '2265', '98', '7', '2095', '2122', '140', '0'] / duyulan []
-[GEÇTİ ] ses — WER (sayılar hariç) modellenmeyen: 0.055; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) modellenmeyen: 0.073; düşük güvenli: ['NASA']
 [UYARI ] ses — Sayılar modellenmeyen: altyazı ['2', '1669'] / duyulan ['1669']
-[UYARI ] ses — WER (sayılar hariç) nasil: 0.091; düşük güvenli: []
+[UYARI ] ses — WER (sayılar hariç) nasil: 0.127; düşük güvenli: ['si']
 [GEÇTİ ] ses — Sayılar nasil: altyazı ['2020', '1', '15', '20', '20'] / duyulan ['2020', '1', '15', '20', '20']
-[GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.079; düşük güvenli: []
+[UYARI ] ses — WER (sayılar hariç) kapanis: 0.105; düşük güvenli: []
 [GEÇTİ ] ses — Sayılar kapanis: altyazı ['1669'] / duyulan ['1669']
-[UYARI ] ses — WER toplam (sayılar hariç): 0.063
+[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.053
 [GEÇTİ ] ses — Ses yüksekliği: -14.3 LUFS (hedef -14 ±1)
-[GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
-[KALDI ] sure — Hedef süre: 826.9 sn (hedef 840–1080 sn)
+[GEÇTİ ] ses — Gerçek tepe: -1.4 dBFS (≤ -1,0)
+[GEÇTİ ] sure — Hedef süre: 854.3 sn (hedef 840–1080 sn)
 [GEÇTİ ] altyazi — Zaman sırası: 1418 sözcük
-[GEÇTİ ] altyazi — Süre sınırları: toplam 826.9 sn
-[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.7 (1277 eşleşen sözcük)
+[GEÇTİ ] altyazi — Süre sınırları: toplam 854.319 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.4 (1283 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u5_tam_tr/u5_tam_tr.srt
-[GEÇTİ ] goruntu — Video-ses süre uyumu: video 826.90 sn / ses 826.90 sn
-[UYARI ] goruntu — Siyah kare (>0,5 sn): [('30.2667', '41.9333'), ('67.7333', '85.6333'), ('145.3', '154.833'), ('225', '226.7'), ('227.067', '239.5')]
-[UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['168.5', '171.067', '201.067', '233.933', '485.067']
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 854.32 sn / ses 854.32 sn
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('31.3333', '43.3'), ('70.0333', '88.4333'), ('150.1', '159.867'), ('232.433', '234.133'), ('234.5', '247.367')]
+[UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['241.667', '313.867', '501.033', '763.6']
 [GEÇTİ ] goruntu — Kare paftası: out/u5_tam_tr/pafta.jpg (gözle incelenmeli)
 [GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
-ÖZET {'GEÇTİ': 80, 'UYARI': 14, 'KALDI': 1}
+ÖZET {'GEÇTİ': 82, 'UYARI': 13, 'KALDI': 0}

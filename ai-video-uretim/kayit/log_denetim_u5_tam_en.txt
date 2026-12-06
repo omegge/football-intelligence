@@ -89,8 +89,8 @@
 [GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.3 (1829 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u5_tam_en/u5_tam_en.srt
 [GEÇTİ ] goruntu — Video-ses süre uyumu: video 906.88 sn / ses 906.88 sn
-[UYARI ] goruntu — Siyah kare (>0,5 sn): [('37.3333', '44.3333'), ('76.8667', '97.1333'), ('105.133', '106'), ('157.567', '166.067'), ('199.767', '224.733')]
-[UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['278.033', '359.767', '363.233', '576.567', '617.367']
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('37.3333', '44.2667'), ('76.8667', '97.1333'), ('157.567', '167.3'), ('241.7', '243.4'), ('246.833', '254.1')]
+[UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['278.033', '359.767', '363.233', '576.567', '699.433']
 [GEÇTİ ] goruntu — Kare paftası: out/u5_tam_en/pafta.jpg (gözle incelenmeli)
 [GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
 ÖZET {'GEÇTİ': 81, 'UYARI': 14, 'KALDI': 0}
