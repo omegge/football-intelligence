@@ -183,9 +183,16 @@ def main(kimlik, dil):
         sure = min(b["sure_sn"], (max(uygun) + 0.6) if uygun else 58.0)
         cikti = os.path.join(pk, f"short_{dil}_{bid}.mp4")
         metin = baslik.replace(" #shorts", "").replace(":", "\\:").replace("'", "’")
+        def satirlar(m, en_cok=22):  # 1080 px'e 72 pt ile güvenle sığan satırlar (sözcük ortasından bölmeden)
+            out = [""]
+            for w in m.split():
+                if out[-1] and len(out[-1]) + 1 + len(w) > en_cok: out.append(w)
+                else: out[-1] = (out[-1] + " " + w).strip()
+            return out
         vf = ("[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:3,eq=brightness=-0.25[bg];"
               "[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,"
-              f"drawtext=text='{metin}':fontcolor=white:fontsize=72:x=(w-text_w)/2:y=300:box=0,"
+              + "".join(f"drawtext=text='{satir}':fontcolor=white:fontsize=72:x=(w-text_w)/2:y={300 + j * 92}:box=0,"
+                        for j, satir in enumerate(satirlar(metin))) +
               "drawtext=text='▲':fontsize=1:fontcolor=black@0:x=0:y=0")
         if P["dikey"] and dikey_render(z, b, sure, baslik.replace(" #shorts", ""), dil, d, cikti):
             shorts.append({"dosya": cikti, "baslik": baslik, "sure_sn": round(sure, 1), "kaynak_bolum": bid, "yontem": "dikey_render"}); continue
