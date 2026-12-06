@@ -19,3 +19,5 @@ cookies*.json
 # Notebook'un çalışma anında ürettiği dosyalar
 market_sozlugu_v3.json.bak
 kesif.json
+client_secret*.json
+token.json
