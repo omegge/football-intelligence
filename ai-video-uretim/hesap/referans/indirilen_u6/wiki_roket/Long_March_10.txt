@@ -1,0 +1,336 @@
+{{Short description|Chinese super-heavy carrier rocket}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox rocket
+|name=Long March 10
+|image= Long March 10 mockup - NMC.jpg
+|caption=1:10 scale model of the Long March 10 at the [[National Museum of China]]
+|function={{ubli
+  | 10: [[Super heavy-lift launch vehicle]]
+  | 10A: [[Medium-lift launch vehicle]]
+  }}
+|manufacturer=[[China Academy of Launch Vehicle Technology]]
+|country-origin=[[China]]
+|pcost=<!--project cost, optional-->
+|cpl=<!--cost per launch, optional-->
+|alt-cpl=<!--cost in alternative currency, optional-->
+|height={{cvt|92.5|m}}<ref name="FirstStageTest"/>
+|diameter={{cvt|5|m|ftin}}
+|mass={{cvt|2189000|kg}}<ref name="FirstStageTest">{{cite web |date=14 June 2024 |title=我国新一代载人运载火箭长征十号完成一子级火箭动力系统试车 |url=https://www.cmse.gov.cn/xwzx/202406/t20240614_55566.html |archiveurl=https://web.archive.org/web/20240616020024/https://www.cmse.gov.cn/xwzx/202406/t20240614_55566.html |archivedate=16 June 2024 |accessdate=16 June 2024 |website=中国载人航天工程官方网站}}</ref>
+|stages=2 or 3
+|capacities={{Infobox rocket/payload
+  |location =  [[Low Earth orbit|LEO]] (-10)
+  |kilos    =  {{convert|70000|kg|lb|abbr=on}}
+  }}
+  {{Infobox rocket/payload
+  |location =  [[Low Earth orbit|LEO]] (-10A)
+  |kilos    =  {{convert|14000|kg|lb|abbr=on}}
+  }}
+  {{Infobox rocket/payload
+  |location =  [[Trans-lunar injection|TLI]] (-10)
+  |kilos    =  {{convert|27000|kg|lb|abbr=on}}
+  }}
+|family=[[Long March (rocket family)|Long March]]
+|derivatives=[[Long March 10B]]
+|comparable={{flatlist|
+*10: [[Falcon Heavy]]
+* [[New Glenn]]
+* [[Space Launch System]]
+}}{{flatlist|
+*10A: [[Falcon 9 Block 5]]
+* [[Long March 7]]
+}}
+|status=In development
+|sites=[[Wenchang Space Launch Site|Wenchang]], LC{{nbhyph}}301
+|launches=1 (first stage only)
+|success=1
+|fail=
+|partial=<!--total number of launches resulting in partial failure (e.g. incorrect orbit but still usable), optional-->
+|other_outcome=<!--number of launches with unknown outcomes (or in progress), optional-->
+|first=
+|last=<!--date of final flight, optional-->
+|payloads=[[Mengzhou (spacecraft)|Mengzhou]], [[Lanyue]]
+|stagedata={{Infobox rocket/stage
+  | type         = booster
+  | diff         = -10 only
+  | name         =
+  | number       = 2
+  | length       =
+  | empty        = <!-- empty mass of a single booster in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  | gross        = <!-- gross (fuelled) mass of a single booster, use {{cvt|GROSSMASS|kg}}, optional -->
+  | propmass     =  {{cvt|520000|kg}}
+  | engines      = 7 × [[YF-100#Versions|YF-100K]]
+  | thrust       = {{Abbr|SL|at sea level}}: {{cvt|8750|kN}}<br />{{Abbr|vac|in vacuum}}: {{cvt|9772|kN}}
+  | total        = {{Abbr|SL|at sea level}}: {{cvt|17500|kN}}<br />{{Abbr|vac|in vacuum}}: {{cvt|19544|kN}}
+  | SI           = {{Abbr|SL|at sea level}}: {{cvt|301.6|isp}}<br />{{Abbr|vac|in vacuum}}: {{cvt|337|isp}}
+  | burntime     = 173 seconds<ref name="timing">{{Cite journal |author=王聪 |author2=王劲博 |author3=宋征宇 |year=2023 |title=登月火箭剩余运载能力估计与停泊轨道重规划 |url=https://www.researchgate.net/publication/375640631 |journal=宇航学报 |volume=44 |issue=9 |pages=1323}}</ref>
+  | fuel         = [[RP-1]] / [[LOX]]
+  }}
+  {{Infobox rocket/stage
+  | type         = stage
+  | diff         = <!-- variant of rocket this is used on, optional -->
+  | stageno      = First
+  | name         =
+  | length       =
+  | empty        =
+  | gross        = 
+  | propmass     = {{cvt|680000|kg}}
+  | engines      = 7 × [[YF-100#Versions|YF-100K]]
+  | thrust       = {{Abbr|SL|at sea level}}: {{cvt|8750|kN}}<br />{{Abbr|vac|in vacuum}}: {{cvt|9772|kN}}
+  | SI           = {{Abbr|SL|at sea level}}: {{cvt|301.6|isp}}<br />{{Abbr|vac|in vacuum}}: {{cvt|337|isp}}
+  | burntime     = 227 seconds<ref name=timing/>
+  | fuel         = [[RP-1]] / [[LOX]]
+  }}
+  {{Infobox rocket/stage
+  | type         = stage
+  | diff         = <!-- variant of rocket this is used on, optional -->
+  | stageno      = Second
+  | length       =
+  | empty        =
+  | gross        =
+  | propmass     = {{cvt|185000|kg}}
+  | engines      = 2 × [[YF-100#Versions|YF-100M]]
+  | thrust       = {{cvt|2920|kN}}
+  | SI           = {{cvt|352.3|isp}}
+  | burntime     = 215 seconds<ref name=timing/>
+  | fuel         = [[RP-1]] / [[LOX]]
+  }}
+  {{Infobox rocket/stage
+  | type         = stage
+  | diff         = -10 only
+  | stageno      = Third
+  | length       =
+  | empty        =
+  | gross        =
+  | propmass     = {{cvt|59000|kg}}
+  | engines      = 3 × [[YF-75D#YF-75E|YF-75E]]
+  | thrust       = {{cvt|276.3|kN}}
+  | SI           = {{cvt|451.1|isp}}
+  | burntime     = 924 seconds<ref name=timing/>
+  | fuel         = {{LH2}} / [[LOX]]
+  }}
+}}
+
+'''Long March 10''' ('''LM-10'''; {{Lang-zh|c=长征十号|p=Chángzhēng Shíhào}}) or '''Changzheng 10''' ('''CZ-10'''){{efn|Also known as the "'''''Next Generation crewed launch vehicle'''''" ({{Lang-zh|c=新一代载人运载火箭|p=Xīnyīdài Zàirén Yùnzàihuǒjiàn}}), and previously and unofficially as the "'''''921 rocket'''''" ({{Lang-zh|c=921火箭|p=921-huǒjiàn}}). The nickname "921" refers to 21 September 1992, the founding date of China's [[Shenzhou program|human spaceflight programme]]. It has also been referred to as the '''''Long March 5G/5H/5DY''''', reflecting its origins as a development of the [[Long March 5]].}} is a family of three rockets under development by the [[China Academy of Launch Vehicle Technology]] for [[Chinese Lunar Exploration Program#Crewed mission phase|crewed lunar missions]], flights to the [[Tiangong space station|''Tiangong'' space station]], and [[Commercial use of space|commercial launches]].
+
+The standard Long March 10 is a [[Multistage rocket|three-stage]] [[Super heavy-lift launch vehicle|super heavy-lift]] rocket with a core and two boosters of a common design: a five-meter-wide [[kerolox]]-fuelled stage powered by seven [[YF-100#Variants|YF-100K]] engines. It is designed to launch a single [[Mengzhou (spacecraft)|''Mengzhou'']] crewed orbiter or ''[[Lanyue]]'' lander, with a [[trans-lunar injection]] (TLI) burn from its [[hydrolox]] third stage of three [[YF-75D#YF-75E|YF-75E]] engines. It has a payload capacity of {{Convert|70|t|lb|lk=in}} to [[low Earth orbit]] (LEO) and at least {{Convert|27|t|lb}} to TLI.
+
+The '''Long March 10A''' and [[Long March 10B]] are [[Medium-lift launch vehicle|medium-lift]] variants, omitting the boosters and third stage; their first stage is designed for [[Reusable launch vehicle|recovery and reuse]] via [[VTVL|vertical landing]] on a [[Floating launch vehicle operations platform|floating platform]]. The CZ-10A is designed for crew and cargo transport to ''Tiangong'', superseding the [[Long March 2F]] and [[Long March 7]] respectively'','' with a capacity of at least {{Convert|14|t|lb}} to LEO. The CZ-10B is a [[Commercial use of space|commercial launch]] variant of the Long March 10A, with a [[methalox]] second stage, increasing its LEO capacity to at least {{Convert|16|t|lb}}.
+
+In February 2026, a CZ-10 first stage booster launched from [[Wenchang Space Launch Site]] and performed a controlled [[splashdown]] {{Convert|200|m}} from its landing platform in the [[South China Sea]]. In July, the maiden CZ-10B launch achieved orbit and a first stage platform landing. The CZ-10A maiden orbital flight, carrying [[Mengzhou 1|''Mengzhou'' 1]], is planned for early 2027; [[Chinese Lunar Exploration Program#Crewed mission phase|crewed lunar missions]] are planned culminating in a landing by 2030, after which the much larger [[Long March 9]] is planned to replace it in the super-heavy lift role.
+
+== Overview ==
+The Long March 10<ref name="LM10-naming">{{Cite web |author=汪淼 |date=24 February 2023 |title=我国新一代载人运载火箭命名为"长征十号", 将用于登月任务 |url=https://m.ithome.com/html/675669.htm |accessdate=25 February 2023 |publisher=IT之家 |language=zh-hans}}</ref> is planned to be a [[Human-rating certification|human-rated]] super heavy launch vehicle designed to launch China's [[Mengzhou (spacecraft)|Mengzhou]] crewed lunar spacecraft and its future [[Lanyue|Lanyue crewed lunar lander]], as part of its [[China Manned Space Program|crewed space program]], codenamed Project 921. Its notional debut was at the 12th China International Aviation & Aerospace Exhibition in November 2018, where it was announced that the [[China Academy of Launch Vehicle Technology|China Academy of Launch Vehicle Technology (CALT)]] is developing a vehicle with a lunar orbit capacity of about {{Convert|30|t|lb}}, meeting the requirements for crewed lunar exploration.<ref name="sulan2305">{{cite web |author1=中国航天科技集团 |title=2030年前实现载人登月!速览火箭飞船研制进展 |url=https://mp.weixin.qq.com/s/R4OK7WggOquLFkjjsDwInA |accessdate=30 May 2023 |website=微信公众号}}</ref> Documents and presentations in subsequent years depicted modified [[Long March 5]] configurations known as CZ-5DY (pinyin abbreviation for 'Deng Yue' 登月 or 'lunar landing'), CZ-5G, and CZ-5H.<ref name="AJNov2022">{{cite web |last=Jones |first=Andrew |date=11 November 2022 |title=China's huge new crew-launching moon rocket could fly for 1st time in 2027 |url=https://www.space.com/china-crew-launching-moon-rocket-2027-debut |access-date=18 November 2022 |work=[[Space.com]]}}</ref>
+
+In February 2023, at the "30 Years of China's Manned Spaceflight" exhibition held at the [[National Museum of China]], a model of the next-generation crew launch vehicle was labeled as "Long March 10." An article later published by China Aerospace Science and Technology Corporation also used the term "Long March 10" to refer to the rocket.<ref name=LM10-naming /><ref name="sulan2305" />
+
+=== Standard configuration ===
+The standard variant of the vehicle consists of two boosters, first, second and third stage cores, escape tower, and fairing. All stages and the boosters have a diameter of {{Convert|5|m|ftin}} The first-stage core and the two boosters each are equipped with seven [[YF-100#Versions|YF-100K]] engines (for a total of 21 operational engines at liftoff). The second-stage is equipped with two [[YF-100#Versions|YF-100M]] engines. The third-stage is equipped with three [[YF-75D#YF-75E|YF-75E]] engines.<ref name="AJNov2022" /><ref name="sulan2305" /><ref name="sn-20211217">{{cite web |last=Jones |first=Andrew |date=17 December 2021 |title=China's new rocket for crewed moon missions to launch around 2026 |url=https://spacenews.com/chinas-new-rocket-for-crewed-moon-missions-to-launch-around-2026/ |access-date=19 December 2021 |work=[[SpaceNews]]}}</ref> The vehicle's total length is approximately {{Convert|90|m}}, with a liftoff weight of {{Convert|2187|t|lb}}. The diameter of its core stage is the same as that of the [[Long March 5]], but its height is about one-third taller.
+
+[[File:China crewed moon mission profile.svg|thumb|China crewed Moon mission profile.]]
+
+The rocket has a payload capacity of {{Convert|70|t|lb}} to low Earth orbit and at least {{Convert|27|t|lb}} to a trans-lunar injection trajectory.<ref name="space_jones_921">{{cite web |last1=Jones |first1=Andrew |date=1 October 2020 |title=China is building a new rocket to fly its astronauts on the Moon |url=https://www.space.com/china-rocket-for-crewed-moon-missions |publisher=SPACE.com}}</ref> The proposed crewed lunar mission would use two Long March 10s; the [[Mengzhou (spacecraft)|crewed spacecraft]] and the [[Lanyue|lunar landing stack]] would launch separately and subsequently rendezvous in lunar orbit, prior to a crewed lunar landing attempt.<ref>{{cite news |last1=Jones |first1=Andrew |date=30 October 2020 |title=China outlines architecture for future crewed moon landings |url=https://spacenews.com/china-outlines-architecture-for-future-crewed-moon-landings/ |newspaper=SpaceNews}}</ref> The development of the rocket along with relatively detailed specifications were announced at the 2020 China Space Conference.<ref name="space_jones_921" />
+
+=== Long March 10A variant ===
+The Long March 10A is a single stick variant (no boosters) with only two stages; it has seven YF-100K engines on the first stage and a single YF-100M engine on the second stage, This variant is designed for low Earth orbit crew and cargo flights; it is part of the [[Chinese space program]]'s plan to increase lift capacity, explore reusability, and phase out [[hypergolic propellant]]s for its rocket fleet. The 10A will have a capability to low Earth orbit of at least {{Convert|14|t|lb}} when the first stage is recovered and at least {{Convert|18|t|lb}} when used in a completely expendable arrangement;<ref name="AJ-06Mar2022" /> it will use kerosene as fuel and liquid oxygen as the oxidizer. The rocket's first stage will have restartable engines and grid fins to enable reuse after stage recovery; first stage landing and recovery will employ "tethered landing devices" in lieu of landing legs; this tethered system involves the deployment of "hooks" by the stage which would be caught by a tensioned wire system on the ground.<ref name="AJ-06Mar2022" /> The first flight of the 10A is expected in 2026 with the test of China's [[Lanyue]] lunar lander.<ref>{{Cite web |last=Jones |first=Andrew |date=30 October 2025 |title=China targets 2026 for first Long March 10 launch, new lunar crew spacecraft flight |url=https://spacenews.com/china-targets-2026-for-first-long-march-10-launch-new-lunar-crew-spacecraft-flight/ |access-date=3 April 2026 |website=SpaceNews}}</ref>
+
+=== Long March 10B variant ===
+{{Main|Long March 10B}}
+In December 2025, it was reported on Chinese social media that a representative from the commercial arm of [[China Academy of Launch Vehicle Technology|CALT]] (Chinarocket Co., Ltd.) presented plans for a commercial variant of the Long March 10A during the Wenchang International Aviation and Aerospace Forum 2025. This new variant, the [[Long March 10B]], will have a payload capacity of at least {{Convert|16|t|lb}}, likely in a reusable mode, to a {{convert|200|km|adj=on}} low Earth orbit, and at least {{Convert|11|t|lb}} to a {{convert|900|km|adj=on}} orbit at 50 degrees orbital inclination.<ref name="AJ-SN-31122025" />
+
+The CZ-10B was first launched on 10 July 2026; the mission was successful. This launch also marked the first time that China successfully recovered a first-stage booster during an orbital mission.<ref name = "XH-10072026" />
+
+=== Long March 10C variant ===
+{{Main|Long March 10C}}
+In July 2026, after the debut launch of the CZ-10B and the successful recovery of that rocket's first-stage, officials from Chinese space-sector confirmed that a "workhorse" commercial variant of the CZ-10 series will be developed. This new variant, the Long March 10C, will have a larger (methalox) first-stage than the first-stage of the CZ-10A/B while using the same second-stage as the CZ-10B; it will be an all-methalox launcher using the YF-219 engines for both stages. It likely will have a payload capacity in excess of {{Convert|25|t|lb}} to LEO, exceeding that of the CZ-5B.<ref name="AJ-13072026" />
+
+== History ==
+=== Precursor design ===
+An old proposal from 1992 for China's "project 921" envisioned the adoption of a modular design for a new generation of human-rated launch vehicles that would allow various payload combinations ranging from {{Convert|11 to 70|t|lb}} to low Earth orbit. One such combination would have allowed China to pursue its own crewed lunar exploration program, including lunar orbit, circumlunar, and lunar landing missions. This proposal was not adopted.<ref>{{cite web |last1=Wade |first1=Mark |date=2019 |title=Project 921 |url=http://www.astronautix.com/p/project921.html}}</ref> However, elements of this old proposal appear to have survived in the current Long March 10 designs.
+
+=== Proposal and development ===
+The [[China Aerospace Science and Technology Corporation]] (CASC) began preliminary research into a next-generation crew launch vehicle in 2017.<ref name="sulan2305" /> That year, the first-stage [[YF-100K]] engine completed its first test firing.<ref name="sulan2305" /> During 2018, CASC carried out three test firings of the [[YF-100]]M second-stage engine and displayed a model of the vehicle at the 12th Zhuhai Airshow.<ref name="sulan2305" />
+
+In 2019, CASC reported the development of a 5-metre-diameter conical propellant tank structure with a claimed 15% reduction in weight and later announced completion of a 5-metre liquid oxygen-kerosene tank.<ref name="sulan2305" /> A project titled ''5-metre Diameter Module of the Next-Generation Crew Launch Vehicle – Overall Technology and Engineering Application'' passed an acceptance review organised by the [[China Manned Space Agency]] (CMSA).<ref name="sulan2305" /> In 2020, a full-scale structural prototype of the thrust-transfer structure for the seven-engine first stage completed static load testing.<ref name="sulan2305" />
+
+Testing of propulsion systems accelerated in 2022. CASC conducted the first long-duration ignition test and subsequent high-altitude testing of the [[YF-75E]] third-stage engine, while the YF-100M second-stage engine completed a series of firings using a titanium-alloy nozzle extension.<ref>{{Cite web |date=27 October 2022 |title=我国新一代载人火箭二级发动机取得重大突破 |url=https://news.cctv.com/2022/10/27/ARTIFZIPX18DoHMdJBORyAjt221027.shtml |access-date=31 May 2023 |website=[[央视网]] |language=zh}}</ref><ref name="sulan2305" /> By October 2022, cumulative testing of the YF-75E had exceeded 10,000 seconds.<ref name="sulan2305" /> Later that year, the YF-100K first-stage engine completed a series of ignition and endurance tests intended to support reusable launch vehicle operations.<ref name="sulan2305" />
+
+In February 2023, an exhibition at the [[National Museum of China]] revealed that the vehicle had been officially named Long March 10.<ref name="sulan2305" /> During the year, testing continued on key components including the rocket's oxygen-delivery system, grid fins, and YF-100K engines.<ref name="sulan2305" /><ref>[https://mp.weixin.qq.com/s/9WGBiffP3BGjfIx0lhRxpw 长十火箭栅格舵展开试验成功!]</ref> On 29 May 2023, CMSA announced the start of the crewed lunar landing phase of the [[Chinese Lunar Exploration Program]], with Long March 10 designated as the programme's primary launch vehicle.<ref>{{cite web |title=神舟十六号载人飞行任务新闻发布会召开 |url=http://www.cmse.gov.cn/xwzx/202305/t20230529_53634.html |accessdate=30 May 2023 |website=中国载人航天官方网站}}</ref>
+
+In April 2024, CMSA stated that development of the hardware required for China's crewed lunar programme, including the Long March 10, had largely been completed and that engine testing was continuing.<ref name="AJ-24-04-2024">{{Cite web |last=Jones |first=Andrew |date=24 April 2024 |title=China on track for crewed moon landing by 2030, space official says |url=https://spacenews.com/china-on-track-for-crewed-moon-landing-by-2030-space-official-says/ |access-date=24 April 2024 |website=SpaceNews |language=en-US}}</ref> Construction of launch facilities for the vehicle was also underway near the existing [[Wenchang Space Launch Site]] in [[Hainan]].<ref name="AJ-24-04-2024" /> In June 2024, CASC conducted the first large-scale propulsion-system test of the vehicle, using three YF-100K engines operating simultaneously.<ref name="SCMP-20240615">{{cite web |last=Ling |first=Xin |date=15 June 2024 |title=China's Long March-10 rocket enters 'fast lane' in quest to put astronauts on the moon |url=https://www.scmp.com/news/china/science/article/3266755/chinas-long-march-10-rocket-enters-fast-lane-quest-put-astronauts-moon?module=hp_section_china&pgtype=homepage |access-date=15 June 2024 |work=[[South China Morning Post]]}}</ref><ref>{{cite web |author=CALT |date=14 June 2024 |title=The first-stage power system test of the Long March 10 series launch vehicle was successful |url=https://mp.weixin.qq.com/s/YLiaqghMTBXg9mfMiGcMfg |accessdate=17 June 2024 |website=WeChat |language=zh}}</ref> A fairing-separation test followed in November 2024, and later that month the YF-100K completed its first orbital mission when four engines powered the maiden flight of the [[Long March 12]].<ref name="SpaceNews-20241120">{{cite web |last=Jones |first=Andrew |date=20 November 2024 |title=China performs fairing separation test for crewed moon mission rocket |url=https://spacenews.com/china-performs-fairing-separation-test-for-crewed-moon-mission-rocket/ |access-date=20 November 2024 |work=[[SpaceNews]]}}</ref><ref name="AJ-30112024">{{cite web |last=Jones |first=Andrew |date=30 November 2024 |title=China launches first Long March 12 from new commercial spaceport in boost for country's lunar plans |url=https://spacenews.com/china-launches-first-long-march-12-from-new-commercial-spaceport-in-boost-for-countrys-lunar-plans/ |access-date=30 November 2024 |publisher=spacenews.com}}</ref>
+
+During 2025, development entered an integrated testing phase. Structural qualification testing began in July,<ref name="AJ-SN-18072025" /> followed by a seven-engine static-fire test in August using a shortened first-stage test article at the under-construction Launch Complex 301 at Wenchang.<ref name="AJ-SN-15082025" /><ref name="CNdaily-16Aug2025" /> A second hot-fire test took place in September and included multiple engine restarts intended to simulate launch, re-entry, and landing operations for a reusable first stage.<ref name="AJ-SN-12092025" /> In October, CMSA announced that the first orbital flight of the [[Mengzhou (spacecraft)|Mengzhou]] spacecraft was planned for 2026.<ref name="SN-30OCT2025" />
+[[File:Long_March_10_and_Mengzhou_max-q_abort_test,_11_February_2026.png|thumb|Long March 10A test stage (right), following activation of [[Mengzhou (spacecraft)|Mengzhou]]'s [[launch escape system]] (left) at [[max q]], 11 February 2026]]
+The programme's first flight test occurred on 11 February 2026, when a Long March 10A test stage carrying a Mengzhou crew module was launched on a suborbital mission to evaluate the spacecraft's launch escape system under conditions of maximum dynamic pressure.<ref name="XH-11022026" /><ref name="SN-11O22026" /> Following separation of the crew module, the booster continued a test profile intended to simulate first-stage recovery operations, including attitude-control manoeuvres, engine relights, powered deceleration, and a controlled descent.<ref name="NSF-11022026" /> The stage ultimately splashed down approximately 200 metres from its recovery vessel after a flight lasting about 470 seconds.<ref name="XH-11022026" /><ref name="NSF-11022026" />
+
+The Long March 10B made its maiden flight from Launch Complex 2 at the Hainan Commercial Space Launch Site on July 10 2026. During the mission, the rocket's first stage was successfully recovered using a sea-based net platform, and the launch mission was completed successfully. The mission marked China's first successful controlled recovery of an orbital launch vehicle first stage and the world's first successful net recovery.<ref>{{cite news |title=China successfully tests sea-based rocket booster recovery system, state media says |url=https://www.reuters.com/3fec1b0a85a0/science/china-successfully-tests-sea-based-rocket-booster-recovery-system-state-media-2026-07-10/ |work=Reuters |date=2026-07-10 |access-date=2026-07-10 |location=Beijing |archive-url=https://web.archive.org/web/20260710045952/https://www.reuters.com/3fec1b0a85a0/science/china-successfully-tests-sea-based-rocket-booster-recovery-system-state-media-2026-07-10/ |archive-date=2026-07-10 |url-status=live}}</ref>
+
+== Launches ==
+
+=== CZ-10 and CZ-10A ===
+{{sticky-header}}
+{| class="wikitable sticky-header"
+! Flight
+! Version
+! scope="col" | Launch ([[Coordinated Universal Time|UTC]])
+! scope="col" | Payload
+! scope="col" | Orbit
+! scope="col" | Launch site
+! scope="col" | Outcome
+! scope="col" | Booster recovery
+|-
+! rowspan="2" |Test
+| CZ{{nbhyph}}10A
+| 11&nbsp;February 2026, 03:00
+| [[Mengzhou (spacecraft)|Mengzhou abort capsule]]
+| [[Sub-orbital spaceflight|Suborbital]]
+| [[Wenchang Space Launch Site|Wenchang]], LC{{nbhyph}}301
+| {{Success}}
+| {{Unofficial2|Controlled}} (South China Sea)
+|-
+| colspan="7" |First launch of the Long March 10 series. Mengzhou capsule performed an in flight abort at [[Max q|max ''q'']], with the first stage continuing to space, reaching an altitude of {{cvt|105|km}} before performing a successful splashdown in the [[South China Sea]].
+|-
+! rowspan="2" | 10A{{nbhyph}}Y1
+| CZ-10A
+| Q1 2027
+| [[Mengzhou&nbsp;1]]
+| [[low Earth orbit|LEO]] ([[Tiangong space station|CSS]])
+| [[Wenchang Space Launch Site|Wenchang]], LC{{nbhyph}}301
+|{{Planned}}
+| {{TBA}}
+|-
+| colspan="7" | First orbital flight of CZ-10/CZ-10A.<ref name="v621">{{cite web |last=Jones |first=Andrew |date=30 October 2025 |title=China targets 2026 for first Long March 10 launch, new lunar crew spacecraft flight |url=https://spacenews.com/china-targets-2026-for-first-long-march-10-launch-new-lunar-crew-spacecraft-flight/ |access-date=10 May 2026 |website=SpaceNews}}</ref> Uncrewed Mengzhou test flight to low Earth orbit and the [[Tiangong space station|''Tiangong'' space station]] (CSS).
+|-
+! rowspan="2" |10{{nbhyph}}Y1
+|CZ-10
+|2027
+|[[Mengzhou (spacecraft)|Mengzhou]]
+|[[Trans-lunar injection|TLI]]
+|[[Wenchang Space Launch Site|Wenchang]], LC{{nbhyph}}301
+|{{Planned}}
+|{{TBA}}
+|-
+| colspan="7" |Uncrewed Mengzhou test flight to the Moon.<ref name=":1">{{Cite news |last=Marín |first=Daniel |date=19 April 2025 |title=Misiones CZ-10 Y4 e Y5: el primer alunizaje tripulado chino - Eureka |url=https://danielmarin.naukas.com/2025/04/19/misiones-cz-10-y4-e-y5-el-primer-alunizaje-tripulado-chino/ |archive-url=https://web.archive.org/web/20250513124454/https://danielmarin.naukas.com/2025/04/19/misiones-cz-10-y4-e-y5-el-primer-alunizaje-tripulado-chino/ |archive-date=13 May 2025 |access-date=10 May 2026 |work=Eureka |language=es-ES}}</ref>
+|-
+! rowspan="2" |10{{nbhyph}}Y2
+|CZ-10
+|2028
+|[[Lanyue]]
+|[[Trans-lunar injection|TLI]]
+|[[Wenchang Space Launch Site|Wenchang]], LC{{nbhyph}}301
+|{{Planned}}
+|{{TBA}}
+|-
+| colspan="7" |The Lanyue will complete [[Lunar orbit rendezvous|lunar orbit docking]] with Y3's crewed Mengzhou and conduct a lunar landing dress rehearsal.
+|-
+! rowspan="2" |10{{nbhyph}}Y3
+|CZ-10
+|2028
+|[[Mengzhou (spacecraft)|Mengzhou]]
+|[[Trans-lunar injection|TLI]]
+|[[Wenchang Space Launch Site|Wenchang]], LC{{nbhyph}}301
+|{{Planned}}
+|{{TBA}}
+|-
+| colspan="7" |The Mengzhou will complete [[Lunar orbit rendezvous|lunar orbit docking]] with Y2's Lanyue lander.<ref name=":1" />
+|-
+! rowspan="2" |10{{nbhyph}}Y4
+|CZ-10
+|2029
+|[[Lanyue]]
+|[[Trans-lunar injection|TLI]]
+|[[Wenchang Space Launch Site|Wenchang]], LC{{nbhyph}}301
+|{{Planned}}
+|{{TBA}}
+|-
+| colspan="7" |The Lanyue will complete [[Lunar orbit rendezvous|lunar orbit docking]] with Y5's crewed Mengzhou and conduct a crewed lunar landing.<ref name=":1" />
+|-
+! rowspan="2" |10{{nbhyph}}Y5
+|CZ-10
+|2029
+|[[Mengzhou (spacecraft)|Mengzhou]]
+|[[Trans-lunar injection|TLI]]
+|[[Wenchang Space Launch Site|Wenchang]], LC{{nbhyph}}301
+|{{Planned}}
+|{{TBA}}
+|-
+| colspan="7" |The Mengzhou will complete [[Lunar orbit rendezvous|lunar orbit docking]] with Y4's Lanyue lander.<ref name=":1" />
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* {{Annotated link|China National Space Administration}}
+* [[List of Long March launches (2025-2029)]]
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+* {{Annotated link|Space program of China}}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist|refs=
+
+<ref name="AJ-06Mar2022">{{cite web |last=Jones |first=Andrew |date=6 March 2022 |title=China wants its new rocket for astronaut launches to be reusable |url=https://www.space.com/china-reusable-rockets-for-astronaut-launches |access-date=5 October 2023 |work=[[Space.com]]}}
+</ref>
+
+<ref name="AJ-SN-18072025">{{cite web |last=Jones |first=Andrew |date=18 July 2025 |title=China conducts structural tests for Long March 10 human spaceflight rocket |url=https://spacenews.com/china-conducts-structural-tests-for-long-march-10-human-spaceflight-rocket/ |access-date=18 July 2025 |work=[[SpaceNews]]}}
+</ref>
+
+<ref name="AJ-SN-15082025">{{cite web |last=Jones |first=Andrew |date=15 August 2025 |title=China conducts first seven-engine static fire test for moon rocket |url=https://spacenews.com/china-conducts-first-seven-engine-static-fire-test-for-moon-rocket/ |access-date=15 August 2025 |work=[[SpaceNews]]}}
+</ref>
+
+<ref name="CNdaily-16Aug2025">{{cite web |date=16 August 2025 |title=不起飞的"点火发射"怎么做到的?长征十号系列火箭需闯"四道关" |url=https://cn.chinadaily.com.cn/a/202508/16/WS689feab6a3104ba1353fd1b2.html |access-date=16 August 2025 |work=chinadaily.com}}
+</ref>
+
+<ref name="AJ-SN-12092025">{{cite web |last=Jones |first=Andrew |date=12 September 2025 |title=China completes second hot-fire test for new moon rocket, including engine restarts |url=https://spacenews.com/china-completes-second-hot-fire-test-for-new-moon-rocket-including-engine-restarts/ |access-date=12 September 2025 |work=[[SpaceNews]]}}
+</ref>
+
+<ref name="SN-30OCT2025">{{cite news |last1=Jones |first1=Andrew |date=30 October 2025 |title=China targets 2026 for first Long March 10 launch, new lunar crew spacecraft flight |url=https://spacenews.com/china-targets-2026-for-first-long-march-10-launch-new-lunar-crew-spacecraft-flight |access-date=30 October 2025 |website=spacenews.com}}
+</ref>
+
+<ref name="AJ-SN-31122025">{{cite web |last=Jones |first=Andrew |date=31 December 2025 |title=China to debut reusable Long March 10-derived rocket in first half of 2026 |url=https://spacenews.com/china-to-debut-reusable-long-march-10-derived-rocket-in-first-half-of-2026/ |access-date=31 December 2025 |work=[[SpaceNews]]}}
+</ref>
+
+<ref name="XH-11022026">{{cite web |last1=李 |first1=国利 |last2=刘 |first2=艺 |date=11 February 2026 |title=长征十号低空演示验证与梦舟飞船最大动压逃逸飞行试验成功实施 |url=https://www.news.cn/tech/20260211/032d9804e7704a828b82165a1a2920e0/c.html |access-date=11 February 2026 |publisher=XINHUAnet.com}}
+</ref>
+
+<ref name="SN-11O22026">{{cite web |last1=Jones |first1=Andrew |date=11 February 2026 |title=China tests crewed spacecraft abort and rocket recovery in major lunar milestone |url=https://spacenews.com/china-tests-crewed-spacecraft-abort-and-rocket-recovery-in-major-lunar-milestone/ |access-date=11 February 2026 |website=spacenews.com}}
+</ref>
+
+<ref name="NSF-11022026">{{cite web |date=11 February 2026 |title=Re: Mengzhou Max-Q Abort Test & CZ10A Low Altitude Test -WSLC- 11 Feb 2026 03:00 UTC; Reply #68 |url=https://forum.nasaspaceflight.com/index.php?topic=64203.msg2759270#msg2759270 |access-date=11 February 2026 |website=nasaspaceflight.com}}
+</ref>
+
+<ref name = "XH-10072026">{{Cite web 
+| last1 = 顾
+| first1 = 天成
+| last2 = 陈
+| first2 = 凯姿
+| title = 长征十号乙首飞成功 我国运载火箭首次实现可控回收 
+| url = https://www.news.cn/20260710/ba0ac14f31dd492aaf918e7a86ac844a/c.html
+| date = 10 July 2026
+| access-date = 10 July 2026
+| website = Xinhuanet.com}}
+</ref>
+
+<ref name="AJ-13072026">{{cite web
+| last=Jones
+| first=Andrew
+| url=https://www.spacenews.com/china-lines-up-methalox-long-march-10c-as-commercial-workhorse-after-first-booster-recovery/
+| title=China lines up methalox Long March 10C as commercial workhorse after first booster recovery
+| date=13 July 2026
+| access-date=15 July 2026
+| work=[[SpaceNews]]}}
+</ref>
+
+}}
+
+{{Long March rockets}}
+{{Chinese launch systems}}
+{{CNSA space program}}
+{{Space exploration lists and timelines}}
+{{Rocket families}}
+{{Expendable launch systems}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Chinese brands]]
+[[Category:Partially reusable space launch vehicles]]

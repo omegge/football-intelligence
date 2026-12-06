@@ -1,0 +1,91 @@
+{{Short description|South Korean planned small-lift launch vehicle}}
+{{Infobox rocket
+|name=HANBIT-NANO
+|image=HANBIT-Nano IAC 2022 (cropped).jpg
+|caption=HANBIT-NANO (International Astronautical Congress, 2022)
+|manufacturer=[[Innospace]]
+|function=[[Launch vehicle]]
+|country-origin=[[South Korea]]
+|height={{cvt|21.8|m}}
+|diameter={{cvt|1.4|m}}
+|mass=
+|stages=2
+| capacities     =
+ {{Infobox rocket/payload
+  | location     = [[Low Earth orbit|SSO]]
+  | altitude     = {{cvt| 500| km}}
+  | kilos        = {{cvt| 90| kg}}
+}}
+|status=Active
+|launches=1
+|fail=1
+|sites=[[Alcantara Space Center]]
+|first=23 December 2025
+|stage1thrust=245 kN|stage1SI=292 sec|stage1time=150 sec|stage1fuel=Paraffin / LOx|stage1aname=|stage2thrust=34 kN (Hyper)<br>29 kN (LiMER)|stage2SI=325 sec (Hyper)<br>350 sec (LiMER)|stage2time=270 sec (Hyper)<br>300 sec (LiMER)|stage2fuel=Paraffin / LOx (Hyper)<br>Methane / LOx (LiMER)|stage2name=|success=0}}
+'''HANBIT-NANO''' ({{korean|hangul=한빛-나노}}) is a two-stage [[small-lift launch vehicle]] currently under development by South Korean space startup [[Innospace]].<ref name=":3">{{Cite web |title=INNOSPACE HANBIT – Nano Hyper |url=https://www.innospc.com/page/sub01_01_1 |access-date=2025-07-21 |website=Innospace |language=ko}}</ref>
+
+== Development ==
+In December 2024, the first and second stage separation verification tests, which are essential steps in the development of HANBIT-Nano, were successfully completed.<ref name=":0">{{Cite news |date=23 December 2024 |title=이노스페이스 "발사체 한빛-나노 단분리 시험 성공" |trans-title=InnoSpace announces successful stage separation test of its Hanbit-Nano launch vehicle. |url=https://www.yna.co.kr/view/AKR20241223035400017 |access-date=2025-02-04 |work=[[Yonhap News Agency]] |language=ko}}</ref> The test was conducted at the company's Cheongju plant in [[North Chungcheong Province]], and was carried out in a test facility that simulated the single separation process.<ref name=":1">{{Cite news |date=23 December 2024 |title=국내 우주기업 이노스페이스, 발사체 '1·2단 분리 시험' 성공 |trans-title=South Korean space company Innospace successfully completes 'stage 1 and 2 separation test' of its launch vehicle. |url=https://www.khan.co.kr/article/202412231003001 |access-date=2025-02-04 |work=[[Kyunghyang Shinmun]] |language=ko}}</ref>
+
+The first launch was initially scheduled for July 2025 from the [[Alcantara Launch Center]] in Brazil.<ref name=":0" /> In May 2025 INNOSPACE announced that it was rescheduled to the second half of 2025 due to technical issues with the first-stage electric pump and hybrid propulsion system.<ref>{{Cite news |date=2025-05-27 |title=INNOSPACE anuncia nova data do primeiro lançamento comercial do HANBIT-Nano |trans-title=INNOSPACE announces new date for the first commercial launch of HANBIT-Nano. |url=https://www.gov.br/aeb/pt-br/assuntos/noticias/innospace-anuncia-nova-data-do-primeiro-lancamento-comercial-do-hanbit-nano |url-status=live |archive-url=https://web.archive.org/web/20250527214648/https://www.gov.br/aeb/pt-br/assuntos/noticias/innospace-anuncia-nova-data-do-primeiro-lancamento-comercial-do-hanbit-nano |archive-date=2025-05-27 |access-date=2025-07-21 |work=Agência Espacial Brasileira |language=pt-BR}}</ref><ref>{{Cite web |date=2025-05-27 |title=INNOSPACE Reschedules First Commercial Launch of HANBIT-Nano to Second Half of 2025 |url=https://www.innospc.com/shop_contents/myboard_read.htm?load_type=&page_idx=0&tag_on=&h_search_c=0&h_search_v=&me_popup=&myboard_code=sub04_02&page_limit=5&idx=901286&page=1&category_idx= |access-date=2025-07-21 |website=Innospace |language=ko}}</ref>
+
+On October 20, 2025, Innospace announced that they got the authorization from [[Korea AeroSpace Administration|KASA]] for their first orbital mission, ''Spaceward.''<ref name=":4">{{cite web |date=2025-10-20 |title=INNOSPACE Obtains Launch Authorization for First Commercial Launch Mission 'SPACEWARD' |url=https://www.innospc.com/shop_contents/myboard_read.htm?load_type=&page_idx=0&tag_on=&h_search_c=0&h_search_v=&me_popup=&myboard_code=sub04_02&page_limit=5&idx=922776&page=1&category_idx= |access-date=25 October 2025 |website=Innospace}}</ref>
+
+== Design ==
+It is a two-stage [[launch vehicle]] that is 21.8 m long and 1.4 m in diameter and can launch 90&nbsp;kg into a [[sun-synchronous orbit]] at an altitude of 500&nbsp;km.<ref name=":3" />
+
+The first stage is powered by a single 25-ton hybrid engine. The second stage uses one of two interchangeable engines depending on the customer's mission requirements: either the 3.5-ton hybrid engine 'Hyper' or the 3-ton methane engine 'LiMER'. This design enables customized launch services tailored to specific payloads.<ref name=":2">{{Cite news |date=9 September 2024 |title=韓 최초 상업용 로켓 내년 3월 쏜다…핵심기술 '페어링 분리'도 성공 |trans-title=South Korea to launch its first commercial rocket next March... successfully demonstrating the key technology of 'fairing separation'. |url=https://www.newsis.com/view/NISX20240909_0002881436 |access-date=2025-02-04 |work=[[Newsis]]}}</ref><ref name=":3" /><ref>{{Cite web |title=INNOSPACE HANBIT – Nano LiMER |url=https://www.innospc.com/page/sub01_01_2 |access-date=2025-07-21 |website=Innospace |language=ko}}</ref>
+
+Instead of using gunpowder to create explosive force during the separation, a split nut method using pressure and screws has been adopted. Innospace explained, "Compared to the method using gunpowder, the structure is simple and lightweight, and in particular, it can minimize the impact on the projectile and payload during the separation process."<ref name=":1" />
+
+The fairing was designed by the company to maximize weight reduction and durability by using a lightweight carbon composite layering method instead of a metal structure. A high-temperature coating material is applied to ensure heat resistance in extreme environments.<ref name=":2" />
+
+==Launch sites==
+{{main|Alcantara Space Center|Arnhem Space Centre}}
+
+Starting from Alcantara, Innospace is contracting with numbers of space centers around the world to allow for multiple launch locations aiming for various orbits.
+ 
+In August 2023, Innospace has signed multi-year, multi-launch agreement with Australian commercial spaceport owner and operator, [[Equatorial Launch Australia]] (ELA), to use the Arnhem Space Centre.<ref name=":5">{{cite web |date=2023-08-17 |title=INNOSPACE Signs a Multi-Launch Contract with Equatorial Launch Australia for Commercial Orbital Launches from Arnhem Space Centre |url=https://www.innospc.com/shop_contents/myboard_read.htm?myboard_code=sub04_02&load_type=&page_idx=0&me_popup=&h_search_c=0&h_search_v=&tag_on=&page_limit=5&page=2&idx=409671 |access-date=25 October 2025 |website=Innospace}}</ref>
+
+Innospace is also investigating strategic options to acquire additional launch sites in Europe, specifically the [[Andøya Space Center]] in [[Norway]], as well as [[Naro Space Center]] in South Korea to promptly respond to the growing global demand for launching small satellites.<ref name=":5"/>
+
+==Launch history==
+{| class="wikitable plainrowheaders" style="width: 100%;"
+|-
+! scope="col" | Flight No.
+! scope="col" | Name
+! scope="col" | Date / time ([[Coordinated Universal Time|UTC]])
+! scope="col" | Launch site
+! scope="col" | Payload
+! scope="col" | Payload mass
+! scope="col" | Orbit
+! scope="col" | Customer
+! scope="col" | Launch <br />outcome
+|-
+! scope="row" rowspan = 1 style="text-align:center;|'''F1'''
+| "[[HANBIT-NANO flight 1|Spaceward]]"
+| December 23, 2025 00:15<ref>{{Cite web |last=Yeong-deok |first=Bang |date=2025-12-21 |title=Innospace to Retry First Commercial Space Launch with HANBIT-NANO in Early Hours of the 23rd |url=https://www.mk.co.kr/en/business/11497200 |access-date=2025-12-21 |website=Maeil Business Newspaper}}</ref>
+| [[Alcantara Space Center]]
+
+| 5 CubeSats, 3 non-separating experimental devices, 1 branding item<ref name=":4"/><br>
+{{flagicon|BRA}} FloripaSat-2A / 2B, {{flagicon|BRA}} Jussara-K, {{flagicon|IND}} Solaras S2, {{flagicon|BRA}} PION-BR2
+| 22&nbsp;kg
+| [[Low Earth orbit|Low Earth]], 300&nbsp;km
+| Various institutes in Brazil, India, and South Korea
+| {{Failure}}<ref name=":0"/>
+|}
+
+== See also ==
+
+* {{annotated link|Innospace HANBIT-TLV|HANBIT-TLV}}
+* [[South Korean space program]]
+
+== References ==
+{{Reflist}}
+
+{{South Korean launch systems}}
+{{Orbital launch systems}}
+
+[[Category:Innospace launch vehicles]]
+[[Category:Microsatellite launch vehicles]]
+[[Category:Rocket launches in 2025]]

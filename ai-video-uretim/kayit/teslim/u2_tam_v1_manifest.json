@@ -1,0 +1,91 @@
+{
+ "paket": "u2_tam_v1",
+ "olusturma": "2026-12-03T11:52:23Z",
+ "dosyalar": {
+  "meta_u2_tam_en_short_gece.json": {
+   "bayt": 1048,
+   "sha256": "be5f5496eefab43437a5eb0a8d7004beb859c548111e6b04445c7af18cee5d73"
+  },
+  "meta_u2_tam_tr.json": {
+   "bayt": 3030,
+   "sha256": "c2e291797acc78de430aef373a60af53cb3c417541b7a23e21a1c3721342108e"
+  },
+  "meta_u2_tam_en_short_sehirler.json": {
+   "bayt": 1057,
+   "sha256": "c4350b0489c55f84a1449d5c6de92416e4e2094059848b26b10e5239c3fca437"
+  },
+  "meta_u2_tam_tr_short_gece.json": {
+   "bayt": 1130,
+   "sha256": "c4aba23c4a7c4e290c88807188e429d7f396af6b29f25ccc71f270aa3008b660"
+  },
+  "meta_u2_tam_en_short_tablo.json": {
+   "bayt": 1062,
+   "sha256": "8177bd13fb4792f720cf289e09a13a63206dce1e9d661a9194a13cffc4abeaab"
+  },
+  "meta_u2_tam_tr_short_sehirler.json": {
+   "bayt": 1143,
+   "sha256": "dd404d38093f5ebecb14f7e71a666a50419de71790195129d3126a81d51cf682"
+  },
+  "meta_u2_tam_tr_short_tablo.json": {
+   "bayt": 1143,
+   "sha256": "f1b133a1dd958c4c0268424c1aba835d60e313556f184eeea50674bd2948ecdc"
+  },
+  "meta_u2_tam_en.json": {
+   "bayt": 2854,
+   "sha256": "be4449e7a8167dd426ae584c75db8ae83f42bf74fbc6821f0870564ccf17703f"
+  },
+  "en/short_en_tablo.mp4": {
+   "bayt": 2631028,
+   "sha256": "7deea9fed75523b72e932a945e27cb3eec0f86532780e62cfb42925792e55f5e"
+  },
+  "en/altyazi_en.srt": {
+   "bayt": 24011,
+   "sha256": "ceec8ef00677fdf7867c6af8088e3f21dffb0ccd3c812288dd797fbcc8d8c262"
+  },
+  "en/short_en_gece.mp4": {
+   "bayt": 3292218,
+   "sha256": "935d337801798fa5fc263c730a442b0550c06869daafe5e2bc103135a56b6a80"
+  },
+  "en/kucuk_resim_en.png": {
+   "bayt": 437339,
+   "sha256": "47966a8fa203303433c3d4f0355620c4b23a2da0293a7c8fb3bbb59d11076f40"
+  },
+  "en/u2_tam_en_gercekci.mp4": {
+   "bayt": 231369287,
+   "sha256": "5a9525a9dc131fffad614c758c693846f57f508a30b167764cdf9e21d9845372"
+  },
+  "en/short_en_sehirler.mp4": {
+   "bayt": 4800858,
+   "sha256": "7a272512aa98562d414aff8693bb9bb2e5caaa0856744088dab9b1ecc55838bd"
+  },
+  "tr/short_tr_tablo.mp4": {
+   "bayt": 3168257,
+   "sha256": "9fe0d1199a995f35f0bbdcbd765d22e8f6ab7d6bfd720e1a5fde1c99c3400db3"
+  },
+  "tr/u2_tam_tr_gercekci.mp4": {
+   "bayt": 305043293,
+   "sha256": "ab9731e3b2c278b4be4ae66e5d96aada5dcf2fa04ae7cbd59b57b283f029dcf1"
+  },
+  "tr/kucuk_resim_tr.png": {
+   "bayt": 438752,
+   "sha256": "001d82fe0add4b6cfd0b78a3c34273f302b8dd0432d78deb53cd347e297e98fc"
+  },
+  "tr/altyazi_tr.srt": {
+   "bayt": 23862,
+   "sha256": "34dc7058d60ac39b1e03749b818633bcee647bd6281a6b13e4be14f78ffa0737"
+  },
+  "tr/short_tr_gece.mp4": {
+   "bayt": 3189539,
+   "sha256": "bfa87b7795fbc15fc8459143aa80f497537065acebe0fa4f92d3f41df81230c1"
+  },
+  "tr/short_tr_sehirler.mp4": {
+   "bayt": 4598023,
+   "sha256": "a587aae0aafc19e2d4b88e60bdd3f439d765be51148c2cd5b52c802a196475d0"
+  },
+  "belgeler/U1_TAM_VIDEO_RAPORU.md": {
+   "bayt": 13508,
+   "sha256": "52fc29851f10b33e94fa23e52a945faab14fe95f64779230b1ca2dfb74f02541"
+  }
+ },
+ "toplam_bayt": 559042442
+}

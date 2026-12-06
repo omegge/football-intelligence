@@ -1,0 +1,81 @@
+{
+ "gecen": 15,
+ "toplam": 15,
+ "testler": [
+  {
+   "test": "1 AU ışık süresi vs Wikipedia 499 sn",
+   "gecti": true,
+   "detay": "499.0 sn"
+  },
+  {
+   "test": "Yörünge hızı √(GM/a) vs NASA 29,78 km/s",
+   "gecti": true,
+   "detay": "29.78 km/s"
+  },
+  {
+   "test": "Dünya Hill yarıçapı vs Wikipedia 1,5 milyon km",
+   "gecti": true,
+   "detay": "1.50 milyon km"
+  },
+  {
+   "test": "Güneş/Ay gelgit oranı vs Wikipedia %46",
+   "gecti": true,
+   "detay": "%46.0"
+  },
+  {
+   "test": "Ay'ın hızı Dünya'dan kaçış hızının altında (bağlı kalır)",
+   "gecti": true,
+   "detay": "1.02 < 1.45 km/s"
+  },
+  {
+   "test": "Jeotermal akı 47 TW / yüzey vs 91,6 mW/m²",
+   "gecti": true,
+   "detay": "92.1 mW/m²"
+  },
+  {
+   "test": "Kara cisim sıcaklığı vs NASA 254 K",
+   "gecti": true,
+   "detay": "255.1 K"
+  },
+  {
+   "test": "Teğet yol: formül vs adım adım",
+   "gecti": true,
+   "detay": "Mars yörüngesine 66.9 gün"
+  },
+  {
+   "test": "Yer ısı iletimi: sayısal vs erfc çözümü",
+   "gecti": true,
+   "detay": "z=0.98 m: 227.6 vs 227.7 K"
+  },
+  {
+   "test": "Buz büyümesi: sayısal vs Stefan formülü",
+   "gecti": true,
+   "detay": "1 yıl: 5.69 vs 5.69 m"
+  },
+  {
+   "test": "Işınımla soğuma: sayısal vs kapalı çözüm",
+   "gecti": true,
+   "detay": "20 gün: 285.76 vs 285.76 K"
+  },
+  {
+   "test": "Kara kolonu enerji korunumu",
+   "gecti": true,
+   "detay": "ısı kaybı 2.788e+09 / ışınım 2.788e+09 J/m²"
+  },
+  {
+   "test": "İnce karışık katman daha hızlı soğur (30 < 70 < 200 m)",
+   "gecti": true,
+   "detay": "-94 °C / -71 °C / 6 °C"
+  },
+  {
+   "test": "Kaya özellikleri ±%50: 1. yıl kara sıcaklığı farkı",
+   "gecti": true,
+   "detay": "-122 °C / -106 °C / -94 °C"
+  },
+  {
+   "test": "Jeotermal denge sıcaklığı azotun yoğuşma sıcaklığının altında",
+   "gecti": true,
+   "detay": "35.7 K < 77.4 K"
+  }
+ ]
+}

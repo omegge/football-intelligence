@@ -1,0 +1,146 @@
+{{Short description|First version of the SpaceX medium-lift launch vehicle}}
+{{Infobox rocket
+| name = Falcon 9 v1.0
+| image = SpX CRS-2 launch - further - cropped.jpg
+| caption = A Falcon 9 v1.0 launches with a [[Dragon spacecraft]] on a [[SpaceX CRS-2|cargo resupply mission to the International Space Station]] in March 2013, the fifth and final flight of a version 1.0 Falcon 9.
+| function = [[Medium-lift launch vehicle]]
+| manufacturer = [[SpaceX]]
+| country-origin = United States
+<!--Costs-->
+|pcost=$300 million (including [[SpaceX Dragon|Dragon]])<ref>{{cite web |url=http://www.spaceref.com/news/viewpr.html?pid=33457 |archive-url=https://archive.today/20150218210155/http://www.spaceref.com/news/viewpr.html?pid=33457 |url-status=dead |archive-date=February 18, 2015 |title=Why the US Can Beat China: The Facts About SpaceX Costs |date=May 4, 2011 |author=Elon Musk |publisher=SpaceRef |access-date=9 July 2017 }}</ref><ref name=sx20110504 />
+| cpl = $54–59.5 million<ref name=spacex-falcon9v1.0>{{cite web |title=Falcon 9 |url=http://www.spacex.com/falcon9.php |publisher=SpaceX |access-date=28 September 2013 |archive-url=https://web.archive.org/web/20120323073919/http://www.spacex.com/falcon9.php |archive-date=23 March 2012 |url-status=dead |date=2012-11-16 }}</ref>
+
+| height = {{convert|54.9|m|ft|abbr=on}} with payload fairing {{convert|47.8|m|ft|abbr=on}} with [[SpaceX Dragon 1|Dragon]]<ref name=spacex-falcon9v1.0 />
+| diameter = {{convert|3.7|m|ft|abbr=on}}
+| mass = {{convert|333400|kg|lb|abbr=on}}<ref name=spacex-falcon9v1.0 />
+| stages = 2
+<!----Payloads (optional)---->
+|capacities =  <!--insert one of the following templates for each payload:-->
+  {{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |kilos    = {{convert|9,000|kg|abbr=on}}<ref name="SpaceX Falcon 9 Data Sheet">{{cite web |title=SpaceX Falcon 9 Data Sheet |url=https://www.spacelaunchreport.com/falcon9.html |archive-url=https://archive.today/20120910173619/http://www.spacelaunchreport.com/falcon9.html |url-status=usurped |archive-date=September 10, 2012 |website=Space Launch Report |access-date=May 1, 2017}}</ref>
+  }}
+  {{Infobox rocket/payload
+  |location = [[Geosynchronous transfer orbit|GTO]]
+  |kilos    = {{convert|3,400|kg|abbr=on}}<ref name="SpaceX Falcon 9 Data Sheet" />
+  }}
+<!----Associated rockets (optional)---->
+|family         = [[Falcon 9]]
+|derived_from   = [[Falcon 1]]
+|derivatives    = [[Falcon 9 v1.1]]
+|comparable  = <!--similar, unrelated rockets, optional-->
+<!----Launch history (required)---->
+| status = Retired
+| sites = [[Cape Canaveral Air Force Station|Cape Canaveral]] [[Cape Canaveral Air Force Station Space Launch Complex 40|SLC-40]]
+| launches = 5
+| success  = 4 <!-- Note these are labeled LAUNCH successes, not mission successes. -->
+| fail     =  <!-- LAUNCH failures only to match label in Infobox. A scrub or pad abort is NOT a launch failure -->
+| partial = 1 <small>(secondary payload only)</small>
+| first = June 4, 2010<br/>[[Dragon Spacecraft Qualification Unit|DSQU]]<ref name="MSDB">{{cite web |url=http://msdb.gsfc.nasa.gov/MissionData.php?mission=Falcon-9%20ELV%20First%20Flight%20Demonstration |title=Detailed Mission Data – Falcon-9 ELV First Flight Demonstration |work=Mission Set Database |publisher=NASA GSFC |access-date=2010-05-26 |url-status=dead |archive-url=https://web.archive.org/web/20111016081034/http://msdb.gsfc.nasa.gov/MissionData.php?mission=Falcon-9%20ELV%20First%20Flight%20Demonstration |archive-date=2011-10-16 }}</ref>
+| last = March 1, 2013<br/>[[SpaceX CRS-2|CRS SpX-2]]
+| payloads = [[SpaceX Dragon|Dragon]]
+|stagedata =
+  {{Infobox rocket/stage
+  |type       = stage
+  |stageno    = First
+  |engines    = 9x [[Merlin (rocket engine)#Merlin 1C|Merlin 1C]]<ref name=spacex-falcon9v1.0 />
+  |thrust     = {{convert|4940|kN|lb-f|lk=in|abbr=on}}
+  |SI         = {{plainlist|
+* '''[[Sea level]]:''' {{cvt|275|isp}}
+* '''[[Vacuum]]:''' {{cvt|304|isp}}
+}}
+  |burntime   = 170 s
+  |fuel       = [[LOX]] / [[RP-1]]
+  }}
+  {{Infobox rocket/stage
+  |type       = stage
+  |stageno    = Second
+  |engines    = 1x [[Merlin 1C vacuum]]
+  |thrust     = {{convert|445|kN|lb-f|lk=in|abbr=on}}
+  |SI         = {{cvt|342|isp}} <ref name="sx20090310">{{cite press release |publisher=SpaceX |date=March 10, 2009 |title=SpaceX Falcon 9 Upper Stage Engine Successfully Completes Full Mission Duration Firing |url=http://www.spacex.com/press.php?page=20090310 |access-date=November 28, 2013 |archive-url=https://web.archive.org/web/20120306041944/http://www.spacex.com/press.php?page=20090310 |archive-date=March 6, 2012 |url-status=dead |df=mdy-all }}</ref>
+  |burntime   = 345 s
+  |fuel       = LOX / RP-1
+  }}
+}}
+
+The '''Falcon 9 v1.0''' was the first member of the [[Falcon&nbsp;9]] launch vehicle family, designed and manufactured by [[SpaceX]] in [[Hawthorne, California]]. Development of the [[Medium-lift launch vehicle|medium-lift]] launcher began in 2005, and it [[Dragon Spacecraft Qualification Unit|first flew]] on June 4, 2010. The Falcon&nbsp;9&nbsp;v1.0 then launched four [[SpaceX Dragon|Dragon]] cargo spacecraft: one on an [[SpaceX COTS Demo Flight 1|orbital test flight]], then [[Dragon C2+|one demonstration]] and two operational resupply missions to the [[International Space Station]] under a [[Commercial Resupply Services]] contract with [[NASA]].
+
+The [[two-stage-to-orbit|two stage]] vehicle was powered by SpaceX's [[Merlin (rocket engine family)#Merlin 1C|Merlin]] engines, burning [[liquid oxygen]] (LOX) and rocket-grade kerosene ([[RP-1]]). Had the F9 V1.0 been used for launching payloads other than the Dragon to orbit, it would have launched {{convert|10450|kg|abbr=on|sigfig=4}} to [[low Earth orbit]] (LEO) and {{convert|4540|kg|abbr=on|sigfig=3}} to [[geostationary transfer orbit]] (GTO).
+
+The vehicle was retired in 2013 and replaced by the upgraded [[Falcon&nbsp;9&nbsp;v1.1]], which first flew in September 2013. Of its five launches from 2010 to 2013, all successfully delivered their primary payload, though [[SpaceX CRS-1#Falcon 9 engine anomaly|an anomaly]] led to the loss of one secondary payload.
+
+== Design ==
+[[File:F9 and Heavy visu.png|left|thumb|350x350px|From left to right, '''Falcon&nbsp;9&nbsp;v1.0''', three launch configurations of [[Falcon 9 v1.1]], three configurations of [[Falcon 9 Full Thrust|Falcon 9 v1.2 (Full Thrust)]], three configurations of [[Falcon 9 Block 5]] and four of [[Falcon Heavy]].]]
+
+=== First stage ===
+
+The Falcon 9 v1.0 first stage was used on the first five Falcon 9 launches, and powered by nine SpaceX [[Merlin (rocket engine)#Merlin 1C|Merlin 1C]] rocket engines arranged in a 3x3 pattern. Each of these engines had a sea-level thrust of {{convert|556|kN|abbr=in}} for a total thrust on liftoff of about {{convert|5000|kN|abbr=in}}.<ref name=spacex-falcon9v1.0 />
+
+The Falcon&nbsp;9 tank walls and domes were made from [[Al-Li|aluminum lithium alloy]]. SpaceX uses an all-[[friction stir welding|friction stir welded]] tank, the highest strength and most reliable welding technique available.<ref name=spacex-falcon9v1.0 />
+
+The Falcon 9 v1.0 first stage used a [[Pyrophoricity|pyrophoric]] mixture of [[triethylaluminum]]-[[triethylborane]] (TEA-TEB) as a first-stage ignitor.<ref name="sfn20100602">{{cite web |url=https://spaceflightnow.com/falcon9/001/status.html |title=Mission Status Center |date=June 2, 2010 |author=Stephen Clark |publisher=SpaceflightNow |access-date=9 July 2017 }}</ref>
+
+=== Second stage ===
+
+The upper stage was powered by a single [[Merlin (rocket engine family)#Merlin Vacuum (1C)|Merlin 1C engine modified for vacuum operation]], with an [[expansion ratio]] of 117:1 and a nominal burn time of 345&nbsp;seconds. For added reliability of restart, the engine has dual redundant [[Pyrophoricity|pyrophoric]] igniters (TEA-TEB).<ref name=spacex-falcon9v1.0 /> The second stage tank of Falcon&nbsp;9 is simply a shorter version of the first stage tank and uses most of the same tooling, material and manufacturing techniques. This saves money during vehicle production.<ref name=spacex-falcon9v1.0 />
+
+The Falcon 9 v1.0 interstage, which connects the upper and lower stage for Falcon 9, is a carbon fiber aluminum core composite structure. Reusable separation [[collet]]s and a pneumatic pusher system separate the stages. The stage separation system had twelve attachment points (later reduced to just three in the v1.1 launcher).<ref name=sn20130906>{{cite web |url=http://spacenews.com/37094musk-says-spacex-being-extremely-paranoid-as-it-readies-for-falcon-9s/ |title=Musk Says SpaceX Being "Extremely Paranoid" as It Readies for Falcon 9's California Debut |date=September 6, 2013 |author=Irene Klotz |publisher=Space News |access-date=9 July 2017 }}</ref>
+
+=== Control ===
+
+SpaceX uses multiple redundant [[:Category:Avionics computers|flight computers]] in a [[fault-tolerant design]]. Each Merlin engine is controlled by three [[Voting logic|voting]] computers, each of which has two physical processors that constantly check each other. The software runs on [[Linux]] and is written in [[C++]]. For flexibility, [[commercial off-the-shelf]] parts and system-wide "radiation-tolerant" design are used instead of [[radiation hardening|radiation-hardened]] parts.<ref name=aw20121118>{{cite web |url=http://aviationweek.com/blog/dragons-radiation-tolerant-design |title=Dragon's "Radiation-Tolerant" Design |date=November 19, 2012 |author=Amy Svitak |publisher=[[Aviation Week]] |access-date=9 July 2017 |archive-date=23 July 2015 |archive-url=https://web.archive.org/web/20150723012739/http://aviationweek.com/blog/dragons-radiation-tolerant-design |url-status=dead }}</ref>
+
+Four [[Draco (rocket engine family)|Draco]] thrusters were to be used for at least the second revision of the Falcon 9 v1.0 rocket<!-- the date of the source indicates it only supports a claim about the v1.0 version of the rocket --> second-stage as a [[reaction control system]].<ref name=sxF9LVPUG2009/> It is unknown whether Falcon 9 ever flew with these thrusters; the second revision of Falcon 9 v1.0 was replaced with the Falcon 9 v1.1, which used [[nitrogen]] [[cold gas thruster]]s.<ref name="slr20170501">{{cite web |url=http://www.spacelaunchreport.com/falcon9.html |archive-url=https://archive.today/20120910173619/http://www.spacelaunchreport.com/falcon9.html |url-status=usurped |archive-date=September 10, 2012 |title=SpaceX Falcon 9 Data Sheet |date=May 1, 2017 |publisher=Space Launch Report |access-date=9 July 2017 }}</ref> The thrusters were used to hold a [[Spacecraft attitude control|stable attitude]] for payload separation or, as a non-standard service, were also designed to be used to [[Spin-stabilisation|spin up]] the stage and payload to a maximum of 5 rotations per minute (RPM),<ref name=sxF9LVPUG2009>{{cite web|url=http://www.spacex.com/Falcon9UsersGuide_2009.pdf |title=Falcon 9 Launch Vehicle Payload User's Guide, 2009 |publisher=SpaceX |year=2009 |access-date=2010-02-03 |url-status=dead |archive-url=https://web.archive.org/web/20110429015952/http://www.spacex.com/Falcon9UsersGuide_2009.pdf |archive-date=2011-04-29 }}</ref> although none of the five flown missions had a payload requirement for this service.
+
+== Development history ==
+
+=== Funding ===
+
+While SpaceX spent its own money to develop its first launch vehicle, the [[Falcon 1]], the development of the Falcon 9 was accelerated by the purchase of several demonstration flights by NASA. This started with seed money from the [[Commercial Orbital Transportation Services]] (COTS) program in 2006.<ref name=nasa20100426>{{cite web |url=https://www.nasa.gov/pdf/453605main_Commercial_Space_Minutes_4_26_2010.pdf |title=Commercial Space Committee of the NASA Advisory Council |date=April 26, 2010 |author=Alan Lindenmoyer |publisher=NASA |access-date=9 July 2017 |archive-date=13 March 2017 |archive-url=https://web.archive.org/web/20170313043013/https://www.nasa.gov/pdf/453605main_Commercial_Space_Minutes_4_26_2010.pdf |url-status=dead }}</ref> SpaceX was selected from more than twenty companies that submitted COTS proposals.<ref name=msnbc20060320>{{cite web |url=http://www.nbcnews.com/id/11927039/page/2/ |archive-url=https://web.archive.org/web/20131205005147/http://www.nbcnews.com/id/11927039/page/2/ |url-status=dead |archive-date=December 5, 2013 |title=Private ventures vie to service space station |date=March 20, 2006 |author=Alan Boyle |publisher=[[MSNBC]] |access-date=9 July 2017 }}</ref> Without the NASA money, development would have taken longer, Musk said.<ref name=sx20110504/>
+
+The development costs for Falcon 9 v1.0 were approximately {{USD|300 million}}, and NASA verified those costs. If some of the Falcon 1 development costs were included, since F1 development did contribute to Falcon 9 to some extent, then the total might be considered as high as {{USD|390 million}}.<ref name=nasa20110427>{{cite web |title=Commercial Market Assessment for Crew and Cargo Systems |url=https://www.nasa.gov/sites/default/files/files/Section403(b)CommercialMarketAssessmentReportFinal.pdf |publisher=NASA |access-date=9 July 2017 |page=40 |date=April 27, 2011 |archive-date=18 January 2019 |archive-url=https://web.archive.org/web/20190118001450/https://www.nasa.gov/sites/default/files/files/Section403(b)CommercialMarketAssessmentReportFinal.pdf |url-status=dead }}</ref><ref name=sx20110504>{{cite web |url=http://www.spacex.com/usa.php |title=The Facts about SpaceX Costs |publisher=spacex.com |date=May 4, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20130328121051/http://www.spacex.com/usa.php |archive-date=2013-03-28 }}</ref>
+
+NASA also evaluated Falcon 9 development costs using the NASA‐Air Force Cost Model (NAFCOM)—a traditional [[cost-plus contract]] approach for [[Federal government of the United States|US]] civilian and military space procurement—at {{USD|$3.6 billion}} based on a NASA environment/culture, or {{USD|$1.6 billion}} using a more commercial approach.<ref name=nasa201108>{{cite web |url=http://www.nasa.gov/pdf/586023main_8-3-11_NAFCOM.pdf |title=Falcon 9 Launch Vehicle NAFCOM Cost Estimates |publisher=NASA |date=August 2011 |access-date=9 July 2017 }}</ref><ref name=nasa20110427/>
+
+=== Production ===
+[[File:SpaceX factory Falcon 9 booster tank.jpg|thumb|Falcon 9 booster tank at the SpaceX factory, 2008]]
+
+In December 2010, the SpaceX production line was manufacturing one new Falcon 9 (and Dragon spacecraft) every three months, with a plan to double the production rate to one every six weeks in 2012.<ref name=sdc20101209>{{cite web |url=https://www.space.com/10443-spacex-ceo-elon-musk-master-private-space-dragons.html |title=Q & A with SpaceX CEO Elon Musk: Master of Private Space Dragons |date=December 8, 2010 |author=Denise Chow |publisher=[[Space.com]] |access-date=9 July 2017 }}</ref>
+
+== Launch history ==
+{{main|List of Falcon 9 and Falcon Heavy launches}}
+
+The v1.0 version of Falcon 9 was launched five times, all successfully carrying a Dragon spacecraft to low-Earth orbit, of which three achieved docking with the International Space Station.
+
+[[SpaceX CRS-1|One of those missions]] deployed its secondary payload in a lower orbit than expected due to an engine failure and safety constraints imposed by the ISS primary mission.
+
+== Reusability ==
+{{main|SpaceX reusable launch system development program}}
+[[File:Falcon 9 v1.0 and v1.1 engine.svg|thumb|left|Falcon 9 v1.0 (left) and v1.1 (right) engine configurations]]
+
+SpaceX ran a limited set of post-mission booster recovery [[flight test]]s on the early Falcon rocket launches, both [[Falcon 1]] and Falcon 9. The initial parachute-based design approach was ultimately unsuccessful, and the company adopted a new propulsive-return design methodology that would utilize the Falcon 9 v1.1 vehicle for orbital recovery testing, but did use a Falcon 9 v1.0 booster tank for low-altitude low-velocity flight testing in 2012–2013.
+
+From early days in the development of the Falcon 9, SpaceX had expressed hopes that both stages would eventually be [[Reusable launch system|reusable]]. The initial SpaceX design for stage reusability included adding lightweight [[thermal protection system]] (TPS) capability to the booster stage and utilizing parachute recovery of the separated stage. However, early test results<!-- These were tested on the [[Falcon 1 Flight 4]] and F1F5, and on [[Falcon 9 Flight 1]]. Have not seen a public source that indicates when SpaceX gave up on the approach and so quit the F9 booster testing with parachute return, but it was all over by 2011, so F9F2 would have been the last possible flight to attempt a parachute recovery of the booster. --> were not successful,<ref name=nsf20090112>{{cite web |url=https://www.nasaspaceflight.com/2009/01/musk-ambition-spacex-aim-for-fully-reusable-falcon-9/ |title=Musk ambition: SpaceX aim for fully reusable Falcon 9 |date=January 12, 2009 |author=Chris Bergin |publisher=NASASpaceFlight |access-date=9 July 2017 }}</ref> leading to abandonment of that approach and the initiation of a new design.
+
+In 2011 SpaceX began a formal and funded [[New product development|development program]]—the [[SpaceX reusable launch system development program]]—with the objective of designing reusable first and second stages utilizing [[propulsion|propulsive]] return of the stages to the launch pad. The early program focus, however, is only on return of the first stage.<ref name=pm20120207>{{cite web |url=http://www.popularmechanics.com/space/rockets/a7446/elon-musk-on-spacexs-reusable-rocket-plans-6653023/ |title=Elon Musk on SpaceX's Reusable Rocket Plans |date=Feb 7, 2012 |author=Rand Simberg |publisher=[[Popular Mechanics]] |access-date=9 July 2017 }}</ref>
+
+As an early component of that multi-year program, a Falcon 9 v1.0 first stage tank, {{convert|106|ft|m|order=flip}} long, was used to build and test the [[Grasshopper v1.0|Grasshopper]] prototype test vehicle, which made eight successful low-altitude takeoffs and [[VTVL|vertical landings]] in 2012–2013 before the vehicle was retired.
+
+== See also ==
+{{Portal|Spaceflight}}
+* [[Falcon Heavy]]
+* [[SpaceX launch vehicles]]
+* [[SpaceX Dragon]]
+* [[Comparison of orbital launch systems]]
+
+== References ==
+{{Reflist|2}}
+
+{{SpaceX}}
+{{Falcon rocket launches}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Vehicles introduced in 2010]]
+[[Category:Expendable space launch systems]]
+[[Category:Falcon 9|*]]

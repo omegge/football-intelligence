@@ -1,0 +1,170 @@
+{{Short description|American expendable launch system}}
+{{about|the rocket designated Delta 4000 under the old designation system|the new system|Delta IV}}
+{{Infobox Rocket
+|image = Delta 4925.jpg
+|caption = Launch of a Delta 4925 (Delta 196) with [[INSAT-1D]]
+<!----Core parameters (required)---->
+|name           =  Delta 4000
+|function       =  [[Launch vehicle]]
+|manufacturer   =  [[McDonnell Douglas]]
+|country-origin =  United States
+<!----Costs (optional)---->
+|pcost    =  <!--project cost, optional-->
+|cpl      =  {{US$|34.22 million}} in 1985 (4925 variant)<ref>{{cite web |url= http://www.astronautix.com/d/delta4000.html |archive-url= https://web.archive.org/web/20160916222512/http://www.astronautix.com/d/delta4000.html |url-status= dead |archive-date= September 16, 2016 |title= Delta 4000 |access-date= September 8, 2018}}</ref>
+|alt-cpl  =  {{US$|79.99 million}} in 2018
+<!----Dimensions (required)---->
+|height       =  {{convert|34|m|abbr=on}}
+|diameter     =  {{convert|2.44|m|abbr=on}}
+|width        =  <!--width if not axisymmetric, use {{convert}}, optional-->
+|mass         =  {{convert|200,740|kg|abbr=on}}
+|stages       =  2 or 3
+<!----Payloads (optional)---->
+|capacities =  <!--insert one of the following templates for each payload:-->
+  {{Infobox rocket/payload
+  |location =  [[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|3,400|kg|abbr=on}}
+  }}
+  {{Infobox rocket/payload
+  |location =  [[Geostationary transfer orbit|GTO]]
+  |kilos    =  {{convert|1,200|kg|abbr=on}}
+  }}
+<!----Associated rockets (optional)---->
+|family      =  [[Delta (rocket family)|Delta]]
+|derivatives =  <!--derived rockets, optional-->
+|comparable  =  [[Delta 5000]], [[Delta II]]
+<!----Launch history (required)---->
+|status   = Retired
+|sites    =  [[Cape Canaveral Air Force Station|Cape Canaveral]] [[Cape Canaveral Air Force Station Space Launch Complex 17|SLC-17]]<br>[[Vandenberg AFB]] [[Vandenberg AFB Space Launch Complex 2|SLC-2W]]
+|launches =  2
+|success  =  2
+|other_outcome =  <!--number of launches with unknown outcomes (or in progress), optional-->
+|first    = 28 August 1989
+|last     = 12 June 1990
+|only     =  <!--launch date if only one was launched, optional-->
+|payloads =  <!--associated payloads, optional-->
+<!--Stages/boosters (optional)-->
+|stagedata    =  <!--insert one of the following templates for each stage:-->
+  {{Infobox rocket/stage
+  |type       =  booster
+  |diff       =  <!--version stage is used on, if there are multiple variants-->
+  |stageno    =  <!--position of stage in rocket, spelled out (eg. First, Second, etc), required-->
+  |name       =  [[Castor 4A]]
+  |number     =  9
+  |length     =  {{convert|9.12|m|abbr=on}}
+  |diameter   =  {{convert|1.02|m|abbr=on}}
+  |width      =  <!--width of a single booster/stage if not axisymmetric, use {{convert}}, optional-->
+  |empty      =  {{convert|1,529|kg|abbr=on}}
+  |gross      =  {{convert|11,743|kg|abbr=on}}
+  |propmass   =  <!--propellant mass carried by a single booster/stage in kilograms, use {{convert}}, optional--> 
+  |engines    =  Solid
+  |solid      =  yes
+  |thrust     =  {{convert|478.3|kN|abbr=on}}
+  |total      =  <!--total thrust for all boosters in kN, use {{convert}}, optional-->
+  |SI         =  {{plainlist| <!--specific impulse of an individual booster/stage, in secs, optional-->
+** '''Sea level''': 237 seconds 
+** '''Vacuum''': 266 seconds
+}}
+  |burntime   =  56 s
+  |propellant =  [[Aluminum fuel, ammonium perchlorate oxidizer in an HTPB binder]]
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |diff       =  <!--variant of rocket this is used on, optional-->
+  |stageno    =  First
+  |name       =  Thor/Delta ELT
+  |number     =  <!--number of boosters, required if type = booster-->
+  |length     =  {{convert|22.4|m|abbr=on}}
+  |diameter   =  {{convert|2.44|m|abbr=on}}
+  |width      =  <!--width of a single booster/stage if not axisymmetric, use {{convert}}, optional-->
+  |empty      =  {{convert|4,059|kg|abbr=on}}
+  |gross      =  {{convert|84,067|kg|abbr=on}}
+  |propmass   =  <!--propellant mass carried by a single booster/stage in kilograms, use {{convert}}, optional--> 
+  |engines    =  1 MB-3
+  |solid      =  <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+  |thrust     =  {{convert|760.6|kN|abbr=on}}
+  |total      =  <!--total thrust for all boosters in kN, use {{convert}}, optional-->
+  |SI         =  {{plainlist| <!--specific impulse of an individual booster/stage, in secs, optional-->
+** '''Sea level''': 250 seconds 
+** '''Vacuum''': 285 seconds
+}}
+  |burntime   =  222 s
+  |fuel       =  [[LOX]] / [[RP-1]]
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |diff       =  <!--variant of rocket this is used on, optional-->
+  |stageno    =  Second
+  |name       =  [[Delta K]]
+  |number     =  <!--number of boosters, required if type = booster-->
+  |length     =  {{convert|5.89|m|abbr=on}}
+  |diameter   =  {{convert|2.44|m|abbr=on}}
+  |width      =  <!--width of a single booster/stage if not axisymmetric, use {{convert}}, optional-->
+  |empty      =  {{convert|950|kg|abbr=on}}
+  |gross      =  {{convert|6,954|kg|abbr=on}}
+  |propmass   =  <!--propellant mass carried by a single booster/stage in kilograms, use {{convert}}, optional--> 
+  |engines    =  1 [[AJ-10|AJ10-118K]]
+  |solid      =  <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+  |thrust     =  {{convert|43.6|kN|abbr=on}}
+  |total      =  <!--total thrust for all boosters in kN, use {{convert}}, optional-->
+  |SI         =  319 s
+  |burntime   =  431 s
+  |fuel       =  {{N2O4}} /[[Aerozine 50]]
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |diff       =  <!--variant of rocket this is used on, optional-->
+  |stageno    =  Third
+  |name       =  [[Payload Assist Module|PAM-D]] (optional)
+  |number     =  <!--number of boosters, required if type = booster-->
+  |length     =  {{convert|2.03|m|abbr=on}}
+  |diameter   =  {{convert|1.25|m|abbr=on}}
+  |width      =  <!--width of a single booster/stage if not axisymmetric, use {{convert}}, optional-->
+  |empty      =  {{convert|128|kg|abbr=on}}
+  |gross      =  {{convert|2137|kg|abbr=on}}
+  |propmass   =  <!--propellant mass carried by a single booster/stage in kilograms, use {{convert}}, optional--> 
+  |engines    =  [[Star 48B]]
+  |solid      =  yes
+  |thrust     =  {{convert|66|kN|abbr=on}}
+  |total      =  <!--total thrust for all boosters in kN, use {{convert}}, optional-->
+  |SI         =  286 s
+  |burntime   =  87 s
+  |propellant =  [[Aluminum]] fuel, [[ammonium perchlorate]] oxidizer in an [[HTPB]] binder
+  }}
+}}
+
+The '''Delta 4000 series''' was an American [[expendable launch system]] which was used to conduct two [[orbit]]al launches in 1989 and 1990. It was a member of the [[Delta (rocket family)|Delta]] family of rockets. Although several variants were put forward, only the Delta 4925 was launched.<ref>{{Cite web |last=Krebs |first=Gunter |title=Delta-4925 |url=https://space.skyrocket.de/doc_lau_det/delta-4925.htm |access-date=2025-06-18 |website=Gunter's Space Page |language=en}}</ref> The designations used a [[Delta (rocket family)#Delta numbering system|four digit numerical code]] to store information on the configuration of the rocket. It was built from a combination of spare parts left over from earlier Delta rockets, which were being retired, and parts from the [[Delta II]] 6000-series, which was just entering service.
+
+== Configuration ==
+The first stage was the [[MB-3-III]] powered [[Extended Long Tank Thor]], previously flown on the [[Delta 1000|1000-series]]. Nine [[Castor-4A]] [[solid rocket booster]]s were attached to increase thrust at lift-off, replacing the less powerful [[Castor-4]] boosters used on the 3000 series. The [[Delta-K]] was used as a second stage. A [[Star-48B]] [[Payload Assist Module|PAM-D]] was used as a third stage, to boost payloads into [[geosynchronous transfer orbit]].
+
+== Launches ==
+Two Delta 4000 launches occurred from [[Cape Canaveral Air Force Station Launch Complex 17|Launch Complex 17B]] at [[Cape Canaveral Air Force Station|Cape Canaveral]]. The first launched [[Marco Polo 1]] for [[British Sky Broadcasting|BSkyB]], and the second launched [[Indian National Satellite System|INSAT-1D]] for the [[Indian Space Research Organisation]]. Both were successful.<ref>{{Cite web|last=Wade|first=Mark|title=Delta|url=http://www.astronautix.com/lvs/delta.htm|url-status=dead|archive-url=https://web.archive.org/web/20080724064027/http://www.astronautix.com/lvs/delta.htm|archive-date=2008-07-24}}</ref><ref>{{Cite web|last=Krebs|first=Gunter|title=Thor Family|url=https://space.skyrocket.de/doc_lau_fam/thor.htm|url-status=live|access-date=2021-12-21|website=Gunter's Space Page|language=en|archive-url=https://web.archive.org/web/20070806202728/http://space.skyrocket.de/doc_lau_fam/thor.htm|archive-date=2007-08-06}}</ref><ref>{{cite web|title=Delta 4000|url=http://www.astronautix.com/d/delta4000.html|archive-url=https://web.archive.org/web/20160916222512/http://www.astronautix.com/d/delta4000.html|url-status=dead|archive-date=September 16, 2016|access-date=September 8, 2018}}</ref>
+{| class="wikitable sortable"
+|+Delta 4000 series launches
+!S/N
+!Version
+!Date
+!Location
+!Payload
+|-
+|Delta 187
+|Delta 4925
+|27.08.1989
+|[[LC-17B]]
+|[[Marco Polo 1]]
+|-
+|Delta 196
+|Delta 4925
+|12.06.1990
+|[[LC-17B]]
+|[[Indian National Satellite System|INSAT-1D]]
+|}
+
+==References==
+{{Reflist}}
+
+{{Expendable launch systems}}
+{{US launch systems}}
+{{Thor and Delta rockets}}
+
+[[Category:Delta (rocket family)]]

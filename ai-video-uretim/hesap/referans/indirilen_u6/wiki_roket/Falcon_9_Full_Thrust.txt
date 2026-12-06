@@ -1,0 +1,360 @@
+{{Short description|Third version of the SpaceX medium-lift launch vehicle}}
+{{Use dmy dates|date=May 2020}}
+{{Infobox rocket
+|name = Falcon 9 Full Thrust
+|image = ORBCOMM-2 (23802549782).jpg
+|caption = [[Falcon 9 Flight 20]], the first flight of the Full Thrust, which successfully deployed 11 [[Orbcomm]] satellites and achieved the first-ever vertical landing of an orbital rocket's first stage
+|function = [[Medium-lift launch vehicle]]
+|manufacturer = [[SpaceX]]
+|country-origin = United States
+|cpl = {{Ubli
+   | Expended: US$62 million<ref name=spacex-capabilities>{{cite web|title=Capabilities & Services (2016)|url=http://www.spacex.com/about/capabilities|publisher=SpaceX|access-date=3 May 2016|date=2012-11-28|archive-date=15 January 2017|archive-url=https://web.archive.org/web/20170115000324/http://www.spacex.com/about/capabilities|url-status=dead}}</ref>
+   | Reusable: US$50 million<ref name="nsf-20180517">{{Cite news |last=Baylor |first=Michael |date=17 May 2018 |title=With Block 5, SpaceX to increase launch cadence and lower prices |url=https://www.nasaspaceflight.com/2018/05/block-5-spacex-increase-launch-cadence-lower-prices/ |url-status=live |archive-url=https://web.archive.org/web/20240312122606/https://www.nasaspaceflight.com/2018/05/block-5-spacex-increase-launch-cadence-lower-prices/ |archive-date=12 March 2024 |access-date=24 May 2018 |work=[[NASASpaceFlight.com]] }}</ref>
+|height = {{cvt|71|m|ft}} with payload fairing <ref name="spx-user-guide">{{cite web|title=Falcon 9 Launch Vehicle Payload User's Guide|url=http://www.spacex.com/sites/spacex/files/falcon_9_users_guide_rev_2.0.pdf|access-date=29 November 2015|date=21 October 2015|archive-url=https://web.archive.org/web/20170314002928/http://www.spacex.com/sites/spacex/files/falcon_9_users_guide_rev_2.0.pdf|archive-date=14 March 2017|url-status=dead}}</ref>
+}}
+|diameter = {{cvt|3.7|m|ft}}<ref name=spacex-falcon9>{{cite web|title=Falcon 9|url=http://www.spacex.com/falcon9|publisher=SpaceX|access-date=30 April 2016|date=2012-11-16|archive-date=15 July 2013|archive-url=https://web.archive.org/web/20130715094112/http://www.spacex.com/falcon9|url-status=dead}}</ref>
+|mass = {{cvt|549,000|kg}}<ref name=spacex-falcon9 />
+|stages = 2
+<!----Payloads (optional)---->
+|capacities = 
+{{Infobox rocket/payload
+|location    = [[Low Earth orbit|LEO]]
+|inclination = 28.5°
+|mass        = {{Unbulleted list
+   | Expended: {{cvt|22,800|kg}}<ref name=spacex-capabilities />
+   | Reusable: {{cvt|18,500|kg}}<ref name="nsf-20230126">{{Cite news |url=https://everydayastronaut.com/starlink-group-6-39-falcon-9-block-5/ |title= Starlink Group 6-39 – Falcon 9 Block 5 |last=Sesnic |first=Trevor |date=25 February 2024 |work=Everyday Astronaut |access-date=25 February 2024 }}</ref>
+   }}
+}}
+{{Infobox rocket/payload
+|location    = [[Geosynchronous transfer orbit|GTO]]
+|inclination = 27°
+|mass        = {{Unbulleted list
+   | Expended: {{cvt|8,300|kg}}<ref name=spacex-capabilities />
+   | Reusable: {{cvt|7,000|kg}}<ref>{{cite web|title=Falcon 9 Block 5 {{!}} SXM-7|url=https://nextspaceflight.com/launches/details/93 |website=nextspaceflight.com|access-date=5 October 2020}}</ref>
+   }}
+}}
+{{Infobox rocket/payload
+|location    = [[Mars transfer orbit|TMI]]
+|mass        = {{cvt|4,020|kg}}<ref name=spacex-capabilities />
+}}
+<!----Associated rockets (optional)---->
+|family         = [[Falcon 9]]
+|derived_from   = [[Falcon 9 v1.1]]
+|derivatives    = [[Falcon 9 Block 5]]<br />[[Falcon Heavy]]
+| comparable  = {{flatlist|
+* [[Ariane 5]]
+* [[Atlas V]]
+* [[H-IIB]]
+* [[Long March 3B/E]]
+* [[Proton-M]]
+}}
+<!----Launch history (required)---->
+|status = Active
+|sites = {{ubli
+   | [[Cape Canaveral Space Force Station|Cape Canaveral]], [[Cape Canaveral Space Launch Complex 40|SLC-40]]
+   | [[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+   | [[Vandenberg Space Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 4|SLC-4]]
+   }}
+|launches = {{Falcon rocket statistics|F9FTlaunch}}<ref name=gunter-falcon9>{{cite web |title=Falcon-9 |url=https://space.skyrocket.de/doc_lau_fam/falcon-9.htm |work=Gunter's Space Page |first=Gunter |last=Krebs |access-date=7 November 2018}}</ref>
+|success = {{Falcon rocket statistics|F9FTsuccess}}
+|fail = {{Falcon rocket statistics|F9FTBlock5failure}}
+|other_outcome = 1 ([[AMOS-6]] pre-flight destruction)
+|landings = {{Falcon rocket statistics|F9Landingsuccess}} / {{#expr:{{Falcon rocket statistics|F9Landingattempt}}-3}} attempts
+|first = {{Start date|2015|12|22|df=yes}} ([[Falcon 9 Flight 20|Orbcomm-OG2-2]])
+|last = Active
+|payloads = {{flatlist|
+* [[SpaceX Dragon|Dragon]]
+* [[Boeing X-37]]
+* [[Iridium NEXT]]
+* [[Transiting Exoplanet Survey Satellite|TESS]]
+* [[Zuma (satellite)|Zuma]]
+* [[Starlink (satellite constellation)|Starlink]]
+}}
+<!--Stages/boosters-->
+|stagedata    =
+{{Infobox rocket/stage
+|type       = stage <!--booster or stage (must be in lower case)-->
+|diff       =  <!--variant of rocket this is used on, optional-->
+|stageno    = First <!--position of stage in rocket, spelled out (eg. First, Second, etc), required-->
+|name       =  <!--name of the stage/booster, optional-->
+|number     =  <!--number of boosters, required if type = booster-->
+|length     =  {{cvt|41.2|m|ft}}
+|diameter   =  {{cvt|3.7|m|ft}}
+|width      =  <!--width of a single booster/stage if not axisymmetric, use {{cvt|WIDTH|m}}, optional-->
+|empty      =  <!--empty mass of a single booster/stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+|gross      =  <!--gross (fuelled) mass of a single booster/stage, use {{cvt|GROSSMASS|kg}}, optional-->
+|propmass   =  <!--propellant mass carried by a single booster/stage in kilograms, use {{cvt|PROPMASS|kg}}, optional-->
+|engines    = 9 × [[Merlin 1D]] <!--number and type of engines used on each individual booster/stage, required-->
+|solid      =  <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+|thrust     = {{Unbulleted list
+   | {{Abbr|SL|at sea level}}: {{cvt|7,607|kN}}<ref name=spacex-falcon9 />
+   | {{Abbr|vac|in vacuum}}: {{cvt|8,227|kN|}}<ref name=spacex-falcon9 />
+   }}
+|SI         = {{Unbulleted list
+   | {{Abbr|SL|at sea level}}: {{cvt|282|isp}}<ref name=falcon9-2013>{{cite web|title=Falcon 9 |url=http://www.spacex.com/falcon9.php |publisher=SpaceX |access-date=29 September 2013 |archive-url=https://web.archive.org/web/20130501002858/http://www.spacex.com/falcon9.php |archive-date=1 May 2013|date=2012-11-16 }}</ref>{{Update after|2013|9|reason=ISP for first-stage Merlin 1D is taken from v1.1 specs, new source required}}
+   | {{Abbr|vac|in vacuum}}: {{cvt|311|isp}}<ref name=falcon9-2013 />{{Update after|2013|9|reason= ISP for first-stage Merlin 1D is taken from v1.1 specs, new source required}}
+   }}
+|burntime   = 162 seconds<ref name=spacex-falcon9 /> <!--burn time, required-->
+|fuel       = [[LOX]] / [[RP-1]]
+}}
+{{Infobox rocket/stage
+|type       = stage <!--booster or stage (must be in lower case)-->
+|diff       =  <!--variant of rocket this is used on, optional-->
+|stageno    = Second<!--position of stage in rocket, spelled out (eg. First, Second, etc), required-->
+|name       =  <!--name of the stage/booster, optional-->
+|number     =  <!--number of boosters, required if type = booster-->
+|length     = {{cvt|13.8|m|ft}}
+|diameter   = {{cvt|3.7|m|ft}}
+|width      =  <!--width of a single booster/stage if not axisymmetric, use {{cvt|WIDTH|m}}, optional-->
+|empty      =  <!--empty mass of a single booster/stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+|gross      =  <!--gross (fuelled) mass of a single booster/stage, use {{cvt|GROSSMASS|kg}}, optional-->
+|propmass   =  <!--propellant mass carried by a single booster/stage in kilograms, use {{cvt|PROPMASS|kg}}, optional-->
+|engines    = 1 × [[Merlin 1D Vacuum]]<!-- number and type of engines used on each individual booster/stage, required-->
+|solid      =  <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+|thrust     = {{cvt|934|kN}}<ref name=spacex-falcon9 /> <!--thrust provided by a single booster/stage in kN, use {{cvt|THRUST|kN}}, required-->
+|SI         = {{cvt|348|isp}}<ref name=spacex-falcon9 />
+|burntime   = 397 seconds<ref name=spacex-falcon9 /> <!--burn time, required-->
+|fuel       = LOX / RP-1 <!--fuel used in stage/boosters, required-->
+}}
+|height={{cvt|69.8|m|ft}} with payload fairing {{cvt|65.7|m|ft}} with [[SpaceX Dragon 2|Crew Dragon]] {{cvt|63.7|m|ft}} with [[SpaceX Dragon 1|Dragon]]}}
+'''Falcon 9 Full Thrust''' (also known as '''Falcon 9 v1.2''') is a [[Reusable launch system#Partial reusable launch systems|partially reusable]], [[two-stage-to-orbit]], [[medium-lift launch vehicle]]{{efn|If launched in expendable configuration, Falcon 9 has a theoretical payload capability of a [[heavy-lift launch vehicle]]}} designed and manufactured in the United States by [[SpaceX]]. It is the third major version of the [[Falcon 9]] family, designed starting in 2014, with its first launch operations in December 2015. It was later refined into the [[Falcon 9 Block 4|Block 4]] and [[Falcon 9 Block 5|Block 5]]. As of {{Falcon rocket statistics|statsdate}}, all variants of the Falcon 9 Full Thrust (including Block 4 and 5) had performed {{Falcon rocket statistics|F9FTlaunch}} launches with only one failure: [[Starlink|Starlink Group 9-3]].
+
+[[Falcon 9 flight 20|On 22 December 2015]], the ''Full Thrust'' version of the [[Falcon 9]] family was the first launch vehicle on an [[orbital spaceflight|orbital]] trajectory to successfully [[VTVL|vertically land]] a [[first stage (rocketry)|first stage]]. The landing followed a [[SpaceX reusable launch system development program|technology development program]] conducted from 2013 to 2015. Some of the required technology advances, such as landing legs, were pioneered on the Falcon 9 v1.1 version, but that version never landed intact. Starting in 2017, [[List of Falcon 9 first-stage boosters|previously flown first-stage boosters]] were reused to launch new payloads into orbit.<ref name="wapo-20170330">{{Cite news |date=30 March 2017 |title=SpaceX launches, retrieves its first recycled rocket |url=https://www.washingtonpost.com/business/economy/2017/03/30/8709c4cc-15bc-11e7-9e4f-09aa75d3ec57_story.html |url-access=subscription |url-status=live |archive-url=https://web.archive.org/web/20170331083246/https://www.washingtonpost.com/web/20170331083246/https://www.washingtonpost.com/business/economy/2017/03/30/8709c4cc-15bc-11e7-9e4f-09aa75d3ec57_story.html |archive-date=31 March 2017 |access-date=2 April 2018 |agency=[[Associated Press]] |newspaper=[[The Washington Post]] }}</ref><ref name="nyt-20170330">{{Cite news |last=Chang |first=Kenneth |date=30 March 2017 |title=SpaceX Launches a Satellite With a Partly Used Rocket |url=https://www.nytimes.com/2017/03/30/science/spacex-launches-a-satellite-with-a-partly-used-rocket.html |url-access=subscription |url-status=live |archive-url=https://web.archive.org/web/20230920194322/https://www.nytimes.com/2017/03/30/science/spacex-launches-a-satellite-with-a-partly-used-rocket.html |archive-date=20 September 2023 |access-date=2 April 2018 |work=[[The New York Times]] }}</ref> This quickly became routine, in 2018 and in 2019 more than half of all Falcon 9 flights reused a booster. In 2020 the fraction of reused boosters increased to 81%.
+
+Falcon 9 Full Thrust is a substantial upgrade over the previous [[Falcon 9 v1.1]] rocket, which flew its last mission in January 2016. With uprated<!--this is NOT a typo!--> first- and second-stage engines, a larger second-stage propellant tank, and propellant densification, the vehicle can carry substantial payloads to [[geostationary orbit]] and perform a [[propulsive landing]] for recovery.<ref name="sn20151016">{{Cite news |last=B. de Selding |first=Peter |date=16 October 2015 |title=SpaceX Changes its Falcon 9 Return-to-flight Plans |url=https://spacenews.com/spacex-changes-its-falcon-9-return-to-flight-plans/ |url-status=live |archive-url=https://archive.today/20151016202849/http://spacenews.com/spacex-changes-its-falcon-9-return-to-flight-plans/ |archive-date=16 October 2015 |access-date=27 January 2016 |work=[[SpaceNews]] }}</ref>
+
+== Design ==
+{{Disputed section|Talk:Falcon 9#Falcon 9 family lineage|date=March 2019}}
+[[File:Falcon 9 version comparison.png|left|thumb|350x350px|From left to right, [[Falcon 9 v1.0|Falcon&nbsp;9&nbsp;v1.0]], configurations of [[Falcon 9 v1.1]], configurations of Falcon 9 v1.2 (Full Thrust) and configurations of [[Falcon 9 Block 5]]]]
+[[File:Falcon 9 FT after fairing jettison.jpg|thumb|Falcon 9 Full Thrust launch on 4 March 2016. The discarded first stage is in the lower right. The second stage is in the upper left, with the two parts of the jettisoned payload fairing.]] A principal objective of the new design was to facilitate [[SpaceX reusable launch system development program|booster re-usability]] for a larger range of missions, including delivery of large [[commsat]]s to [[geosynchronous orbit]].<ref name="sn20150320">{{Cite news |last=de Selding |first=Peter B. |date=20 March 2015 |title=SpaceX Aims To Debut New Version of Falcon 9 this Summer |url=https://spacenews.com/spacex-aims-to-debut-new-version-of-falcon-9-this-summer/ |url-status=live |archive-url=https://archive.today/20150321120922/http://spacenews.com/spacex-aims-to-debut-new-version-of-falcon-9-this-summer/ |archive-date=21 March 2015 |access-date=23 March 2015 |work=[[SpaceNews]] }}</ref>
+
+Like earlier versions of the Falcon 9, and like the [[Saturn (rocket family)|Saturn]] series from the [[Apollo program]], the presence of multiple first-stage engines can allow for mission completion even if one of the first-stage engines fails mid-flight.<ref name="sxf9pug20151021">{{cite web|title=Falcon 9 Launch Vehicle Payload User's Guide, Rev 2|url=http://www.spacex.com/sites/spacex/files/falcon_9_users_guide_rev_2.0.pdf|publisher=[[SpaceX]]|access-date=27 January 2016|date=21 October 2015|archive-url=https://web.archive.org/web/20170314002928/http://www.spacex.com/sites/spacex/files/falcon_9_users_guide_rev_2.0.pdf|archive-date=14 March 2017|url-status=dead}}</ref>
+
+=== Modifications from Falcon 9 v1.1 {{anchor|Block 3}} ===
+The third version of the Falcon 9 was developed in 2014–2015 and made its maiden flight in December 2015. The Falcon 9 Full Thrust is a modified reusable variant of the Falcon 9 family with capabilities that exceed the Falcon 9 v1.1, including the ability to "land the first stage for  [[geostationary transfer orbit]] (GTO) missions on the [[Autonomous spaceport drone ship|drone ship]]"<ref name="aw20150317">{{Cite web |last=Svitak |first=Amy |date=17 March 2015 |title=SpaceX's New Spin on Falcon 9 |url=http://aviationweek.com/blog/spacexs-new-spin-falcon-9 |url-status=dead |archive-url=https://web.archive.org/web/20150419011252/https://aviationweek.com/blog/spacexs-new-spin-falcon-9 |archive-date=19 April 2015 |access-date=24 October 2015 |website=[[Aviation Week & Space Technology]] }}</ref><ref name=aw20150321 /> The rocket was designed using systems and software technology that had been developed as part of the [[SpaceX reusable launch system development program]], a private initiative by SpaceX to facilitate rapid reusability of both the first–and in the long term, second—stages of SpaceX launch vehicles.<ref name="wt20130508">{{cite news|last=Abbott|first=Joseph|title=SpaceX's Grasshopper leaping to NM spaceport|url=http://www.wacotrib.com/news/business/spacex-s-grasshopper-leaping-to-nm-spaceport/article_de2126cd-d6ec-563b-b84b-532641e709e3.html|access-date=2 April 2018|publisher=Waco Tribune|date=8 May 2013}}</ref> Various technologies were tested on the [[SpaceX Grasshopper|Grasshopper]] technology demonstrator, as well as several flights of the Falcon 9 v1.1 on which [[SpaceX Falcon 9 booster post-mission, controlled-descent, test program|post-mission booster controlled-descent tests]] were being conducted.<ref name="nsf-20150403">{{Cite news |last=Bergin |first=Chris |date=3 April 2015 |title=SpaceX preparing for a busy season of missions and test milestones |url=https://www.nasaspaceflight.com/2015/04/spacex-preparing-busy-season-missions-test-milestones/ |url-status=live |archive-url=https://web.archive.org/web/20231004003549/https://www.nasaspaceflight.com/2015/04/spacex-preparing-busy-season-missions-test-milestones/ |archive-date=4 October 2023 |access-date=2 April 2018 |work=[[NASASpaceFlight.com]] }}</ref>
+
+In 2015, SpaceX made a number of modifications to the existing Falcon 9 v1.1. The new rocket was known internally as Falcon 9 Full Thrust,<ref name="nsf-20150909">{{Cite news |last=Bergin |first=Chris |date=9 September 2015 |title=Full Thrust Falcon 9 stage undergoing testing at McGregor |url=https://www.nasaspaceflight.com/2015/09/full-thrust-falcon-9-stage-testing-mcgregor/ |url-status=live |archive-url=https://web.archive.org/web/20230811222518/https://www.nasaspaceflight.com/2015/09/full-thrust-falcon-9-stage-testing-mcgregor/ |archive-date=11 August 2023 |access-date=18 September 2015 |work=[[NASASpaceFlight.com]] }}</ref> and is also known as Falcon 9 v1.2, Enhanced Falcon 9, Full-Performance Falcon 9,<ref name="aw20150317" /> and Falcon 9 Upgrade.<ref name="deSelding20150915">{{Cite tweet |first=Peter B. |last=de Selding |number=643713181047767040 |user=pbdes |title=Minor modification? Here's a graphic showing SpaceX Falcon 9 Upgrade, to debut w/ SES-9 sat in Nov/Dec. #WSBW |date=15 September 2015 |access-date=20 January 2016 |archive-url=https://web.archive.org/web/20160204164230/https://twitter.com/pbdes/status/643713181047767040 |archive-date=4 February 2016 |url-status=live }}</ref>
+
+A principal objective of the new design was to facilitate [[SpaceX reusable launch system development program|booster reusability]] for a larger range of missions, including delivery of large [[commsat]]s to [[geosynchronous orbit]].<ref name=sn20150320 />
+
+Modifications in the upgraded version include:
+* liquid oxygen [[subcooling|subcooled]] to {{convert|66.5|K|C R F}} and RP-1 cooled to {{convert|266.5|K|C R F}}<ref name="musk-20151217">{{Cite tweet |first=Elon |last=Musk |number=677666779494248449 |user=elonmusk |title=-340 F in this case. Deep cryo increases density and amplifies rocket performance. First time anyone has gone this low for O2. [RP-1 chilled] from 70F to 20 F |author-link=Elon Musk |date=17 December 2015 |access-date=19 December 2015 |archive-url=https://web.archive.org/web/20151231204559/https://twitter.com/elonmusk/status/677666779494248449 |archive-date=31 December 2015 |url-status=live }}</ref> for density (allowing more fuel and oxidizer to be stored in a given tank volume, as well as increasing the propellant mass flow through the turbopumps increasing thrust)
+* upgraded structure in the first stage<ref name=deSelding20150915 /><ref name=sn20150915 />
+* longer second stage propellant tanks<ref name=deSelding20150915 />
+* longer and stronger [[interstage]], housing the second stage engine nozzle, grid fins, and attitude thrusters<ref name=deSelding20150915 /><ref name="sn20150915">{{cite web|last=Foust|first=Jeff|title=SES Betting on SpaceX, Falcon 9 Upgrade as Debut Approaches|url=https://spacenews.com/ses-betting-on-spacex-falcon-9-upgrade-as-debut-approaches/|publisher=Space News|access-date=19 September 2015|date=15 September 2015 }}</ref>
+* center pusher added for [[separation event|stage separation]]<ref name=deSelding20150915 />
+* design evolution of the [[grid fin]]s<ref name=deSelding20150915 /><ref name=sn20150915 />
+* modified Octaweb<ref name=deSelding20150915 />
+* upgraded [[Launch vehicle landing gear|landing legs]]<ref name=deSelding20150915 /><ref name=sn20150915 />
+* [[Merlin 1D]] engine thrust increased<ref name=deSelding20150915 /> to the full-thrust variant of the [[Merlin (rocket engine family)#Merlin 1D|Merlin 1D]], taking advantage of the denser propellants achieved by [[subcooling]].<!-- the original Merlin vacuum 1D engine had been flying since 2013, and made last flight in January 2016 -->
+* [[Merlin 1D vacuum]] thrust increased by subcooling the propellants.<ref name=deSelding20150915 />
+* several small mass-reduction efforts.<ref name="aw20130305">{{cite news|last=Svitak|first=Amy|title=Falcon 9 Performance: Mid-size GEO?|url=http://aviationweek.com/blog/falcon-9-performance-mid-size-geo|access-date=2 April 2018|publisher=Aviation Week|date=5 March 2013|archive-date=11 January 2018|archive-url=https://web.archive.org/web/20180111165004/http://aviationweek.com/blog/falcon-9-performance-mid-size-geo|url-status=dead}}</ref>
+The modified design gained an additional {{convert|1.2|m}} of height, stretching to exactly {{convert|70|m}} including [[payload fairing]],<ref name=sxf9pug20151021 /> while gaining an overall performance increase of 33 percent.<ref name=deSelding20150915 />
+The new first-stage engine has a much increased thrust-to-weight ratio.
+
+The full-thrust first stage booster could reach [[low Earth orbit]] as a [[single-stage-to-orbit]] if it is not carrying the upper stage and a heavy satellite.<ref name="musk-20151124">{{Cite tweet |first=Elon |last=Musk |number=669132749500887040 |user=elonmusk |title=@TobiasVdb The F9 booster can reach low orbit as a single stage if not carrying the upper stage and a heavy satellite. |author-link=Elon Musk |access-date=2 April 2018 |archive-url=https://web.archive.org/web/20160204164230/https://twitter.com/elonmusk/status/669132749500887040 |archive-date=4 February 2016 |url-status=live }}</ref>
+
+Versions launched in 2017 have included an experimental recovery system for the payload fairing halves. On 30 March 2017, SpaceX for the first time recovered a fairing from the [[SES-10]] mission, thanks to thrusters and a steerable parachute helping it glide towards a gentle touchdown on water.<ref name="verge-20170330">{{Cite news |last=Lopatto |first=Elizabeth |date=30 March 2017 |title=SpaceX even landed the nose cone from its historic used Falcon 9 rocket launch |url=https://www.theverge.com/2017/3/30/15132314/spacex-launch-fairing-landing-falcon-9-thruster-parachutes |url-status=live |archive-url=https://web.archive.org/web/20230602195233/https://www.theverge.com/2017/3/30/15132314/spacex-launch-fairing-landing-falcon-9-thruster-parachutes |archive-date=2 June 2023 |access-date=2 April 2018 |work=[[The Verge]] }}</ref>
+
+On 25 June 2017 flight ([[Iridium NEXT]] 11–20), aluminum [[grid fins]] were replaced by titanium versions, to improve control authority and better cope with heat during [[atmospheric entry|re-entry]].<ref name="musk-20170625">{{Cite tweet |first=Elon |last=Musk |number=878821062326198272 |user=elonmusk |title=Flying with larger & significantly upgraded hypersonic grid fins. Single piece cast & cut titanium. Can take reentry heat with no shielding. |author-link=Elon Musk |date=25 June 2017 |access-date=2 April 2018 |archive-url=https://web.archive.org/web/20170625154902/https://twitter.com/elonmusk/status/878821062326198272 |archive-date=25 June 2017 |url-status=live }}</ref> Following post-flight inspections, [[Elon Musk]] announced the new grid fins likely will require no service between flights.<ref name="musk-20170625b">{{Cite tweet |first=Elon |last=Musk |number=879080848359686144 |user=elonmusk |title=New titanium grid fins worked even better than expected. Should be capable of an indefinite number of flights with no service. |author-link=Elon Musk |date=25 June 2017 |access-date=2 April 2018 |archive-url=https://web.archive.org/web/20170627201257/https://twitter.com/elonmusk/status/879080848359686144 |archive-date=27 June 2017 |url-status=live }}</ref>
+
+==== Autonomous flight termination system ====
+SpaceX has been developing for some time an alternative [[autonomous robot|autonomous]] system to replace the traditional [[Flight termination|ground-based systems]] that had been in use for all US launches for over six decades. The autonomous system has been in use on some of SpaceX' [[VTVL]] suborbital test flights in Texas, and has flown in parallel on a number of orbital launches as part of a system [[validation and verification|test]] process to gain approval for use on operational flights.
+
+In February 2017, SpaceX's [[CRS-10]] launch was the first operational launch utilizing the new '''Autonomous Flight Safety System'''<!-- this is bolded per [[WP:MOSBOLD]], as a redirect link to this section --> (AFSS) on "either of [[US Air Force|Air Force]] Space Command's [[Eastern Range|Eastern]] or [[Western Range (USAF)|Western Ranges]]." The following SpaceX flight, [[EchoStar 23]] in March, was the last SpaceX launch utilizing the historic system of ground radars, tracking computers, and personnel in launch bunkers that had been used for over sixty years for all launches from the Eastern Range. For all future SpaceX launches, AFSS has replaced "the ground-based mission flight control personnel and equipment with on-board Positioning, Navigation and Timing sources and decision logic. The benefits of AFSS include increased public safety, reduced reliance on range infrastructure, reduced range spacelift cost, increased schedule predictability and availability, operational flexibility, and launch slot flexibility."<ref name="af-20170316">{{Cite press release |date=16 March 2017 |title=45th SW supports successful Falcon 9 Echostar XXIII launch |url=https://www.af.mil/News/Article-Display/Article/1121016/45th-sw-supports-successful-falcon-9-echostar-xxiii-launch/ |url-status=live |archive-url=https://web.archive.org/web/20231002205913/https://www.af.mil/News/Article-Display/Article/1121016/45th-sw-supports-successful-falcon-9-echostar-xxiii-launch/ |archive-date=2 October 2023 |access-date=7 January 2018 |publisher=[[45th Space Wing]] Public Affairs |place=Cape Canaveral Air Force Station, Fla. }}</ref><ref name="nsf-20170320">{{Cite news |last=Gebhardt |first=Chris |date=20 March 2017 |title=Air Force reveals plan for up to 48 launches per year from Cape Canaveral |url=https://www.nasaspaceflight.com/2017/03/air-force-reveals-48-launches-year-cape/ |url-status=live |archive-url=https://web.archive.org/web/20230530051603/https://www.nasaspaceflight.com/2017/03/air-force-reveals-48-launches-year-cape/ |archive-date=30 May 2023 |access-date=2 April 2018 |work=[[NASASpaceFlight.com]] }}</ref>
+
+==== Block 4 ====
+In 2017, SpaceX started flying incremental changes to the Falcon 9 Full Thrust version, calling them "Block 4".<ref name="spacecom-20170629">{{Cite news |last=Henry |first=Caleb |date=29 June 2017 |title=SpaceX's Final Falcon 9 Design Coming This Year, 2 Falcon Heavy Launches in 2018 |url=https://www.space.com/37343-spacex-final-falcon-9-design.html |url-status=live |archive-url=https://web.archive.org/web/20231211192259/https://www.space.com/37343-spacex-final-falcon-9-design.html |archive-date=11 December 2023 |access-date=2 April 2018 |work=[[Space.com]] }}</ref> At first, only the second stage was modified to Block 4 standards, flying on top of a "Block 3" first stage for three missions: [[NROL]]-76 and [[Inmarsat-5]] F4 in May 2017, and [[Intelsat 35e]] in July.<ref name="slr-datasheet">{{cite web|url=http://www.spacelaunchreport.com/falcon9ft.html |archive-url=https://web.archive.org/web/20151114031953/http://www.spacelaunchreport.com/falcon9ft.html |url-status=usurped |archive-date=14 November 2015 |title=SpaceX Falcon 9 v1.2 Data Sheet |work= Space Launch Report|date=14 August 2017|access-date=2 April 2018}}</ref> Block 4 was described as a transition between the Full Thrust v1.2 "Block 3" and the following [[Falcon 9 Block 5]]. It includes incremental engine thrust upgrades leading to the final thrust for Block 5.<ref name="nsf-20170816">{{Cite news |last=Gebhardt |first=Chris |date=16 August 2017 |title=Home Forums L2 Sign Up ISS Commercial Shuttle SLS/Orion Russian European Chinese Unmanned Other Falcon 9 Block 4 debut a success, Dragon arrives for Station berthing |url=https://www.nasaspaceflight.com/2017/08/falcon-9-block-4-debut-success-dragon-station-berthing/ |url-status=live |archive-url=https://web.archive.org/web/20230526010611/https://www.nasaspaceflight.com/2017/08/falcon-9-block-4-debut-success-dragon-station-berthing/ |archive-date=26 May 2023 |access-date=2 April 2018 |work=[[NASASpaceFlight.com]] }}</ref> The maiden flight of the full Block 4 design (first and second stages) was the NASA [[CRS-12]] mission on 14 August 2017.<ref name="nsf-20170814">{{Cite news |last=Graham |first=William |date=14 August 2017 |title=SpaceX Falcon 9 launches CRS-12 Dragon mission to the ISS |url=https://www.nasaspaceflight.com/2017/08/spacex-falcon-9-launch-crs-12-dragon-mission-iss/ |url-status=live |archive-url=https://web.archive.org/web/20230925085557/https://www.nasaspaceflight.com/2017/08/spacex-falcon-9-launch-crs-12-dragon-mission-iss/https://www.nasaspaceflight.com/2017/08/spacex-falcon-9-launch-crs-12-dragon-mission-iss/ |archive-date=25 September 2023 |work=[[NASASpaceFlight.com]] }}</ref>
+
+==== Block 5 ====
+{{Main|Falcon 9 Block 5}}
+
+SpaceX announced in 2017 that another series of incremental improvements were in development, a '''Falcon 9 Block 5''' version, which has succeeded the transitional Block 4. The largest changes between Block 3 and Block 5 are higher thrust on all of the engines and improvements on landing legs. Additionally, numerous small changes will help streamline recovery and re-usability of [[List of Falcon 9 first-stage boosters|first-stage boosters]]. Alterations are focused on increasing the speed of production and efficiency of re-usability. SpaceX aims to fly each Block 5 booster ten times with only inspections in between, and up to 100 times with refurbishment.<ref name="sfn_april17">{{Cite news |last=Clark |first=Stephen |date=4 April 2017 |title=Musk previews busy year ahead for SpaceX |url=https://spaceflightnow.com/2017/04/04/musk-previews-busy-year-ahead-for-spacex/ |url-status=live |archive-url=https://web.archive.org/web/20230930163233/https://spaceflightnow.com/2017/04/04/musk-previews-busy-year-ahead-for-spacex/ |archive-date=30 September 2023 |access-date=7 April 2018 |work=Spaceflight Now }}</ref><ref name="youtube20170217">{{cite web |url= https://www.youtube.com/watch?v=xjXYSJF-7Cs?t=17m12s |title= NASA Holds Pre-launch Briefing at Historic Pad 39A at Kennedy Space Center |date= 17 February 2017 |author= NASA |website= Youtube }}</ref>
+
+Block 5 second stages can be built with a [[Falcon 9 Block 5#Mission extension kits|mission extension kit]] to allow longer duration and/or more engine starts.{{fact|date=September 2025}}
+
+=== Rocket specifications ===
+
+Falcon 9 Full Thrust specifications and characteristics are as follows:<ref name=sxf9pug20151021 /><ref name=slr-datasheet /><ref name="EspaceEtExplorationNo39">{{cite magazine |title=Fiche Technique: Falcon-9 |language=fr |trans-title=Technical data sheet: Falcon 9 |url=http://www.espace-exploration.com/fr/numeros/672-espace-et-exploration-n%C2%B039 |magazine=Espace & Exploration |issue=39 |pages=36–37 |date=May 2017 |access-date=27 June 2017 |archive-date=21 August 2017 |archive-url=https://web.archive.org/web/20170821172058/http://www.espace-exploration.com/fr/numeros/672-espace-et-exploration-n%C2%B039 |url-status=dead }}</ref>
+<!-- as of 27 Jan 2016, 100 percent of the statements made in this table were sourced from a single primary source. Over time, this is likely to change as multiple editors add statements, and new parameters, to the table. When doing so, you must ALSO add a source citation, and then we'll need to move the <ref name=sxf9pug20151021 /> citation to clearly support whichever statements are sourced by the October 2015 version of the Payload User's Guide. Added uprated thrust 1 May 2016. -->
+{| class="wikitable" style="font-size:small; text-align:center;"
+|-
+! Characteristic
+! First stage
+! Second stage
+! Payload fairing
+|-
+! Height<ref name=EspaceEtExplorationNo39 />
+| {{cvt|42.6|m}}
+| {{cvt|12.6|m}}
+| {{cvt|13.2|m}}
+|-
+! Diameter<ref name=EspaceEtExplorationNo39 />
+| {{cvt|3.7|m}}
+| {{cvt|3.7|m}}
+| {{cvt|5.2|m}}
+|-
+! Empty mass{{efn|without propellant}}<ref name=EspaceEtExplorationNo39 />
+| {{cvt|22200|kg}}
+| {{cvt|4000|kg}}
+| {{cvt|1700|kg}}
+|-
+! Gross mass{{efn|with propellant}}
+| {{cvt|433100|kg}}
+| {{cvt|111500|kg}}
+| {{N/A}}
+|-
+! Structure type
+| LOX tank: [[monocoque]]<br />Fuel tank: skin and [[Stringer (aircraft)|stringer]]
+| LOX tank: monocoque<br />Fuel tank: skin and stringer
+| Monocoque halves
+|-
+! Structure material
+| colspan="2" | [[Aluminium-lithium alloy|Aluminum lithium]] skin; [[aluminum]] domes
+| [[Carbon fiber]]
+|-
+! Engines
+| 9 × [[Merlin 1D]]
+| 1 × [[Merlin 1D Vacuum]]
+| rowspan=14 {{N/A}}
+|-
+! Engine type
+| colspan="2" | [[Liquid-propellant rocket|Liquid]], [[Gas-generator cycle|gas-generator]]
+|-
+! Fuel
+| colspan="2" | Kerosene ([[RP-1]])
+|-
+! Oxidizer
+| [[Subcooled]] [[liquid oxygen]] (LOX)
+| Liquid oxygen (LOX)
+|-
+! LOX tank capacity<ref name=EspaceEtExplorationNo39 />
+| {{cvt|287400|kg}}
+| {{cvt|75200|kg}}
+|-
+! RP-1 tank capacity<ref name=EspaceEtExplorationNo39 />
+| {{cvt|123500|kg}}
+| {{cvt|32300|kg}}
+|-
+! Engine nozzle
+| Gimbaled, 16:1 expansion
+| Gimbaled, 165:1 expansion
+|-
+! Total [[thrust]]<ref name=spacex-falcon9 />
+| 845.2 kN x 9 ({{cvt|7607|kN}})
+| 934 kN x 1 ({{cvt|934|kN}})
+|-
+! Propellant feed system
+| colspan="2" | [[Turbopump]]
+|-
+! [[Throttleable rocket engine|Throttle capability]]<ref name=sxf9pug20151021 />
+| {{cvt|190,000|-|108,300|lbf|kN|order=flip}} per engine<ref>{{Cite web|url=https://www.spacex.com/sites/spacex/files/falcon_users_guide_02182019.pdf|title=Falcon Users Guide|access-date=22 February 2019|archive-date=20 February 2019|archive-url=https://web.archive.org/web/20190220122638/https://www.spacex.com/sites/spacex/files/falcon_users_guide_02182019.pdf|url-status=dead}}</ref><!--<br />(sea level)-->
+| {{cvt|210000|-|81000|lb-f|kN|order=flip}} per engine
+|-
+! [[Rocket engine restart|Restart]] capability
+| Yes (only 3 engines for boostback/reentry/landing burns)<!-- no FS restart details provided in the sxf9pug20151021 source beyond the stage includes "first-stage recovery systems" -->
+| Yes, dual redundant [[triethylaluminum|TEA]]-[[triethylborane|TEB]]<br /> [[pyrophoric]] [[Rocket ignition|igniters]]
+|-
+! Tank pressurization
+| colspan="2" | Heated [[helium]]
+|-
+! Ascent [[Spacecraft attitude control|attitude control]] <!-- the first stage ALSO has a DESCENT attitude control system, but SpaceX did not publicly disclose the specs in the sxf9pug20151021 source, possibly because the [[SpaceX reusable launch system development program]] technology is still running on some launches as an "experimental test", as specifically stated in their recent launches of 22 Dec 2015 and 17 Jan 2016. It would seem that, if another source can be found, we can describe the ACS technology in the first stage too, which is used for the stage turn-around and all attitude control between the boostback and reentry main engine burns when the first stage is operating in a "recovery operations" phase. --> <br /> ([[Pitch (aviation)|pitch]], [[Yaw (rotation)|yaw]])
+| [[Gimbaled thrust|Gimbaled]] engines
+| Gimbaled engine and [[nitrogen]] [[Cold gas thruster|gas thrusters]]
+|-
+! Ascent attitude control<br />([[Flight dynamics (aircraft)|roll]])
+| Gimbaled engines
+| Nitrogen gas thrusters
+|-
+! Coast/descent attitude control
+| Nitrogen gas thrusters and [[grid fins]]
+| Nitrogen gas thrusters
+| Nitrogen gas thrusters
+|-
+! Shutdown process
+| colspan="2" | Commanded
+| {{N/A}}
+|-
+! [[Separation event|Stage separation]] system
+| Pneumatic
+| {{N/A}}
+| Pneumatic
+|}
+
+The Falcon 9 Full Thrust uses a 4.5 meter long<ref name=EspaceEtExplorationNo39 /> [[interstage]] which is longer and stronger than the Falcon 9 v1.1 interstage. It is a "[[Composite material|composite structure]] consisting of an [[aluminum]] [[Honeycomb structure|honeycomb core]] surrounded by a [[carbon fiber]] face sheet plies".<ref name=sxf9pug20151021 /> The overall length of the vehicle at launch is 70 meters, and the total fueled mass is 549,000&nbsp;kg.<ref name=EspaceEtExplorationNo39 /> The aluminium-lithium alloy used is [[2195 aluminium alloy|2195-T8]].<ref>{{Cite magazine|url=https://www.lightmetalage.com/news/industry-news/aerospace/how-light-metals-help-spacex-land-falcon-9-rockets-with-astonishing-accuracy/|title=How Light Metals Help SpaceX Land Falcon 9 Rockets with Astonishing Accuracy|magazine=Light Metal Age|date=26 April 2019}}</ref>
+
+The Falcon 9 Full Thrust upgraded vehicle "includes first-stage [[SpaceX reusable launch system development program#Technologies|recovery systems]], to allow SpaceX to [[Return to launch site|return the first stage to the launch site]] after completion of primary mission requirements. These systems include four deployable [[Launch vehicle landing gear|landing legs]], which are locked against the first-stage tank during ascent. Excess propellant reserved for Falcon 9 first-stage recovery operations will be diverted for use on the primary mission objective, if required, ensuring sufficient performance margins for successful missions".<ref name=sxf9pug20151021 /> The nominal payload capacity to a geostationary transfer orbit is {{convert|5500|kg}} with the first-stage recovery (the price per launch is US$62 million), versus {{convert|8300|kg}} with an expendable first-stage.<ref name=EspaceEtExplorationNo39 />
+
+== Development history ==
+[[File:KSC-20160408-PH KLS0001 0005 (25704320894).jpg|thumb|Falcon 9 Full Thrust rocket with the [[SpaceX CRS-8]] [[Dragon spacecraft]] on the launch pad in April 2016]]
+
+=== Development ===
+As early as March 2014, SpaceX pricing and payload specifications published for the [[expendable launch system|expendable]] [[Falcon 9 v1.1]] rocket actually included about 30 percent more performance than the published price list indicated.<!-- much more detail became public as the Falcon 9 full thrust got closer to first flight, announced in 2015/first flight Dec 2015; see sxf9pug201510... source --> At that time, the additional performance was reserved for SpaceX to conduct [[Falcon 9 first-stage landing tests|reusability testing]] with the Falcon 9 v1.1 while still achieving the specified payloads for customers. Many engineering changes to support reusability and recovery of the first stage had been made on this earlier v1.1 version. SpaceX indicated they had room to increase the payload performance for the Falcon 9 Full Thrust, or decrease launch price, or both.<ref name="tss20140321">{{cite AV media |people=Gwynne Shotwell |date=2014-03-21 |title=Broadcast 2212: Special Edition, interview with Gwynne Shotwell |medium=audio file |url=http://archived.thespaceshow.com/shows/2212-BWB-2014-03-21.mp3 |access-date=2015-01-30 |archive-url=https://web.archive.org/web/20140322013556/http://archived.thespaceshow.com/shows/2212-BWB-2014-03-21.mp3 |archive-date=22 March 2014 |format=mp3 |time=08:15–11:20 |publisher=The Space Show |id=2212 |url-status=dead }}</ref>
+
+In 2015, SpaceX announced a number of modifications to the previous version Falcon 9 v1.1 [[launch vehicle]]. The new rocket was known internally for a while as ''Falcon 9 v1.1 Full Thrust'',<ref name=nsf-20150909 /> but was also known under a variety of names including ''Falcon 9 v1.2'',<ref>{{Cite web|url = http://www.faa.gov/about/office_org/headquarters_offices/ast/licenses_permits/media/LLS%2014-090%20Rev%202%20-%20License%20and%20Orders%20%28FINAL%29%2001_21_2016%20-%20signed%20copy.pdf|title = License Order No. LLS 14-090A Rev. 2|publisher = FAA|access-date = 2016-08-21|archive-url = https://web.archive.org/web/20160826185415/http://www.faa.gov/about/office_org/headquarters_offices/ast/licenses_permits/media/LLS%2014-090%20Rev%202%20-%20License%20and%20Orders%20%28FINAL%29%2001_21_2016%20-%20signed%20copy.pdf|archive-date = 26 August 2016|url-status = dead}}</ref> ''Enhanced Falcon 9'', ''Full-Performance Falcon 9'',<ref name="aw20150317" /> ''Upgraded Falcon 9'',<ref name=nsf-20151221 /> and ''Falcon 9 Upgrade''.<ref name="deSelding20150915" /><ref name="sn20160125">{{cite web|last1=Gruss|first1=Mike|title=Falcon 9 Upgrade gets Air Force OK to launch military satellites|url=https://spacenews.com/falcon-9-upgrade-gets-air-force-ok-to-launch-military-satellites/|publisher=SpaceNews|access-date=27 January 2016|date=25 January 2016}}</ref> Since the first flight of the "full thrust upgrade", SpaceX has been referring to this version as just ''Falcon 9''.<ref name="shotwell20160203">{{cite AV media |url=https://www.youtube.com/watch?v=2cT7_iySwP8?t=9000 |title=Gwynne Shotwell comments at Commercial Space Transportation Conference |publisher=Commercial Spaceflight |first=Gwynne |last=Shotwell |time=2:43:15–3:10:05 |date=3 February 2016 |access-date=4 February 2016 }}</ref>
+
+SpaceX President [[Gwynne Shotwell]] explained in March 2015 that the new design would result in streamlined production as well as improved performance:<ref name="aw20150321">{{Cite web |last=Svitak |first=Amy |date=21 March 2015 |title=SpaceX's Gwynne Shotwell Talks Raptor, Falcon 9, CRS-2, Satellite Internet and More |url=http://aviationweek.com/blog/spacexs-gwynne-shotwell-talks-raptor-falcon-9-crs-2-satellite-internet-and-more |url-status=dead |archive-url=https://web.archive.org/web/20150407044628/http://aviationweek.com/blog/spacexs-gwynne-shotwell-talks-raptor-falcon-9-crs-2-satellite-internet-and-more |archive-date=7 April 2015 |access-date=8 May 2015 |website=[[Aviation Week & Space Technology]] |publisher=Penton }}</ref>
+
+<blockquote> So, we got the higher thrust engines, finished development on that, we're in [qualification testing]. What we're also doing is modifying the structure a little bit. I want to be building only two versions, or two cores in my factory, any more than that would not be great from a customer perspective. It's about a 30% increase in performance, maybe a little more. What it does is it allows us to land the first stage for GTO missions on the [[Autonomous spaceport drone ship|drone ship]].<ref name=aw20150317 /> </blockquote>
+
+According to a SpaceX statement in May 2015, Falcon 9 Full Thrust would likely not require a recertification to launch for United States government contracts. Shotwell stated that "It is an iterative process [with the agencies]" and that "It will become quicker and quicker to certify new versions of the vehicle."<ref name="sn20150508">{{Cite news |last=de Selding |first=Peter B. |date=16 March 2015 |title=SpaceX Says Falcon 9 Upgrade Won't Require New Certification |url=https://spacenews.com/spacex-falcon-9-upgrade-wont-require-new-certification/ |url-status=live |archive-url=https://archive.today/20160810105311/http://spacenews.com/spacex-falcon-9-upgrade-wont-require-new-certification/ |archive-date=10 August 2016 |access-date=8 May 2015 |work=[[SpaceNews]] }}</ref> The [[US Air Force]] certified the upgraded version of the launch vehicle to be used on [[USDOD|US military]] launches in January 2016, based on the one successful launch to date and the demonstrated "capability to design, produce, qualify, and deliver a new launch system and provide the mission assurance support required to deliver NSS (national security space) satellites to orbit".<ref name="sfn20160125">{{Cite news |last=Clark |first=Stephen |date=25 January 2016 |title=Falcon 9 upgrade receives blessing from U.S. Air Force |url=https://spaceflightnow.com/2016/01/25/falcon-9-upgrade-receives-blessing-from-u-s-air-force/ |url-status=live |archive-url=https://web.archive.org/web/20231204064907/https://spaceflightnow.com/2016/01/25/falcon-9-upgrade-receives-blessing-from-u-s-air-force/ |archive-date=4 December 2023 |access-date=26 January 2016 |work=Spaceflight Now }}</ref>
+
+=== Testing ===
+The upgraded first stage began acceptance testing at SpaceX's McGregor facility in September 2015. The first of two static fire tests was completed on 21 September 2015 and included the subcooled propellant and the improved Merlin 1D engines.<ref name="yt20150924">{{cite web|title=Upgraded Falcon 9 First-Stage Static Fire &#124; 9/21/15|url=https://www.youtube.com/watch?v=qbe1KNUBEEU|website=Youtube|access-date=25 September 2015|date=24 September 2015 }}</ref> The rocket reached full throttle during the static fire and was scheduled for launch no earlier than 17 November 2015.<ref name="sfn20150925">{{Cite news |last=Clark |first=Stephen |date=25 September 2015 |title=First static fire completed on upgraded Falcon 9 |url=https://spaceflightnow.com/2015/09/25/first-static-fire-completed-on-upgraded-falcon-9/ |url-status=live |archive-url=https://web.archive.org/web/20230924092009/https://spaceflightnow.com/2015/09/25/first-static-fire-completed-on-upgraded-falcon-9/ |archive-date=24 September 2023 |access-date=25 September 2015 |work=Spaceflight Now }}</ref>
+
+=== Maiden flight ===
+
+[[SES S.A.]], a satellite owner and operator, announced plans in February 2015 to launch its [[SES-9]] satellite on the first flight of the Falcon 9 Full Thrust.<ref name="sfn20150220">{{Cite news |last=Clark |first=Stephen |date=20 February 2015 |title=SES signs up for launch with more powerful Falcon 9 engines |url=https://spaceflightnow.com/2015/02/20/ses-signs-up-for-launch-with-more-powerful-falcon-9-engines/ |url-status=live |archive-url=https://web.archive.org/web/20240112033706/https://spaceflightnow.com/2015/02/20/ses-signs-up-for-launch-with-more-powerful-falcon-9-engines/ |archive-date=12 January 2024 |access-date=8 May 2015 |work=Spaceflight Now }}</ref> In the event, SpaceX elected to launch SES-9 on the [[Falcon 9 Flight 22|second flight of the Falcon 9 Full Thrust]] and to launch [[Orbcomm]] [[Orbcomm OG-2 flight 2|OG2's second constellation]] on the [[Falcon 9 Flight 20|first flight]]. As Chris Bergin of NASASpaceFlight explained, SES-9 required a more complicated second-stage burn profile involving one restart of the second-stage engine, while the Orbcomm mission would "allow for the Second Stage to conduct additional testing ahead of the more taxing SES-9 mission."<ref name="nsf-20151016">{{Cite news |last=Bergin |first=Chris |date=16 October 2015 |title=SpaceX selects ORBCOMM-2 mission for Falcon 9's Return To Flight |url=https://www.nasaspaceflight.com/2015/10/spacex-orbcomm-2-mission-falcon-9s-rtf/ |url-status=live |archive-url=https://web.archive.org/web/20231207135553/https://www.nasaspaceflight.com/2015/10/spacex-orbcomm-2-mission-falcon-9s-rtf/ |archive-date=7 December 2023 |access-date=23 October 2015 |work=[[NASASpaceFlight.com]] }}</ref>
+
+Falcon 9 Full Thrust completed its maiden flight on 22 December 2015,<!-- UTC time, times in launch articles, and associated dates, are given in UTC time for a global readership --> carrying an [[Orbcomm OG-2 flight 2|Orbcomm 11-satellite payload]] to orbit and landing the rocket's first stage intact at SpaceX's [[Landing Zone 1]] at Cape Canaveral.<ref name="nsf-20151221">{{Cite news |last=Graham |first=William |date=21 December 2015 |title=SpaceX returns to flight with OG2, nails historic core return |url=https://www.nasaspaceflight.com/2015/12/spacex-rtf-core-return-attempt-og2/ |url-status=live |archive-url=https://web.archive.org/web/20230924012036/https://www.nasaspaceflight.com/2015/12/spacex-rtf-core-return-attempt-og2/ |archive-date=24 September 2023 |access-date=22 December 2015 |work=[[NASASpaceFlight.com]] }}</ref> The second mission, [[Falcon 9 Flight 22|SES-9]], occurred on 4 March 2016.<ref name="sfn_ls">{{cite web |url=https://spaceflightnow.com/launch-schedule/ |title=Spaceflight Now — Launch schedule |publisher=Spaceflight Now |access-date=26 January 2016}}</ref>
+
+== Launch history ==
+{{Main|List of Falcon 9 and Falcon Heavy launches}}
+As of {{Falcon rocket statistics|statsdate}}, the Falcon 9 Full Thrust version has flown {{Falcon rocket statistics|F9FTlaunch}} missions with a success rate of {{percentage | {{Falcon rocket statistics|F9FTsuccess}} | {{Falcon rocket statistics|F9FTlaunch}} |1}}. The first stage was recovered in {{Falcon rocket statistics|F9Landingsuccess}} of them. One rocket was destroyed during pre-launch tests and is not counted as one of the flown missions. One mission reached a lower than intended orbit, the only in-flight accident of the Full Thrust version.
+
+On 1 September 2016, the rocket carrying [[Spacecom]]'s [[AMOS-6]] exploded on its launchpad ([[Launch Complex 40]]) while fueling in preparation for a static fire test. The test was being conducted in preparation for the launch of the 29th Falcon 9 flight on 3 September 2016. The vehicle and $200m payload were destroyed in the explosion.<ref>{{cite news | access-date=14 December 2020 | url=http://www.space.com/33929-spacex-falcon-9-rocket-explodes-on-launch-pad.html | title=Launchpad Explosion Destroys SpaceX Falcon 9 Rocket, Satellite in Florida | date=1 September 2016 | last=Malik | first=Tariq | newspaper=[[Space.com]] | archive-url=https://web.archive.org/web/20160902140256/http://www.space.com/33929-spacex-falcon-9-rocket-explodes-on-launch-pad.html | archive-date=2 September 2016 | url-status=live}}</ref> The subsequent investigation showed the root cause to be ignition of solid or liquid oxygen compressed between layers of the immersed helium tanks' carbon-fiber wrappings.<ref name="spacex-20160901">{{Cite press release |date=1 September 2016 |title=Anomaly Updates |url=http://www.spacex.com/news/2016/09/01/anomaly-updates |url-status=dead |archive-url=https://web.archive.org/web/20170216160231/http://www.spacex.com/news/2016/09/01/anomaly-updates |archive-date=16 February 2017 |access-date=2 June 2017 |publisher=[[SpaceX]] }}</ref> To resolve the issue for further flights, SpaceX made design changes to the tanks and changes to their fueling procedure.
+
+== Launch and landing sites ==
+{{Main|SpaceX launch facilities}}
+
+=== Launch sites ===
+
+SpaceX first used [[Launch Complex 40]] at [[Cape Canaveral Air Force Station]] and [[Space Launch Complex 4E]] at [[Vandenberg Air Force Base]] for Falcon 9 Full Thrust rockets, like its predecessor Falcon 9 v1.1. Following the [[AMOS-6#Destruction|2016 accident at LC-40]], launches from the East Coast were switched to the refurbished pad [[LC-39A]] at [[Kennedy Space Center]], leased from NASA.<ref name="sn-20160204">{{Cite news |last=Foust |first=Jeff |date=4 February 2016 |title=SpaceX seeks to accelerate Falcon 9 production and launch rates this year |url=https://spacenews.com/spacex-seeks-to-accelerate-falcon-9-production-and-launch-rates-this-year/ |url-status=live |archive-url=https://archive.today/20160209152801/http://spacenews.com/spacex-seeks-to-accelerate-falcon-9-production-and-launch-rates-this-year/ |archive-date=9 February 2016 |access-date=2 April 2018 |work=[[SpaceNews]] }}</ref>
+
+Architectural and engineering design work on changes to LC-39A had begun in 2013, the contract to lease the pad from NASA was signed in April 2014, with construction commencing later in 2014,<ref name="cs20140414">{{Cite news |last=Pearlman |first=Robert Z. |date=14 April 2014 |title=NASA signs over historic Launch Pad 39A to SpaceX |url=http://www.collectspace.com/news/news-041414a-launch-pad-39a-spacex.html |url-status=live |archive-url=https://web.archive.org/web/20240408163652/http://www.collectspace.com/news/news-041414a-launch-pad-39a-spacex.html |archive-date=8 April 2024 |access-date=2 April 2018 }}</ref> including the building of a large [[Horizontal Integration Facility]] (HIF) in order to house both Falcon 9 and Falcon Heavy launch vehicles with associated hardware and payloads during processing.<ref name="nsf-20141117">{{Cite news |last=Bergin |first=Chris |date=1 July 2015 |title=Pad 39A – SpaceX laying the groundwork for Falcon Heavy debut |url=https://www.nasaspaceflight.com/2014/11/pad-39a-spacex-groundwork-falcon-heavy-debut/ |url-status=live |archive-url=https://web.archive.org/web/20230930224631/https://www.nasaspaceflight.com/2014/11/pad-39a-spacex-groundwork-falcon-heavy-debut/ |archive-date=30 September 2023 |access-date=2 April 2018 |work=[[NASASpaceFlight.com]] }}</ref> The first launch occurred on 19 February 2017 with the [[CRS-10]] mission. Crew Access Arm and White Room work still need to be completed before crewed launches with the [[SpaceX Dragon 2]] capsule scheduled for 2019.
+
+An additional [[SpaceX South Texas Launch Site|private launch site]], intended solely for commercial launches, was planned at [[Starbase, Texas|Starbase]] near [[Brownsville, Texas|Brownsville]], Texas<ref name="bh20140922">{{cite news|title=SpaceX breaks ground at Boca Chica beach|url=http://www.brownsvilleherald.com/news/local/article_0249176a-4274-11e4-bab4-0017a43b2370.html|work=Brownsville Herald|date=22 September 2014|access-date=21 January 2016|archive-date=12 June 2017|archive-url=https://web.archive.org/web/20170612143556/http://www.brownsvilleherald.com/news/local/article_0249176a-4274-11e4-bab4-0017a43b2370.html|url-status=dead}}</ref>
+following a multi-state evaluation process in 2012–mid-2014 looking at [[Florida]], [[Georgia (U.S. state)|Georgia]], and [[Puerto Rico]].<ref name="121106commercialspaceport">{{cite web|url=http://www.parabolicarc.com/2012/09/15/texas-florida-battle-for-spacex-spaceport/|title=Texas, Florida Battle for SpaceX Spaceport|publisher=Parabolic Arc|access-date=6 November 2012|archive-date=8 October 2015|archive-url=https://web.archive.org/web/20151008122918/http://www.parabolicarc.com/2012/09/15/texas-florida-battle-for-spacex-spaceport/|url-status=dead}}</ref><ref name="usatoday-20130507">{{Cite news |last=Dean |first=James |date=7 May 2013 |title=3 states vie for SpaceX's commercial rocket launches |url=https://www.usatoday.com/story/tech/2013/05/07/commercial-cape-canaveral/2141499/ |url-status=live |archive-url=https://web.archive.org/web/20191002080732/https://eu.usatoday.com/story/tech/2013/05/07/commercial-cape-canaveral/2141499/ |archive-date=2 October 2019 |access-date=2 April 2018 |work=[[USA Today]] }}</ref> However, the focus of the site has been changed from Falcon 9 and Falcon Heavy launches to [[VTOL]] test flights of a subscale [[SpaceX Starship|Starship Hopper]] test vehicle. It is very unlikely that it will ever be used for Falcon 9 or Heavy flights, as the current launch pads provide more than enough launch capability.
+
+=== Landing sites ===
+[[File:Landing Zone 1 (23267877284).jpg|thumb|Landing Zone 1 at Cape Canaveral Space Force Station]]
+SpaceX has completed construction of a landing zone at Cape Canaveral Air Force Station, known as [[Landing Zones 1 and 2|LZ-1]]. The zone, consisting of a pad {{convert|282|feet}} in diameter, was first used on 16 December 2015 with a successful landing of Falcon 9 Full Thrust.<ref name="wapo">{{Cite news |last=Davenport |first=Christian |date=21 December 2015 |title=Elon Musk's SpaceX returns to flight and pulls off dramatic, historic landing |url=https://www.washingtonpost.com/news/the-switch/wp/2015/12/21/elon-musks-spacex-pulls-off-dramatic-historic-landing/ |url-access=subscription |url-status=live |archive-url=https://web.archive.org/web/20151222020547/https://www.washingtonpost.com/news/the-switch/wp/2015/12/21/elon-musks-spacex-pulls-off-dramatic-historic-landing/ |archive-date=22 December 2015 |access-date=2 April 2018 |newspaper=[[The Washington Post]] }}</ref> The landing on LZ-1 was the first overall successful Falcon 9 and the third landing attempt on a hard surface. {{As of|2020|06|04}}, only one landing attempt has failed. The booster landed just offshore. In the following few days, it was towed back to Port Canaveral, raised out of the water using two cranes, and brought back to a SpaceX hangar.
+
+Directly next to LZ-1 SpaceX constructed LZ-2 to allow simultaneous booster landings after Falcon Heavy flights. Since then, several boosters have landed at LZ-2. Later SpaceX retired both these pads to dedicated landing pads at LC-39A and SLC-40, starting with [[SLC-40|LZ-40]]'s debut in 2026.
+[[File:CYGNUS NG-24 Launches from Cape Canaveral Space Force Station (9617819).jpg|thumb|Composite image of [[Cygnus NG-24|NG-24]] launch from [[SLC-40]] and subsequent booster landing at LZ-40, capturing both events 8 minutes apart]]
+SpaceX also created a landing site at the former launch complex [[SLC-4W]] at [[Vandenberg Air Force Base]]. In 2014, the launch site was demolished for reconstruction as a landing site.<ref>{{cite AV media|url=https://www.youtube.com/watch?v=RYpDwS7HgEk|title=SpaceX Demolishes SLC-4W Titan Pad|date=18 September 2014|work=YouTube|access-date=3 September 2015}}</ref> On 8 October 2018, a Falcon 9 rocket booster successfully landed at the new ground pad, known as [[Landing Zone 4|LZ-4]], for the first time.<ref name="spacexn_saocom1a">{{Cite press release |date=7 October 2018 |title=SAOCOM 1A Mission |url=https://www.spacex.com/news/2018/10/07/saocom-1a-mission |url-status=dead |archive-url=https://web.archive.org/web/20181008133632/https://www.spacex.com/news/2018/10/07/saocom-1a-mission |archive-date=8 October 2018 |access-date=8 October 2018 |publisher=[[SpaceX]] }}</ref>
+
+=== Drone ships ===
+{{Main|Autonomous spaceport drone ship}}
+
+Starting in 2014, SpaceX commissioned the construction of [[autonomous spaceport drone ship]]s (ASDS) from deck barges, outfitted with station-keeping engines and a large landing platform. The ships, which are stationed hundreds of kilometers downrange, allow for first stage recovery on high-velocity missions which cannot return to the launch site.<ref name="musk-tweet-20160112">{{Cite tweet |first=Elon |last=Musk |number=686743696469954560 |user=elonmusk |title=Aiming to launch this weekend and (hopefully) land on our droneship. Ship landings needed for high velocity missions |author-link=Elon Musk |date=12 January 2016 |archive-url=https://archive.today/20160920163439/https://twitter.com/elonmusk/status/686743696469954560 |archive-date=20 September 2016 |url-status=live }}</ref><ref name="musk-tweet-20160117">{{Cite tweet |first=Elon |last=Musk |number=688845689023901696 |user=elonmusk |title=If speed at stage separation > ~6000 km/hr. With a ship, no need to zero out lateral velocity, so can stage at up to ~9000 km/h. |author-link=Elon Musk |date=17 January 2016 |archive-url=https://archive.today/20160920163438/https://twitter.com/elonmusk/status/688845689023901696 |archive-date=20 September 2016 |url-status=live }}</ref>
+
+SpaceX has three operational drone ships, ''Just Read the Instructions(V1/V2, V1 is retired)'', ''Of Course I Still Love You'' and ''A Shortfall of Gravitas''.<ref>{{cite web | url=https://www.inverse.com/innovation/spacex-a-shortfall-of-gravitas | title=SpaceX: Elon Musk shares photo of drone ship that enables more missions | date=20 February 2024 }}</ref> Both ''A Shortfall of Gravitas'' and ''Just Read the Instructions(V2)'' are used in the Atlantic from Port Canaveral for launches from Cape Canaveral, while ''Of Course I Still Love You'' is being operated in the Pacific from the Port of Long Beach for Vandenberg launches.
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist|30em}}
+
+{{Commons category|Falcon 9 Full Thrust}}
+
+{{SpaceX}}
+{{Falcon rocket launches}}
+{{Expendable launch systems}}
+{{Reusable launch systems}}
+{{US launch systems}}
+
+[[Category:Partially reusable space launch vehicles]]
+[[Category:Vehicles introduced in 2015]]
+[[Category:Falcon 9|*]]

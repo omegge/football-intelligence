@@ -1,0 +1,475 @@
+{{Short description|First NASA mission to orbit Jupiter (1989–2003)}}
+{{About|the Jupiter probe|the navigation satellite system|Galileo (satellite navigation)|the fictitious shuttle|Galileo (Star Trek){{!}}''Galileo'' (''Star Trek'')}}
+{{Italic title}}
+{{good article}}
+{{Use American English|date=April 2026}}
+{{Infobox spaceflight
+| auto = all
+| name = ''Galileo''
+| names_list = Jupiter Orbiter Probe
+| image = Artwork Galileo-Io-Jupiter.JPG
+| image_caption = Artist's concept of ''Galileo'' at Io with Jupiter in the background. In reality, the high-gain foldable antenna failed to deploy in flight.
+| image_size =
+| mission_type = [[Jupiter]] orbiter
+| operator = [[NASA]]
+| COSPAR_ID = 1989-084B
+| SATCAT = 20298
+| website = {{url|solarsystem.nasa.gov/galileo/}}
+| mission_duration = {{idp|
+* Planned: {{time interval|18 October 1989|7 December 1997|show=ymd|sep=,}}
+* Jupiter orbit: {{time interval|8 December 1995 01:16|21 September 2003 18:57|show=ymd|sep=,}}
+* Final: {{time interval|18 October 1989|21 September 2003 18:57|show=ymd|sep=,}}
+}}
+| distance_travelled = {{convert|4631778000|km|e9mi|sigfig=3|abbr=unit}}<ref name="jpl-20030921">{{cite press release |title=The Final Day on Galileo |url=https://www2.jpl.nasa.gov/galileo//news/thiswk/today030921.html |publisher=[[Jet Propulsion Laboratory]] |archive-url=https://web.archive.org/web/20230930032039/https://www2.jpl.nasa.gov/galileo/news/thiswk/today030921.html |archive-date=30 September 2023 |date=21 September 2003 |url-status=live}}</ref>
+| manufacturer = {{plainlist|
+* [[Jet Propulsion Laboratory]]<ref name="galileo-arrival">{{cite web |url=http://www.jpl.nasa.gov/news/press_kits/gllarpk.pdf |title=Galileo Jupiter Arrival |type=Press Kit |publisher=NASA{{\}}Jet Propulsion Laboratory |date=December 1995 |access-date=January 27, 2021 |archive-url=https://web.archive.org/web/20011116223923/http://www.jpl.nasa.gov/news/press_kits/gllarpk.pdf |archive-date=November 16, 2001 |url-status=live}}</ref>
+* [[Messerschmitt-Bölkow-Blohm]]<ref name="galileo-arrival" />
+* [[General Electric]]<ref name="galileo-arrival" />
+* [[Hughes Aircraft Company]]<ref name="galileo-arrival" />
+}}
+| launch_mass = {{plainlist|
+* Total: {{convert|2560|kg|lb|abbr=on}}<ref name="galileo-arrival" />
+* Orbiter: {{convert|2220|kg|lb|abbr=on}}<ref name="galileo-arrival" />
+* Probe: {{convert|340|kg|lb|abbr=on}}<ref name="galileo-arrival" />
+}}
+| dry_mass = {{plainlist|
+* Orbiter: {{convert|1880|kg|lb|abbr=on}}<ref name="galileo-arrival" />
+* Probe: {{convert|340|kg|lb|abbr=on}}<ref name="galileo-arrival" />
+}}
+| payload_mass = {{plainlist|
+* Orbiter: {{convert|118|kg|lb|abbr=on}}<ref name="galileo-arrival" />
+* Probe: {{convert|30|kg|lb|0|abbr=on}}<ref name="galileo-arrival" />
+}}
+| power = {{plainlist|
+* Orbiter: 570 watts at launch,<ref name="galileo-arrival" /> 493 watts on arrival,{{sfn|Taylor|Cheung|Seo|2002|p=86}} 410 watts at end-of-life
+* Probe: 730 watt-hours<ref name="galileo-arrival" />
+}}
+| launch_date = {{start-date|October 18, 1989, 16:53:40}}&nbsp;[[UTC]]
+| launch_rocket = {{OV|104}} <br /> [[STS-34]]/[[Inertial Upper Stage|IUS]]
+| launch_site = [[Kennedy Space Center|Kennedy]] [[Kennedy Space Center Launch Complex 39|LC-39B]]
+| launch_contractor =
+| entered_service = December 8, 1995, 01:16&nbsp;UTC&nbsp;[[Spacecraft Event Time|SCET]]
+| disposal_type = Controlled entry into Jupiter
+| decay_date = {{end-date|September 21, 2003, 18:57:18}} UTC
+| instruments_list = {{Infobox spaceflight/Instruments
+  | acronym1 = SSI  | name1 = Solid-State Imager
+  | acronym2 = NIMS | name2 = Near-Infrared Mapping Spectrometer
+  | acronym3 = UVS  | name3 = Ultraviolet Spectrometer
+  | acronym4 = PPR  | name4 = Photopolarimeter-Radiometer
+  | acronym5 = DDS  | name5 = Dust Detector Subsystem
+  | acronym6 = EPD  | name6 = Energetic Particles Detector
+  | acronym7 = HIC  | name7 = Heavy Ion Counter
+  | acronym8 = MAG  | name8 = Magnetometer
+  | acronym9 = PLS  | name9 = Plasma Subsystem
+  | acronym10 = PWS | name10 = Plasma Wave Subsystem
+ }}
+| programme = '''[[Large Strategic Science Missions]]'''<br><small>''Planetary Science Division''</small>
+| previous_mission = ''[[Voyager 1]]''
+| next_mission = ''[[Cassini–Huygens]]''
+| insignia = Galileo mission patch.png
+| insignia_size = 140px
+}}
+
+'''''Galileo''''' was an American robotic [[space probe]] that studied the planet [[Jupiter]] and [[Moons of Jupiter|its moons]], as well as the asteroids [[951 Gaspra|Gaspra]] and [[243 Ida|Ida]]. Named after the Italian astronomer [[Galileo Galilei]], it consisted of an orbiter and an entry probe. It was delivered into Earth orbit on October 18, 1989, by {{OV|Atlantis}}, during [[STS-34]]. ''Galileo'' arrived at Jupiter on December 7, 1995, after [[Gravity assist|gravitational assist]] flybys of [[Venus]] and [[Earth]], and became the first spacecraft to orbit an outer planet.<ref>{{Cite web|title=Galileo – Overview|url=https://solarsystem.nasa.gov/missions/galileo/overview|access-date=December 7, 2021|website=NASA Solar System Exploration|archive-url=https://web.archive.org/web/20211207003901/https://solarsystem.nasa.gov/missions/galileo/overview/|archive-date=December 7, 2021|url-status=live}}</ref>
+
+The [[Jet Propulsion Laboratory]] built the ''Galileo'' spacecraft and managed the [[Galileo project|''Galileo'' program]] for [[NASA]]. West Germany's [[Messerschmitt-Bölkow-Blohm]] supplied the propulsion module. NASA's [[Ames Research Center]] managed the atmospheric probe, which was built by [[Hughes Aircraft Company]]. At launch, the orbiter and probe together had a mass of {{convert|2562|kg|lb|abbr=on}} and stood {{convert|6.15|m|ft|abbr=on}} tall.
+
+Spacecraft are normally stabilized either by spinning around a fixed axis or by maintaining a fixed orientation with reference to the Sun and a star. ''Galileo'' did both. One section of the spacecraft rotated at three revolutions per minute, keeping ''Galileo'' stable and holding six instruments that gathered data from many different directions, including the fields and particles instruments. 
+
+''Galileo'' was [[Deliberate crash landings on extraterrestrial bodies|intentionally destroyed]] in Jupiter's atmosphere on September 21, 2003, to prevent it from contaminating any of Jupiter's moons.<ref>{{Cite news |date=2003-09-21 |title=Galileo ends in blaze of glory |url=http://news.bbc.co.uk/2/hi/science/nature/3122432.stm |access-date=2026-01-25 |language=en-GB |archive-url=https://web.archive.org/web/20180218150853/http://news.bbc.co.uk/2/hi/science/nature/3122432.stm |archive-date=February 18, 2018 |url-status=live}}</ref> The next orbiter to be sent to Jupiter was [[Juno (spacecraft)|''Juno'']], which arrived on July 5, 2016.
+
+==Development==
+{{main|Galileo program|l1=''Galileo'' project}}
+{{For timeline}}
+[[Jupiter]] is the largest planet in the [[Solar System]], with more than twice the mass of all the other planets combined.<ref name=nasa4/> Consideration of sending a probe to Jupiter began as early as 1959.{{sfn|Meltzer|2007|pp=9–10}} NASA's Scientific Advisory Group (SAG) for Outer Solar System Missions considered the requirements for Jupiter orbiters and atmospheric probes. It noted that the technology to build a [[heat shield]] for an atmospheric probe did not yet exist, and facilities to test one under the conditions found on Jupiter would not be available until 1980.{{sfn|Meltzer|2007|pp=29–30}} NASA management designated the [[Jet Propulsion Laboratory]] (JPL) as the lead center for the Jupiter Orbiter Probe (JOP) project.{{sfn|Meltzer|2007|pp=32–33}} The JOP would be the fifth spacecraft to visit Jupiter, but the first to orbit it, and the probe would be the first to enter its atmosphere.{{sfn|Dawson|Bowles|2004|pp=190–191}}
+
+[[File:Galileo Preparations - GPN-2000-000672.jpg|thumb|left|In the Vertical Processing Facility (VPF), ''Galileo'' is prepared for mating with the [[Inertial Upper Stage]] booster.]]
+An important decision made at this time was to use a [[Mariner program]] spacecraft like that used for Voyager for the Jupiter orbiter, rather than a Pioneer. Pioneer was stabilized by spinning the spacecraft at 60 [[rpm]], which gave a 360-degree view of the surroundings, and did not require an attitude control system. In contrast, Mariner had an [[Spacecraft attitude determination and control|attitude control system]] with three [[gyroscopes]] and two sets of six [[nitrogen]] jet thrusters. Attitude was determined with reference to the Sun and [[Canopus]], which were monitored with two primary and four secondary sensors. There was also an [[inertial reference unit]] and an [[accelerometer]]. This allowed it to take high-resolution images, but the functionality came at a cost of increased weight. A Mariner weighed {{convert|722|kg}} compared to just {{convert|146|kg}} for a Pioneer.{{sfn|Meltzer|2007|pp=30–32}}
+
+[[John R. Casani]], who had headed the Mariner and Voyager projects, became the first project manager.<ref name=nasa5/> He solicited suggestions for a more inspirational name for the project, and the most votes went to "Galileo" after [[Galileo Galilei]], the first person to view Jupiter through a telescope. His 1610 discovery of what is now known as the [[Galilean moons]] orbiting Jupiter was important evidence of the [[Copernican Revolution|Copernican model]] of the solar system. It was also noted that the name was that of a [[Galileo (Star Trek)|spacecraft]] in the ''[[Star Trek: The Original Series|Star Trek]]'' television show. The new name was officially adopted in February 1978.{{sfn|Meltzer|2007|p=38}}
+
+The [[Jet Propulsion Laboratory]] built the ''Galileo'' spacecraft with an [[octagonal prism]] [[Satellite bus|bus]] and managed the ''Galileo'' mission for NASA.<ref name="The New Yorker 2003">{{cite magazine | last=Benson | first=Michael | title=What Galileo Saw | magazine=The New Yorker | date=September 1, 2003 | url=https://www.newyorker.com/magazine/2003/09/08/what-galileo-saw | access-date=June 5, 2025 | archive-url=https://web.archive.org/web/20241225033443/https://www.newyorker.com/magazine/2003/09/08/what-galileo-saw | archive-date=December 25, 2024 | url-status=live}}</ref> [[West Germany]]{{'s}} [[Messerschmitt-Bölkow-Blohm]] supplied the propulsion module. NASA's [[Ames Research Center]] managed the cone-shaped atmospheric probe, which was built by the [[Hughes Aircraft Company]].<ref name="galileo-arrival" /> At launch, the orbiter and probe together had a mass of {{convert|2562|kg|lb|abbr=on}} and stood {{convert|6.15|m|ft|abbr=on}} tall.<ref name="galileo-arrival" />
+Spacecraft are normally stabilized either by spinning around a fixed axis or by maintaining a fixed orientation with reference the Sun and a star; ''Galileo'' did both. One section of the spacecraft rotated at 3 [[revolutions per minute]], keeping ''Galileo'' stable and holding six instruments that gathered data from many different directions, including the fields and particles instruments.<ref name="in depth">{{cite web |title=Galileo In Depth |publisher=NASA |url=https://solarsystem.nasa.gov/missions/galileo/in-depth/#otp_spacecraft_and_instruments |access-date=December 6, 2020 |archive-url=https://web.archive.org/web/20220129035544/https://solarsystem.nasa.gov/missions/galileo/in-depth/#otp_spacecraft_and_instruments |archive-date=January 29, 2022 |url-status=live}}</ref> Back on the ground, the mission operations team used software containing 650,000 lines of code in the orbit sequence design process; 1,615,000 lines in the telemetry interpretation; and 550,000 lines of code in navigation.<ref name="galileo-arrival" /> All of the spacecraft components and spare parts received a minimum of 2,000 hours of testing. The spacecraft was designed to last for at least five years—long enough to reach Jupiter and perform its mission.{{sfn|Meltzer|2007|pp=68–69}}
+
+[[File:STS-34 Launch 2.jpg|thumb|Launch of [[Space Shuttle Atlantis|Space Shuttle ''Atlantis'']] on STS-34, carrying ''Galileo'' into Earth orbit]]
+On December 19, 1985, it departed the JPL in [[Pasadena, California]], on the first leg of its journey, a road trip to the [[Kennedy Space Center]] in [[Florida]].{{sfn|Meltzer|2007|pp=68–69}}{{sfn|Beyer|O'Connor|Mudgway|1992|p=}} Due to the [[Space Shuttle Challenger disaster|Space Shuttle ''Challenger'' disaster]], the May launch date could not be met, and the mission was rescheduled to October 12, 1989.{{sfn|Meltzer|2007|p=78}} The ''Galileo'' spacecraft would be launched by the [[STS-34]] mission in the {{OV|Atlantis}}.<ref>{{cite press release |first=Jeffrey |last=Carr |id=88-049 |date=November 10, 1988 |title=Four New Shuttle Crews Named (STS-32, STS-33, STS-34, STS-35) |publisher=NASA |url=https://www.nasa.gov/centers/johnson/pdf/83140main_1988.pdf |access-date=November 5, 2020 |archive-date=February 25, 2017 |archive-url=https://web.archive.org/web/20170225161928/https://www.nasa.gov/centers/johnson/pdf/83140main_1988.pdf |url-status=dead }}</ref> As the launch date of ''Galileo'' neared, [[Anti-nuclear movement in the United States|anti-nuclear groups]], concerned over what they perceived as an unacceptable risk to the public's safety from the [[plutonium]] in the ''Galileo''{{'s}} [[radioisotope thermoelectric generator]]s (RTGs) and General Purpose Heat Source (GPHS) modules, sought a court injunction prohibiting ''Galileo''{{'s}} launch.<ref name="Groups Protest Use of Plutonium">{{cite news |newspaper=The New York Times |title=Groups Protest Use of Plutonium on Galileo |first=William J. |last=Broad |author-link=William Broad |date=October 10, 1989 |url=https://www.nytimes.com/1989/10/10/science/groups-protest-use-of-plutonium-on-galileo.html |access-date=November 4, 2020 |archive-url=https://web.archive.org/web/20210212025607/http://www.nytimes.com/1989/10/10/science/groups-protest-use-of-plutonium-on-galileo.html |archive-date=February 12, 2021 |url-status=live}}</ref> RTGs were necessary for deep space probes because they had to fly distances from the Sun that made the use of solar energy impractical.<ref>{{Cite journal |last=Salisbury |first=David |date=May–June 1987 |title=Radiation Risk and Planetary Exploration - The RTG Controversy |url=https://s3.amazonaws.com/planetary/assets/tpr/pdf/tpr-1987-v07n3_200424_192016.pdf |journal=The Planetary Report |volume=VII |issue=3 |pages=3–7 |issn=0736-3680 |archive-url=https://web.archive.org/web/20240615223943/https://s3.amazonaws.com/planetary/assets/tpr/pdf/tpr-1987-v07n3_200424_192016.pdf |archive-date=June 15, 2024 |access-date=May 10, 2025 |url-status=live}}</ref><ref name="Sagan">{{cite web |last=Sagan |first=Carl |author-link=Carl Sagan |title=Galileo: To Launch or not to Launch? |date=October 9, 1989 |url=http://www.dartmouth.edu/~chance/course/Syllabi/97Dartmouth/day-6/sagan.html |access-date=November 4, 2020 |archive-date=January 26, 2021 |archive-url=https://web.archive.org/web/20210126152333/http://www.dartmouth.edu/~chance/course/Syllabi/97Dartmouth/day-6/sagan.html |url-status=dead }}</ref>
+
+The launch was delayed twice more: by a faulty main engine controller that forced a postponement to October 17, and then by inclement weather, which necessitated a postponement to the following day,<ref name="STS-34" /> but this was not a concern since the launch window extended until November 21.<ref name="Galileo Launch Nears">{{cite news |title=Galileo Launch Nears |first=Kathy |last=Sawyer |date=October 17, 1989 |newspaper=The Washington Post |url=https://www.washingtonpost.com/archive/politics/1989/10/17/galileo-launch-nears/d61c4140-7588-4637-b1c1-6b3ce69ac473/ |access-date=November 5, 2020 |archive-url=https://web.archive.org/web/20170827224401/https://www.washingtonpost.com/archive/politics/1989/10/17/galileo-launch-nears/d61c4140-7588-4637-b1c1-6b3ce69ac473/ |archive-date=August 27, 2017 |url-status=live}}</ref> ''Atlantis'' finally lifted off at 16:53:40 [[UTC]] on October 18, and went into a {{convert|213|mi|order=flip|sp=us|adj=on}} orbit.<ref name="STS-34">{{cite web |url=https://www.nasa.gov/mission_pages/shuttle/shuttlemissions/archives/sts-34.html |title=Mission Archives: STS-34 |publisher=NASA |date=February 18, 2010 |access-date=January 7, 2017 |archive-url=https://web.archive.org/web/20061011184151/https://www.nasa.gov/mission_pages/shuttle/shuttlemissions/archives/sts-34.html |archive-date=October 11, 2006 |url-status=live}}</ref> ''Galileo'' was successfully deployed at 00:15 UTC on October 19.{{sfn|Meltzer|2007|p=78}} Following the IUS burn, the ''Galileo'' spacecraft adopted its configuration for solo flight, and separated from the IUS at 01:06:53 UTC on October 19.<ref name="PDS">{{cite web |title=PDS: Mission Information |publisher=NASA |url=https://pds.nasa.gov/ds-view/pds/viewMissionProfile.jsp?MISSION_NAME=GALILEO |access-date=November 9, 2020 |archive-url=https://web.archive.org/web/20170717152844/https://pds.nasa.gov/ds-view/pds/viewMissionProfile.jsp?MISSION_NAME=GALILEO |archive-date=July 17, 2017 |url-status=live}}</ref> The launch was perfect, and ''Galileo'' was soon headed towards Venus at over {{convert|9000|mph|order=flip|abbr=on}}.<ref>{{cite news |title=Galileo Travels 292,500 Miles Toward Venus |newspaper=The Washington Post |url=https://www.washingtonpost.com/archive/politics/1989/10/20/galileo-travels-292500-miles-toward-venus/0ca00a5a-a443-4cc2-85ac-817b9514941b/ |access-date=November 5, 2020 |archive-url=https://web.archive.org/web/20170828014426/https://www.washingtonpost.com/archive/politics/1989/10/20/galileo-travels-292500-miles-toward-venus/0ca00a5a-a443-4cc2-85ac-817b9514941b/ |archive-date=August 28, 2017 |url-status=live}}</ref> ''Atlantis'' returned to Earth safely on October 23.<ref name="STS-34"/>
+[[File:Galileo Diagram.jpg|thumb|''Galileo''{{'s}} main components]]
+
+==Command and Data Handling (CDH)==
+The CDH subsystem was actively redundant, with two parallel [[System bus|data system buses]] running at all times.{{sfn|Siewiorek|Swarz|1998|p=683}} Each data system bus (a.k.a. string) was composed of the same functional elements, consisting of multiplexers (MUX), high-level modules (HLM), low-level modules (LLM), power converters (PC), bulk memory (BUM), data management subsystem bulk memory (DBUM), timing chains (TC), [[Phase-locked loop|phase locked loops]] (PLL), [[Binary Golay code|Golay]] coders (GC), hardware command decoders (HCD) and critical controllers (CRC).{{sfn|Tomayko|1988|pp=198–199}}
+
+The CDH subsystem was responsible for maintaining the following functions:
+#decoding of uplink commands
+#execution of commands and sequences
+#execution of system-level fault-protection responses
+#collection, processing, and formatting of telemetry data for downlink transmission
+#movement of data between subsystems via a data system bus.{{sfn|Tomayko|1988|pp=193–198}}
+
+The spacecraft was controlled by six [[RCA 1802]] COSMAC [[microprocessor]] [[central processing unit|CPUs]]: four on the spun side and two on the despun side. Each CPU was clocked at about 1.6&nbsp;MHz, and fabricated on [[sapphire]] ([[silicon on sapphire]]), which is a [[radiation hardening|radiation-and static-hardened]] material ideal for spacecraft operation. This 8-bit microprocessor was the first low-power [[CMOS]] processor chip, similar to the [[6502]] that was being built into the [[Apple II]] [[desktop computer]] at that time.<ref name="engineering" />
+
+The Galileo Attitude and Articulation Control System (AACSE) was controlled by two [[Itek]] [[Advanced Technology Airborne Computer]]s (ATAC), built using radiation-hardened [[AMD Am2900|2901s]]. The AACSE could be reprogrammed in flight by sending the new program through the Command and Data Subsystem.{{sfn|Tomayko|1988|pp=198–201}} The attitude control system software was written in the [[HAL/S]] programming language,{{sfn|Tomayko|1988|p=199}} which was also used in the [[Space Shuttle program]].{{sfn|Tomayko|1988|p=110}}
+
+Memory capacity provided by each BUM was 16K of [[RAM]], while the DBUMs each provided 8K of RAM. There were two BUMs and two DBUMs in the CDH subsystem and they all resided on the spun side of the spacecraft. The BUMs and DBUMs provided storage for sequences and contain various buffers for telemetry data and interbus communication. Every HLM and LLM was built up around a single 1802 microprocessor and 32K of RAM (for HLMs) or 16K of RAM (for LLMs). Two HLMs and two LLMs resided on the spun side while two LLMs were on the despun side. Thus, total memory capacity available to the CDH subsystem was 176K of RAM: 144K allocated to the spun side and 32K to the despun side.{{sfn|Tomayko|1988|pp=190–198}}
+Each HLM was responsible for the following functions:
+#uplink command processing
+#maintenance of the spacecraft clock
+#movement of data over the data system bus
+#execution of stored sequences (time-event tables)
+#telemetry control
+#error recovery including system fault-protection monitoring and response.{{sfn|Tomayko|1988|pp=190–198}}
+
+Each LLM was responsible for the following functions:
+#collect and format engineering data from the subsystems
+#provide the capability to issue coded and discrete commands to spacecraft users
+#recognize out-of-tolerance conditions on status inputs
+#perform some system fault-protection functions.{{sfn|Tomayko|1988|pp=190–198}}
+<!-- The HCD received command data from the modulation/demodulation subsystem, decoded these data and transferred them to the HLMs and CRCs. The CRC controlled the configuration of CDH subsystem elements. It also controlled access to the two data system buses by other spacecraft subsystems. In addition, the CRC supplied signals to enable certain critical events (e.g. probe separation). The GCs provided [[Binary Golay code|Golay]] encoding of data via hardware. The TCs and PLLs established timing within the CDH subsystem. -->
+
+==Propulsion==
+[[File:Galileo propulsion module.jpg|thumb|Propulsion module]]
+The propulsion subsystem consisted of a {{cvt|400|N|lbf|adj=on}} main engine and twelve {{cvt|10|N|lbf|adj=on}} thrusters, together with propellant, storage and pressurizing tanks and associated plumbing. The 10&nbsp;N thrusters were mounted in groups of six on two {{convert|2|m|ft|sp=us|adj=on}} booms. The fuel for the system was {{convert|925|kg|lb|abbr=on}} of [[monomethylhydrazine]] and [[nitrogen tetroxide]]. Two separate tanks held another {{convert|7|kg|lb|abbr=on}} of [[helium]] pressurant. The propulsion subsystem was developed and built by [[Messerschmitt-Bölkow-Blohm]] and provided by West Germany, the major international partner in Project ''Galileo''.<ref name="engineering">{{cite web |url=http://www.resa.net/nasa/engineer.htm |title=Galileo Engineering |archive-url=https://web.archive.org/web/20080613233904/http://www.resa.net/nasa/engineer.htm |publisher=RESA |archive-date=June 13, 2008 }}</ref>
+
+==Electrical power==
+At the time, [[solar panel]]s were not practical at Jupiter's distance from the Sun; the spacecraft would have needed a minimum of {{convert|65|m2|sqft|sp=us}} of panels. Chemical batteries would likewise be prohibitively large due to technological limitations. The solution was two [[radioisotope thermoelectric generator]]s (RTGs) which powered the spacecraft through the radioactive decay of [[plutonium-238]]. The heat emitted by this decay was converted into electricity through the solid-state [[Seebeck effect]]. This provided a reliable and long-lasting source of electricity unaffected by the cold environment and high-radiation fields in the Jovian system.<ref name="engineering" /><ref name="RTG">{{cite web |title=What's in an RTG? |publisher=NASA |url=http://www2.jpl.nasa.gov/galileo/messenger/oldmess/RTG.html |access-date=May 15, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20100411024748/http://www2.jpl.nasa.gov/galileo/messenger/oldmess/RTG.html |archive-date=April 11, 2010 }}</ref>
+
+Each [[GPHS-RTG]], mounted on a {{convert|5|m|ft|adj=mid|-long|sp=us}} boom, carried {{convert|7.8|kg|lb}} of {{chem2|^{238}Pu|auto=yes}}. Each RTG contained 18 separate heat source modules, and each module encased four pellets of [[plutonium(IV) oxide]], a [[ceramic]] material resistant to fracturing.<ref name="RTG" /> The plutonium was enriched to about 83.5 percent plutonium-238.{{sfn|Bennett|Hemler|Schock|1994|p=4}} The modules were designed to survive a range of potential accidents: launch vehicle explosion or fire, re-entry into the atmosphere followed by land or water impact, and post-impact situations. An outer covering of [[graphite]] provided protection against the structural, thermal, and eroding environments of a potential re-entry into Earth's atmosphere. Additional graphite components provided impact protection, while [[iridium]] cladding of the RTGs provided post-impact containment.<ref name="RTG" /> The RTGs produced about 570&nbsp;watts at launch. The power output initially decreased at the rate of 0.6&nbsp;watts per month and was 493&nbsp;watts when ''Galileo'' arrived at Jupiter.{{sfn|Taylor|Cheung|Seo|2002|p=86}}
+
+==Telecommunications==
+{{main|Galileo project#High-gain antenna problem}}
+The spacecraft had a large high-gain antenna which failed to deploy during the mission, so the low-gain antenna was used instead, limiting data transfer to slower [[bit rate]]s.<ref name=nasa3/>
+
+==Instruments==
+Scientific instruments to measure fields and particles were mounted on the spinning section of the spacecraft, together with the main [[antenna (radio)|antenna]], power supply, the propulsion module and most of ''Galileo''{{'s}} computers and control electronics. The sixteen instruments, weighing {{convert|118|kg|lb|abbr=on}} altogether, included [[magnetometer]] sensors mounted on an {{convert|11|m|ft|abbr=on}} boom to minimize interference from the spacecraft; a [[plasma (physics)|plasma]] instrument for detecting low-energy charged particles and a plasma-wave detector to study waves generated by the particles; a high-energy particle detector; and a detector of cosmic and Jovian [[dust]]. It also carried the Heavy Ion Counter, an engineering experiment to assess the potentially hazardous charged particle environments the spacecraft flew through, and an [[extreme ultraviolet]] detector associated with the UV spectrometer on the scan platform.<ref name="galileo-arrival" />
+
+The despun section's instruments included the camera system; the [[near infrared]] mapping spectrometer to make multi-spectral images for atmospheric and moon surface chemical analysis; the ultraviolet spectrometer to study gases; and the photopolarimeter-radiometer to measure radiant and reflected energy. The camera system was designed to obtain images of Jupiter's satellites at resolutions 20 to 1,000 times better than [[Voyager program|''Voyager'']]{{'s}} best, because ''Galileo'' flew closer to the planet and its inner moons, and because the more modern [[Charge-coupled device|CCD]] sensor in ''Galileo''{{'s}} camera was more sensitive and had a broader color detection band than the [[vidicon]]s of ''Voyager''.<ref name="galileo-arrival" />
+
+===Despun section===
+
+====Solid-state imager (SSI)====
+[[Image:Galileo Solid- State Imaging.jpg|thumb|Solid-state imager]]
+
+The SSI was an 800-by-800-pixel [[charge-coupled device]] (CCD) camera. The optical portion of the camera was a modified flight spare of the ''[[Voyager program|Voyager]]'' narrow-angle camera; a [[Cassegrain telescope]].<ref>{{cite web |title=Solid-State Imaging (SSI) |publisher=NASA |url=https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=1989-084B-10 |access-date=November 19, 2020 |archive-url=https://web.archive.org/web/20201030140309/https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=1989-084B-10 |archive-date=October 30, 2020 |url-status=live}}</ref> The CCD had radiation shielding a {{convert|10|mm|in|1|abbr=on}} thick layer of [[tantalum]] surrounding the CCD except where the light enters the system. An eight-position filter wheel was used to obtain images at specific wavelengths. The images were then combined electronically on Earth to produce color images. The spectral response of the SSI ranged from about 400 to 1100&nbsp;nm. The SSI weighed {{convert|29.7|kg|lb|abbr=on}} and consumed, on average, 15 watts of power.<ref>{{cite web |url=http://www2.jpl.nasa.gov/galileo/instruments/ssi.html |title=SSI – Solid State Imaging |publisher=NASA |access-date=May 15, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20100701191402/http://www2.jpl.nasa.gov/galileo/instruments/ssi.html |archive-date=July 1, 2010 }}</ref><ref>{{cite web |url=http://www2.jpl.nasa.gov/galileo/sepo/ |title=SSI Imaging Team |publisher=NASA |url-status=dead |archive-url=https://web.archive.org/web/20090802125619/http://www2.jpl.nasa.gov/galileo/sepo/ |archive-date=August 2, 2009 }}</ref>
+
+====Near-infrared mapping spectrometer (NIMS)====
+[[File:Galileo - NIMS photo - nims1.jpg|thumb|left|Near-infrared mapping spectrometer]]
+
+The NIMS instrument was sensitive to 0.7-to-5.2-[[micrometre|micrometer]] wavelength [[infrared]] light, overlapping the wavelength range of the SSI. NIMS used a {{convert|229|mm|in|0|abbr=on}} aperture reflecting telescope. The [[spectrometer]] used a grating to disperse the light collected by the telescope. The dispersed spectrum of light was focused on detectors of [[indium]], [[antimonide]] and [[silicon]]. NIMS weighed {{convert|18|kg|lb|abbr=on}} and used 12 watts of power on average.<ref>{{cite web |url=http://www2.jpl.nasa.gov/galileo/instruments/nims.html |title=NIMS – Near-Infrared Mapping Spectrometer |publisher=NASA  |access-date=May 15, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20100528003812/http://www2.jpl.nasa.gov/galileo/instruments/nims.html |archive-date=May 28, 2010}}</ref><ref>{{cite web |url=http://jumpy.igpp.ucla.edu/~nims/ |publisher=UCLA |title=NIMS Team |archive-url=https://web.archive.org/web/19991010031508/http://jumpy.igpp.ucla.edu/%7Enims/ |archive-date=October 10, 1999 }}</ref>
+
+====Ultraviolet spectrometer / extreme ultraviolet spectrometer (UVS/EUV)====
+[[File:Galileo - UVS photo - uvs1.jpg|thumb|Ultraviolet spectrometer]]
+
+The [[Cassegrain telescope]] of the UVS had a {{convert|250|mm|in|1|abbr=on}} aperture. Both the UVS and EUV instruments used a ruled [[grating]] to disperse light for spectral analysis. Light then passed through an exit slit into [[photomultiplier]] tubes that produced pulses of electrons, which were counted and the results sent to Earth. The UVS was mounted on ''Galileo''{{'s}} scan platform. The EUV was mounted on the spun section. As ''Galileo'' rotated, EUV observed a narrow ribbon of space perpendicular to the spin axis. The two instruments combined weighed about {{convert|9.7|kg|lb|abbr=on}} and used 5.9 watts of power.<ref>{{cite web |url=http://www2.jpl.nasa.gov/galileo/instruments/euv.html |title=EUVS – Extreme Ultraviolet Spectrometer |publisher=NASA  |access-date=May 15, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20100605121337/http://www2.jpl.nasa.gov/galileo/instruments/euv.html |archive-date=June 5, 2010}}</ref><ref>{{cite web |url=http://lasp.colorado.edu/galileo/ |publisher=University of Colorado at Boulder |title=EUV Team |archive-url=https://web.archive.org/web/20100814151709/http://lasp.colorado.edu/galileo/ |archive-date=August 14, 2010}}</ref>
+
+====Photopolarimeter–radiometer (PPR)====
+The PPR had seven radiometry bands. One of these used no filters and observed all incoming radiation, both solar and thermal. Another band allowed only solar radiation through. The difference between the solar-plus-thermal and the solar-only channels gave the total thermal radiation emitted. The PPR also measured in five broadband channels that spanned the spectral range from 17 to 110 micrometers. The radiometer provided data on the temperatures of Jupiter's atmosphere and satellites. The design of the instrument was based on that of an instrument flown on the ''[[Pioneer Venus]]'' spacecraft. A {{convert|100|mm|in|0|abbr=on}} aperture reflecting telescope collected light and directed it to a series of filters, and, from there, measurements were performed by the detectors of the PPR. The PPR weighed {{convert|5.0|kg|lb|abbr=on}} and consumed about 5 watts of power.<ref>{{cite web |url=http://www2.jpl.nasa.gov/galileo/instruments/ppr.html |title=PPR – Photopolarimeter-Radiometer |publisher=NASA |access-date=May 15, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20100614024507/http://www2.jpl.nasa.gov/galileo/instruments/ppr.html |archive-date=June 14, 2010 }}</ref><ref>{{cite web |url=http://www.lowell.edu/users/ppr/ |title=PPR Team |publisher=Lowell Observatory |archive-url=https://web.archive.org/web/20040721081850/http://www.lowell.edu/users/ppr/ |archive-date=July 21, 2004 }}</ref>
+
+===Spun section===
+
+====Dust-detector subsystem (DDS)====
+[[File:Galileo - DDS photo - dds1.jpg|thumb|Dust-detector subsystem]]
+
+The [[Galileo and Ulysses Dust Detectors|dust-detector subsystem (DDS)]] was used to measure the mass, electric charge, and velocity of incoming particles. The masses of dust particles that the DDS could detect go from {{10^|-16}} to {{10^|-7}} grams. The speed of these small particles could be measured over the range of {{convert|1|to|70|km/s|1|sp=us}}. The instrument could measure impact rates from 1 particle per 115 days (10 megaseconds) to 100 particles per second. Such data was used to help determine dust origin and dynamics within the [[magnetosphere]]. The DDS weighed {{convert|4.2|kg|abbr=on}} and used an average of 5.4 watts of power.<ref>{{cite web |url=http://www2.jpl.nasa.gov/galileo/instruments/dds.html |archive-url=https://web.archive.org/web/20100619000004/http://www2.jpl.nasa.gov/galileo/instruments/dds.html |archive-date=June 19, 2010 |title=DDS – Dust Detector Subsystem |publisher=NASA |url-status=dead |access-date=May 15, 2011}}</ref><ref>{{cite web |url=http://www.mpi-hd.mpg.de/dustgroup/galileo/galileo.html |title=Cosmic Dust: Messengers from Distant Worlds |publisher=High Energy Stereoscopic System |access-date=December 10, 2012 |quote=DSI via Stuttgart University |archive-url=https://web.archive.org/web/20070210224655/http://www.mpi-hd.mpg.de/dustgroup/galileo/galileo.html |archive-date=February 10, 2007 |url-status=dead }}</ref>
+
+====Energetic-particles detector (EPD)====
+The energetic-particles detector (EPD) was designed to measure the numbers and energies of ions and electrons whose energies exceeded about {{convert|20|keV|sigfig=2|abbr=on}}. The EPD could also measure the direction of travel of such particles and, in the case of ions, could determine their composition (whether the ion is [[oxygen]] or [[sulfur]], for example). The EPD used silicon solid-state detectors and a [[time-of-flight]] detector system to measure changes in the energetic particle population at Jupiter as a function of position and time. These measurements helped determine how the particles got their energy and how they were transported through Jupiter's magnetosphere. The EPD weighed {{convert|10.5|kg|lb|abbr=on}} and used 10.1 watts of power on average.<ref>{{cite web |url=http://www2.jpl.nasa.gov/galileo/instruments/epd.html |archive-url=https://web.archive.org/web/20100621064711/http://www2.jpl.nasa.gov/galileo/instruments/epd.html |archive-date=June 21, 2010 |title=EPD – Energetic Particles Detector |publisher=NASA |url-status=dead |access-date=May 15, 2011}}</ref><ref>{{cite web |url=http://sd-www.jhuapl.edu/Galileo_EPD/ |access-date=December 5, 2020 |title=Galileo EPD |publisher=Johns Hopkins University Applied Physics Laboratory |archive-url=https://web.archive.org/web/19990116232504/http://sd-www.jhuapl.edu/Galileo_EPD/ |archive-date=January 16, 1999 |url-status=live }}</ref>
+
+====Heavy-ion counter (HIC)====
+[[Image:Galileo Heavy Ion Counter.jpg|thumb|Heavy-ion counter]]
+
+The HIC was, in effect, a repackaged and updated version of some parts of the flight spare of the ''Voyager'' cosmic-ray system. The HIC detected heavy [[ion]]s using stacks of single crystal silicon wafers. The HIC could measure heavy ions with energies as low as {{convert|6|MeV|sigfig=1|abbr=on}} and as high as {{convert|200|MeV|sigfig=2|abbr=on}} per nucleon. This range included all atomic substances between [[carbon]] and [[nickel]]. The HIC and the EUV shared a communications link and, therefore, had to share observing time. The HIC weighed {{convert|8.0|kg|lb|abbr=on}} and used an average of 2.8 watts of power.<ref>{{cite web |url=http://www2.jpl.nasa.gov/galileo/instruments/hic.html |title=HIC – Heavy Ion Counter |publisher=NASA |access-date=May 15, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20100702142209/http://www2.jpl.nasa.gov/galileo/instruments/hic.html |archive-date=July 2, 2010 }}</ref><ref>{{cite web |url=http://www.srl.caltech.edu/galileo/galHIC.html |title=HIC Team |publisher=Caltech |access-date=December 5, 2020 |archive-date=December 2, 2005 |archive-url=https://web.archive.org/web/20051202114030/http://www.srl.caltech.edu/galileo/galHIC.html |url-status=dead }}</ref>
+
+====Magnetometer (MAG)====
+[[File:Galileo - MAD photo - mag1.jpg|thumb|left|Magnetometer (stowed)]]
+
+The [[spacecraft magnetometer|magnetometer]] (MAG) used two sets of three sensors. The three sensors allowed the three orthogonal components of the [[magnetic field]] section to be measured. One set was located at the end of the magnetometer boom and, in that position, was about {{convert|11|m|ft|abbr=on}} from the spin axis of the spacecraft. The second set, designed to detect stronger fields, was {{convert|6.7|m|ft|abbr=on}} from the spin axis. The boom was used to remove the MAG from the immediate vicinity of ''Galileo'' to minimize magnetic effects from the spacecraft. However, not all these effects could be eliminated by distancing the instrument. The rotation of the spacecraft was used to separate natural magnetic fields from engineering-induced fields. Another source of potential error in measurement came from the bending and twisting of the long magnetometer boom. To account for these motions, a calibration coil was mounted rigidly on the spacecraft to generate a reference magnetic field during calibrations. The magnetic field at the surface of the Earth has a strength of about 50,000&nbsp;[[Tesla (unit)|nT]]. At Jupiter, the outboard (11 m) set of sensors could measure magnetic field strengths in the range from ±32 to ±512&nbsp;nT, while the inboard (6.7 m) set was active in the range from ±512 to ±16,384&nbsp;nT. The MAG experiment weighed {{convert|7.0|kg|lb|abbr=on}} and used 3.9 watts of power.<ref>{{cite web |url=http://www2.jpl.nasa.gov/galileo/instruments/mag.html |title=MAG – Magnetometer |publisher=NASA |access-date=May 15, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20100218031649/http://www2.jpl.nasa.gov/galileo/instruments/mag.html |archive-date=February 18, 2010 }}</ref><ref>{{cite web |url=http://www.igpp.ucla.edu/galileo/ |title=MAG Team |publisher=UCLA |archive-url=https://web.archive.org/web/20040721081612/http://www.igpp.ucla.edu/galileo/ |archive-date=July 21, 2004 }}</ref>
+
+====Plasma subsystem (PLS)====
+The PLS used seven fields of view to collect [[Particle radiation|charged particle]]s for energy and mass analysis. These fields of view covered most angles from 0 to 180&nbsp;degrees, fanning out from the spin axis. The rotation of the spacecraft carried each field of view through a full circle. The PLS measured particles in the energy range from {{convert|0.9|to|52000|eV|sigfig=2|abbr=on|lk=on}}. The PLS weighed {{convert|13.2|kg|lb|abbr=on}} and used an average of 10.7 watts of power.<ref>{{cite web |url=http://www2.jpl.nasa.gov/galileo/instruments/pls.html |archive-url=https://web.archive.org/web/20100621070453/http://www2.jpl.nasa.gov/galileo/instruments/pls.html |archive-date=June 21, 2010 |title=PLS – Plasma Subsystem |publisher=NASA |url-status=dead |access-date=May 15, 2011}}</ref><ref>{{cite web |url=http://www-pi.physics.uiowa.edu/www/pls/ |title=PLS Team |publisher=University of Iowa |archive-url=https://web.archive.org/web/20070210105913/http://www-pi.physics.uiowa.edu/www/pls/ |archive-date=February 10, 2007 }}.</ref>
+
+====Plasma-wave subsystem (PWS)====
+[[File:Galileo - PWS photo - pws1.jpg|thumb|Plasma-wave subsystem]]
+
+An electric [[dipole antenna]] was used to study the electric fields of [[plasma (physics)|plasmas]], while two search coil magnetic antennas studied the magnetic fields. The electric dipole antenna was mounted at the tip of the magnetometer boom. The search coil magnetic antennas were mounted on the high-gain antenna feed. Nearly simultaneous measurements of the electric and magnetic field spectrum allowed [[electrostatic wave]]s to be distinguished from [[electromagnetic wave]]s. The PWS weighed {{convert|7.1|kg|lb|abbr=on}} and used an average of 9.8 watts.<ref>{{cite web |url=http://www2.jpl.nasa.gov/galileo/instruments/pws.html |title=PWS – Plasma Wave Subsystem |publisher=NASA |access-date=May 15, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20091213142656/http://www2.jpl.nasa.gov/galileo/instruments/pws.html |archive-date=December 13, 2009}}</ref><ref>{{cite web |url=https://www-pw.physics.uiowa.edu/plasma-wave/galileo/home.html |title=Galileo PWS |publisher=University of Iowa |access-date=December 5, 2020}}</ref>
+
+==''Galileo'' entry probe==
+{{See also|Galileo project#Atmospheric probe}}
+{{Infobox spaceflight
+| name = Galileo Probe
+
+<!--image of the spacecraft/mission-->
+| image         = File:Galileo Probe diagram.jpeg
+| image_caption = Diagram of the atmospheric entry probe's instruments and subsystems
+| image_size    = 300px
+
+<!--Basic details-->
+| mission_type       = [[Atmospheric entry|Atmospheric probe]]
+| operator           = [[NASA]]
+| COSPAR_ID          = {{COSPAR|1989-084E}}
+| SATCAT             = 43337
+| mission_duration   = 61.4 minutes
+| distance_travelled = {{convert|83|e6km|e6mi|abbr=unit}}
+
+<!--Spacecraft properties-->
+| manufacturer = [[Hughes Aircraft Company]]
+| BOL_mass     = {{cvt|340|kg|lb}}
+| payload_mass = {{cvt|29|kg|lb}}
+| dimensions   = <!--body dimensions and solar array span-->
+| power        = 580 watts
+
+<!--Launch details-->
+| launch_date     = {{start-date|October 18, 1989, 16:53:40}}&nbsp;[[UTC]]
+| launch_rocket   = {{OV|104}} <br /> [[STS-34]]/[[Inertial Upper Stage|IUS]]
+| launch_site     = [[Kennedy Space Center|Kennedy]] [[Kennedy Space Center Launch Complex 39|LC-39B]]
+| deployment_from = ''Galileo''
+| deployment_date = July 12, 1995, 03:07 UTC<ref name=galileo-arrival/>
+
+<!--end of mission-->
+| last_contact = December 7, 1995, 23:06:08 UTC
+
+|interplanetary     = 
+ {{Infobox spaceflight/IP
+   |type            = atmospheric
+   |object          = [[Jupiter]]
+   |arrival_date    = December 7, 1995, 22:04:44 UTC
+   |location        = {{coord|6.5|N|4.4|W|globe:Jupiter}}<ref name=nasa2/>
+ }}
+
+}}
+[[File:Descent Module.jpeg|thumb|right|Inner Descent Module of the ''Galileo'' Entry Probe]]
+
+The atmospheric probe was built by [[Hughes Aircraft|Hughes Aircraft Company]]'s Space and Communications Group at its [[El Segundo, California]] plant.{{r|flightglobal1|nasa-19890517}} It weighed {{convert|339|kg}} and was {{convert|86|cm|in|sp=us}} tall.<ref name=galileo-arrival/> 
+
+===Heat shield===
+The scientific instruments were protected from extreme heat and pressure  by a [[heat shield]] during its high-speed journey into the Jovian atmosphere, entering at {{convert|48|km/s|mph|sp=us|abbr=}}.<ref name=gpr/> Temperatures reached around {{cvt|16000|C|F|sigfig=2}}.<ref name=nasa2/> The ablative heat shield was made of [[carbon phenolic]].{{sfn|Milos|1997}} Measuring initially at {{cvt|14.6|cm}} thick on the leading edge and {{cvt|5.4|cm}} on the trailing edge,<ref name="American Institute of Aeronautics and Astronautics1">{{Cite journal |last=Milos |first=F. S. |last2=Chen |first2=Y.-K. |last3=Squire |first3=T. H. |last4=Brewer |first4=R. A. |date=23 May 1999 |title=Analysis of Galileo Probe Heatshield Ablation and Temperature Data |url=https://arc.aiaa.org/doi/10.2514/2.3465 |journal=Journal of Spacecraft and Rockets |publisher=American Institute of Aeronautics and Astronautics |volume=36 |issue=3 |pages=298–306 |doi=10.2514/2.3465 |issn=0022-4650|url-access=subscription }}</ref> after entry the leading edge was {{cvt|5.1|cm}} and the trailing edge was {{cvt|1.04|cm}}.<ref name="American Institute of Aeronautics and Astronautics1" /> NASA built a special laboratory, the Giant Planet Facility, to simulate the heat load, which was similar to the convective and radiative heating experienced by an [[ICBM]] warhead reentering the atmosphere.{{sfn|Laub|Venkatapathy|2003||pp=1–9}}<ref name=nasa1/>
+
+===Batteries===
+The probe's electronics were powered by 13 [[Lithium–sulfur battery|lithium sulfur dioxide batteries]] manufactured by [[Honeywell]]'s Power
+Sources Center in [[Horsham, Pennsylvania]]. Each cell was the size of a [[D battery]] so existing manufacturing tools could be used.{{sfn|Meltzer|2007|p=118}}{{sfn|Hofland|Stofel|Taenaka|1996|p=9}} They provided a nominal power output of about 7.2-ampere hours capacity at a minimal voltage of 28.05 volts.{{sfn|Blagdon|1980|p=83}}
+
+===Scientific instruments===
+The probe included seven instruments for taking data on its plunge into Jupiter:{{sfn|Meltzer|2007|p=122}}<ref name=nssdc1/>
+{| class="wikitable"
+|+ Scientific instruments
+! Instrument !! Function !! Mass !! Power consumption !! Principal investigator !! Organizations
+|-
+| Atmospheric structure instrument || Measuring temperature, pressure and deceleration || {{cvt|4.1|kg|lb}} || 6.3 W || Alvin Seiff || [[Ames Research Center]] and [[San Jose State University]] Foundation
+|-
+| [[Quadrupole mass analyzer|Neutral mass spectrometer]] || Analyze the gas composition of the atmosphere || {{cvt|13|kg|lb}} || 29 W || Hasso Niemann || [[Goddard Space Flight Center]]
+|-
+| Helium Abundance Detector || An [[interferometer]] supporting atmospheric composition studies || {{cvt|1.4|kg|lb}} || 1.1 W  || Ulf von Zahn || [[University of Bonn]], [[University of Rostock]]
+|-
+| [[Nephelometer]] || Cloud location and cloud-particle observations || {{cvt|4.8|kg|lb}} || 14 W || Boris Ragent || [[Ames Research Center]] and [[San Jose State University]] Foundation
+|-
+| Net-flux [[radiometer]] || Measuring the difference between upward and downward [[radiant flux]] at each altitude || {{convert|3.0|kg|abbr=on}} || 7.0 W || L. Sromovsky || [[University of Wisconsin]]
+|-
+| [[Lightning]] and radio emission detector and energetic particles instrument || Measuring light and radio emissions associated with lightning, and fluxes of [[protons]], [[electrons]], [[alpha particles]] and heavy [[ions]] || {{cvt|2.7|kg|lb}} || 2.3 W || Louis Lanzerotti || [[Bell Laboratories]], [[University of Florida]] and Federal Republic of Germany
+|-
+| Radio equipment || Measuring wind speeds and atmospheric absorption || || || David Atkinson || University of Idaho
+|}
+
+In addition, the probe's heat shield contained instrumentation to measure [[ablation]] during descent.{{sfn|Milos|1997|pp=705–713}}
+
+==Termination==
+Lacking the fuel to escape Jupiter's gravity well, at the end of ''Galileo''{{'s}} life, the main spacecraft was [[Deliberate crash landings on extraterrestrial bodies|deliberately crashed]] into Jupiter on September 21, 2003, to prevent [[Interplanetary contamination|forward contamination]] of possible life of Jupiter's moon [[Europa (moon)|Europa]].<ref name=universetoday1/>
+
+==Names==
+The Galileo Probe had [[COSPAR designation|COSPAR]] ID 1989-084E while the orbiter had id 1989-084B.{{sfn|Badescu|Zacny|2018|p=836}} Names for the spacecraft include ''Galileo Probe'' or ''Jupiter Entry Probe'' abbreviated JEP.{{sfn|Ritter|Mazoue|Santovincenzo|Atzei|2006|p=6}} The related COSPAR IDs of the Galileo mission were:<ref name=spacelaunch_1989-084/>
+*1989-084A  STS 34
+*1989-084B  ''Galileo''
+*1989-084C [[Inertial Upper Stage|IUS]] (Orbus 21)
+*1989-084D IUS (Orbus 6E)
+*1989-084E  ''Galileo'' Probe
+{{clear right}}
+
+==See also==
+* [[Exploration of Jupiter]]
+* [[List of missions to the outer planets]]
+** [[Europa Clipper]]
+** [[Juno (spacecraft)]]
+** [[Jupiter Icy Moons Explorer]]
+* [[Atmosphere of Jupiter]]
+* [[List of spacecraft powered by non-rechargeable batteries]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name="flightglobal1">{{cite web
+| title= Hughes Science/Scope Press Release and Advertisement
+| url= http://www.flightglobal.com/pdfarchive/view/1989/1989%20-%200347.html
+| website= FlightGlobal.com
+| access-date= 15 May 2011
+| archive-date= 12 January 2012
+| archive-url= https://web.archive.org/web/20120112141851/http://www.flightglobal.com/pdfarchive/view/1989/1989%20-%200347.html
+| url-status= dead }}
+</ref>
+
+<ref name="gpr">{{cite web
+| author1= D. Isbell
+| author2= D. Morse
+| url= http://www2.jpl.nasa.gov/sl9/gll38.html
+| title= Galileo Probe Science Results
+| publisher= [[NASA]] / [[Jet Propulsion Laboratory|JPL]]
+| date= 22 January 1996
+| access-date= 4 March 2016
+| archive-date= 28 January 2016
+| archive-url= https://web.archive.org/web/20160128112726/http://www2.jpl.nasa.gov/sl9/gll38.html
+| url-status= dead }}
+</ref>
+
+<ref name="nasa1">{{cite web
+| author1= Bernard Laub
+| url= http://asm.arc.nasa.gov/full_text.html?type=materials&id=1 
+| title= Development of New Ablative Thermal Protection Systems (TPS) 
+| publisher= [[NASA]] / [[Ames Research Center|Ames]]
+| date= 19 October 2004
+| access-date= 12 December 2006
+| archive-date= 19 October 2006
+| archive-url= https://web.archive.org/web/20061019034219/http://asm.arc.nasa.gov/full_text.html?type=materials&id=1
+| url-status= dead }}
+</ref>
+
+<ref name="nasa2">{{cite web
+| title= Galileo Jupiter Atmospheric Probe
+| url= https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe/
+| website= science.nasa.gov
+| date= December 2017
+| publisher= [[NASA]]
+| access-date= 20 August 2024
+| archive-url= https://web.archive.org/web/20240819221318/https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe/
+| archive-date= August 19, 2024
+| url-status= live }}</ref>
+
+<ref name="nasa3">{{cite web 
+| url= http://www2.jpl.nasa.gov/galileo/faqhga.html
+| title= ''Galileo'' FAQ – ''Galileo''{{'s}} Antennas 
+| website= jpl.nasa.gov
+| publisher= [[NASA]] / [[Jet Propulsion Laboratory|JPL]]
+| access-date= 15 May 2011
+| archive-date= 28 May 2010
+| archive-url= https://web.archive.org/web/20100528014039/http://www2.jpl.nasa.gov/galileo/faqhga.html
+| url-status= dead }}
+</ref>
+
+<ref name="nasa4">{{cite web
+| title= Jupiter: Facts – NASA Science
+| website= science.nasa.gov
+| date= October 5, 2017
+| publisher= [[NASA]]
+| url= https://science.nasa.gov/jupiter/jupiter-facts/
+| access-date= 27 October 2020 }}
+</ref>
+
+<ref name="nasa5">{{cite web
+| publisher= [[NASA]]
+| title= NASA's 50 Year Men and Women
+| url= https://www.nasa.gov/50th/50th_magazine/50yearsEmployees.html
+| access-date= 28 October 2020
+| archive-date= 19 March 2010
+| archive-url= https://web.archive.org/web/20100319002842/https://www.nasa.gov/50th/50th_magazine/50yearsEmployees.html
+| url-status= dead }}
+</ref>
+
+<ref name="nasa-19890517">{{cite press release
+| title= Galileo Arrives at Kennedy Space Center
+| website= jpl.nasa.gov
+| publisher= [[NASA]] / [[Jet Propulsion Laboratory|JPL]]
+| url= https://www.jpl.nasa.gov/news/galileo-arrives-at-kennedy-space-center
+| date= 17 May 1989
+| access-date= 6 March 2021
+| archive-url= https://web.archive.org/web/20211205001105/https://www.jpl.nasa.gov/news/galileo-arrives-at-kennedy-space-center
+| archive-date= December 5, 2021
+| url-status= live }}</ref>
+
+<ref name="nssdc1">{{cite web
+| title= Experiments on Galileo Probe
+| url= https://nssdc.gsfc.nasa.gov/nmc/spacecraft/displayExperiment.action?spacecraftId=1989-084E
+| website= nssdc.gsfc.nasa.gov
+| publisher= [[NASA]]
+| access-date= 18 January 2009
+| archive-url= https://web.archive.org/web/20240806052512/https://nssdc.gsfc.nasa.gov/nmc/spacecraft/displayExperiment.action?spacecraftId=1989-084E
+| archive-date= August 6, 2024
+| url-status= live }}</ref>
+
+<ref name="spacelaunch_1989-084">{{Cite web
+| url= https://www.lib.cas.cz/space.40/1989/084.HTM
+| title= Space Launch 1989-084
+| website= lib.cas.cz
+| publisher= Knihovna Akademie věd ČR
+| access-date= 3 December 2018
+| language= cs
+| archive-url= https://web.archive.org/web/20080509002525/https://www.lib.cas.cz/space.40/1989/084.HTM
+| archive-date= May 9, 2008
+| url-status= live }}</ref>
+
+<ref name="universetoday1">{{cite web
+| author1= Fraser Cain
+| url= https://www.universetoday.com/8884/galileo-plunges-into-jupiter/
+| title= Galileo Plunges Into Jupiter
+| work= Universe Today
+| date= 22 September 2003
+| access-date= 10 February 2022
+| archive-url= https://web.archive.org/web/20130531095250/https://www.universetoday.com/8884/galileo-plunges-into-jupiter/
+| archive-date= May 31, 2013
+| url-status= live }}</ref>
+
+}}
+
+=== Bibliography ===
+{{refbegin|30em}}
+* {{cite book |last1=Badescu |first1=Viorel |last2=Zacny |first2=Kris |title=Outer Solar System: Prospective Energy and Material Resources |date=2018 |publisher=Springer |isbn=978-3-319-73845-1 |oclc=1042249198}}
+* {{cite conference |last=Blagdon |first=L. |contribution=Galileo Lithium SO<sub>2</sub> |pages=83–95 |location=Goddard Space Flight Center |title=The 1979 Goddard Space Flight Center Battery Workshop |year=1980 |publisher=NASA |url=https://ntrs.nasa.gov/api/citations/19800012343/downloads/19800012343.pdf |access-date=March 7, 2021 }}
+* {{cite journal |last1=Beyer |first2=R. C. |last2=O'Connor |first3=D. J. |last3=Mudgway |title=Galileo Early Cruise, Including Venus, First Earth, and Gaspra Encounters |journal=The Telecommunications and Data Acquisition Report |first1=P. E. |pages=265–281 |date=May 15, 1992 |id=TDA Progress Report 42-109 |url=http://ipnpr.jpl.nasa.gov/progress_report/42-109/109T.PDF |access-date=March 6, 2021 |archive-url=https://web.archive.org/web/20210125143531/https://ipnpr.jpl.nasa.gov/progress_report/42-109/109T.PDF |archive-date=January 25, 2021 |url-status=live }}
+* {{cite conference |last1=Bennett |first1=Gary L. |last2=Hemler |first2=Richard J. |last3=Schock |first3=Alfred |title=Development and Use of the Galileo and Ulysses Power Sources |conference=45th Congress of the International Astronautical Federation |date=October 9–14, 1994 |location=Jerusalem, Israel |url=https://www.osti.gov/servlets/purl/1033366 |access-date=December 7, 2020 }}
+* {{cite book |last1=Dawson |first1=Virginia |first2=Mark |last2=Bowles |title=Taming Liquid Hydrogen: The Centaur Upper Stage Rocket |series=The NASA History Series |id=SP-4230 |url=https://history.nasa.gov/SP-4230.pdf |location=Washington, DC |year=2004 |publisher=NASA |access-date=October 1, 2020 |archive-url=https://web.archive.org/web/20051213230519/https://history.nasa.gov/SP-4230.pdf |archive-date=December 13, 2005 |url-status=live }}
+* {{cite conference |last1=Hofland |first1=L. M. |first2=E. J. |last2=Stofel |first3=R. K. |last3=Taenaka |contribution=Galileo Probe Lithium-Sulfur Dioxide Cell Life Testing |title=Proceedings of 11th Annual Battery Conference on Applications and Advances |location=Long Beach, California |year=1996 |pages=9–14 |doi=10.1109/BCAA.1996.484963 |isbn=0-7803-2994-5 }}
+* {{cite conference |last1=Laub |first1=B. |last2=Venkatapathy |first2=E. |contribution=Thermal Protection System Technology and Facility Needs for Demanding Future Planetary Missions |title=International Workshop on Planetary Probe Atmospheric Entry and Descent Trajectory Analysis and Science |location=Lisbon, Portugal |pages=1–9 |date=October 6–9, 2003 |publisher=University of Idaho |url=http://www.mrc.uidaho.edu/entryws/presentations/Papers/laub_tps.pdf |access-date=December 12, 2006 |url-status=dead |archive-url=https://web.archive.org/web/20070108095028/http://www.mrc.uidaho.edu/entryws/presentations/Papers/laub_tps.pdf |archive-date=January 8, 2007 }}
+* {{cite book |last=Meltzer |first=Michael |title=Mission to Jupiter: A History of the ''Galileo'' Project |year=2007 |id=SP-4231 |series=The NASA History Series |publisher=NASA |location=Washington, DC |oclc=124150579 |url=https://history.nasa.gov/sp4231.pdf |access-date=January 19, 2021 |archive-url=https://web.archive.org/web/20170214204726/https://history.nasa.gov/sp4231.pdf |archive-date=February 14, 2017 |url-status=live }}
+* {{cite journal |last=Milos |first=Frank S. |journal=Journal of Spacecraft and Rockets |issn=1533-6794 |year=1997 |doi=10.2514/2.3293 |title=Galileo Probe Heat Shield Ablation Experiment |volume=34 |issue=6 |pages=705–713 |bibcode=1997JSpRo..34..705M |url=https://zenodo.org/record/1235941 |archive-url=https://web.archive.org/web/20200119230512/https://zenodo.org/record/1235941 |archive-date=January 19, 2020 |access-date=March 9, 2021 |url-status=live }}
+* {{cite journal |last1 = Ritter |first1 = H. |last2 = Mazoue |first2 = F. |last3 = Santovincenzo |first3 = A. |last4 = Atzei |first4 = A.|title = Jupiter Entry Probe Feasibility Study from the ESTEC CDF Team: Heat Flux Evaluation & TPS Definition |journal = Thermal Protection Systems and Hot Structures |volume = 631 |pages = 6 |year = 2006|bibcode = 2006ESASP.631E...6R }}
+* {{cite book |last1=Siddiqi |first1=Asif A. |author-link=Asif Azam Siddiqi |title=Beyond Earth: A Chronicle of Deep Space Exploration, 1958–2016 |lccn=2017059404 |isbn=978-1-62683-042-4 |publisher=NASA History Program Office |edition=second |year=2018 |id=SP-4041 |series=The NASA History Series |location=Washington, DC |url=https://www.nasa.gov/sites/default/files/atoms/files/beyond-earth-tagged.pdf |access-date=October 29, 2020 |ref=none |archive-url=https://web.archive.org/web/20190424211923/https://www.nasa.gov/sites/default/files/atoms/files/beyond-earth-tagged.pdf |archive-date=April 24, 2019 |url-status=live }}
+* {{cite book |last1=Siewiorek |first1=Daniel |last2=Swarz |first2=Robert S. |title=Reliable Computer Systems |url=https://archive.org/details/reliablecomputer00siew |date=1998 |publisher=A K Peters |location=Natick, Massachusetts |isbn=1-56881-092-X |oclc=245700546 }}
+* {{cite book |last1=Taylor |first1=Jim |last2=Cheung |first2=Kar-Ming |last3=Seo |first3=Dongae |title=Galileo Telecommunications |series=DESCANSO Design and Performance Summary Series |publisher=NASA |location=Washington, DC |date=July 2002 |url=http://descanso.jpl.nasa.gov/DPSummary/Descanso5--Galileo_new.pdf |access-date=November 15, 2020 |archive-url=https://web.archive.org/web/20200920210410/https://descanso.jpl.nasa.gov/DPSummary/Descanso5--Galileo_new.pdf |archive-date=September 20, 2020 |url-status=live }}
+* {{cite report |last=Tomayko |first=James E. |title=Computers in Spaceflight: The NASA Experience |publisher=NASA History Office |date=March 1988 |url=https://ntrs.nasa.gov/api/citations/19880069935/downloads/19880069935.pdf |access-date=October 29, 2020 |archive-date=February 12, 2024 |archive-url=https://web.archive.org/web/20240212194455/https://ntrs.nasa.gov/api/citations/19880069935/downloads/19880069935.pdf |url-status=dead }}
+{{refend}}
+
+==External links==
+{{Commons category|Galileo mission}}
+* [https://web.archive.org/web/20151114055422/http://solarsystem.nasa.gov/missions/Galileo ''Galileo'' mission site] by NASA's Solar System Exploration
+* [https://web.archive.org/web/20041103173530/http://solarsystem.nasa.gov/galileo/ ''Galileo'' legacy site] by NASA's Solar System Exploration
+* [http://rpif.asu.edu/Galileo/ ''Galileo'' Satellite Image Mosaics] {{Webarchive|url=https://web.archive.org/web/20160602170837/http://rpif.asu.edu/Galileo/ |date=June 2, 2016 }} by Arizona State University
+* [https://www.flickr.com/photos/kevinmgill/albums/72157651267182078 Galileo image album] by Kevin M. Gill
+* [http://nssdc.gsfc.nasa.gov/planetary/text/gal_probe_new_results.txt Early probe results report]
+* [https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1989-084E ''Galileo'' Probe] NASA Space Science Data Coordinated Archive
+
+{{Solar System probes}}
+{{Jupiter spacecraft}}
+{{Venus spacecraft}}
+{{Jet Propulsion Laboratory}}
+{{Orbital launches in 1989}}
+{{Galileo Galilei}}
+{{Portal bar|Astronomy|Stars|Spaceflight|Outer space|Solar System}}
+{{Authority control}}
+{{Use mdy dates|date=November 2022}}
+{{Use American English|date=March 2018}}
+
+{{DEFAULTSORT:Galileo (Spacecraft)}}
+
+[[Category:Galileo program| spacecraft]]
+[[Category:Spacecraft launched by the Space Shuttle]]
+[[Category:Spacecraft launched in 1989]]
+[[Category:Destroyed space probes]]
+[[Category:Galileo Galilei]]
+[[Category:Nuclear-powered robots]]
+[[Category:Extraterrestrial atmosphere entry]]
+[[Category:Attached spacecraft]]
+[[Category:Lunar flybys]]
+[[Category:Earth flybys]]
+[[Category:Jet Propulsion Laboratory space probes]]
+[[Category:NASA space probes]]
+[[Category:Missions to Europa (moon)]]
+[[Category:Missions to Jupiter]]
+[[Category:Venus flybys]]
+[[Category:NASA missions to Venus]]
+[[Category:Extraterrestrial orbiters]]

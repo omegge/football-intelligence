@@ -1,0 +1,112 @@
+{{Short description|First version of the Soyuz launch vehicle}}
+{{about|the original Soyuz rocket|later derivatives|Soyuz (rocket family)}}
+{{Use dmy dates|date=April 2020}}
+{{Infobox Rocket
+|image   =  Expedition 51 Rollout (NHQ201704170027).jpg
+|caption =  A later variant of the Soyuz rocket being rolled out to the launch pad at the [[Baikonur Cosmodrome]] in [[Kazakhstan]].
+|name           = Soyuz (11A511)
+|function       = [[Medium-lift launch vehicle]]
+|manufacturer   = [[OKB-1]]
+|country-origin = [[Soviet Union]]
+|height         = {{cvt|50.7|m|ftin}}
+|diameter       = {{cvt|10.3|m|ftin}}
+|mass           = {{cvt|308000|kg}}
+|stages         = 3
+|capacities     = 
+  {{Infobox Rocket/Payload
+  |location     = [[Low Earth orbit|LEO]]
+  |mass         = {{cvt|6450|kg}}
+  }}
+|family         = [[R-7 (rocket family)|R-7]] ([[Soyuz (rocket family)|Soyuz]])
+|derivatives    = {{Unbulleted list|[[Soyuz-L]]|[[Soyuz-M]]|[[Soyuz-U]]}}
+|status         = Retired
+|sites          = [[Baikonur Cosmodrome|Baikonur]], Sites [[Gagarin's Start|1/5]] & [[Baikonur Cosmodrome Site 31|31/6]]
+|launches       = 32<ref name=gunter>{{cite web |url=https://space.skyrocket.de/doc_lau_det/soyuz.htm |title=Soyuz (11A511) |work=Gunter's space page |first=Gunter |last=Krebs |access-date=6 May 2016}}</ref>
+|success        = 30
+|fail           = 2 ([[Soyuz 7K-OK No.1]] & [[Soyuz 18a]])
+|first          = 28 November 1966 ([[Kosmos 133]])
+|last           = 14 October 1976 ([[Soyuz 23]])
+|payloads       = [[Soyuz (spacecraft)|Soyuz]]
+|stagedata      =
+  {{Infobox Rocket/Stage
+  | type          = booster
+  | diff          = First stage
+  | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.}}
+  | number        = 4
+  | engines       = 1 × [[RD-107]]MM
+  | thrust        = {{ubl
+    | {{abbr|SL|at sea level}}: {{cvt|755.14|kN}}
+    | {{abbr|vac|in vacuum}}: {{cvt|921.86|kN}}
+    }}
+  | SI            = {{ubl
+    | {{abbr|SL|at sea level}}: {{cvt|257|isp}}
+    | {{abbr|vac|in vacuum}}: {{cvt|314|isp}}
+    }}
+  | burntime      = 118 seconds
+  | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Second
+  | type          = stage
+  | diff          = core
+  | name          = Block A
+  | engines       = 1 × [[RD-108]]MM
+  | thrust        = {{ubl
+    | {{abbr|SL|at sea level}}: {{cvt|676.68|kN}}
+    | {{abbr|vac|in vacuum}}: {{cvt|833.60|kN}}
+    }}
+  | SI            = {{ubl
+    | {{abbr|SL|at sea level}}: {{cvt|253|isp}}
+    | {{abbr|vac|in vacuum}}: {{cvt|316|isp}}
+    }}
+  | burntime      = 292 seconds
+  | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Third
+  | type          = stage
+  | name          = Block I{{efn|This is a transliteration of the tenth letter of the Cyrillic alphabet (И), which also carries the numerical value 10 in [[Cyrillic numerals]]. A [[sense-for-sense translation]] would use a [[Roman numeral]], 'Block X'.}}
+  | length        = 
+  | diameter      = 
+  | empty         = 
+  | gross         = 
+  | propmass      = 
+  | engines       = 1 × [[RD-0110]]
+  | thrust        = {{cvt|294|kN}}
+  | SI            = {{cvt|330|isp}}
+  | burntime      = 246 seconds
+  | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+  }}
+}}
+
+The '''Soyuz''' ({{langx|ru|Союз}}, meaning "union", [[GRAU index]] '''11A511''', [[Sheldon names|Sheldon]]: '''A-2''', [[NATO reporting name#US Department of Defense variations|DoD]]: '''SL-4''')<ref>{{Cite web |title=Western Designations of Soviet/Russian and Chinese Military Aircraft and Missiles |url=https://www.designation-systems.net/non-us/wdrc.html |access-date=2026-07-29 |website=www.designation-systems.net}}</ref> was a [[Soviet Union|Soviet]] [[expendable launch system|expendable]] [[carrier rocket]] designed in the 1960s by [[OKB-1]] and manufactured by [[State Aviation Plant No. 1]] in [[Samara, Russia|Kuybyshev, Soviet Union]]. It was commissioned to launch [[Soyuz (spacecraft)|Soyuz spacecraft]] as part of the [[Soyuz programme|Soviet human spaceflight program]], first with eight uncrewed test flights, followed by the first 19 [[human spaceflight|crewed]] launches.<ref name=gunter /> The original Soyuz also propelled four test flights of the improved [[Soyuz 7K-T]] capsule between 1972 and 1974. It flew 30 successful missions over ten years and suffered two failures.<ref name=gunter />
+
+The Soyuz 11A511 type, a member of the [[R-7 (rocket family)|R-7]] family of rockets, first flew in 1966 and was an attempt to standardize the R-7 family and get rid of the variety of models that existed up to that point. It was basically a Molniya 8K78M without the Blok L stage. It featured the 8D74M RD-107 and the RD-110 engines from the 8K78M,<ref>[https://www.youtube.com/watch?v=g88x7bGnpWQ&t=25m40s The Great Soviet Cosmonaut Conspiracy – Soyuz Conspiracy – Timeline]</ref> The new, uprated core stage and strap-ons became standard for all R-7 derived launch vehicles to replace the numerous older variants in use. The RD-0110 engine had been introduced on the 8K78M booster in 1964 and was also used in 11A511s due to its enhanced performance, while Voskhod boosters continued using the less powerful RD-0107.<ref>{{cite web |url=http://www.samspace.ru/ENG/RN/ser_souz.htm |title="Soyuz" – series launch vehicles |publisher=Samara Space Centre |url-status=dead |archive-url=https://web.archive.org/web/20120207031915/http://www.samspace.ru/ENG/RN/ser_souz.htm |archive-date=7 February 2012}}</ref>
+
+The AVD malfunction detection system, variants of which are a standard component of all Soviet/Russian SLVs, would issue an automatic shutdown command to the booster if operating parameters such as electrical power, engine performance, or flight trajectory deviated from normal, and on manned launches also activate the Launch Escape System. This would prevent a malfunctioning launch vehicle from flying around erratically and ensure it fell to the ground and impacted in a predictable location. The AVD on the 11A511 was blocked from operating until T+8 seconds to ensure the booster's systems had stabilized and entered mainstage operation, but the actual shutdown command was not transmitted until T+20 seconds to prevent the booster from falling back on the pad. Nonetheless, several launches failed over the years due to problems with the AVD itself, which issued erroneous shutdown commands.
+
+Starting in 1973, the original Soyuz rocket was gradually superseded by the [[Soyuz-U]] type. It became the world's most prolific launcher, flying hundreds of missions over 43 years until its retirement in 2017. Other direct variants were [[Soyuz-L]] for [[low Earth orbit]] tests of the [[LK (spacecraft)|LK lunar lander]] (three flights) and [[Soyuz-M]] built for a quickly abandoned [[Military Soyuz|military spacecraft]] and used for [[Zenit-4|reconnaissance satellites]] instead (eight flights).
+
+The aborted [[Soyuz 18-1]] launch in 1975 was the final crewed flight of the 11A511, and as it occurred shortly before the [[Apollo–Soyuz Test Project|ASTP mission]], the United States requested that the Soviets provide details about this failure. They stated that Soyuz 19 would be using the newer 11A5511U booster model (i.e. [[Soyuz-U]]), so the Soyuz 18-1 malfunction had no bearing on it.
+
+Soyuz rockets were assembled horizontally in the MIK Building at the launch site. The rocket was then rolled out, and erected on the launch pad.<ref>{{cite news|title=Soyuz 2-1b launches latest GLONASS-M spacecraft|author1=William Graham |author2=Chris Bergin |date=March 16, 2020|url=https://www.nasaspaceflight.com/2020/03/soyuz-2-1b-glonass-m-spacecraft/|website=nasaspaceflight.com|access-date=March 19, 2023}}</ref>
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{Reflist}}
+
+{{Commons category|Soyuz 11A511}}
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+{{R-7 rockets}}
+{{Soyuz}}
+
+[[Category:1966 in spaceflight]]
+[[Category:1976 in spaceflight]]
+[[Category:R-7 (rocket family)]]
+[[Category:Soyuz programme]]
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:Vehicles introduced in 1966]]

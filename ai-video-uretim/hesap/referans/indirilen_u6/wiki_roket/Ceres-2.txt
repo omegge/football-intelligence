@@ -1,0 +1,128 @@
+{{Short description|Chinese launch vehicle}}
+{{redirect-distinguish|Ceres 2|1 Ceres}}
+{{Infobox Rocket|name=Ceres-2|manufacturer=[[Galactic Energy]]|country-origin=[[China]]|capacities={{Infobox Rocket/Payload
+  | location     = [[Low Earth orbit]]
+  | kilos        = {{cvt|1600|kg}} (<small>500&nbsp;km LEO</small>)
+}}|height=|diameter={{cvt|3.35|m}}|mass=|stages=4|status=Active|launches=2|success=1|fail=1|partial=|first=17 January 2026|last=6 November 2026|comparable=[[Kuaizhou|kuaizhou-11]], [[Jielong 3]], [[Lijian-1]]|stagedata={{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = First
+  |name       = 
+  |engines    = 1 [[solid rocket|Solid]]
+  |thrust     = 
+  |burntime   = 
+  |fuel       = [[Solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = Second
+  |name       = 
+  |engines    = 1 [[solid rocket|Solid]]
+  |thrust     = 
+  |burntime   = 
+  |fuel       = [[Solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = Third
+  |name       = 
+  |engines    = 1 [[solid rocket|Solid]]
+  |thrust     = 
+  |burntime   = 
+  |fuel       = [[Solid rocket|Solid]]
+  }}
+
+  {{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = Fourth
+  |name       = Advanced liquid upper stage
+  |thrust     = 
+  |burntime   = 
+  }}|upright=0.8|sites=[[Jiuquan Satellite Launch Center|JSLC]]}}
+
+'''Ceres-2''' ({{zh|c=谷神星二号|p=Gǔshénxīng Er-hào|l=Ceres-2}}), is a four-stage rocket manufactured and operated by [[Galactic Energy]], the first three stages use [[solid-propellant rocket]] motors and the final stage uses a [[hydrazine]] propulsion system. The rocket has a diameter of 3.35 metres and it can deliver 1,600&nbsp;kg (880&nbsp;lb) to a 500&nbsp;km [[low Earth orbit]], or 1,300&nbsp;kg to a 500&nbsp;km [[Sun-synchronous orbit]]. Ceres-2 is a development from the earlier and smaller [[Ceres-1]] launcher.<ref name="Krebs" /><ref name = "AJ-20250102" />
+
+The first launch of Ceres-2 on 17 January 2026 failed to reach orbit; however the second launch on 6 November 2026 was successful.<ref name = "XH-06112026" />
+
+
+== Launch statistics summary ==
+{{ #invoke:Chart | bar chart
+| height = 300
+| width = 700
+| stack = 1
+<!-- years 2026    27   28   -->
+| group 1 =  1:  0:  0  <!-- Failure -->
+| group 2 =  0:  0:  0  <!-- Partial fail -->
+| group 3 =  1:  0:  0  <!-- Success -->
+| group 4 =  0:  0:  0  <!-- Planned -->
+
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 2026:'27:'28
+}}
+
+== Launches ==
+{{sticky header}}
+{| class="wikitable sticky-header"
+!Rocket & Serial
+!Date
+!Payload
+!Orbit
+!Launch site
+!Outcome
+!Remarks
+
+|-
+| Ceres-2 Y1
+| 17 January 2026
+| unknown
+| [[Sun-synchronous orbit|SSO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Failure}}
+| First flight of Ceres-2.
+
+|-
+| Ceres-2 Y3
+| 6 November 2026<br />23:37<ref name = "XH-06112026" />
+| Guanlan, Yunyao-1 28,<br />North University of China No. 1,<br />Juntian-1 06A
+| [[Sun-synchronous orbit|SSO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+| First successful flight of Ceres-2.
+
+|}
+
+== References ==
+{{Portal|Spaceflight|China}}
+{{Reflist|refs=
+
+<ref name="Krebs">{{cite web
+| title = Ceres 2
+| author = Gunter Krebs
+| url = https://nextspaceflight.com/rockets/316/
+| website = nextspaceflight.com
+| access-date = 6 November 2026}}
+</ref>
+
+<ref name = "AJ-20250102">{{cite web
+| title = China to debut new Long March and commercial rockets in 2025
+| author= Andrew Jones
+| date = 2 January 2025
+| publisher = SpaceNews.com
+| url = https://spacenews.com/china-to-debut-new-long-march-and-commercial-rockets-in-2025/
+| access-date = 6 November 2026}}
+</ref>
+
+<ref name = "XH-06112026">{{cite web
+| last1=李
+| first1=国利
+| last2=崔
+| first2=婉莹
+| url=https://www.news.cn/politics/20261107/3f897b1ee13d465a920b71111fe18d3d/c.html
+| title=谷神星二号遥三运载火箭发射成功
+| publisher=XINHUAnet.com
+| date=6 November 2026
+| access-date=6 November 2026}}
+</ref>
+
+}}

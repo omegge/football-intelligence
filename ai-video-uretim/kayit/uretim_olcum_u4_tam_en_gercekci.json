@@ -1,0 +1,351 @@
+{
+ "asamalar": [
+  {
+   "asama": "tts",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 0
+  },
+  {
+   "asama": "tts_kalite_kapisi",
+   "duvar_sn": 2.3,
+   "cpu_sn": 2.5,
+   "tepe_rss_mb_cocuk": 94
+  },
+  {
+   "asama": "zamanlama_ve_birlestirme",
+   "duvar_sn": 5.0,
+   "cpu_sn": 5.1,
+   "tepe_rss_mb_cocuk": 395
+  },
+  {
+   "asama": "whisper_hizalama",
+   "duvar_sn": 160.7,
+   "cpu_sn": 346.9,
+   "tepe_rss_mb_cocuk": 2486
+  },
+  {
+   "asama": "altyazi_esleme",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 2486
+  },
+  {
+   "asama": "muzik_sfx",
+   "duvar_sn": 66.0,
+   "cpu_sn": 65.6,
+   "tepe_rss_mb_cocuk": 2486
+  },
+  {
+   "asama": "miks_loudness",
+   "duvar_sn": 65.1,
+   "cpu_sn": 65.7,
+   "tepe_rss_mb_cocuk": 4062
+  },
+  {
+   "asama": "render",
+   "duvar_sn": 1689.2,
+   "cpu_sn": 945.9,
+   "tepe_rss_mb_cocuk": 4062
+  },
+  {
+   "asama": "mux",
+   "duvar_sn": 28.7,
+   "cpu_sn": 29.2,
+   "tepe_rss_mb_cocuk": 4062
+  }
+ ],
+ "kimlik": "u4_tam_en",
+ "dil": "en",
+ "motor": "kokoro",
+ "ses": "bm_lewis",
+ "basla": "2026-12-05T00:01:10",
+ "tts_kalite": {
+  "kanca": [
+   {
+    "cumle": "The Sun just vanished. Its light, its gr",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.042,
+      "duyulan": "The sun just vanished. It's light, it's gravity, all of it gone in an instant, and for 8 minutes and 19 seconds nobody on earth would notice. In the next 15 minutes, we'll follow what happens next from the first second to the eighth year. Where earth goes, how fast it cools, what freezes first and what never freezes at all. Every number is calculated from real data and labeled, so you always know how far to trust it."
+     }
+    ]
+   }
+  ],
+  "kurallar": [
+   {
+    "cumle": "First, the rules. A star cannot simply d",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "First, the rules. A star cannot simply disappear. Its mass and energy would have to go somewhere, so this is impossible. But once we accept it, everything after is ordinary physics. We take Earth as it is today, with its oceans, air and rock, and switch off the sun, both its light and its gravity, at the same moment. Then we calculate. Some numbers come straight from measurements, some from exact formulas, and some from a deliberately rough cooling model. Each one wears a label that says which."
+     }
+    ]
+   }
+  ],
+  "sekizdk": [
+   {
+    "cumle": "Why eight minutes? The Sun is about a hu",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.212,
+      "duyulan": "Why eight minutes? The sun is about a hundred and fifty million kilometers away, and light needs four hundred and ninety -nine seconds to cross that gap. So the sunlight on your face right now left the sun eight minutes ago. When the sun vanishes, the light already in space keeps coming, like water still flowing from a pipe after the tap is closed. For"
+     }
+    ]
+   }
+  ],
+  "cekim": [
+   {
+    "cumle": "And gravity? For centuries, people assum",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.014,
+      "duyulan": "And gravity, for centuries, people assumed gravity acted instantly. General relativity says it does not. A change in gravity travels as a wave at the speed of light. In 2017, astronomers caught gravitational waves and light from the same neutron star collision, arriving within seconds of each other after 134 million years. So for those same 8 minutes, Earth keeps curving around a sun that is no longer there. The light and the pull stop together."
+     }
+    ]
+   }
+  ],
+  "karanlik": [
+   {
+    "cumle": "At eight minutes and nineteen seconds, t",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "At eight minutes and nineteen seconds the day -side of Earth goes dark, everywhere at once, within a fraction of a second. There is no slow sunset. The sky does not fade to orange, it simply switches off. The moon still shines for about one more second because its light took a slightly longer path bouncing off its surface on the way to us. Then it goes dark too. What's left is the night sky, with stars that were always there, now visible at noon."
+     }
+    ]
+   }
+  ],
+  "gezegenler": [
+   {
+    "cumle": "But the planets don't go out together. E",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "But the planets don't go out together. Each one is lit by sunlight that is still traveling, and the farther away it is, the longer that light is on its way. Mars fades between nine and twenty -five minutes after Earth goes dark, depending on where it is in its orbit. Jupiter keeps shining for seventy to eighty -seven minutes. Saturn, for about two and a half hours. Neptune would still be glowing more than eight hours later, though you'd need a telescope to watch it go. For one evening, the solar system switches off from the inside out."
+     }
+    ]
+   }
+  ],
+  "yorunge": [
+   {
+    "cumle": "At the same moment the light stops, so d",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.033,
+      "duyulan": "At the same moment the light stops, so does the pull. Earth has been falling around the Sun at 29 .78 km per second. With nothing left to curve its path, it simply keeps going in a straight line along the direction it was moving at that instant. That's two and a half million kilometers a day. Nothing slows us down because there's nothing out there to push against, and the Moon. Its speed around Earth, about one kilometer per second, is well below the 1 .45 it would need to escape, so the Moon stays. We leave together."
+     }
+    ]
+   }
+  ],
+  "gelgit": [
+   {
+    "cumle": "The oceans notice too. Tides are raised ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.03,
+      "duyulan": "The oceans notice too. Tides are raised by both the moon and the sun, and the sun's share is about 46 % of the moons. Today, when they line up, we get extra -high spring tides, and when they pull at right angles, weak, neap tides. Without the sun, that two -week rhythm disappears. Every tide becomes a moon -only tide, smaller than today's spring tides, and larger than today's neap tides."
+     }
+    ]
+   }
+  ],
+  "gun": [
+   {
+    "cumle": "Earth keeps spinning, once every twenty-",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Earth keeps spinning once every twenty -three hours and fifty -six minutes measured against the stars. But a day was always defined by the sun. Now there's no sunrise to mark it, no noon, no seasons. Earth's tilt still exists, but there's nothing for it to tilt toward. Clocks keep working, calendars keep counting, but for the first time the date outside tells you nothing."
+     }
+    ]
+   }
+  ],
+  "denge": [
+   {
+    "cumle": "To see why Earth cools, look at its ener",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.012,
+      "duyulan": "To see why Earth cools, look at its energy budget today. Averaged over the whole planet, Earth absorbs about 240 watts of sunlight per square meter and it radiates the same amount back to space as heat. In, out, balanced. That balance alone would give a temperature of about 254 Kelvin minus 19 degrees. The air's greenhouse effect lifts it to a comfortable 15. When the sun vanishes, the incoming side drops to zero. The outgoing side doesn't. Earth keeps radiating its stored heat away every second with nothing coming back."
+     }
+    ]
+   }
+  ],
+  "enerji": [
+   {
+    "cumle": "Now the real problem: energy. Sunlight d",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.015,
+      "duyulan": "Now the real problem, energy. Sunlight delivers about 174 ,000 terawatts to Earth. Earth has only one other source of heat, its own interior, leaking out through the crust. That's about 47 terawatts, or 92 thousandths of a watt per square meter. Sunlight was 3 ,700 times stronger. If that inner heat were all a surface had to stay warm, it would settle at about 36 Kelvin, minus 237 degrees Celsius. That is where Earth is heading."
+     }
+    ]
+   }
+  ],
+  "kaynak": [
+   {
+    "cumle": "Where does that inner heat come from? Ro",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.177,
+      "duyulan": "Where does that inner heat come from? Roughly half comes from radioactive elements, mostly uranium, thorium and potassium, slowly decaying in the rock. The rest is left over heat from Earth's formation four and a half billion years ago, still leaking out. Geologists are honestly unsure of the exact split. Estimates run from 15 to 41 terawatts for 38 ,000 measurements. And it doesn't care about the sun, it will keep flowing for billions of years."
+     }
+    ]
+   }
+  ],
+  "hafta": [
+   {
+    "cumle": "How fast does it get there? We built a d",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.012,
+      "duyulan": "How fast does it get there? We built a deliberately simple model. Each patch of ground radiates heat into space, about 240 watts per square meter today, and nothing replaces it. The air holds very little heat. The ground below gives some back slowly by conduction. In this model, the average land surface drops below freezing after about nine days. After one month, it's near minus twenty -seven. Real weather would move heat around so some places would freeze sooner and some later. This is the average and it's rough."
+     }
+    ]
+   }
+  ],
+  "okyanus": [
+   {
+    "cumle": "The oceans are a different story. Sevent",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.054,
+      "duyulan": "The oceans are a different story. 71 % of Earth is water, and water stores enormous amounts of heat. The top layer of the ocean, stirred by waves and wind, is usually somewhere between a few tens and 200 meters deep. That layer has to cool all the way to minus 1 .8 degrees before sea ice can form. If it mixes down to 30 meters, ice appears after about 111 days. If it mixes down to 200 meters, it takes nearly 2 years. We don't know which is right without a real ocean model, so we show you the whole range."
+     }
+    ]
+   }
+  ],
+  "biryil": [
+   {
+    "cumle": "Put land and ocean together, and the glo",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Put land and ocean together, and the global average falls below freezing after about a month, somewhere between day 29 and day 38. After one full year, the average is between minus 27 and minus 98 degrees, depending again on how deeply the ocean mixes. Land without that buffer is already near minus 106. The coldest temperature ever measured on Earth's surface is about minus 89. In this scenario, that's an ordinary day in year one."
+     }
+    ]
+   }
+  ],
+  "buz": [
+   {
+    "cumle": "Once sea ice forms, something surprising",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Once sea ice forms, something surprising happens. The ice becomes a blanket. Heat from the water below has to crawl up through it, and the thicker it gets, the slower it grows. Thickness grows roughly with the square root of time. In our model, the ice is about three metres thick after the first year, and about twenty metres after eight. Under it, the ocean stays liquid at about minus two degrees, held there by the ice above and earth's heat below."
+     }
+    ]
+   }
+  ],
+  "hava": [
+   {
+    "cumle": "And the air itself? Oxygen turns liquid ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.01,
+      "duyulan": "And the air itself. Oxygen turns liquid at 90 Kelvin, nitrogen at 77. Below that, the atmosphere would start to fall as snow. Our model's average surface, after eight years, is about 130 Kelvin, still above both. So on average, the air hasn't started to snow yet. But the end point, about 36 Kelvin, is far below them. Eventually, the sky itself freezes and settles on the ground. Turning that much air into ice releases a huge amount of heat, so in this simple model the snowfall would last for decades. Exactly when it starts, especially at the poles, our model can't tell you."
+     }
+    ]
+   }
+  ],
+  "yolculuk": [
+   {
+    "cumle": "Meanwhile, Earth keeps flying. Remember,",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.041,
+      "duyulan": "Meanwhile, Earth keeps flying. Remember, the other planets are drifting away on their own straight lines so we won't meet them, but we can count the distances. We pass the distance of Mars' orbit after 67 days, Jupiter's after about 10 months, Saturn's after a year and a half, Neptune's after 4 .8 years, and Pluto's average distance after 6 .3 years. By year 8, we are 7 .5 billion kilometres from where the Sun used to be. 50 times farther than we started."
+     }
+    ]
+   }
+  ],
+  "sekiz": [
+   {
+    "cumle": "So here is Earth in year eight. A dark b",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "So here is earth in year 8. A dark ball still spinning, still carrying its moon, fifty times farther out than it began. The average surface is near minus one hundred and forty degrees. The continents are frozen solid. The oceans lie under about twenty metres of ice, and beneath that ice they are still liquid water. The air is still there, thin and frozen cold, but not yet snowing. And the only heat left is the faint glow from earth's own interior."
+     }
+    ]
+   }
+  ],
+  "gelecek": [
+   {
+    "cumle": "And after that? Here our model gets very",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.05,
+      "duyulan": "And after that, here our model gets very rough, so treat this as a direction, not a forecast. The ice keeps thickening ever more slowly. In our simple model, its final balance thickness, where Earth's inner heat exactly leaks through, is about 5 .6 km. The average ocean is only 3 .7 km deep. Taken at face value, the ice could one day reach much of the sea floor, but even a simple lower bound puts that 128 ,000 years away. Real oceans have salt, currents and hot spots on the sea floor, none of which we modelled. Where the pockets of liquid water would survive, we can't say."
+     }
+    ]
+   }
+  ],
+  "modellenmeyen": [
+   {
+    "cumle": "Here is what we did not model. Life: wha",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Here is what we did not model, life, what happens to plants, animals and people is beyond this video and we won't guess, weather, winds, clouds, snow, cover and ocean currents would all move heat around, the poles and the equator we only calculated averages, the air's freezing point changes as pressure drops, we used fixed values and the planets pulling on each other as they drift apart which barely matters over 8 years and of course the physics of a sun that vanishes, that part is pure imagination."
+     }
+    ]
+   }
+  ],
+  "nasil": [
+   {
+    "cumle": "How did we check ourselves? We wrote fif",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.029,
+      "duyulan": "How do we check ourselves? We wrote 15 automatic tests. A light travel time matches the official value of 499 seconds. Earth's orbital speed from the Sun's mass matches NASA's 29 .78. Earth's zone of gravitational control comes out at 1 .5 million kilometres, as published. The Sun's share of the tides comes out at 46 percent, and our heat solver reproduces exact textbook solutions for cooling, conduction and ice growth. The full list and every source are in the description."
+     }
+    ]
+   }
+  ],
+  "kapanis": [
+   {
+    "cumle": "Eight minutes of normal sky. Then a few ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "8 minutes of normal sky, then a few seconds of darkness spreading across the solar system, then years of slow, quiet cooling. The Sun gives Earth 3 ,700 times more energy than Earth makes on its own. Take it away, and the surface freezes, while the deep ocean, kept liquid by the planet's own warmth, holds on for a very long time. Earth would keep spinning in the dark, with no sunrise ever again."
+     }
+    ]
+   }
+  ]
+ },
+ "tts_yeniden_kullanildi": true,
+ "tempo": 1.0,
+ "ses_olcum": {
+  "lufs": -14.1,
+  "tepe_dbfs": -1.5,
+  "lra": 4.3
+ },
+ "cikti": "out/u4_tam_en/u4_tam_en_gercekci.mp4",
+ "toplam_duvar_sn": 2017.1,
+ "video_sn": 874.1
+}

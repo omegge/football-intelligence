@@ -1,0 +1,192 @@
+{{Short description|Russian satellite launch vehicle}}
+{{For|the arms treaty|START I}}
+
+{{infobox rocket
+|name = Start-1
+|image =Start_launch_big.jpg
+|caption = Start-1 launch vehicle lifting off from the [[Svobodny Cosmodrome]]
+|function = Small orbital [[launch vehicle]]
+|manufacturer = [[Moscow Institute of Thermal Technology]]
+|country-origin = Russia
+|height ={{convert|22.7|m|ft|abbr=on}}
+|diameter ={{convert|1.8|m|ft|abbr=on}}
+|mass = {{convert|47,200|kg|lb|abbr=on}} 
+|stages = 4
+|capacities = 
+  {{Infobox rocket/payload
+  |location =  [[Low Earth orbit|LEO]]
+  |kilos    =  {{cvt|550|kg}}
+  }}
+  {{Infobox rocket/payload
+  |location =  [[Sun-synchronous orbit|SSO]]
+  |kilos    =  {{cvt|167|kg}}
+  }}
+|status = Retired
+|sites = LC-5, [[Svobodny Cosmodrome]]<br/>LC-158, [[Plesetsk Cosmodrome]]
+|first = 25 March 1993
+|last = 25 April 2006
+|launches = 7
+|success = 6
+|fail = 1
+|stagedata    = 
+  {{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  First
+  |name       =  15Zh58A
+  |engines    =  1 MIHT-1
+  |solid      =  yes
+  |thrust     =  {{cvt|980|kN}}
+  |SI         =  {{cvt|263|isp}}
+  |burntime   =  60 seconds 
+  |fuel       =  [[Solid-propellant rocket|Solid]]
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  Second
+  |name       =   15Zh58B
+  |engines    =  1 MIHT-2
+  |solid      =  yes
+  |thrust     =  {{cvt|490|kN}}
+  |SI         =  {{cvt|280|isp}}
+  |burntime   =  64 seconds 
+  |fuel       =  [[Solid-propellant rocket|Solid]]
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  Third
+  |name       =   15Zh58V
+  |engines    =  1 MIHT-3
+  |solid      =  yes
+  |thrust     =  {{cvt|245|kN}}
+  |SI         =  {{cvt|280|isp}}
+  |burntime   =  56 seconds
+  |fuel       =  [[Solid-propellant rocket|Solid]]
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  Fourth
+  |name       =  Start
+  |engines    =  1 MIHT-4
+  |solid      =  yes
+  |thrust     =  {{cvt|9.8|kN}}
+  |SI         =  {{cvt|295|isp}}
+  |burntime   =  207 seconds 
+  |fuel       =  [[Solid-propellant rocket|Solid]]
+  }}
+}}
+
+'''Start-1''' is a Russian satellite [[launch vehicle]] based on the [[RT-2PM Topol]], a [[Soviet Union|Soviet]] [[intercontinental ballistic missile]] developed by [[Moscow Institute of Thermal Technology]].
+
+== History ==
+The Start-1 launch vehicle derives its name from the [[START I|Strategic Arms Reduction Treaty]] (START I) between the United States and the [[Soviet Union]].  The START I treaty called for both sides to limit their nuclear arsenals to 6,000 nuclear warheads atop a total of 1,600 [[ICBM]]s, [[Submarine-launched ballistic missile|SLBMs]], and [[bomber]]s.  This led to a lot of surplus ICBMs on both sides, including the Soviet Topol.  After the collapse of the Soviet Union, Russia took over responsibility for executing the treaty.  The Russian government decided to dispose of some of their ICBMs by using them as launch vehicles, which was an allowed method of disposal under the treaty.<ref>
+{{cite web | url = https://fas.org/spp/guide/russia/launch/start1.htm | title = Start-1 Launch Vehicle | publisher = FAS.org}}</ref>
+
+Modification of the ICBMs into launch vehicles was carried out by the [[Moscow Institute of Thermal Technology]] (MITT), which also designed the Topol missile.<ref>{{cite web | url = http://www.astronautix.com/lvs/topol.htm | title = Topol ICBM | publisher = Encyclopedia Astronautica | author = Mark Wade | url-status = dead | archive-url = https://web.archive.org/web/20131030090848/http://www.astronautix.com/lvs/topol.htm | archive-date = 2013-10-30 }}</ref> On March 25, 1993 (13:15 [[UTC]]), the first Start-1 rocket was launched from [[Plesetsk|Plesetsk Cosmodrome]] with a non-commercial payload.  The first commercial launch was conducted almost four years later on March 4, 1997, from [[Svobodny Cosmodrome]] with a Russian payload.  Since that time all flights of the Start-1 have been conducted from Svobodny.  Currently, the Russian company United Start Launch manages the Start-1 program.
+
+The most notable flight of the Start-1 was conducted on April 25, 2006, with the launch of the [[Israel]]i [[EROS B]] Earth observation satellite.  The launch received more coverage than usual because of the tensions between [[Israel]] and [[Iran]] at the time.  While the Eros B satellite is commercial, its primary customer is the Israeli government, which could use it to spy on Iranian military and nuclear facilities.<ref>
+{{cite web | url = https://www.russianspaceweb.com/start.html | title = Start Launcher | publisher = Russianspaceweb.com | author = Anatoly Zak}}</ref>
+
+After EROS B launch the project ended due to small size of [[small satellite]] market and loss of business to other small launchers.<ref>{{cite news |url=https://iz.ru/news/632083 |title="Тополь" выходит на рынок космических пусков |language=ru |trans-title=Topol is coming to space launch market |date=13 September 2016 |access-date=27 January 2019}}</ref> Around 2016 thanks to the increase of the small satellite market and approaching end of life of Topol missiles MITT and [[RVSN]] management started to float the idea of resuming launches. In late 2018 MITT secured funding for the resumption.<ref>{{cite news |url=https://www.kommersant.ru/doc/3826140 |title="Адаптация не на словах, а практическая работа в условиях рынка" |language=ru |trans-title=Don't pay lip service to the need to adapt, enter competitive market |date=10 December 2018 |access-date=27 January 2019}}</ref> MITT plans to start launching again in early 2022.
+
+== Description ==
+
+[[File:Start-1 rocket diagram.JPG|thumb|left|Diagram of the Start-1 rocket.]]
+
+The Start-1 launch vehicle is derived from the [[RT-2PM Topol]] ICBM.  The first three stages of the Topol missile are used as the first three stages of the Start-1 rocket and are essentially unmodified for their new purpose.  A fourth stage, specially developed by the [[Moscow Institute of Thermal Technology]], and the payload shroud take the place of the nuclear warhead and are the main differences between the Topol ICBM and the Start-1 rocket. Additionally, a Post-Boost Propulsion System (PBPS) may be added between the fourth stage and the payload to circularize the orbit of the payload if necessary.  The PBPS provides propulsion using a solid-propellant nitrogen gas generator.  The gas goes through three pairs of nozzles that can swivel to maneuver the payload.
+
+The Start-1 rocket is unique amongst launch vehicles in that its launch platform is mobile, allowing for the Start-1 to potentially launch from anywhere.  The Start-1 launches from an unmodified Topol [[Transporter erector launcher|Transporter-Erector-Launcher]] (TEL).  The TEL is a massive fourteen-wheeled vehicle, six of which pivot for steering.  The launch vehicle is transported and launched inside a mobile Transport and Launch Carrier (TLC) carried by the TEL.  The TLC consists of an air-tight [[Composite material|composite]] cylinder that protects the launch vehicle and payload from variations in temperature and humidity.  The TLC lies in the middle of the TEL lengthwise and bisects the driver's cab in two.
+
+[[File:Start moving to launch big.jpg|thumb|left|A Start-1 TEL moving towards the launch pad]]
+
+Before launch, the TEL is moved to the launch pad where it deploys four stabilizing jacks which lift the whole vehicle off the ground.  Approximately 90 seconds before the launch, the TLC ejects the protective front nose cone, exposing the rocket so that it can launch.  The TLC then is raised to a vertical position.  During the launch sequence, the TEL uses compressed gas to force the rocket out of the TLC.  Once the rocket reaches a height of approximately 30 meters (the height of the top of the TLC in the vertical position), the first stage ignites.  The time from first-stage ignition to spacecraft separation is approximately 15 minutes.
+
+== Variants ==
+[[File:Start rocket diagram.jpg|thumb|18px|Diagram of the Start rocket.]]
+
+A version of the Start-1 rocket, simply called '''Start''', was developed in parallel with the Start-1 program. Start differed from Start-1 by using the second stage of the Start-1 twice, giving it a total of five stages.  With the extra stage, payload to [[low Earth orbit]] was increased to 850&nbsp;kg. The first (and, so far, only) launch of the Start rocket occurred on 28 March 1995 from LC158 at the [[Plesetsk|Plesetsk Cosmodrome]].  The Start rocket carried Gurwin, an Israeli [[amateur radio satellite]] built by the [[Israel Institute of Technology]];<ref>{{Cite web |title=Techsat 1, 1B (Gurwin 1, 1B / GO 32 / Gurwin-OSCAR 32) |url=https://space.skyrocket.de/doc_sdat/techsat-1.htm |access-date=2024-04-30 |website=Gunter's Space Page |language=en}}</ref> EKA, a Russian dummy test satellite; and UNAMSAT A, an amateur radio satellite built by the [[Autonomous University of Mexico]].<ref>{{Cite web |title=UNAMSAT A, B (Mexico-OSCAR 30, MO 30) |url=https://space.skyrocket.de/doc_sdat/unamsat-a.htm |access-date=2024-04-30 |website=Gunter's Space Page |language=en}}</ref>  The rocket, however, failed not too long after liftoff, dumping debris and its payload into the [[Sea of Okhotsk]].  Little information has come forth from the Russian government as to what caused the rocket to fail, or even whether or not the Start program has been canceled.
+
+== Launch history ==
+{| class="wikitable"
+! Flight number
+! Date (UTC)
+! Launch site
+! Version
+! Payload
+! Orbit
+! Result
+|-
+|1
+|March 25, 1993<br />13:15
+|LC-158, [[Plesetsk Cosmodrome|Plesetsk]]
+|Start-1
+|EKA-1 [[mass simulator]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|2
+|March 28, 1995<br />10:00
+|LC-158, [[Plesetsk Cosmodrome|Plesetsk]]
+|Start
+|[[Gurwin (satellite)|Gurwin]]<br/>[[UNAMSAT A]]<br/>EKA-2
+|[[Low Earth orbit|LEO]] (planned)
+|{{Failure}}
+|-
+|3
+|March 4, 1997<br />02:00
+|LC-5, [[Svobodny Cosmodrome|Svobodny]]
+|Start-1.2
+|[[Zeya (satellite)|Zeya]]
+|[[Sun Synchronous orbit|SSO]]
+|{{Success}}
+|-
+|4
+|December 24, 1997<br />13:32
+|LC-5, [[Svobodny Cosmodrome|Svobodny]]
+|Start-1
+|[[Early Bird 1]]
+|[[Sun Synchronous orbit|SSO]]
+|{{Success}}
+|-
+|5
+|December 5, 2000<br />12:32
+|LC-5, [[Svobodny Cosmodrome|Svobodny]]
+|Start-1
+|[[EROS (satellite)#EROS A|EROS A]]
+|[[Sun Synchronous orbit|SSO]]
+|{{Success}}
+|-
+|6
+|February 20, 2001<br />08:48
+|LC-5, [[Svobodny Cosmodrome|Svobodny]]
+|Start-1
+|[[Odin (satellite)|Odin]]
+|[[Sun Synchronous orbit|SSO]]
+|{{Success}}
+|-
+|7
+|April 25, 2006<br />16:47
+|LC-5, [[Svobodny Cosmodrome|Svobodny]]
+|Start-1
+|[[EROS (satellite)#EROS B|EROS B]]
+|[[Sun Synchronous orbit|SSO]]
+|{{Success}}
+|-
+|}
+
+==See also==
+* [[Comparison of orbital launchers families]]
+
+== References ==
+<references/>
+*{{Cite book |last1=Isakowitz |first1=Steven J. |url=https://archive.org/details/isbn_9781563475917 |title=International reference guide to space launch systems |last2=Hopkins |first2=Joseph P. |last3=Hopkins |first3=Joshua B. |date=2004 |publisher=American Institute of Aeronautics and Astronautics |isbn=978-1-56347-591-7 |edition=4th |location=Reston, VA |pages=457–468 |chapter=Start |chapter-url=https://archive.org/details/isbn_9781563475917/page/457 |url-access=registration |via=the Internet Archive}}
+
+==External links==
+* [https://web.archive.org/web/20160207101230/http://unitedstartlaunch.com/United_Start/Home.html United Start Launch Website]
+* [http://snebulos.mit.edu/projects/reference/launch_vehicles/START/start-vI.pdf Start-1 User's Guide, Volume 1 Vehicle Accommodations] {{Webarchive|url=https://web.archive.org/web/20110720002206/http://snebulos.mit.edu/projects/reference/launch_vehicles/START/start-vI.pdf |date=2011-07-20 }}
+* [http://snebulos.mit.edu/projects/reference/launch_vehicles/START/start-vII.pdf Start-1  User's Guide, Volume 2 Cosmodrome Operations] {{Webarchive|url=https://web.archive.org/web/20110720002249/http://snebulos.mit.edu/projects/reference/launch_vehicles/START/start-vII.pdf |date=2011-07-20 }}
+
+{{Russian launch vehicles}}
+{{Orbital launch systems}}
+
+[[Category:Expendable space launch systems]]
+[[Category:Space launch vehicles of Russia]]

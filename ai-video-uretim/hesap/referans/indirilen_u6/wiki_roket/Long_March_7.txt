@@ -1,0 +1,801 @@
+{{Short description|Chinese medium to heavy-lift launch vehicle}}
+{{Use British English|date=May 2020}}
+{{Use dmy dates|date=May 2020}}
+{{Infobox rocket
+| name           = Long March 7
+| image          = Long March 7 Y6.jpg
+| caption        = Long March 7 Y6 transporting to launch site
+| upright        = yes
+
+| function       = [[Medium-lift launch vehicle|Medium]] to [[Heavy-lift launch vehicle|heavy]]-lift launch vehicle
+| manufacturer   = [[China Academy of Launch Vehicle Technology]]
+| country-origin = [[China]]
+
+| pcost          = <!--project cost, optional-->
+| cpl            = <!--cost per launch, optional-->
+| alt-cpl        = <!--cost in alternative currency, optional-->
+
+| height         = {{plainlist|
+* 7: {{cvt|53.1|m|ftin}}
+* 7A: {{cvt|60.13|m|ftin}}<ref name=AJ-spacenews.com-16022020>{{cite web|url=https://spacenews.com/china-quietly-rolls-out-new-rocket-to-launch-mystery-satellite/|last=Jones|first=Andrew|title=China quietly rolls out new rocket to launch mystery satellite|publisher=SpaceNews|date=16 February 2020|access-date=16 February 2020}}</ref>}}
+| diameter       = {{cvt|3.35|m|0}}
+| mass           = {{plainlist|
+* 7: {{cvt|597000|kg}}<ref>[https://web.archive.org/web/20200520003107/http://www.xinhuanet.com/english/2020-05/06/c_139033824.htm ] - 8 May 2020</ref>
+* 7A: {{cvt|573000|kg}}<ref name=AJ-spacenews.com-16022020/>
+}}
+| stages         = {{plainlist|
+* 7: 2
+* 7A: 3<ref name=AJ-space.com-14022020>{{cite web|url=https://www.space.com/china-space-program-new-long-march-rockets.html|last=Jones|first=Andrew|title=China prepares to launch new rockets as part of push to boost space program|publisher=SPACE.com|date=14 February 2020|access-date=14 February 2020}}</ref>
+}}
+
+| capacities     = {{Infobox rocket/payload
+  | location     = [[Low Earth orbit|LEO]]
+  | kilos        = {{cvt|13500|kg}}
+  | altitude     = {{cvt|200|xx|400|km}}
+  | inclination  = 42°
+  }}
+
+{{Infobox rocket/payload
+  | location     = [[Geostationary transfer orbit|GTO]]
+  | kilos        = {{cvt|7000|kg}}<ref name=AJ-space.com-14022020/>
+  }}
+
+{{Infobox rocket/payload
+  |location     = [[Trans-lunar injection|TLI]]
+  |kilos        = {{cvt|5000|kg}}
+  }}
+
+{{Infobox rocket/payload
+  |location     = [[Sun-synchronous orbit|SSO]]
+  |altitude     = {{cvt|700|km}}
+  |kilos        = {{cvt|5500|kg}}
+  }}
+
+| family         = [[Long March (rocket family)|Long March]]
+| derivatives    = <!--derived rockets, optional-->
+| comparable     = {{flatlist|
+* [[Atlas V]]
+* [[Delta IV]]
+* [[Falcon 9 Block 5]]
+* [[LVM3]]
+* [[H-IIA]]
+}}
+| status         = Active
+| sites          = [[Wenchang Satellite Launch Center|Wenchang]], LC-2
+| launches       = 29 (7: 11, 7A: 18)
+| success        = 27 (7: 11, 7A: 16)
+| fail           = 2 (7: 0, 7A: 2)
+| partial        = <!--total number of launches resulting in partial failure (e.g. incorrect orbit but still usable), optional-->
+| other_outcome  = <!--number of launches with unknown outcomes (or in progress), optional-->
+| first          = {{plainlist|
+* 7: 25 June 2016
+* 7A: 16 March 2020
+}}
+| last           = {{plainlist|
+* 7: 11 May 2026 ''(most recent)''
+* 7A: 10 August 2026 ''(most recent)''
+}}
+| stagedata      = <!--insert one of the following templates for each stage:-->
+
+{{Infobox rocket/stage
+  | type         = booster
+  | diff         = <!--variant of rocket this is used on, optional-->
+  | name         = K2
+  | number       = 4
+  | length       = {{cvt|27|m}}
+  | diameter     = {{cvt|2.25|m}}
+  | empty        = <!--empty mass of a single booster in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+  | gross        = <!--gross (fuelled) mass of a single booster, use {{cvt|GROSSMASS|kg}}, optional--> 
+  | propmass     = <!--propellant mass carried by a single booster in kilograms, use {{cvt|PROPMASS|kg}}, optional--> 
+  | engines      = 1 × [[YF-100]]
+  | thrust       = {{abbr|SL|at sea level}}: {{cvt|1200|kN}}<br />{{abbr|vac|in vacuum}}: {{cvt|1340|kN}}
+  | total        = {{abbr|SL|at sea level}}: {{cvt|4800|kN}}<br/>{{abbr|vac|in vacuum}}: {{cvt|5360|kN}}
+  | SI           = {{abbr|SL|at sea level}}: {{cvt|300|isp}}<br/>{{abbr|vac|in vacuum}}: {{cvt|335|isp}}
+  | burntime     = <!--burn time, required-->
+  | fuel         = [[RP-1]] / [[LOX]]
+  }}
+
+  {{Infobox rocket/stage
+  |type         = Stage
+  |diff         = <!--variant of rocket this is used on, optional-->
+  |stageno      = First
+  |name         = K3
+  |length       = 
+  |diameter     = {{cvt|3.35|m}}
+  |empty        = <!--empty mass of a single booster/stage in kilograms, use {{convert|EMPTYMASS|kg|abbr=on}}, optional-->
+  |gross        = <!--gross (fuelled) mass of a single booster/stage, use {{convert|GROSSMASS|kg|abbr=on}}, optional--> 
+  |propmass     = <!--propellant mass carried by a single booster/stage in kilograms, use {{convert|PROPMASS|kg|abbr=on}}, optional--> 
+  |engines      = 2 × [[YF-100]]
+  |thrust       = {{abbr|SL|at sea level}}: {{cvt|2400|kN}}<br/>{{abbr|vac|in vacuum}}: {{cvt|2680|kN}}
+  |total        = 
+  |SI           = {{abbr|SL|at sea level}}: {{cvt|300|isp}}<br/>{{abbr|vac|in vacuum}}: {{cvt|335|isp}}
+  |burntime     = <!--burn time, required-->
+  |fuel         = [[RP-1]] / [[LOX]]
+  }}
+
+  {{Infobox rocket/stage
+  |type         = Stage
+  |diff         = <!--variant of rocket this is used on, optional-->
+  |stageno      = Second
+  |name         = 
+  |length       = 
+  |diameter     = {{cvt|3.35|m}}
+  |empty        = <!--empty mass of a single booster/stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+  |gross        = <!--gross (fuelled) mass of a single booster/stage, use {{cvt|GROSSMASS|kg}}, optional--> 
+  |propmass     = <!--propellant mass carried by a single booster/stage in kilograms, use {{cvt|PROPMASS|kg}}, optional--> 
+  |engines      = 4 × [[YF-115]]
+  |thrust       = {{cvt|706|kN}}
+  |total        = 
+  |SI           = {{cvt|342|isp}}
+  |burntime     = <!--burn time, required-->
+  |fuel         = [[RP-1]] / [[LOX]]
+  }}
+
+  {{Infobox rocket/stage
+  | type        = Stage
+  | diff        = CZ-7A
+  | stageno     = Third
+  | length      = 
+  | diameter    = {{cvt|3.0|m}}
+  | empty       = {{cvt|2800|kg}}
+  | gross       = {{cvt|21000|kg}}
+  | propmass    = {{cvt|18200|kg}}
+  | engines     = 2 × [[YF-75]]
+  | thrust      = {{cvt|167.17|kN}}
+  | SI          = {{cvt|4295|m/s|isp}}
+  | burntime    = 478 seconds
+  | fuel        = {{LH2}} / [[LOX]]
+  }}
+
+{{Infobox rocket/stage
+| type           = stage
+| stageno        = Third
+| diff           = CZ-7, optional
+| name           = [[YZ-1A]]
+| engines        = 1 × [[YF-50]]D
+| thrust         = {{cvt|6.5|kN}}
+| SI             = {{cvt|315.5|isp}}
+| burntime       = 
+| fuel           = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+}}
+
+The '''Long March 7''' ({{lang-zh|c=长征七号运载火箭}}), or '''Chang Zheng 7''' in [[pinyin]], abbreviated '''LM-7''' for export or '''CZ-7''' within China, originally '''Long March 2F/H''' or '''Chang Zheng 2F/H''', nicknamed '''Bingjian''' ({{lang-zh|c=冰箭|l=the Ice Arrow|labels=no}}), is a Chinese [[Liquid-fuelled rocket|liquid-fuelled]] [[medium-lift launch vehicle]] of the [[Long March (rocket family)|Long March family]], developed by the [[China Aerospace Science and Technology Corporation]] (CAST).<ref name=guokr-20160303/> It made its inaugural flight on 25 June 2016.
+
+Designed as a replacement of the [[Long March 2F]], Long March 7 and its variants was expected to be the workhorse of the fleet, projected to account for around 70% of all Chinese launches. Long March 7 plays a critical role in the [[Tiangong space station|''Tiangong'' space station]] program: it is used to launch the [[Tianzhou (spacecraft)|''Tianzhou'']] robotic cargo and resupply spacecraft. Although initially planned to replace the [[Long March 2F]] as China's crew-rated launch vehicle,<ref name=guokr-20160303/> by 2023 this role has apparently shifted by the under-development [[Long March 10|Long March 10A]].
+
+Unlike older Chinese rockets, CZ-7 does not use [[hypergolic propellant]]s.<ref>{{Cite web |title=Development of China's New Generation Launch Vehicles |url=http://english.nssc.cas.cn/ns/NU/201809/W020180906583001107643.pdf |archive-url=https://web.archive.org/web/20200517203940/http://english.nssc.cas.cn/ns/NU/201809/W020180906583001107643.pdf |archive-date=2020-05-17 |access-date=2026-06-01 |website=english.nssc.cas.cn}}</ref> The vehicle has two [[kerolox]]-fuelled base stages, and uses six [[YF-100]] engines at launch, one each on four boosters and two on the core first stage; the second stage uses four [[YF-115]] engines. The '''Long March 7A''' variant, flying from 2020, has a [[hydrolox]] third stage powered by two [[YF-75]] engines, inherited from the third stage of the [[Long March 3B]].<ref name=AJ-space.com-14022020/> The rocket has also been developed into the [[Long March 8]] using fewer boosters.
+
+== History ==
+[[File:CZ-7 rendering.jpg|thumb|200px|left|alt=Rendering of Long March 7|Rendering of Long March 7]]
+The Long March 7 project started in 2008 with the formation of the development team within the traditional designer of space launch vehicles, [[China Academy of Launch Vehicle Technology|CALT]].<ref name=spacechina-20160625-c1338233/> With the acquisition of the [[RD-120]] technology and development of the [[YF-100]] and [[YF-115]] engines, the original plan was to re-engine the [[Long March 2F]]. The '''Long March 2F/H''', as it would have been called, would "just" switch from [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]] to a [[LOX]] / [[kerosene]] propellant and improved thrust engines to offer better performance. But the switch resulted in a cascade of changes that increased the project complexity significantly.<ref name=spacechina-20160625-c1338695/>
+
+At the same time, the original [[Long March 5]] project was expected to include heavy, medium and light versions. Since the Long March 2F/H and the medium Long March 5 had significant overlaps, it was decided to merge both projects. This way, the high reliability and flight legacy components and technologies of the Long March 2F were merged with the new technologies developed for the Long March 5.<ref name=spacechina-20160625-c1338695/> Although finished nearly at the same time, the Long March 6 was a completely separate product developed by a young team within [[Shanghai Academy of Spaceflight Technology|SAST]]. As such, it shares little more than tank diameters and propulsion with the LM-5 and LM7, but does cover the range of payloads between the medium Long March 7 and the very light [[Long March 11]].<ref name=qq-20131219/>
+
+In 2010, the project name was changed officially to '''Long March 7'''. According to the project deputy manager, Zhang Tao, the project required eleven new major technologies. But the innovation was not only at the product level, but one at the process itself. This was, according to the project manager, Wang Xiaojun, the first time the whole process was developed in digital 3D, using [[computer-aided design]] directly to [[computer-aided manufacturing]].<ref name=spacechina-20160625-c1338257/>
+
+The inaugural flight was successfully performed on 25 June 2016, at 12:00 [[Coordinated Universal Time|UTC]] from the [[Wenchang Satellite Launch Center|Wenchang]], LC-2 launch pad. It launched in the '''LM-7''' configuration with the addition of the simultaneously debuting [[Yuanzheng-1A]] upper stage; the flight performed its multi-orbit mission successfully.<ref name=nsf-20160625/>
+
+== Design ==
+The Long March 7 is the medium-lift variant of a new generation rocket family that includes the heavier-lift [[Long March 5]] and the small-mid cargo [[Long March 6]]. The structure is based on the reliable, [[human-rated]] [[Long March 2F]] launch vehicle. It inherited the 3.35 m-diameter core stage and 2.25 m-diameter [[liquid rocket boosters]], but with new engines. Where the earlier [[Long March 2]] rocket family used expensive and dangerous {{N2O4}} / [[UDMH]] propellants, the Long March 7 uses [[LOX]] and [[kerosene]]. The engines are shared with the Long March 5 and 6. The goal was to build a more cost-effective and less hazardous rocket family to replace today's Long March 2 and eventually the Long March 3.<ref>SINA News ''[[Sina.com|Sina]]'', 19 November 2010, [http://mil.news.sina.com.cn/2010-11-19/1734619923.html]</ref> It is capable of placing a {{cvt|5500|kg}} payload into a [[Sun-synchronous orbit]] (SSO) of {{cvt|700|km}}.<ref name=sd-lm7/>
+
+=== Stages ===
+The Long March 7 inherits the modular stages of the original [[Long March 5]] project. As such, its first stage is the same module as the LM-5 boosters. It also shares tank diameters and engines with the [[Long March 6]], but the design groups were completely different. The LM-5 and LM-7 were developed by [[China Academy of Launch Vehicle Technology]] (CALT), while the LM-6 was done by [[Shanghai Academy of Spaceflight Technology]] (SAST). Even the avionics are different.<ref name=qq-20131219/>
+
+The basic Long March 7 can be optimized by varying the number of boosters or enhanced by the addition of upper stages. These stages allow more mission flexibility, like direct injection to higher orbits or multiple orbit deployment. They can also increase the performance significantly. Thanks to this modularity, performance can be dialed between {{cvt|4000|kg}} and {{cvt|13500|kg}} for [[Low Earth orbit|LEO]], {{cvt|2000|kg}} and {{cvt|8000|kg}} for [[Sun-synchronous orbit|SSO]] and {{cvt|4000|kg}} and {{cvt|7000|kg}} to [[Geostationary transfer orbit]] (GTO).<ref name=spacechina-20160625 /><ref name=calt-20160628c5776/>
+
+==== Boosters ====
+The Long March 7 can use 0, 2 or 4 boosters using [[RP-1]] / [[LOX]] [[Rocket propellant|propellant]].<ref name=cmse-manned201301/> They are powered by a single oxidizer-rich [[Staged combustion cycle (rocket)|staged combustion]] [[YF-100]] engine. Each boosters supplies {{cvt|1200|kN}} at sea level and {{cvt|1340|kN}} in vacuum of thrust. Its [[specific impulse]] is {{cvt|300|isp}} at sea level and {{cvt|335|isp}} in vacuum. Each module has its own single axis [[Gimbaled thrust|thrust vector control]], and thus it required a special design in the control systems of the rocket to coordinate all the rocket's nozzles.<ref name=sd-lm7/><ref name=cmse-manned201301/> They use the legacy {{cvt|2.25|m}} width of the [[Long March 2 (rocket family)|Long March 2]] and [[Long March 3 (rocket family)|Long March 3]] families, but due to the increased thrust of the [[YF-100]] with respect to the [[YF-20]] and [[YF-25]], the boosters are almost twice as long, at {{cvt|27|m}}.<ref name=cmse-manned201301/>
+
+Re-entry of a Long March 7 rocket booster created a fireball visible from portions of [[Utah]], [[Nevada]], [[Colorado]], [[Idaho]] and [[California]] on the evening of 27 July 2016; its disintegration was widely reported on [[social media]], and the uncontrolled re-entry of such a five-ton object was regarded as a rare event.<ref name="Long March 7 booster re-rentry visibile of much of Western U.W.">{{cite web |url=http://www.space.com/33581-amazing-fireball-from-chinese-rocket-space-junk-video.html|title=Amazing Fireball Over Western US Caused by Chinese Space Junk|publisher=SPACE.com|date=2016-07-28|access-date=2016-07-28|author=Mike, Wall}}</ref>
+
+==== First stage ====
+The first stage has {{cvt|3.35|m}} diameter tanks carrying RP-1/LOX propellant. It is powered by two YF-100 engines, sharing the same propulsion elements as the boosters, only that for the first stage the engines can gimbal in two axes.<ref name=cmse-manned201301/> Also, this first stage is the same basic module as the [[Long March 5]] boosters. The diameter was designed for land transport and as such, it will be able to launch from all the Chinese launch sites. This is a critical difference to the LM-5 that requires water transport for its 5&nbsp;m (16&nbsp;ft) diameter core stages.<ref name=sd-lm7/> While it shares diameter and engines with the [[Long March 6]] first stage, the development was completely separated and done by different groups.<ref name=qq-20131219/>
+
+==== Second stage ====
+The second stage also shares the first {{cvt|3.35|m}} diameter tanks and propellant. It is powered by four oxidizer-rich staged combustion RP-1/LOX [[YF-115]] engines. Two are fixed and two can gimbal in two axes.<ref name=cmse-manned201301/> It offers {{cvt|706|kN}} of thrust in vacuum with a specific impulse of {{cvt|341.5|isp}}.<ref name=sd-lm7/> While it shares engines with the Long March 6 second stage, the development were completely separated and done by different groups.<ref name=qq-20131219/>
+
+=== Optional stages ===
+==== Yuanzheng-1A ====
+It can use the [[Yuanzheng-1A]] upper stage to increase payload to higher energy orbits and enable multiple ignition missions. Particularly, allows direct injection to [[Sun-synchronous orbit|SSO]] orbits.<ref name=xinhuanet-20160627-129091627/> The inaugural flight successfully used this upper stage to deliver multiple payloads to different orbits.<ref name=spacechina-20160625/>
+
+==== Hydrogen stage ====
+The Long March 7 is expected to be enhanced by a high-energy [[liquid hydrogen]] and [[liquid oxygen]] stage. This stage and the low inclination of Wenchang would enable to launch payload between {{cvt|4000|kg}} and {{cvt|7000|kg}} to [[Geostationary transfer orbit]] (GTO) orbit. That would be a 25% increase with respect to the previously most powerful Chinese launcher, the [[Long March 3B]], but well below the [[Long March 5]].<ref name=spacechina-20160625/> The Long March 7A variant, active since March 2020, accomplishes just this enhancement; it is made of the initial two stages of Long March 7, with a third stage powered by liquid hydrogen and liquid oxygen.
+
+In the 2013 presentation of variations, a hydrogen-powered stage was also used as a second stage. It was not clear if it would be the same stage used as the second stage or a different stage. In both cases (second and third stage) they would be powered by the [[YF-75]] or the [[YF-75D]].<ref name=cmse-manned201301/>
+
+==== Solid boosters ====
+The 2013 presentation of the variation also proposed smaller {{cvt|2|m}} diameter solid boosters as a cheaper option for smaller payloads.<ref name=cmse-manned201301/>
+
+=== Avionics ===
+After the inaugural flight, Song Zhengyu, Deputy Chief Control Systems Designer for the Long March 7 project, stated that the flight had proven indigenous [[avionics]]. They had to work with the local industry to develop [[Radiation hardening|space rated]] [[Multi-core processor|dual processor]] [[Programmable logic controller|PLCs]]. It was also stated that the [[real-time operating system]] was also an indigenous development. The general design was based on a [[Distributed computing|distributed architecture]] to enable [[scalability]] and [[fault tolerance]]. This avionics would be the base for most future developments and had been designed with [[Reusable launch system|reusability]] in mind.<ref name=cmse-20160627/>
+
+== 2013 proposed variations ==
+In a paper published on the ''Manned Spaceflight'' publication of the [[China Manned Space Engineering Office|CMSEO]], the Long March 7 was presented as a family of launch vehicles.<ref name=cmse-manned201301/> The variations would be codified by a two number plus variable letters code, and a CZ-7 prefix in the form '''CZ-7##'''. The first digit would mean the number of stages in the core, which could be either '''2''' or '''3'''. The second number would mean the number of boosters, which could be '''0''', '''2''' or '''4''', with an '''S''' appended if the boosters were of solid type. There was also proposed an alternative second stage powered by the [[liquid hydrogen|LH]]/[[liquid oxygen|LOX]] propellant and dual [[YF-75]] engines would be identified by appending an '''(HO)''' to the designation. At last, it could have an additional upper stage, later identified as the [[Yuanzheng-1A]], that would be identified by appending to the designation '''/SM'''.<ref name=cmse-manned201301/>
+
+For example, the version that debuted was codified under this nomenclature as the ''CZ-724/SM'', since it had two [[RP-1]]/[[LOX]] core stages, four liquid boosters and was enhanced by the Yuanzheng-1A stage. A ''CZ-720'' would have two RP-1/LOX stages and no boosters. A ''CZ-724S(HO)'' would have a RP-1/LOX first stage, a LH/LOX second stage and four solid boosters. A ''CZ-732'' would have two RP-1/LOX stages, a LH/LOX third stage, and two liquid boosters. The paper expected the following performance from certain versions.<ref name=cmse-manned201301/>
+
+{| class="wikitable sortable"
+|- style="background:#ffdead;"
+! Version
+! [[Low Earth orbit|LEO]]
+! [[Sun-synchronous orbit|SSO]]
+! [[Geostationary transfer orbit|GTO]]
+|-
+| CZ-720
+| 2000&nbsp;kg
+| –
+| 
+|-
+| CZ-722
+| 7500&nbsp;kg
+| 1300&nbsp;kg
+| 
+|-
+| CZ-724
+| 13500&nbsp;kg
+| 5500&nbsp;kg
+| 
+|-
+| CZ-720/SM
+| 
+| 1000&nbsp;kg
+| 
+|-
+| CZ-722/SM
+| 
+| 4500&nbsp;kg
+| 
+|-
+| CZ-724/SM
+| 
+| 8500&nbsp;kg
+| 
+|-
+| CZ-722S/SM
+| 
+| 1800&nbsp;kg
+| 
+|-
+| CZ-724S/SM
+| 
+| 3900&nbsp;kg
+| 
+|-
+| CZ-730
+| 
+| 
+| 1200&nbsp;kg
+|-
+| CZ-732
+| 
+| 
+| 4500&nbsp;kg
+|-
+| CZ-734
+| 
+| 
+| 7000&nbsp;kg
+|-
+| CZ-720(HO)
+| 5500&nbsp;kg
+| 2900&nbsp;kg
+| 1500&nbsp;kg
+|-
+| CZ-722S(HO)
+| 7500&nbsp;kg
+| 4400&nbsp;kg
+| 2400&nbsp;kg
+|-
+|}
+
+The paper also presented the propulsion options for each stage. The [[RP-1]]/[[LOX]] second stage had only two [[YF-115]] instead of the normal four, when used in the version with no boosters. It might have implied a different smaller upper stage or an under filled one.<ref name=cmse-manned201301/>
+
+{| class="wikitable sortable"
+|- style="background:#ffdead;"
+! Version
+! Boosters
+! 1st Stage
+! 2nd Stage
+! 3rd Stage
+! Maneuver Stage
+|-
+| CZ-720
+| {{N/A}}
+| [[YF-100]] × 2
+| [[YF-115]] × 2
+| {{N/A}}
+| {{N/A}}
+|-
+| CZ-722
+| 2.25 m liquid × 2
+| YF-100 × 2
+| YF-115 × 4
+| {{N/A}}
+| {{N/A}}
+|-
+| CZ-724
+| 2.25 m liquid × 4
+| YF-100 × 2
+| YF-115 × 4
+| {{N/A}}
+| {{N/A}}
+|-
+| CZ-720/SM
+| {{N/A}}
+| YF-100 × 2
+| YF-115 × 2
+| {{N/A}}
+| [[YF-50]] × 1
+|-
+| CZ-722/SM
+| 2.25 m liquid × 2
+| YF-100 × 2
+| YF-115 × 4
+| {{N/A}}
+| YF-50 × 1
+|-
+| CZ-724/SM
+| 2.25 m liquid × 4
+| YF-100 × 2
+| YF-115 × 4
+| {{N/A}}
+| YF-50 × 1
+|-
+| CZ-722S/SM
+| 2 m solid × 2
+| YF-100 × 2
+| YF-115 × 4
+| {{N/A}}
+| YF-50 × 1
+|-
+| CZ-724S/SM
+| 2 m solid × 4
+| YF-100 × 2
+| YF-115 × 4
+| {{N/A}}
+| YF-50 × 1
+|-
+| CZ-720(HO)
+| {{N/A}}
+| YF-100 × 2
+| [[YF-75]] × 2
+| {{N/A}}
+| {{N/A}}
+|-
+| CZ-722(HO)
+| 2.25 m liquid × 2
+| YF-100 × 2
+| YF-75 × 2
+| {{N/A}}
+| {{N/A}}
+|-
+| CZ-724(HO)
+| 2.25 m liquid × 4
+| YF-100 × 2
+| YF-75 × 2
+| {{N/A}}
+| {{N/A}}
+|-
+| CZ-722S(HO)
+| 2 m solid × 2
+| YF-100 × 2
+| YF-75 × 2
+| {{N/A}}
+| {{N/A}}
+|-
+| CZ-724S(HO)
+| 2 m solid × 4
+| YF-100 × 2
+| YF-75 × 2
+| {{N/A}}
+| {{N/A}}
+|-
+| CZ-730
+| {{N/A}}
+| YF-100 × 2
+| YF-115 × 2
+| YF-75 × 2
+| {{N/A}}
+|-
+| CZ-732
+| 2.25 m liquid × 2
+| YF-100 × 2
+| YF-115 × 4
+| YF-75 × 2
+| {{N/A}}
+|-
+| CZ-734
+| 2.25 m liquid × 4
+| YF-100 × 2
+| YF-115 × 4
+| YF-75 × 2
+| {{N/A}}
+|}
+
+== CZ-7A variant ==
+[[File:CZ-7A rendering.jpg|200px|thumb|alt=Rendering of CZ-7A|Rendering of CZ-7A]]
+Since 2020, the base two-stage CZ-7 configuration has been supplemented by the three-stage CZ-7A variant. This variant employs the boosters and the first two stages of the base configuration, and add to this a third stage that employs two cryogenic [[YF-75]] engines operating on {{LH2}} and [[LOX]] liquid fuels; the third stage of the 7A variant is inherited from the third stage of the [[Long March 3B]]. (Note that the 7A variant is similar to the CZ-73X variants first proposed in 2013; see previous subsection).
+
+The maiden CZ-7A was launched on 16 March 2020 at 13:34 UTC from Wenchang Satellite Launch Center on Hainan island. Two hours after launch, state news sources announced that the flight ended in failure; no causes for the failure were indicated initially. Launch preparations for the maiden flight continued in the weeks prior to launch despite measures taken to combat the spread of the COVID-19 virus in China.<ref name=AJ-spacenews-16032020>{{cite web
+|url=https://spacenews.com/launch-of-chinas-new-long-march-7a-ends-in-failure/|last=Jones|first=Andrew|title=Launch of China's new Long March 7A ends in failure|publisher=SpaceNews|date=16 March 2020|access-date=16 March 2020}}</ref> In 2021, some observers speculated, based on unconfirmed Chinese [[Baidu]] posts, that the failure of the CZ-7A's maiden flight was caused by the loss of pressurization in one of its four boosters just prior to ''main engine cutoff'' and the ''[[Multistage rocket|staging]]'' of the first stage (about 168 seconds into the flight).<ref>{{cite web |url=https://forum.nasaspaceflight.com/index.php?topic=49871.80 |title=FAILURE: XJY-6 - CZ-7A (Y1) - WSLC - March 16, 2020 (13:34 UTC) |publisher=NASA Spaceflight.com |access-date=20 September 2021}}</ref>
+
+The second CZ-7A launched successfully from Wenchang on 11 March 2021.<ref name=":0">{{cite web|date=March 2021|first=Hanneke |last=Weitering|title=China's Long March 7A rocket launches on 1st successful flight|url=https://www.space.com/china-long-march-7a-rocket-first-launch-success|access-date=2021-03-13|publisher=SPACE.com}}</ref> The launch vehicle carried the [[Shiyan (satellite)|Shiyan-9]] satellite to test new technologies such as space environmental monitoring, according to the [[China Aerospace Science and Technology Corporation]] (CASC).<ref name=":1">{{cite web|author=Yeung|title=China successfully launches Long March 7A rocket after failed first attempt|date=12 March 2021 |url=https://www.cnn.com/2021/03/12/asia/china-long-march-7a-launch-intl-hnk-scli-scn/index.html|access-date=2021-03-13|website=CNN|first=Jessie}}</ref>
+
+== Launch statistics ==
+; Launch outcomes
+{{#invoke:Chart | bar chart
+| height = 300
+| width = 400
+| stack = 1
+| group 1 = 0:0:0:0:1:0:0:0:0:0:1
+| group 2 = 0:0:0:0:0:0:0:0:0:0:0
+| group 3 = 1:1:0:0:0:4:3:3:4:7:4
+| group 4 = 0:0:0:0:0:0:0:0:0:0:0
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 16:17:18:19:20:21:22:23:24:25:26
+}}
+
+== List of launches ==
+{{main|List of Long March launches}}
+
+{{sticky header}}
+{| class="wikitable sticky-header"  style="text-align:center;"
+!Flight number
+!Date ([[Coordinated Universal Time|UTC]])
+!Variant
+!Launch site
+!Payload
+!Orbit
+!Result
+!{{Abbr|Ref|References}}
+|-
+
+|| Y1
+|| 25 June 2016<br/>12:00<ref name=spacechina-20160625/>
+|| 7 with [[Yuanzheng-1|YZ-1A]]
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Next-generation crewed spacecraft|Next-Generation Crew Capsule Scale Model]] {{*}} Star of Aoxiang {{*}} Aolong-1 {{*}} Tiange-1 {{*}} Tiange-2
+||[[Low Earth orbit|LEO]]
+| {{success}}
+||<ref>{{cite web|url=https://www.youtube.com/watch?v=alFgWFVKc04 |archive-url=https://ghostarchive.org/varchive/youtube/20211215/alFgWFVKc04 |archive-date=2021-12-15 |url-status=live|title=Long March 7 Maiden Flight – T–1 minute to upper stage separation|date=24 June 2016|publisher=CNTV|website=youtube.com|language=zh}}{{cbignore}}</ref><ref>{{cite web|url=https://www.youtube.com/watch?v=XS0i3j8zkRM |archive-url=https://ghostarchive.org/varchive/youtube/20211215/XS0i3j8zkRM |archive-date=2021-12-15 |url-status=live|title=ROCKET REENTRY – Lights up night sky! (Chang Zheng 7 Rocket)|author=Anthony|date=27 July 2016|first=Kevin|website=YouTube}}{{cbignore}}</ref>
+|-
+
+|| Y2
+|| 20 April 2017<br/>11:41<ref name=copuos2016tech20E/>
+|| 7
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tianzhou 1]]
+|| [[Low Earth orbit|LEO]]
+| {{success}}
+||<ref>{{cite news|url=https://www.nasaspaceflight.com/2017/04/tianzhou-1-china-debut-cargo-resupply-tiangong-2/|title=Tianzhou-1 – China launches and docks debut cargo resupply|author=Barbosa|date=19 April 2017|first=Rui C.|work=NASAspaceFlight.com}}</ref><ref>{{cite news|url=http://spaceflight101.com/tiangong-2/long-march-7-successfully-launches-tianzhou-1/|title=China's 'Heavenly Vessel' Sails into Orbit atop Long March 7 Rocket on Space Logistics Demonstration|date=20 April 2017|publisher=Spaceflight 101|archive-date=21 April 2017|access-date=20 April 2017|archive-url=https://web.archive.org/web/20170421000826/http://spaceflight101.com/tiangong-2/long-march-7-successfully-launches-tianzhou-1/|url-status=dead}}</ref>
+|-
+
+|| 7A-Y1 
+|| 16 March 2020<br/>13:34
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[XJY 6]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Failure}}
+||<ref name=AJ-space.com-14022020/><ref>{{cite news|url=https://forum.nasaspaceflight.com/index.php?topic=49871.0|title=EPIC FAILURE: XJY-6 - CZ-7A (Y1) - WSLC - 16 March 2020 (13:34 UTC)|publisher=NASASpaceFlight.com|date=16 March 2020|access-date=16 March 2020}}</ref><ref>{{cite web|url=https://www.nasaspaceflight.com/2020/03/long-march-7a-fails-xinjishu-yanzheng-6/|title=Long March 7A fails during Xinjishu Yanzheng-6 mission|last=Barbosa|first=Rui|date=16 March 2020|access-date=16 March 2020|website=NASASpaceFlight.com}}</ref>
+|-
+
+|| 7A-Y2 
+|| 11 March 2021<br/>17:51
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Shiyan (satellite)|Shiyan 9]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{success}}
+||<ref name=":1" /><ref name=":0"/>
+|-
+
+|| Y3
+|| 29 May 2021<br/>12:55
+|| 7
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tianzhou 2]]
+|| [[Low Earth orbit|LEO]]
+| {{Success}}
+||<ref>{{cite web|title=China launches new cargo ship to Tianhe space station module|url=https://www.space.com/china-tianzhou-2-cargo-mission-launch|website=space.com|date=29 May 2021 |access-date=May 30, 2021}}</ref>
+|-
+
+|| Y4
+|| 20 September 2021<br/>07:10
+|| 7
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tianzhou 3]]
+|| [[Low Earth orbit|LEO]]
+| {{Success}}
+||<ref>{{cite web |url=http://www.news.cn/english/2021-09/20/c_1310198883.htm |title=China launches cargo craft for space station supplies |date=20 September 2021 |access-date=20 September 2021 |work=[[Xinhua]]}}</ref>
+|-
+
+|| 7A-Y3
+|| 23 December 2021<br/>10:12
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Shiyan (satellite)|Shiyan 12-01]]<br>[[Shiyan (satellite)|Shiyan 12-02]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||<ref>{{cite web |last=Jones |first=Andrew |url=https://spacenews.com/long-march-7a-launches-classified-shiyan-12-satellites/ |title=Long March 7A launches classified Shiyan-12 satellites |work=[[SpaceNews]] |date=23 December 2021 |access-date=23 December 2021}}</ref>
+|-
+
+|| Y5
+|| 9 May 2022<br/>17:56
+|| 7
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tianzhou 4]]
+|| [[Low Earth orbit|LEO]]
+| {{Success}}
+||<ref>{{cite web |last=Clark |first=Stephen |url=https://spaceflightnow.com/2022/05/09/long-march-7-tianzhou-4-launch/ |title=China launches Tianzhou 4 cargo ship for space station |work=Spaceflight Now |date=9 May 2022 |access-date=9 May 2022}}</ref>
+|-
+
+|| 7A-Y5
+|| 13 September 2022<br/>13:18
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Chinasat|ChinaSat 1E]] 
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||<ref>{{cite web |last=Davenport |first=Justin |url=https://www.nasaspaceflight.com/2022/09/chang-zheng-7a-zhongxing-1e/ |title=Chang Zheng 7A launches military communications satellite |date=13 September 2022 |access-date=13 September 2022 |work=[[NASASpaceFlight]]}}</ref>
+|-
+
+|| Y6
+|| 12 November 2022<br/>02:03
+|| 7
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tianzhou 5]]
+|| [[Low Earth orbit|LEO]]
+| {{Success}}
+||<ref name="cn-schedule_tweet">{{cite tweet|number=1515851790499008513|user=CNSpaceflight|title=Key takeaways from the press conference: 7 launches in total from Wenchang<br />[...]<br />07/24 CZ5B Wentian<br />08/.. CZ7A ❓<br />10/.. CZ5B Mengtian<br />11/.. CZ7 Tianzhou-5<br />12/.. CZ7A ❓<br />2 crewed launches from Jiuquan<br />06/05 SZ14<br />12/.. SZ15|author=China Spaceflight|date=18 April 2022|access-date=18 April 2022}}</ref>
+|-
+
+|| 7A-Y4
+|| 8 January 2023<br/>22:00 
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Shijian|Shijian 23]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||<ref>{{cite tweet |number=1604495055149858817 |author=China Spaceflight |user=CNSpaceflight |title=The next Long March 7A launch planned in December has been postponed to January 09, 2023. The rocket has been recently transported to Wenchang  |date=18 December 2022 |access-date=18 December 2022}}</ref>
+|-
+
+|| Y7
+|| 10 May 2023<br/>13:22
+|| 7
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tianzhou 6]]
+|| [[Low Earth orbit|LEO]]
+| {{Success}}
+||<ref>{{cite web|title=China launches cargo mission to Tiangong space station|date=10 May 2023 |url=https://www.space.com/china-launches-tianzhou-6-cargo-mission-tiangong|publisher=Space.com|access-date= 10 May 2023}}</ref>
+|-
+
+|| 7A-Y6
+|| 3 November 2023<br/>14:54
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tongxin Jishu Shiyan|TJS-10]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||<ref name="Xinhua1">{{cite web |url=https://english.news.cn/20231104/cfe9bb341e244188914d5d780684ea62/c.html |title=China launches new communication technology experiment satellite |date=4 November 2023 |access-date=4 November 2023 |work=Xinhua}}</ref>
+|-
+
+|| Y8
+|| 17 January 2024<br/>14:27
+|| 7
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tianzhou 7]]
+|| [[Low Earth orbit|LEO]]
+| {{Success}}
+||<ref>{{Cite web |title=Long March 7 {{!}} Tianzhou 7 |url=https://nextspaceflight.com/launches/details/7370/|date=17 January 2024 |access-date=31 December 2025 |website=nextspaceflight.com |language=en}}</ref>
+|-
+
+|| 7A-Y8
+|| 29 June 2024<br/>11:57
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Chinasat|ChinaSat 3A]] 
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||<ref name="Xinhua1" />
+|-
+
+|| 7A-Y9
+|| 22 August 2024<br/>12:25
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Chinasat|ChinaSat 4A]] 
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||<ref name="Xinhua1" />
+|-
+
+|| Y9
+|| 15 November 2024<br/>15:13
+|| 7
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tianzhou 8]]
+|| [[Low Earth orbit|LEO]]
+| {{Success}}
+||<ref>{{Cite web |title=Long March 7 {{!}} Tianzhou 8 |url=https://nextspaceflight.com/launches/details/7371 |access-date=2024-11-15 |website=nextspaceflight.com |language=en}}</ref>
+|-
+
+|| 7A-Y11
+|| 29 March 2025<br/>16:05
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tongxin Jishu Shiyan|TJS-16]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||<ref name="Xinhua1" />
+|-
+
+|| 7A-Y15
+|| 20 May 2025<br/>11:50
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Chinasat|ChinaSat 3B]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||<ref name="Xinhua1" />
+|-
+
+|| Y10
+|| 14 July 2025<br/>21:34
+|| 7
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tianzhou 9]]
+|| [[Low Earth orbit|LEO]]
+| {{Success}}
+||<ref name="Space1">{{cite web |url=https://www.space.com/china-tianzhou-7-cargo-spacecraft-arrives-launch-site |title=China's next cargo spacecraft arrives at launch site ahead of early 2024 liftoff |date=23 November 2023 |access-date=5 January 2024 |work=Space}}</ref>
+|-
+
+|| 7A-Y14
+|| 9 September 2025<br/>02:00
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Yaogan|Yaogan 45]]
+|| [[Medium Earth orbit|MEO]]
+| {{Success}}
+||<ref name="Xinhua1" />
+|-
+
+|| 7A-Y13
+|| 3 November 2025<br/>03:47
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Yaogan|Yaogan 46]]
+|| [[Medium Earth Orbit|MEO]]
+| {{Success}}
+||
+|-
+
+|| 7A-Y10
+|| 30 November 2025<br/>12:20
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Shijian|Shijian 28]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||
+|-
+
+|| 7A-Y7
+|| 30 December 2025<br/>22:40
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Shijian|Shijian 29 A & B]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||
+|-
+
+|| Y11
+|| 11 May 2026<br/>00:14<ref name = "XH-11052026" />
+|| 7
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tianzhou 10]]
+|| [[Low Earth orbit|LEO]]
+| {{Success}}
+||<ref name="Space1"/><ref name = "XH-11052026" />
+|-
+
+|| 7A-Y12
+|| 26 May 2026<br/>16:16
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tongxin Jishu Shiyan|TJS-24]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||
+|-
+
+|| 7A-Y20
+|| 23 June 2026<br/>02:10
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tongxin Jishu Shiyan|TJS-26A]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||
+|-
+|| 7A-Y29
+|| 29 July 2026<br/>11:50
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Tianlian|Tianlian 3-01]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+||<ref>{{Cite web |date=2026-07-03 |title=Topic: ? - CZ-7A - Wenchang - July 17, 2026 (~11:50 UTC) |url=https://forum.nasaspaceflight.com/index.php?topic=65384.0 |url-status=live |access-date=2026-07-15 |website=NASASpaceFlight}}</ref>
+|-
+|| 7A-Y16
+|| 10 August 2026<br/>12:02
+|| 7A
+|| [[Wenchang Space Launch Site|Wenchang]], LC-2
+|| [[Chinasat|ChinaSat-4B]]
+|| [[Geostationary transfer orbit|GTO]]
+| {{Failure}}
+||<ref>{{Cite web |last=C |first=Jack |date=2026-08-10 |title=ChinaSat Spacecraft Lost in Failed Wenchang Launch [Long March 7A Y16] |url=https://www.china-in-space.com/p/chinasat-spacecraft-lost-in-failed |access-date=2026-08-10 |website=China in Space }}</ref>
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[List of Long March launches (2025-2029)]]
+
+== References ==
+{{Reflist|30em|refs=
+
+<ref name=calt-20160628c5776>{{cite web|url=http://www.calt.com/n482/n743/c5776/content.html|script-title=zh:未来，长征七号火箭将"挑大梁"|trans-title=Long March 7 to play the leading role in the future|publisher=China Academy of Launch Vehicle Technology|website=calt.com|date=2016-06-28|language=zh|access-date=2016-06-30|archive-date=17 August 2016|archive-url=https://web.archive.org/web/20160817135934/http://www.calt.com/n482/n743/c5776/content.html|url-status=dead}}</ref>
+
+<ref name=cmse-20160627>{{cite web|url=http://cmse.gov.cn/news/show.php?itemid=5507|script-title=zh:控制系统多项"国产化"技术护航长七首飞成功|trans-title=Successful maiden flight of the Long March 7 demonstrate indigenous avionics|publisher=China Manned Space Engineering Office|website=cmse.gov.cn|date=2016-06-27|language=zh|access-date=2016-06-29|url-status=dead|archive-url=https://web.archive.org/web/20160914060224/http://cmse.gov.cn/news/show.php?itemid=5507|archive-date=2016-09-14}}</ref>
+
+<ref name=cmse-manned201301>{{cite journal|last1=Fan|first1=Ruixiang|last2=Rong|first2=Yi|date=2013|script-title=zh:代中型运载火箭的发展展望|trans-title=Our prospective next-generation medium launch vehicle development|url=http://www.cnki.net/KCMS/detail/detail.aspx?filename=ZRHT201301003&dbname=cjfqtotal&dbcode=CJFQ&v=MDE4Njk5TE1ybzlGWjRSNkRnOC96aFlVN3pzT1QzaVFyUmN6RnJDVVJMeWZZZVJ1RnlEbVc3ekJQei9EZXJHNEg= |journal=载人航天 [Manned Spaceflight]|publisher=China Manned Space Engineering Office|volume=2013|issue=2013, 01|doi=10.16329/j.cnki.zrht.2013.01.009|issn=1674-5825|language=zh|access-date=June 30, 2016}}</ref>
+
+<ref name=guokr-20160303>{{cite web|url=http://www.guokr.com/article/441240/|title=2016年，还有哪些航天大事值得期待？{{!}} 科学人 {{!}} 果壳网 科技有意思|trans-title=What aerospace event to look for in 2016 |date=2016-03-03|website=guokr.com|access-date=2016-04-27|language=zh|quote=长征七号火箭原名长征二号F/H，最初可以看做长征二号F火箭换用YF-100和YF-115液氧煤油发动机的产物，但在实际研制中它应用了全数字化设计手段，代表了我国60年来运载火箭研制的最高水平}}</ref>
+
+<ref name=copuos2016tech20E>{{cite web|url=http://www.unoosa.org/documents/pdf/copuos/2016/copuos2016tech20E.pdf|last=Ping|first=Wu|title=China Manned Space Programme: Its Achievements and Future Developments |publisher=China Manned Space Agency|date=June 2016|access-date=2016-06-28}}</ref>
+
+<ref name=qq-20131219>{{cite web|url=http://news.qq.com/a/20131219/013441_all.htm|script-title=zh:突破运力"下限"的长征6号|trans-title=Advances in Light Capacity Long March 6|publisher=Tencent Military Channel |access-date=2015-08-03|language=zh|date=2013-12-19}}</ref>
+
+<ref name=nsf-20160625>{{cite web|url=https://www.nasaspaceflight.com/2016/06/china-debuts-long-march-7-rocket/|title=China successfully debuts Long March 7 – Recovers capsule|last=Barbosa|first=Rui C. |publisher=NASASpaceFlight.com|date=2016-06-25|access-date=2015-07-02}}</ref>
+
+<ref name=sd-lm7>{{cite web|url=http://sinodefence.com/rocketry/cz-7/|title=Chang Zheng-7 (Long March-7)|publisher=SinoDefence|access-date=2015-07-02}}</ref>
+
+<ref name=spacechina-20160625>{{cite web|url=http://www.spacechina.com/n25/n144/n206/n214/c1339839/content.html|script-title=zh:长征七号首飞成功 空间实验室任务大幕拉开|trans-title=Successful maiden flight of the Long March 7 mission Damulakai|website=spacechina.com|date=2016-06-25|language=zh|access-date=2016-06-25|archive-date=6 October 2016|archive-url=https://web.archive.org/web/20161006013927/http://www.spacechina.com/n25/n144/n206/n214/c1339839/content.html|url-status=dead}}</ref>
+
+<ref name=spacechina-20160625-c1338233>{{cite web|url=http://zhuanti.spacechina.com/n1318695/n1319534/n1319625/c1338233/content.html|script-title=zh:8年历程 拓荒与先行|trans-title=The Eight Year Tale of Pioneer and Leading|website=spacechina.com|date=2016-06-25|language=zh|access-date=2016-06-27}}</ref>
+
+<ref name=spacechina-20160625-c1338257>{{cite web|url=http://zhuanti.spacechina.com/n1318695/n1319534/n1319625/c1338257/content.html|script-title=zh:正式更名 迈出新一步|trans-title=Change of official name for a new step|website=spacechina.com|date=2016-06-25|language=zh|access-date=2016-06-27}}</ref>
+
+<ref name=spacechina-20160625-c1338695>{{cite web|url=http://zhuanti.spacechina.com/n1318695/n1319534/n1319625/c1338695/content.html|script-title=zh:立项论证 平地起高楼|trans-title=Demonstration project launches |website=spacechina.com|date=2016-06-25|language=zh|access-date=2016-06-27}}</ref>
+
+<ref name=xinhuanet-20160627-129091627>{{cite web|url=http://news.xinhuanet.com/tech/2016-06/27/c_129091627.htm|archive-url=https://web.archive.org/web/20160822152142/http://news.xinhuanet.com/tech/2016-06/27/c_129091627.htm|url-status=dead|archive-date=22 August 2016|script-title=zh:长征七号搭载的缩比返回舱成功着陆|trans-title=Scaled down return capsule that launched by the Long March-7 has landed successfully|website=xinhuanet.com|date=2016-06-27|language=zh|access-date=2016-06-27}}</ref>
+
+<ref name = "XH-11052026">{{cite web
+| last1=李
+| first1=国利
+| last2=刘
+| first2=艺
+| last3=陈
+| first3=凯姿
+| url=https://www.news.cn/tech/20260511/d65d6e2ae36a4f2f8816757c3b85d0dd/c.html
+| title=天舟十号货运飞船发射任务取得圆满成功 
+| publisher=XINHUAnet.com
+| date=11 May 2026
+| access-date=11 May 2026}}
+</ref>
+}}
+
+{{commons category|Long March 7}}
+{{Long March rockets}}
+{{Chinese launch systems}}
+{{Expendable launch systems}}
+{{China space station}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Vehicles introduced in 2016]]
+[[Category:2016 in China]]
+[[Category:2016 in technology]]

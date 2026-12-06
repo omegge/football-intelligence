@@ -1,0 +1,197 @@
+{{Short description|Variant of the Delta IV space launch vehicle}}
+{{Use American English|date=August 2020}}
+{{Use mdy dates|date=August 2025}}
+{{Infobox rocket
+| name           = Delta IV Heavy
+| logo           = Delta logo.png
+| logo_upright   = 0.3
+| image          = Delta IV launch 2013-08-28.jpg
+| caption        = Delta IV Heavy launches from [[Vandenberg Space Force Base]]
+| function       = [[Heavy-lift launch vehicle]]
+| manufacturer   = [[United Launch Alliance]]
+| webpage        = 
+| country-origin = United States
+| cpl            = US$350 million<ref>{{cite web|title=ULA CEO Tory Bruno|url=https://twitter.com/torybruno/status/963109303291854848|website=twitter.com|access-date=February 12, 2018|quote=Delta IV Heavy goes for about US$350M. That's current and future, after the retirement of both Delta IV Medium and Delta II.}}</ref><br />NRO: US$440 million
+| height         = {{cvt|70.7|m}}
+| diameter       = {{cvt|5.1|m}}
+| width          = {{cvt|15.3|m}}
+| mass           = {{cvt|733000|kg}}
+
+| family        = [[Delta (rocket family)|Delta]]
+| comparable    = {{flatlist|
+* [[Long March 5]]
+* [[Falcon Heavy]]
+* [[Proton-M]]
+}}
+| status        = Retired
+| sites         = {{plainlist|
+* [[Cape Canaveral Space Force Station|Cape Canaveral]], [[Cape Canaveral Space Launch Complex 37|SLC-37]]
+* [[Vandenberg Space Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 6|SLC-6]]
+}}
+| launches      = 16
+| success       = 15
+| fail          = 
+| partial       = 1
+| other_outcome = 
+| first         = December 21, 2004 ([[List of USA satellites|USA-181]])
+| last          = April 9, 2024 ([[List of NRO launches#Launch history|NROL-70]])
+| payloads      = {{flatlist|
+* [[EFT-1]]
+* [[NROL|NRO classified payloads]]
+** [[KH-11 Kennen|Kennen]]
+** [[Orion (satellite)|Orion]]
+* ''[[Parker Solar Probe]]''
+}}
+| stagedata = {{Infobox rocket/stage
+  |type        = booster
+  |name        = [[Common Booster Core|CBC]]
+  |number      = 2
+  |length      = {{cvt|40.8|m}}
+  |empty       = {{cvt|26760|kg}}
+  |gross       = {{cvt|226400|kg}}
+  |propmass    = {{cvt|200400|kg}}<ref name=sf1d4>{{cite web|title=Delta IV Heavy|url=http://www.spaceflight101.com/delta-iv-heavy.html|website=Spaceflight 101|access-date=July 26, 2014}}</ref>
+  |engines     = 1{{nnbsp}}×{{nnbsp}}[[RS-68]]
+  |thrust      = {{cvt|3140|kN}}
+  |total       = {{cvt|6280|kN}}
+  |SI          = {{Abbr|SL|at sea level}}: {{cvt|360|isp}}<br/>{{Abbr|vac|in vacuum}}: {{cvt|412|isp}}
+  |burntime    = 246 seconds
+  |fuel        = [[LH2|LH<sub>2</sub>]] / [[LOX]]
+  }}
+{{Infobox rocket/stage
+  |stageno     = First
+  |type        = stage
+  |name        = [[Common Booster Core|CBC]]
+  |length      = {{cvt|40.8|m}}
+  |empty       = {{cvt|26760|kg}}
+  |gross       = {{cvt|226400|kg}}
+  |propmass    = {{cvt|200400|kg}}<ref name=sf1d4>{{cite web|title=Delta IV Heavy|url=http://www.spaceflight101.com/delta-iv-heavy.html|website=Spaceflight 101|access-date=July 26, 2014}}</ref>
+  |engines     = 1{{nnbsp}}×{{nnbsp}}[[RS-68]]
+  |thrust      = {{cvt|3140|kN}}
+  |SI          = {{Abbr|SL|at sea level}}: {{cvt|360|isp}}<br/>{{Abbr|vac|in vacuum}}: {{cvt|412|isp}}
+  |burntime    = 334 seconds
+  |fuel        = [[LH2|LH<sub>2</sub>]] / [[LOX]]
+  }}
+  {{Infobox rocket/stage
+  |stageno     = Second
+  |type        = stage
+  |name        = [[Delta Cryogenic Second Stage|DCSS]]
+  |length      = {{cvt|13.7|m}}
+  |empty       = {{cvt|3490|kg}}
+  |gross       = {{cvt|30710|kg}}
+  |propmass    = {{cvt|27220|kg}}
+  |engines     = 1{{nnbsp}}×{{nnbsp}}[[RL10|RL10-B-2]]
+  |thrust      = {{cvt|110|kN|lbf}}
+  |SI          = {{cvt|465.5|isp}}
+  |burntime    = 1,125 seconds
+  |fuel        = [[LH2|LH<sub>2</sub>]] / [[LOX]]
+  }}
+}}
+
+The '''Delta IV Heavy''' (Delta 9250H) was an [[Evolved Expendable Launch Vehicle|expendable]] [[heavy-lift launch vehicle]], the largest member of the [[Delta IV]] family. Following the retirement of the [[Space Shuttle]] in 2011, it was the most capable operational launch vehicle until the [[Falcon Heavy]]'s debut in 2018. At the time of its retirement in 2024, it ranked third among active rockets in payload capacity.<ref name="DIV Heavy ars">{{cite web |last1=Clark |first1=Stephen |date=March 27, 2024 |title=The Delta IV Heavy, a rocket whose time has come and gone, will fly once more |url=https://arstechnica.com/space/2024/03/the-delta-iv-heavy-a-rocket-whose-time-has-come-and-gone-will-fly-once-more/ |access-date=November 9, 2024 |website=ars Technica}}</ref><ref>{{cite news |last1=Chang |first1=Kenneth |date=February 6, 2018 |title=Falcon Heavy, SpaceX's Big New Rocket, Succeeds in Its First Test Launch |url=https://www.nytimes.com/2018/02/06/science/falcon-heavy-spacex-launch.html |access-date=February 6, 2018 |newspaper=The New York Times |quote=The Falcon Heavy is capable of lifting 140,000 pounds to low Earth orbit, more than any other rocket today.}}</ref><ref>{{cite web |title=Mission Status Center |url=http://www.spaceflightnow.com/delta/d364/status.html |access-date=July 26, 2014 |publisher=Spaceflight Now |quote=The ULA Delta 4-Heavy is currently the world's largest rocket, providing the nation with reliable, proven, heavy lift capability for our country's national security payloads from both the east and west coasts. |archive-date=October 7, 2018 |archive-url=https://web.archive.org/web/20181007050039/https://spaceflightnow.com/delta/d364/status.html |url-status=dead }}</ref> Developed by [[Boeing Defense, Space & Security|Boeing]] and later manufactured by [[United Launch Alliance]] (ULA), it first flew in 2004. The Delta IV Heavy was retired after its 16th and final launch on 9 April 2024 and was succeeded by ULA's [[Vulcan Centaur]] rocket, which can offer similar heavy-lift capabilities at a lower cost with a single-core and six solid rocket boosters.<ref name="retire">{{cite web |last1=Erwin |first1=Sandra |date=August 24, 2020 |title=ULA to launch Delta 4 Heavy for its 12th mission, four more to go before rocket is retired |url=https://spacenews.com/ula-to-launch-delta-4-heavy-for-its-12th-mission-four-more-to-go-before-rocket-is-retired/ |access-date=August 29, 2020 |publisher=SpaceNews}}</ref><ref>{{cite web |date=February 9, 2024 |title=Delta IV Heavy - NROL-70 |url=https://nextspaceflight.com/launches/details/142 |access-date=February 10, 2024 |work=Next Spaceflight}}</ref>
+
+The vehicle consisted of three [[Common Booster Core|Common Booster Cores]] (CBCs), each powered by an [[RS-68]] engine. Two served as strap-on boosters attached to a central core. During ascent, all three engines ignited at liftoff, with the central engine throttling down partway through flight to conserve propellant before throttling up again after booster separation.<ref name="d4ppg">{{cite web |title=Delta IV Payload Planner's Guide, June 2013 |url=http://www.ulalaunch.com/uploads/docs/Launch_Vehicles/Delta_IV_Users_Guide_June_2013.pdf |url-status=dead |archive-url=https://web.archive.org/web/20140710005717/http://www.ulalaunch.com/uploads/docs/Launch_Vehicles/Delta_IV_Users_Guide_June_2013.pdf |archive-date=July 10, 2014 |access-date=July 26, 2014 |publisher=United Launch Alliance}}</ref><ref name="SFN20200826">{{cite web|url=https://spaceflightnow.com/2020/08/26/delta-4-heavy-likely-heading-for-geosynchronous-orbit-with-top-secret-payload/|title=Delta 4-Heavy likely heading for geosynchronous orbit with top secret payload|publisher=Spaceflight Now|date=August 26, 2020|access-date=August 27, 2020}}</ref>
+
+A distinctive feature of Delta IV Heavy launches was the hydrogen-rich ignition sequence, which often produced a large fireball that scorched the insulating foam on the boosters.<ref>{{cite web |author=Berger |first=Eric |author-link=Eric Berger (journalist) |date=January 21, 2019 |title=This massive rocket creates a fireball as it launches, and that's by design |url=https://arstechnica.com/science/2019/01/fire-engulfed-the-delta-iv-heavy-rocket-on-saturday-and-thats-normal/ |access-date=April 13, 2023 |website=Ars Technica}}</ref>
+
+== History ==
+[[File:Delta IV Heavy on pad with Orion EFT-1 (KSC-2014-4686).jpg|thumb|left|upright|Delta IV Heavy for [[Exploration Flight Test-1]]]]
+
+The Delta IV program was initiated by Boeing under the U.S. Air Force's [[Evolved Expendable Launch Vehicle]] program and was transferred to ULA in 2006. The Delta IV Heavy was developed as the most powerful configuration of the family, complementing the smaller Delta IV Medium.<ref name="space.com">{{cite news |last=Howell |first=Elizabeth |date=April 20, 2018 |title=Delta IV Heavy: Powerful Launch Vehicle |url=https://www.space.com/40360-delta-iv-heavy.html |access-date=July 21, 2018 |publisher=Space.com}}</ref>
+
+Its maiden flight on December 21, 2004 carried a [[Boilerplate (spaceflight)|boilerplate payload]] and ended in partial failure when cavitation in liquid-oxygen lines caused premature shutdown of the engines, leaving the test article in a lower-than-intended orbit.<ref name="D4H-2005">{{cite web |date=March 16, 2005 |title=Delta 4-Heavy investigation identifies rocket's problem |url=http://www.spaceflightnow.com/delta/d310/050316rootcause.html |access-date=July 26, 2014 |publisher=Spaceflight Now |archive-date=December 5, 2005 |archive-url=https://web.archive.org/web/20051205004916/http://www.spaceflightnow.com/delta/d310/050316rootcause.html |url-status=dead }}</ref> The rocket achieved its first fully successful operational flight in 2007 with the launch of the [[Defense Support Program|DSP-23]] satellite, and subsequently deployed several [[reconnaissance satellites]] for the [[National Reconnaissance Office]] (NRO).
+
+The rocket was also used for two notable missions for NASA, [[Exploration Flight Test-1]], the first uncrewed test of the [[Orion (spacecraft)|Orion spacecraft]] in 2014,<ref>{{cite web |date=December 5, 2014 |title=Second Stage Ignites as First Stage Falls Away |url=https://blogs.nasa.gov/orion/2014/12/05/second-stage-ignites-as-first-stage-falls-away/ |access-date=December 5, 2014 |archive-date=December 9, 2014 |archive-url=https://web.archive.org/web/20141209025344/https://blogs.nasa.gov/orion/2014/12/05/second-stage-ignites-as-first-stage-falls-away/ |url-status=dead }} {{PD-notice}}</ref> and the [[Parker Solar Probe]] launch in 2018, which required an additional [[Star 48]]BV third stage to achieve its elliptical [[heliocentric orbit]].<ref>{{cite web |title=Delta IV Parker Solar Probe |url=https://www.ulalaunch.com/missions/archived-launched/delta-iv-parker-solar-probe |access-date=December 11, 2020 |website=ulalaunch.com}}</ref>
+
+Production of Delta IV Heavy hardware ended in May 2023,<ref>{{cite web |title=ULA's Delta rocket assembly line falls silent |url=https://spaceflightnow.com/2023/06/20/ulas-delta-rocket-assembly-line-falls-silent/ |website=Spaceflight Now}}</ref> with its last mission flying for the NRO on April 9, 2024.<ref>{{Cite web |author1=Robert Z. Pearlman |date=April 9, 2024 |title='Heavy' history: ULA launches final Delta rocket after 64 years (video, photos) |url=https://www.space.com/final-delta-4-heavy-rocket-launch-nrol-70 |access-date=April 11, 2024 |website=Space.com |language=en}}</ref>
+
+== Capabilities ==
+At liftoff, the rocket had a mass of approximately {{Convert|733000|kg}} and generated about {{Convert|9420|kN}} of thrust.<ref name="SFN20200829">{{cite web |url=https://spaceflightnow.com/2020/08/26/delta-385-mission-status-center/|title=Live coverage: Launch of Delta 4-Heavy rocket set for early Saturday|publisher=Spaceflight Now|date=August 29, 2020|access-date=August 29, 2020}}</ref>
+
+The Delta IV Heavy had the following payload capacities:<ref name="Poster">{{Cite web |title=Vulcan Centaur Cutaway Poster |url=https://www.ulalaunch.com/docs/default-source/rockets/vulcancentaur.pdf |url-status=live |archive-url=https://web.archive.org/web/20221222061600/https://www.ulalaunch.com/docs/default-source/rockets/vulcancentaur.pdf |archive-date=December 22, 2022 |access-date=September 25, 2019 |publisher=ULA}}</ref><ref>{{cite web |last1=Ray |first1=Justin |date=December 7, 2004 |title=The Heavy: Triple-sized Delta 4 rocket to debut |url=http://www.spaceflightnow.com/delta/d310/041207preview.html |archive-url=https://web.archive.org/web/20041211171244/http://www.spaceflightnow.com/delta/d310/041207preview.html |archive-date=December 11, 2004 |access-date=May 13, 2014 |publisher=Spaceflight Now}}</ref>
+
+{| class="wikitable"
+!Orbit
+!Payload capacity
+|-
+|[[Low Earth orbit|LEO]]{{Efn|{{cvt|200|km}} circular orbit at 28.7° inclination}}
+|{{cvt|28370|kg}}
+|-
+|LEO-[[International Space Station|ISS]]{{efn|{{cvt|407|km}} circular orbit at 51.6° inclination}}
+|{{cvt|25980|kg}}
+|-
+|[[Polar orbit|Polar]]{{efn|{{cvt|200|km}} circular orbit at 90° inclination}}
+|{{cvt|23560|kg}}
+|-
+|[[Medium Earth orbit|MEO]]{{efn|{{cvt|20368|km}} circular orbit at 55° inclination}}
+|{{cvt|8450|kg}}
+|-
+|[[Geostationary transfer orbit|GTO]]{{efn|{{cvt|185|km}} perigee and {{cvt|35786|km}} apogee orbit at 27° inclination}}
+|{{cvt|14210|kg}}
+|-
+|[[Geostationary orbit|GEO]]{{efn|{{cvt|35786|km}} circular orbit at 0° inclination}}
+|{{cvt|6580|kg}}
+|-
+|[[Trans-lunar injection|TLI]]{{efn|1=[[Characteristic energy]] (C<sub>3</sub>) = −2&nbsp;km<sup>2</sup>/sec<sup>2</sup>}}
+|{{cvt|11290|kg}}
+|-
+|[[Trans-Mars injection|TMI]]{{efn|1=C<sub>3</sub> = +20&nbsp;km<sup>2</sup>/sec<sup>2</sup>}}
+|{{cvt|8000|kg}}
+|}
+;Notes
+{{Notelist}}
+
+
+A {{Convert|67.2|ft|m|-long|adj=mid|sp=us|order=flip}} carbon composite bisector payload faring was standard. The Delta IV with the extended fairing was over {{Convert|62|m|sp=us}} tall.
+
+An aluminum isogrid trisector fairing, derived from a [[Titan IV]] fairing, was also available as an option.<ref name="DeltaIVpayloadplanner">{{Cite web |date=September 2007 |title=Delta IV Payload Planners Guide |url=http://www.ulalaunch.com/site/docs/product_cards/guides/DeltaIVPayloadPlannersGuide2007.pdf |url-status=dead |archive-url=https://web.archive.org/web/20110722081616/http://www.ulalaunch.com/site/docs/product_cards/guides/DeltaIVPayloadPlannersGuide2007.pdf |archive-date=2011-07-22 |publisher=United Launch Alliance |pages=1–7}}</ref> The trisector fairing was first used on the [[Defense Support Program|DSP-23]] flight.<ref>[http://www.afspc.af.mil/library/factsheets/factsheet.asp?id=3643 US Air Force - EELV Fact Sheets] {{webarchive |url=https://web.archive.org/web/20140427031225/http://www.afspc.af.mil/library/factsheets/factsheet.asp?id=3643|date=April 27, 2014}}</ref>
+
+== Launch history ==
+{{transcluded section|source=List of Delta IV Heavy launches}}
+{{#section-h:List of Delta IV Heavy launches|Launch History}}
+
+{{Notelist}}
+[[File:Delta IV NROL-70 Launch (8334015).jpg|thumb|Delta IV Heavy in its final mission, NROL-70.]]
+
+== Comparable vehicles ==
+{{further|Heavy-lift launch vehicle}}
+{{div col|colwidth=35em}}
+Current:
+* [[Long March 5]] (geostationary transfer orbit)
+* [[Long March 5B]] (low Earth orbit)
+* [[Long March 7A]] (geostationary transfer orbit)
+* [[Falcon Heavy]]
+* [[Proton-M]]
+* [[Vulcan Centaur]]
+* [[Angara (rocket family)|Angara A5]]
+* [[Ariane 6]]
+* [[New Glenn]]
+
+Retired or cancelled:
+* [[Ariane 5]] (retired)
+* [[Atlas V#Historically proposed versions|Atlas V Heavy]] (proposed, never developed)
+* [[Saturn IB]] (retired)
+* [[Titan (rocket family)|Titan III]] (retired)
+* [[Titan IV]] (retired)
+{{div col end}}
+
+== See also ==
+{{Portal|Spaceflight}}
+* [[Comparison of orbital launch systems]]
+* [[Comparison of orbital rocket engines]]
+* [[National Launch System]], (1991–1993) study
+
+== References ==
+{{Reflist|30em}}
+
+== External links ==
+{{commons category}}
+
+
+{{United Launch Alliance}}
+{{Thor and Delta rockets}}
+{{Psp}}
+{{Expendable launch systems}}
+{{US launch systems}}
+{{DEFAULTSORT:Delta 4 Heavy}}
+[[Category:Delta (rocket family)]]
+[[Category:Vehicles introduced in 2004]]

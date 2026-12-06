@@ -1,0 +1,97 @@
+{{Short description|American small space launch rocket}}
+{{about|the rocket|the trawler|FV Athena II|other uses|Athena (disambiguation)}}
+{{Infobox rocket
+|name = Athena II
+|image = Athena 2 - Lunar Prospector.jpg
+|caption = Athena II at LC-46 with [[Lunar Prospector]]
+|manufacturer = [[Lockheed Martin]]<br>[[Alliant Techsystems]]
+|function = Small [[expendable launch system]]
+|country-origin = United States
+|status = Retired
+|sites = [[CCAFS|Cape Canaveral]] [[LC-46]]<br/>[[Vandenberg AFB]] [[SLC-6]]
+|launches = 3
+|success = 2
+|fail = 1
+|first = 7 January 1998
+|last = 24 September 1999
+|family      =  [[Athena (rocket family)|Athena]]
+|comparable  =  [[Falcon 1]]<br/>[[Minotaur IV]]<br/>[[Taurus (rocket)|Taurus]]
+|height       =  {{convert|28.2|m}}
+|diameter     =  {{convert|2.36|m}}
+|mass         =  {{convert|120700|kg}}
+|stages       =  Four
+|capacities =  
+  {{Infobox rocket/Payload
+  |location =  [[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|2065|kg}}
+  }}
+  {{Infobox rocket/Payload
+  |location =  [[Sun-synchronous orbit|SSO]]
+  |kilos    =  {{convert|1165|kg}}
+  }}
+  {{Infobox rocket/Payload
+  |location =  [[Geosynchronous transfer orbit|GTO]]
+  |kilos    =  {{convert|593|kg}}
+  }}
+|stagedata={{Infobox rocket/Stage
+  |type       = stage
+  |stageno    = First
+  |name       = [[Castor 120]]
+  |engines    = 1 [[solid-fuel rocket|solid]]
+  |thrust     = {{convert|1900|kN}}
+  |SI         = 280 sec
+  |burntime   = 83 seconds
+  |fuel       = [[Hydroxyl-terminated polybutadiene|HTPB]]/[[Ammonium perchlorate|AP]]
+  }} {{Infobox rocket/Stage
+  |type       = stage
+  |stageno    = Second
+  |name       = Castor 120
+  |engines    = 1 solid
+  |thrust     = {{convert|1900|kN}}
+  |SI         = 280 sec
+  |burntime   = 83 seconds
+  |fuel       = HTPB/AP
+  }} {{Infobox rocket/Stage
+  |type       = stage
+
+  |stageno    = Third
+  |name       = [[Orbus 21D]]
+  |engines    = 1 solid
+  |thrust     = {{convert|189.2|kN}}
+  |SI         = 293 sec
+  |burntime   = 150 seconds
+  |fuel       = HTPB/AP
+  }} {{Infobox rocket/Stage
+  |type       = stage
+  |stageno    = Fourth
+  |name       = [[Orbital Adjustment Module|OAM]]
+  |engines    =  4 [[MR-107]]
+  |thrust     =  {{convert|882|N}}
+  |SI         =  222 sec
+  |burntime   =  1,500 seconds
+  |fuel       = [[Hydrazine]]
+  }}
+}}
+The '''Athena II''' is an American small [[expendable launch system]] which was used for three launches between 1998 and 1999,<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/athena.htm |title=Athena |last=Wade |first=Mark |publisher=Encyclopedia Astronautica |access-date=27 March 2010 |archive-url=https://web.archive.org/web/20100329150041/http://www.astronautix.com/lvs/athena.htm |archive-date=29 March 2010 |url-status=dead }}</ref> and which was scheduled to return to service in 2012 but has not been flown again as of 2024. It is a member of the [[Athena (rocket family)|Athena]] family of rockets, along with the smaller [[Athena I]]. 
+
+The Athena II is a four-stage rocket, consisting of solid first, second and third stages, and a [[monopropellant]] liquid-fueled fourth stage. The first and second stages are [[Castor (rocket stage)|Castor]] 120s, which are also used on some versions of the [[Taurus (rocket)|Taurus]] rocket. An [[Orbus 21D]] motor was used as the third stage on launches during the 1990s. A planned second generation Athena II launch vehicle will use a [[Castor 30]] third stage which is under currently under development for the [[Taurus II]].<ref name="OSC-TII">{{cite web|url=http://www.orbital.com/NewsInfo/Publications/TaurusII_Bro.pdf|title=Taurus II|publisher=Orbital Sciences Corporation|access-date=27 March 2010| archive-url= https://web.archive.org/web/20100326170415/http://www.orbital.com/NewsInfo/Publications/TaurusII_Bro.pdf| archive-date= 26 March 2010 | url-status= live}}</ref><ref>{{Cite web |title=Lockheed Martin and ATK Announce 2nd Generation Athena Launch Vehicles |url=https://news.lockheedmartin.com/2010-03-25-Lockheed-Martin-and-ATK-Announce-2nd-Generation-Athena-Launch-Vehicles |access-date=2022-10-10 |website=Media - Lockheed Martin |language=en-us}}</ref> The fourth stage is an [[Orbital Adjustment Module]], fueled by [[hydrazine]] and propelled by four [[MR-107]] engines, which is used for final insertion.<ref name="GSP">{{cite web|url=http://space.skyrocket.de/doc_lau/athena-llv.htm|title=Athena (LLV / LMLV)|last=Krebs|first=Gunter|publisher=Gunter's Space Page|access-date=27 March 2010| archive-url= https://web.archive.org/web/20100213074354/http://space.skyrocket.de/doc_lau/athena-llv.htm| archive-date= 13 February 2010 | url-status= live}}</ref><ref name="OAM">{{cite web|url=http://www.astronautix.com/stages/oam.htm|title=OAM|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=27 March 2010| archive-url= https://web.archive.org/web/20100401041052/http://www.astronautix.com/stages/oam.htm| archive-date= 1 April 2010 | url-status= dead}}</ref>
+
+Prior to its retirement in 1999, Athena II launches were made from [[Spaceport Florida Launch Complex 46|Launch Complex 46]] at [[Spaceport Florida]] and [[Vandenberg AFB Space Launch Complex 6|Space Launch Complex 6]] at [[Vandenberg Air Force Base]]. LC-46 will also be used for Athena IIc launches, with [[Mid-Atlantic Regional Spaceport Launch Pad 0|Launch Pad 0B]] of the [[Mid-Atlantic Regional Spaceport]] and [[Kodiak Launch Complex Pad 1|Pad 1]] of the [[Kodiak Launch Complex]] also offered. 
+
+During the 1990s, three Athena II launches were conducted, with one failure. Its maiden flight was conducted from LC-46 at Spaceport Florida, and lifted off at 02:28 GMT on 7 January 1997. The launch, which was the first to take place from Spaceport Florida, successfully placed the [[Lunar Prospector]] spacecraft into orbit for [[NASA]]. The next Athena II launch took place from SLC-6 at Vandenberg on 27 April 1999, with the [[Ikonos]] satellite for [[Space Imaging]]. The launch ended in failure after the [[payload fairing]] failed to separate, and as a result the rocket had too much mass to achieve orbital velocity.<ref>{{cite web|url=https://www.wired.com/1999/04/lockheed-ikonos-fell-into-sea/ |title=Lockheed: Ikonos Fell into Sea |date=29 April 1999 |publisher=Wired |access-date=27 March 2010 |url-status=live |archive-url=https://web.archive.org/web/20121104145334/http://www.wired.com/science/discoveries/news/1999/04/19403 |archive-date=4 November 2012 }}</ref> The third launch also took place from SLC-6 at Vandenberg, on 24 September 1999. The payload, [[Ikonos|Ikonos 1]], was also for Space Imaging, and successfully reached orbit.<ref name="EA"/><ref name="JSR-LL">{{cite web|url=http://planet4589.org/space/log/launchlog.txt|title=Launch Log|last=McDowell|first=Jonathan|publisher=Jonathan's Space Page|access-date=27 March 2010| archive-url= https://web.archive.org/web/20100507025754/http://planet4589.org/space/log/launchlog.txt| archive-date= 7 May 2010 | url-status= live}}</ref>
+
+==See also==
+*[[ALV X-1]]
+*[[Comparison of small lift launch systems]]
+*[[Comparison of solid-fuelled orbital launch systems]]
+*[[Taurus II]]
+
+==References==
+{{reflist}}
+
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Space launch vehicles of the United States]]
+[[Category:Lockheed Martin space launch vehicles]]
+[[Category:Alliant Techsystems]]

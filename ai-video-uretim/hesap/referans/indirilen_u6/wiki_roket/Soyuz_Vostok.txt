@@ -1,0 +1,92 @@
+{{Short description|Soviet expendable carrier rocket}}
+{{refimprove|date=December 2009}}
+{{no orbit for payload}}
+{{Infobox Rocket
+|name = '''Vostok-2''' (11A510)
+|image = 
+|caption = 
+|upright = 
+|function = [[Small-lift launch vehicle]]
+|manufacturer = [[OKB-1]]
+|country-origin = [[Soviet Union]]
+|height = {{cvt|NNNN|m}}
+|diameter = {{cvt|NNNN|m}}
+|mass = {{cvt|NNNN|kg}}
+|stages = 4
+|capacities = {{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |kilos    = {{cvt|4500|kg}}
+  }}
+|family = [[R-7 (rocket family)|R-7]]
+|derivatives = 
+|status = Retired
+|sites = [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+|launches = 2
+|success = 2
+|first = 27 December 1965
+|last = 20 July 1966
+|payloads = [[RORSAT|US-A]]
+|stagedata = 
+  {{Infobox Rocket/Stage
+  | type          = booster
+  | diff          = First stage
+  | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.}}
+  | number        = 4
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-107]]
+  | thrust        = {{cvt|994.3|kN}}
+  | total         = {{cvt|{{#expr:994.3*4}}|kN}}
+  | SI            = {{cvt|315|isp}}
+  | burntime      = 118 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Second
+  | type          = stage
+  | diff          = core
+  | name          = Block A
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-108]]
+  | thrust        = {{cvt|977.7|kN}}
+  | SI            = {{cvt|315|isp}}
+  | burntime      = 292 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Third
+  | type          = stage
+  | name          = 
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-0109]]
+  | thrust        = {{cvt|54.5|kN}}
+  | SI            = {{cvt|365|isp}}
+  | burntime      = 365 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Fourth
+  | type          = stage
+  | name          = Unknown
+  | engines       = 
+  | thrust        = <!-- {{cvt|54.5|kN}} -->
+  | SI            = <!-- {{cvt|365|isp}} -->
+  | burntime      = <!-- 365 seconds -->
+  | fuel          = <!-- [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]] -->
+  }}
+}}
+
+The '''Soyuz/Vostok''' ([[GRAU index]]: '''11A510''') was an interim [[expendable launch system|expendable]] [[launch vehicle|carrier rocket]] used by the [[Soviet Union]] in 1965 and 1966. Two were launched with prototype [[RORSAT|US-A]] satellites.<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/soyuz.htm|title=Soyuz|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=2009-04-15|url-status=dead|archive-url=https://web.archive.org/web/20100107163113/http://astronautix.com/lvs/soyuz.htm|archive-date=2010-01-07}}</ref>
+
+The Soyuz/Vostok was launched from [[Baikonur Cosmodrome Site 31|Site 31/6]] at the [[Baikonur Cosmodrome]]. It consisted of the boosters (first stage) and second stage (core) from a [[Soyuz (rocket)|Soyuz]] rocket combined with the third stage of the [[Vostok-2 (rocket)|Vostok-2]], and an unknown fourth stage.<ref name="EA"/> Along with the [[Voskhod (rocket)|Voskhod]]-derived [[Polyot (rocket)|Polyot]], it was built as an interim between the cancellation of the [[UR-200]] development programme, and the introduction of the [[Tsyklon-2]], which took over US-A launches once it entered service.
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{reflist}}
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+{{R-7 rockets}}
+
+{{DEFAULTSORT:Soyuz Vostok}}
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:R-7 (rocket family)]]
+[[Category:Vehicles introduced in 1965]]

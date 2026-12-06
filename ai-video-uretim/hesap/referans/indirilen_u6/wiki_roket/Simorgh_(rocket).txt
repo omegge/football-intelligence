@@ -1,0 +1,194 @@
+{{short description|Iranian expendable launch vehicle}}
+{{Infobox rocket
+| name           = Simorgh
+| image          = سیمرغ - افتتاح پایگاه ملی فضایی امام خمینی(ره) (2).jpg
+| caption        = The Simorgh satellite launch vehicle launching on its first orbital test flight on 27 July 2017.
+
+| country-origin = {{IRN}}
+| height         = {{cvt|25.9|m}}
+| diameter       = {{cvt|2.4|m}} first stage, {{cvt|1.5|m}} second stage
+| mass           = {{cvt|87|tonnes|lb}}
+| stages         = 2 (optional 3rd stage)
+
+| capacities     =
+{{Infobox rocket/Payload
+  | location     = [[Low Earth orbit|LEO]] 500 km
+  | mass         = {{cvt|250{{endash}}350|kg}}<ref>{{Cite web |date=2017-07-28 |title=Iran launches Simorgh satellite carrier from Imam Khomeini Space Center |url=https://en.mehrnews.com/news/126769/Iran-launches-Simorgh-satellite-carrier-from-Imam-Khomeini-Space |access-date=2024-01-28 |website=Mehr News Agency |language=en}}</ref>
+}}
+
+| family         = Derived from [[Safir (rocket)|Safir]]
+| derivatives    = 
+| comparable     =
+
+| function       = [[Launch vehicle|Small-lift space launch vehicle]]
+| sites          = [[Imam Khomeini Space Launch Terminal]]
+| status         = Retired
+| first          = 19 April 2016 (suborbital)<br/>27 July 2017 (orbital)
+| last           = 6 December 2024 (orbital)
+| launches       = 7 or 8 (1 suborbital)
+| success        = 3 (1 suborbital)
+| fail           = 3 or 4 
+| partial        =
+
+| stagedata = {{Infobox Rocket/Stage
+  |type     = stage
+  |stageno  = First
+  |engines  = 4 × modified [[Shahab-3]] engines<ref>{{Cite web |title=Simorgh (Safir-2) |url=https://space.skyrocket.de/doc_lau/simorgh.htm |access-date=2024-01-28 |website=Gunter's Space Page |language=en}}</ref> + 4 verniers
+  |thrust   = {{cvt|1590|kN}}
+  |burntime = 120 seconds
+  |SI       = 
+  |fuel     = [[dinitrogen tetroxide|{{N2O4}}]] / [[UDMH]] 
+  |length   = 17.8 m
+  |diameter = 2.4 m
+  }}
+  {{Infobox Rocket/Stage
+  |type     = stage
+  |stageno  = Second
+  |engines  = 4 × LRE-4 ([[R-27 Zyb]] vernier engines)
+  |thrust   = {{cvt|71.6|kN}}
+  |SI       = 
+  |burntime = 320 seconds
+  |fuel     = [[dinitrogen tetroxide|{{N2O4}}]] / [[UDMH]] 
+  |length   = 
+  |diameter = 1.5 m
+  }} 
+  {{Infobox Rocket/Stage
+  |type     = stage
+  |stageno  = Third
+  |diff       = Optional
+  |engines  = [[Saman-1 (rocket stage)|Saman-1]]
+  |thrust   = {{cvt|13|kN}}
+  |SI       = 
+  |burntime = 40 seconds 
+  |fuel     = [[Solid-propellant rocket|Solid]]
+  |length   = 
+  |diameter = 
+  }}
+}}'''Simorgh''' ({{langx|fa|ماهواره‌بر سیمرغ}}, ''[[Simurgh]]''), also called '''Safir-2''', is an Iranian [[expendable launch system|expendable launch vehicle]].<ref name="spaceflightnow.com">{{Cite web|title=Iran fails in satellite launch attempt – Spaceflight Now|url=https://spaceflightnow.com/2020/02/10/iran-fails-in-satellite-launch-attempt/}}</ref><ref>{{cite news|date=2010-02-03|title=Iran brags it launched rocket into space... with mouse, turtles & worms|work=New York Daily News|url=http://www.nydailynews.com/news/world/2010/02/03/2010-02-03_iran_brags_it_launched_rocket_into_space_with_mouse_turtles__worms.html|archive-url=https://web.archive.org/web/20100207003220/http://www.nydailynews.com/news/world/2010/02/03/2010-02-03_iran_brags_it_launched_rocket_into_space_with_mouse_turtles__worms.html|url-status=dead|archive-date=February 7, 2010|access-date=2010-02-03}}</ref> It is the successor of the [[Safir (rocket)|Safir]], Iran's first space launch vehicle.<ref>{{Cite web|date=2020-01-28|title="سفیر" رسما بازنشسته شد تا "سیمرغ" مهیای سفر فضایی شود/ طلسم استفاده ماهواره‌بر ایرانی از سوخت جامد با سریر و سروش می‌شکند؟ +عکس|url=https://www.mashreghnews.ir/news/1036082/سفیر-رسما-بازنشسته-شد-تا-سیمرغ-مهیای-سفر-فضایی-شود-طلسم|access-date=2021-12-30|website=مشرق نیوز|language=fa}}</ref> Its mission is to carry heavier satellites into higher orbit than Safir.<ref name=":7">{{Cite web |last=YJC |first=خبرگزاری باشگاه خبرنگاران {{!}} آخرین اخبار ایران و جهان {{!}} |date=2021-12-31 |title=پرواز دوباره سیمرغ/ ماهواره‌بر سیمرغ چه ویژگی‌هایی دارد؟ |url=https://www.yjc.ir/fa/news/8015967/%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%B3%DB%8C%D9%85%D8%B1%D8%BA-%D9%85%D8%A7%D9%87%D9%88%D8%A7%D8%B1%D9%87%E2%80%8C%D8%A8%D8%B1-%D8%B3%DB%8C%D9%85%D8%B1%D8%BA-%DA%86%D9%87-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%E2%80%8C%D9%87%D8%A7%DB%8C%DB%8C-%D8%AF%D8%A7%D8%B1%D8%AF |access-date=2022-03-27 |website= |language=fa}}</ref>
+
+The project was unveiled by [[President of Iran|Iranian President]] [[Mahmoud Ahmadinejad]] on 3 February 2010, as part of celebrations of the first anniversary of the launch of [[Omid]], the first indigenously launched Iranian satellite,<ref>{{cite news|url=https://www.voanews.com/a/iran-announces-new-rockets-satellites-on-space-day-83430352/111906.html|title=Iran Announces New Rockets, Satellites on Space Day|first=Elizabeth |last=Arrott|work=VOA News|date=2010-02-03|access-date=2010-02-03}}</ref><ref>{{Cite web |title=Iran test-fires satellite carrier: media |url=https://www.chinadaily.com.cn/world/2010-02/03/content_9422931.htm |access-date=2025-12-28 |website=www.chinadaily.com.cn}}</ref> and was launched for the first time on 19 April 2016.<ref name=":2">{{Cite web |date=24 April 2016 |title=Simorgh First Launch - an Iranian Success or Failure? |url=http://defense-update.com/20160424_simorgh.html}}</ref>
+
+== Design ==
+Simorgh is a [[Multistage rocket|two-stage]] [[Liquid-propellant rocket|liquid-fueled]] rocket developed from the [[Safir (rocket)|Safir]] rocket. It is able to place a {{convert|250|kg|abbr=on|adj=on}} to {{cvt|350|kg}} payload into a [[Circular orbit|circular]] {{convert|500|km|abbr=on|adj=on}} [[low Earth orbit]] (LEO).<ref>{{Cite web |title=Simorgh (Safir-2) |url=https://space.skyrocket.de/doc_lau/simorgh.htm |access-date=2026-10-19 |website=Gunter's Space Page |language=en}}</ref> It is also the first Iranian rocket that can place multiple payloads into orbit (e.g., one main payload and several secondary [[CubeSat|cubesats]]). In comparison, the Safir was only able to place a 50&nbsp;kg payload into a 250x375 km [[elliptic orbit]].<ref name=":3">{{Cite web |date=2020-03-22 |title=ماهواره‌بر "سیمرغ" چگونه متولد شد؟ +عکس |url=https://www.mashreghnews.ir/news/1054343/ماهواره-بر-سیمرغ-چگونه-متولد-شد-عکس |access-date=2021-06-26 |website=مشرق نیوز |language=fa}}</ref><ref>{{Cite web |last=Entekhab.ir |first=پایگاه خبری تحلیلی انتخاب {{!}} |date=December 30, 2021 |title=برای نخستین بار، سه محموله تحقیقاتی توسط ماهواره‌بر سیمرغ با موفقیت به ارتفاع ۴۷۰ کیلومتری پرتاب شد |url=https://www.entekhab.ir/fa/news/654656 |access-date=2022-06-29 |website=fa |language=fa}}</ref>
+
+The Simorgh rocket is {{convert|26.5|m|ft}} long, and has a launch mass of {{convert|87|t|lb}}. Its first stage, with a diameter of 2.4 meters, is powered by a cluster of four synchronized [[Safir (rocket)#Variants|Safir-1B]] first-stage engines with four separate turbopumps, each of these engines generating up to {{convert|37,000|kgf|kN lbf}} of thrust. The first stage also utilizes a set of four [[Vernier thruster|vernier engines]] sharing a single turbopump used for attitude control and providing an additional {{cvt|14,000|kgf|kN lbf}}. At liftoff, these engines generate a total {{cvt|162,000|kgf|kN lbf}} of thrust.<ref name="fars">{{cite web|date=2010-02-03|title=Iranian DM: Simorgh to Carry Tolou, Mesbah Satellites into Space|url=http://english.farsnews.ir/newstext.php?nn=8811141592|url-status=dead|archive-url=https://web.archive.org/web/20111113072413/http://english.farsnews.com/newstext.php?nn=8811141592|archive-date=2011-11-13|access-date=2010-02-03|publisher=Fars News Agency}}</ref><ref name=":0">{{Cite web|date=2017-08-16|title=موشک های ماهواره بر ایران|url=https://jangaavaran.ir/%d9%85%d8%a7%d9%87%d9%88%d8%a7%d8%b1%d9%87-%d8%a8%d8%b1%d9%87%d8%a7%d9%8a-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/|access-date=2021-04-15|website=جنگاوران|language=fa-IR}}</ref> The second stage with a diameter of 1.5 meters utilizes a set of four smaller engines similar to the two engines of Safir's second stage. These produce a total {{Cvt|7000|kgf|kN lbf}} of thrust.<ref name=":0" /><ref name=":1">{{Cite web|title=Safir-2 (Simorgh) IRILV|url=https://b14643.eu/Spacerockets_1/Rest_World/Simorgh-IRILV/Description/Frame.htm|archive-url=https://web.archive.org/web/20101015121850/http://www.b14643.de/Spacerockets_1/Rest_World/Simorgh-IRILV/Description/Frame.htm|url-status=live|archive-date=October 15, 2010|access-date=2021-04-15|website=b14643.eu}}</ref>
+
+The Simorgh's total flight time to a [[Low Earth orbit|500-530km orbit]] is between 480 and 495 seconds.<ref name=":3" /> The first stage burns for about 102 seconds.<ref name=":4">{{Cite web |title=تحقق ۹۰ درصد اهداف تحقیقاتی در پرتاب ماهواره "ظفر" |url=https://defapress.ir/fa/news/384569/%D8%AA%D8%AD%D9%82%D9%82-%DB%B9%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D8%AA%D8%AD%D9%82%DB%8C%D9%82%D8%A7%D8%AA%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%B1%D8%AA%D8%A7%D8%A8-%D9%85%D8%A7%D9%87%D9%88%D8%A7%D8%B1%D9%87-%D8%B8%D9%81%D8%B1 |access-date=2022-03-16 |website=defapress.ir}}</ref> Stages separation takes place at an altitude of 90&nbsp;km and a velocity of 2300&nbsp;m/s. The fairing shroud is ejected simultaneously with the second stage engine's ignition. The satellite is then accelerated to 7400&nbsp;m/s and injected into its designated orbit.<ref name=":3" />
+
+In contrast to its predecessor [[Safir (rocket)|Safir]], the Simorgh is integrated and assembled vertically on a launch pad located at the [[Imam Khomeini Space Launch Terminal|Imam Khomeini Space Center]]. Each stage goes through manufacturing horizontally and is subsequently brought to the launch pad, where final assembly of the stages is completed with the aid of a custom-designed [[Service structure|service tower]].<ref name=":3" />
+ 
+[[File:Simorgh Launch Pad at Imam Khomeini Space Center.png|alt=Simorgh Launch Pad at Imam Khomeini Space Center|thumb|347x347px|The Simorgh launch pad at the Imam Khomeini Space Center.|center]]
+
+[[Saman-1 (rocket stage)|Saman-1]] is a [[Solid-propellant rocket|solid-fueled]] orbital transfer system under development that produces {{Cvt|1,300|kgf|kN lbf}} of thrust and will be used as an additional upper stage in future.<ref name=":0" /><ref name=":1" /><ref>{{Cite web |date=2021-06-27 |title=انجام اولین آزمون زیرمداری سامانه انتقال مداری/آزمون زیرمداری دوم در برنامه بعدی پژوهشگاه فضایی |url=https://www.isna.ir/news/1400040604263/انجام-اولین-آزمون-زیرمداری-سامانه-انتقال-مداری-آزمون-زیرمداری |access-date=2022-06-29 |website=ایسنا |language=fa}}</ref>
+
+== Reliability ==
+The development of the Simorgh has been marked with difficulties and unreliability of certain sub-systems due to the overcomplexity of its engines and [[turbopump]]s. Out of the system's first four launches (two [[Orbital spaceflight|orbital]] and two [[Sub-orbital spaceflight|sub-orbital]] launches) there have been three failures, giving the rocket a reliability rating of twenty five percent. There were however, indications of progressive improvements to the design and reliability of the system with each successive launch; with the 2017 launch operating for 120 seconds before failure, the 2019 launch operating 450 seconds before failure, and the 2020 launch operating correctly for 475 seconds out of the 490 seconds of operation required for a successful mission, giving the missions a 25, 92, 97, percent success rate respectively, indicating a trend of increasing reliability in the design.<ref name=":3" /><ref>{{Cite web|last=Egozi|first=Arie|date=2020-06-29|title=New Iranian Missile Could Strike Central Europe: Analysis|url=https://breakingdefense.com/2020/06/new-iranian-missile-could-strike-central-europe-analysis/|access-date=2021-06-26|website=Breaking Defense|language=en-US}}</ref><ref>{{Cite web|last=Berger|first=Eric|date=2021-06-25|title=Rocket Report: China to copy SpaceX's Super Heavy? Vulcan slips to 2022|url=https://arstechnica.com/science/2021/06/rocket-report-china-to-copy-spacexs-super-heavy-vulcan-slips-to-2022/|access-date=2021-06-27|website=Ars Technica|language=en-us}}</ref>
+
+== Launch history ==
+{| class="wikitable"
+|-
+! Satellite(s)
+! Date & Time ([[UTC]])
+!Launch site 
+!Satellite Mass
+! Outcome
+! Remarks
+
+|-
+| No payload
+| 19 April 2016
+|[[Semnan Space Center|Semnan]] [[Imam Khomeini Space Launch Terminal|LP-2]]
+|N/A
+| style="background: #9EFF9E; vertical-align: middle; text-align: center; " class="table-success" | Success
+|[[Sub-orbital spaceflight|Sub-orbital]] test flight.<ref name=":2" />
+|-
+| No payload
+| 27 July 2017
+|[[Semnan Space Center|Semnan]] [[Imam Khomeini Space Launch Terminal|LP-2]]
+|100 kg<ref>{{Cite web |title=Toloo 1, 2 |url=https://space.skyrocket.de/doc_sdat/toloo.htm |access-date=2024-06-02 |website=Gunter's Space Page |language=en}}</ref>
+| style="background: #FFC7C7; vertical-align: middle; text-align: center; " class="table-failure" | Failure
+|[[Orbital spaceflight|Orbital]] test flight.<ref name=":4" /> Simorgh operated for 136 seconds.<ref name=":4" /> Second stage failed.<ref name="gunter-simorgh">{{cite web |last=Krebs |first=Gunter |title=Simorgh (Safir-2) |url=https://space.skyrocket.de/doc_lau/simorgh.htm |access-date=15 January 2019 |work=Gunter's Space Page}}</ref>
+|-
+| Payam (named "AUT-SAT" previously)<ref name=gunter-simorgh/>
+| 15 January 2019
+|[[Semnan Space Center|Semnan]] [[Imam Khomeini Space Launch Terminal|LP-2]]
+|90 kg<ref>{{Cite web |title=Payam-e Amirkabir (AUTSAT 1, Amir-Kabir 1) |url=https://space.skyrocket.de/doc_sdat/payam-e-amirkabir.htm |access-date=2024-06-02 |website=Gunter's Space Page |language=en}}</ref>
+| style="background: #FFC7C7; vertical-align: middle; text-align: center; " class="table-failure" | Failure
+|Orbital test flight.<ref name=":4" /> Simorgh operated for 455 seconds.<ref name=":4" /> Third stage failed.<ref name="cnn-20190115">{{cite news |last1=Tawfeeq |first1=Mohammed |last2=Qiblawi |first2=Tamara |date=15 January 2019 |title=Despite US warning, Iran launches satellite and fails |url=https://edition.cnn.com/2019/01/15/middleeast/iran-satellite-launch-intl/index.html |access-date=15 January 2019 |work=[[CNN]]}}</ref>
+|-
+| Zafar-1<ref>https://spaceflightnow.com/2020/02/10/iran-fails-in-satellite-launch-attempt/ - 11 February 2020</ref>
+| 9 February 2020, 15:45
+|[[Semnan Space Center|Semnan]] [[Imam Khomeini Space Launch Terminal|LP-2]]
+|113 kg<ref>{{Cite web |title=Zafar 1, 2 |url=https://space.skyrocket.de/doc_sdat/zafar.htm |access-date=2024-06-02 |website=Gunter's Space Page |language=en}}</ref>
+| style="background: #FFC7C7; vertical-align: middle; text-align: center; " class="table-failure" | Failure
+|Orbital test flight.<ref name=":6">{{Cite web |date=2020-02-12 |title=بیش از ۹۵ درصد از اهداف طراحی شده برای پرتاب ماهواره ظفر محقق شد |url=https://www.mehrnews.com/news/4851687/بیش-از-۹۵-درصد-از-اهداف-طراحی-شده-برای-پرتاب-ماهواره-ظفر-محقق |access-date=2022-03-16 |website=خبرگزاری مهر {{!}} اخبار ایران و جهان {{!}} Mehr News Agency |language=fa}}</ref> Simorgh operated for 475 seconds. Satellite reached speed of 6,500&nbsp;m/s out of the 7,400&nbsp;m/s required to orbit. First stage operated fully correctly.<ref name=":4" /><ref>{{Cite news |title=Iranian Satellite Launched But Fails To Reach Earth's Orbit |url=https://www.rferl.org/a/iran-says-satellite-launch-imminent-in-next-few-hours-/30424791.html |access-date=2020-02-09 |website=RadioFreeEurope/RadioLiberty |language=en}}</ref> Second stage failed.<ref name=":6" />
+|-
+| Unknown
+| 12 June 2021
+|[[Semnan Space Center|Semnan]] [[Imam Khomeini Space Launch Terminal|LP-2]]
+|
+| style="background: #EEE; vertical-align: middle; white-space: nowrap; text-align: center; " class="table-Unknown" | Disputed launch existence
+|U.S. official stated "is aware of an Iranian rocket launch failure". Satellite imagery "looked like a launch" occurred. [[Ministry of Information and Communications Technology of Iran|Iran's Telecommunications Minister]] denied any launch.<ref>{{Cite web |date=2021-06-23 |title=Iran likely had failed rocket launch, preparing for another |url=https://apnews.com/article/donald-trump-united-nations-iran-middle-east-business-f9ab572d6eab6bccd93c0c8796fd2702 |access-date=2021-12-30 |website=AP NEWS |language=en}}</ref>
+|-
+| Three research devices<ref name=":5">{{Cite web |title=Iran launches rocket into space as nuclear talks continue |url=https://www.aljazeera.com/news/2021/12/30/iran-announces-new-space-launch-amid-nuclear-talks-in-vienna |access-date=2021-12-30 |website=www.aljazeera.com |language=en}}</ref>
+| 30 December 2021
+|[[Semnan Space Center|Semnan]] [[Imam Khomeini Space Launch Terminal|LP-2]]
+|TBA
+| style="background: #FFC7C7; vertical-align: middle; text-align: center; " class="table-failure" | Failure
+|Orbital test flight.<ref name=":7" />First time Iran launched multiple payloads in the same launch.<ref name=":7" />
+Simorgh operated for about 600 seconds (500 seconds for the second stage). Devices didn't enter orbit; reached an altitude of 470&nbsp;km and a speed of 7,350&nbsp;m/s, out of the 7,600&nbsp;m/s required.<ref>{{Cite web |date=2021-12-30 |title="Simorgh" satellite carrier successfully launched into space |url=https://en.mehrnews.com/news/182354/Simorgh-satellite-carrier-successfully-launched-into-space |access-date=2021-12-30 |website=Mehr News Agency |language=en}}</ref><ref>{{Citation |title=مستند پرواز سیمرغ |date=2022-01-02 |trans-title=The flight of the Simorgh documentary |url=https://www.youtube.com/watch?v=rhBOrs7-fSY |access-date=2022-03-16 |language=fa}}</ref>
+|-
+|Mahda, Keyhan-2 and Hatef-1
+|28 January 2024
+|[[Semnan Space Center|Semnan]] [[Imam Khomeini Space Launch Terminal|LP-2]]
+|TBA
+| style="background: #9EFF9E; vertical-align: middle; text-align: center; " class="table-success" | Success
+|First successful orbital launch of Simorgh, placed three satellites into a 1100 x 450&nbsp;km orbit. The launch occurred just 8 days after the first successful orbital launch of [[Qaem 100]].
+|-
+|[[Saman-1 (rocket stage)|Saman-1]], Fakhr-1 and one other research satellite
+|6 December 2024
+|[[Semnan Space Center|Semnan]] [[Imam Khomeini Space Launch Terminal|LP-2]]
+|300 kg
+| style="background: #9EFF9E; vertical-align: middle; text-align: center; " class="table-success" | Success
+|The launch of the [[Saman-1 (rocket stage)|Saman-1]] orbital transfer block to an altitude of 400 kilometers, along with two other payloads (including the Fakhr-1 satellite), with a total weight of 300 kilograms, breaking weight record.
+|-
+|Navak-1
+|18 February 2025
+|[[Semnan Space Center|Semnan]] [[Imam Khomeini Space Launch Terminal|LP-2]]
+|40 kg
+| style="background: #FFC7C7; vertical-align: middle; text-align: center; " class="table-failure" | Failure
+|Reports initially stated that Iran planned to launch the 40 kg "Navak" satellite into GTO orbit (200 to 31,000 km altitude) on February 18, 2024.
+
+However, updates on the mission stopped, suggesting the launch may have failed — though officials likely withheld the news to avoid harming the country’s image.<ref>{{Cite web |date=2024-12-06 |title=ماهواره‌بر سیمرغ رکورد بزرگترین و سنگین‌ترین تزریق محموله فضایی در مدار را شکست |url=https://www.isna.ir/news/1403091611164/ |access-date=2024-12-06 |website=ایسنا |language=fa}}</ref><ref>{{Cite web |date=2025-02-16 |title=Iran to launch 'Navak' micro-class satellite, continuing series of space missions |url=https://www.tehrantimes.com/news/509852/Iran-to-launch-Navak-micro-class-satellite-continuing-series |access-date=2025-07-21 |website=Tehran Times |language=en}}</ref>
+|}
+
+== Gallery ==
+<gallery>
+File:Simorgh Payam launch 08 (7x5 crop).jpg|Simorgh during the launch of Payam satellite on 15 January 2021
+File:Simorgh Payam launch FARS 07.jpg|Simorgh during launch preparations
+File:Simorgh Payam launch 06.jpg|Simorgh in its servicing tower
+</gallery>
+
+== See also ==
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+* [[Iranian Space Agency]]
+*[[Saman-1 (rocket stage)]]
+'''Other Iranian satellite launch vehicles'''
+* [[Safir (rocket)]]
+* [[Qased (rocket)]]
+* [[Qaem 100 (rocket)|Qaem-100 (rocket)]]
+*[[Zuljanah (rocket)]]
+
+== References ==
+{{reflist}}
+{{Clear}}
+
+== External links ==
+{{commons category|Simorgh (rocket)}}
+
+{{Iranian Space Program}}
+{{ELVs}}
+
+[[Category:Space launch vehicles of Iran]]
+[[Category:Microsatellite launch vehicles]]

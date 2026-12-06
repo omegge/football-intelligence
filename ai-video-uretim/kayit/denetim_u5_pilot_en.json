@@ -1,0 +1,220 @@
+{
+ "kimlik": "u5_pilot_en",
+ "ozet": {
+  "GEÇTİ": 30,
+  "UYARI": 5,
+  "KALDI": 0
+ },
+ "kontroller": [
+  {
+   "alan": "bilim",
+   "kontrol": "kanca:vt4_yukseklik_km",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 375 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "kanca:vt4_kesif_saat_sonra",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 15 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "sayac:kayit_sayisi_1LD",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 1669 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "sayac:on_yil_sayisi.1990",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 13 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "sayac:on_yil_sayisi.2020",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 1026 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "enyakin:en_yakin_km",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 228 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "enyakin:uc11_cap_m",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [0.4, 0.9] / model [0.4, 0.9] (fark %0.00, sınıf KABA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "celyabinsk:cel_cap_m",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 18.3 / model 18.3 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "celyabinsk:cel_carpma_kt",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 441 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "apophis:apophis_yuzey_km",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 31633 / model 31633 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "apophis:apophis_cap_km",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 0.34 (NASA)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kanca",
+   "durum": "GEÇTİ",
+   "detay": "0.031; düşük güvenli: ['kilometres']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar kanca",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['13', '2020', '375', '15'] / duyulan ['13', '2020', '375', '15']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) sayac",
+   "durum": "GEÇTİ",
+   "detay": "0.042; düşük güvenli: ['from']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar sayac",
+   "durum": "UYARI",
+   "detay": "altyazı ['1900', '1669', '1990', '13', '2020', '1000'] / duyulan ['1900', '1', '669', '1990', '13', '2020']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) enyakin",
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: ['kilometres']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar enyakin",
+   "durum": "UYARI",
+   "detay": "altyazı ['228', '1'] / duyulan ['228']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) celyabinsk",
+   "durum": "GEÇTİ",
+   "detay": "0.042; düşük güvenli: ['a']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar celyabinsk",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['2013', '18', '440'] / duyulan ['2013', '18', '440']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) apophis",
+   "durum": "UYARI",
+   "detay": "0.097; düşük güvenli: ['meters', 'km']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar apophis",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['340', '13', '2029', '31600'] / duyulan ['340', '13', '2029', '31', '600']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kapanis",
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER toplam (sayılar hariç)",
+   "durum": "GEÇTİ",
+   "detay": "0.040"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Ses yüksekliği",
+   "durum": "GEÇTİ",
+   "detay": "-14.0 LUFS (hedef -14 ±1)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Gerçek tepe",
+   "durum": "GEÇTİ",
+   "detay": "-1.5 dBFS (≤ -1,0)"
+  },
+  {
+   "alan": "sure",
+   "kontrol": "Hedef süre",
+   "durum": "GEÇTİ",
+   "detay": "86.2 sn (hedef 60–90 sn)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Zaman sırası",
+   "durum": "GEÇTİ",
+   "detay": "184 sözcük"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Süre sınırları",
+   "durum": "GEÇTİ",
+   "detay": "toplam 86.175 sn"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Sözcük-ses uyumu (±250 ms)",
+   "durum": "GEÇTİ",
+   "detay": "%98.8 (173 eşleşen sözcük)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "SRT dosyası",
+   "durum": "GEÇTİ",
+   "detay": "out/u5_pilot_en/u5_pilot_en.srt"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Video-ses süre uyumu",
+   "durum": "GEÇTİ",
+   "detay": "video 86.17 sn / ses 86.17 sn"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Siyah kare (>0,5 sn)",
+   "durum": "UYARI",
+   "detay": "[('38.5', '43.9'), ('48.1', '53.1'), ('62.1', '69.0667'), ('79', '80.3')]"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Donmuş görüntü (>2,5 sn)",
+   "durum": "UYARI",
+   "detay": "['65.6333']"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Kare paftası",
+   "durum": "GEÇTİ",
+   "detay": "out/u5_pilot_en/pafta.jpg (gözle incelenmeli)"
+  },
+  {
+   "alan": "lisans",
+   "kontrol": "Varlık lisans manifesti",
+   "durum": "GEÇTİ",
+   "detay": "eksik: []"
+  }
+ ]
+}

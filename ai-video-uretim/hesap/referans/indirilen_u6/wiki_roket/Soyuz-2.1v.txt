@@ -1,0 +1,272 @@
+{{Short description|Russian expendable carrier rocket}}
+{{Distinguish|Soyuz-2.1a|Soyuz-2.1b}}
+{{Use British English|date=January 2014}}
+{{Use dmy dates|date=April 2026}}
+{{Infobox Rocket
+|name           = Soyuz{{nbhyph}}2.1v
+|image          = Воздушно-космические силы провели успешный пуск новой ракеты-носителя «Союз-2.1В» с космодрома Плесецк 07.jpg
+|upright        = 1.2
+|caption        = Soyuz{{nbhyph}}2.1v prepared for the launch of the Kosmos 2511 and 2512 military satellites in December&nbsp;2015
+|function       = [[Small-lift launch vehicle]]
+|manufacturer   = [[Progress Rocket Space Centre|RKTs Progress]]
+|country-origin = [[Russia]]
+|height         = {{cvt|44|m}}
+|diameter       = {{cvt|3|m}}
+|mass           = {{cvt|158000|kg}}
+|stages         = 2
+|capacities     = {{Infobox Rocket/Payload
+ |location      = [[Low Earth orbit|LEO]]
+ |altitude      = {{cvt|200|km}}
+ |inclination   = 51.8°
+ |mass          = {{cvt|2850|kg}}
+ }}
+{{Infobox Rocket/Payload
+ |location      = [[Low Earth orbit|LEO]]
+ |altitude      = {{cvt|200|km}}
+ |inclination   = 62.8°
+ |mass          = {{cvt|2800|kg}}
+ }}
+
+| family         = [[R-7 (rocket family)|R-7]] ([[Soyuz (rocket family)|Soyuz]])
+| derived_from   = [[Soyuz-2]]
+
+|comparable     = [[Long March 2C]]<br/>[[PSLV]]
+|status         = Retired
+|sites          = [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+
+|launches       = 13
+|success        = 12
+|fail           = 
+|partial        = 1
+
+|first          = 28 December 2013
+|last           = 5 February 2025
+
+|stagedata      = {{Infobox rocket/stage
+ | stageno       = First
+ | type          = stage
+ | length        = {{cvt|27.77|m}}
+ | diameter      = {{cvt|2.95|m}}
+ | empty         = {{cvt|11000|kg}}
+ | gross         = {{cvt|129000|kg}}
+ | propmass      = <!-- {{cvt|xxx|kg}} -->
+ | engines       = {{Unbulleted list
+   | 1 × [[NK-33]]A
+   | 1 × [[RD-0110R]]
+   }}
+ | thrust        = {{Unbulleted list
+   | NK-33A {{abbr|SL|at sea level}}: {{cvt|1515|kN}}
+   | NK-33A {{abbr|vac|in vacuum}}: {{cvt|1687|kN}}
+   | RD-0110R {{abbr|SL|at sea level}}: {{cvt|230.5|kN}}
+   | RD-0110R {{abbr|vac|in vacuum}}: {{cvt|265|kN}}
+   }}
+ | SI            = {{Unbulleted list
+   | NK-33A {{abbr|SL|at sea level}}: {{cvt|297|isp}}
+   | NK-33A {{abbr|vac|in vacuum}}: {{cvt|331|isp}}
+   | RD-0110R {{abbr|SL|at sea level}}: {{cvt|259.4|isp}}
+   | RD-0110R {{abbr|vac|in vacuum}}: {{cvt|298.4|isp}}
+   }}
+ | burntime      = 225 seconds
+ | fuel          = [[LOX]] / [[RP-1]]
+ }}
+{{Infobox rocket/stage
+ | stageno       = Second
+ | type          = stage
+ | name          = Block I
+ | length        = {{cvt|7.95|m}}
+ | diameter      = {{cvt|3|m}}
+ | empty         = {{cvt|2380|kg}}
+ | gross         = {{cvt|25380|kg}}
+ | propmass      = <!-- {{cvt|xxx|kg}} -->
+ | engines       = 1 × [[RD-0124]]
+ | thrust        = {{cvt|294|kN}}
+ | SI            = {{cvt|359|isp}}
+ | burntime      = 275 seconds
+ | fuel          = [[LOX]] / [[RP-1]]
+ }}
+{{Infobox rocket/stage
+ | stageno       = Third
+ | type          = stage
+ | diff          = optional
+ | name          = [[Volga (rocket stage)|Volga]]<ref>{{Cite web |title=Volga upper stage |url=http://russianspaceweb.com/volga.html |access-date=10 March 2016 |website=RussianSpaceWeb}}</ref>
+ | length        = {{cvt|1.025|m}}
+ | diameter      = {{cvt|3.2|m}}
+ | empty         = {{cvt|840|kg}}
+ | gross         = <!-- gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional --> 
+ | propmass      = {{cvt|300-900|kg}}
+ | engines       = 1 × [[17D64]]<ref name="nsf-20160427">{{Cite web |date=27 April 2016 |title=Soyuz-2-1 launches maiden mission from Vostochny |url=https://www.nasaspaceflight.com/2016/04/vostochny-maiden-soyuz-launch/ |access-date=2016-05-01 |website=nasaspaceflight.com}}</ref>
+ | thrust        = {{cvt|2.94|kN}}
+ | SI            = {{cvt|307|isp}}
+ | burntime      = 410 seconds
+ | fuel          = {{chem2|N2O4|link=dinitrogen tetroxide}} / [[UDMH]]
+ }}
+}}
+
+The '''Soyuz{{nbhyph}}2.1v''' ({{langx|ru|Союз{{nbhyph}}2.1в||Union{{nbhyph}}2.1c}},{{Efn|The third letter of the Cyrillic alphabet, 'в' (vee), is [[transliteration|transliterated]] as 'v'. Given that this rocket is the third in the Soyuz-2 family, a more appropriate [[sense-for-sense translation]] would be the third letter of the Latin alphabet, 'c'.}} [[GRAU index]]: '''14A15''') was a Russian expendable [[small-lift launch vehicle]], developed as a derivative of the [[Soyuz-2]] series. It is notable for omitting the four strap-on boosters common to other [[R-7 (rocket family)|R-7 family]] rockets, making it the first R-7 variant without them.
+
+Developed by the [[Progress Rocket Space Centre]] (RKTs Progress) in [[Samara]], the Soyuz{{nbhyph}}2.1v was originally known as '''Soyuz{{nbhyph}}1''' during early development. Launches were conducted from the [[Plesetsk Cosmodrome]] in northwest Russia, and were expected to also be conducted from the [[Vostochny Cosmodrome]] in eastern Russia,<ref>{{Cite web |last=Peslyak |first=Alexander |date=24 July 2013 |title=Vostochny Cosmodrome clears the way to deep space |url=http://rbth.co.uk/science_and_tech/2013/07/24/vostochny_cosmodrome_clears_the_way_to_deep_space_28345.html |access-date=30 December 2013 |website=rbth.co.uk |publisher=Russia Beyond The Headlines}}</ref> and the [[Baikonur Cosmodrome]] in [[Kazakhstan]], but none ever took place.<ref name="Samara">{{Cite web |title="Soyuz-1" middle class launch vehicle |url=http://www.samspace.ru/ENG/RN/souz_1.htm |url-status=dead |archive-url=https://web.archive.org/web/20090419163533/http://www.samspace.ru/ENG/RN/souz_1.htm |archive-date=19 April 2009 |access-date=11 April 2009 |publisher=Samara Space Centre}}</ref>
+
+== Design and configuration ==
+[[File:PlesetskRocketLaunch2019-02.jpg|thumb|left|Base of first stage, showing NK-33 and RD-0110R engines]]
+
+The Soyuz{{nbhyph}}2.1v represents a significant departure from previous Soyuz configurations. Unlike its predecessors, it does not utilize four strap-on boosters. Instead, its single core stage is powered by the [[NK-33]] engine, a high-performance engine originally built in the 1970s for the Soviet [[N1 (rocket)|N1]] Moon rocket. Due to its fixed configuration, the core stage also employs the [[RD-0110R]] vernier engine, which consists of four gimbaled chambers for steering and contributes approximately {{convert|230.5|kN|lk=on}} of thrust.<ref name="kbkha-rd0110r">{{Cite web |title=Steering engine RD0110R (14D24) Carrier rocket "Soyuz-2.1v" |url=http://www.kbkha.ru/?p=8&cat=8&prod=74 |access-date=1 June 2015 |publisher=KBKhA |language=Russian}}</ref>
+
+A limited number of NK-33 engines were available, leading to plans for replacement by the [[RD-193]], a newer engine derived from the [[Angara (rocket family)|Angara]]'s [[RD-191]], itself a derivative of the [[Zenit (rocket family)|Zenit]]'s [[RD-170]]. However, full transition to the RD-193 has not occurred.<ref>{{Cite web |title=New engine for light rocket "Soyuz" prepare for mass production at the end of the year |url=http://www.novosti-kosmonavtiki.ru/news/7229/ |access-date=8 April 2013 |publisher=Новости космонавтики |language=Russian}}</ref>
+
+The second stage is identical to the third stage of the Soyuz-2.1b, utilizing a single [[RD-0124]] engine. Most missions also employ the [[Volga (rocket stage)|Volga]] upper stage, adapted from the propulsion system of the [[Yantar (satellite)|Yantar]] reconnaissance satellite. Volga offers a lighter and more cost-effective alternative to the [[Fregat]] upper stage used on other Soyuz-2 missions.
+
+The Soyuz{{nbhyph}}2.1v is optimized for small payloads. From Baikonur, it can deliver up to {{convert|2850|kg}} to a {{cvt|200|km}} circular [[low Earth orbit]] (LEO) at 51.8° inclination, and up to {{convert|2800|kg}} to the same altitude at 62.8° inclination from Plesetsk.<ref name="Samara" /><ref>{{Cite web |date=10 November 2014 |title=Soyuz-2.1 B |url=https://www.slideshare.net/tseitlin/soyuz-21-b}}</ref>
+
+== List of launches ==
+
+{| class="wikitable"
+!Flight
+!Date (UTC)
+!Launch site
+!Upper stage
+!Payload
+!Orbit
+!Remarks
+!Outcome
+|-
+|1
+|28 December 2013<br />13:30
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|[[Volga (rocket stage)|Volga]]
+|[[Aist 1]], SKRL-756 #1/2
+|[[Low Earth orbit|LEO]]
+|Maiden flight of Soyuz{{nbsp}}2.1v
+|{{Success}}
+|-
+|2
+|5 December 2015<br />15:08
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|[[Volga (rocket stage)|Volga]]
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2511 & 2512]]
+|[[Low Earth orbit|LEO]]
+|[[Earth observation satellite|Earth observation]] Radar calibration
+|{{Partial failure}}
+|-
+|3
+|23 June 2017<br />18:04
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|[[Volga (rocket stage)|Volga]]
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2519]] 
+|[[Low Earth orbit|LEO]]
+|Military satellite, possibly [[geodesy]] project [[Nivelir]]
+|{{Success}}
+|-
+|4
+|29 March 2018<br />17:38
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|{{n/a}}
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2525]] (EMKA)
+|[[Sun-synchronous orbit|SSO]]
+|[[Earth observation]]
+|{{Success}}
+|-
+|5
+|10 July 2019<br />17:14
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|[[Volga (rocket stage)|Volga]]
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2535 to 2538]]
+|[[Low Earth orbit|LEO]]
+|[[Geodesy]]
+|{{Success}}
+|-
+|6
+|25 November 2019<br />17:52
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|[[Volga (rocket stage)|Volga]]
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2542 & 2543]]
+|[[Low Earth orbit|LEO]]
+|Satellite inspection
+|{{Success}}
+|-
+|7
+|9 September 2021<br />19:59
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|[[Volga (rocket stage)|Volga]]
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2551]] (EO MKA No.{{nbsp}}1)
+|[[Sun-synchronous orbit|SSO]]
+|[[Reconnaissance satellite|Reconnaissance]]
+|{{Success}}
+|-
+|8
+|1 August 2022<br />20:25
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|[[Volga (rocket stage)|Volga]]
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2558]] (Nivelir No.{{nbsp}}3)
+|[[Polar orbit|Polar]]
+|[[Reconnaissance satellite|Surveillance]]
+|{{Success}}
+|-
+|9
+|21 October 2022<br />19:20
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|[[Volga (rocket stage)|Volga]]
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2561 & 2562]]<ref>{{Cite web |date=21 October 2022 |title=Ракета «Союз-2.1в» с секретными военными спутниками стартовала с космодрома Плесецк |trans-title=Soyuz-2.1v rocket with secret military satellites launched from Plesetsk cosmodrome |url=https://tvzvezda.ru/news/20221021237-oHTJF.html |language=ru}}</ref>
+|[[Sun-synchronous orbit|SSO]]
+|[[Reconnaissance satellite|Surveillance]]
+|{{Success}}
+|-
+|10
+|29 March 2023<br />19:57
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|{{n/a}}
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2568]] (EO MKA No.{{nbsp}}4)
+|[[Sun-synchronous orbit|SSO]]
+|[[Reconnaissance satellite|Reconnaissance]]
+|{{Success}}
+|-
+|11
+|27 December 2023<br />07:03
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|{{n/a}}
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2574]] (Razbeg No.{{nbsp}}1)
+|[[Sun-synchronous orbit|SSO]]
+|[[Reconnaissance satellite|Reconnaissance]]
+|{{Success}}
+|-
+|12
+|9 February 2024<br />07:03
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|{{n/a}}
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2575]] (Razbeg No.{{nbsp}}2)
+|[[Sun-synchronous orbit|SSO]]
+|[[Reconnaissance satellite|Reconnaissance]]
+|{{Success}}
+|-
+|13
+|5 February 2025<br />03:59
+|[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 43|Site{{nbsp}}43/4]]
+|[[Volga (rocket stage)|Volga]]
+|[[List of Kosmos satellites (2501–2750)|Kosmos 2581-2583]] (MKA B1-3)
+|[[Polar orbit|Polar]]
+|Final flight of Soyuz 2.1v
+|{{Success}}
+|}
+[[File:Воздушно-космические силы провели успешный пуск новой ракеты-носителя «Союз-2.1В» с космодрома Плесецк 13.jpg|thumb|A 2015 nighttime launch of Soyuz-2.1v.]]
+
+== See also ==
+{{Portal|Spaceflight}}
+* [[List of R-7 launches]]
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+{{Commons}}
+* {{Official website}}
+
+{{Expendable launch systems}}
+{{Russian launch vehicles}}
+{{R-7 rockets}}
+
+[[Category:R-7 (rocket family)]]
+[[Category:Space launch vehicles of Russia]]
+[[Category:2013 in spaceflight]]
+[[Category:Vehicles introduced in 2013]]

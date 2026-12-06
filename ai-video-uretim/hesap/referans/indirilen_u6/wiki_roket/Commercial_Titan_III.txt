@@ -1,0 +1,75 @@
+{{Short description|American expendable launch system}}
+{{Use American English|date=August 2026}}
+{{Infobox Rocket
+|image = Commercial Titan 3 launching Mars Observer.jpg
+|caption = Launch of the last CT-3 with [[Mars Observer]]
+|function = Medium carrier rocket
+|country-origin = United States
+|manufacturer  = [[Martin Marietta]]
+|family = [[Titan (rocket family)|Titan]]
+|status = Retired
+|sites = [[Cape Canaveral Air Force Station Launch Complex 40|LC-40]], [[Cape Canaveral Air Force Station|CCAFS]]
+|launches = 4
+|success = 3
+|partial = 1
+|first = 1 January 1990
+|last = 25 September 1992
+|payloads = [[Mars Observer]]
+}}
+
+The '''Commercial Titan III''', also known as '''CT-3''' or '''CT-III''', was an American [[expendable launch system]], developed by [[Martin Marietta]] during the late 1980s and flown four times during the early 1990s. It was derived from the [[Titan 34D]], and was originally proposed as a medium-lift expendable launch system for the [[US Air Force]], who selected the [[Delta II]] instead. Development was continued as a commercial launch system, and the first rocket flew in 1990. Due to higher costs than contemporary rockets such as the [[Ariane 4]], orders were not forthcoming, and the CT-3 was retired in 1992.<ref name="wade">{{cite web|url=http://www.astronautix.com/lvs/titan.htm|archive-url=https://web.archive.org/web/20080805095233/http://www.astronautix.com/lvs/titan.htm|url-status=dead|archive-date=August 5, 2008|title=Titan|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=2014-08-17}}</ref>
+
+The Commercial Titan III differed from the Titan 34D in that it had a stretched second stage, and a larger payload fairing to accommodate dual satellite payloads.<ref name="wade"/>
+
+All four launches occurred from [[Cape Canaveral Air Force Station Launch Complex 40|LC-40]] at [[Cape Canaveral Air Force Station]]. The first carried two [[communications satellite]]s, [[Skynet 4A]] and [[JCSAT-2]], and was launched at 00:07 UTC on 1 January 1990, which was 19:07 [[Eastern Time Zone|local time]] on 31 December 1989. The launch received the [[International Designator]] 1990-001, using the UTC date.<ref>{{cite web|last=Krebs |first=Gunter D. |title=Orbital Launches of 1990 |website=Gunter's Space Page |access-date=May 18, 2025 |url=https://space.skyrocket.de/doc_chr/lau1990.htm}}</ref>
+
+The second launch occurred on 14 March, and carried the [[Intelsat 603]] satellite.<ref name="gunter"/> The rocket's second stage failed to separate, and the payload could only be released from the rocket by means of jettisoning its [[kick motor]].<ref>{{cite web|title=Launch failures: the “Oops!” factor |first=Wayne |last=Eleazer |date=January 31, 2011 |url=https://www.thespacereview.com/article/1768/2 |website=thespacereview.com|access-date=May 17, 2025}}</ref> It was later visited by {{OV|105}}, on mission [[STS-49]]. Astronauts attached a new kick motor, which raised the satellite into a [[geosynchronous transfer orbit]], as had originally been planned.<ref name="sts49"/>
+
+The third launch, on 23 June, carried [[Intelsat 604]], and was successful.<ref name="gunter">{{cite web|url=http://space.skyrocket.de/doc_lau_det/titan-3_commercial.htm|title=Commercial Titan-3|last=Krebs|first=Gunter|publisher=Gunter's Space Page|access-date=2014-08-17}}</ref> There was no Commercial Titan III launch in 1991, due to maintenance work at Launch Complex 40.<ref>{{cite web|title=LAUNCH COMPLEX 40 (Active) |url=https://ccspacemuseum.org/facilities/launch-complex-40/ |website=ccspacemuseum.org |access-date=May 17, 2025}}</ref>
+
+The final flight of the Commercial Titan III occurred on 25 September 1992, and placed [[NASA]]'s [[Mars Observer]] spacecraft into [[heliocentric orbit]], by means of a [[Transfer Orbit Stage]].<ref>{{cite web|title=Planetary orbit insertion failures (part 2) |first=Andrew J. |last=LePage |date=June 23, 2014 |url=https://www.thespacereview.com/article/2536/1|website=thespacereview.com|access-date=May 17, 2025}}</ref>
+
+== Launch history ==
+{{Main article|List of Titan launches}}
+{| class="wikitable" border="1"
+|-
+! Date/Time (UTC)
+! S/N
+! Payload
+! Outcome
+! Remarks
+|-
+| 1 January 1990<br/>00:07
+| CT-1
+| [[Skynet 4A]]<br/>[[JCSAT-2]]
+| {{Success}}
+| 
+|-
+| 14 March 1990<br/>11:52
+| CT-2
+| [[Intelsat 603]]
+| {{Partial failure}}
+| Second stage failed to separate from kick motor, spacecraft later reboosted by {{OV|105}} on mission [[STS-49]].<ref name="sts49">{{cite report |url=https://ntrs.nasa.gov/api/citations/19930005547/downloads/19930005547.pdf |title=STS-49: Space shuttle mission report |author=Fricke |first=Robert W. |date=July 1, 1992 |publisher=NASA |page=17 |id=NASA-TM-108104 |access-date=February 8, 2022}} {{PD-notice}}</ref>
+|-
+| 23 June 1990<br/>11:19
+| CT-3
+| [[Intelsat 604]]
+| {{Success}}
+| 
+|-
+| 25 September 1992<br/>17:05
+| CT-4
+| [[Mars Observer]]
+| {{Success}}
+| Launch was a success, used [[Transfer Orbit Stage]] for boosting to heliocentric orbit. However, probe failed prior to reaching [[Mars]].<ref>{{cite web|title=Final Report Issued on Mars Observer Loss|date=January 21, 1994 |first=Audrey |last=Leath |url=https://www.aip.org/fyi/1994/final-report-issued-mars-observer-loss |website=aip.org |access-date=May 17, 2025}}</ref>
+|}
+
+==References==
+{{Reflist}}
+
+{{Expendable launch systems}}
+{{US launch systems}}
+{{Titan rockets}}
+
+[[Category:Space launch vehicles of the United States]]
+[[Category:Titan (rocket family)]]

@@ -1,0 +1,166 @@
+{{Short description|Model of carrier rocket}}
+{{Use dmy dates|date=December 2025}}
+{{Infobox Rocket
+|name = Luna (8K727)
+|image = Block-E rocket stage.png
+|caption = [[Blok E (R-7)|Block E]] upper stage, with Luna payload
+|upright = 0.4
+|function = [[Small-lift launch vehicle]]
+|manufacturer = [[OKB-1]]
+|country-origin = [[Soviet Union]]
+|height = {{cvt|NNNN|m}}
+|diameter = {{cvt|NNNN|m|ft}}
+|mass = {{cvt|277000|kg}}
+|stages = 3
+|capacities =
+  {{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |kilos    = {{cvt|4000|kg}}
+  }}
+|family = [[R-7 (rocket family)|R-7]]
+|status = Retired
+|sites = [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+|first = 23 September 1958
+|last = 16 April 1960
+|launches = 9
+|{{Success}} = 3
+|fail = 5
+|partial= 1
+|payloads = [[Luna programme|Luna probes]]
+|stagedata = {{Infobox Rocket/Stage
+  | type          = booster
+  | diff          = First stage
+  | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.}}
+  | number        = 4
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-107]]-8D74-1959
+  | thrust        = {{cvt|990|kN}}
+  | total         = {{cvt|{{#expr:990*4}}|kN}}
+  | SI            = <!-- {{cvt|256|isp}} -->
+  | burntime      = 120 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[Kerosene]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Second
+  | type          = stage
+  | diff          = core
+  | name          = Block A
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-108]]-8D75-1959
+  | thrust        = {{cvt|936.5|kN}}
+  | SI            = <!-- {{cvt|248|isp}} -->
+  | burntime      = 320 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[Kerosene]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Third
+  | type          = stage
+  | name          = Block E{{efn|This is a transliteration of the sixth letter of the Cyrillic alphabet (E). A [[sense-for-sense translation]] would correspond to the sixth letter of the Latin alphabet, 'Block F'.}} 
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-0105]]
+  | thrust        = {{cvt|49|kN}}
+  | SI            = <!-- {{cvt|326|isp}} -->
+  | burntime      = 316 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[Kerosene]]
+  }}
+}}
+
+The '''Luna 8K72''' vehicles were [[carrier rocket]]s used by the [[Soviet Union]] for nine [[space probe]] launch attempts in the [[Luna programme]] between 23 September 1958 and 16 April 1960.<ref>{{cite web|url=http://www.astronautix.com/lvs/soyuz.htm |title=Soyuz - Version: Luna 8K72 |publisher=[[Encyclopedia Astronautica]] |url-status=dead |archive-url=https://web.archive.org/web/20100107163113/http://astronautix.com/lvs/soyuz.htm |archive-date=7 January 2010 }}</ref> Like many other Soviet launchers of that era, the Luna 8K72 vehicles were derived from the [[R-7 Semyorka]] design, part of the [[R-7 (rocket family)|R-7 rocket family]], which was also the basis for the  [[Vostok (rocket family)|Vostok]] and modern [[Soyuz (rocket family)|Soyuz rockets]].
+
+The 8K72 was the first R-7 variant explicitly designed as a carrier rocket and it incorporated a few features that became standard on all later R-7 carrier rockets including thicker tank walls to support the weight of upper stages and the AVD malfunction detection system, which would [[range safety|terminate engine thrust]] if the booster's operating parameters (engine performance, electrical power, or flight trajectory) deviated from normal.
+
+== Launches ==
+Luna 8K72 was launched nine times from [[Gagarin's Start|Baikonur LC-1/5]]:<ref>{{Cite web |title=Vostok-L (8K72) |url=https://space.skyrocket.de/doc_lau_det/vostok-l.htm |access-date=22 October 2023 |website=Gunter's Space Page |language=en}}</ref>
+{| class="wikitable"
+!Launch Date
+!Serial No.
+!LS
+!Payload
+!Result
+|-
+|23 September 1958
+|B1-3
+|Ba LC-1/5
+|[[Luna E-1 No.1]]
+|{{Failure}}
+|-
+|11 October 1958
+|B1-4
+|Ba LC-1/5
+|[[Luna E-1 No.2]]
+|{{Failure}}
+|-
+|4 December 1958
+|B1-5
+|Ba LC-1/5
+|[[Luna E-1 No.3]]
+|{{Failure}}
+|-
+|2 January 1959
+|B1-6
+|Ba LC-1/5
+|[[Luna 1]]
+|{{Success}}
+|-
+|18 June 1959
+|I1-7
+|Ba LC-1/5
+|[[Luna E-1A No.1]]
+|{{Failure}}
+|-
+|12 September 1959
+|I1-7B
+|Ba LC-1/5
+|[[Luna 2]]
+|{{Success}}
+|-
+|4 October 1959
+|I1-8
+|Ba LC-1/5
+|[[Luna 3]]
+|{{Success}}
+|-
+|15 April 1960
+|L1-9
+|Ba LC-1/5
+|[[Luna E-3 No.1]]
+|{{Partial|Partial Failure}}
+|-
+|16 April 1960
+|L1-9A
+|Ba LC-1/5
+|[[Luna E-3 No.2]]
+|{{Failure}}
+|}
+The first flight of a Luna 8K72 (September 1958), which was to launch the [[Luna E-1 No.1]] probe, ended 92 seconds after launch when the rocket broke up from longitudinal ("pogo") oscillations, causing the strap-ons to separate from the vehicle, which then crashed downrange.<ref name="tent">{{cite web |date=6 January 2005 |title=Tentatively Identified Missions and Launch Failures |url=http://nssdc.gsfc.nasa.gov/planetary/tent_launch.html |publisher=NASA NSSDC}}</ref>
+
+The second flight of a Luna 8K72 (October 1958), which was to launch the [[Luna E-1 No.2]] probe, ended 104 seconds after launch when the rocket again disintegrated from vibration.
+
+The third flight of a Luna 8K72 (December 1958), which was to launch the [[Luna E-1 No.3]] probe, ended 245 seconds after launch when the Blok A core stage shut down from loss of engine lubricant.
+
+The [[mechanical resonance|resonant vibration]] problem suffered by the 8K72 booster was the cause of a major argument between the Korolev and Glushko design bureaus. It was believed that the vibrations developed as a consequence of adding the Blok E upper stage to the R-7, shifting its [[center of mass]].
+
+The first probe launched by a Luna 8K72 to reach orbit was [[Luna 1]], launched on 2 January 1959, which was intended as a lunar [[impactor (spacecraft)|impactor]] mission.<ref>{{cite web |title=Soyuz - Soyuz Chronology |url=http://www.astronautix.com/lvs/soyuz.htm |url-status=dead |archive-url=https://web.archive.org/web/20100107163113/http://astronautix.com/lvs/soyuz.htm |archive-date=7 January 2010 |publisher=[[Encyclopedia Astronautica]]}}</ref> Luna 1 instead passed within {{convert|5995|km}} of the Moon's surface 4 January 1959, and then went into orbit around the Sun between the orbits of Earth and Mars.<ref>{{cite web |title=Luna 1 - NSSDC ID: 1959-012A |url=https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1959-012A |publisher=NASA}}</ref>
+
+The fifth flight of a Luna 8K72 (18 June 1959), which was to launch the [[Luna E-1A No.1]] probe, ended 153 seconds after launch due to a guidance malfunction of the Blok A core stage, leading to engine shutdown.<ref>{{Cite book |last=Reichl |first=Eugen |title=Moskaus Mondprogramm |date=2017 |others=Paul Pietsch Verlage GmbH & Co |isbn=978-3-613-04027-4 |edition=1. Auflage |location=Stuttgart |oclc=987572365}}</ref>
+
+[[Luna 2]] was launched by a Luna 8K72 on 12 September 1959. It was the first spacecraft to impact the lunar surface.
+
+The final successful launch of a Luna 8K72 took place on 4 October 1959. The [[Luna 3]] spacecraft took the first photographs of the far side of the Moon.
+
+The eighth flight of a Luna 8K72 (March 1960), which was to launch the [[Luna E-3 No.1]] probe,  ended 435 seconds after launch when the Blok E upper stage developed insufficient thrust, causing the Luna probe to reenter the atmosphere and burn up.
+
+The ninth flight of a Luna 8K72 (April 1960), which was to launch the [[Luna E-3 No.2]] probe, failed when the Blok G strap-on booster developed only 75% thrust at liftoff, breaking away from the launch vehicle, which then disintegrated, the strap-ons flying in random directions and exploding as they impacted the ground. The Blok A core stage then crashed into a salt lake.
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+{{R-7 rockets}}
+
+[[Category:1958 in spaceflight]]
+[[Category:1959 in spaceflight]]
+[[Category:Luna programme|rocket]]
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:R-7 (rocket family)]]

@@ -1,0 +1,170 @@
+[
+ {
+  "ad": "Kaçış hızı vs NASA 59,5 km/s",
+  "ad_en": "Escape velocity vs NASA 59.5 km/s",
+  "gecti": true,
+  "detay": "59.53 km/s",
+  "detay_en": "59.53 km/s"
+ },
+ {
+  "ad": "Io dönemi (GM + Io uzaklığı) vs 1,769 gün",
+  "ad_en": "Io period (GM + distance) vs 1.769 days",
+  "gecti": true,
+  "detay": "1.770 gün",
+  "detay_en": "1.770 days"
+ },
+ {
+  "ad": "Ekvator dönüş hızı vs 12,6 km/s",
+  "ad_en": "Equator rotation speed vs 12.6 km/s",
+  "gecti": true,
+  "detay": "12.57 km/s",
+  "detay_en": "12.57 km/s"
+ },
+ {
+  "ad": "1 bar yoğunluğu (ideal gaz) vs NASA 0,16",
+  "ad_en": "Density at 1 bar (ideal gas) vs NASA 0.16",
+  "gecti": true,
+  "detay": "0.162 kg/m³",
+  "detay_en": "0.162 kg/m³"
+ },
+ {
+  "ad": "Ölçek yüksekliği vs NASA 27 km",
+  "ad_en": "Scale height vs NASA 27 km",
+  "gecti": true,
+  "detay": "24.9 km",
+  "detay_en": "24.9 km"
+ },
+ {
+  "ad": "22 bar derinliği (adyabat+hidrostatik) vs Galileo 132 km",
+  "ad_en": "Depth of 22 bar (adiabat + hydrostatic) vs Galileo 132 km",
+  "gecti": true,
+  "detay": "136 km",
+  "detay_en": "136 km"
+ },
+ {
+  "ad": "GM/R² ekvator ile kutup ölçümü arasında",
+  "ad_en": "GM/R² between measured equator and pole values",
+  "gecti": true,
+  "detay": "24.79 m/s² (23,12–27,01)",
+  "detay_en": "24.79 m/s² (23.12–27.01)"
+ },
+ {
+  "ad": "Sonsuzdan düşüş hızı = kaçış hızı",
+  "ad_en": "Fall from infinity = escape velocity",
+  "gecti": true,
+  "detay": "enerji korunumu",
+  "detay_en": "energy conservation"
+ },
+ {
+  "ad": "Galileo giriş hızı (48 km/s) kaçış hızının altında",
+  "ad_en": "Galileo entry (48 km/s) below escape velocity",
+  "gecti": true,
+  "detay": "sonda Jüpiter'in dönüş yönünde, sığ girdi",
+  "detay_en": "probe entered with the spin, at a shallow angle"
+ },
+ {
+  "ad": "Radyal düşüş süresi: formül vs sayısal",
+  "ad_en": "Radial fall time: formula vs numerical",
+  "gecti": true,
+  "detay": "7.274 vs 7.274 sa",
+  "detay_en": "7.274 vs 7.274 h"
+ },
+ {
+  "ad": "Varış hızı: formül vs sayısal",
+  "ad_en": "Arrival speed: formula vs numerical",
+  "gecti": true,
+  "detay": "54.26 km/s",
+  "detay_en": "54.26 km/s"
+ },
+ {
+  "ad": "Tepe yavaşlama: Allen–Eggers vs sayısal",
+  "ad_en": "Peak deceleration: Allen–Eggers vs numerical",
+  "gecti": true,
+  "detay": "2045 g vs 2063 g",
+  "detay_en": "2045 g vs 2063 g"
+ },
+ {
+  "ad": "Tepe yavaşlama kütleden bağımsız (β ×4)",
+  "ad_en": "Peak deceleration independent of mass (β ×4)",
+  "gecti": true,
+  "detay": "2064 g",
+  "detay_en": "2064 g"
+ },
+ {
+  "ad": "Tepe yoğunluğu ρ* = β/H",
+  "ad_en": "Density at peak ρ* = β/H",
+  "gecti": true,
+  "detay": "3.71e-03 vs 3.70e-03",
+  "detay_en": "3.71e-03 vs 3.70e-03"
+ },
+ {
+  "ad": "Giriş sonunda hız < 1 km/s",
+  "ad_en": "Speed after entry < 1 km/s",
+  "gecti": true,
+  "detay": "69 m/s",
+  "detay_en": "69 m/s"
+ },
+ {
+  "ad": "İniş süresi CdA ±%50 duyarlılığı ×0,7–1,3",
+  "ad_en": "Descent time, drag ±50% sensitivity",
+  "gecti": true,
+  "detay": "18.5 / 26.1 / 32.0 dk",
+  "detay_en": "18.5 / 26.1 / 32.0 min"
+ },
+ {
+  "ad": "Bir saat kala yarıçap bırakılma ile yüzey arasında",
+  "ad_en": "One-hour-left radius between start and 1 bar",
+  "gecti": true,
+  "detay": "",
+  "detay_en": ""
+ },
+ {
+  "ad": "Basıklık: (R_ekv − R_kutup)/R_ekv vs NASA 0,06487",
+  "ad_en": "Flattening vs NASA 0.06487",
+  "gecti": true,
+  "detay": "0.06487",
+  "detay_en": "0.06487"
+ },
+ {
+  "ad": "Bağıl giriş hızı kutupta = düşüş hızı",
+  "ad_en": "Relative entry speed at pole = fall speed",
+  "gecti": true,
+  "detay": "dönme bileşeni cos 90° = 0",
+  "detay_en": "rotation term cos 90° = 0"
+ },
+ {
+  "ad": "Bağıl giriş hızı ekvatorda düşüş ile düşüş+dönme arasında",
+  "ad_en": "Relative entry speed at equator within bounds",
+  "gecti": true,
+  "detay": "55.7 km/s",
+  "detay_en": "55.7 km/s"
+ },
+ {
+  "ad": "13 bar derinliği 1 bar ile 22 bar arasında",
+  "ad_en": "Depth of 13 bar between 1 and 22 bar",
+  "gecti": true,
+  "detay": "103 km",
+  "detay_en": "103 km"
+ },
+ {
+  "ad": "13 bar'da adyabat sıcaklığı > 33 K (süperkritik)",
+  "ad_en": "Adiabat temperature at 13 bar > 33 K",
+  "gecti": true,
+  "detay": "355 K",
+  "detay_en": "355 K"
+ },
+ {
+  "ad": "Io yörünge hızı √(GM/a) vs 2πa/dönem",
+  "ad_en": "Io orbital speed √(GM/a) vs 2πa/period",
+  "gecti": true,
+  "detay": "17.33 vs 17.34 km/s",
+  "detay_en": "17.33 vs 17.34 km/s"
+ },
+ {
+  "ad": "Açısal çap düşüş boyunca artar",
+  "ad_en": "Angular size grows during the fall",
+  "gecti": true,
+  "detay": "",
+  "detay_en": ""
+ }
+]

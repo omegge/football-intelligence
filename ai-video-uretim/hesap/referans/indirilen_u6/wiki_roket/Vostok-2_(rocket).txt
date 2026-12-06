@@ -1,0 +1,369 @@
+{{Short description|Soviet rocket}}
+{{refimprove|date=December 2009}}
+{{Use dmy dates|date=December 2025}}
+{{Infobox Rocket
+|name = Vostok-2 (8A92)
+|image = Vostok 8A92.svg
+|caption = Vostok-2 rocket
+|upright = 0.4
+|function = [[Small-lift launch vehicle]]
+|manufacturer = [[OKB-1]]
+|country-origin = [[Soviet Union]]
+|height = {{cvt|NNNN|m}}
+|diameter = {{cvt|NNNN|m}}
+|mass = {{cvt|NNNN|kg}}
+|stages = 3
+|capacities = {{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |kilos    = {{cvt|4730|kg}}
+  }}
+|family = [[R-7 (rocket family)|R-7]]
+|derivatives = [[Vostok-2M]]
+|status = Retired
+|sites = {{Indented plainlist|
+* [[Baikonur Cosmodrome|Baikonur]], Sites [[Gagarin's Start|1/5]] & [[Baikonur Cosmodrome Site 31|31/6]]
+* [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 41|Site 41/1]]
+}}
+|launches = 45
+|success = 38
+|fail = 5
+|partial = 2
+|first = 1 June 1962
+|last = 12 May 1967
+|payloads =  [[Zenit (satellite)|Zenit]]
+|stagedata    = {{Infobox Rocket/Stage
+  | type          = booster
+  | diff          = First stage
+  | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.}}
+  | number        = 4
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-107]]-8D74K
+  | thrust        = {{cvt|995.3|kN}}
+  | total         = {{cvt|{{#expr:995.3*4}}|kN}}
+  | SI            = <!-- {{cvt|257|isp}} -->
+  | burntime      = 118 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Second
+  | type          = stage
+  | diff          = core
+  | name          = Block A
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-108]]-8D75K
+  | thrust        = {{cvt|940|kN}}
+  | SI            = <!-- {{cvt|248|isp}} -->
+  | burntime      = 301 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Third
+  | type          = stage
+  | name          = 
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-0109]]
+  | thrust        = {{cvt|54.5|kN}}
+  | SI            = {{cvt|326|isp}}
+  | burntime      = 365 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+}}
+
+'''Vostok-2''' ({{langx|ru|Восток-2||East-2}}, [[GRAU index]]: '''8A92''') was an [[expendable launch system|expendable]] [[launch vehicle|carrier rocket]] used by the [[Soviet Union]] between 1962 and 1967.<ref name=":0">{{Cite web |title=Vostok-2 (8A92) |url=https://space.skyrocket.de/doc_lau_det/vostok-2.htm |access-date=22 October 2023 |website=Gunter's Space Page |language=en}}</ref> Forty five were launched, of which five failed.<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/soyuz.htm|title=Soyuz|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=15 April 2009|url-status=dead|archive-url=https://web.archive.org/web/20100107163113/http://astronautix.com/lvs/soyuz.htm|archive-date=7 January 2010}}</ref><ref name=":0" /> It was derived from the earlier [[Vostok-K]], with uprated engines. It was a member of the [[Vostok (rocket family)|Vostok]] family of rockets.<ref>{{Cite web |title=Vostok |url=https://space.skyrocket.de/doc_lau/vostok.htm |access-date=22 October 2023 |website=Gunter's Space Page |language=en}}</ref>
+
+The Vostok-2 switched to the newer 8K74 core and featured the 8D74K first stage engines from the Molniya 8K78 booster which gave it improved performance over the older Vostok 8K72K.
+
+The Vostok-2 made its maiden flight on 1 June 1962, from [[Gagarin's Start|Site 1/5]] at the [[Baikonur Cosmodrome]]. One of the booster engines shut down 1.8 seconds after launch, and the rocket came down {{convert|300|m}} away from the pad. The resulting explosion damaged the launch complex, and necessitated delays to several other launches that had been scheduled from that complex, including [[Vostok 3]] and [[Vostok 4]].<ref name="EA"/> Thirteen months later, on 10 July 1963, an almost identical failure occurred. The other three failures were caused by a second stage malfunction, a second stage guidance problem, and a problem with the first stage.
+
+The Vostok-2 was used exclusively to launch [[Zenit (satellite)|Zenit-2]] [[reconnaissance satellite]]s. Launches occurred from sites 1/5 and [[Baikonur Cosmodrome Site 31|31/6]] at Baikonur, and [[Plesetsk Cosmodrome Site 41|Site 41/1]] at [[Plesetsk Cosmodrome|Plesetsk]]. In 1967, it was retired in favour of the [[Voskhod (rocket)|Voskhod]] due to the growing mass and complexity of the Zenit satellites.
+
+== Launches ==
+Vostok-2 was launched forty five times.<ref name="EA" /><ref name=":0" />
+{| class="wikitable sortable"
+|+Vostok-2 8A92 launches<ref name="EA" /><ref name=":0" />
+!Date
+!Serial No.
+!Site
+!Payload
+!Result
+|-
+|1 June 1962
+|E15000-01
+|Baikonur LC-1/5
+|Kosmos (6) (Zenit-2 #3)
+|{{Failure}}
+|-
+|28 July 1962
+|T15000-07
+|Baikonur LC-1/5
+|Kosmos 7 (Sputnik 17) (Zenit-2 #4)
+|{{Success}}
+|-
+|27 September 1962
+|T15000-06
+|Baikonur LC-1/5
+|Kosmos 9 (Zenit-2 #5)
+|{{Success}}
+|-
+|17 October 1962
+|T15000-03
+|Baikonur LC-1/5
+|Kosmos 10 (Zenit-2 #6)
+|{{Success}}
+|-
+|22 December 1962
+|T15000-10
+|Baikonur LC-1/5
+|Kosmos 12 (Zenit-2 #7)
+|{{Success}}
+|-
+|21 March 1963
+|T15000-01
+|Baikonur LC-1/5
+|Kosmos 13 (Zenit-2 #8)
+|{{Success}}
+|-
+|22 April 1963
+|T15000-08
+|Baikonur LC-1/5
+|Kosmos 15 (Zenit-2 #9)
+|{{Success}}
+|-
+|28 April 1963
+|E15000-02
+|Baikonur LC-1/5
+|Kosmos 16 (Zenit-2 #10)
+|{{Success}}
+|-
+|24 May 1963
+|E15000-12
+|Baikonur LC-1/5
+|Kosmos 18 (Zenit-2 #11)
+|{{Success}}
+|-
+|10 July 1963
+|E15000-04
+|Baikonur LC-1/5
+|Kosmos (19b) (Zenit-2 #12)
+|{{Failure}}
+|-
+|18 October 1963
+|G15001-01
+|Baikonur LC-1/5
+|Kosmos 20 (Zenit-2 #13)
+|{{Success}}
+|-
+|28 November 1963
+|G15001-02
+|Baikonur LC-1/5
+|Kosmos (23) (Zenit-2 #14)
+|{{Failure}}
+|-
+|19 December 1963
+|G15001-03
+|Baikonur LC-1/5
+|Kosmos 24 (Zenit-2 #15)
+|{{Success}}
+|-
+|4 April 1964
+|G15001-04
+|Baikonur LC-31/6
+|Kosmos 28 (Zenit-2 #16)
+|{{Success}}
+|-
+|25 April 1964
+|R15001-01
+|Baikonur LC-31/6
+|Kosmos 29 (Zenit-2 #17)
+|{{Success}}
+|-
+|10 June 1964
+|R15001-02
+|Baikonur LC-31/6
+|Kosmos 32 (Zenit-2 #18)
+|{{Success}}
+|-
+|23 June 1964
+|G15001-05
+|Baikonur LC-31/6
+|Kosmos 33 (Zenit-2 #19)
+|{{Success}}
+|-
+|15 July 1964
+|R15001-03
+|Baikonur LC-31/6
+|Kosmos 35 (Zenit-2 #20)
+|{{Success}}
+|-
+|14 August 1964
+|R15001-04
+|Baikonur LC-31/6
+|Kosmos 37 (Zenit-2 #21)
+|{{Success}}
+|-
+|24 September 1964
+|R15001-05
+|Baikonur LC-31/6
+|Kosmos 46 (Zenit-2 #22)
+|{{Success}}
+|-
+|14 October 1964
+|R15002-01
+|Baikonur LC-31/6
+|Kosmos 48 (Zenit-2 #23)
+|{{Success}}
+|-
+|28 October 1964
+|R15002-02
+|Baikonur LC-31/6
+|Kosmos 50 (Zenit-2 #24)
+|{{Success}}
+|-
+|11 January 1965
+|R15002-03
+|Baikonur LC-31/6
+|Kosmos 52 (Zenit-2 #25)
+|{{Success}}
+|-
+|25 March 1965
+|G15001-06
+|Baikonur LC-31/6
+|Kosmos 64 (Zenit-2 #26)
+|{{Success}}
+|-
+|7 May 1965
+|R15002-04
+|Baikonur LC-31/6
+|Kosmos 66 (Zenit-2 #27)
+|{{Success}}
+|-
+|15 June 1965
+|U15001-01
+|Baikonur LC-31/6
+|Kosmos 68 (Zenit-2 #28)
+|{{Success}}
+|-
+|13 July 1965
+|R15002-05
+|Baikonur LC-31/6
+|Kosmos (71) (Zenit-2 #29)
+|{{Failure}}
+|-
+|14 August 1965
+|U15001-02
+|Baikonur LC-31/6
+|Kosmos 78 (Zenit-2 #30)
+|{{Success}}
+|-
+|27 November 1965
+|U15001-05
+|Baikonur LC-31/6
+|Kosmos 98 (Zenit-2 #31)
+|{{Success}}
+|-
+|10 December 1965
+|U15001-04
+|Baikonur LC-31/6
+|Kosmos 99 (Zenit-2 #32)
+|{{Success}}
+|-
+|7 January 1966
+|U15001-08
+|Baikonur LC-31/6
+|Kosmos 104 (Zenit-2 #33)
+|{{Partial|Partial Failure}}
+|-
+|22 January 1966
+|U15001-10
+|Baikonur LC-31/6
+|Kosmos 105 (Zenit-2 #34)
+|{{Success}}
+|-
+|10 February 1966
+|U15001-06
+|Baikonur LC-31/6
+|Kosmos 107 (Zenit-2 #35)
+|{{Success}}
+|-
+|17 March 1966
+|U15001-09
+|Plesetsk LC-41/1
+|Kosmos 112 (Zenit-2 #36)
+|{{Success}}
+|-
+|20 April 1966
+|U15001-07
+|Baikonur LC-31/6
+|Kosmos 115 (Zenit-2 #37)
+|{{Success}}
+|-
+|6 May 1966
+|N15001-01
+|Baikonur LC-31/6
+|Kosmos 117 (Zenit-2 #38)
+|{{Success}}
+|-
+|16 September 1966
+|N15001-02
+|Baikonur LC-31/6
+|Kosmos (129) (Zenit-2 #41)
+|{{Failure}}
+|-
+|14 October 1966
+|U15001-05
+|Plesetsk LC-41/1
+|Kosmos 129 (Zenit-2 #42)
+|{{Success}}
+|-
+|19 November 1966
+|N15001-08
+|Baikonur LC-31/6
+|Kosmos 132 (Zenit-2 #43)
+|{{Success}}
+|-
+|19 December 1966
+|N15001-09
+|Plesetsk LC-41/1
+|Kosmos 136 (Zenit-2 #44)
+|{{Success}}
+|-
+|19 January 1967
+|N15001-05
+|Plesetsk LC-41/1
+|Kosmos 138 (Zenit-2 #45)
+|{{Success}}
+|-
+|27 February 1967
+|U15001-03
+|Baikonur LC-1/5
+|Kosmos 143 (Zenit-2 #46)
+|{{Partial|Partial Failure}}
+|-
+|13 March 1967
+|N15001-06
+|Plesetsk LC-41/1
+|Kosmos 147 (Zenit-2 #47)
+|{{Success}}
+|-
+|4 April 1967
+|Ya15001-06
+|Plesetsk LC-41/1
+|Kosmos 153 (Zenit-2 #48)
+|{{Success}}
+|-
+|12 May 1967
+|Ya15001-02
+|Baikonur LC-1/5
+|Kosmos 157 (Zenit-2 #49)
+|{{Success}}
+|}
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{reflist}}
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+{{R-7 rockets}}
+
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:R-7 (rocket family)]]

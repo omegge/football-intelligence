@@ -1,0 +1,216 @@
+{{Short description|Soyuz rocket design variant}}
+{{About|the Soyuz-U rocket|other Soyuz variants|Soyuz (rocket family)}}
+{{Use British English|date=May 2020}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox rocket
+|name           = Soyuz-U
+|image          = Soyuz TM-31 launch.jpg
+|caption        = Soyuz-U carrying the [[Expedition 1|first crew]] to the [[International Space Station]] on the [[Soyuz TM-31]] mission, October&nbsp;2000
+|function       = [[Medium-lift launch vehicle]]
+|manufacturer   = [[Progress Rocket Space Centre|TsSKB-Progress]]
+|country-origin = {{hlist|[[Soviet Union]]|[[Russia]]}}
+|cpl-year       = 
+|cpl            = 
+|height         = {{Indented plainlist|
+* Soyuz-U: {{cvt|50.7|m|ftin}}{{Citation needed|date=June 2026}}
+* Soyuz-U/Ikar: {{cvt|47.4|m|ftin}}{{Citation needed|date=June 2026}}
+* Soyuz-U/Fregat: {{cvt|42.5|m|ftin}}<ref name="starsem" />
+}}
+|diameter = {{cvt|10.3|m|ftin}}
+|mass = {{Indented plainlist|
+* Soyuz-U: {{cvt|313000|kg}}{{Citation needed|date=June 2026}}
+* Soyuz-U/Ikar: {{cvt|305000|kg}}{{Citation needed|date=June 2026}}
+* Soyuz-U/Fregat: {{cvt|308000|kg}}<ref name="starsem" />
+}}
+|stages = 3 or 4
+|capacities =
+  {{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |mass     = {{plainlist|
+* [[Baikonur Cosmodrome|Baikonur]]: {{cvt|6900|kg}}
+* [[Plesetsk Cosmodrome|Plesetsk]]: {{cvt|6700|kg}}
+}}}}
+|family      = [[R-7 (rocket family)|R-7]] ([[Soyuz (rocket family)|Soyuz]])
+|derived_from = {{hlist|[[Soyuz (rocket)|Soyuz]]|[[Soyuz-L]]|[[Soyuz-M]]|[[Voskhod (rocket)|Voskhod]]}}
+|derivatives = [[Soyuz-U2]]{{,}}[[Soyuz-FG]]
+|status = Retired
+|sites = {{Indented plainlist|
+* [[Baikonur Cosmodrome|Baikonur]], Sites [[Gagarin's Start|1/5]] & [[Baikonur Cosmodrome Site 31|31/6]]
+* [[Plesetsk Cosmodrome|Plesetsk]], Sites [[Plesetsk Cosmodrome Site 16|16/2]], [[Plesetsk Cosmodrome Site 41|41/1]], [[Plesetsk Cosmodrome Site 43|43/3]] & [[Plesetsk Cosmodrome Site 43|43/4]]
+}}
+|first = 18 May 1973<ref name=mwade>{{cite web |url=http://www.friends-partners.org/partners/mwade/lvs/soya511u.htm |title=Soyuz 11A511U |author=Mark Wade |date=26 March 2001 |publisher=Friends and Partners |access-date=7 January 2009 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304191406/http://www.friends-partners.org/partners/mwade/lvs/soya511u.htm |url-status=dead }}</ref>
+|last = 22 February 2017 ([[Progress MS-05]])
+|launches = {{Unbulleted list
+   | 786:<!-- + 1 lost on pad, not counted-->
+   | {{in5|3}} U: 776<ref name=gunter-soyuz-u>{{cite web |url=http://space.skyrocket.de/doc_lau_det/soyuz-u.htm |title=Soyuz-U (11A511U) |work=Gunter's Space Page |first=Gunter |last=Krebs |access-date=22 February 2017 }}</ref>
+   | {{in5|3}} U/Fregat: 4<ref name=gunter-fregat />
+   | {{in5|3}} U/Ikar: 6<ref name=gunter-ikar />
+   }}
+|success = 765
+|fail = 21<ref name=gunter-soyuz-u />
+|other_outcome = [[Soyuz T-10a]]{{efn|In 1983, during flight Soyuz T-10a, a rocket erupted in fire on the launch pad before the end of the countdown. The launch escape system pulled the crew to safety six seconds before the rocket exploded. As it never lifted off, it is not counted in the list of launches or in-flight failures.}}
+
+|payloads={{flatlist|
+*[[Soyuz spacecraft|Soyuz]]
+*[[Progress spacecraft|Progress]]
+*[[Cosmos (satellite)|Kosmos]]
+*[[Zenit (satellite)|Zenit]]
+}}
+|stagedata    = 
+ {{Infobox rocket/stage
+ | type          = booster
+ | diff          = First stage
+ | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.<ref name="starsem">{{cite web|title=Soyuz-U User's Manual|url=http://www.starsem.com/services/images/soyuz_users_manual_190401.pdf|publisher=Starsem|access-date=11 March 2016}}</ref>}}
+ | number        = 4
+ | length        =  {{cvt|19.6|m|ftin}}
+ | diameter      =  {{cvt|2.68|m|ftin}}
+ | empty         = {{cvt|3800|kg}}
+ | gross         = {{cvt|43400|kg}}
+ | propmass      =
+ | engines       = 1 × [[RD-117]]
+ | thrust        = {{abbr|SL|at sea level}}: {{cvt|838.5|kN}}<br />{{abbr|vac|in vacuum}}: {{cvt|1021.3|kN}}
+ | SI            = {{abbr|SL|at sea level}}: {{cvt|262|isp}}<br />{{abbr|vac|in vacuum}}: {{cvt|319|isp}}
+ | burntime      = 118 seconds
+ | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+ }}
+ {{Infobox rocket/stage
+ | stageno       = Second
+ | type          = stage
+ | diff          = core
+ | name          = Block A<ref name="starsem" />
+ | length        =  {{cvt|27.10|m|ftin}}
+ | diameter      =  {{cvt|2.95|m|ftin}}
+ | empty         = {{cvt|6550|kg}}
+ | gross         = {{cvt|99500|kg}}
+ | propmass      =
+ | engines       = 1 × [[RD-118]]
+ | thrust        = {{abbr|SL|at sea level}}: {{cvt|792.5|kN}}<br />{{abbr|vac|in vacuum}}: {{cvt|990.2|kN}}
+ | SI            = {{abbr|SL|at sea level}}: {{cvt|255|isp}}<br />{{abbr|vac|in vacuum}}: {{cvt|319|isp}}
+ | burntime      = 290 seconds
+ | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+ }}
+ {{Infobox rocket/stage
+ | stageno       = Third
+ | type          = stage
+ | name          = Block I{{efn|This is a transliteration of the tenth letter of the Cyrillic alphabet (И), which also carries the numerical value 10 in [[Cyrillic numerals]]. A [[sense-for-sense translation]] would use a [[Roman numeral]], 'Block X'.}}
+ | length        = {{cvt|6.70|m|ftin}}
+ | diameter      = {{cvt|2.66|m|ftin}}
+ | empty         = {{cvt|2410|kg}}
+ | gross         = {{cvt|25200|kg}}
+ | propmass      =
+ | engines       = 1 × [[RD-0110]]
+ | thrust        = {{cvt|297.9|kN}}
+ | SI            = {{cvt|325|isp}}
+ | burntime      = 270 seconds
+ | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+ }}
+ {{Infobox rocket/stage
+ | stageno       = Fourth
+ | type          = stage
+ | diff          = optional
+ | name          = [[Fregat]]<ref name="lavochkin-fregat">{{cite web|script-title=ru:Конструкция разгонного блока "Фрегат"|url=http://www.laspace.ru/rus/fregat_construction.php|website=NPO Lavochkin|access-date=10 March 2016|language=ru|archive-url=https://web.archive.org/web/20151226122333/http://www.laspace.ru/rus/fregat_construction.php|archive-date=26 December 2015|url-status=dead}}</ref>
+ | length        = {{cvt|1.5|m}}
+ | diameter      = {{cvt|3.35|m}}
+ | empty         = {{cvt|930|kg}}
+ | propmass      = {{cvt|5250|kg}}
+ | engines       = 1 × [[S5.92]]
+ | thrust        = {{cvt|19.85|kN}}
+ | SI            = {{cvt|333.2|isp}}
+ | burntime      = Up to 1,100 seconds (up to 7 starts)
+ | fuel          = {{chem2|N2O4|link=dinitrogen tetroxide}} / [[UDMH]]
+ }}
+  {{Infobox rocket/stage
+  |stageno    = Fourth
+  |type       = stage
+  |diff       = optional
+  |name       = [[Ikar (rocket stage)|Ikar]]<ref>{{cite web |title=IKAR Upper Stage |publisher=TsSKB-Progress |url=http://en.samspace.ru/products/upper_stages/bv_ikar/ |access-date=21 December 2015 }}</ref>
+  |length     = {{cvt|2.56|m}}
+  |diameter   = {{cvt|2.72|m}}
+  |empty      = {{cvt|820|kg}}
+  |gross      = {{cvt|3164|kg}}
+  |propmass   = {{cvt|2310|kg}}
+  |engines    = 1 × [[A.M. Isayev Chemical Engineering Design Bureau#Former engines|S5.144]]
+  |thrust     = {{cvt|2.943|kN}}
+  |SI         = {{cvt|326|isp}}
+  |burntime   = Up to 600 seconds (up to 50 starts)
+  |fuel       = {{chem2|N2O4|link=dinitrogen tetroxide}} / [[UDMH]]
+  }}
+}}
+
+'''Soyuz-U''' ([[GRAU index]]: 11A511U) was a Soviet and later Russian expendable [[medium-lift launch vehicle]] designed by the [[Progress Rocket Space Centre|TsSKB design bureau]] and constructed at the [[Progress Rocket Space Centre| Progress factory]] in [[Samara, Russia]]. The ''U'' designation stands for ''unified'', as the launch vehicle was the replacement for the [[Voskhod (rocket)|Voskhod rocket]] and several earlier [[Soyuz (rocket)|Soyuz rocket]] variants. The Soyuz-U is part of the larger [[R-7 (rocket family)|R-7 rocket family]], which evolved from the [[R-7 Semyorka]], the first [[intercontinental ballistic missile]].
+
+The first Soyuz-U flight took place on 18 May 1973, carrying as its payload [[Cosmos (satellite)|Kosmos 559]], a [[Zenit (satellite)|Zenit]] military surveillance satellite.<ref name="mwade" /> The final flight of a Soyuz-U rocket took place on 22 February 2017, carrying [[Progress MS-05]] to the [[International Space Station]].
+
+Soyuz-U was in use continuously for almost 44 years. Production of R-7 derived launch vehicles peaked in the late 1970s-early 1980s at 55–60 a year. Soyuz-U held the world record of highest launch rate in a year [[1979 in spaceflight#Launches|in 1979 with 47 flights]] until this was beaten by SpaceX's [[Falcon 9]] in 2022.<ref>{{cite tweet |number=1583133885696987136 |user=elonmusk |title=Congrats to @SpaceX team on 48th launch this year! Falcon 9 now holds record for most launches of a single vehicle type in a year. |date=20 October 2022}}</ref><ref>{{cite web |url=https://www.nasaspaceflight.com/2019/07/soyuz-fg-penultimate-flight-three-iss/ |title=Soyuz-FG on penultimate flight delivers three new crewmembers for ISS |publisher=[[NASASpaceFlight.com]] |date=20 July 2019 |access-date=21 October 2022}}</ref> Over its operational lifetime, the Soyuz-U variant flew a total of 786 missions, another world record. Soyuz-U has also been one of the most reliable launchers, with a success rate of {{percent|765|786|1}}.
+
+== Development ==
+The [[Soyuz (rocket)|original Soyuz rocket]], introduced in 1966, represented the first attempt to standardize the R-7 design. It was largely identical to the [[Molniya (rocket)|Molniya]] booster but omitted the fourth stage. Two variants of the original Soyuz were produced, with at least three additional variants planned but ultimately canceled.
+
+By the mid-1970s, the Soviet Union was operating a wide range of R-7 variants, including the Molniya, [[Voskhod (rocket)|Voskhod]], and various [[Vostok (rocket family)|Vostok]] models. To address this fragmentation, the Soyuz-U was introduced as a unified platform. The "U" stood for "unified," as it replaced both the Voskhod and original Soyuz rockets. This model featured an upgraded core with enhanced [[RD-107|RD-117/118]] engines to mitigate issues like in-flight vibration and combustion instability.<ref>{{Cite book |url=http://www.arianespace.com/site/documents/Soyuz_Users_Manual_Part1.pdf |title=Soyuz at the Guiana Space Centre User's Manual Issue 1 |date=June 2006 |publisher=Arianespace |page=1-4 |access-date=26 November 2024 |archive-url=https://web.archive.org/web/20070927021858/http://www.arianespace.com/site/documents/Soyuz_Users_Manual_Part1.pdf |archive-date=27 September 2007 |url-status=dead }}</ref><ref name="lprd-rd107">{{Cite web |title=ЖРД РД-107 и РД-108 и их модификации |trans-title=RD-107 and RD-108 and their modifications |url=http://www.lpre.de/energomash/RD-107/index.htm#sources |access-date=19 February 2024 |language=ru}}</ref>
+
+Complete adoption of the Soyuz-U was not achieved until 1977, when the remaining stock of the original Soyuz boosters was depleted. However, despite the move toward standardization, some variants persisted. The [[Vostok-2M]] and [[Molniya-M]] continued to serve specialized roles, launching satellites into higher orbits until 1991 and 2010, respectively.
+
+== Versions ==
+Two versions of Soyuz-U were fitted with an additional upper stage:
+* Soyuz-U/Ikar with the [[Ikar (rocket stage)|Ikar]] upper stage, produced by [[Progress Rocket Space Centre|Progress]] is used to deliver various payloads with masses of {{cvt|750|to|3920|kg|lb}} to heights of {{cvt|250|to|1400|km|mi}}. The performance of the Ikar upper stage is lower than that of the Fregat upper stage, but it offers more precise maneuvering and longer autonomous operation. This version was launched six times in 1999, carrying four [[GlobalStar]] satellites on each mission.<ref name=gunter-ikar>{{cite web |url=http://space.skyrocket.de/doc_lau_det/soyuz-u_ikar.htm |title=Soyuz-U Ikar (11A511U) |work=Gunter's space page |first=Gunter |last=Krebs |access-date=7 May 2016}}</ref> The Ikar was replaced by the improved [[Volga (rocket stage)|Volga]] upper stage which remains in use with the Soyuz-2.
+* Soyuz-U/Fregat with the [[Fregat]] upper stage, developed and produced by [[Lavochkin]] flew four times in 2000.<ref name=gunter-fregat>{{cite web |url=http://space.skyrocket.de/doc_lau_det/soyuz-u_fregat.htm |title=Soyuz-U Fregat (11A511U) |work=Gunter's space page |first=Gunter |last=Krebs |access-date=7 May 2016}}</ref> The Fregat upper stage was subsequently flown regularly atop [[Soyuz-FG]] and [[Soyuz-2 (rocket)|Soyuz-2]] boosters.
+
+An older variant of Soyuz-U, the [[Soyuz-U2]] launcher, first flown in 1982, had the same hardware as the basic Soyuz-U. Instead of standard [[RP-1]], it used a high energy, synthetic version, [[Syntin]], as the first stage fuel.  This variant, mainly used to transport crew and cargo to the [[Mir]] space station, last flew in 1995, after production of Syntin ended due to cost reasons.
+
+Soyuz-U was the basic platform for the development of the [[Soyuz-FG]] variant, which used an all-new first stage and took over crew transport to the [[ISS]] in 2002. Since 2013, both Soyuz-U and Soyuz-FG are gradually being replaced by the modernized [[Soyuz-2 (rocket)|Soyuz-2]] launch vehicle.
+
+== Human spaceflight ==
+The first use of a Soyuz-U to launch a [[human spaceflight|crewed]] mission took place 2 December 1974, when the [[Soyuz 16]] crew was launched in preparation for the [[Apollo–Soyuz Test Project]] (ASTP). [[Soyuz 19]], which as part of the ASTP docked with the last [[Apollo spacecraft]] ever flown, was also launched by a Soyuz-U rocket.<ref name=mwade />
+
+On 6 July 1976, a Soyuz-U launched [[Soyuz 21]], which took a crew of two to the [[Salyut 5]] space station. Many subsequent space station crews were launched on Soyuz-U launchers. The final crewed mission to use the Soyuz-U was [[Soyuz TM-34]], a [[Soyuz (spacecraft)|Soyuz]] ferry flight to the [[International Space Station]].
+
+A spectacular accident occurred on 26 September 1983, when the launcher for the [[Soyuz T-10a]] mission was destroyed by fire on the launch pad. The crew was saved by activation of the [[launch escape system]] a few seconds before the explosion.
+
+== Missions after 2000 ==
+From 2000 until its retirement in 2017, Soyuz-U vehicles were used by the [[Russian Federal Space Agency]] primarily to launch [[Progress (spacecraft)|Progress-M]] robotic cargo spacecraft on resupply missions to the [[International Space Station]] (ISS).
+
+Although the Soyuz-U was generally reliable, occasional failures occurred, most of them on launches of Zenit and Yantar reconnaissance satellites. As with all Soviet/Russian launch vehicles, the 11A511U featured the AVD malfunction detection system which would terminate engine thrust in-flight if it detected a deviation from the booster's normal performance levels and on Soyuz launches also activate the launch escape system. The flight termination command could not be sent until 20 seconds into launch so the booster wouldn't fall onto or around the launch complex and the AVD could not generate a flight termination command until eight seconds to ensure the booster had entered stable mainstage operation. On 18 June 1987, a launch of a Resurs satellite from Plesetsk ended disastrously when the Blok D strap-on LOX turbopump disintegrated at T+6 seconds due to ingested debris. The booster crashed near the pad, badly damaging it and putting it out of use for 18 months. During investigation into the mishap, it was concluded that the launch would not have been survivable had it been crewed because the failure occurred before the AVD system could have activated, and thus the launch escape system would not have worked on a crewed launch.
+
+It was also concluded that eight seconds was excessive and the booster would reach mainstage operation by about T+1.6 seconds; the AVD system had been designed in the late 1950s when only a few R-7 prototypes had flown and there was little flight data to go by. The AVD was redesigned to be able to issue a flight termination command at 1.6 seconds, which of course would still be blocked until T+20 seconds.
+
+On 27 July 1988, the first R-7 vehicle with the redesigned AVD system launched from Plesetsk with another Resurs satellite. The AVD issued an erroneous shutdown command at T+1.6 seconds. The booster lifted and flew until T+20 seconds when the shutdown command was unblocked and terminated engine thrust, causing it to fall near LC-43/4 and severely damage it. An investigation into the mishap found that the new AVD system had a faulty circuit layout.
+
+On 14 May 1996, a launch of a Yantar reconnaissance satellite from Baikonur ended 53 seconds into launch when the payload fairing disintegrated. The resultant disruption to the booster's aerodynamic profile caused it to pitch down and the AVD issued an automatic shutdown command. The booster crashed downrange. A second launch of a Yantar satellite on 20 June repeated the same failure, after which it was found that a new payload shroud design used on Yantar launches was faulty and unable to withstand aerodynamic loads as the booster approached [[Max Q]]. The shroud was redesigned afterward.
+
+The [[Foton-M No.1|October 2002 launch]] of a Foton satellite crashed near the pad at [[Plesetsk]] after the [[Blok D]] strap-on booster suffered an engine malfunction. One person on the ground was killed. The Blok D experienced an abnormally slow thrust rise at ignition followed by a decay in performance starting at T+4 seconds. The AVD system sensed the drop in Blok D performance and issued the flight termination command at T+5 seconds but it was blocked until T+20 seconds. The Blok D shut down completely and broke off the stack at T+8 seconds. The booster continued to climb but started deviating from its flight path due to the unbalanced thrust. The flight termination command was unblocked at T+20 seconds and the core and remaining strap-ons shut down. The booster impacted the ground at T+41 seconds as a crowd of 300 spectators watched. Six Russian military servicemen were injured and one later died of his injuries. A building used to produce compressed air and nitrogen was also badly damaged. Investigation into the mishap found that the Blok D's hydrogen peroxide pump had stopped working due to ingested debris.
+
+A Soyuz-U mission failed to launch [[Progress M-12M]] to the ISS on 24 August 2011, when the upper stage experienced a problem and broke up over [[Siberia]]. It was the first time a Progress spacecraft had failed to reach orbit. Another cargo ship, [[Progress MS-04]], was lost on 1 December 2016 shortly after launch, likely due to a problem with the third stage of the Soyuz-U.
+
+In April 2015, Soyuz-U was declared obsolete. Its production was stopped and the rocket was scheduled for retirement after launching the remaining vehicles with Progress cargo ships.<ref name=obsolete>{{cite web|title=All eyes on Progress: Russian spacecraft to deliver supplies to ISS|url=http://www.spaceflightinsider.com/organizations/roscosmos/all-eyes-on-progress-russian-spacecraft-to-deliver-supplies-for-the-iss/|website=Spaceflight Insider|first=Tomasz|last=Nowakowski|date=30 June 2015|access-date=6 May 2016|archive-date=21 April 2016|archive-url=https://web.archive.org/web/20160421091028/http://www.spaceflightinsider.com/organizations/roscosmos/all-eyes-on-progress-russian-spacecraft-to-deliver-supplies-for-the-iss/|url-status=dead}}</ref> The final flight was [[Progress MS-05]], which launched from the [[Baikonur Cosmodrome]] on 22 February 2017, 05:58:33 UTC.<ref>{{cite web|url=https://www.nasaspaceflight.com/2017/02/soyuz-u-progress-ms-05-launch/|title=Longest-serving rocket in history bids farewell with Progress MS-05 launch |date=21 February 2017|publisher=NasaSpaceFlight.com|author=Chris Gebhardt}}</ref>
+
+== Replacement ==
+The modernized [[Soyuz-2|Soyuz 2]] was introduced in 2004, adding several key enhancements, including improved engines along with digital flight control and telemetry systems, enabling launches from fixed platforms and the use of large payload fairings. The analogue flight control systems of the Soyuz-U and FG limited the ability of the launch vehicle to adjust its trajectory in-flight, requiring that the rocket be "aimed" before takeoff by a complex rotating launchpad. Long and wide payload fairings also introduced too much aerodynamic instability for the old analog system to handle, limiting the vehicle's potential to launch increasingly larger commercial satellites.
+
+After several years of development, flight tests and concurrent use, the Soyuz 2 replaced the Soyuz-U in 2017 the Soyuz-FG in 2019, and launched its first crewed mission in 2020.<ref>{{cite web |last=Zak |first=Anatoly |date=1 June 2011 |title=Soyuz-2 to replace its predecessors |url=http://www.russianspaceweb.com/soyuz2_lv.html#operational |publisher=RussianSpaceWeb.com}}</ref><ref>{{cite web |date=1 June 2011 |title=Alexander Kirilin: "We are working on three rocket" |url=http://vkonline.ru/104627/article/aleksandr-kirilin-my-rabotaem-na-treh-kosmodromah.html |url-status=dead |archive-url=https://web.archive.org/web/20120319223111/http://vkonline.ru/104627/article/aleksandr-kirilin-my-rabotaem-na-treh-kosmodromah.html |archive-date=19 March 2012 |access-date=13 July 2011 |publisher=Volzkhskaya Kommuna}}</ref>
+
+==Gallery==
+<Gallery>
+File:Soyuz 18 booster.jpg|A Soyuz-U on the launchpad for the [[Soyuz 18]] mission
+</Gallery>
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Commons category|Soyuz-U}}
+*[http://www.starsem.com/services/images/soyuz_users_manual_190401.pdf (PDF) Soyuz Launch Vehicle Users Manual]
+
+{{R-7 rockets}}
+{{Russian launch systems}}
+{{Expendable launch systems}}
+{{Soyuz}}
+
+[[Category:1973 in spaceflight]]
+[[Category:R-7 (rocket family)]]
+[[Category:Soyuz programme]]
+[[Category:Space launch vehicles of Russia]]
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:Vehicles introduced in 1973]]

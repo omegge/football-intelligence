@@ -1,0 +1,61 @@
+{
+ "testler": [
+  {
+   "test": "Ayrıştırma bütünlüğü: bağımsız satır sayımı vs ayrıştırıcı",
+   "gecti": true,
+   "detay": "ham sayım 105+307 + bağlantısız 1 (New-type satellite carrier rocket) = 413, ayrıştırıcı 413"
+  },
+  {
+   "test": "Birim: Saturn V makale 363 ft → m vs tablo 110.6 m",
+   "gecti": true,
+   "detay": "110.64 m"
+  },
+  {
+   "test": "Soyuz-U fırlatma: karşılaştırma tablosu vs Soyuz-U makalesi",
+   "gecti": true,
+   "detay": "786 / 786"
+  },
+  {
+   "test": "Falcon 9: tablo v1.0+v1.1 = şablondaki sabit 20, FT = şablondaki sabit 36",
+   "gecti": true,
+   "detay": "tablo 5+15, FT 36; şablon 20, 36; F9 toplam 707"
+  },
+  {
+   "test": "En küçük: Pilot II yörüngeye ulaşmadı, SS-520 (9.5 m) 3 Şub 2018'de ulaştı",
+   "gecti": true,
+   "detay": "Pilot II 4.4 m (10 deneme, hiçbiri kataloglanmadı); ikinci en kısa SS-520 9.5 m"
+  },
+  {
+   "test": "En uzun 4 roket: tablo ve makale boyu ±%3 içinde",
+   "gecti": true,
+   "detay": "Starship Block 3 124.4 / [121.3]; Saturn V 110.6 / [110.6]; N1 105.3 / [105.3]; SLS Block 1 98.3 / [98.1]"
+  },
+  {
+   "test": "Boy rekor zinciri monoton ve en uzunla biter",
+   "gecti": true,
+   "detay": "1957 Sputnik 8K71PS 30.0 → 1958 Sputnik 8A91 31.1 → 1960 Molniya 43.4 → 1961 Saturn I 57.4 → 1966 Saturn IB 68.1 → 1967 Saturn V 110.6 → 2026 Starship Block 3 124.4"
+  },
+  {
+   "test": "Boy–yük log-log regresyonu vs numpy.polyfit",
+   "gecti": true,
+   "detay": "eğim 3.650, R² 0.689, n=348"
+  },
+  {
+   "test": "Yapılar: Özgürlük Heykeli 305 ft 1 in ≈ 93 m, Big Ben 316 ft ≈ 96 m",
+   "gecti": true,
+   "detay": "92.99 m, 96.32 m"
+  },
+  {
+   "test": "Toplam fırlatma = satırların toplamı; eksikler ayrıca listelenir",
+   "gecti": true,
+   "detay": "7590; bilinmeyen: Long March 10A, Soyuz-5 (Irtysh), Long March 1D"
+  },
+  {
+   "test": "Henüz uçmamış (Upcoming) roketler listeye girmedi",
+   "gecti": true,
+   "detay": "Upcoming tablosunda 125 bağlantı; hiçbiri fırlatmasız olarak listede değil"
+  }
+ ],
+ "gecen": 11,
+ "toplam": 11
+}

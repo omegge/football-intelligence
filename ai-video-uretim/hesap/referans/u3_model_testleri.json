@@ -1,0 +1,126 @@
+{
+ "gecen": 24,
+ "toplam": 24,
+ "testler": [
+  {
+   "test": "Kaçış hızı vs NASA 59,5 km/s",
+   "gecti": true,
+   "detay": "59.53 km/s"
+  },
+  {
+   "test": "Io dönemi (GM + Io uzaklığı) vs 1,769 gün",
+   "gecti": true,
+   "detay": "1.770 gün"
+  },
+  {
+   "test": "Ekvator dönüş hızı vs 12,6 km/s",
+   "gecti": true,
+   "detay": "12.57 km/s"
+  },
+  {
+   "test": "1 bar yoğunluğu (ideal gaz) vs NASA 0,16",
+   "gecti": true,
+   "detay": "0.162 kg/m³"
+  },
+  {
+   "test": "Ölçek yüksekliği vs NASA 27 km",
+   "gecti": true,
+   "detay": "24.9 km"
+  },
+  {
+   "test": "22 bar derinliği (adyabat+hidrostatik) vs Galileo 132 km",
+   "gecti": true,
+   "detay": "136 km"
+  },
+  {
+   "test": "GM/R² ekvator ile kutup ölçümü arasında",
+   "gecti": true,
+   "detay": "24.79 m/s² (23,12–27,01)"
+  },
+  {
+   "test": "Sonsuzdan düşüş hızı = kaçış hızı",
+   "gecti": true,
+   "detay": "enerji korunumu"
+  },
+  {
+   "test": "Galileo giriş hızı (48 km/s) kaçış hızının altında",
+   "gecti": true,
+   "detay": "sonda Jüpiter'in dönüş yönünde, sığ girdi"
+  },
+  {
+   "test": "Radyal düşüş süresi: formül vs sayısal",
+   "gecti": true,
+   "detay": "7.274 vs 7.274 sa"
+  },
+  {
+   "test": "Varış hızı: formül vs sayısal",
+   "gecti": true,
+   "detay": "54.26 km/s"
+  },
+  {
+   "test": "Tepe yavaşlama: Allen–Eggers vs sayısal",
+   "gecti": true,
+   "detay": "2045 g vs 2063 g"
+  },
+  {
+   "test": "Tepe yavaşlama kütleden bağımsız (β ×4)",
+   "gecti": true,
+   "detay": "2064 g"
+  },
+  {
+   "test": "Tepe yoğunluğu ρ* = β/H",
+   "gecti": true,
+   "detay": "3.71e-03 vs 3.70e-03"
+  },
+  {
+   "test": "Giriş sonunda hız < 1 km/s",
+   "gecti": true,
+   "detay": "69 m/s"
+  },
+  {
+   "test": "İniş süresi CdA ±%50 duyarlılığı ×0,7–1,3",
+   "gecti": true,
+   "detay": "18.5 / 26.1 / 32.0 dk"
+  },
+  {
+   "test": "Bir saat kala yarıçap bırakılma ile yüzey arasında",
+   "gecti": true,
+   "detay": ""
+  },
+  {
+   "test": "Basıklık: (R_ekv − R_kutup)/R_ekv vs NASA 0,06487",
+   "gecti": true,
+   "detay": "0.06487"
+  },
+  {
+   "test": "Bağıl giriş hızı kutupta = düşüş hızı",
+   "gecti": true,
+   "detay": "dönme bileşeni cos 90° = 0"
+  },
+  {
+   "test": "Bağıl giriş hızı ekvatorda düşüş ile düşüş+dönme arasında",
+   "gecti": true,
+   "detay": "55.7 km/s"
+  },
+  {
+   "test": "13 bar derinliği 1 bar ile 22 bar arasında",
+   "gecti": true,
+   "detay": "103 km"
+  },
+  {
+   "test": "13 bar'da adyabat sıcaklığı > 33 K (süperkritik)",
+   "gecti": true,
+   "detay": "355 K"
+  },
+  {
+   "test": "Io yörünge hızı √(GM/a) vs 2πa/dönem",
+   "gecti": true,
+   "detay": "17.33 vs 17.34 km/s"
+  },
+  {
+   "test": "Açısal çap düşüş boyunca artar",
+   "gecti": true,
+   "detay": ""
+  }
+ ]
+}

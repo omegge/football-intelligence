@@ -19,3 +19,9 @@ cookies*.json
 # Notebook'un çalışma anında ürettiği dosyalar
 market_sozlugu_v3.json.bak
 kesif.json
+
+# YouTube yükleyici sırları (asla commit edilmez)
+client_secret*.json
+token.json
+*.token.json
+youtube-uploader/.secrets/

@@ -1,0 +1,490 @@
+{{Short description|Two-stage small launch vehicle}}
+{{Use British English|date=April 2023}}
+{{Use dmy dates|date=September 2026}}
+{{Infobox rocket
+<!----Image and logos (optional)---->
+|logo         =  
+|logo_upright =  <!--logo filesize, e.g. "1" = normal width, "2" = double width, "0.5" = half width, optional-->
+|image        =  [[File:Isar Spectrum.png|20px]]
+|upright      =  <!--reduce width of portrait image to reduce overall infobox length, input "yes" to activate, optional-->
+|caption      =  Drawing of the Spectrum rocket
+
+<!----Core parameters (required)---->
+|name           =  Spectrum
+|function       =  [[Orbital spaceflight|Orbital]] [[small-lift launch vehicle]]
+|manufacturer   =  [[Isar Aerospace]]
+|country-origin =  {{Flag|Germany}}
+
+<!----Costs (optional)---->
+|pcost    =  <!--project cost, optional-->
+|cpl      =  <!--cost per launch, optional-->
+|alt-cpl  =  <!--cost in alternative currency, optional-->
+|cpl-year =  <!--year of stated cost per launch-->
+
+<!----Dimensions (required)---->
+|height       =  {{cvt|28|m}}
+|diameter     =  {{cvt|2|m}}
+|width        =  <!--width if not axisymmetric, use {{cvt|WIDTH|m}}, optional-->
+|mass         =  <!--mass of rocket in kilograms, use {{cvt|MASS|kg}}, required-->
+|dry mass     =  <!--mass of unfueled rocket in kilograms, use {{cvt|MASS|kg}}, optional-->
+|stages       =  2
+
+<!----Payloads (optional)---->
+|capacities =  <!--insert one of the following templates for each payload:-->
+  {{Infobox rocket/payload
+  |location =  [[Low Earth orbit|LEO]]
+  |altitude =  <!--Altitude of the target orbit/trajectory in kilometres, use {{cvt|PAYLOAD|km}}, required-->
+  |inclination =  <!--Inclination of the target orbit/trajectory in degrees, required-->
+  |mass    =  {{cvt|1000|kg}}
+  |volume  =  <!--Payload volume in cubic metres, use {{cvt|PAYLOAD|m}}, optional-->
+  }}
+{{Infobox rocket/payload
+  |location =  [[Sun-synchronous orbit|SSO]]
+  |altitude =  <!--Altitude of the target orbit/trajectory in kilometres, use {{cvt|PAYLOAD|km}}, required-->
+  |inclination =  <!--Inclination of the target orbit/trajectory in degrees, required-->
+  |mass    =  {{cvt|700|kg}}
+  |volume  =  <!--Payload volume in cubic metres, use {{cvt|PAYLOAD|m}}, optional-->
+  }}
+
+<!----Associated rockets (optional)---->
+|family      =  <!--rocket family, optional-->
+|derived_from =  <!--rocket from which this rocket is derived, optional-->
+|derivatives =  <!--derived rockets, optional-->
+|comparable  =  <!--similar, unrelated rockets, optional-->
+
+<!----Launch history (required)---->
+|status   =  Operational
+|sites    =  {{idp|
+* [[Andøya Space]] (Operational)
+* [[Guiana Space Centre]] (Planned)
+* [[Maritime_Launch_Services|Canso, Nova Scotia, Canada]] (Planned)
+}}
+|launches =  2
+|success  =  1
+|fail     =  1
+|partial  =  <!--total number of launches resulting in partial failure (e.g. incorrect orbit but still usable), optional-->
+|destroyedbefore = <!--total number of rockets destroyed before/in preparation for launch-->
+|other_outcome =  <!--number of launches with unknown outcomes (or in progress), optional-->
+|landings =  <!--total number of landings, optional-->
+|first    =  30 March 2025
+|last     =  5 September 2026
+|only     =  <!--launch date if only one was launched, optional-->
+|payloads =  <!--notable payloads, optional-->
+
+<!--Stages/boosters (optional)-->
+|stagedata    =  <!--insert one of the following templates for each stage:-->
+
+  {{Infobox rocket/stage
+  |type       =  stage
+  |diff       =  <!--variant of rocket this is used on, optional-->
+  |stageno    =  First
+  |name       =  <!--name of the stage/booster, optional-->
+  |number     =  <!--number of boosters, required if type = booster-->
+  |length     =  <!--length of a single booster/stage in metres, use {{cvt|LENGTH|m}}, optional-->
+  |diameter   =  <!--diameter of a single booster/stage in metres, use {{cvt|DIAMETER|m}}, optional-->
+  |width      =  <!--width of a single booster/stage if not axisymmetric, use {{cvt|WIDTH|m}}, optional-->
+  |empty      =  <!--empty mass of a single booster/stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+  |gross      =  <!--gross (fuelled) mass of a single booster/stage, use {{cvt|GROSSMASS|kg}}, optional--> 
+  |propmass   =  <!--propellant mass carried by a single booster/stage in kilograms, use {{cvt|PROPMASS|kg}}, optional--> 
+  |engines    =  9 x Aquila
+  |solid      =  <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+  |thrust     =  <!--thrust provided by a single booster/stage in kN, use {{cvt|THRUST|kN}}, required-->
+  |total      =  <!--total thrust for all boosters in kN, use {{cvt|THRUST|kN}}, optional-->
+  |SI         =  <!--specific impulse of an individual booster/stage, in seconds, use {{convert|ISP_IN_SECONDS|isp}}, optional-->
+  |burntime   =  <!--burn time, required-->
+  |fuel       =  [[Propane]]/[[LOX]]
+  }}
+
+{{Infobox rocket/stage
+  |type       =  stage
+  |diff       =  <!--variant of rocket this is used on, optional-->
+  |stageno    =  Second
+  |name       =  <!--name of the stage/booster, optional-->
+  |number     =  <!--number of boosters, required if type = booster-->
+  |length     =  <!--length of a single booster/stage in metres, use {{cvt|LENGTH|m}}, optional-->
+  |diameter   =  <!--diameter of a single booster/stage in metres, use {{cvt|DIAMETER|m}}, optional-->
+  |width      =  <!--width of a single booster/stage if not axisymmetric, use {{cvt|WIDTH|m}}, optional-->
+  |empty      =  <!--empty mass of a single booster/stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+  |gross      =  <!--gross (fuelled) mass of a single booster/stage, use {{cvt|GROSSMASS|kg}}, optional--> 
+  |propmass   =  <!--propellant mass carried by a single booster/stage in kilograms, use {{cvt|PROPMASS|kg}}, optional--> 
+  |engines    =  1 x Aquila
+  |solid      =  <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+  |thrust     =  <!--thrust provided by a single booster/stage in kN, use {{cvt|THRUST|kN}}, required-->
+  |total      =  <!--total thrust for all boosters in kN, use {{cvt|THRUST|kN}}, optional-->
+  |SI         =  <!--specific impulse of an individual booster/stage, in seconds, use {{convert|ISP_IN_SECONDS|isp}}, optional-->
+  |burntime   =  <!--burn time, required-->
+  |fuel       =  [[Propane]]/[[LOX]]
+  }}
+
+}}
+{{Infobox rocket engine
+| name                       = Aquila
+| image                      = 
+| image_size                 = 240px
+| caption                    = 
+| country_of_origin          = [[Germany]]
+| date                       = 
+| first_date                 = 
+| last_date                  = 
+| designer                   = [[Isar Aerospace]]
+| manufacturer               = Isar Aerospace
+| purpose                    = {{plainlist|
+* [[Booster (rocketry)|Booster stage]] engines
+* [[Upper stage]] engine
+}}
+| associated                 = 
+| predecessor                = 
+| successor                  = 
+| status                     = Operational
+| type                       = liquid
+| oxidiser                   = [[liquid oxygen|LOX]]
+| fuel                       = [[Propane]]
+| mixture_ratio              = 
+| cycle                      = [[Gas-generator cycle]]
+| pumps                      = 
+| description                = 
+| combustion_chamber         = 
+| nozzle_ratio               = 
+| thrust                     = 
+| thrust_at_altitude         = 
+| thrust(Vac)                = <!-- {{cvt| 94 |kN|lbf|lk=in}} -->
+| thrust(SL)                 = {{cvt| 75 |kN|lbf|lk=in}}
+| throttle_range             = <!--leave blank if no throttle-->
+| thrust_to_weight           = 
+| chamber_pressure           = 
+| specific_impulse           = 
+| specific_impulse_vacuum    = 
+| specific_impulse_sea_level = 
+| total_impulse              = 
+| burn_time                  = 
+| restarts                   = <!--leave blank if not restartable-->
+| gimbal                     = <!--gimbal range in °, leave blank if none-->
+| capacity                   = 
+| dimensions                 = 
+| length                     = 
+| diameter                   = 
+| dry_weight                 = 
+| used_in                    = Spectrum
+| references                 = 
+| notes                      = 
+}}
+
+'''Spectrum''' is a two-stage orbital [[Small-lift launch vehicle|small-lift]] [[launch vehicle]] built by German company [[Isar Aerospace]].<ref name="spectrumdata">{{cite web |title = Spectrum |url = https://www.isaraerospace.com/spectrum |publisher = Isar Aerospace |access-date = 5 April 2023 |archive-date = 25 September 2023 |archive-url = https://web.archive.org/web/20230925093745/https://www.isaraerospace.com/spectrum |url-status = live }}</ref> Development of the Spectrum commenced during the 2010s. Much of its design has been produced internally. A key target during development was the price point of €10,000 ($11,700) per kg, as well as to be as flexible as possible as to suit a wide variety of payload requirements. Isar Aerospace has arranged to launch Spectrum from both the [[Andøya Space]]port in [[Norway]] and the [[Guiana Space Centre]] in [[French Guiana]]. Early customers for the launcher include [[Airbus Defence and Space]], the [[German Aerospace Center]] (DLR), and [[Spaceflight, Inc.]]
+
+''Spectrum'' is the first rocket developed/built in Germany to reach [[orbit]],<ref>{{cite web|access-date=2026-09-13 |date=2026-09-06 |language=de |title=Was den Raketenstart von Isar Aerospace historisch macht |url=https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/was-den-raketenstart-von-isar-aerospace-historisch-macht-accg-201198718.html |website=faz.net}}<!-- auto-translated from German by Module:CS1 translator --></ref> the first orbital rocket to launch successfully from [[Western Europe]] (European rockets had previously only launched from the [[Kourou spaceport]], Russia has launched satellites from the [[Plesetsk Cosmodrome]])<ref>{{cite web|access-date=2026-09-13 |language=en |title=Spectrum launches to orbit |url=https://www.esa.int/ESA_Multimedia/Images/2026/09/Spectrum_launches_to_orbit |website=esa.int}}<!-- auto-translated from German by Module:CS1 translator --></ref><ref>{{cite web|access-date=2026-09-13 |date=2026-09-05 |language=en |title=Private German rocket makes history, reaches orbit from European soil |url=https://www.space.com/space-exploration/launches-spacecraft/isar-aerospace-second-launch-norway-andoya-spaceport-spectrum-rocket |website=space.com}}<!-- auto-translated from German by Module:CS1 translator --></ref>, and the first privately developed launch vehicle from Europe.<ref>{{cite web|access-date=2026-09-13 |author=Terrence O'Brien |date=2026-09-06 |language=en-US |title=Europe has its first commercial orbital rocket |url=https://www.theverge.com/science/990906/isar-aerospace-europe-orbital-rocket-launch |website=theverge.com}}<!-- auto-translated from German by Module:CS1 translator --></ref><ref>{{cite web|access-date=2026-09-13 |language=de |title=Isar Aerospace bringt erstmals Satelliten in den Orbit |url=https://pro-physik.de/nachrichten/isar-aerospace-bringt-erstmals-satelliten-in-den-orbit |website=pro-physik.de}}<!-- auto-translated from German by Module:CS1 translator --></ref> Previously, three rockets developed in Germany had crossed the [[Kármán line]] (the [[V-2 rocket|''V-2'']] mission [[MW 18014]] in 1944; a rocket by the [[Berthold-Seliger research and development company]] in 1963; and the ''[[MAPHEUS|Mapheus]]'' sounding rocket in 2009<ref>{{cite web|access-date=2026-09-13 |author=Welt der Physik |date=2008-02-07 |language=de |title=Erfolgreicher Jungfernflug der Mapheus |url=https://www.weltderphysik.de/gebiet/universum/nachrichten/2009/erfolgreicher-jungfernflug-der-mapheus/}}<!-- auto-translated from German by Module:CS1 translator --></ref>).
+
+== Design ==
+Spectrum is a two-stage launch vehicle designed to carry both small- and medium-sized satellites.<ref name="spectrumdata"/> It has a maximum payload capacity of {{Convert|1000|kg|lb|abbr=on}} to [[low Earth orbit]] (LEO) or alternatively up to {{Convert|700|kg|lb|abbr=on}} to a [[Sun-synchronous orbit]] (SSO). Isar Aerospace has promoted the launcher as possessing considerable flexibility, better allowing it to fulfill the varying demands of its prospective customers.<ref name="spectrumdata"/> According to the company, the vast majority of Spectrum's development and manufacturing is in-house, including that of its Aquila engines. It is a relatively compact rocket, in part facilitated by the high energy density of its propellant, which comprises a combination of [[liquid oxygen]] and [[propane]].<ref name="spectrumdata"/> It has been designed to achieve a price point of €10,000 ($11,700) per kg.<ref>{{cite web |last=Berger |first=Eric |date=21 September 2020 |title=A German rocket startup seeks to disrupt the European launch industry |url=https://arstechnica.com/science/2020/09/a-german-rocket-startup-seeks-to-disrupt-the-european-launch-industry/ |website=Ars Technica |access-date=27 January 2024 |archive-date=23 April 2026 |archive-url=https://web.archive.org/web/20260423093246/https://arstechnica.com/science/2020/09/a-german-rocket-startup-seeks-to-disrupt-the-european-launch-industry/ |url-status=live }}</ref>
+
+The first stage of Spectrum is powered by an arrangement of nine Aquila engines, while the second stage uses a single Aquila engine.<ref name="spectrumdata"/> This second stage engine is to be equipped with a multi-ignition system, permitting it to be shut down and reignited if the launch profile should require such an arrangement, eliminating the need for an additional kick stage.<ref>{{cite web |date=8 September 2020 |title=FT: Munich start-up Isar Aerospace starts production of Spectrum rocket |url=https://spacewatch.global/2020/09/ft-munich-start-up-isar-aerospace-starts-production-of-spectrum-rocket/ |website=spacewatch.global |access-date=27 January 2024 |archive-date=2 April 2025 |archive-url=https://web.archive.org/web/20250402233220/https://spacewatch.global/2020/09/ft-munich-start-up-isar-aerospace-starts-production-of-spectrum-rocket/ |url-status=live }}</ref> The propellant is supplied to the engines at high pressure via a [[turbopump]].<ref name="spectrumdata"/> In March 2023, Isar Aerospace reported having performed 124 hotfires of the Aquila engine during the prior year, these test runs having been performed at [[Esrange]], Sweden;<ref>{{cite web |date=23 March 2023 |title=Isar Aerospace unveils progress on Aquila engine development |url=https://www.isaraerospace.com/press/aquila-engine-development |access-date=5 April 2023 |publisher=Isar Aerospace |archive-date=18 June 2026 |archive-url=https://web.archive.org/web/20260618185316/https://isaraerospace.com/press/aquila-engine-development |url-status=live }}</ref> these tests demonstrated greater than anticipated performance with one of these engines being fired on six separate occasions without any intervening refurbishment.<ref>{{cite web |url = https://www.esa.int/ESA_Multimedia/Images/2023/11/Spectrum_on_Andoeya_Spaceport_launch_pad |title = Spectrum on Andøya Spaceport launch pad |publisher = European Space Agency |date = 16 November 2023 |access-date = 27 January 2024 |archive-date = 22 February 2026 |archive-url = https://web.archive.org/web/20260222183121/https://www.esa.int/ESA_Multimedia/Images/2023/11/Spectrum_on_Andoeya_Spaceport_launch_pad |url-status = live }}</ref>
+
+The rocket's structure is made of a single-part carbon composite and is manufactured with an automated process. This lightweight material offers the highest payload performance.<ref>{{Cite web |title=Technology |url=https://isaraerospace.com/technology?PageSpeed=noscript |access-date=8 June 2026 |website=Isar Aerospace |archive-date=31 March 2025 |archive-url=https://web.archive.org/web/20250331193231/https://isaraerospace.com/technology?PageSpeed=noscript |url-status=live }}</ref>
+
+== Launch sites ==
+[[File:Centre Spatial Guyanais orbital launchpads.svg|thumb|Map of orbital launch sites at the Guiana Space Center, with Spectrum launches being planned to take place at the former [[Diamant]] launch site.|260x260px]]
+=== Andøya Spaceport===
+{{main|Andøya Space}}
+In April 2021, a 20-year deal was signed by Isar Aerospace for exclusive access to one of the [[Andøya Space]] launch pads in Norway. Due to its location, [[orbital inclination|inclinations]] between 87.4 and 108 degrees can be reached from this launch site, targeting [[Sun-synchronous orbit|Sun-synchronous]] and [[Polar orbit|polar]] orbits.<ref>{{cite web |date=14 April 2021 |title=Launch site secured: Isar Aerospace signs exclusive launch pad in Norway for up to 20 years |url=https://www.isaraerospace.com/press/launch-site-secured-isar-aerospace-signs-exclusive-launch-pad-in-norway-for-up-to-20-years |access-date=5 April 2023 |publisher=Isar Aerospace |archive-date=9 June 2026 |archive-url=https://web.archive.org/web/20260609124822/https://isaraerospace.com/press/launch-site-secured-isar-aerospace-signs-exclusive-launch-pad-in-norway-for-up-to-20-years |url-status=live }}</ref><ref>{{cite web |last=Geschwindt |first=Siôn |date=3 November 2023 |title=Europe's first continental spaceport opens in major boost for German startup |url=https://thenextweb.com/news/europes-first-spaceport-norway-isar-aerospace |website=thenextweb.com |access-date=27 January 2024 |archive-date=25 July 2025 |archive-url=https://web.archive.org/web/20250725101516/https://thenextweb.com/news/europes-first-spaceport-norway-isar-aerospace |url-status=live }}</ref>
+
+===Proposed Guiana Space Centre site===
+{{main|Guiana Space Centre}}
+In 2021 France's [[CNES|National Centre for Space Studies]] (CNES) opened a call for interest for companies to convert the former Kourou [[Diamant]] Launch Site at the [[Guiana Space Centre]] (CSG) with Isar putting forward a bid for Spectrum, alongside [[HyImpulse]], [[PLD Space]], [[Rocket Factory Augsburg]], [[Latitude (company)|Latitude]], [[MaiaSpace]], and [[Avio]].<ref name="Guinea 2026">{{cite web |last1=Parsonson |first1=Andrew |title=Sirius Space Selected to Fill Launch Facility Vacancy Left by MaiaSpace |url=https://europeanspaceflight.com/sirius-space-selected-to-fill-launch-facility-vacancy-left-by-maiaspace/ |website=European Spaceflight |date=18 June 2026 |access-date=29 November 2026}}</ref> Despite not being selected for the Diamant site, Isar signed an agreement with CNES in July 2023 to conduct commercial and institutional launch operations at CSG starting in 2024.<ref>{{cite web |date=21 July 2022 |title=Isar Aerospace selected to be first privately-funded launch services company flying satellites from Guiana Space Centre |url=https://www.isaraerospace.com/press/isar-aerospace-selected-to-be-first-privately-funded-launch-services-company-flying-satellites-from-guiana-space-centre |access-date=5 April 2023 |publisher=Isar Aerospace |archive-date=26 April 2026 |archive-url=https://web.archive.org/web/20260426232101/https://isaraerospace.com/press/isar-aerospace-selected-to-be-first-privately-funded-launch-services-company-flying-satellites-from-guiana-space-centre |url-status=live }}</ref> 
+
+Despite this CNES instead awarded the Diamant site to MaiaSpace for their [[Maia (rocket)|Maia rocket]].<ref name="Guinea 2026"/> However, in September 2024 MaiaSpace gave up the Diamant site to instead repurpose the former Soyuz launch facility (ELM2).<ref name="Guinea 2026"/> By 2025 Isar delayed the "start of operations" at Kourou to 2027 at the earliest.<ref>{{cite web |last1=Whalley |first1=Sam Arne |title=Isar Aerospace and the Spectrum Launch Vehicle – At the Forefront of Future European Launch Services |url=https://2025.smallsateurope.com/download/4415/?tmstv=1756310273 |website=smallsateurope.com |access-date=7 September 2026}}</ref> On 18 June 2026, CNES announced that [[Sirius Space Services]] had been selected to use the Diamant site for their [[Sirius 1]] alongside PLD Space and their [[Miura 5]].<ref name="Guinea 2026"/>
+
+===Spaceport Nova Scotia===
+{{main|Spaceport Nova Scotia}}
+On 7 July 2026, Isar signed a deal with [[Maritime Launch Services]] (MLS) to develop a purpose built Spectrum launch site at [[Spaceport Nova Scotia]] (SNS).<ref name="Nova Scotia">{{cite web |title=Sovereign space access for Germany and Canada: Isar Aerospace and Maritime Launch Services sign contract to advance orbital launch capability from Spaceport Nova Scotia |url=https://isaraerospace.com/press/sovereign-space-access-for-germany-and-canada-isar-aerospace-and-maritime-launch-services-sign-contract-to-advance-orbital-launch-capability-from-spaceport-nova-scotia |website=[[Isar Aerospace]] |access-date=7 September 2026}}</ref> The plans for the launch pad where expected 1&nbsp;September, the handover of the pad to Isar on 1 November 2026, with the pad to be operational on 31 December 2027.<ref name="Nova Scotia"/> The US$3.75 million quarterly lease will last for a 10-year term with two optional additional 5-year terms.<ref name="Nova Scotia"/> Launches from SNS will grant Isar access to the U.S. launch market, which is currently seeing an influx of demand for rideshare missions as SpaceX's [[Falcon 9]] is being phased out for [[SpaceX Starship|Starship]].<ref>{{cite web |last1=Berger |first1=Eric |title=Rocket Report: "Panic" over Transporter availability; Isar to launch from Canada |url=https://arstechnica.com/space/2026/07/rocket-report-panic-over-transporter-availability-isar-to-launch-from-canada/ |website=[[Ars Technica]] |date=10 July 2026 |access-date=26 November 2026}}</ref> SNS will also offer Canada sovereign access to space, instead of relying solely on the U.S.<ref name="handover">{{cite web |title=Isar Aerospace starts build-out of its launch site at Spaceport Nova Scotia, advancing Canada's sovereign access to space |url=https://isaraerospace.com/press/isar-aerospace-starts-build-out-of-its-launch-site-at-spaceport-nova-scotia-advancing-canadas-sovereign-access-to-space |website=[[Isar Aerospace]] |access-date=27 November 2026}}</ref>
+
+On 1 September 2026 it was announced that Isar and MLS could not agree on a finalized design and extended the deadline to do so to 15 September.<ref>{{cite web |title=Maritime Launch Services and Isar Aerospace Extend Deadline to Finalize Statement of Work and Programmatic Milestones |url=https://www.maritimelaunch.com/news/Maritime-Launch-Services-and-Isar-Aerospace-Extend-Deadline |website=[[Maritime Launch Services]] |access-date=7 September 2026}}</ref> Following the 2nd launch of Spectrum on 5&nbsp;September, Isar reiterated that they are targeting launches at SNS in 2028 as their first outside Norway.<ref name="Reuters 20260905">{{cite web |last1=Solsvik |first1=Terje |title=German space rocket reaches orbit in Europe's first commercial launch |url=https://www.reuters.com/business/media-telecom/german-space-rocket-lifts-off-norway-base-2026-09-05/ |website=[[Reuters]] |date=5 September 2026 |access-date=7 September 2026}}</ref> On 14 September Isar and MLS announced that they had finalized the statement of work and programmatic milestones for the launch site, and had begun building infrastructure towards the pad location.<ref>{{cite web |title=Maritime Launch Services and Isar Aerospace Finalize Statement of Work, Advance to Execution |url=https://www.maritimelaunch.com/news/MLS-Isar-Aerospace-Finalize-Statement-of-Work-Advance-to-Execution |website=[[Maritime Launch Services]] |access-date=18 September 2026}}</ref> On 15 September 2026 American [[small satellite]] ride-share provider SEOPS announced that they had purchased 5 Spectrum launches in 2028 for their Waymaker missions, with an unspecified number of these launches to be at SNS.<ref>{{cite web |title=Isar Aerospace signs Multiple Launch Service Agreement with US-based SEOPS for Five Additional Launches |url=https://isaraerospace.com/press/isar-aerospace-signs-multiple-launch-service-agreement-with-us-based-seops-for-five-additional-launches |website=[[Isar Aerospace]] |access-date=18 September 2026}}</ref> 
+
+On 23 November 2026, Isar announced that the infrastructure to the pad location had been completed, that the site had been handed over to their jurisdiction and that they had started construction on the pad itself.<ref>{{cite web |title=Isar Aerospace starts build-out of its launch site at Spaceport Nova Scotia |url=https://www.canadianmanufacturing.com/manufacturing/isar-aerospace-starts-build-out-of-its-launch-site-at-spaceport-nova-scotia-323026/ |website=Canadian Manufacturing |access-date=24 November 2026}}</ref><ref name="handover" />
+
+== Launches ==
+In 2021, multiple launch arrangements using Spectrum were announced by companies such as [[Airbus Defence and Space]],<ref>{{cite news |last = Holmes |first = Mark |title = Isar Aerospace Signs Launch Deal with Airbus Defence and Space |newspaper = ViaSatellite |date = 22 April 2021 |url = https://www.satellitetoday.com/launch/2021/04/22/isar-aerospace-signs-launch-deal-with-airbus-defence-and-space/ |access-date = 5 April 2023 |archive-date = 23 July 2025 |archive-url = https://web.archive.org/web/20250723152200/https://www.satellitetoday.com/launch/2021/04/22/isar-aerospace-signs-launch-deal-with-airbus-defence-and-space/ |url-status = live }}</ref><ref>{{cite web |url = https://aviationweek.com/aerospace/commercial-space/airbus-commits-using-isars-spectrum-micro-launcher |title = Airbus Commits To Using Isar's Spectrum Micro-Launcher |publisher = Aviation Week |date = 22 April 2021 |access-date = 27 January 2024 |archive-date = 19 June 2024 |archive-url = https://web.archive.org/web/20240619032351/https://aviationweek.com/aerospace/commercial-space/airbus-commits-using-isars-spectrum-micro-launcher |url-status = live }}</ref> [[EnduroSat]],<ref>{{cite news |last = Jewett |first = Rachel |title = EnduroSat Signs Launch Contract With German Isar Aerospace |newspaper = ViaSatellite |publisher =  |date = 25 October 2021 |url = https://www.satellitetoday.com/launch/2021/10/25/endurosat-signs-launch-contract-with-german-isar-aerospace/ |access-date = 5 April 2023 |archive-date = 2 April 2025 |archive-url = https://web.archive.org/web/20250402020539/https://www.satellitetoday.com/launch/2021/10/25/endurosat-signs-launch-contract-with-german-isar-aerospace/ |url-status = live }}</ref> and [[Astrocast]].<ref>{{cite news |last = Holmes |first = Mark |title = Astrocast Taps Isar Aerospace for Upcoming Launch |newspaper = ViaSatellite |date = 15 December 2021 |url = https://www.satellitetoday.com/launch/2021/12/15/astrocast-taps-isar-aerospace-for-upcoming-launch/ |access-date = 5 April 2023 |archive-date = 23 July 2025 |archive-url = https://web.archive.org/web/20250723022126/https://www.satellitetoday.com/launch/2021/12/15/astrocast-taps-isar-aerospace-for-upcoming-launch/ |url-status = live }}</ref> In December 2021, Isar Aerospace and the [[German Aerospace Center]] (DLR) announced that a total of seven small satellites would comprise the institutional payload to be carried on Spectrum's first flight.<ref name="payloads firstflight">{{cite web |date=14 December 2021 |title=Isar Aerospace announces payloads for Spectrum's first flight |url=https://spacewatch.global/2021/12/isar-aerospace-announces-payloads-for-spectrums-first-flight/ |website=spacewatch.global |access-date=27 January 2024 |archive-date=21 February 2025 |archive-url=https://web.archive.org/web/20250221195444/https://spacewatch.global/2021/12/isar-aerospace-announces-payloads-for-spectrums-first-flight/ |url-status=live }}</ref> In early 2023, Spectrum's first American customer, [[Spaceflight, Inc.]], agreed to terms for a dedicated launch from Andøya during 2026 along with an option for a 2025 launch.<ref>{{cite news |last = Jewett |first = Rachel |title = Isar Aerospace Signs Rideshare Deal with Spaceflight, Works Toward First Flight |newspaper = ViaSatellite |publisher =  |date = 26 January 2023 |url = https://www.satellitetoday.com/launch/2023/01/26/isar-aerospace-signs-rideshare-deal-with-spaceflight-works-toward-first-flight/ |access-date = 5 April 2023 |archive-date = 22 July 2025 |archive-url = https://web.archive.org/web/20250722202424/https://www.satellitetoday.com/launch/2023/01/26/isar-aerospace-signs-rideshare-deal-with-spaceflight-works-toward-first-flight/ |url-status = live }}</ref><ref>{{cite web |url = https://spacenews.com/spaceflight-books-dedicated-isar-aerospace-launch-in-2026/ |title = Spaceflight books dedicated Isar Aerospace launch in 2026 |website = spacenews.com |first = Jason |last = Rainbow |date = 25 January 2023}}</ref>
+
+In December 2021, the first launch of Spectrum was anticipated to take place sometime in 2022.<ref name = "payloads firstflight"/> By March 2023, Isar Aerospace was reportedly aiming for the first flight to occur sometime during the second half of 2023.<ref name="ars280323">{{cite news |last = Berger |first = Eric |title = A front-runner emerges in the European small launcher race |newspaper = Ars Technica |publisher =  |date = 28 March 2023 |url = https://arstechnica.com/science/2023/03/a-front-runner-emerges-in-the-european-small-launcher-race/ |access-date = 5 April 2023 |archive-date = 3 June 2023 |archive-url = https://web.archive.org/web/20230603035106/https://arstechnica.com/science/2023/03/a-front-runner-emerges-in-the-european-small-launcher-race/ |url-status = live }}</ref><ref>{{cite web |url = https://tech.eu/2023/03/28/isar-aerospace-closes-155-million-round-ignition-sequence-start-all-engine-running/ |title = Isar Aerospace closes €155 million round, ignition sequence start, all engine running |first = Dan |last = Taylor |website = tech.eu |date = 28 March 2023 |access-date = 27 January 2024 |archive-date = 11 October 2025 |archive-url = https://web.archive.org/web/20251011160654/https://tech.eu/2023/03/28/isar-aerospace-closes-155-million-round-ignition-sequence-start-all-engine-running/ |url-status = live }}</ref> However, by November 2023, this milestone was postponed again to 2024.<ref name = "bloom nov2023">{{cite web |url = https://www.bloomberg.com/news/articles/2023-11-02/german-startup-to-launch-rockets-from-norway-in-first-for-europe?leadSource=uverify%20wall |title = German Startup to Launch Rockets From Norway in First for Europe |first = Kate |last = Duffy |publisher = Bloomberg |date = 2 November 2023}}</ref> Plans to launch the first rocket in 2024 were delayed until an exhaustive slate of tests could be performed.<ref name="static">{{cite web |last1=Foust |first1=Jeff |date=21 February 2025 |title=Isar Aerospace completes testing of first Spectrum rocket |url=https://spacenews.com/isar-aerospace-completes-testing-of-first-spectrum-rocket/ |access-date=22 February 2025 |website=[[SpaceNews]]}}</ref>
+
+On 21 February 2025, a [[static fire]] test of Spectrum was performed that reportedly confirmed that the rocket was ready.<ref name="static" /> One month later, a launch license was issued by the [[Civil Aviation Authority of Norway|Norwegian Civil Aviation Authority]] (NCAA).<ref>{{Cite web |date=17 March 2025 |title=Isar Aerospace receives NCAA Permit for launch and is ready for first test flight |url=https://www.isaraerospace.com/press/isar-aerospace-receives-ncaa-permit-for-launch-and-is-ready-for-first-test-flight |url-status=live |archive-url=https://web.archive.org/web/20250317191916/https://www.isaraerospace.com/press/isar-aerospace-receives-ncaa-permit-for-launch-and-is-ready-for-first-test-flight |archive-date=17 March 2025 |access-date=17 March 2025 |website=Isar Aerospace}}</ref> Shortly thereafter Isar Aerospace announced that they were in the process of assembling the second and third Spectrum''.''<ref name="static" /><ref>{{Cite web |date=21 March 2025 |title=Flight News! |url=https://www.isaraerospace.com/newsroom-first-test-flight |url-status=live |archive-url=https://web.archive.org/web/20250322132719/https://www.isaraerospace.com/newsroom-first-test-flight |archive-date=22 March 2025 |access-date=22 March 2025 |website=Isar Aerospace |language=en}}</ref> The first launch attempt on 24 March 2025 was scrubbed due to high winds.<ref>{{Cite web |date=24 March 2025 |title=Wegen Winds: Raketenstart von Isar Aerospace verschoben |trans-title=Due to wind: Isar Aerospace rocket launch postponed |url=https://www.pnp.de/lokales/landkreis-altoetting/wegen-winds-raketenstart-von-isar-aerospace-verschoben-18267083 |access-date=20 October 2025 |website=Pnp.de |language=de |archive-date=8 April 2025 |archive-url=https://web.archive.org/web/20250408220009/https://www.pnp.de/lokales/landkreis-altoetting/wegen-winds-raketenstart-von-isar-aerospace-verschoben-18267083 |url-status=live }}</ref>
+
+On 30 March 2025 at 11:30 UTC, the rocket was launched from Norway for the first time. However, it lost control several seconds later, causing it to fall into the sea and explode.<ref>{{Cite web |last=Jostad |first=Fredrik Ouren |date=30 March 2025 |title=Falt ned kort tid etter historisk oppskytning |trans-title=Fell down shortly after historic launch |url=https://www.vg.no/nyheter/i/eM4vnO/andoeya-kan-bli-vitne-til-historisk-rakettoppskyting-soendag |access-date=30 March 2025 |website=VG |language=no |archive-date=30 March 2025 |archive-url=https://web.archive.org/web/20250330065359/https://www.vg.no/nyheter/i/eM4vnO/andoeya-kan-bli-vitne-til-historisk-rakettoppskyting-soendag |url-status=live }}</ref> An investigation found that the rocket's vent valve had opened unexpectedly, leading to a loss of [[attitude control]] at the start of the roll maneuver.<ref>{{cite web |url=https://isaraerospace.com/newsroom-first-test-flight#first-test-flight-updates |title=First Test Flight Updates |work=Isar Aerospace |date=15 September 2025 |access-date=26 October 2025 |archive-date=30 March 2025 |archive-url=https://web.archive.org/web/20250330124012/https://isaraerospace.com/newsroom-first-test-flight#first-test-flight-updates |url-status=live }}</ref> The rocket did not carry a payload.<ref>{{cite news |last=Holmes |first=Oliver |date=30 March 2025 |title=First orbital rocket launched from mainland Europe crashes after takeoff |url=https://www.theguardian.com/science/2025/mar/30/first-orbital-rocket-launched-europe-crashes-launch-spectrum |access-date=30 March 2025 |work=The Guardian}}</ref>
+
+A second launch on 5 September 2026 was successful, deploying several small satellites into a Sun-synchronous orbit.<ref name="Reuters 20260905" /> The flight carried 5&nbsp;academic [[cubesat]]s and 1 undeployable payload to qualify Spectrum for future commercial satellite launches.<ref name="Reuters 20260905" /> A third launch carrying its first commercial payload, the [[AT-Astra]] satellite built by Austrian company [[R-Space]], is targeting a launch window from 26 November 2026 to 17&nbsp;February 2027.<ref>{{cite web |last1=Parsonson |first1=Andrew |title=Isar Aerospace Could Launch Third Spectrum Rocket as Early as 26 November |url=https://europeanspaceflight.com/isar-aerospace-could-launch-third-spectrum-rocket-as-early-as-26-november/ |website=European Spaceflight |date=10 November 2026 |access-date=14 November 2026}}</ref>
+
+== Launch history ==
+=== Past launches ===
+
+==== 2025 ====
+{{sticky header}}
+{|class="wikitable plainrowheaders collapsible sticky-header" id="2025ytd" style="width:100%; font-size:92%"
+|- style="vertical-align:top"
+! scope="col" style="text-align:left" | Flight No.
+! style="text-align:left;" | Date and <br>time ([[Coordinated Universal Time|UTC]])
+! style="text-align:left;" | Launch site
+! style="text-align:left;" | Payload
+! style="text-align:left;" | Orbit
+! scope="col" style="text-align:left;" | Launch<br />outcome
+|-id="" style="vertical-align:top;"
+! rowspan=2 scope="row" style="text-align:left;" | 1
+| 30 March 2025, 11:30
+| [[Andøya Spaceport]], Norway
+| None
+| style="background: #F2CECE;" | Failure
+| style="background: #F2CECE;" | Failure
+|- style="vertical-align:top;"
+| colspan="5" | Maiden/demonstration flight of Spectrum, 'Going Full Spectrum'. 18 seconds into flight, control of the vehicle was lost.
+|}
+
+==== 2026 ====
+{{sticky header}}
+{|class="wikitable plainrowheaders collapsible sticky-header" id="2025ytd" style="width:100%; font-size: 92%;"
+|- style="vertical-align:top;"
+! scope="col" style="text-align:left;" | Flight No.
+! style="text-align:left;" | Date and <br>time ([[Coordinated Universal Time|UTC]])
+! style="text-align:left;" | Launch site
+! style="text-align:left;" | Payload
+! style="text-align:left;" | Orbit
+! scope="col" style="text-align:left;" | Launch<br />outcome
+|-id="" style="vertical-align:top;"
+! rowspan=2 scope="row" style="text-align:left;" | 2
+| 5 September 2026, 20:12
+| [[Andøya Spaceport]], Norway
+| {{flagicon|Germany}} [[CyBEEsat]], {{flagicon|Slovenia}} [[TriSat|TriSat-S]], {{flagicon|Bulgaria}} [[EnduroSat|Platform 6]], {{flagicon|Norway}} [[FramSat-1]], {{flagicon|Austria}} [[SpaceTeamSat1]], {{flagicon|Germany}} Let It Go
+| 500&nbsp;km, [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|- style="vertical-align:top;"
+| colspan="5" | Second test flight, "Onward and Upward". This launch carried five CubeSats and one non-separable experiment as part of the European Space Agency (ESA)'s "Boost!" program: CyBEEsat (TU Berlin); TriSat-S (University of Maribor); Platform 6 (EnduroSat); FramSat-1 (NTNU); SpaceTeamSat1 (TU Wien Space Team); Let It Go (Dcubed, non-separable experiment).<ref>{{Cite web |last=Sharp |first=John |date=19 January 2026 |title=Launch Preview: Falcon 9 set to launch two missions from California, Isar to attempt second launch of Spectrum |url=https://www.nasaspaceflight.com/2026/01/launch-preview-011926/ |access-date=20 January 2026 |website=NASASpaceFlight.com |archive-date=20 January 2026 |archive-url=https://web.archive.org/web/20260120105240/https://www.nasaspaceflight.com/2026/01/launch-preview-011926/ |url-status=live }}</ref> A 25 March launch attempt was aborted by check system, and the 9 April launch was scrubbed due to a leak. Another launch attempt in on 15 June was aborted due to issues in the fluid system.<ref name=":1">{{Cite web|title=Mission Updates|url=https://isaraerospace.com/mission-updates-overview|website=Isar Aerospace|access-date=5 September 2026|language=en|archive-date=3 February 2026|archive-url=https://web.archive.org/web/20260203031401/https://isaraerospace.com/mission-updates-overview|url-status=live}}</ref> First German rocket to reach orbit. First night launch of Spectrum.<ref>{{Cite web |last=Davenport |first=Justin |date=5 September 2026 |title=Isar Aerospace launches Spectrum rocket after months of delays |url=https://www.nasaspaceflight.com/2026/09/isar-onward-and-upward/ |access-date=5 September 2026 |website=NASASpaceFlight.com |archive-date=6 September 2026 |archive-url=https://web.archive.org/web/20260906041202/https://www.nasaspaceflight.com/2026/09/isar-onward-and-upward/ |url-status=live }}</ref>
+|}
+
+=== Upcoming launches ===
+==== 2026 ====
+{{sticky header}}
+{|class="wikitable plainrowheaders collapsible sticky-header" id="2026ytd" style="width:100%; font-size: 92%;"
+|- style="vertical-align:top;"
+! scope="col" style="text-align:left;" | Flight No.
+! style="text-align:left;" | Date and <br>time ([[Coordinated Universal Time|UTC]])
+! style="text-align:left;" | Launch site
+! style="text-align:left;" | Payload
+! style="text-align:left;" | Planned orbit
+! style="text-align:left;" | Customer
+|- style="vertical-align:top;"
+! rowspan="2" scope="row" style="text-align:left;" | 3
+|{{Tooltip|NET|Not earlier than}} December 2026<ref>{{cite web |last1=Parsonson |first1=Andrew |title=Isar Aerospace Could Launch Third Spectrum Rocket as Early as 26 November |url=https://europeanspaceflight.com/isar-aerospace-could-launch-third-spectrum-rocket-as-early-as-26-november/ |website=European Spaceflight |date=10 November 2026 |access-date=14 November 2026}}</ref><ref>{{Cite web |title=GreenBox Satellites by R-Space |url=https://r-space.at/mission/ |access-date=16 March 2026 |website=R-Space |language=de-AT |archive-date=16 February 2026 |archive-url=https://web.archive.org/web/20260216142507/https://r-space.at/mission/ |url-status=live}}</ref><ref name="Spectrum 3">{{cite web |title=R-Space presents its first satellite fully developed, built, and operated in Austria|url=https://austria-in-space.at/en/news/2026/20260623-r-space-launches-first-commercial-satellite-mission-from-austria.php |website=Austria in Space |access-date=7 September 2026}}</ref><ref>{{Cite web |title=AT-Astra {{!}} Spectrum {{!}} Next Spaceflight |url=https://nextspaceflight.com/launches/details/8192/ |access-date=7 September 2026 |website=nextspaceflight.com |language=en}}</ref>
+|Andøya Spaceport, Norway
+|{{flagicon|Austria}} [[GreenBox|AT-Astra/GreenBox-1/IOD-01]]
+|450 km, SSO<ref name="r-space missions">{{cite web |title=GreenBox Satellites: Purpose-Built for IOD/IOV Simplicity |url=https://r-space.at/mission/ |website=r-sapce |access-date=22 November 2026}}</ref>
+|R-Space
+|- style="vertical-align:top;"
+| colspan="5" |First commercial launch. Dedicated launch for R-Space; the first Austrian commercial satellite. Two experiments are developed by the [[Austria]]n companies ENPULSION and SunBooster while another is developed by the [[Portugal|Portuguese]] company Synopsis Planet.<ref name="Spectrum 3" />
+|- style="vertical-align: top;"
+! rowspan="2" scope="row" style="text-align:left;" | {{Tooltip|TBA|To be announced}}
+|{{Tooltip|NET|Not earlier than}} 2026<ref>{{Cite web |title=Planet Pelican {{!}} Spectrum {{!}} Next Spaceflight |url=https://nextspaceflight.com/launches/details/8299/ |access-date=7 September 2026 |website=nextspaceflight.com |language=en}}</ref>
+|Andøya Spaceport, Norway
+|{{flagicon|Germany}}{{flagicon|USA}} [[Planet Labs#Pelican|Pelican]]
+|{{Tooltip|TBA|To be announced}}
+|[[Planet Labs|Planet Labs Germany]]
+|- style="vertical-align: top;"
+| colspan="5" |A Pelican-type [[Earth observation satellite]] built by the Berlin-based German subsidiary of [[Planet Labs]] for the [[German government]].<ref>{{Cite web |last=Parsonson |first=Andrew |date=2 July 2026 |title=Isar Aerospace to Launch Satellite for Planet Germany |url=https://europeanspaceflight.com/isar-aerospace-to-launch-satellite-for-planet-germany/ |access-date=7 September 2026 |website=European Spaceflight |language=en-US}}</ref><ref>{{Cite web |title=Planet and Isar Aerospace Partner to Launch First German-Built Satellite-Rocket Mission |url=https://isaraerospace.com/press/planet-and-isar-aerospace-partner-to-launch-first-german-built-satellite-rocket-mission |access-date=7 September 2026 |website=Isar Aerospace |language=en}}</ref>
+|- style="vertical-align:top;"
+! rowspan="2" scope="row" style="text-align:left;" | {{Tooltip|TBA|To be announced}}
+|{{Tooltip|NET|Not earlier than}} 2026<ref>{{Cite web |date=6 January 2026 |title=Redwire Successfully Completes Payload Integration for Upcoming European Technology Demonstration Mission |url=https://rdw.com/newsroom/redwire-successfully-completes-payload-integration-for-upcoming-european-technology-demonstration-mission/ |access-date=16 March 2026 |website=Redwire |language=en-US}}</ref>
+|Andøya Spaceport, Norway
+|{{flagicon|EU}} [[ΣYNDEO‑3|ΣYNDEO-3]]
+|LEO
+|ESA
+|- style="vertical-align:top;"
+| colspan="5" |ΣYNDEO-3, built by [[Redwire|Redwire Corporation]] for ESA and EU, will carry 10 different technological demonstration payloads provided by organizations from Spain, France, Germany, Italy, Luxembourg, and the [[European Commission]]. Might be launched on the third Spectrum mission alongside AT-Astra.<ref>{{cite web |last1=Piccin |first1=Stefano |title=Il terzo lancio del razzo Spectrum di Isar Aerospace potrebbe avvenire dal 26 novembre |url=https://www.astrospace.it/2026/11/10/il-terzo-lancio-del-razzo-spectrum-di-isar-aerospace-potrebbe-avvenire-dal-26-novembre/ |website=astrospace.it |date=10 November 2026 |access-date=26 November 2026}}</ref>
+|- style="vertical-align:top;"
+! rowspan=2 scope="row" style="text-align:left;" | {{Tooltip|TBA|To be announced}}
+|{{Tooltip|NET|Not earlier than}} 2026<ref name=":0">{{Cite web |date=30 January 2025 |title=Cassini: ISISPACE 6UXL Satellites |url=https://www.isispace.nl/project/cassini-6uxl-satellites/ |access-date=16 March 2026 |language=en-US |archive-date=12 April 2026 |archive-url=https://web.archive.org/web/20260412100840/https://www.isispace.nl/project/cassini-6uxl-satellites/ |url-status=live }}</ref>
+|Andøya Spaceport, Norway
+|{{flagicon|EU}} [[Cassini (CubeSat mission)|Cassini]]
+|{{Tooltip|TBA|To be announced}}
+|ESA
+|- style="vertical-align:top;"
+| colspan="5" |The Cassini mission, led by ESA and funded by EU, will carry three 6UXL [[CubeSat]]s with each satellite hosting multiple experiments from different European organizations.<ref name=":0" /><ref>{{Cite web |title=ESA selects ISISPACE Group's IOD/IOV service for Horizon Europe CASSINI project – ISISPACE |url=https://www.isispace.nl/esa-selects-isispace-groups-iod-iov-service-for-horizon-europe-cassini-project/ |access-date=7 September 2026 |language=en}}</ref>
+|}
+
+==== 2027 ====
+{| class="wikitable plainrowheaders collapsible sticky-header" style="width:100%; font-size: 92%;" id="2028ytd"
+|- style="vertical-align:top;"
+! scope="col" style="text-align:left;" | Flight No.
+! style="text-align:left;" |Date and <br>time ([[Coordinated Universal Time|UTC]])
+! style="text-align:left;" |Launch site
+! style="text-align:left;" |Payload
+! style="text-align:left;" |Planned orbit
+! style="text-align:left;" |Customer
+|- style="vertical-align:top;"
+! rowspan=2 scope="row" style="text-align:left;" | {{Tooltip|TBA|To be announced}}
+|{{Tooltip|NET|Not earlier than}} 2027<ref>{{cite web |url=https://elevation-space.com/en/aoba |title=Projects "AOBA" |publisher=[[ElevationSpace]] |access-date=23 August 2026}}</ref>
+|Andøya Spaceport, Norway
+|{{flagicon|Japan}} [[Aoba (spacecraft)|Aoba]]
+|{{Tooltip|TBA|To be announced}}
+|[[ElevationSpace]]
+|- style="vertical-align:top;"
+| colspan="5" |Dedicated launch for ElevationSpace.
+|- style="vertical-align:top;"
+! rowspan=2 scope="row" style="text-align:left;" |{{Tooltip|TBA|To be announced}}
+|{{Tooltip|NET|Not earlier than}} 2027<ref>{{Cite web |title=ADRAS-J2 {{!}} Spectrum {{!}} Next Spaceflight |url=https://nextspaceflight.com/launches/details/8368/ |access-date=7 September 2026 |website=nextspaceflight.com |language=en}}</ref>
+|Andøya Spaceport, Norway
+|{{flagicon|Japan}} [[Astroscale#ADRAS-J2|ADRAS-J2]]
+|{{Tooltip|TBA|To be announced}}
+|[[Astroscale]]
+|- style="vertical-align: top;"
+| colspan="5" |Dedicated launch for Astroscale. ADRAS-J2 is a [[space debris]] removal mission developed for [[JAXA]].<ref>{{Cite web |title=Astroscale Selects Isar Aerospace To Launch Japanese Debris Mission {{!}} Aviation Week |url=https://aviationweek.com/space/launch-vehicles-propulsion/astroscale-selects-isar-aerospace-launch-japanese-debris-mission |access-date=7 September 2026 |website=aviationweek.com}}</ref>
+|- style="vertical-align:top;"
+! rowspan="2" scope="row" style="text-align:left;" | {{Tooltip|TBA|To be announced}}
+|{{Tooltip|NET|Not earlier than}} Q2 2027<ref name="r-space missions"/>
+|Andøya Spaceport, Norway
+|{{flagicon|Austria}} [[GreenBox|GreenBox-2/IOD-02]]
+|450 km, SSO<ref name="r-space missions"/>
+|R-Space
+|- style="vertical-align:top;"
+| colspan="5" |Second dedicated launch for R-Space.<ref name="r-space missions"/>
+|-
+! rowspan=2 scope="row" style="text-align:left;" | {{Tooltip|TBA|To be announced}}
+|{{Tooltip|NET|Not earlier than}} Q2 2027<ref>{{Cite web |title=Isar Aerospace secures launch agreements with ESA |url=https://isaraerospace.com/press/isar-aerospace-secures-launch-agreements-with-esa |access-date=16 March 2026 |website=Isar Aerospace |language=en |archive-date=16 February 2026 |archive-url=https://web.archive.org/web/20260216104602/https://isaraerospace.com/press/isar-aerospace-secures-launch-agreements-with-esa |url-status=live }}</ref><ref>{{Cite web |title=Tom & Jerry {{!}} Spectrum {{!}} Next Spaceflight |url=https://nextspaceflight.com/launches/details/7933/ |access-date=2026-09-11|website=nextspaceflight.com |language=en}}</ref>
+|Andøya Spaceport, Norway
+|{{flagicon|EU}} [[Tom & Jerry (space mission)|Tom & Jerry]]
+|{{Tooltip|TBA|To be announced}}
+|ESA
+|- style="vertical-align:top;"
+| colspan="5" |Tom & Jerry, led by ESA and funded by EU, will consist of two satellites to demonstrate a space debris cleanup mission.<ref>{{Cite web |title=Flight Ticket Initiative: first five missions secured with Avio and Isar Aerospace |url=https://www.esa.int/Enabling_Support/Space_Transportation/Boost/Flight_Ticket_Initiative_first_five_missions_secured_with_Avio_and_Isar_Aerospace |access-date=16 March 2026 |website=www.esa.int |language=en |archive-date=10 March 2026 |archive-url=https://web.archive.org/web/20260310122841/https://www.esa.int/Enabling_Support/Space_Transportation/Boost/Flight_Ticket_Initiative_first_five_missions_secured_with_Avio_and_Isar_Aerospace |url-status=live }}</ref><ref>{{Cite web |title=Flight Ticket Initiative: first five missions secured with Avio and Isar Aerospace |url=https://www.esa.int/Enabling_Support/Space_Transportation/Boost/Flight_Ticket_Initiative_first_five_missions_secured_with_Avio_and_Isar_Aerospace |access-date=7 September 2026 |website=www.esa.int |language=en}}</ref>
+|- style="vertical-align: top;"
+|}
+
+==== 2028 ====
+{| class="wikitable plainrowheaders collapsible sticky-header" style="width:100%; font-size: 92%;" id="2028ytd"
+|- style="vertical-align:top;"
+! scope="col" style="text-align:left;" | Flight No.
+! style="text-align:left;" |Date and <br>time ([[Coordinated Universal Time|UTC]])
+! style="text-align:left;" |Launch site
+! style="text-align:left;" |Payload
+! style="text-align:left;" |Planned orbit
+! style="text-align:left;" |Customer
+|- style="vertical-align:top;"
+! rowspan=2 scope="row" style="text-align:left;" | {{Tooltip|TBA|To be announced}}
+| NET 2028<ref>{{Cite web |last=Parsonson |first=Andrew |date=12 March 2025 |title=Isar to Launch Norwegian Maritime Surveillance Satellites |url=https://europeanspaceflight.com/isar-to-launch-norwegian-maritime-surveillance-satellites/ |access-date=16 March 2026 |website=European Spaceflight |language=en-US |archive-date=17 April 2026 |archive-url=https://web.archive.org/web/20260417133237/https://europeanspaceflight.com/isar-to-launch-norwegian-maritime-surveillance-satellites/ |url-status=live }}</ref>
+| Andøya Spaceport, Norway
+| {{flagicon|Norway}} [[Arctic Ocean Surveillance|AOS-D & AOS-P]]
+|SSO
+|[[Norwegian Space Agency|NOSA]]
+|- style="vertical-align:top;"
+| colspan="5" | Two satellites to be launched for the Norwegian Space Agency's [[Arctic Ocean Surveillance]] program. AOS-D will demonstrate maritime monitoring technologies and AOS-D will be the first operational satellite in a system to track maritime activities in the Arctic.<ref>{{Cite web |title=Norwegian Space Agency and Isar Aerospace sign contract for satellite launch from Andøya Spaceport |url=https://isaraerospace.com/press/norwegian-space-agency-and-isar-aerospace-sign-contract-for-satellite-launch-from-and%C3%B8ya-spaceport |access-date=16 March 2026 |website=Isar Aerospace |language=en |archive-date=10 March 2026 |archive-url=https://web.archive.org/web/20260310122844/https://isaraerospace.com/press/norwegian-space-agency-and-isar-aerospace-sign-contract-for-satellite-launch-from-and%C3%B8ya-spaceport |url-status=live }}</ref>
+|- style="vertical-align:top;"
+! rowspan=2 scope="row" style="text-align:left;" | {{Tooltip|TBA|To be announced}}
+|NET 2028<ref>{{Cite web |title=Isar Aerospace signs launch agreement with U.S.-based SEOPS for dedicated mission |url=https://isaraerospace.com/press/isar-aerospace-signs-launch-agreement-with-us-based-seops-for-dedicated-mission |access-date=16 March 2026 |website=Isar Aerospace |language=en |archive-date=10 March 2026 |archive-url=https://web.archive.org/web/20260310122843/https://isaraerospace.com/press/isar-aerospace-signs-launch-agreement-with-us-based-seops-for-dedicated-mission |url-status=live }}</ref>
+|Andøya Spaceport, Norway
+|{{flagicon|USA}} SEOPS LaunchLock Prime
+|LEO
+|SEOPS 
+|- style="vertical-align:top;"
+| colspan="5" |Dedicated multi-customer payload ride-share launch managed by SEOPS.
+|- style="vertical-align:top;"
+! rowspan=2 scope="row" style="text-align:left;" | {{Tooltip|TBA|To be announced}}
+|NET 2028<ref>{{Cite news |last=Foust |first=Jeff |date=13 March 2026 |title=Astroscale selects Isar Aerospace to launch ELSA-M mission |url=https://spacenews.com/astroscale-selects-isar-aerospace-to-launch-elsa-m-mission/ |access-date=16 March 2026 |work=SpaceNews |language=en-US}}</ref>
+|Andøya Spaceport, Norway
+|{{flagicon|UK}}{{flagicon|Japan}} [[Astroscale#ELSA-M|ELSA-M]]
+|{{Tooltip|TBA|To be announced}}
+|[[Astroscale|Astroscale UK]]
+|- style="vertical-align:top;"
+| colspan="5" |Dedicated launch for Astroscale.<ref>{{Cite web |last=Parsonson |first=Andrew |date=13 March 2026 |title=Isar Aerospace to Launch Astroscale ELSA-M Orbital Debris Removal Mission |url=https://europeanspaceflight.com/isar-aerospace-to-launch-astroscale-elsa-m-orbital-debris-removal-mission/ |access-date=7 September 2026 |website=European Spaceflight |language=en-US}}</ref> ELSA-M is a space debris-removal vehicle developed for [[Eutelsat]], [[European Space Agency|ESA]], and [[UK Space Agency|UKSA]].<ref>{{Cite web |title=ELSA-M Mission {{!}} Commercial Satellite EOL by Astroscale |url=https://www.astroscale.com/en/missions/elsa-m |access-date=7 September 2026 |website=Astroscale |language=en}}</ref><ref>{{Cite web |title=Sustainable connectivity in space |url=https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Sustainable_connectivity_in_space |access-date=7 September 2026 |website=www.esa.int |language=en}}</ref><ref>{{cite web |title=Astroscale UK Strengthens Mission Readiness for World's First Active Debris Removal Mission |url=https://www.astroscale.com/en/news/astroscale-uk-strengthens-mission-readiness-for-worlds-first-active-debris-removal-mission |website=[[Astroscale]] |date=30 September 2026 |access-date=2 October 2026}}</ref>
+|- style="vertical-align: top;"
+! rowspan=2 scope="row" style="text-align:left;" |{{Tooltip|TBA|To be announced}}
+|NET 2028<ref name=":3">{{Cite web |title=Isar Aerospace signs Multiple Launch Service Agreement with US-based SEOPS for Five Additional Launches |url=https://isaraerospace.com/press/isar-aerospace-signs-multiple-launch-service-agreement-with-us-based-seops-for-five-additional-launches |access-date=2026-09-16 |website=Isar Aerospace |language=en}}</ref><ref name=":5">{{Cite news |date=2026-09-15 |title=German rocket maker Isar Aerospace plans to more than double capacity in 2028 |url=https://www.reuters.com/business/aerospace-defense/german-rocket-maker-isar-aerospace-plans-more-than-double-capacity-2028-2026-09-15/ |access-date=2026-09-16 |work=Reuters |language=en}}</ref><ref name=":2">{{Cite web |last=Gorman |first=Douglas |date=2026-09-16 |title=SEOPS Books Five Launches on Isar's Spectrum Rocket |url=https://payloadspace.com/seops-books-five-launches-on-isars-spectrum-rocket/ |access-date=2026-09-16 |website=Payload |language=en-US}}</ref>
+|{{Tooltip|TBA|To be announced}}{{efn|name=SEOPS|Either Andøya Spaceport or Spaceport Nova Scotia.}}
+|{{flagicon|USA}} SEOPS LaunchLock Prime
+|{{Tooltip|TBA|To be announced}}
+|SEOPS
+|- style="vertical-align: top;"
+| colspan="5" |Dedicated multi-customer payload ride-share launch managed by SEOPS.
+|- style="vertical-align: top;"
+! rowspan=2 scope="row" style="text-align:left;" |{{Tooltip|TBA|To be announced}}
+|NET 2028<ref name=":3" /><ref name=":5" /><ref name=":2" />
+|{{Tooltip|TBA|To be announced}}{{efn|name=SEOPS}}
+|{{flagicon|USA}} SEOPS LaunchLock Prime
+|{{Tooltip|TBA|To be announced}}
+|SEOPS
+|- style="vertical-align: top;"
+| colspan="5" |Dedicated multi-customer payload ride-share launch managed by SEOPS.
+|- style="vertical-align: top;"
+! rowspan=2 scope="row" style="text-align:left;" |{{Tooltip|TBA|To be announced}}
+|NET 2028<ref name=":3" /><ref name=":5" /><ref name=":2" />
+|{{Tooltip|TBA|To be announced}}{{efn|name=SEOPS}}
+|{{flagicon|USA}} SEOPS LaunchLock Prime
+|{{Tooltip|TBA|To be announced}}
+|SEOPS
+|- style="vertical-align: top;"
+| colspan="5" |Dedicated multi-customer payload ride-share launch managed by SEOPS.
+|- style="vertical-align: top;"
+! rowspan=2 scope="row" style="text-align:left;" |{{Tooltip|TBA|To be announced}}
+|NET 2028<ref name=":3" /><ref name=":5" /><ref name=":2" />
+|{{Tooltip|TBA|To be announced}}{{efn|name=SEOPS}}
+|{{flagicon|USA}} SEOPS LaunchLock Prime
+|{{Tooltip|TBA|To be announced}}
+|SEOPS
+|- style="vertical-align: top;"
+| colspan="5" |Dedicated multi-customer payload ride-share launch managed by SEOPS.
+|- style="vertical-align: top;"
+! rowspan=2 scope="row" style="text-align:left;" |{{Tooltip|TBA|To be announced}}
+|NET 2028<ref name=":3" /><ref name=":5" /><ref name=":2" />
+|{{Tooltip|TBA|To be announced}}{{efn|name=SEOPS}}
+|{{flagicon|USA}} SEOPS LaunchLock Prime
+|{{Tooltip|TBA|To be announced}}
+|SEOPS
+|- style="vertical-align: top;"
+| colspan="5" |Dedicated multi-customer payload ride-share launch managed by SEOPS.
+|}
+
+== {{sticky header}}Statistics of the launcher ==
+
+=== Launch outcomes ===
+{{#invoke:Chart | bar chart
+| float       = center
+| width       = 520
+| height      = 320
+| stack       = 1
+| group 1     = 0:0:0 <!-- Loss before launch -->
+| group 2     = 1:0:1 <!-- Loss during flight -->
+| group 3     = 0:0:0 <!-- Partial failure -->
+| group 4     = 0:1:1 <!-- Success commercial and government -->
+| colors      = Black : DarkRed : Goldenrod : ForestGreen <!-- Don't change colors without consensus; colorblind accessibility needs to be checked -->
+| group names = Loss before launch : Loss during flight : Partial failure : Success (commercial and government)
+| x legends   = 2025:2026 : Total
+| y tick marks = 1
+}}
+
+=== Number of launches per site ===
+{{#invoke:Chart | bar chart
+| float       = center
+| width       = 520
+| height      = 320
+| stack       = 1
+| group 1     = 1:1:2 <!-- Andøya Spaceport-->
+| group 2     = 0:0:0 <!-- Guiana Space Centre -->
+| group 3     = 0:0:0 <!-- Nova Scotia Spaceport -->
+| colors      = MediumBlue:ForestGreen:Red <!-- Matches Andøya Spaceport-->
+| group names = Andøya Spaceport: Guiana Space Centre: Nova Scotia Spaceport
+| x legends   = 2025:2026:Total
+| y tick marks = 2
+}}
+
+== Spectrum Super Heavy ==
+
+On 30 November 2026 Isar Aerospace announced further development of the "Spectrum Super Heavy" rocket, which is planned to launch for the first time before 2032. Spectrum Super Heavy will have a reusable first stage propelled by [[liquid oxygen]] and liquid [[methane]]. With a height of 101 meters, the projected payload will be 50 tons to [[Low Earth orbit|LEO]].<ref>{{Cite web |last=Parsonson |first=Andrew |date=2026-11-30 |title=Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket |url=https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/ |access-date=2026-12-01 |website=European Spaceflight |language=en-US}}</ref> This would put it roughly on par with the American [[New Glenn]] rocket.<ref>{{Cite web |last=Clark |first=Stephen |date=2026-12-01 |title=German company sets its sights on super heavy rocket after historic launch |url=https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/ |access-date=2026-12-01 |website=Ars Technica |language=en}}</ref>
+
+==Notes==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+{{European launch systems}}
+{{Orbital launch systems}}
+
+== External links ==
+* [https://aorbita.com/en/rocket/spectrum-isar-aerospace Overview Spectrum]
+
+[[Category:Expendable space launch systems]]
+[[Category:Private space launch vehicles]]
+[[Category:Propane]]
+[[Category:Space launch vehicles of Germany]]

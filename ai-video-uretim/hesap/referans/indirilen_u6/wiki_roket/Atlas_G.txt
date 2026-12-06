@@ -1,0 +1,142 @@
+{{short description|Expendable launch vehicle}}
+{{Infobox rocket
+|name = Atlas G
+|image = Atlas-G.jpg
+|caption = Launch of [[FLTSATCOM|FLTSATCOM-7]] on an Atlas G (AC-66).
+|manufacturer = [[Convair]]/[[General Dynamics]]
+|function = [[Expendable launch system]]
+|country-origin = United States
+|height= 43.90m
+|alt-height= 144.00 ft
+|diameter = 3.05m
+|alt-diameter = 10 ft
+|mass = 164,300kg
+|alt-mass = 362,200 lb
+|stages=2.5
+<!----Payloads (optional)---->
+|capacities =  
+  {{Infobox rocket/payload
+  |location =  {{cvt|185|km}} [[Low Earth orbit|LEO]]
+  |kilos    =  {{cvt|5900|kg}}<ref name="gunter">{{cite web|title=Atlas-1 (Atlas I)|publisher=Gunter's Space Page|author=Gunter D. Krebs|url=https://space.skyrocket.de/doc_lau_det/atlas-1.htm|access-date=17 July 2022}}</ref>
+  }}
+  {{Infobox rocket/payload
+  |location =  [[Geostationary transfer orbit|GTO]]
+  |kilos    =  {{cvt|2375|kg}}<ref name="mpg">{{cite web|title=Atlas Mission Planner's Guide|url=https://archive.org/details/DTIC_ADA258845/page/n33/mode/2up?q=atlas|author=General Dynamics| date=April 1992 |access-date=17 July 2022}}</ref>
+  }}
+|family = [[Atlas (rocket family)|Atlas]]
+|status = Retired
+|sites = [[Cape Canaveral Air Force Station Launch Complex 36|LC-36B]], [[Cape Canaveral Air Force Station|Cape Canaveral]]
+|success = 5
+|fail = 2
+|launches = 7
+|first = 9 June 1984
+|last = 25 September 1989
+{{Infobox rocket/stage
+  |type       =  booster
+  |name       =  MA-5<ref name="ma5">{{cite web|title=Variants of the "stage and a half" drive system (MA) of the Atlas rocket|url=http://www.b14643.de/Spacerockets/Diverse/Atlas_MA-drive-system/index.htm|author=Norbert Brügge|access-date=17 July 2022|url-status=usurped|archiveurl=https://web.archive.org/web/20160120060326/http://www.b14643.de/Spacerockets/Diverse/Atlas_MA-drive-system/index.htm|archivedate=20 January 2016}}</ref>
+  |number     =  1
+  |engines    =  2 LR-89-7
+  |thrust     =  {{cvt|1901.6|kN}}<ref name="ma5"/>
+  |total      =  <!--total thrust for all boosters in kN, use {{cvt|THRUST|kN}}, optional-->
+  |SI         =  {{cvt|293.4|isp}}
+  |burntime   =  155 seconds<ref name="mpg"/>
+  |fuel       =  [[RP-1]] / [[LOX]]
+  }}
+{{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  First
+  |engines    =  1 [[LR-105-7]]
+  |thrust     =  {{cvt|386.4|kN}}<ref name="ma5"/>
+  |SI         =  {{cvt|316|isp}}
+  |burntime   =  266 seconds<ref name="mpg"/>
+  |fuel       =  [[RP-1]] / [[LOX]]
+  }}
+{{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  Second
+  |name       =  [[Centaur (rocket stage)|Centaur]]
+  |engines    =  2 [[RL10]]A
+  |thrust     =  {{cvt|147|kN}}
+  |SI         =  {{cvt|449|isp}}
+  |burntime   =  410 seconds<ref name="mpg"/>
+  |fuel       =  [[Liquid hydrogen|LH{{sub|2}}]] / [[LOX]]
+  }}
+}}
+The '''Atlas G''', also known as '''Atlas G Centaur-D1AR'''<ref name=":0">{{Cite web |title=Atlas-G Centaur-D1AR |url=https://space.skyrocket.de/doc_lau_det/atlas-g_centaur-d1ar.htm |access-date=2024-01-01 |website=Gunter's Space Page |language=en}}</ref><ref name=slr/> was an American [[expendable launch system]] derived from the [[Atlas-Centaur]]. It was a member of the [[Atlas (rocket family)|Atlas]] family of rockets and was used to launch seven communication satellites during the mid to late 1980s. Atlas G consisted of an improved Atlas core with modernized avionics and stretched propellant tanks. The Centaur stage also had several updated components and other technical improvements. Atlas G flew 7 times, with all missions aiming to go to a [[geostationary transfer orbit]]. It was replaced by the near-identical [[Atlas I]], which had an improved guidance system and offered a larger payload fairing.
+
+==Description==
+=== Atlas first stage ===
+Atlas G was an evolution of the [[Atlas-Centaur]], boasting numerous performance improvements. Compared to its predecessor, Atlas G featured an 81-inch stretch of its first-stage propellant tanks and a new MA-5 engine section on its first stage, increasing its thrust by {{cvt|7500|lbf}}.<ref name="global" />
+
+The first stage MA-5 engine section consisted of 2 LR-89-7 booster engines and one LR-105-7 sustainer engine. 2 LR-101 vernier engines were mounted on the side of the vehicle for roll control. The structure of the first stage consisted of stainless steel balloon tanks, much like earlier Atlas rockets. The tanks featured extremely thin walls, saving a considerable amount of mass, but also requiring the stage to be constantly pressurized to not collapse. The sustainer and vernier engines were mounted onto this tank structure. The two booster engines, however, were mounted to their own cylindrical skirt structure which was attached to the bottom of the tanks. Each LR-89-7 had its own turbopump to feed propellants into the combustion chamber, but the two engines shared a single common gas generator.<ref name="ma5"/>
+
+The booster engines, along with their support structure and plumbing, would drop away around two and a half minutes into flight after the vehicle reached 5.3g of acceleration. As the sustainer engine was more efficient than the booster engines, dropping the booster engines increased the stage's performance.<ref name="ma5"/> The LR-105-7 sustainer engine and LR-101 vernier engines shut down when all propellant in the first stage tanks was depleted, around four and a half minutes after liftoff. Toward the end of the first stage burn, the payload fairing was jettisoned.<ref name="mpg"/>
+
+=== Centaur upper stage ===
+[[File:Centaur stage during assembly 1962.jpg|left|thumb|An early Centaur stage during assembly at General Dynamics in 1962]]
+Atlas G's Centaur upper stage, known as Centaur D-1AR, featured several improvements over earlier Centaur variants. The hydrogen peroxide reaction control system (RCS) was replaced with a hydrazine RCS, a change that would persist up until the Centaur III flying on [[Atlas V]]. These controlled stage attitude during coasts between engine burns, as well as providing ullage thrust to settle propellants in the tanks. In addition, the hydrogen peroxide boost pumps on the RL10 engines were removed, giving the improved engines the designation "RL10A-3-3A". These engines also featured improved silver throat inserts.<ref name="global">{{cite web|title=Atlas variants|url=https://www.globalsecurity.org/space/systems/atlas-var.htm#N_3_|author=John E. Pike|access-date=28 March 2023}}</ref><ref name=slr/>
+
+To help slow the boiloff of liquid hydrogen in the tanks, Centaur featured fiberglass insulation panels that were jettisoned 25 seconds after the first-stage booster engines were jettisoned. The panels altogether had a mass of 553kg.<ref name=slr>{{cite web |last1=Kyle |first1=Ed |title=Atlas Flown Variants |url=https://www.spacelaunchreport.com/atlasflew.html |archive-url=https://web.archive.org/web/20220321061506/https://www.spacelaunchreport.com/atlasflew.html |url-status=dead |archive-date=March 21, 2022 |website=spacelaunchreport.com}}</ref> This version of Centaur was one of the final variants to feature separating insulation panels.
+
+==Launches==
+[[File:Atlas-G Centaur-D1AR (Intelsat-5A 10).jpg|thumb|Atlas-G (AC-63) with Intelsat V-510]]
+The maiden voyage of Atlas G was the launch of Intelsat 5 on June 9, 1984. Atlas performance was normal as was Centaur orbital injection, but during the coasting phase prior to the second Centaur burn, the stage's LOX tank split open. Centaur and Intelsat tumbled end-over-end and were left in a useless orbit where they remained until reentering the atmosphere four months later.
+
+Investigation into the failure found that a minor fatigue crack developed in the Centaur LOX tank during staging and orbital injection, which eventually led to complete tank failure and loss of the mission. The uprated Centaur flown on Atlas G, among other changes, deleted the propellant boost pumps in the interest of greater simplicity and weight-saving. To compensate for this, LOX tank pressure was increased by 25%. Although the tank had been designed to accommodate higher pressure, technicians at Convair inexplicably failed to test Centaur 5402 for leaks before shipping it to Cape Canaveral. In addition, engineers had not tested the Centaur G stages to verify if they could handle the shock from the explosive bolts on the booster firing during staging, but this test was performed later and the stage passed it.
+
+Finally, the leak testing program and tools used at Convair were outdated and less reliable than newer methods and the tech personnel in charge of fabricating the Centaur's balloon tanks were badly inexperienced. Ultimately, this was a symptom of the entire US space program in the 1980s as plans to entirely replace expendable launch vehicles with the Space Shuttle had resulted in large-scale budget cutbacks and layoffs of experienced technicians.
+
+All seven launches of Atlas G flew from [[Launch Complex 36|Launch Complex 36B]] at Cape Canaveral.<ref name=slr/>
+{| class="wikitable"
+|+Atlas G launches<ref>{{Cite web|title=Rocket Launch Manifest|url=http://nextspaceflight.com/launches/past/?search=Atlas-G|access-date=2021-04-24|website=nextspaceflight.com|language=en}}</ref><ref name=":0" />
+!Designation
+!Launch Date and Time
+!Mission
+!Outcome
+|-
+|AC-62
+|Sat Jun 09, 1984 23:03 UTC
+|[[Intelsat V F-9]]
+|{{Failure}}
+|-
+|AC-63
+|Fri Mar 22, 1985 23:55 UTC
+|[[Intelsat VA F-10]]
+|{{Success}}
+|-
+|AC-64
+|Sun Jun 30, 1985 00:44 UTC
+|[[Intelsat VA F-11]]
+|{{Success}}
+|-
+|AC-65
+|Sat Sep 28, 1985 23:17 UTC
+|[[Intelsat VA F-12]]
+|{{Success}}
+|-
+|AC-66
+|Fri Dec 05, 1986 02:30 UTC
+|FLTSATCOM-7
+|{{Success}}
+|-
+|AC-67
+|Thu Mar 26, 1987 21:22 UTC
+|FLTSATCOM-6
+|{{Failure}}
+|-
+|AC-68
+|Mon Sep 25, 1989 08:56 UTC
+|FLTSATCOM-8
+|{{Success}}
+|}
+The first stage was derived from the [[SM-65 Atlas]] missile, and a [[Centaur (rocket stage)|Centaur]] was used as the second stage.<ref name="EA">[https://web.archive.org/web/20080814122431/http://www.astronautix.com/lvs/atlas.htm Encyclopedia Astronautica - Atlas]</ref> The first stage was also flown without the Centaur, as the [[Atlas H]].
+
+==References==
+{{reflist}}
+
+{{Atlas rockets}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Rockets and missiles]]
+[[Category:Atlas (rocket family)]]

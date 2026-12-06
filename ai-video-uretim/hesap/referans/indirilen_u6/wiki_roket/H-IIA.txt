@@ -1,0 +1,381 @@
+{{Short description|Expendable medium-lift launch vehicle}}
+{{Other uses|H2A (disambiguation)}}
+{{Use British English|date=November 2020}}
+{{Use dmy dates|date=June 2025}}
+{{Infobox rocket
+|name           = H-IIA
+|image          = H IIA No. F23 with GPM on its way to the launchpad.jpg
+|caption        = H-IIA rolls out to the launch pad, February&nbsp;2014
+|function       = [[Medium-lift launch vehicle]]
+|manufacturer   = [[Mitsubishi Heavy Industries]]
+|country-origin = Japan
+|cpl-year       = 
+|cpl            = {{US$|90 million}}<ref>{{Cite web |date=16 August 2017 |title=Surplus Missile Motors: Sale Price Drives Potential Effects on DOD and Commercial Launch Providers |url=https://www.gao.gov/products/gao-17-609 |access-date=8 September 2024 |website=[[Government Accountability Office]] |language=en}}</ref>
+|height         = {{cvt|53|m}}
+|diameter       = {{cvt|4|m}}
+|mass           = {{cvt|285000-445000|kg}}
+|stages         = 2
+|family         = [[H-II (rocket family)|H-II family]]
+|derivatives    = [[H-IIB]]{{,}}[[H3 (rocket)|H3]]
+|capacities     = 
+  {{Infobox rocket/payload
+  |location     = [[Low Earth orbit|LEO]]
+  |mass         = {{cvt|10000-15000|kg}}
+  }}
+  {{Infobox rocket/payload
+  |location     = [[Geostationary transfer orbit|GTO]]
+  |mass         = {{cvt|4,100-6,000|kg}}
+  }}
+|status         = Retired
+|sites          = [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LA-Y1]]
+
+|first = {{plainlist|
+* 202:&nbsp;29 August 2001
+* 204:&nbsp;18 December 2006
+* 2022:&nbsp;26 February 2005
+* 2024:&nbsp;4 February 2002
+}}
+
+|last = {{plainlist|
+* 202:&nbsp;28 June 2025
+* 204:&nbsp;22 December 2021
+* 2022:&nbsp;14 September 2007
+* 2024:&nbsp;23 February 2008
+}}
+
+|launches  = {{flatlist|
+* 50
+** 202:&nbsp;35
+** 204:&nbsp;5
+** 2022:&nbsp;3
+** 2024:&nbsp;7
+}}
+|success = {{flatlist|
+* 49
+** 202:&nbsp;35
+** 204:&nbsp;5
+** 2022:&nbsp;3
+** 2024:&nbsp;6
+}}
+|fail           = 
+|partial        = 
+|other          = 
+|payloads = {{flatlist|
+* [[SELENE]]
+* [[Greenhouse Gases Observing Satellite|Ibuki]]
+* [[Akatsuki (probe)|Akatsuki]]
+* [[Hayabusa 2]]
+* [[Emirates Mars Mission]]
+}}
+
+|stagedata =
+  {{Infobox rocket/stage
+  |type         = booster
+  |name         = [[SRB-A]]
+  |number       = 2–4
+  |length       = {{cvt|15.1|m}}
+  |diameter     = {{cvt|2.5|m}}
+  |empty        = <!-- empty mass of a single booster in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  |gross        = <!-- gross (fuelled) mass of a single booster, use {{cvt|GROSSMASS|kg}}, optional -->
+  |propmass     = <!-- propellant mass carried by a single booster in kilograms, use {{cvt|PROPMASS|kg}}, optional -->
+  |engines      = <!-- number and type of engines used on each individual booster/stage, required -->
+  |solid        = yes
+  |thrust       = {{cvt|2260|kN}}
+  |total        = {{cvt|4520–9040|kN}}
+  |SI           = {{cvt|280|isp}}
+  |burntime     = 120 seconds
+  |fuel         = [[HTPB]]
+  }}
+  {{Infobox rocket/stage
+  |type         = booster
+  |diff         = 2022, 2024
+  |name         = [[Castor (rocket stage)|Castor 4A-XL]]
+  |number       = 2–4
+  |length       = {{cvt|38|ft|m|order=flip}}
+  |diameter     = {{cvt|40.1|in|m|order=flip}}<ref>{{Cite web |title=Propulsion Products Catalog |url=https://cdn.northropgrumman.com/-/media/wp-content/uploads/NG-Propulsion-Products-Catalog.pdf?v=1.0.0 |publisher=Northrop Grumman}}</ref>
+  |empty        = <!-- empty mass of a single booster in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  |gross        = {{cvt|33031|lb|kg|order=flip}}
+  |propmass     = {{cvt|28906| lb|kg|order=flip}}
+  |solid        = yes
+  |thrust       = {{cvt|172060|lbf|kN|order=flip|0}}
+  |total        = {{cvt|344120– 688240|lbf|kN|order=flip|0}}
+  |SI           = {{cvt|282.6|isp}}
+  |burntime     = 58 seconds
+  |fuel         = [[Hydroxyl-terminated polybutadiene|HTPB]]/Al
+  }}
+  {{Infobox rocket/stage
+  |type         = stage
+  |stageno      = First
+  |name         = 
+  |length       = {{cvt|37.2|m}}
+  |diameter     = {{cvt|4|m}}
+  |empty        = <!-- empty mass of a single stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  |gross        = <!-- gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional -->
+  |propmass     = <!-- propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional -->
+  |engines      = 1 × [[LE-7A]]
+  |thrust       = {{cvt|1098|kN}}
+  |SI           = {{cvt|440|isp}}
+  |burntime     = 390 seconds
+  |fuel         = [[LH2|LH<sub>2</sub>]] / [[LOX]]
+  }}
+  {{Infobox rocket/stage
+  |type         = stage
+  |stageno      = Second
+  |name         = 
+  |length       = {{cvt|9.2|m}}
+  |diameter     = {{cvt|4|m}}
+  |empty        = <!-- empty mass of a single stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  |gross        = <!-- gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional -->
+  |propmass     = <!-- propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional -->
+  |engines      = 1 × [[LE-5B]]
+  |thrust       = {{cvt|137|kN}}
+  |SI           = {{cvt|447|isp}}
+  |burntime     = 534 seconds
+  |fuel         = [[LH2|LH<sub>2</sub>]] / [[LOX]]
+  }}
+|derived_from=[[H-II]]}}
+
+'''H-IIA''' ('''H-2A''') was a Japanese [[expendable launch system]] that was developed and operated by [[Mitsubishi Heavy Industries]] (MHI) in collaboration with [[JAXA]]. It was primarily used to launch [[satellite]]s into [[geostationary orbit]], interplanetary probes, and Earth observation missions. Notable payloads launched by the H-IIA include ''[[Akatsuki (spacecraft)|Akatsuki]]'', a [[Venus]] climate orbiter, and the [[Emirates Mars Mission]], which was launched toward [[Mars]] in July 2020. All launches were conducted from the [[Tanegashima Space Center]].
+
+The H-IIA made its maiden flight on 29 August 2001 and flew a total of 50 times before its retirement on 28 June 2025. It achieved 49 successful launches, including a streak of 44 consecutive missions from 2003 to 2025. Management and production responsibility was transferred from JAXA to MHI on 1 April 2007, with Flight 13, carrying the [[SELENE]] lunar orbiter, being the first mission under private operation.<ref>{{Cite web |title=Mitsubishi and Arianespace Combine Commercial Satellite Launch Services |url=http://www.satnews.com/stories2007/4356/ |url-status=dead |archive-url=https://web.archive.org/web/20120208014829/http://www.satnews.com/stories2007/4356/ |archive-date=8 February 2012 |publisher=SatNews}}</ref>
+
+The H-IIA was derived from the earlier [[H-II]] launch vehicle and featured significant design changes aimed at improving reliability and reducing cost. Several variants were developed, with the final configuration, designated H2A 202, retired in 2025. A derivative design, the [[H-IIB]], was introduced in 2009 and retired in 2020. The H-II series of launch vehicles have been succeeded by the [[H3 (rocket)|H3 rocket]], which conducted its first flight in March 2023.
+
+== Vehicle description and variants ==
+[[File:H-IIA Family.png|thumb|upright|left|H-IIA rocket variants]]
+
+The H-IIA had [[multistage rocket|two-stage]] core powered by [[liquid hydrogen]] and [[liquid oxygen]], and various configurations of [[booster (rocketry)|boosters]] to provide additional thrust based on mission requirements.
+
+The base and final active configuration, H2A 202, used two [[SRB-A]] type [[solid rocket booster]]s. Launch performance could be enhanced by adding up to two additional SRB-As for a total of four boosters, or by adding up to four [[Castor (rocket stage)|Castor 4AXL]] solid strap-on boosters (SSBs), for a total of six boosters.
+
+H-IIA configurations were designated by a three- or four-digit code following the prefix "H2A":<ref name="leaflet">{{Cite web |title=H-IIA Launch Vehicle |url=http://www.jaxa.jp/pr/brochure/pdf/01/rocket01.pdf |url-status=dead |archive-url=https://web.archive.org/web/20080228013323/http://www.jaxa.jp/pr/brochure/pdf/01/rocket01.pdf |archive-date=28 February 2008 |access-date=15 September 2007 |publisher=JAXA |page=2}}</ref>
+
+* The first digit indicates the number of core stages (always 2).
+* The second digit indicates the number of [[liquid rocket booster]]s, which were planned but never developed (always 0).
+* The third digit indicates the number of SRB-A solid rocket boosters (2 or 4).
+* The optional fourth digit indicates the number of Castor 4AXL strap-on boosters (2 or 4).
+{{clear left}}
+;Status:
+{{legend|#f9f9f9|{{dagger}} Retired}}{{legend|#e0e0e0|{{double dagger}} Never Flown}}
+{| class="wikitable"
+! Designation
+! Mass<hr>[[Tonne|t]] (lb)
+! Payload to [[geostationary transfer orbit|GTO]]<hr>t (lb)
+! Boosters
+|-style="background: #f9f9f9
+| H2A 202{{dagger}} || {{Convert|285|t|lb|abbr=values}} || {{Convert|4.1|t|lb|abbr=values}} || 2 × [[SRB-A]] (SRB)
+|-style="background: #f9f9f9
+| H2A{{nbsp}}2022{{dagger}}<ref>{{Cite news |title=三菱重工、「H2A」2機種に半減・民営化でコスト減 |trans-title=Mitsubishi Heavy Industries cuts "H2A" aircraft production by half to two models, privatization cuts costs |url=http://www.nikkei.co.jp/news/sangyo/20061205AT1D0300504122006.html |url-status=dead |archive-url=https://web.archive.org/web/20070105140945/http://www.nikkei.co.jp/news/sangyo/20061205AT1D0300504122006.html |archive-date=5 January 2007 |work=[[Nikkei, Inc.|Nikkei]]}}</ref> || {{Convert|316|t|lb|abbr=values}} || {{Convert|4.5|t|lb|abbr=values}} || 2 × SRB-A (SRB) + {{nowrap|2 × [[Castor (rocket stage)|Castor&nbsp;4AXL]] (SSB)}}
+|-style="background: #f9f9f9
+| H2A 2024{{dagger}} || {{Convert|347|t|lb|abbr=values}} || {{Convert|5|t|lb|abbr=values}} || 2 × SRB-A (SRB) + {{nowrap|4 × Castor 4AXL (SSB)}}
+|-style="background: #f9f9f9
+| H2A 204{{dagger}} || {{Convert|445|t|lb|abbr=values}} || {{Convert|6|t|lb|abbr=values}} || 4 × SRB-A (SRB)
+|-style="background: #e0e0e0
+| H2A 212{{double dagger}} || {{Convert|403|t|lb|abbr=values}} || {{Convert|7.5|t|lb|abbr=values}} || 2 × SRB-A (SRB) + 1 × LRB<ref name="SpaceDaily">{{Cite web |date=20 August 2001 |title=Japan Reenters Rocket Race With New Improved H2A |url=https://www.spacedaily.com/reports/Japan_Reenters_Rocket_Race_With_New_Improved_H2A.html |access-date=29 June 2025 |website=Space Daily}}</ref><ref>{{Cite web |last=Krebs |first=Gunter D. |title=H-2A |url=https://space.skyrocket.de/doc_lau/h-2a.htm |access-date=29 June 2025 |website=Gunter's Space Page |language=en}}</ref>
+|-style="background: #e0e0e0
+| H2A 222{{double dagger}} || {{Convert|520|t|lb|abbr=values}} || {{Convert|9.5|t|lb|abbr=values}} || 2 × SRB-A (SRB) + 2 × LRBs<ref name="SpaceDaily" />
+|}
+
+== Launch history ==
+{{Main|List of H-II series launches}}
+
+The first H-IIA was successfully launched on 29 August 2001, followed by a string of successes.
+
+The sixth launch on 29 November 2003, intended to launch two [[Information Gathering Satellite|IGS]] [[reconnaissance satellite]]s, failed. JAXA announced that launches would resume in 2005, and the first successful flight took place on 26 February 2005 with the launch of [[Multi-Functional Transport Satellite|MTSAT-1R]].
+
+The first launch for a mission beyond Earth orbit was on 14 September 2007 for the [[SELENE]] Moon mission. The first foreign payload on the H-IIA was the Australian FedSat-1 in 2002. As of March 2015, 27 out of 28 launches were successful.
+
+A rocket with increased launch capabilities, [[H-IIB]], is a derivative of the H-IIA family. H-IIB uses two LE-7A engines in its first stage, as opposed to one in H-IIA. The first H-IIB was successfully launched on 10 September 2009.
+
+For the 29th flight on 24 November 2015, an H-IIA with an upgraded second stage<ref>{{Cite web |date=24 November 2015 |title=Launch Result of Telstar 12 VANTAGE by H-IIA Launch Vehicle No. 29 |url=http://global.jaxa.jp/press/2015/11/20151124_h2af29.html |access-date=30 November 2015 |publisher=JAXA}}</ref> launched the [[Telstar 12V]] satellite, the first commercial primary payload for a Japanese launch vehicle.<ref>{{Cite web |last=Graham |date=23 November 2015 |title=Japanese H-IIA successfully lofts Telstar 12V |url=http://www.nasaspaceflight.com/2015/11/japanese-h-iia-telstar-12v-launch/ |access-date=30 November 2015 |website=NASASpaceflight|first=William}}</ref>
+{{Sticky header}}
+{| class="wikitable sticky-header"
+! Flight !! Date ([[UTC]]) !! Type !! Payload(s) !! Outcome
+|-
+! {{Abbr|TF1|Test Flight 1}}
+| 29 August 2001<br />07:00:00 || H2A 202|| VEP 2<br />LRE || {{Success}}
+|-
+! {{Abbr|TF2|Test Flight 2}}
+| 4 February 2002<br />02:45:00 || H2A 2024 || VEP 3<br />[[MDS-1]] (Tsubasa)<br />DASH || {{Success}}
+|-
+! F3
+| 10 September 2002<br />08:20:00 || H2A 2024 || [[USERS]]<br />[[DRTS]] (Kodama) || {{Success}}
+|-
+! F4
+| 14 December 2002<br />01:31:00 || H2A 202 || [[ADEOS 2]] (Midori 2)<br />WEOS (Kanta-kun)<br />[[FedSat]] 1<br />Micro LabSat 1 || {{Success}}
+|-
+! F5
+| 28 March 2003<br /> 01:27:00 || H2A 2024 || [[Information Gathering Satellite|IGS-Optical 1]]<br />IGS-Radar 1 || {{Success}}
+|-
+! rowspan=2 | F6
+| 29 November 2003<br />04:33:00 || H2A 2024 || [[Information Gathering Satellite|IGS-Optical]]<br />IGS-Radar || {{Failure}}
+|-
+| colspan=4 style="background:linen" | A hot gas leak from SRB-A motor destroyed its separation system and the booster did not separate as planned. The weight of the spent motor prevented the vehicle from achieving its planned speed and height and it was destroyed via a ground command about 10 minutes into the flight.<ref>{{Cite web |date=29 November 2003 |title=Launch Result of IGS #2/H-IIA F6 |url=http://www.jaxa.jp/press/2003/11/20031129_h2af6_e.html |url-status=dead |archive-url=https://web.archive.org/web/20110925005253/http://www.jaxa.jp/press/2003/11/20031129_h2af6_e.html |archive-date=25 September 2011 |access-date=19 June 2013 |publisher=JAXA}}</ref>
+|-
+! F7
+| 26 February 2005<br />09:25:00 || H2A 2022 || [[Multi-Functional Transport Satellite|MTSAT-1R]] (Himawari 6) || {{Success}}
+|-
+! F8
+| 24 January 2006<br />01:33:00 || H2A 2022 || [[ALOS]] (Daichi) || {{Success}}
+|-
+! F9
+| 18 February 2006<br />06:27:00 || H2A 2024 || [[Multi-Functional Transport Satellite|MTSAT-2]] (Himawari 7) || {{Success}}
+|-
+! F10
+| 11 September 2006<br />04:35:00 || H2A 202 || [[Information Gathering Satellite|IGS-Optical 2]] || {{Success}}
+|-
+! F11
+| 18 December 2006<br />06:32:00 || H2A 204 || [[ETS-VIII]] (Kiku 8) || {{Success}}
+|-
+! F12
+| 24 February 2007<br />04:41:00 || H2A 2024 || [[Information Gathering Satellite|IGS-Radar 2]]<br />[[Information Gathering Satellite|IGS-Optical 3V]] || {{Success}}
+|-
+! F13
+| 14 September 2007<br />01:31:01 || H2A 2022 || [[SELENE]] (Kaguya) || {{Success}}
+|-
+! F14
+| 23 February 2008<br />08:55:00 || H2A 2024 || [[WINDS]] (Kizuna) || {{Success}}
+|-
+! F15
+| 23 January 2009<br />03:54:00 || H2A 202 || [[GOSAT]] (Ibuki)<br />[[SDS-1]]<br />STARS (Kūkai)<br />KKS-1 (Kiseki)<br />PRISM (Hitomi)<br />[[Sohla]]-1 (Maido 1)<br />SORUNSAT-1 (Kagayaki)<br />SPRITE-SAT (Raijin) || {{Success}}<ref>{{Cite web |date=23 January 2009 |title=Launch Result of the IBUKI (GOSAT) by H-IIA Launch Vehicle No. 15 |url=http://www.jaxa.jp/press/2009/01/20090123_h2a-f15_e.html |url-status=dead |archive-url=https://web.archive.org/web/20130621105225/http://www.jaxa.jp/press/2009/01/20090123_h2a-f15_e.html |archive-date=21 June 2013 |access-date=24 January 2009 |publisher=MHI and JAXA}}</ref>
+|-
+! F16
+| 28 November 2009<br />01:21:00<ref>{{Cite web |title=H-IIA F16 |url=http://www.sorae.jp/030801/3328.html |url-status=dead |archive-url=https://web.archive.org/web/20120218012627/http://www.sorae.jp/030801/3328.html |archive-date=18 February 2012 |publisher=Sorae}}</ref>|| H2A 202|| [[Information Gathering Satellite|IGS-Optical 3]] || {{Success}}
+|-
+! F17
+| 20 May 2010<br />21:58:22<ref>{{Cite web |date=3 March 2010 |title=Launch Day of the H-IIA Launch Vehicle No. 17 |url=http://www.jaxa.jp/press/2010/03/20100303_h2af17_e.html |url-status=dead |archive-url=https://web.archive.org/web/20130603022829/http://www.jaxa.jp/press/2010/03/20100303_h2af17_e.html |archive-date=3 June 2013 |access-date=8 March 2010 |publisher=JAXA}}</ref><ref>{{Cite web |title=Overview of Secondary Payloads |url=http://www.jaxa.jp/countdown/f17/overview/sub_payload_e.html |publisher=JAXA}}</ref><ref>{{Cite web |last=Tariq Malik |date=18 May 2010 |title=New Venus Probe to Launch Thursday From Japan After |url=http://www.space.com/missionlaunches/japan-venus-probe-launch-thursday-100518.html |access-date=20 May 2010 |website=space.com}}</ref>|| H2A 202<ref name="nasa_f17">{{Cite web |last=Chris Bergin |date=17 May 2010 |title=JAXA launch H-IIA carrying AKATSUKI and IKAROS scrubbed |url=http://www.nasaspaceflight.com/2010/05/axa-launch-h-iia-carrying-akatsuki-ikaros/ |access-date=17 May 2010 |publisher=NASASpaceflight}}</ref> || [[PLANET-C]] (Akatsuki)<br />[[IKAROS]]<br />[[UNITEC-1]] (Shin'en)<br />[[Waseda-SAT2]]<br />[[K-Sat]] (Hayato)<br />[[Negai (satellite)|Negai☆″]]|| {{Success}}
+|-
+! F18
+| 11 September 2010<br />11:17:00<ref>{{Cite web |title=New Launch Day of the First Quasi-Zenith Satellite 'MICHIBIKI' by H-IIA Launch Vehicle No. 18 |url=http://www.jaxa.jp/press/2010/08/20100804_michibiki_e.html |publisher=JAXA}}</ref>|| H2A 202 || [[Quasi-Zenith Satellite System|QZS-1]] (Michibiki) || {{Success}}
+|-
+! F19
+| 23 September 2011<br />04:36:50<ref>{{Cite web |last=Chris Bergin |date=23 September 2011 |title=Japanese H-2A launches with new IGS military satellite |url=http://www.nasaspaceflight.com/2011/09/japanese-h-2a-launches-new-igs-military-satellite/ |publisher=NASASpaceflight}}</ref>|| H2A 202 || [[Information Gathering Satellite|IGS-Optical 4]] || {{Success}}
+|-
+! F20
+| 12 December 2011<br />01:21:00<ref>{{Cite web |last=Chris Bergin |date=11 December 2011 |title=Japanese H-2A lofts IGS (Radar-3) satellite into orbit |url=http://www.nasaspaceflight.com/2011/12/japanese-h-2a-lofts-igs-radar-3-satellite-into-orbit/ |publisher=NASASpaceflight}}</ref>|| H2A 202 || [[Information Gathering Satellite|IGS-Radar 3]] || {{Success}}
+|-
+! F21
+| 17 May 2012<br />16:39:00 || H2A 202<ref>{{Cite web |title=Launch Overview – H-IIA Launch Services Flight No.21 |url=http://h2a.mhi.co.jp/en/f21/overview/index.html |url-status=dead |archive-url=https://web.archive.org/web/20171015164805/http://h2a.mhi.co.jp/en/f21/overview/index.html |archive-date=15 October 2017 |access-date=15 April 2012 |publisher=Mitsubishi Heavy Industries}}</ref> || [[Global Change Observation Mission|GCOM-W1]] (Shizuku)<br />[[KOMPSAT-3]] (Arirang 3)<br />[[SDS-4]] <br />[[HORYU-2]]|| {{Success}}
+|-
+! F22
+| 27 January 2013<br />04:40:00 || H2A 202 || [[Information Gathering Satellite|IGS-Radar 4]]<br />[[Information Gathering Satellite|IGS-Optical 5V]] || {{Success}}
+|-
+! F23
+| 27 February 2014<br />18:37:00 || H2A 202 || [[Global Precipitation Measurement|GPM-Core]]<br /> SindaiSat (Ginrei)<br /> STARS-II (Gennai)<br /> TeikyoSat-3<br /> ITF-1 (Yui)<br /> OPUSAT (CosMoz)<br /> INVADER<br /> KSAT2 || {{Success}}
+|-
+! F24
+| 24 May 2014<br />03:05:14 || H2A 202 || [[ALOS-2]] (Daichi 2)<br /> [[RISING-2]]<br /> [[UNIFORM-1]]<br /> [[SOCRATES (satellite)|SOCRATES]]<br /> SPROUT || {{Success}}
+|-
+! F25
+| 7 October 2014<br />05:16:00 || H2A 202 || [[Himawari 8]] || {{Success}}
+|-
+! F26
+| 3 December 2014<br />04:22:04 || H2A 202 || ''[[Hayabusa2]]''<br />[[Shin'en 2]]<br />ARTSAT2-DESPATCH<br />[[PROCYON]] || {{Success}}
+|-
+! F27
+| 1 February 2015<br />01:21:00 || H2A 202 || [[Information Gathering Satellite|IGS-Radar Spare]] || {{Success}}
+|-
+! F28
+| 26 March 2015<br />01:21:00 || H2A 202 || [[Information Gathering Satellite|IGS-Optical 5]] || {{Success}}
+|-
+! F29
+| 24 November 2015<br />06:50:00 || H2A 204 || [[Telstar 12V|Telstar 12 Vantage]] ||{{Success}}
+|-
+! rowspan=2 | F30
+| 17 February 2016<br />08:45:00 || H2A 202 || [[ASTRO-H]] (Hitomi)<br />ChubuSat-2 (Kinshachi 2)<br />ChubuSat-3 (Kinshachi 3)<br />Horyu-4 ||{{Success}}
+|-
+| colspan=4 style="background:linen" | The Hitomi telescope broke apart 37 days after launch.<ref name="clark-20160418">{{Cite news |last=Clark |first=Stephen |date=18 April 2016 |title=Attitude control failures led to break-up of Japanese astronomy satellite |url=http://spaceflightnow.com/2016/04/18/spinning-japanese-astronomy-satellite-may-be-beyond-saving/ |access-date=21 April 2016 |publisher=Spaceflight Now}}</ref>
+|-
+! F31
+| 2 November 2016<br />06:20:00 || H2A 202 || [[Himawari 9]] ||{{Success}}
+|-
+! F32
+| 24 January 2017<br />07:44:00 || H2A 204 || [[DSN-2]] (Kirameki 2) || {{Success}}
+|-
+! F33
+| 17 March 2017<br />01:20:00 || H2A 202 || [[Information Gathering Satellite|IGS-Radar 5]] || {{Success}}
+|-
+! F34
+| 1 June 2017<br />00:17:46 || H2A 202 || [[Quasi-Zenith Satellite System|QZS-2]] (Michibiki 2) || {{Success}}
+|-
+! F35
+| 19 August 2017<br />05:29:00 || H2A 204 || [[Quasi-Zenith Satellite System|QZS-3]] (Michibiki 3) || {{Success}}
+|-
+! F36
+| 9 October 2017<br />22:01:37 || H2A 202 || [[Quasi-Zenith Satellite System|QZS-4]] (Michibiki 4) || {{Success}}
+|-
+! F37
+| 23 December 2017<br />01:26:22 || H2A 202 || [[Global Change Observation Mission|GCOM-C]] (Shikisai)<br />[[Super Low Altitude Test Satellite|SLATS]] (Tsubame) || {{Success}}
+|-
+! F38
+| 27 February 2018<br />04:34:00 || H2A 202 || [[Information Gathering Satellite|IGS-Optical 6]] || {{Success}}
+|-
+! F39
+| 12 June 2018<br />04:20:00 || H2A 202 || [[Information Gathering Satellite|IGS-Radar 6]] || {{Success}}
+|-
+! F40
+| 29 October 2018<br />04:08:00 || H2A 202 || [[Greenhouse Gases Observing Satellite|GOSAT-2]] (Ibuki-2)<br />[[KhalifaSat]]<br />[[Diwata-2]]B<br />Tenkōh<br />[[Stars-AO]] (Aoi)<br />AUTcube2 (Gamacube) || {{Success}}
+|-
+! F41
+| 9 February 2020<br />01:34:00 || H2A 202 || [[Information Gathering Satellite|IGS-Optical 7]] || {{Success}}
+|-
+! F42
+| 19 July 2020<br />21:58:14 || H2A 202 || [[Emirates Mars Mission]] (Hope) || {{Success}}
+|-
+! F43
+| 29 November 2020<br />07:25:00 || H2A 202 || JDRS/[[Laser Utilizing Communication System|LUCAS]] || {{Success}}
+|-
+! F44
+| 26 October 2021<br />02:19:37 || H2A 202 || [[QZS-1R]] || {{Success}}
+|-
+! F45
+| 22 December 2021<br />15:32:00 || H2A 204 || [[Inmarsat-6 F1]] || {{Success}}
+|-
+! F46
+| 26 January 2023<br />01:50:21 || H2A 202 || [[Information Gathering Satellite|IGS-Radar 7]] || {{Success}}
+|-
+! F47
+| 6 September 2023<br />23:42:11 || H2A 202 || [[XRISM]]<br />[[Smart Lander for Investigating Moon|SLIM]] || {{Success}}
+|-
+! F48
+| 12 January 2024<br />04:44:26 || H2A 202 || [[Information Gathering Satellite|IGS-Optical 8]] || {{Success}}
+|-
+! F49
+| 26 September 2024<br />05:24:20 || H2A 202 || [[Information Gathering Satellite|IGS-Radar 8]] || {{Success}}
+|-
+! rowspan=2| F50
+| 28 June 2025<br />16:33:03 || H2A 202 || [[Global Observing Satellite for Greenhouse gases and Water cycle|GOSAT-GW]]  || {{Success}}
+|-
+| colspan=4 style="background:linen" | Final flight of H-IIA, and H-II family as a whole.
+|}
+
+== See also ==
+{{Portal|Spaceflight}}
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+* [[Comparison of retired orbital launch systems]]
+
+== References ==
+'''Notes'''
+{{Reflist|30em}}
+
+'''Sources'''
+{{Refbegin}}
+* {{Cite web |title=Japan Prepares for Crucial Rocket Launch |url=http://www.space.com/missionlaunches/ap_jaxa_h2a_050209.html |access-date=16 February 2005 |website=SPACE.com}}
+* {{Cite web |title=H-IIA Expendable Launch Vehicle |url=http://www.spaceandtech.com/spacedata/elvs/h2a_sum.shtml |url-status=usurped |archive-url=https://web.archive.org/web/20120204034049/http://www.spaceandtech.com/spacedata/elvs/h2a_sum.shtml |archive-date=4 February 2012 |access-date=16 February 2005 |website=SPACEandTECH}}
+{{Refend}}
+
+== External links ==
+{{Commons category|H-IIA}}
+* [http://h2a.mhi.co.jp/en/ H-IIA] {{Webarchive|url=https://web.archive.org/web/20171012201800/http://h2a.mhi.co.jp/en/ |date=12 October 2017 }}, Mitsubishi Heavy Industries
+* [https://global.jaxa.jp/projects/rockets/h2a/index.html JAXA H-IIA English page]
+
+{{Mitsubishi Heavy Industries}}
+{{Expendable launch systems}}
+{{Japanese launch systems}}
+
+[[Category:Expendable space launch systems]]
+[[Category:Mitsubishi Heavy Industries space launch vehicles]]
+[[Category:Vehicles introduced in 2001]]
+
+[[de:H-II#H-IIA]]

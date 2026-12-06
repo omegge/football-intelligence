@@ -1,0 +1,273 @@
+{{For|the kerolox variant|Long March 12B}}
+{{Short description|Chinese medium-lift reusable carrier rocket}}
+{{Use dmy dates|date=November 2026}}
+{{Infobox rocket
+| name           = Long March 12A
+| image          = 
+| caption        = 
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[Shanghai Academy of Spaceflight Technology]]
+| country-origin = [[China]]
+| height         = ~{{convert|69|m|ftin|0|abbr=on}} (w/ 4.2 m fairing)
+| diameter       = {{convert|3.8|m|ftin|0|abbr=on}}
+| mass           = {{convert|437000|kg|abbr=on}}
+| stages         = 2
+| capacities     = {{Infobox rocket/payload
+  | location     = [[Low Earth orbit|LEO]]
+  | mass         = {{convert|9000|kg|abbr=on}} expended, {{convert|6000|kg|abbr=on}} reusable<ref name="NSF-23122025" />
+  | altitude     = {{convert|200|km|abbr=on}}
+  }}{{Infobox rocket/payload
+  | location     = [[Sun-synchronous orbit|SSO]] 
+  | mass         = ~{{convert|3000|kg|abbr=on}}<ref name="NSF-23122025" />
+  | altitude     = {{convert|500|km|abbr=on}}
+  }}
+| family         = [[Long March (rocket family)|Long March]]
+|comparable= {{flatlist|
+* [[Long&nbsp;March&nbsp;8]]
+* [[Long&nbsp;March&nbsp;12]]
+* [[Falcon&nbsp;9]]
+* [[Zhuque-3]]
+* [[Rocket Lab Neutron|Neutron]]
+* [[I-Space (Chinese company)#Hyperbola-3|Hyperbola-3]]
+* [[Soyuz-7]]
+}}
+| status         = Active
+| sites          = [[Jiuquan Satellite Launch Center|JSLC LM-12 Pad]]
+| launches       = 1
+| success        = 1
+| fail           = 
+| partial        = <!-- total number of launches resulting in partial failure (e.g. incorrect orbit but still usable), optional -->
+| other_outcome  = <!-- number of launches with unknown outcomes (or in progress), optional -->
+| first          = 23 December 2025<br />02:00 UTC
+| last           = 
+| stagedata      = {{Infobox rocket/stage
+  | type         = stage
+  | diff         = <!-- variant of rocket this is used on, optional -->
+  | stageno      = First
+  | name         = 
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | propmass     = 
+  | engines      = 7{{nnbsp}}×{{nnbsp}}[[Longyun (rocket engine)|Longyun-70]]+<ref name="NSF-23122025" />
+  | thrust       = {{convert|5215|kN|abbr=on}} (745&nbsp;kN each engine)<ref name="NSF-23122025" />
+  | SI           = 290+&nbsp;sec.
+  | burntime     = 
+  | fuel         = [[LOX]]{{nnbsp}}/{{nnbsp}}[[Methane|CH<sub>4</sub>]]
+  }}{{Infobox rocket/stage
+  | type         = stage
+  | diff         = <!-- variant of rocket this is used on, optional -->
+  | stageno      = Second
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | propmass     = 
+  | engines      = 1{{nnbsp}}×{{nnbsp}}[[YF-209|YF-209V]]
+  | thrust       = {{convert|940|kN|abbr=on}}
+  | SI           = 
+  | burntime     = 
+  | fuel         = [[LOX]]{{nnbsp}}/{{nnbsp}}[[Methane|CH<sub>4</sub>]]
+  }}
+}}
+
+The '''Long March 12A''' ({{lang-zh|c=长征十二号甲运载火箭|p='''Chang Zheng 12A'''}}, abbreviated '''LM-12A''' or '''CZ-12A''') is a Chinese [[reusable launch vehicle|reusable]] [[medium-lift launch vehicle]] carrier rocket. The rocket has two stages and its first stage is designed to be reused after stage-recovery via propulsive landing. Both stages of the rocket will use [[methane]] (CH<sub>4</sub>) and [[liquid oxygen]] (LOX) for propulsion. The rocket is manufactured by the [[Shanghai Academy of Spaceflight Technology]] (SAST).
+
+The first flight occurred on 23 December 2025 from the [[Jiuquan Satellite Launch Center]] with a successful orbital launch, but the first-stage recovery was unsuccessful.<ref name="SN-22122025" /><ref name="AWN-23122025" />
+
+== Rocket characteristics ==
+The project that eventually led to the current CZ-12A was initiated in 2021 under the codename "XLV21"; reusability was part of the original goals of the project although the initial design of the future rocket was more ambitious than the current Long March 12A (the future CZ-12B may meet the original project goals).<ref name="NSF-23122025" />
+
+=== First stage ===
+The Long March 12A's first-stage hull is composed of [[2219 aluminum alloy]], a legacy from the standard [[Long March 12]]'s first-stage hull. However, unlike the CZ-12, the "A" variant employs [[methane|CH<sub>4</sub>]] and [[LOX]] for propulsion, and in a first for the Long March series of rockets, the CZ-12A's first-stage features seven units of the [[Longyun (rocket engine)|Longyun-70]] reusable rocket engine, developed by the private company [[Jiuzhou Yunjian]]; the engines provide the rocket with a total of about {{convert|5215|kN|lk=in}} of thrust at liftoff. The first stage mounts four "[[T-tail]]" fins near the bottom to provide for flight stability and also includes four aluminum alloy landing legs each with a length of approximately {{convert|5.7|m}}.<ref name="NSF-23122025" />
+
+=== Inter-stage ===
+The rocket inter-stage includes four segmented 3D-printed fins and four single-drag element automatic control systems.<ref name="NSF-23122025" />
+
+=== Second stage ===
+The second stage of the rocket features a single unit of the [[YF-209|YF-209V]] reusable methane/LOX engine. The stage's hull is built using [[2195 aluminum alloy]]. The stage also features two automatic flight control units.<ref name="NSF-23122025" />
+
+=== Rocket fairing ===
+There are two possible fairing types for payload enclosure: one type with a diameter of {{convert|4.2|m}} and a second type with a diameter of {{convert|5.2|m}}.<ref name="NSF-23122025" />
+
+=== Overall characteristics ===
+At liftoff, the rocket has a mass of about 437 tonnes and a liftoff thrust of approximately {{val|5215|fmt=commas|u=kN}}; its height is about {{convert|69|-|70|m}}. When the first stage is set on a return-landing trajectory, the CZ-12A's [[low Earth orbit]] payload capacity is no less than 6 tonnes; its {{convert|500|km|adj=on}} [[sun-synchronous orbit]] payload capacity is no less than 3 tonnes. The rocket's LEO payload capacity is no less than 9 tonnes when the first-stage is used in an expendable mode.<ref name="NSF-23122025" />
+
+=== Possible future developments ===
+The current configuration of the rocket may be improved in the future. Improvements may include increasing the thrust of each Longyun engine to about 85 tonnes, and adding two additional units of these improved engines to the first stage (for a total of nine), thereby increasing the total liftoff thrust of the rocket by about 45 percent. In addition, there is also the more capable [[Long March 12B]] variant.<ref name="NSF-23122025" />
+
+== Development history ==
+On 23 June 2024, SAST conducted its first [[vertical takeoff, vertical landing]] (VTVL) test article for CZ-12A at the [[Jiuquan Satellite Launch Center]], likely the same test pad used for [[i-Space (Chinese company)|i-Space]]'s VTVL experiments.<ref name="CS-25062024" /> The test article featured three engines, the center of which would remain on during the entire flight. It also featured landing legs, which successfully deployed for the landing. The test lasted around 5 minutes, reaching a maximum altitude of around {{convert|10|km|abbr=on}}.<ref name="ATMHUFK-04052025" />
+
+On 19 January 2025, SAST launched a VTVL test-stage to a height of {{convert|75|km|abbr=on}} to simulate the launch and recovery of the first stage of the future CZ-12A.<ref name="SN-02012025" /> The outcome of the test is unknown.<ref name="SN-20012025" />
+
+In August 2025, SAST conducted a static fire test of the upper stage of the CZ-12A at the Haiyang Oriental Spaceport.<ref name="Haishangfa" />
+
+=== Maiden flight ===
+The first flight of the CZ-12A occurred at 2:00 [[Coordinated Universal Time|UTC]] on 23 December 2025, from a dedicated launch site located at the Jiuquan Satellite Launch Center. The launch successfully reached orbit with what appears to be a mass simulator. However, the rocket's first-stage landing attempt was a failure.<ref name="SN-22122025" /><ref name="AWN-23122025" />
+
+== Launch statistics ==
+{{ #invoke:Chart | bar chart
+| height = 200
+| width = 400
+| y tick marks = 1
+| stack = 1
+| group 1 =  0: 0  <!-- fail -->
+| group 2 =  0: 0  <!-- part fail -->
+| group 3 =  1: 0  <!-- success -->
+| group 4 =  0: 1  <!-- planned -->
+
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 2025:2026
+}}
+
+== List of launches ==
+{{Main|List of Long March launches}}
+{| class="wikitable" plainrowheaders sticky-header" style="text-align:center;"
+! Flight<br />no.
+! Serial no.
+! scope="col" | Date/time<br />([[Coordinated Universal Time|UTC]])
+! scope="col" | Launch site
+! scope="col" | Payload
+! scope="col" | Orbit
+! scope="col" | Outcome
+! scope="col" | Booster<br />recovery
+
+|-
+! rowspan=2 | 1
+| Y1
+| 23 December 2025<br />02:00<ref name="NextSF-22122025" />
+| [[Jiuquan Satellite Launch Center|JSLC]] LM-12A Pad
+| Apparent mass simulator
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+| {{Failure}}
+|-
+| colspan=7 style="text-align:left;" | First flight of the [[reusable launch vehicle|reusable]] CZ-12A variant.
+
+|-
+! rowspan=2 | 2
+| Y2
+| NET November 2026<br />
+| [[Jiuquan Satellite Launch Center|JSLC]] LM-12A Pad
+| TBD
+| [[Low Earth orbit|LEO]]
+| {{Planned}}
+| {{Planned}}
+|-
+| colspan=7 style="text-align:left;" | Second attempt at first-stage recovery.
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[Long March 10A]]/[[Long March 10B]]
+* [[Comparison of orbital launcher families]]
+* [[Comparison of orbital launch systems]]
+* [[Expendable launch system]]
+* [[Lists of rockets]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name="CS-25062024">{{cite web
+|last=Congram
+|first=Jack
+|date=25 June 2024
+|title=Rocket hopping season begins in China! [CASC-SAST 10km Test Flight]
+|url=https://www.china-in-space.com/p/rocket-hopping-season-begins-in-china
+|website=China in Space
+|access-date=20 September 2025}}
+</ref>
+
+<ref name="ATMHUFK-04052025">{{cite AV media
+|author=ATMHUFK
+|date=4 May 2025
+|title=长征12r 10kmvtvl试验现场视频
+|url=https://www.bilibili.com/video/BV11sVczwER3/
+|language=zh
+|access-date=20 September 2025
+|via=[[Bilibili]]}}
+</ref>
+
+<ref name="SN-02012025">{{cite magazine
+|last=Jones
+|first=Andrew
+|date=2 January 2025
+|title=China to debut new Long March and commercial rockets in 2025
+|url=https://spacenews.com/china-to-debut-new-long-march-and-commercial-rockets-in-2025/
+|magazine=[[SpaceNews]]
+|access-date=3 January 2025}}
+</ref>
+
+<ref name="SN-20012025">{{cite magazine
+|last=Jones
+|first=Andrew
+|date=20 January 2025
+|title=China performs high altitude reusable rocket test with uncertain outcome
+|url=https://spacenews.com/china-performs-high-altitude-reusable-rocket-test-with-uncertain-outcome/
+|magazine=[[SpaceNews]]
+|access-date=2026-11-18}}
+</ref>
+
+<ref name="Haishangfa">{{cite web
+|date=23 August 2025
+|title=海商发团队自研"东方航天港"号助力星途探索，创下海上高频次连续发射新纪录！
+|url=https://mp.weixin.qq.com/s/3wHZdUoGEIv1xXktsys45A
+|language=zh
+|publisher=Haishangfa
+|access-date=2026-11-18
+|via=[[WeChat]]}}
+</ref>
+
+<ref name="NSF-23122025">{{cite web
+|date=23 December 2025
+|title=Re: Maiden - CZ-12A (Y1) - Jiuquan - December 23, 2025 (02:00 UTC) - Landing Failure
+|url=https://forum.nasaspaceflight.com/index.php?topic=63839.msg2745899#msg2745899
+|department=Forum
+|website=[[NASASpaceflight]]
+|access-date=23 December 2025}}
+</ref>
+
+<ref name="SN-22122025">{{cite magazine
+|last=Jones
+|first=Andrew
+|date=22 December 2025
+|title=Long March 12A reaches orbit in first reusable launch attempt, but landing fails
+|url=https://spacenews.com/long-march-12A-reaches-orbit-in-first-reusable-launch-attempt-but-landing-fails/
+|magazine=[[SpaceNews]]
+|access-date=23 December 2025}}
+</ref>
+
+<ref name="AWN-23122025">{{cite news
+|last=Wall
+|first=Robert
+|date=2025-12-23
+|title=China Long March 12A Fails First-Stage Recovery
+|url=https://aviationweek.com/space/operations-safety/china-long-march-12a-fails-first-stage-recovery
+|url-access=subscription
+|work=Aerospace Daily & Defense Report
+|publisher=[[Aviation Week Network]]
+|access-date=2025-12-23}}
+</ref>
+
+<ref name="NextSF-22122025">{{cite web
+|title=Demo Flight {{!}} Long March 12A
+|url=https://nextspaceflight.com/launches/details/8052/
+|website=Next Spaceflight
+|access-date=2025-12-22}}
+</ref>
+}}
+
+{{Long March rockets}}
+{{Chinese launch systems}}
+{{CNSA space program}}
+{{Spaceflight lists and timelines}}
+{{Rocket families}}
+{{Orbital launch systems}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Partially reusable space launch vehicles]]
+[[Category:Vehicles introduced in 2025]]

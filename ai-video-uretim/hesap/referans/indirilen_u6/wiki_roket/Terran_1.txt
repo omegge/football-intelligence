@@ -1,0 +1,239 @@
+{{Use dmy dates|date=February 2023}}
+{{Short description|Retired small-lift launch vehicle}}
+{{Infobox rocket|name=Terran 1
+|image=[[File:Terran1.svg|40px]]
+|caption=
+|cpl=US$12 million<ref name="SFN20200624">{{cite web|last=Clark|first=Stephen|url=https://spaceflightnow.com/2020/06/24/relativity-books-up-to-six-launches-for-iridium-announces-plans-for-vandenberg-pad/|title=Relativity books up to six launches for Iridium, reveals plans for Vandenberg pad|publisher=Spaceflight Now|url-status=live|archive-url=https://web.archive.org/web/20200625214513/https://spaceflightnow.com/2020/06/24/relativity-books-up-to-six-launches-for-iridium-announces-plans-for-vandenberg-pad/|archive-date=25 June 2020|date=24 June 2020|access-date=24 June 2020}}</ref>
+|manufacturer=[[Relativity Space]]
+|country-origin=United States
+|height={{cvt|35.2|m}}
+|diameter={{cvt|2.3|m}}
+|stages=2
+|capacities=
+{{Infobox rocket/payload
+|location = [[Low Earth orbit|LEO]]
+|kilos    =  {{cvt|1479|kg|lb}}
+|altitude = {{cvt|300|km|mi}}
+|inclination = 28.5°
+}}
+{{Infobox rocket/payload
+|location = [[Sun-synchronous orbit|SSO]]
+|kilos    =  {{cvt|898|kg|lb}} 
+|altitude = {{cvt|500|km|mi}}
+}}
+|status=Retired|sites=[[Cape Canaveral Space Force Station|CCSFS]] [[Cape Canaveral Launch Complex 16|LC-16]]<br>[[Vandenberg Space Force Base|VSFB]] Building 330
+|stagedata={{Infobox rocket/stage
+|type     = stage
+|stageno  = First
+|length   = {{cvt|24.3|m}}
+|diameter = {{cvt|2.3|m}}
+|empty    = 
+|gross    = 
+|propmass = 
+|engines  = 9× Aeon 1
+|thrust   = {{cvt| 207000 | lbf | kN |abbr=on | order=flip}}
+|SI       = 
+|fuel     = [[Liquid methane|{{chem2|LCH4}}]]{{\}}[[Liquid oxygen|LOX]]
+}}
+{{Infobox rocket/stage
+|type     = stage
+|stageno  = Second
+|length   = {{cvt|8.1|m}}
+|diameter = {{cvt|2.3|m}}
+|empty    = 
+|gross    = 
+|propmass = 
+|engines  = 1× AeonVac
+|thrust   = {{cvt| 28300 | lbf |kN |abbr=on | order=flip}}
+|SI       = 
+|fuel     = [[Liquid methane|{{chem2|LCH4}}]]{{\}}[[Liquid oxygen|LOX]]
+}}
+|launches=1
+|fail=1
+|first=23 March 2023
+|success=0}}
+'''Terran 1''' was an [[expendable launch vehicle|expendable]] [[two-stage-to-orbit|two-stage]] [[Small-lift launch vehicle|small-lift]] [[launch vehicle]] developed by [[Relativity Space]]. Development began in 2017 and the rocket was retired in 2023.<ref name=":0" /> Most structures and components of the vehicle are manufactured with [[3D printing]] processes.<ref name=":1">{{cite news |last=Whang |first=Oliver |title=The First 3-D Printed Rocket Fails Shortly After Launch |date=2023-03-23 |url=https://www.nytimes.com/2023/03/23/science/relativity-space-launch-terran.html |work=The New York Times |access-date=2023-03-23 |issn=0362-4331 |archive-date=23 March 2023 |archive-url=https://web.archive.org/web/20230323154416/https://www.nytimes.com/2023/03/23/science/relativity-space-launch-terran.html |url-status=live }}</ref>
+
+Terran 1's first and only launch took place March 23, 2023 from [[Cape Canaveral Launch Complex 16|Cape Canaveral]], but did not achieve orbit due to a failure of the second stage.<ref name=":1" /> Following the failed launch, Relativity retired the rocket in favor of developing the much larger, reusable [[Terran R]] vehicle.<ref name=":2">{{Cite web |last=Sheetz |first=Michael |title=Relativity goes 'all in' on larger reusable rocket, shifting 3D-printing approach after first launch |url=https://www.cnbc.com/2023/04/12/relativity-all-in-on-terran-r-rocket-shifting-3d-printing-approach.html |access-date=2023-04-13 |website=CNBC |date=12 April 2023 |archive-date=13 April 2023 |archive-url=https://web.archive.org/web/20230413034309/https://www.cnbc.com/2023/04/12/relativity-all-in-on-terran-r-rocket-shifting-3d-printing-approach.html |url-status=live }}</ref>
+
+== Design ==
+Terran 1 consisted of two stages. The first stage is powered by nine [[Aeon 1]] engines burning [[Liquid methane|methane]] and [[Liquid oxygen|oxygen]] propellants ([[methalox]]) in a [[gas-generator cycle]], each producing {{Convert|23000|lbf|kN |abbr=on | order=flip}} of thrust. The second stage is powered by a single vacuum-optimized version of Aeon 1,<ref name=cnbc20210225/> known as AeonVac, producing {{Convert|28300|lbf|kN |abbr=on | order=flip}} of thrust in vacuum.<ref name=relspace20210611/> Both stages are [[Autogenous pressurization|autogenously pressurized]].<ref name="LaunchdateSFN"/>
+
+The vehicle's (notional) payload fairing measures {{cvt|6.8|m|ft}} long and {{cvt|3|m|ft}} in diameter. Payload capacity was specified to be {{Convert|1250|kg|lb|abbr=on}} to lower inclination low-Earth orbits and {{Convert|900|kg|lb|abbr=on}} to a [[Sun-synchronous orbit]] (SSO).<ref name="relspacePUG2020">{{Cite book |author= |url=https://static1.squarespace.com/static/59a8fb50d2b8575fad311abb/t/5f68d35cda98575604906432/1600705386517/Relativity+Terran+1+Payload+User%27s+Guide_Rev2.0.pdf <!-- filename="Relativity+Terran+1+Payload+User's+Guide_Rev2.0.pdf" --> |title=Terran 1 : Payload User's Guide Version 2.0 |date=August 2020 |access-date=2021-08-21 |archive-url=https://web.archive.org/web/20210823155425/https://static1.squarespace.com/static/59a8fb50d2b8575fad311abb/t/5f68d35cda98575604906432/1600705386517/Relativity+Terran+1+Payload+User%27s+Guide_Rev2.0.pdf |archive-date=2021-08-23 |url-status=live|publisher=Relativity Space}}</ref><ref name="relspace20210611">{{Cite web|title=Rockets|url=https://www.relativityspace.com/rockets|url-status=live|access-date=11 June 2021|website=Relativity Space|archive-date=11 June 2021|archive-url=https://web.archive.org/web/20210611001745/https://www.relativityspace.com/rockets}}</ref><ref name=Erwin20210315/> In any case, the vehicle never carried payloads, its sole launch featured an inert nosecone in place of a functional clamshell fairing.
+
+The primary and secondary structures of Terran 1 were manufactured with Relativity's [[Relativity Space#Stargate|Stargate]] 3D printer, which welded structures together from aluminum alloy.<ref name=relspacePUG2020/> 90% of Terran 1 by mass consisted of printed components;<ref name=relspacePUG2020/> Relativity claimed that they could reduce the part count in the vehicle by 100 times compared to traditionally-manufactured rockets and manufacture an entire flight article from raw materials in 60 days.<ref name=relspacePUG2020/><ref name=ars20200303>{{Cite web |last=Berger |first=Eric |url=https://arstechnica.com/science/2020/03/relativity-space-has-big-dreams-is-the-company-for-real/ |title=Relativity Space has big dreams. Is the company for real? |work=[[Ars Technica]] |date=3 March 2020 |access-date=10 June 2021 |archive-date=23 August 2021 |archive-url=https://web.archive.org/web/20210823155442/https://arstechnica.com/science/2020/03/relativity-space-has-big-dreams-is-the-company-for-real/ |url-status=live }}</ref> Relativity's in-development [[Terran R]] launch vehicle will utilize the same tooling used to manufacture Terran 1.<ref name=cnbc20210225>{{cite news |last=Sheetz |first=Michael |title=Relativity Space unveils a reusable, 3D-printed rocket to compete with SpaceX's Falcon 9 |url=https://www.cnbc.com/2021/02/25/relativitys-reusable-terran-rocket-competitor-to-spacexs-falcon-9.html |work=[[CNBC]] |date=25 February 2021 |access-date=4 July 2021 |archive-date=25 February 2021 |archive-url=https://web.archive.org/web/20210225201826/https://www.cnbc.com/2021/02/25/relativitys-reusable-terran-rocket-competitor-to-spacexs-falcon-9.html |url-status=live }}</ref><ref name=nsf20210609>{{cite news |last=Burghardt |first=Thomas |date=8 June 2021 |title=Relativity Space reveals fully reusable medium lift launch vehicle Terran R |url=https://www.nasaspaceflight.com/2021/06/relativity-reveals-terran-r/ |access-date=4 July 2021 |work=NASASpaceFlight.com |archive-date=24 July 2021 |archive-url=https://web.archive.org/web/20210724171750/https://www.nasaspaceflight.com/2021/06/relativity-reveals-terran-r/ |url-status=live }}</ref>
+
+Relativity advertised a price per launch for Terran 1 of US$10 million in 2019.<ref name=relspace20190405>{{cite web |last=Foust |first=Jeff |url=https://spacenews.com/relativity-signs-contract-with-telesat-for-launching-leo-constellation/ |title=Relativity signs contract with Telesat for launching LEO constellation |work=[[SpaceNews]] |date=5 April 2019 |access-date=10 June 2021 |archive-date=23 August 2021 |archive-url=https://web.archive.org/web/20210823155429/https://spacenews.com/relativity-signs-contract-with-telesat-for-launching-leo-constellation/ |url-status=live }}</ref> The advertised price per launch had been increased to $12 million USD in 2021.<ref name=cnbc20210225/>
+
+=== Proposed upgrades ===
+In February 2022, Relativity CEO [[Tim Ellis (engineer)|Tim Ellis]] stated in an interview with [[Ars Technica]] the nine Aeon 1 engines on the first stage could be replaced with a single [[Aeon R]] engine with substantially higher thrust. The Aeon R engine is planned to be used on Relativity's much larger [[Terran R]] rocket.<ref name="ars-20220222">{{cite web |last=Berger |first=Eric |url=https://arstechnica.com/science/2022/02/relativity-space-plans-upgrade-to-terran-1-rocket-soon-after-its-initial-launch/ |title=With eyes on reuse, Relativity plans rapid transition to Terran R engines |work=[[Ars Technica]] |date=22 February 2022 |access-date=23 February 2022 |archive-date=12 April 2022 |archive-url=https://web.archive.org/web/20220412091434/https://arstechnica.com/science/2022/02/relativity-space-plans-upgrade-to-terran-1-rocket-soon-after-its-initial-launch/ |url-status=live }}</ref> The upgrade was planned to debut on the fourth flight of Terran 1 before the program was cancelled.<ref name="ars-20220222" />
+
+== Launch ==
+Relativity received a [[Federal Aviation Administration]] (FAA) launch license to conduct the first launch of Terran 1, not-earlier-than (NET) 8 March 2023 from [[Cape Canaveral Space Force Station]]'s Launch Complex 16.<ref name="FloridaTODAY-March2023">
+{{cite news
+ | last1        = Kelly
+ | first1       = Emre
+ | title        = Relativity Space's first launch of 3D-printed Terran rocket scheduled for March
+ | url          = https://www.floridatoday.com/story/tech/science/space/2023/02/22/relativity-spaces-first-launch-of-3d-printed-terran-rocket-scheduled/69933658007/
+ | access-date  = 22 February 2023
+ | work         = Florida Today
+ | date         = 22 February 2023
+ | archive-url  = https://web.archive.org/web/20230223153908/https://www.floridatoday.com/story/tech/science/space/2023/02/22/relativity-spaces-first-launch-of-3d-printed-terran-rocket-scheduled/69933658007/
+ | archive-date = 23 February 2023
+ | url-status   = live 
+}}</ref> Originally, another [[static fire]] was planned with the full rocket stack before first launch. Relativity believed it performed enough tests and instead attempted a launch.<ref name="LaunchdateSFN">
+{{cite news
+ | last1          = Clark
+ | first1         = Stephen
+ | title          = Relativity sets launch date for first flight of Terran 1 rocket
+ | url            = https://spaceflightnow.com/2023/02/22/relativity-sets-launch-date-for-first-flight-of-terran-1-rocket/ 
+ | access-date    = 23 February 2023
+ | work           = Spaceflight Now
+ | publisher      = Pole Star Publications Ltd
+ | date           = 22 February 2023 | archive-url    = https://web.archive.org/web/20230223235413/https://spaceflightnow.com/2023/02/22/relativity-sets-launch-date-for-first-flight-of-terran-1-rocket/ 
+ | archive-date   = 23 February 2023 
+ | url-status     = live 
+}}</ref> Terran 1's initial flight scheduled for 8 March 2023 was scrubbed due to "exceeding launch commit criteria limits for propellant thermal conditions on stage two". A second launch attempt on 11 March was also scrubbed. Set for 18:00 UTC (14:00 EDT), high upper-level winds prevented liftoff for over an hour. A second attempt at 19:35 UTC (15:35 EDT) was cancelled at T−70 seconds from a boat in the launch safety range. A third attempt at 19:42 UTC (15:42 EDT) was cancelled half a second before liftoff. The engines briefly lit up before shutting down from a "launch commit criteria violation". A final attempt occurred at 21:00 UTC (17:00 EDT). An issue with the automatic stage separation promptly closed the launch window.<ref>{{cite web |last=Malik |first=Tariq |url=https://www.space.com/relativity-space-terran-1-rocket-aborts-2nd-launch-try |title=Relativity Space aborts launch of Terran 1, the world's first 3D-printed rocket, twice in 1 day |work=Space.com |date=11 March 2023 |access-date=12 March 2023 |archive-date=11 March 2023 |archive-url=https://web.archive.org/web/20230311225147/https://www.space.com/relativity-space-terran-1-rocket-aborts-2nd-launch-try |url-status=live }}</ref>
+
+Another launch window for Terran 1's initial flight opened on March 23. After holding twice from a boat in the launch safety range, and high upper-level winds, the rocket lifted off at 03:25 UTC (23:25 EDT). Following a nominal liftoff and powered flight of the first stage, the second stage failed to ignite, leading to the loss of the mission. Preliminary investigations blamed the failure on a slower-than-expected valve opening as well as vapor ingestion into the liquid oxygen [[turbopump]] causing reduced performance.<ref name=":2" /> Although the launch did not orbit, Relativity acknowledged the successful performance of the vehicle's 3D printed structures under flight loads.<ref>{{Cite web |last=Knapp |first=Alex |title=Relativity Space Launches Its First 3D-Printed Rocket, But Fails To Reach Orbit |url=https://www.forbes.com/sites/alexknapp/2023/03/22/relativity-space-3d-printed-rocket-launch/ |access-date=2023-03-23 |website=Forbes |archive-date=23 March 2023 |archive-url=https://web.archive.org/web/20230323034842/https://www.forbes.com/sites/alexknapp/2023/03/22/relativity-space-3d-printed-rocket-launch/ |url-status=live |date=2023-03-22|last2=McEvoy|first2=Jemima}}</ref>
+
+Following the loss of the first mission, the company abandoned further plans for Terran 1, instead choosing to focus efforts on developing the much larger reusable Terran R vehicle. Existing payloads on Terran 1 will likely have to be remanifested to Terran R or other flights.<ref name=":2" /> 
+
+==Launches==
+{| class="wikitable plainrowheaders collapsible"
+! scope="col" |Flight No.
+! scope="col" |Date and
+time ([[Coordinated Universal Time|UTC]])
+! scope="col" |Launch site
+! scope="col" |Payload
+! scope="col" |Payload mass
+! scope="col" |Orbit
+! scope="col" |Customer
+! scope="col" |Outcome
+|-
+! rowspan="2" |1
+|23 March 2023, 03:25<ref name=":0">{{cite web |last=Baylor |first=Michael |url=https://nextspaceflight.com/launches/details/4721 |title=Terran-1 - Good Luck, Have Fun |work=Next Spaceflight |access-date=24 March 2023 |archive-date=17 January 2023 |archive-url=https://web.archive.org/web/20230117172303/https://nextspaceflight.com/launches/details/4721 |url-status=live }}</ref>
+|[[Cape Canaveral Launch Complex 16|LC-16]]
+|None
+|None
+|[[Low Earth orbit|LEO]]
+|{{N/a|Test flight}}
+|{{Failure}}
+|-
+| colspan="7" |First flight of Terran 1, with the mission name "Good Luck, Have Fun". Instead of a payload, the non-deploying nose cone carried a metal ring, which was an early test article from Relativity's 3D printing process, weighing approximately 1.5 kg.<ref>{{cite web |last=Kordina |first=Florian |url=https://everydayastronaut.com/good-luck-have-fun-terran-1/ |title=Good Luck, Have Fun &#124; Terran 1 |work=[[Everyday Astronaut]] |date=5 March 2023 |access-date=24 March 2023 |archive-date=24 March 2023 |archive-url=https://web.archive.org/web/20230324120008/https://everydayastronaut.com/good-luck-have-fun-terran-1/ |url-status=live }}</ref>
+
+A stated goal for the mission was to demonstrate the viability of 3D printing for major structural components of a rocket, the first such components to be used in an orbital launch attempt. These were proven in flight when Terran 1 passed [[max q|max ''q'']] and continued to perform nominally. After stage separation, the second stage failed to ignite, ending the mission.<ref>{{cite web |last=Wall |first=Mike |url=https://www.space.com/relativity-space-terran-1-test-launch-failure |title=Relativity Space launches world's first 3D-printed rocket on historic test flight, but fails to reach orbit |work=[[Space.com]] |date=23 March 2023 |access-date=24 March 2023 |archive-date=23 March 2023 |archive-url=https://web.archive.org/web/20230323162905/https://www.space.com/relativity-space-terran-1-test-launch-failure |url-status=live }}</ref>
+|-
+! rowspan="2" |2
+|March 2023
+|[[Cape Canaveral Launch Complex 16|LC-16]]
+|VCLS Demo-2R
+|
+|[[Low Earth orbit|LEO]]
+|[[NASA]]
+|{{N/a|Cancelled}}
+|-
+| colspan="7" |$3 million contract for unspecified payload(s) in NASA's Venture Class Launch Services (VCLS) 2 program.<ref>{{Cite web|last=Foust|first=Jeff|url=https://spacenews.com/three-companies-win-nasa-small-launch-contracts/|title=Three companies win NASA small launch contracts|work=[[SpaceNews]]|date=12 December 2020|access-date=10 June 2021|archive-date=23 August 2021|archive-url=https://web.archive.org/web/20210823155429/https://spacenews.com/three-companies-win-nasa-small-launch-contracts/|url-status=live}}</ref> The ELaNa 42 mission, consisting of three CubeSats, would have launched on this flight.<ref>{{cite web |last=Higginbotham |first=Scott |url=https://www.nasa.gov/sites/default/files/atoms/files/15.higginbotham_nasa_town_hall_2021_smallsat-csli.pdf |title=CubeSat Launch Initiative – Upcoming Flights |page=3 |work=[[NASA]] |date=9 August 2021 |access-date=22 September 2021 |archive-date=22 September 2021 |archive-url=https://web.archive.org/web/20210922044540/https://www.nasa.gov/sites/default/files/atoms/files/15.higginbotham_nasa_town_hall_2021_smallsat-csli.pdf |url-status=live }}</ref>
+|-
+! rowspan="2" |3
+|2023
+|[[Cape Canaveral Launch Complex 16|LC-16]]
+|''Undisclosed''
+|
+|
+|''Undisclosed''
+|{{N/a|Cancelled}}
+|-
+| colspan="7" |Third flight of Terran 1, as detailed by Tim Ellis in an interview, would have carried a payload for an undisclosed customer.<ref name="ars-20220222" /> Would have been last flight of Terran 1 before previously planned block upgrade.
+|-
+! rowspan="2" |
+|{{Abbr|NET|no earlier than}} 2023
+|
+|Rideshare
+|
+|[[Low Earth orbit|LEO]]
+|[[Spaceflight, Inc.]]
+|{{N/a|Cancelled}}
+|-
+| colspan="7" |Contract with Spaceflight included first flight in Q3 2021, with option for additional flights in the future.<ref name="relspace20190506">{{cite press release |url=https://www.relativityspace.com/press-release/2019/06/29/relativity-signs-launch-services-agreement-for-multiple-launches-with-spaceflight-on-terran-1 |title=Relativity Signs Launch Services Agreement for Multiple Launches with Spaceflight on Terran 1, World's First 3D Printed Rocket |date=6 May 2019 |access-date=21 August 2021 |archive-date=10 June 2021 |archive-url=https://web.archive.org/web/20210610130334/https://www.relativityspace.com/press-release/2019/06/29/relativity-signs-launch-services-agreement-for-multiple-launches-with-spaceflight-on-terran-1 |url-status=live |publisher=[[Relativity Space]]}}</ref>
+|-
+! rowspan="2" |
+|{{Abbr|NET|no earlier than}} 2023
+|
+|Rideshare
+|10–350 kg
+|[[Geostationary orbit|GEO]]
+| Momentus |Momentus
+|{{N/a|Cancelled}}
+|-
+| colspan="7" |The 2019 contract with Momentus included a first flight originally scheduled for 2021, with option for five additional flights in the future. The five flights would have included the launch of a Momentus Vigoride Extended space tug.<ref>{{cite press release |url=https://www.relativityspace.com/press-release/2019/9/30/relativity-space-signs-launch-services-agreement-for-multiple-launches-with-momentus-on-terran-1-worlds-first-3d-printed-rocket |title=Relativity Space Signs Launch Services Agreement for Multiple Launches with Momentus on Terran 1, World's First 3D Printed Rocket |publisher=[[Relativity Space]] |date=11 September 2019 |access-date=21 August 2021 |archive-date=17 October 2019 |archive-url=https://web.archive.org/web/20191017061334/https://www.relativityspace.com/press-release/2019/9/30/relativity-space-signs-launch-services-agreement-for-multiple-launches-with-momentus-on-terran-1-worlds-first-3d-printed-rocket |url-status=live }}</ref>
+|-
+! rowspan="2" |
+|{{Abbr|NET|no earlier than}} 2023
+|
+|
+|
+|[[Low Earth orbit|LEO]]
+|[[Mu Space]]
+|{{N/a|Cancelled}}
+|-
+| colspan="7" |Dedicated launch for mu Space, would have carried a single payload.<ref name="relspace20190423">{{Cite press release |title=Relativity's 3D Printed Terran 1 Rocket to Launch mu Space's Low Earth Orbit (LEO) Satellite |url=https://www.relativityspace.com/press-release/2019/4/23/launch-mu-space-low-earth-orbit-satellite |date=23 April 2019 |access-date=21 August 2021 |archive-date=23 August 2021 |archive-url=https://web.archive.org/web/20210823155441/https://www.relativityspace.com/press-release/2019/4/23/launch-mu-space-low-earth-orbit-satellite |url-status=live |publisher=Relativity Space}}</ref>
+|-
+! rowspan="2" |
+|{{Abbr|NET|no earlier than}} 2023
+|[[Cape Canaveral Launch Complex 16|LC-16]] / [[Relativity Space#Vandenberg Space Force Base Building 330|B330]]
+|Rideshare
+|
+|[[Low Earth orbit|LEO]]
+| TriSept |TriSept
+|{{N/a|Cancelled}}
+|-
+| colspan="7" |Launch site would have been either be Cape Canaveral or Vandenberg. TriSept stated that the launch would have featured one large primary payload accompanied with several smaller payloads.<ref>{{cite web|last=Foust|first=Jeff|url=https://spacenews.com/trisept-purchases-relativity-launch-for-rideshare-mission/|title=TriSept purchases Relativity launch for rideshare mission|work=[[SpaceNews]]|date=10 December 2020|access-date=10 June 2021|archive-date=23 August 2021|archive-url=https://web.archive.org/web/20210823155443/https://spacenews.com/trisept-purchases-relativity-launch-for-rideshare-mission/|url-status=live}}</ref>
+|-
+! rowspan="2" |
+|2023
+|
+|
+|
+|[[Low Earth orbit|LEO]]
+|[[United States Department of Defense|DoD]] ([[Space Test Program|STP]])
+|{{N/a|Cancelled}}
+|-
+| colspan="7" |Single flight carrying "small U.S. military payload", price not disclosed.<ref name="Erwin20210315">{{cite web |last=Erwin |first=Sandra |url=https://spacenews.com/relativity-space-to-launch-a-u-s-military-mission-to-low-orbit-in-2023/ |title=Relativity Space wins U.S. military contract for 2023 launch |work=[[SpaceNews]] |date=15 March 2021 |access-date=10 June 2021 |archive-date=23 August 2021 |archive-url=https://web.archive.org/web/20210823155431/https://spacenews.com/relativity-space-to-launch-a-u-s-military-mission-to-low-orbit-in-2023/ |url-status=live }}</ref>
+|-
+! rowspan="2" |
+|{{Abbr|NET|no earlier than}} 2023<ref>{{cite tweet |last=Henry |first=Caleb |user=CHenry_QA |number=1551922286009139202 |title=Iridium says it will launch up to five spare satellites in 2023, but not with Relativity Space. That leaves only one spare for Relativity to have launched with Terran 1. The launch provider for the other five hasn't been disclosed, only that it will be a single rocket. |date=26 July 2022 |access-date=5 August 2022}}</ref>
+|[[Relativity Space#Vandenberg Space Force Base Building 330|B330]]
+|[[Iridium NEXT]] × 1
+|
+|[[Low Earth orbit|LEO]] (86.4°)
+|[[Iridium Communications|Iridium]]
+|{{N/a|Cancelled}}
+|-
+| colspan="7" |Iridium has ordered a Terran to launch one of the 6 on-orbit spares for their [[Iridium satellite constellation|satellite constellation]].
+|-
+! rowspan="2" |
+|
+|
+|Telesat 
+{{Small|(unspecified quantity)}}
+|
+|[[Low Earth orbit|LEO]]
+|[[Telesat]]
+|{{N/a|Cancelled}}
+|-
+| colspan="7" |Unspecified number of launches for an unspecified number of satellites.<ref name="relspace20190405" />
+|}
+
+== See also ==
+
+* [[Falcon 1]]
+* [[Terran R]]
+
+== References ==
+<references />
+{{US launch systems}}
+{{Orbital launch systems}}
+
+[[Category:Space launch vehicles of the United States]]
+[[Category:Private space launch vehicles]]

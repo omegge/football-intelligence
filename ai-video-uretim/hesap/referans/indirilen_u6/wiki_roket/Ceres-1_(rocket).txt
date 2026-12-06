@@ -1,0 +1,315 @@
+{{Short description|Chinese launch vehicle}}
+{{redirect-distinguish|Ceres 1|1 Ceres}}
+{{Infobox Rocket|name=Ceres-1|image=Ceres-1.png|caption=|function=[[Launch vehicle]]|manufacturer=[[Galactic Energy]]|country-origin=[[China]]|cpl={{US$|4.5 million}}|capacities={{Infobox Rocket/Payload
+  | location     = [[Low Earth orbit]]
+  | kilos        = {{cvt|400|kg}}
+}}|height={{cvt|20|m}}|diameter={{cvt|1.4|m}}|mass={{cvt|33000|kg}}|stages=4|status=Active|launches=24|success=22|fail=2|partial=0|first=7 November 2020|last=21 October 2026|comparable=[[Electron (rocket)|Electron]], [[Pegasus (rocket)|Pegasus]], [[Kuaizhou|Kuaizhou1A]]|stagedata={{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = First
+  |name       = GS-1
+  |engines    = 1 [[solid rocket|Solid]]
+  |thrust     = {{convert|588|kN}}
+  |burntime   = 73.9 seconds
+  |fuel       = [[Solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = Second
+  |name       = GS-2
+  |engines    = 1 [[solid rocket|Solid]]
+  |thrust     = {{convert|274.4|kN}}
+  |burntime   = 70 seconds
+  |fuel       = [[Solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = Third
+  |name       = GS-3
+  |engines    = 1 [[solid rocket|Solid]]
+  |thrust     = {{convert|86.24|kN}}
+  |burntime   = 69 seconds
+  |fuel       = [[Solid rocket|Solid]]
+  }}
+
+  {{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = Fourth
+  |name       = Advanced liquid upper stage
+  |thrust     = {{convert|10|kN}}
+  |burntime   = 600 seconds
+  }}|upright=0.8|sites=[[Jiuquan Satellite Launch Center|JSLC]], and sea-launch platforms in water}}
+'''Ceres-1''' ({{zh|c=谷神星一号|p=Gǔshénxīng Yī-hào|l=Ceres-1}}), is a four-stage rocket manufactured and operated by [[Galactic Energy]], the first three stages use [[solid-propellant rocket]] motors and the final stage uses a [[hydrazine]] propulsion system. It is about 20&nbsp;m (62&nbsp;ft) tall and 1.4 m (4&nbsp;ft 7 in) in diameter. It can deliver 400&nbsp;kg (880&nbsp;lb) to [[low Earth orbit]] or 300&nbsp;kg (660&nbsp;lb) to 500&nbsp;km [[Sun-synchronous orbit]].<ref>{{Cite web |last=Jones |first=Andrew |date=2023-01-09 |title=Pair of Chinese launches put classified and commercial satellites into orbit |url=https://spacenews.com/pair-of-chinese-launches-put-classified-and-commercial-satellites-into-orbit/ |access-date=2023-11-22 |website=SpaceNews |language=en-US}}</ref>
+
+==History==
+The first launch of a Ceres-1 took place at 7 November 2020, successfully placing the '''Tianqi 11''' (also transcribed '''Tiange''', also known as '''TQ 11''', and '''Scorpio 1''', COSPAR 2020-080A) satellite in orbit.<ref>{{Cite web |last=Jones |first=Andrew |date=2020-11-07 |title=Chinese rocket firm Galactic Energy succeeds with first orbital launch, secures funding |url=https://spacenews.com/chinese-rocket-firm-galactic-energy-succeeds-with-first-orbital-launch-secures-funding/ |access-date=2023-11-22 |website=SpaceNews |language=en-US}}</ref> The satellite's mass was about 50&nbsp;kg (110&nbsp;lb) and its purpose was to function as an experimental satellite offering [[Internet of things]] (IoT) communications.<ref>{{Cite web |title=Tianqi 10, 11, 12 |url=https://space.skyrocket.de/doc_sdat/tianqi-10.htm |access-date=2023-11-22 |website=Gunter's Space Page |language=en}}</ref>
+
+On 5 September 2023, the sea-launched version of the launch vehicle, designated '''Ceres-1S''', made its debut successfully sending to orbit four Tianqi satellites. The launch took place from the DeFu 15002 converted barge (previously used also for launching the [[Long March 11]] launch vehicle) off the coast of [[Haiyang]].<ref>{{Cite web |last=Jones |first=Andrew |date=2023-09-05 |title=Chinese Ceres-1 rocket reaches orbit with first sea launch |url=https://spacenews.com/chinese-ceres-1-rocket-reaches-orbit-with-first-sea-launch/ |access-date=2023-11-22 |website=SpaceNews |language=en-US}}</ref>
+
+A larger version of Ceres-1, named [[Ceres-2]], is under development with a 3 to 4 times larger payload capacity.
+
+== Launch statistics summary ==
+{{ #invoke:Chart | bar chart
+| height = 300
+| width = 700
+| stack = 1
+<!-- years 2020     2022  23  24  2025  26    27  28         -->
+| group 1 =  0:  0:    0:  1:  0:  1:    0:    0:  0  <!-- Failure -->
+| group 2 =  0:  0:    0:  0:  0:  0:    0:    0:  0  <!-- Partial fail -->
+| group 3 =  1:  1:    2:  6:  5:  5:    2:    0:  0  <!-- Success -->
+| group 4 =  0:  0:    0:  0:  0:  0:    0:    0:  0  <!-- Planned -->
+
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 2020:'21:'22:'23:'24:2025:'26:'27:'28
+}}
+
+== Launches ==
+{{sticky header}}
+{| class="wikitable sticky-header"
+!Rocket & Serial
+!Date
+!Payload
+!Orbit
+!Launch site
+!Outcome
+!Remarks
+|-
+|Ceres-1 Y1
+|7 November 2020, 07:12<ref>{{cite web |last=Jones |first=Andrew |date=7 November 2020 |title=Chinese rocket firm Galactic Energy succeeds with first orbital launch, secures funding |url=https://spacenews.com/chinese-rocket-firm-galactic-energy-succeeds-with-first-orbital-launch-secures-funding/ |access-date=29 April 2021 |publisher=SpaceNews}}</ref>
+|Tianqi-1 (Scorpio-1)
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|First flight of Ceres-1.
+|-
+|Ceres-1 Y2
+|7 December 2021, 04:12<ref>{{cite web |title=China's CERES-1 Y2 commercial rocket launches 5 satellites |url=http://www.news.cn/english/2021-12/07/c_1310356331.htm |agency=Xinhua News Agency}}</ref><ref>{{cite web |date=7 December 2021 |title=Chinese private firm Galactic Energy puts five satellites in orbit with second launch |url=https://spacenews.com/chinese-private-firm-galactic-energy-puts-five-satellites-in-orbit-with-second-launch/}}</ref>
+|Tianjin University-1
+Lize-1
+Baoyun
+Golden Bauhinia-5
+Golden Bauhinia-1 03
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1 Y3
+|9 August 2022, 04:11<ref>{{cite tweet|number=1556863541440745472|user=CNSpaceflight|title=Liftoff at 04:11 UTC on Aug. 09, GALACTIC-ENERGY successfully made the 3rd consecutive launch of solid rocket CERES-1 from Jiuquan, sending 3 satellites: Taijing-1-01/02 and Donghai-1, to orbit.|author=China 'N Asia Spaceflight|date=9 August 2022}}</ref>
+|Taijing-1 01
+Taijing-1 02
+Donghai-1
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1 Y4
+|16 November 2022, 06:19<ref>{{cite tweet|number=1592770957776916480|user=CNSpaceflight|title=Liftoff at 06:20UTC, CERES-1 Y4 successfully launched five Jilin-1-03D satellites from Jiuquan Satellite Launch Center.|author=China 'N Asia Spaceflight|date=16 November 2022}}</ref>
+|[[Jilin-1]] Gaofen-03D 08
+Jilin-1 Gaofen-03D 51
+Jilin-1 Gaofen-03D 52
+Jilin-1 Gaofen-03D 53
+Jilin-1 Gaofen-03D 54
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1 Y5
+|9 January 2023, 05:04<ref>{{cite tweet|number=1612322006317531138|user=CNSpaceflight|title=GIVE ME FIVE! GALACTIC-ENERGY's CERES-1 Y5 successfully launched 5 satellites from Jiuquan at ~05:04 UTC on January 09. 5 successful missions in a roll for a Chinese startup!|author=China 'N Asia Spaceflight|date=9 January 2023}}</ref>
+|Nantong Zhongxue
+Tianmu-1 01
+Tianmu-1 02
+Xiamen Keji-1
+Tianqi-13
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1 Y6
+|22 July 2023, 05:07<ref>{{cite web |date=22 July 2023 |title=China's commercial rocket CERES-1 Y6 launches 2 satellites |url=https://english.news.cn/20230722/0afc7ad4137f429bbd61d6664b6af318/c.html |access-date=22 July 2023 |work=Xinhua}}</ref>
+|Qiankun-1
+Xingshidai-16 (Tai'an)
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1 Y7
+|10 August 2023, 04:03<ref>{{cite web |title=China's commercial CERES-1 Y7 rocket launches 7 satellites |url=https://english.news.cn/20230810/b9ddb02fd1a84382b41128d6de83e40a/c.html |access-date=10 August 2023 |publisher=Xinhua}}</ref>
+|Diwei Zhineng Yingji-1 (Henan Ligong-1)
+Xi'an Hangtou × 4
+Xiguang-1 01
+Xingchi-1B
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1 Y8
+|25 August 2023, 04:59<ref>{{cite web |date=25 August 2023 |title=八连胜！星河动力航天顺利将吉林一号宽幅02A星送入预定轨道 |trans-title=Eight consecutive successes! Galaxy Energy successfully sent the Jilin-1 Kuanfu-02A satellite into the planned orbit |url=https://mp.weixin.qq.com/s/UHNiBt68N9PtHN--J_ybdg |access-date=25 August 2023 |work=Galactic Energy |language=zh}}</ref>
+|[[Jilin-1#Other satellites|Jilin-1 Kuanfu-02A]] (HKUST-Xiongbin-1)
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1S Y1
+|5 September 2023, 09:34<ref name="sn-20230905">{{cite web |last=Jones |first=Andrew |date=5 September 2023 |title=Chinese Ceres-1 rocket reaches orbit with first sea launch |url=https://spacenews.com/chinese-ceres-1-rocket-reaches-orbit-with-first-sea-launch/ |access-date=5 September 2023 |work=SpaceNews.com}}</ref>
+|Tianqi-21
+Tianqi-22
+Tianqi-23
+Tianqi-24
+|[[Sun-synchronous orbit|SSO]]
+|DeFu 15002 platform,
+[[Yellow Sea]]
+| {{Success}}
+|First sea-launch flight.
+|-
+|Ceres-1 Y11
+|21 September 2023, 04:59<ref>{{cite web |title=Launch of Jilin-1 Gaofen-04 B satellite fails |url=https://english.news.cn/20230921/0bdc05d21ccb4e9aa49791962680c7c4/c.html |access-date=21 September 2023 |publisher=Xinhua Net}}</ref>
+|[[Jilin-1#High-resolution satellites|Jilin-1 Gaofen-04B]]
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Failure}}
+|First Ceres-1 failure after 9 consecutive successful launches since 2020.
+|-
+|Ceres-1 Y9
+|5 December 2023, 23:33<ref name="Ceres1 Y9">{{cite web |title=China's commercial CERES-1 Y9 rocket launches new satellites |url=https://english.news.cn/20231205/fd6d84f927684ad9a5f8f09630f06ef2/c.html |work=Xinhua |date=5 December 2023 |access-date=5 December 2023}}</ref>
+|Tianyan-16<br/>Xingchi-1A
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1S Y2
+|29 May 2024, 08:12<ref>{{cite web |title=China's commercial rocket launches satellites from sea |url=https://english.news.cn/20240529/f00d7d839986460f93bc589098a71928/c.html |work=Xinhua |date=29 May 2024 |access-date=29 May 2024}}</ref>
+|Tianqi-25<br/>Tianqi-26<br/>Tianqi-27<br/>Tianqi-28
+|[[Low Earth Orbit|LEO]]
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Rizhao]], Yellow Sea
+| {{Success}}
+|
+|-
+|Ceres-1 Y12
+|30 May 2024, 23:39<ref>{{cite web |title=Chinese rocket launches 5 satellites into space |url=https://english.news.cn/20240531/2b3c3a78aa7540549fa6e43664e9a62d/c.html |work=Xinhua |date=31 May 2024 |access-date=31 May 2024}}</ref>
+|Jiguang Xingzuo 01 & 02, Yunyao-1 14 (Hebei Linxi-1), Yunyao-1 25 (Zhangjiang Gaoke), Yunyao-1 26 (Nishuihan-2)
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1 Y13
+|6 June 2024, 05:00<ref>{{cite web |title=China's commercial CERES-1 rocket launches 3 satellites |url=https://english.news.cn/20240606/ce87fee799f248fd9b7b0b182fd40706/c.html |work=Xinhua |date=6 June 2024 |access-date=6 June 2024}}</ref>
+|Eros<br />TEE-01B<br/>Naxing-3 A & B 
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1S Y3
+|29 August 2024<br/>05:22<ref>{{cite web |title=China's commercial CERES-1 rocket launches satellites from sea |url=https://english.news.cn/20240829/d0b917ba1c5846c1aaf829de99313f69/c.html |work=Xinhua |date=29 August 2024 |access-date=29 August 2024}}</ref>
+|Yunyao-1 (15,16,17)<br/>Jitianxing A-03<br/>Suxing 1-01<br/>Tianfu Gaofen 2
+|[[Sun-synchronous orbit|SSO]]
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Rizhao]], Yellow Sea
+| {{Success}}
+|
+|-
+|Ceres-1S Y4
+|19 December 2024<br/>10:18<ref>{{cite web |title=China's commercial CERES-1 rocket launches satellites from sea |url=https://english.news.cn/20241219/a4829d47622846d99f6b7329080f4ba4/c.html |work=Xinhua |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|Tianqi 30-33
+|[[Low Earth orbit|LEO]]
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Rizhao]], Yellow Sea
+| {{Success}}
+|
+|-
+|Ceres-1 Y16
+|20 January 2025<br>10:11<ref>{{cite web |title=Update: China launches five new satellites |url=https://english.news.cn/20250120/a6ce9ee6650849c4a5ceff41f35d9173/c.html |work=Xinhua |date=20 January 2025 |access-date=20 January 2025}}</ref>
+|Yunyao-1 37-40<br/>Jitianxing A-05 
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1 Y10
+|17 March 2025<br>08:07<ref>{{cite web |title=China launches 8 new satellites |url=https://english.news.cn/20250317/8213b9994a6f407a874961373220a488/c.html |work=Xinhua |date=17 March 2025 |access-date=17 March 2025}}</ref>
+|Yunyao-1 55-60<br/>AIRSAT-06 (Zhongke 06)<br/>AIRSAT-07 (Zhongke 07)
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1 Y17
+|21 March 2025<br>11:07<ref>{{cite web |title=China launches new satellite group |url=https://english.news.cn/africa/20250321/337cb3a26c784ee5bc8d211c749e82f5/c.html |work=Xinhua |date=21 March 2025 |access-date=21 March 2025}}</ref>
+|Yunyao-1 43-48
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1S Y5
+|19 May 2025<br/>07:38<ref>{{cite web |url=https://english.news.cn/20250519/eb50923e56824bc281f35551bfecde72/c.html |title=China's CERES-1 rocket launches new satellites from sea |work=Xinhua |date=19 May 2025 |access-date=19 May 2025}}</ref>
+|Tianqi 34-37
+|[[Low Earth orbit|LEO]]
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Rizhao]], Yellow Sea
+| {{Success}}
+|
+|-
+|Ceres-1 Y15
+|5 September 2025<br/>11:39<ref>{{cite web |url=https://english.news.cn/20250905/85f218b548a34456b946b7e88c0dc5a0/c.html |title=China's CERES-1 rocket launches new satellites |work=Xinhua |date=5 September 2025 |access-date=5 September 2025}}</ref>
+|Kaiyun-1<br/>Yuxing-3 08<br/>Yunyao-1 27
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Success}}
+|
+|-
+|Ceres-1 Y19
+|10 November 2025<br/>04:02<ref name="Ceres1 Y9" />
+|[[Jilin-1#High-resolution satellites|Jilin-1 Gaofen-04C]]<br/>Jilin-1 Pingtai 02A-04<br/>Zhongbei University-1
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Failure}}
+|4th stage shut down prematurely 510 seconds into the burn.
+|-
+|Ceres-1S Y7
+|15 January 2026<br/>20:10<ref name="Ceres1S-Y7" />
+|Tianqi-1 38-41
+|[[Low Earth orbit|LEO]]
+|Special converted barge (DeFu 15001)<br/>Offshore waters of [[Rizhao]], Yellow Sea
+| {{Success}}
+|
+|-
+|Ceres-1S Y8
+|21 October 2026<br/>03:39
+|Xiguang IV-01
+|[[Low Earth orbit|LEO]]
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Rizhao]], Yellow Sea
+| {{Success}}
+|
+|}
+
+== References ==
+{{Reflist|refs=
+
+<ref name="Ceres1S-Y7">{{cite web
+| last1=李
+| first1=国利
+| last2=李
+| first2=宸
+| url=https://www.news.cn/tech/20260116/731d6171492c48c6814ea42215fd99f8/c.html
+| title=谷神星一号海射型遥七运载火箭发射成功
+| publisher=XINHUAnet.com
+| date=15 January 2026
+| access-date=15 January 2026}}
+</ref>
+
+}}
+
+{{Expendable launch systems}}
+{{Chinese launch systems}}
+
+[[Category:Space launch vehicles of China]]
+[[Category:Vehicles introduced in 2020]]
+[[Category:Private space launch vehicles]]

@@ -1,0 +1,25 @@
+{
+ "_not": "TASLAK. Yükleme için kullanıcının açık onayı gerekir. Gizlilik her zaman private. Yollar depo köküne göredir; out/ git dışıdır.",
+ "video": "ai-video-uretim/out/u5_tam_tr/u5_tam_tr_gercekci.mp4",
+ "title": "Ay'dan Daha Yakından Geçen 1.669 Asteroit. Hepsi, Tek Tek.",
+ "description": "NASA'nın Jet İtki Laboratuvarı 1900'den bu yana Ay'dan daha yakından geçen 1.669 asteroit kaydetti. Her kaydı indirip çizdik: en yakın geçişler, kayaların boyutu, ateş toplarının nerede patladığı, Çelyabinsk, 2024 YR4 ve 2029'da Apophis. Sayı artmaya devam ediyor; asteroitler çoğaldığı için değil, sonunda baktığımız için. Her sayının nasıl elde edildiği etiketli.\n\nBölümler\n0:00 Giriş\n0:31 Kurallar\n1:10 Yakın ne kadar yakın?\n1:45 1900'den bu yana\n2:30 Sonradan görülenler\n3:12 Daha iyi gözler\n3:51 İsimleri okumak\n4:33 En yakın on\n5:08 Ne kadar büyük?\n5:52 Kalkan\n6:25 Nereye düşüyorlar\n7:05 Çelyabinsk\n7:50 Hız nereden geliyor?\n8:28 Dünya onları çeker\n9:05 Zamanında görülenler\n9:42 Yüzde üç\n10:25 Büyükler\n11:00 Apophis, 2029\n11:39 Neler geliyor\n12:39 Neleri modellemedik\n13:15 Nasıl sınadık\n\nEtiketler: ÖLÇÜLDÜ = NASA/JPL kaydı ya da yayımlanmış ölçüm · HESAPLANDI = bu kayıtlardan kapalı fizik formülü (enerji korunumu, parlaklıktan boyut, kütleçekim odaklaması) · SİMÜLE EDİLDİ = adım adım sayısal yörüngelerimiz (odaklama sahnesi) · KABA TAHMİN = yansıtıcılığı bilinmeyen (0,05–0,25) parlaklıktan boyut aralığı · CANLANDIRMA = yalnızca görsel, sayısal iddia yok.\n\nVarsayımlar ve sınırlar: kayıt yalnızca bulunmuş kayaları içerir; görülmeden geçip hiç bulunamayan küçük kayalar eksiktir, yani gerçek yakın geçiş sayısı daha yüksektir. 2000 öncesi geçişler çoğunlukla sonradan bulunan yörüngelerden geriye hesaplandı (100'de 97). Boyutlar parlaklıktan gelir; yansıtıcılık ölçülmediyse yaklaşık 2 kat belirsizdir. Çelyabinsk boyutu 3.300 kg/m³ taşlı yoğunluk varsayar. Kendimiz hiçbir çarpma olasılığı hesaplamadık (yalnızca NASA'nın yayımladığı Sentry değerleri gösterilir); hasar, kayıp ya da krater tahmini yapmadık.\n\nKaynaklar: NASA/JPL Yer Yakını Cisim Çalışmaları Merkezi API'leri, erişim 2026-12-05 02:48 UTC: Close-Approach Data (1900–2100, ≤ 1 Ay mesafesi), Small-Body Database (ilk gözlemler), Fireball and Bolide Data, Sentry çarpma riski listesi. Wikipedia (erişim 2026-12-05): 2020 VT4, 2025 UC11, Chelyabinsk meteor, 2008 TC3, 2024 YR4, 99942 Apophis, (308635) 2005 YU55, Near-Earth object, Asteroid impact prediction. Harita: Natural Earth. Dünya görüntüsü: NASA Blue Marble.\n\nÜretim notu: seslendirme yapaydır (açık kaynak TTS, Chatterbox); tüm görseller bilgisayarla üretilmiş grafik ve animasyondur; müzik ve ses efektleri yordamsal olarak sentezlendi.",
+ "tags": [
+  "asteroit",
+  "dünyaya yakın asteroit",
+  "nasa verisi",
+  "asteroit yakın geçiş",
+  "apophis",
+  "çelyabinsk",
+  "uzay",
+  "astronomi",
+  "bilim",
+  "veri görselleştirme"
+ ],
+ "synthetic": true,
+ "_synthetic_gerekce": "Pilotla aynı: kanca sahnesinde NASA Blue Marble dokulu fotogerçekçi 3D Dünya var (kural 3). İhtiyatlı seçim; kullanıcı 'no' derse değiştirilir.",
+ "thumbnail": "ai-video-uretim/out/u5_tam_paket/kucuk_resim_tr.png",
+ "privacy": "private",
+ "language": "tr",
+ "category_id": "28",
+ "audio_language": "tr"
+}

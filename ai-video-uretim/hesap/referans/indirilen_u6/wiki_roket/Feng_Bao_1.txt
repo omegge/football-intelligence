@@ -1,0 +1,151 @@
+{{Short description|Chinese carrier rocket}}
+{{Redirect|FB-1|the inverse femtobarn, used to calculate the number of particle collisions|Barn_(unit)#Inverse_femtobarn}}
+{{infobox Rocket
+|name=Feng Bao 1
+|country-origin = China 
+|function = [[Carrier rocket]]
+|image = [[file:FB-1 - esquema-a.svg|borderless|150px|upright]]
+|manufacturer = [[Shanghai Academy of Spaceflight Technology|Shanghai Bureau №2]]
+|stages = Two
+|height = {{convert|33|m}}
+|diameter = {{convert|3.35|m}}
+|mass = {{convert|191700|kg}}
+|capacities =
+  {{Infobox Rocket/Payload
+  |location =  [[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|2500|kg}}
+  }}
+|status   =  Retired
+|sites    =  [[Jiuquan Satellite Launch Center|Jiuquan]] [[Jiuquan Launch Area 2|LA-2B]]
+|launches =  11
+|success  =  7
+|fail     =  4
+|first    =  10 August 1972
+|last     =  19 September 1981
+|payloads =  [[JSSW]]
+|stagedata    =  <!--insert one of the following templates for each stage:-->
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  First
+  |engines    =  4 [[YF-20|YF-20A]]
+  |thrust     =  {{convert|3000|kN}}
+  |SI         =  289 sec
+  |burntime   =  128 seconds
+  |fuel       =  {{N2O4}} / [[UDMH]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  Second
+  |engines    =  1 [[YF-22 (rocket engine)|YF-22]]<br/>4 [[YF-23 (rocket engine)|YF-23]]
+  |thrust     =  {{convert|761.9|kN}}
+  |SI         =  295 sec
+  |burntime   =  127 seconds
+  |fuel       =  {{N2O4}} / [[UDMH]]
+  }}
+}}
+
+The '''Feng Bao 1''' ({{zh|s=风暴|l=Storm}}), also known as '''FB-1''', was a Chinese [[carrier rocket]] launched between 1972 and 1981. It was replaced by the nearly identical [[Long March 2]], which had been developed at the same time for political reasons related to China's [[Cultural Revolution]].<ref name="EA-CZ">{{cite web|url=http://www.astronautix.com/lvs/cz.htm|archive-url=https://web.archive.org/web/20080907150116/http://astronautix.com/lvs/cz.htm|url-status=dead|archive-date=September 7, 2008|title=CZ|last1=Wade|first1=Mark|publisher=Encyclopedia Astronautica|access-date=2009-01-25}}</ref>
+
+The Feng Bao was derived from the [[DF-5]] missile. Eleven were launched, of which four failed.<ref name="GSP">{{cite web|url=http://space.skyrocket.de/doc_lau/fb-1.htm|title=FB-1 (Feng Bao-1)|last1=Krebs|first1=Gunter|publisher=Gunter's Space Page|access-date=2009-01-25}}</ref> Launches occurred from LA-2B at the [[Jiuquan Satellite Launch Center|Jiuquan Satellite Launch Centre]].
+
+==Launch history==
+{| class="wikitable" border="1"
+|-
+!Flight no.
+! Date/time (GMT)
+! S/N
+! Payload
+! Outcome
+! Remarks
+|-
+|1
+| 10 August 1972<br/>00:32<ref name="JSR">{{cite web|url=http://www.planet4589.org/space/lvdb/launch/DF5|title=DF-5|last1=McDowell|first1=Jonathan|work=Launch vehicles database|publisher=Jonathan's Space Page|access-date=2009-01-25|archive-date=2012-10-19|archive-url=https://web.archive.org/web/20121019064850/http://www.planet4589.org/space/lvdb/launch/DF5|url-status=dead}}</ref>
+| 701-02
+| Shiyan Peizhong
+| {{Success}}
+| [[Suborbital]] test, [[apogee]]: 200 kilometres
+|-
+|2
+| 18 September 1973<br/>12:12<ref name="JSR"/>
+| 701-03
+| [[JSSW|JSSW-1]]
+| {{Failure}}
+| 
+|-
+|3
+| 12 July 1974<br/>13:55<ref name="JSR"/>
+| 701-04
+| [[JSSW|JSSW-2]]
+| {{Failure}}
+| Loss of attitude control<ref name="EA-CZ"/>
+|-
+|4
+| 26 July 1975<br/>13:28<ref name="EA-CZ"/>
+| 701-05
+| [[JSSW|JSSW-3]]
+| {{Success}}
+| 
+|-
+|5
+| 16 December 1975<br/>09:19<ref name="EA-CZ"/>
+| 701-06
+| [[JSSW|JSSW-4]]
+| {{Success}}
+| 
+|-
+|6
+| 30 August 1976<br/>11:53<ref name="EA-CZ"/>
+| 701-07
+| [[JSSW|JSSW-5]]
+| {{Success}}
+| 
+|-
+|7
+| 10 November 1976<br/>09:05<ref name="JSR"/>
+| 701-08
+| [[JSSW|JSSW-6]]
+| {{Failure}}
+| 
+|-
+|8
+| 14 September 1977<br/>00:15<ref name="JSR"/>
+| 701(II)-01
+| DDDS
+| {{Success}}
+| Suborbital test, apogee: 200 kilometres
+|-
+|9
+| 16 April 1978<br/>16:39<ref name="JSR"/>
+| 701(II)-02
+| DDDS
+| {{Success}}
+| Suborbital test, apogee: 200 kilometres
+|-
+|10
+| 27 July 1979<br/>21:28<ref name="JSR"/>
+| XCZ-1-02
+| [[Shijian]] 1
+| {{Failure}}
+| Second stage malfunction
+|-
+|11
+| 19 September 1981<br/>21:28:40<ref name="JSR"/>
+| XCZ-1-02
+| [[Shijian]] 2<br>[[Shijian]] 2A<br>[[Shijian]] 2B
+| {{Success}}
+| 
+|-
+|}
+
+==See also==
+*[[List of Long March rocket launches]]
+
+==References==
+{{reflist}}
+
+{{Long March rockets}}
+{{Expendable launch systems}}
+{{Chinese space program}}
+
+[[Category:Space launch vehicles of China]]
+[[Category:Vehicles introduced in 1972]]

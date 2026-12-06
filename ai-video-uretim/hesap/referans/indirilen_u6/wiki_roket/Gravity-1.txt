@@ -1,0 +1,112 @@
+{{Short description|Type of Chinese launch vehicle}}
+{{Infobox rocket
+|image =世界最大固体运载火箭引力一号成功首飞1.png 
+|caption = Gravity-1 mission 1 launch 11 January 2024
+|imsize= 200
+|name = Gravity-1<br>{{small|引力一号}}
+|function = [[Expendable launch system|expendable]] [[medium-lift launch vehicle]]
+|manufacturer = [[Orienspace]]
+|country-origin = {{PRC}}
+|height = {{convert|29.4|m|ft}}
+|alt-height =
+|diameter = {{convert|2.65|m|ft}}
+|alt-diameter =
+|mass = {{convert|405|t|lb}}<ref name="YL-1 Y1">{{cite web |author1=Eastern Space |date=2024-01-11 |title=引力一号海上首飞成功！ 创全球最大固体运载火箭纪录！ |trans-title=Gravity-1's maiden sea flight is a success! Setting a new record for the world's largest solid-propellant launch vehicle! |url=https://mp.weixin.qq.com/s/LEtsCwH6r_QlWWWks5jbgg |url-status=live |archiveurl=https://web.archive.org/web/20240111064741/https://mp.weixin.qq.com/s/LEtsCwH6r_QlWWWks5jbgg |archivedate=2024-01-11 |accessdate=2024-01-11 |website=WeChat |language=zh}}</ref>
+|alt-mass = 
+|stages = 3
+|capacities =  
+    {{Infobox rocket/payload
+  |location =  [[Sun-synchronous orbit|SSO]] (500km)
+  |kilos    =  {{convert|4200|kg|lb|abbr=on}}<ref name="YL-1 Y1"/>
+  }}
+  {{Infobox rocket/payload
+  |location =  [[Low Earth orbit|LEO]] (200km)
+  |kilos    =  {{convert|6500|kg|lb|abbr=on}}<ref name="YL-1 Y1"/>
+  }}
+|status = Active
+|sites = China Dongfang Spacecraft Launch Port
+|launches = 4
+|success = 4
+|fail = 0
+|partial =
+|first = 11 January 2024
+|last = 15 September 2026
+|comparable  =  
+|stagedata    =  
+  
+}}
+'''Gravity-1''' ({{lang-zh|引力一号}} or YinLi-1) is a [[solid-propellant rocket|solid-propellant]] expendable [[medium-lift launch vehicle]] designed, manufactured and launched by Chinese aerospace company [[Orienspace]]. It can carry a [[payload]] of up to {{convert|6.5|t|lb}} to [[Low Earth orbit|LEO]] or {{convert|4.2|t|lb}} to [[Sun-synchronous orbit|SSO]], enabling the deployment of large-scale [[satellite constellation]]s. The rocket has a height of {{convert|30|m|ft|sp=us}}, a take-off weight of {{convert|400|t|lb}}, a take-off thrust of {{convert|600|t|lb}},<ref>{{Cite web |last=Mansfield |first=Simon |date=2024-01-12 |title=China's Gravity 1 sets record for solid rocket fuels in maiden launch |url=https://www.spacedaily.com/reports/Orienspaces_Gravity_1_rocket_sets_record_in_maiden_flight_999.html |access-date=2024-04-29 |website=Space Daily}}</ref> and a [[Payload fairing|fairing]] diameter of {{convert|4.2|m|ft|sp=us}}.<ref name="ea-20240109">{{Cite web |last=Sesnic |first=Trevor |date=2024-01-09 |title=Maiden Flight {{!}} Gravity-1 |url=https://everydayastronaut.com/gravity-1-orienspace/ |access-date=2024-04-29 |website=Everyday Astronaut}}</ref> Its [[maiden flight|maiden launch]] was conducted from a [[floating launch vehicle operations platform|sea launch platform]] in the [[Yellow Sea]] on January 11, 2024, breaking records as both the world's most powerful solid-fuel [[carrier rocket]] and China's most powerful [[space launch market competition|commercial launch vehicle]] to date.<ref name="sn-20240111">{{cite web |last=Jones |first=Andrew |url=https://spacenews.com/orienspace-breaks-chinese-commercial-launch-records-with-gravity-1-solid-rocket/ |title=Orienspace breaks Chinese commercial launch records with Gravity-1 solid rocket |work=[[SpaceNews]] |date=11 January 2024 |access-date=11 January 2024}}</ref> Large pieces of debris were seen during the launch, which carried 3 Yunyao-1 meteorological satellites built by the [[Shanghai Academy of Spaceflight Technology]], as part of the planned 90-satellite Yunyao constellation.<ref name="sn-20240111" /><ref name="ea-20240109" />
+
+Gravity-1 consists of seven [[Solid rocket booster|solid rocket motors (SRB)]] in total. The first four side-mounted SRBs are ignited on the ground, while three core boosters are air-lit in sequence. The launch cost for Gravity-1 is around US$39 million. Gravity-1 has a quick-response-time of only five hours between manufacturing completion and launch. Orienspace has signed contracts for the launch of more than one hundred satellites.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=_Ox4DKRj_NA |title=Gravity-1 rocket explained |access-date=2024-04-07 |via=YouTube|publisher=SciNews}}</ref> Gravity-1 is the most powerful rocket consisting of entirely solid-rocket motors.<ref>{{Cite web |author1=Wall |date=2024-01-11 |title=China's record-breaking Gravity-1 rocket aces amazing debut launch from ship at sea (video) |url=https://www.space.com/china-orienspace-gravity-1-rocket-launch-success-video |access-date=2025-10-03 |website=Space |first=Mike}}</ref> Due to the huge solid rocket motors, large plumes of smoke were produced during the launch.
+
+==List of launches==
+{| class="wikitable"
+! Serial number
+! Flight number
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Outcome
+
+|-
+!1
+|Gravity-1 Y1
+|11 January 2024<br />05:30 UTC
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Haiyang]] Port 
+| Yunyao-1 18–20 weather satellites
+|[[Low Earth orbit|LEO]] (50° inclination, {{Convert|500|km|mi nmi|abbr=on}} circular)
+|{{Success}}<ref name="sn-20240111" />
+
+|-
+!2
+|Gravity-1 Y2
+|11 October 2025<br />02:20 UTC
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Haiyang]] Port 
+| Jilin-1 Kuanfu-02B-07<br/>Shutianyuxing 01<br/>Shutianyuxing 02
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}<ref name="sn-20240111" />
+
+|-
+!3
+|Gravity-1 Y4
+|22 July 2026<br />02:54 UTC
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of Shanghai{{cn|date=September 2026}}
+| 9 Satellites
+|[[Sun-synchronous orbit|SSO]] 
+|{{Success}}<ref name="sn-20240111" />
+
+|-
+!4
+|Gravity-1 Y3
+|15 September 2026<br />22:00 UTC<ref name = "XHN-15092026" />
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Haiyang]] Port 
+| Qianfan Polar Group 26 (8 sats)<br />+ EUHT Test satellite
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}<ref name = "XHN-15092026" />
+|}
+
+==References==
+{{Reflist|refs=
+
+<ref name = "XHN-15092026">{{cite web
+| last1 = 李
+| first1 = 国利
+| last2 = 李
+| first2 = 宸
+| url=https://www.xinhuanet.com/20260916/ea797f87cc3b4495ac35f70927793c94/c.html
+| title=一箭9星 引力一号遥三运载火箭发射成功
+| publisher=XINHUAnet.com
+| date=15 September 2026
+| access-date=15 September 2026}}
+</ref>
+
+}}
+
+{{Expendable launch systems}}
+{{Chinese launch systems}}
+
+[[Category:Vehicles introduced in 2024]]
+[[Category:2024 in spaceflight]]
+
+{{Rocket-stub}}

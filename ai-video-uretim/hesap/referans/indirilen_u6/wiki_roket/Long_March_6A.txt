@@ -1,0 +1,395 @@
+{{short description|Launch vehicle}}
+{{Infobox Rocket
+|name           = Long March 6A
+|image          = CZ-6A rendering.png
+|caption        = Rendering of Long March 6A
+
+|function       = [[Medium-lift launch vehicle]]
+|manufacturer   = [[Shanghai Academy of Spaceflight Technology]]
+|country-origin = [[China]]
+
+|height         = {{cvt|50|m}}<br/>{{cvt|52|m}} with extended fairing
+|diameter       = {{cvt|3.35|m}}
+|mass           = {{cvt|530000|kg}}
+|stages         = 2
+
+|capacities = {{Infobox Rocket/Payload
+  | location     = [[Low Earth orbit|LEO]]
+  | kilos        = {{cvt|8000|kg}}<ref>{{cite web |url= https://zhuanlan.zhihu.com/p/533341001?utm_id=0|title= [Technology·Aerospace] Long March 6A carrier rocket and its technical features!|date=2022-06-26|access-date=6 August 2024}}</ref>
+  }}
+  {{Infobox Rocket/Payload
+  | location     = {{cvt|500|km}} [[Sun-synchronous orbit|SSO]]
+  | kilos        = {{cvt|6500|kg}}<ref>{{cite web |url= https://m.thepaper.cn/newsDetail_forward_30008221
+|title= [The Paper] 18 satellites in one launch! Successful launch !|date=2025-01-23|access-date=23 January 2025}}</ref>
+  }}
+  {{Infobox Rocket/Payload
+  | location     = {{cvt|700|km}} [[Sun-synchronous orbit|SSO]]
+  | kilos        = {{cvt|5000|kg}}
+  }}
+
+|family         = [[Long March (rocket family)|Long March]]
+|comparable     = [[Antares (rocket)|Antares]]<br/>[[Soyuz-2 (rocket)|Soyuz-2]]
+|status         = Active
+|sites          = [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+
+|launches       = 29
+|success        = 29
+|fail           = 
+|partial        = 
+|first          = 29 March 2022
+|last           = 27 November 2026 ''(most recent)''
+
+|stagedata = 
+
+  {{Infobox rocket/stage
+  |type         = booster
+  |name         = FG-112
+  |number       = 4
+  |length       = {{cvt|15.1|m}}
+  |diameter     = {{cvt|2.0|m}}
+  |empty        = 
+  |gross        = 
+  |propmass     = 
+  |engines      = 
+  |thrust       = {{cvt|1214|kN}}
+  |total        = {{cvt|4828|kN}}
+  |SI           = 
+  |burntime     = 
+  |fuel         = solid
+  }}
+
+  {{Infobox Rocket/Stage
+  |type         = Stage
+  |stageno      = First
+  |length       = {{cvt|30.5|m}}
+  |diameter     = {{cvt|3.35|m}}
+  |propmass     = 
+  |engines      = 2 × [[YF-100]]
+  |thrust       = {{cvt|2376|kN}}<ref name="New Generation Cryogenic Quick Launching Launch Vehicle and Development"/>
+  |SI           =  {{Unbulleted list
+   | {{Abbr|SL|at sea level}}: {{cvt|300|isp}}
+   | {{Abbr|vac|in vacuum}}: {{cvt|335|isp}}<ref name=spacepac>{{cite web|url=http://spacepac.org/wp/china/chinese-yf-100-russian-rd-120-to-power-cz-5|title=Chinese YF-100 (Russian RD-120) to Power CZ-5|publisher=SPACEPAC, The Space Public Affairs Committee|access-date=2015-07-02|archive-date=2017-10-25|archive-url=https://web.archive.org/web/20171025141442/http://spacepac.org/wp/china/chinese-yf-100-russian-rd-120-to-power-cz-5/|url-status=dead}}</ref>
+   }}
+  |burntime     = 
+  |fuel         = [[RP-1]]/[[LOX]]}}
+
+  {{Infobox Rocket/Stage
+  |type         = Stage
+  |stageno      = Second
+  |diameter     = {{cvt|3.35|m}}
+  |propmass     = 
+  |engines      = 1 × [[YF-115]]
+  |thrust       = {{cvt|180|kN}}<ref name="New Generation Cryogenic Quick Launching Launch Vehicle and Development"/>
+  |SI           = {{Abbr|vac|in vacuum}}: {{cvt|341.5|isp}}<ref name=shenkongnet>{{cite web|url=http://www.shenkong.net/Explore/1410/ZGXYDYYMYFDJ3-YF100-115ZYTX26045110.htm|title=中国新一代液氧煤油发动机3：YF100/115主要特性 - 深空网 |website=www.shenkong.net|language=Chinese|access-date=2016-04-11|url-status=dead|archiveurl=https://web.archive.org/web/20160304055915/http://www.shenkong.net/Explore/1410/ZGXYDYYMYFDJ3-YF100-115ZYTX26045110.htm|archive-date=2016-03-04}}</ref>
+  |burntime     = 
+  |fuel         = [[RP-1]]/[[LOX]]}}
+}}
+The '''Long March 6A''' ({{zh|c=长征六号甲运载火箭}}) or '''Chang Zheng 6A''' as in [[pinyin]], abbreviated '''LM 6A''' for export or '''CZ 6A''' within China, is a Chinese [[medium-lift launch vehicle]] in the [[Long March (rocket family)|Long March family]], which was developed by the [[China Aerospace Science and Technology Corporation]] (CASC).<ref>{{cite web |url=http://english.people.com.cn/90001/90776/90881/6748699.html|title=Development of China's new "Changzheng 6" carrier rocket commences|publisher=People's Daily Online|date=2009-09-04|access-date=6 September 2009}}</ref> 
+
+The vehicle is a further development of the [[Long March 6]], with two [[YF-100]] engines on the first stage as opposed to one on the Long March 6, augmented by four [[solid rocket booster]]s. The Long March 6A is China's first rocket with solid rocket boosters, and only one so far to combine solid and liquid fuel technology in one rocket.<ref>{{cite web |title=China launches first Long March rocket with solid boosters |url=https://spacenews.com/china-launches-first-long-march-rocket-with-solid-boosters/ |access-date=2025-04-11}}</ref> There also exists a shorter boosterless variant of the 6A called the [[Long March 6C]].
+
+The maiden launch of the Long March 6A took place on March 29, 2022, successfully reaching orbit.<ref name="nsf-20220329" /> It was also the first launch from the newly built launch complex 9A in [[Taiyuan Satellite Launch Center|Taiyuan]].
+
+== Launch statistics ==
+{{ #invoke:Chart | bar chart
+| height = 300
+| width = 400
+| stack = 1
+| group 1 =  0:0:0: 0: 0: 0  <!-- Failed -->
+| group 2 =  0:0:0: 0: 0: 0  <!-- Partial fail -->
+| group 3 =  2:2:5:10:10: 0  <!-- success -->
+| group 4 =  0:0:0: 0: 0: 0  <!-- planned -->
+
+| colors      = FireBrick : Orange :          ForestGreen : LightBlue
+| group names = Failure :   Partial failure : Success :     Planned
+| units suffix = _launches
+| x legends = 2022:2023:2024:2025:2026:2027
+| y tick marks = 10  <!-- stops decimal values on y axis when max is 10 -->
+}}
+
+== List of launches ==
+{{main|List of Long March launches}}
+{{sticky header}}
+{| class="wikitable sticky-header"
+! Flight<br> number
+! Serial<br> number
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Result
+|-
+
+| 1
+| Y1
+| 29 March 2022<br/>09:50<ref name="nsf-20220329">{{cite web |last=Beil |first=Adrian |url=https://www.nasaspaceflight.com/2022/03/cz-6a-debut/ |title=China debuts Chang Zheng 6A, teases more variants |work=[[NASASpaceFlight]] |date=29 March 2022 |access-date=29 March 2022}}</ref>
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Pujiang-2]]<br>[[Tiankun-2]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| 2
+| Y2
+| 11 November 2022<br/>22:52
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Yunhai-3]] 01
+| [[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+| 3
+| Y5
+| 10 September 2023<br/>04:30
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Yaogan|Yaogan 40-01A]]<br/>[[Yaogan|Yaogan 40-01B]]<br/>[[Yaogan|Yaogan 40-01C]]
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+| 4
+| Y4
+| 31 October 2023<br/>22:50
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| Tianhui 5A<br/>Tianhui 5B
+| [[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+| 5
+| Y3
+| 26 March 2024<br/>22:51
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Yunhai-3]] 02
+| [[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+| 6
+| Y7
+| 4 July 2024<br/>22:49
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| Tianhui 5C<br/>Tianhui 5D
+| [[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+| 7
+| Y21
+| 6 August 2024<br/>06:42
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Qianfan]] × 18 (G60 Polar Group 01)
+| [[Polar orbit|Polar]]
+|{{Success}}
+|-
+
+| 8
+| Y20
+| 15 October 2024<br/>11:06
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Qianfan]] × 18 (G60 Polar Group 02)
+| [[Polar orbit|Polar]]
+|{{Success}}
+|-
+
+| 9
+| Y22
+| 5 December 2024<br/>04:41
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Qianfan]] × 18 (G60 Polar Group 03)
+| [[Polar orbit|Polar]]
+|{{Success}}
+|-
+
+| 10
+| Y6
+| 23 January 2025<br/>05:15
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Qianfan]] × 18 (G60 Polar Group 06)
+| [[Polar orbit|Polar]]
+|{{Success}}
+|-
+
+| 11
+| Y11
+| 18 April 2025<br/>22:51
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Shiyan (satellite)|Shiyan 27-01]]<br/>[[Shiyan (satellite)|Shiyan 27-02]]<br/>[[Shiyan (satellite)|Shiyan 27-03]]<br/>[[Shiyan (satellite)|Shiyan 27-04]]<br/>[[Shiyan (satellite)|Shiyan 27-05]]<br/>[[Shiyan (satellite)|Shiyan 27-06]]
+| [[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+| 12
+| Y9
+| 11 May 2025<br/>13:27
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+|[[Yaogan|Yaogan 40-02A]]<br/>[[Yaogan|Yaogan 40-02B]]<br/>[[Yaogan|Yaogan 40-02C]]
+|[[Polar orbit|Polar]]
+|{{Success}}
+|-
+
+| 13
+| Y8
+| 5 June 2025<br/>20:45
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Guowang|Huliangwang]] × 5 (SatNet LEO Group 04)
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+| 14
+| Y14
+| 27 July 2025<br/>10:03
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Guowang|Huliangwang]] × 5 (SatNet LEO Group 05)
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+| 15
+| Y10
+| 17 August 2025<br/>14:15
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Guowang|Huliangwang]] × 5 (SatNet LEO Group 09)
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+| 16
+| Y12
+| 6 September 2025<br/>16:34
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Yaogan|Yaogan 40-03A]]<br/>[[Yaogan|Yaogan 40-03B]]<br/>[[Yaogan|Yaogan 40-03C]]
+| [[Polar orbit|Polar]]
+|{{Success}}
+|-
+
+| 17
+| Y16
+| 27 September 2025<br/>12:40
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Guowang|Huliangwang]] × 5 (SatNet LEO Group 11)
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+| 18
+| Y24
+| 17 October 2025<br/>07:08
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Qianfan]] × 18 (G60 Polar Group 18)
+| [[Polar orbit|Polar]]
+|{{Success}}
+|-
+| 19
+| Y15
+| 8 December 2025<br/>22:11
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Guowang|Huliangwang]] × 5 (SatNet LEO Group 15)
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+| 20
+| Y27
+| 13 January 2026<br/>14:16
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Yaogan|Yaogan 50-01]]
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+| 21
+| Y28
+| 15 March 2026<br/>13:22
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Yaogan|Yaogan 50-02]]
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+| 22
+| Y17
+| 8 April 2026<br/>19:38
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Guowang|Huliangwang]] × 5 (SatNet LEO Group 21)
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+| 23
+| Y23
+| 12 May 2026<br/>11:59
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Qianfan]] × 18 (G60 Polar Group #8)
+| [[Polar orbit|Polar]]
+|{{Success}}
+|-
+| 24
+| Y25
+| 4 June 2026<br/>11:39
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Qianfan]] × 18 (G60 Polar Group #11)
+| [[Polar orbit|Polar]]
+|{{Success}}
+|-
+| 25
+| Y26
+| 4 July 2026<br/>09:30
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Qianfan]] × 18 (G60 Polar Group #13)
+| [[Polar orbit|Polar]]
+|{{Success}}
+|-
+| 26
+| Y18
+| 30 July 2026<br/>01:00
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Tongxin Jishu Shiyan|TJS-27A]]<br/>[[Tongxin Jishu Shiyan|TJS-27B]]
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+| 27
+| Y13
+| 24 September 2026<br/>08:46
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Yaogan|Yaogan 40-04A]]<br/>[[Yaogan|Yaogan 40-04B]]<br/>[[Yaogan|Yaogan 40-04C]]
+| [[Polar orbit|Polar]]
+|{{Success}}
+|-
+| 28
+| Y30
+| 23 October 2026<br/>10:15
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Yaogan|Yaogan 50-03]]
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+| 29
+| Y31
+| 27 November 2026<br/>13:05
+| [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 9A|LA-9A]]
+| [[Yaogan|Yaogan 50-04]]
+| [[Low Earth orbit|LEO]]
+|{{Success}}
+|}
+
+== Anomalies ==
+=== Some upper stages fragmented before reentry ===
+After the release of Yunhai 3 following the Y2 launch of 11 November 2022, the Long March 6 upper stage broke up into more than 50 pieces of debris, which later expanded to more than 781 pieces. The vehicle was intended to re-enter in one piece and burn up.<ref>{{cite web |last1=Jones |first1=Andrew |title=Chinese rocket body breaks up in orbit after successful satellite launch |website=[[Space.com]] |date=14 November 2022 |url=https://www.space.com/chinese-rocket-body-breaks-up-after-satellite-launch |access-date=7 December 2022}}</ref><ref>{{cite web |url=https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv27i3.pdf |title=Evolution of Major Debris Clouds in Low Earth Orbit |author= |date= |publisher=[[NASA]] |access-date=8 August 2024}}</ref> Following the November 2022 breakup, similar events were observed after the launches of 26 March 2024, 4 July 2024, and 6 August 2024. The reason for the breakups is unclear, but it may be related to upper stage [[Passivation (spacecraft)|passivation]] or insulation.<ref>{{Cite web |last=Jones |first=Andrew |date=2024-07-12 |title=China's Long March 6A rocket appears to have an orbital debris problem |url=https://spacenews.com/chinas-long-march-6a-rocket-appears-to-have-an-orbital-debris-problem/ |access-date=2024-08-08 |website=SpaceNews |language=en-US}}</ref><ref>{{Cite tweet |number=1821320706044653969 |user=S4S_SDA |title=#S4S has confirmed the breakup of a Chinese Long March 6A rocket launched from the Taiyuan Satellite Launch Center, China, on Aug. 7, 2024. Analysis ongoing. #spacedebris #SDA @SpaceTrackOrg @US_SpaceCom |first=S4S_SDA |date=7 August 2024 |access-date=7 August 2024}}</ref>
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[List of Long March launches (2025-2029)]]
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+
+== References ==
+{{Reflist|30em|refs=
+<ref name="New Generation Cryogenic Quick Launching Launch Vehicle and Development">{{cite journal|author=ZHANG Wei-dong, WANG Dong-bao|title=New Generation Cryogenic Quick Launching Launch Vehicle and Development|journal=Aerospace Shanghai|date=2016}}</ref>
+}}
+
+{{Long March rockets}}
+{{Chinese launch systems}}
+{{Expendable launch systems}}
+
+[[Category:Long March (rocket family)]]
+[[Category:2022 in China]]
+[[Category:Vehicles introduced in 2022]]
+[[Category:Spacecraft that broke apart in space]]

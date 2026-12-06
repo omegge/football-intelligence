@@ -1,0 +1,461 @@
+{{Short description|Chinese rocket}}
+{{Use British English|date=September 2020}}
+{{Use dmy dates|date=September 2020}}
+{{Infobox rocket
+| name           = Long March 2F
+| image          = LM2F-Y13.png
+| caption        = The Long March 2F rocket with [[Shenzhou 13]] spacecraft mounted on the top
+
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[China Academy of Launch Vehicle Technology]]
+| country-origin = [[China]]
+
+| status         = Active
+| sites          = [[Jiuquan Satellite Launch Center|Jiuquan]], [[Jiuquan Launch Area 4|LA-4/SLS-1]]
+| height         = {{cvt|58.34|m}}<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/cz2f.htm|archive-url=https://web.archive.org/web/20020317045943/http://www.astronautix.com/lvs/cz2f.htm|url-status=dead|archive-date=17 March 2002|author=Mark Wade|title=CZ-2F|publisher=Encyclopedia Astronautica|access-date=2008-05-02}}</ref>
+| diameter       = {{cvt|3.35|m|0}}<ref name="EA"/>
+| mass           = {{cvt|464000|kg}}<ref name="EA"/>
+
+| stages         = 2
+| launches       = 30
+| success        = 30
+| first          = 19 November 1999
+| last           = 25 November 2026 ''(most recent)''
+| payloads       = {{idp|
+*[[Shenzhou (spacecraft)|Shenzhou]]
+*[[Tiangong-1]]
+*[[Tiangong-2]]
+*[[Chinese reusable experimental spacecraft|Reusable experimental spacecraft]]
+}}
+| capacities     =
+
+{{Infobox Rocket/Payload
+ | location     = [[Low Earth orbit|LEO]]
+ | kilos        = {{cvt|8400|kg}}<ref name="EA"/>
+}}
+| family        = [[Long March 2]]
+| stagedata     = {{Infobox rocket/stage
+| type          = booster
+| stageno       = First
+| number        = 4
+| length        = {{cvt|15.33|m}}
+| diameter      = {{cvt|2.25|m}}
+| empty         = {{cvt|3200|kg}}
+| gross         = {{cvt|41000|kg}}
+| engines       = 1 × [[YF-20|YF-20B]] per booster
+| thrust        = {{cvt|816.285|kN}}
+| total         = {{cvt|3265.14|kN}}
+| SI            = {{cvt|261|isp}}
+| burntime      = {{ubli|2F: 128 seconds|2F/G & 2F/T: 153&nbsp;seconds}}
+| fuel          = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type          = stage
+| stageno       = First
+| length        = {{cvt|23.7|m}}
+| empty         = {{cvt|9500|kg}}
+| gross         = {{cvt|196500|kg}}
+| engines       = 4 × [[YF-20|YF-20B]]
+| thrust        = {{cvt|3,265.143|kN}}
+| SI            = {{Indented plainlist|
+* {{Abbr|SL|at sea level}}: {{cvt|261|isp}}
+* {{Abbr|vac|in vacuum}}: {{cvt|289|isp}}
+}}
+| burntime      = 166 seconds
+| fuel          = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type          = stage
+| stageno       = Second
+| length        = {{cvt|15.52|m}}
+| empty         = {{cvt|5500|kg}}
+| gross         = {{cvt|91500|kg}}
+| engines       = 1 × [[YF-20|YF-24B]]
+| thrust        = {{cvt|831.005|kN}}
+| SI            = {{cvt|298|isp}}
+| burntime      = 295 seconds
+| fuel          = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+}}
+
+The '''Long March 2F''' ('''LM-2F'''; {{lang-zh|长征二号F火箭}}), also known as '''Chang Zheng 2F''' ('''CZ-2F'''),<ref name="EA" /> is a Chinese [[Human-rating certification|human-rated]] [[two-stage]] [[hypergolic]]-fuelled [[medium-lift launch vehicle]], part of the [[Long March 2|Long March 2 rocket family]]. Launching the [[Shenzhou (spacecraft)|Shenzhou spacecraft]] on all 22 flights of the [[Shenzhou program]], it is one of three in-service [[Comparison of orbital launch systems|orbital rockets worldwide]] to have launched multiple crews, alongside Russia's [[Soyuz-2]] and the US [[Falcon 9]]. 
+
+The Long March 2F is a two-stage version of the [[Long March 2E]] rocket, which in turn was based on the [[Long March 2C]] launch vehicle.<ref>{{cite web|url=http://www.cgwic.com/launchservices/launchvehicle/lm2f.html|title=LM-2F - Launch Vehicle|publisher=CGWIC|access-date=2010-12-13|archive-date=21 July 2011|archive-url=https://web.archive.org/web/20110721020819/http://www.cgwic.com/LaunchServices/LaunchVehicle/LM2F.html|url-status=dead}}</ref> The entire family is based on the Soviet R-2.<ref>{{cite web |url=https://nuke.fas.org/guide/china/contractor/calt.htm
+ |title=Chinese Academy of Launch Vehicle Technology - CALT |publisher=Federation of American Scientists |access-date=28 May 2026}}</ref> The rocket is entirely fuelled by the hypergolic mixture of [[unsymmetrical dimethylhydrazine]] and [[dinitrogen tetroxide]]. The first stage is powered by four [[YF-20|YF-20B]] engines, as well as four boosters each with one such engine; the second stage uses one [[YF-20#Versions|YF-24]] engine.  
+
+It is launched from complex SLS at the [[Jiuquan Satellite Launch Center]]. The Long March 2F made its maiden flight on 19 November 1999, with the [[Shenzhou 1]] spacecraft. After the flight of [[Shenzhou 3]], Chinese President [[Jiang Zemin]] named the rocket '''Shenjian''' ({{lang|zh-hans|神箭}}, {{lit|Divine Arrow}}).<ref>{{cite web|url=http://www.astronautix.com/lvs/cz.htm|title=CZ|publisher=Astronautix.com|access-date=2010-12-13|url-status=dead |archive-url=https://web.archive.org/web/20090611001414/http://www.astronautix.com/lvs/cz.htm|archive-date=2009-06-11}}</ref>
+
+On 15 October 2003, a Long March 2F launched [[Shenzhou 5]], China's maiden crewed mission and achieved its first [[human spaceflight]]. Since then, the rocket has launched twenty-one more missions into orbit with the latest being the [[Shenzhou 23]] spacecraft.<ref>{{cite web|url=https://news.sina.com.cn/o/2022-08-05/doc-imizirav6807770.shtml#/|title=我国成功发射可重复使用试验航天器 |language=zh |date=2022-08-05 |editor=刘光博 |agency=新华社酒 |archive-url=https://web.archive.org/web/20220814200736/https://news.sina.com.cn/o/2022-08-05/doc-imizirav6807770.shtml |archive-date=2022-08-14 |url-status=live }}</ref><ref>{{cite web|title=China launches 3 astronauts to oversee construction of new Tiangong space station|date=5 June 2022 |url=https://www.space.com/china-shenzhou-14-mission-launch-success|publisher=Space.com|access-date=5 June 2022}}</ref><ref>{{cite news|url=https://www.space.com/china-shenzhou-13-astronauts-begin-space-station-work|title=Shenzhou 13 astronauts begin China's longest mission ever at space station module (video)|publisher=Space.com|date=17 October 2021|access-date=6 November 2021}}</ref><ref>{{cite web|url=http://news.xinhuanet.com/english/2008-09/24/content_10102808.htm|title=China to launch Shenzhou 7 spacecraft on Thursday|publisher=English Xinhua |website=news.xinhuanet.com|date=2008-09-24|access-date=2010-12-13|url-status=dead|archive-url=https://web.archive.org/web/20090705145317/http://news.xinhuanet.com/english/2008-09/24/content_10102808.htm|archive-date=2009-07-05}}</ref> Since 2021, it provides crew access to the [[Tiangong space station|''Tiangong'' space station]]. The rocket launched the prototype space stations of the [[Tiangong program|''Tiangong'' program]]: [[Tiangong-1|''Tiangong''-1]] (crewed 2012 and 2013) and [[Tiangong-2|''Tiangong''-2]] (crewed 2016). The Long March 2F is also the launch vehicle for the clandestine [[Chinese reusable experimental spacecraft|Chinese reusable experimental spaceplane]].
+
+== Differences from the Long March 2E ==
+Externally, the rocket is similar to the Long March 2E from which it was derived. Most of the changes involve the addition of redundant systems to improve safety, although there are some structural modifications that allow the rocket to support the heavier fairing required by the Shenzhou capsule. The rocket is also capable of lifting heavier payloads with the addition of extra boosters to the first stage.<ref>{{cite web|url=http://www.spaceandtech.com/spacedata/elvs/longmarch2f_sum.shtml|title=Long March 2F - Summary|website=spaceandtech.com|date=1999-11-20|access-date=2010-12-13|url-status=usurped|archive-url=https://web.archive.org/web/20110604030747/http://www.spaceandtech.com/spacedata/elvs/longmarch2f_sum.shtml|archive-date=2011-06-04}}</ref>
+
+The rocket also has an "advanced fault monitoring and diagnosis system to help the astronauts escape in time of emergency" (in other words, a [[launch escape system]]), and is the first Chinese made rocket to be assembled and rolled out to its launch site vertically.<ref>{{cite web |date=2007-05-14 |title=ChangZheng 2F (Long March 2F) Space Launch Vehicle |url=http://www.sinodefence.com/strategic/launchvehicle/cz2f.asp |website=www.sinodefence.com |archive-url=https://web.archive.org/web/20080523092038/http://www.sinodefence.com/strategic/launchvehicle/cz2f.asp |archive-date=2008-05-23 |url-status=dead }}</ref>
+
+==Derivatives==
+<gallery>
+file:CZ-2F rendering.jpg|Long March 2F/G version
+file:CZ-2FT rendering.jpg|Long March 2F/T version
+</gallery>
+
+The Long March 2F/G and Long March 2F/T are improved variants of the Long March 2F. Development of the upgraded versions was approved in 2004,<ref name="3de">{{cite news |date=2023-05-02 |title=总书记回信一周年，对话三型火箭总设计师 |url=https://mp.weixin.qq.com/s?__biz=MjM5NTk5MzY4Mg==&mid=2652003073&idx=1&sn=8fc1b9d539b2e7d9c55a6091639744fc |url-status=live |archive-url=https://web.archive.org/web/20231019235122/https://mp.weixin.qq.com/s?__biz=MjM5NTk5MzY4Mg==&mid=2652003073&idx=1&sn=8fc1b9d539b2e7d9c55a6091639744fc |archive-date=2023-10-19 |access-date=2023-09-19 |work=中国航天报}}</ref> and first launched on 29 September 2011 carrying the [[Tiangong-1]] space laboratory. 
+
+The improved variants introduced extensive changes to the rocket's core systems.<ref>{{cite news |date=2012-06-15 |title=访改进型长征二号F火箭“两总”:“神箭”成长记 |url=https://www.gov.cn/govweb/jrzg/2012-06/15/content_2162083.htm |url-status=live |archive-url=https://web.archive.org/web/20231022124719/https://www.gov.cn/govweb/jrzg/2012-06/15/content_2162083.htm |archive-date=2023-10-22 |access-date=2023-09-19 |work=新华社}}</ref> The booster propellant tanks were redesigned with conical upper sections instead of elliptical domes, increasing propellant capacity and improving low Earth orbit performance. Booster separation was also delayed from 140 seconds after liftoff to 153 seconds, shortly before first-stage separation.<ref name="lujian">{{Cite AV media |url=https://www.youtube.com/watch?v=vDTl31Ik-vM |title=《鲁健访谈》 20211231 对话容易 |date=December 31, 2021 |publisher=CCTV |time=5:44 |access-date=2023-03-04 |via=YouTube}}</ref><ref name="sicher">{{Cite web |title=速览！神舟十五号载人飞行任务看点_中国载人航天官方网站 |url=https://www.cmse.gov.cn/xwzx/202211/t20221129_51638.html |access-date=2026-05-20 |website=www.cmse.gov.cn}}</ref>
+
+The Long March 2F/G variant has been used for all Shenzhou missions since Shenzhou 8 and retains the launch escape system.<ref name="160915xh">{{cite news |date=2016-09-15 |title=欲与“天宫”试比高——长征二号Ｆ运载火箭“同胞兄弟”助推中国载人航天 |url=https://www.xinhuanet.com/mil/2016-09/15/c_129283254.htm |url-status=live |archive-url=https://web.archive.org/web/20231022124747/https://www.xinhuanet.com/mil/2016-09/15/c_129283254.htm |archive-date=2023-10-22 |access-date=2023-09-19 |work=新华社}}</ref> The Long March 2F/T variant was developed for uncrewed missions including [[Tiangong-1]] and [[Tiangong-2]]. It omits the escape tower and uses a larger {{convert|4.2|m|ft|adj=on}} payload fairing to accommodate larger spacecraft.<ref name="160915xh" /> It has also been used to launch the [[Chinese reusable experimental spacecraft]], where it uses a special fairings with bulges to accommodate portions of the payload without requiring a larger overall fairing.<ref>{{cite tweet |number=1558709527930818560 |user=CNSAWatcher |title=Fairing of CZ2F rocket which launched CSSHQ on Aug 5 being openly exhibited in Henan Jiyuan No.1 middle school. If the bumps are spare spaces for wings, CSSHQ's wingspan could be larger than fairing's diameter 4.2m. |archive-url=https://web.archive.org/web/20220814195129/https://twitter.com/CNSAWatcher/status/1558709527930818560 |archive-date=2022-08-14 |url-status=live}}</ref><ref>{{cite tweet |number=1558794449379291138 |user=Kedrskie |title=ミニシャトルを載せてたんでないかと噂されている、8/5に打ち上げられた長征2号F/T。そのフェアリングに大きな張り出しが設けられていて、シャトルの翼端を納める為のものでは？というツイート。張り出しの裏側が見えるコマを切り出して明度を上げると、確かに内側は空洞になってる。 |language=ja |archive-url=https://web.archive.org/web/20220814195547/https://twitter.com/Kedrskie/status/1558794449379291138 |archive-date=2022-08-14 |url-status=live}}</ref><ref>{{cite tweet |number=1558812459544129536 |user=CNSpaceflight |title=The leaked footage of #CZ2F fairing suggests the Chinese reusable spaceplane may be X-37B alike. 👇Here are some dimensions overlay (each floor brick measures ~600x600mm). The distance & angle between wings and tail fins "exactly" match that of X-37B. The fairing measures 4.2m... |archive-url=https://web.archive.org/web/20220814200103/https://twitter.com/CNSpaceflight/status/1558812459544129536 |archive-date=2022-08-14 |url-status=live}}</ref>
+
+The Long March 2F/G has a length of {{convert|58.34|m|ft}}, a liftoff mass of {{convert|479.8|t|lb}}, a {{convert|3.8|m|ft|adj=on}} fairing diameter, and a low Earth orbit payload capacity of {{convert|8.15|t|lb}}.<ref name="160915xh" /> The Long March 2F/T has a length of {{convert|52.03|m|ft}}, a liftoff mass of {{convert|493.1|t|lb}}, a {{convert|4.2|m|ft|adj=on}} fairing diameter, and a low Earth orbit payload capacity of {{convert|8.6|t|lb}}.<ref name="160915xh" />
+
+Beginning with the [[Shenzhou 12]] mission, the Long March 2F/G entered a dual-vehicle standby mode at the [[Jiuquan Satellite Launch Center]] to support emergency crew-return requirements during construction and operation of the [[Tiangong space station]]. Under this arrangement, one launch vehicle remained prepared as a backup while another was assigned to the scheduled mission. Preparation time was later reduced from 49 days for Shenzhou 12 to 35 days by [[Shenzhou 15]].<ref name="3de" />
+
+== Vibration issues ==
+During the [[Shenzhou 5]] mission, [[Yang Liwei]] experienced discomfort caused by heavy vibration during launch. Although later modifications reduced the problem, vibrations were again reported during [[Shenzhou 6]], leading to additional design changes. According to Long March 2F chief designer Jing Muchun, "We made changes to the pipelines of the rocket engine, adjusting its frequency. A new design for the pressure accumulator produced evident results. The vibration has now been reduced by more than 50%".<ref>{{Cite web |date=2008-09-25 |title=New mission for CZ-2F rocket |url=https://www.cctv.com/english/20080925/105699.shtml |url-status=live |archive-url=https://web.archive.org/web/20080926063356/http://www.cctv.com/english/20080925/105699.shtml |archive-date=2008-09-26 |access-date=2022-04-29 |website=[[China Central Television]]}}</ref> During launch preparations for the [[Shenzhou 14]] mission, chief designer Gao Xu stated that incremental design improvements had reduced vibration levels experienced by taikonauts to those comparable to riding in a car on a highway.<ref name="Improvements make Shenzhou-14 spaceship safer and more comfortable">{{cite web|title=Improvements make Shenzhou-14 spaceship safer and more comfortable |date=5 June 2022 |url=https://newsexplorer.net/improvements-make-shenzhou-14-spaceship-safer-and-more-comfortable-s1748805.html}}</ref>
+
+The [[Long March 2E]] rocket on which the 2F was based, also experienced vibration-related problems. During two launches, excessive vibration caused the collapse of the payload fairing, destroying the [[Optus (satellite)#Optus B2|Optus B2]] and [[Apstar 2]] satellites.<ref name="zinger2014">{{cite journal|last1=Zinger|first1=Kurtis J.|title=An Overreaction that Destroyed an Industry: The Past, Present, and Future of U.S. Satellite Export Controls |date=2014|url=http://lawreview.colorado.edu/wp-content/uploads/2015/07/13.-86.1-Zinger_Final.pdf |journal=University of Colorado Law Review |volume=86 |issue=1 |archive-url=https://web.archive.org/web/20220625013649/http://lawreview.colorado.edu/wp-content/uploads/2015/07/13.-86.1-Zinger_Final.pdf |archive-date=2022-06-25 |url-status=live }}</ref> Even after the payload fairing was redesigned, excessive vibration damaged the [[AsiaSat 2]] satellite during launch. The Long March 2E rocket was retired from service on 28 December 1995.<ref name="China in Space">{{cite book|title=CZ-2E Space Launch Vehicle |year=2013 |doi=10.1007/978-1-4614-5043-6 |url=https://link.springer.com/book/10.1007/978-1-4614-5043-6|last1=Harvey |first1=Brian |isbn=978-1-4614-5042-9 }}</ref>
+
+== Gallery ==
+<gallery class="center">
+File:CZ-2F.svg|Long March 2F rocket schematics
+File:Shenzhou-12 roll out 02.png|The Long March 2F rocket with folded grid fins carrying the Shenzhou 12 spacecraft, inscribed with "Divine Arrow" ({{lang|zh-hans|神箭}}) in Chinese
+File:Escape tower - NMC.jpg|Launch escape tower of the Long March 2F
+File:Launch of Shenzhou 13.jpg|Launch of Shenzhou 13
+File:1分钟回顾神舟十五号载人飞船发射2.png|Shenzhou 15 before liftoff
+</gallery>
+
+== Launch statistics ==
+{{#invoke:Chart | bar chart
+| height = 300
+| width = 500
+| stack = 1 
+| group 1 =  0:0:0:0:0:0:  0:0:0:0:0:  0:0:0:0:0:  0:0:0:0:0: 0:0:0:0:0: 0:0:0
+| group 2 =  0:0:0:0:0:0:  0:0:0:0:0:  0:0:0:0:0:  0:0:0:0:0: 0:0:0:0:0: 0:0:0
+| group 3 =  1:0:1:2:1:0:  1:0:0:1:0:  0:2:1:1:0:  0:2:0:0:0: 1:2:3:3:2: 3:3:0
+| group 4 =  0:0:0:0:0:0:  0:0:0:0:0:  0:0:0:0:0:  0:0:0:0:0: 0:0:0:0:0: 0:0:2
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 1999 :::::: 2005 ::::: 2010 ::::: 2015 ::::: 2020 ::::: 2025 ::
+| y tick marks = 3
+}}
+
+== List of launches ==
+{{main|List of Long March launches}}
+
+{{sticky header}}
+{| class="wikitable sticky-header"
+! Flight
+! Date ([[Coordinated Universal Time|UTC]])
+! Version 
+! Payload
+! Orbit
+! Crew 
+! Result
+! Remarks
+|-
+| Y1
+| 19 November 1999<br />22:30
+| 2F
+| [[Shenzhou 1]]
+| [[Low Earth orbit|LEO]]
+| {{N/A}}
+| {{Success}}
+| First uncrewed test of the [[Shenzhou (spacecraft)|Shenzhou spacecraft]]
+|-
+| Y2
+| 9 January 2001<br />17:00
+| 2F
+| [[Shenzhou 2]]
+| [[Low Earth orbit|LEO]]
+| {{N/A}}
+| {{Success}}
+| Second uncrewed test of the Shenzhou spacecraft, carried live animals.
+|-
+| Y3
+| 25 March 2002<br />14:15
+| 2F
+| [[Shenzhou 3]]
+| [[Low Earth orbit|LEO]]
+| {{N/A}}
+| {{Success}}
+| Third uncrewed test of the Shenzhou spacecraft.
+|-
+| Y4
+| 29 December 2002<br />16:40
+| 2F
+| [[Shenzhou 4]]
+| [[Low Earth orbit|LEO]]
+| {{N/A}}
+| {{Success}}
+| Final uncrewed test of the Shenzhou spacecraft prior to flying with crew.
+|-
+| Y5
+| 15 October 2003<br />01:00
+| 2F
+| [[Shenzhou 5]]
+| [[Low Earth orbit|LEO]]
+| [[Yang Liwei]]
+| {{Success}}
+| China's first crewed spaceflight.
+|-
+| Y6
+| 12 October 2005<br />01:00
+| 2F
+| [[Shenzhou 6]]
+| [[Low Earth orbit|LEO]]
+| [[Fei Junlong]]<br />[[Nie Haisheng]]
+| {{Success}}
+| Second crewed spaceflight, first with two taikonauts.
+|-
+| Y7
+| 25 September 2008<br />13:10
+| 2F
+| [[Shenzhou 7]]
+| [[Low Earth orbit|LEO]]
+| [[Zhai Zhigang]]<br />[[Liu Boming (astronaut)|Liu Boming]]<br />[[Jing Haipeng]]  
+| {{Success}}
+| First flight with three crew members, first to feature [[extravehicular activity]].
+|-
+| T1
+| 29 September 2011<br />13:16
+| 2F/T
+| [[Tiangong 1]]
+| [[Low Earth orbit|LEO]]
+| {{N/A}}
+| {{Success}}
+| The first Chinese space station. Modified version Long March 2F/G with larger payload fairing.<ref name=2fg>{{cite news|title=Last Launch for Long March 2F/G|url=http://www.spacedaily.com/reports/Last_Launch_for_Long_March2FG_999.html|work=Space Daily |first=Morris|last=Jones|date=2016-01-27|access-date=2016-04-07|quote=The principal difference between the Shenzhou-launching Long March 2F and its 2F/G cousin is easy to spot. The 2F/G carries a very different payload fairing at its top. This accounts. for the larger dimensions of the Tiangong laboratory, which wouldn't fit inside the standard payload fairing for the 2F.<br />It also lacks an emergency escape system. With no astronauts on board, the escape rocket and stabilizer panels that help Shenzhou spacecraft to separate from their rocket in a launch failure are not needed. This simplifies the design and also reduces the weight of the rocket. That's critical. Tiangong modules weigh more than Shenzhou spacecraft, so this helps to keep the overall launch mass within performance limits.}}</ref>
+|-
+| Y8
+| 31 October 2011<br />21:58
+| 2F/G
+| [[Shenzhou 8]]
+| [[Low Earth orbit|LEO]]
+| {{N/A}}
+| {{Success}}
+| Uncrewed spaceflight to test automatic [[Space rendezvous|rendezvous]] and [[Docking and berthing of spacecraft|docking]] with [[Tiangong-1]]
+|-
+| Y9
+| 16 June 2012<br />10:37
+| 2F/G 
+| [[Shenzhou 9]]
+| [[Low Earth orbit|LEO]]
+| [[Jing Haipeng]]<br />[[Liu Wang]]<br />[[Liu Yang (astronaut)|Liu Yang]]
+| {{Success}}
+| Three crew members, to test rendezvous and docking with Tiangong-1.
+|-
+| Y10
+| 11 June 2013<br />09:38
+| 2F/G 
+| [[Shenzhou 10]]
+| [[Low Earth orbit|LEO]]
+| [[Nie Haisheng]]<br />[[Zhang Xiaoguang]]<br />[[Wang Yaping]]
+| {{Success}}
+| Three crew members; rendezvous and docking with Tiangong-1.
+|-
+| T2
+| 15 September 2016<br />14:04
+| 2F/T
+| [[Tiangong 2]]
+| [[Low Earth orbit|LEO]]
+| {{N/A}}
+| {{Success}}
+| Second Chinese space laboratory [[Tiangong-2]], launched by 2F/G variant.
+|-
+| Y11
+| 16 October 2016<br />23:30
+| 2F/G 
+| [[Shenzhou 11]]
+| [[Low Earth orbit|LEO]]
+| [[Jing Haipeng]]<br />[[Chen Dong (astronaut)|Chen Dong]]
+| {{Success}}
+| Two crew members;<ref name=peoplesdaily20160308>{{cite web|url=http://en.people.cn/n3/2016/0308/c98649-9026759.html|title=Why will Shenzhou-11 carry only two astronauts to space?|first=Jin|last=Huang |publisher=People's Daily Online|date=8 March 2016|access-date=10 March 2016}}</ref> rendezvous and docking with Tiangong-2 for a 30-day mission.
+|-
+| T3
+| 4 September 2020<br />07:30
+| 2F/T
+| [[Chinese reusable experimental spacecraft|Reusable Experimental Spacecraft]]<ref name=Xinhua20200904>{{cite web|title=我国成功发射可重复使用试验航天器|trans-title=My country successfully launched a reusable experimental spacecraft|date=September 4, 2020|publisher=Xinhuanet|url=http://www.xinhuanet.com/tech/2020-09/04/c_1126453484.htm|access-date=4 September 2020|archive-date=4 September 2020|archive-url=https://web.archive.org/web/20200904082347/http://www.xinhuanet.com/tech/2020-09/04/c_1126453484.htm|url-status=dead}}</ref>
+| [[Low Earth orbit|LEO]]
+| {{N/A}}
+| {{Success}}
+| Test flight of a reusable experimental spacecraft.<ref name=Xinhua20200904/><ref>{{Cite web|url=https://forum.nasaspaceflight.com/index.php?topic=50274.msg2079224#new|title = Experimental spaceplane - CZ-2F - Jiuquan LC43/91 - Sept. 4 2020 (~07:30 UTC)}}</ref>
+|-
+| Y12
+| 17 June 2021<br />01:22
+| 2F/G 
+| [[Shenzhou 12]]
+| [[Low Earth orbit|LEO]]
+| [[Nie Haisheng]]<br />[[Liu Boming (astronaut)|Liu Boming]]<br />[[Tang Hongbo]]
+| {{Success|Success}}
+| Three crew members; first visit to [[Tianhe (space station module)|Tianhe]], the first module of the [[Chinese large modular space station|Chinese Space Station]], for a three-month mission.
+|-
+| Y13
+| 15 October 2021<br />16:23
+| 2F/G 
+| [[Shenzhou 13]]
+| [[Low Earth orbit|LEO]]
+| [[Zhai Zhigang]]<br />[[Wang Yaping]]<br />[[Ye Guangfu]]
+| {{Success}}
+| Three crew members; visited [[Tianhe (space station module)|Tianhe]] to continue construction of the space station for a six-month mission.<ref>{{cite web |last=Davenport |first=Justin |url=https://www.nasaspaceflight.com/2021/10/shenzhou-13-launch/ |title=Shenzhou 13 launch first long-duration Chinese Space Station crew |work=[[NASASpaceFlight.com]] |date=15 October 2021 |access-date=15 October 2021}}</ref>
+|-
+| Y14
+| 5 June 2022<br/ >02:44
+| 2F/G
+| [[Shenzhou 14]]
+| [[Low Earth orbit|LEO]]
+| [[Chen Dong (astronaut)|Chen Dong]]<br />[[Liu Yang (astronaut)|Liu Yang]]<br />[[Cai Xuzhe]]
+| {{Success}}
+| Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.<ref>{{cite web |url=http://www.spaceflightfans.cn/event/cz-2f-shenzhou-14 |title=长征二号F • 神舟十四号载人飞船（2022年待定） |trans-title=Long March 2F • Shenzhou-14 (2022 TBD) |work=spaceflightfans.cn |date=21 April 2021 |access-date=30 April 2021 |language=zh |archive-date=4 August 2021 |archive-url=https://web.archive.org/web/20210804124846/http://www.spaceflightfans.cn/event/cz-2f-shenzhou-14 |url-status=dead }}</ref>
+|-
+| T4
+| 4 August 2022<br />16:00
+| 2F/T
+| [[Chinese reusable experimental spacecraft|Reusable Experimental Spacecraft]]
+| [[Low Earth orbit|LEO]]
+| {{N/A}}
+| {{Success}}
+| Second test flight of a reusable experimental spacecraft.<ref>{{Cite web|url=https://forum.nasaspaceflight.com/index.php?topic=53462.0|title = Experimental spaceplane (F2) - CZ-2F/T4 - JSLC LC43/91 - 4 Aug 2022 ~16:00 UTC}}</ref><ref>{{cite web|url=https://news.sina.com.cn/o/2022-08-05/doc-imizirav6807770.shtml#/|title=我国成功发射可重复使用试验航天器|date=5 August 2022 }}</ref>
+|-
+| Y15
+| 29 November 2022<br />15:08 
+| 2F/G 
+| [[Shenzhou 15]]
+| [[Low Earth orbit|LEO]]
+| [[Fei Junlong]]<br />[[Deng Qingming]]<br />[[Zhang Lu (astronaut)|Zhang Lu]]
+| {{Success}}
+|Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.<ref>{{cite web |date=21 April 2021 |title=长征二号F • 神舟十五号载人飞船（2022年待定） |trans-title=Long March 2F • Shenzhou-15 (2022 TBD) |url=http://www.spaceflightfans.cn/event/cz-2f-shenzhou-15 |access-date=30 April 2021 |work=spaceflightfans.cn |language=zh |archive-date=4 August 2021 |archive-url=https://web.archive.org/web/20210804125746/http://www.spaceflightfans.cn/event/cz-2f-shenzhou-15 |url-status=dead }}</ref>
+|-
+| Y16
+| 30 May 2023<br />01:31
+| 2F/G 
+| [[Shenzhou 16]]
+| [[Low Earth orbit|LEO]]
+| [[Jing Haipeng]]<br />[[Zhu Yangzhu]]<br />[[Gui Haichao]]
+| {{Success}}
+| Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.
+|-
+| Y17
+| 26 October 2023<br />03:13
+| 2F/G 
+| [[Shenzhou 17]]
+| [[Low Earth orbit|LEO]]
+| [[Tang Hongbo]]<br />[[Tang Shengjie]]<br />[[Jiang Xinlin]]
+| {{Success}}
+| Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.
+|-
+| T5
+| 14 December 2023<br />14:12
+| 2F/T
+| [[Chinese reusable experimental spacecraft|Reusable Experimental Spacecraft]]
+| [[Low Earth orbit|LEO]]
+| {{N/A}}
+| {{Success}}
+| Third test flight of a reusable experimental spacecraft.<ref>{{Cite web |date=14 December 2023 |title=China launches mystery reusable spaceplane for third time |url=https://spacenews.com/china-launches-mystery-reusable-spaceplane-for-third-time/ |access-date=14 December 2023 |website=SpaceNews |language=en}}</ref>
+|-
+| Y18
+| 25 April 2024<br />12:59
+| 2F/G 
+| [[Shenzhou 18]]
+| [[Low Earth orbit|LEO]]
+| [[Ye Guangfu]]<br />[[Li Cong (astronaut)|Li Cong]]<br />[[Li Guangsu]] 
+| {{Success}}
+| Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.
+|-
+| Y19
+| 29 October 2024<br />20:27
+| 2F/G 
+| [[Shenzhou 19]]
+| [[Low Earth orbit|LEO]]
+| [[Cai Xuzhe]]<br />[[Song Lingdong]]<br />[[Wang Haoze]] 
+| {{Success}}
+| Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.
+|-
+| Y20
+| 24 April 2025<br />09:17
+| 2F/G 
+| [[Shenzhou 20]]
+| [[Low Earth orbit|LEO]]
+| [[Chen Dong (taikonaut)|Chen Dong]]<br />[[Chen Zhongrui]]<br />[[Wang Jie (taikonaut)|Wang Jie]] 
+| {{Success}}
+| Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.
+|-
+| Y21
+| 31 October 2025<br />15:44
+| 2F/G 
+| [[Shenzhou 21]]
+| [[Low Earth orbit|LEO]]
+| [[Zhang Lu (taikonaut)|Zhang Lu]]<br />[[Wu Fei (taikonaut)|Wu Fei]]<br />[[Zhang Hongzhang]]
+| {{Success}}
+| Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.
+|-
+| Y22
+| 25 November 2025<br/>04:11
+| 2F/G 
+| [[Shenzhou 22]]
+| [[Low Earth orbit|LEO]]
+| {{N/A}} 
+| {{Success}}
+| Replacement Spacecraft for return [[Shenzhou 21]] crew.
+|-
+| T6
+| 7 February 2026<br />03:57
+| 2F/T
+| [[Chinese reusable experimental spacecraft|Reusable Experimental Spacecraft]]
+| [[Low Earth orbit|LEO]]
+| {{N/A}}
+| {{Success}}
+| 4th flight of the reusable spacecraft.
+|-
+| Y23
+| 24 May 2026<br />15:08
+| 2F/G 
+| [[Shenzhou 23]]
+| [[Low Earth orbit|LEO]]
+| [[Zhu Yangzhu]]<br />[[Zhang Zhiyuan (astronaut)|Zhang Zhiyuan]]<br />[[Lai Ka-ying]]
+| {{Success}}
+| Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.
+|-
+| Y24
+| 25 November 2026<br />00:18
+| 2F/G 
+| [[Shenzhou 24]]
+| [[Low Earth orbit|LEO]]
+| [[Tang Hongbo]]<br />[[Wu Yi (taikonaut)|Wu Yi]]<br />[[Muhammad Zeeshan Ali]] 
+| {{Success}}
+| Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.
+|-
+| Y25
+| April 2027
+| 2F/G 
+| [[Shenzhou 25]]
+| [[Low Earth orbit|LEO]]
+| TBA<br />TBA<br />TBA 
+| {{Planned}}
+| Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.
+|-
+| Y26
+| October 2027
+| 2F/G 
+| [[Shenzhou 26]]
+| [[Low Earth orbit|LEO]]
+| TBA<br />TBA<br />TBA 
+| {{Planned}}
+| Three crew members; rendezvous and docking with the Chinese space station for a six-month mission.
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[List of Long March launches (2025-2029)]]
+
+== References ==
+{{Reflist}}
+
+{{Commons category|Long March 2F}}
+{{Expendable launch systems}}
+{{Chinese space program}}
+{{Long March rockets}}
+{{Shenzhou program}}
+{{China space station}}
+
+[[Category:China Manned Space Program]]
+[[Category:Long March (rocket family)]]
+[[Category:Vehicles introduced in 1999]]
+[[Category:1999 in China]]

@@ -1,0 +1,398 @@
+{{Short description|JAXA small-lift rocket family}}
+{{Use American English|date=September 2021}}
+{{Use dmy dates|date=September 2021}}
+{{Infobox rocket
+| name           = Epsilon
+| image          = Epsilon rocket F2.jpg
+| caption        = Epsilon flight F2 before launch in December 2016
+| function       = [[Launch vehicle]]
+| manufacturer   =[[IHI Corporation]] 
+| country-origin = Japan
+| cpl            = US$39 million<ref>{{cite web|title=U.S. GAO – Surplus Missile Motors: Sale Price Drives Potential Effects on DOD and Commercial Launch Providers|url=http://www.gao.gov/products/GAO-17-609 |publisher=U.S. Government Accountability Office|access-date=18 January 2019|date=16 August 2017}}</ref>
+| height         = 24.4 m (E-X)<br />26 m (Enhanced)<br />26.8 m (Epsilon S Block1)<ref name="uchukai102">{{cite web |url=https://www.mext.go.jp/content/20260204-mxt_uchukai01-000047103_03.pdf |title=イプシロンSロケットの開発状況について |publisher=[[Ministry of Education, Culture, Sports, Science and Technology]] |date=February 4, 2026 |access-date=2026-03-03 |language=ja}}</ref><br />27.2 m (Epsilon S)
+| diameter       = 2.5 m
+| mass           = 91 t (E-X)<br />95.4 t (Enhanced)<br />~100 t (Epsilon S)
+| stages         = 3–4
+
+| capacities = {{Infobox rocket/payload
+  | location    = LEO (Epsilon 3 stage)
+  | altitude    = {{Cvt|250 x 500|km}}
+  | inclination = 
+  | mass        = {{cvt|1500|kg}}
+  }}
+  {{Infobox rocket/payload
+  | location    = LEO (Epsilon 4 stage)
+  | altitude    = {{Cvt|500|km}}
+  | inclination = 
+  | mass        = {{cvt|700|kg}}
+  }}
+  {{Infobox rocket/payload
+  | location    = [[Sun-synchronous orbit|SSO]] (Epsilon 4 stage)
+  | altitude    = {{Cvt|500|km}}
+  | inclination = 
+  | mass        = {{cvt|590|kg}}
+  }}
+  {{Infobox rocket/payload
+  | location    = LEO (Epsilon S)
+  | altitude    = {{Cvt|500|km}}
+  | inclination = 
+  | mass        = {{cvt|1400|kg}}<ref name="JAXA20230707">{{cite web |title=イプシロンSロケット開発状況に関する説明会 |trans-title=Press Briefing on the development status of the Epsilon S rocket |url=https://www.jaxa.jp/projects/files/youtube/epsilon-s/epsilon-s_doc_20230707.pdf |publisher=[[JAXA]] |access-date=16 March 2024 |language=Japanese |date=7 July 2023}}</ref>
+  }}
+  {{Infobox rocket/payload
+  | location    = [[Sun-synchronous orbit|SSO]] (Epsilon S)
+  | altitude    = {{Cvt|700|km}}
+  | inclination = 
+  | mass        = {{cvt|600|kg}}<ref name="JAXA20230707" />
+  }}
+| status         = Active
+| sites          = [[Uchinoura Space Center|Uchinoura]]
+| launches       = 6
+| success        = 5
+| fail           = 1
+| partial        = 
+| first          = 14 September 2013
+| last           = 12 October 2022
+
+| stagedata      = {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = First
+  | diff         = E-X/Enhanced
+  | name         = [[SRB-A]]3
+  | thrust       = {{cvt|2271|kN}}<ref name=JAXA_jpspc>{{Cite web |url=http://www.jaxa.jp/press/2013/04/20130405_epsilon.pdf|title=イプシロンロケットの開発および準備状況|publisher=JAXA |access-date=September 16, 2013}}</ref>
+  | SI           = {{convert|284|isp|abbr=on}}
+  | propmass     = {{cvt|65.9|t|lb}}
+  | burntime     = 116 seconds
+  | fuel         = 
+}}
+  {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = First
+  | diff         = Epsilon S
+  | name         = [[SRB-A#SRB-3|SRB-3]]
+  | thrust       = {{cvt|2158|kN}}<ref name="rocket09">{{cite web|url=http://global.jaxa.jp/activity/pr/brochure/files/rocket09.pdf|title=H3 Launch Vehicle Brochure|access-date=20 September 2016|archive-date=11 February 2017|archive-url=https://web.archive.org/web/20170211023251/http://global.jaxa.jp/activity/pr/brochure/files/rocket09.pdf|url-status=live}}</ref>
+  | SI           = {{convert|283.6|isp|abbr=on}}
+  | propmass     = {{cvt|66.8|t|lb}}
+  | burntime     = 105 seconds
+  | fuel         = 
+}}
+  {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = Second
+  | diff         = E-X
+  | name         = M-34c
+  | thrust       = {{cvt|371.5|kN}}<ref name=JAXA_jpspc />
+  | SI           = {{convert|300|isp|abbr=on}}
+  | burntime     = 105 seconds
+  | fuel         = 
+}}
+{{Infobox rocket/stage
+  | type         = stage
+  | stageno      = Second
+  | diff         = Enhanced/Epsilon&nbsp;S Block&nbsp;1
+  | name         = M-35
+  | thrust       = {{cvt|445|kN}}<ref name=JAXA_jpspc />
+  | SI           = {{convert|295|isp|abbr=on}}<ref name="epsilon">{{cite journal|url=https://www.jstage.jst.go.jp/article/tastj/17/3/17_17.289/_pdf |title=Development and Flight Results of Solid Propulsion System for Enhanced Epsilon Launch Vehicle|author1=Koki KITAGAWA|author2=Shinichiro TOKUDOME|author3=Keiichi HORI|author4=Haruhito TANNO|author5=Nobuyuki NAKANO|journal=Trans. JSASS Aerospace Tech. Japan|volume=17|number=3|pages=289–294|date=2019|doi=10.2322/tastj.17.289 |bibcode=2019JSAST..17..289K |access-date=March 9, 2023|doi-access=free}}</ref>
+  | burntime     = 129 seconds<ref name="epsilon" />
+  | fuel         = 
+}}
+  {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = Second
+  | diff         = Epsilon S
+  | name         = E-21<ref name="JAXA20230707" />
+  | thrust       = {{cvt|610|kN}}<ref name="JAXA20230707" />
+  | SI           = {{convert|294.5|isp|abbr=on}}<ref name="JAXA20230707" />
+  | burntime     = 120 seconds<ref name="JAXA20230707" />
+  | fuel         = 
+}}
+  {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = Third
+  | diff         = E-X
+  | name         = KM-V2b
+  | thrust       = {{cvt|99.8|kN}}<ref name=JAXA_jpspc />
+  | SI           = {{convert|301|isp|abbr=on}}
+  | burntime     = 90 seconds
+  | fuel         = 
+}}
+{{Infobox rocket/stage
+  | type         = stage
+  | stageno      = Third
+  | diff         = Enhanced
+  | name         = KM-V2c
+  | thrust       = {{cvt|99.6|kN}}<ref name=JAXA_jpspc />
+  | SI           = {{convert|299|isp|abbr=on}}<ref name="epsilon" />
+  | propmass     = {{cvt|2.5|t|lb}}
+  | burntime     = 91 seconds<ref name="epsilon" />
+  | fuel         = 
+}}
+  {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = Third
+  | diff         = Epsilon S
+  | name         = E-31<ref name="JAXA_E31_20230609">{{cite web|url=https://www.rocket.jaxa.jp/rocket/epsilon/test/2023/230606.html |title=イプシロンSロケット第3段モータ（E-31）地上燃焼試験結果|trans-title=Results of ground test firing of 3rd stage of the Epsilon S rocket (E-31)|date=9 June 2023|access-date=16 March 2024}}</ref>
+  | thrust       = {{cvt|135|kN}}<ref name="JAXA_E31_20230609" />
+  | SI           = ~{{convert|295|isp|abbr=on}}
+  | propmass     = {{cvt|5|t|lb}}
+  | burntime     = 108 seconds<ref name="JAXA_E31_20230609" />
+  | fuel         = 
+}}
+  {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = Fourth
+  | diff         = Optional
+  | name         = PBS
+  | engines      = 
+  | thrust       = {{cvt|40.8|N}}
+  | SI           = {{convert|215|isp|abbr=on}}<ref name=JAXA_jpspc />
+  | burntime     = 1,100 seconds (maximum)
+  | fuel         = [[Hydrazine]]
+}}
+|comparable=[[Firefly Alpha]]}}
+
+The '''Epsilon Launch Vehicle''', or {{nihongo|'''Epsilon rocket'''|イプシロンロケット|''Ipushiron roketto''}} (formerly '''Advanced Solid Rocket'''), is a Japanese [[solid-fuel rocket]] designed to launch scientific [[satellite]]s. It is a follow-on project to the larger and more expensive [[M-V]] rocket which was retired in 2006. The [[JAXA|Japan Aerospace Exploration Agency]] (JAXA) began developing the Epsilon in 2007. It is capable of placing a 590&nbsp;kg payload into [[Sun-synchronous orbit]].<ref name="brochure_rocket07">{{cite web|url=http://www.jaxa.jp/projects/pr/brochure/pdf/01/rocket07.pdf |title=Epsilon Launch Vehicle|publisher=JAXA|access-date=25 January 2018}}</ref>
+
+==Vehicle description==
+===E-X===
+The development aim is to reduce the US$70 million launch cost of a M-V;<ref name=sfn-20100811>{{cite news|url=http://www.spaceflightnow.com/news/n1008/11japan/|title=Asteroid probe, rocket get nod from Japanese panel|publisher=Spaceflight Now|date=August 11, 2010|access-date=October 29, 2012}}</ref> the Epsilon costs US$38 million per launch.<ref name=sfn20130914>{{cite web|last=Clark|first=Stephen|url=http://www.spaceflightnow.com/epsilon/sprinta/130914launch/#.UjSh0cbkt8E|title=Japan's 'affordable' Epsilon rocket triumphs on first flight |publisher=Spaceflight Now|date=September 14, 2013|access-date=September 16, 2013}}</ref> Development expenditures by JAXA exceeded US$200 million.<ref name=sfn20130914 />
+
+To reduce the cost per launch the Epsilon uses the existing [[SRB-A3]], a [[solid rocket booster]] on the [[H-IIA]] rocket, as its first stage. Existing M-V upper stages will be used for the second and third stages, with an optional fourth stage available for launches to higher orbits. The [[J-I]] rocket, which was developed during the 1990s but abandoned after just one launch, used a similar design concept, with an [[H-II]] booster and [[Mu (rocket family)|Mu-3S-II]] upper stages.<ref>{{cite web|url=http://www.jaxa.jp/projects/rockets/j1/index_e.html|title=J-I Launch Vehicle|date=2007|publisher=Japan Aerospace Exploration Agency|access-date=11 July 2015|archive-date=18 August 2012|archive-url=https://web.archive.org/web/20120818072733/http://www.jaxa.jp/projects/rockets/j1/index_e.html}}</ref>
+
+The Epsilon is expected to have a shorter launch preparation time than its predecessors;<ref name=JAXA_overview>{{cite web|url=http://www.jaxa.jp/projects/rockets/epsilon/index_e.html|title=Epsilon launch vehicle|publisher=JAXA|access-date=October 29, 2012|archive-date=21 January 2013|archive-url=https://web.archive.org/web/20130121050940/http://www.jaxa.jp/projects/rockets/epsilon/index_e.html}}</ref><ref name=asr-evolution>{{cite journal|url=https://archive.ists.or.jp/upload_pdf/2009-g-18.pdf|title=Advanced Solid Rocket Launcher and its Evolution |author1=Yasuhiro Morita|author2=Takayuki Imoto|author3=Hiroto Habu|author4=Hirohito Ohtsuka|author5=Keiichi Hori|author6=Takemasa Koreki|author7=Apollo Fukuchi|author8=Yasuyuki Uekusa|author9=Ryojiro Akiba |date=July 10, 2009|journal=27th International Symposium on Space Technology and Science}}</ref><ref name=asr-facility>{{cite journal |url=https://archive.ists.or.jp/upload_pdf/2009-g-21.pdf|title=A minimized facility concept of the Advanced Solid Rocket launch operation|author1=Kazuyuki Miho|author2=Toshiaki Hara|author3=Satoshi Arakawa|author4=Yasuo Kitai|author5=Masao Yamanishi|date=July 10, 2009|journal=27th International Symposium on Space Technology and Science}}</ref> a function called "mobile launch control" greatly shortens the launch preparation time, and needs only eight people at the launch site,<ref>{{cite journal | last1=Zhao | first1=Long | last2=Xin | first2=Chao-Jun | last3=Shi | first3=Mei-Ling | last4=Yang | first4=Chen | last5=Wang | first5=Huai-Peng | title=Current Status of Research on Space Emergency Launch | journal=Journal of Physics: Conference Series| volume=1510 | issue=1 | date=1 March 2020 | issn=1742-6588 | doi=10.1088/1742-6596/1510/1/012023|doi-access=free|url=https://www.researchgate.net/publication/341570912 | article-number=012023| bibcode=2020JPhCS1510a2023Z }} See figure 6</ref> compared with 150 people for earlier systems.<ref>{{cite web|url=http://www.ibtimes.co.uk/articles/506050/20130914/japan-rocket-blast-computer-controlled-epsilon.htm|url-status=live|archive-url=https://web.archive.org/web/20130923001416/http://www.ibtimes.co.uk/articles/506050/20130914/japan-rocket-blast-computer-controlled-epsilon.htm|archive-date=23 September 2013|last=Keating|first=Fiona|title=Japan's Laptop-Controlled Space Rocket Blasts Off (video)|work=International Business Times|date=14 September 2013 }}</ref>
+
+The rocket has a mass of {{cvt|91|t}} and is {{cvt|24.4|m}} tall and {{cvt|2.5|m}} in diameter.<ref name=jt-20121109>{{cite news|url=http://www.japantimes.co.jp/text/nn20121109a9.html|title=JAXA readies small rocket to break cost, use barriers|newspaper=Japan Times|date=November 9, 2012|access-date=December 2, 2012}}</ref><ref>[http://www.spaceflight101.com/epsilon-launch-vehicle-information.html Epsilon Launch Vehicle Information]</ref>
+
+===Enhanced Epsilon===
+After the successful launch of the Epsilon first flight (demonstration flight), the improvement plan was decided to handle the planned payloads ([[Arase (satellite)|ERG]] and [[ASNARO-2]]).<ref name="jaxa20141030">{{cite web|url=http://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu2/059/shiryo/__icsFiles/afieldfile/2014/11/10/1353006_2.pdf|title=強化型イプシロンロケット プロジェクト移行審査の結果について |date=October 30, 2014|access-date=July 9, 2015}}</ref>
+
+Requirements for the improvement:<ref name="jaxa20141030" />
+* Apogee ≧ 28700&nbsp;km (summer launch), ≧ 31100&nbsp;km (winter launch) of a 365&nbsp;kg payload
+* Sun-synchronous orbit (500&nbsp;km) of a ≧ 590&nbsp;kg payload
+* Larger fairing
+
+Planned characteristics:<ref name="jaxa20141030" />
+* Height: 26.0 m
+* Diameter: 2.5 m
+* Mass: 95.1 t (Standard) / 95.4 t (Optional 4th stage (Post Boost Stage))
+
+Catalog performance according to [[IHI Aerospace]]:<ref name=iacatalog>{{cite web|url=https://www.ihi.co.jp/ia/en/download/i/IHI_Epsilon.pdf|title=EPSILON a solid propellant launch vehicle for new age |publisher=IHI Aerospace|access-date=25 January 2018|archive-url=https://web.archive.org/web/20180125193622/https://www.ihi.co.jp/ia/en/download/i/IHI_Epsilon.pdf|archive-date=25 January 2018}}</ref>
+* Low Earth orbit 250&nbsp;km × 500&nbsp;km for 1.5 t
+* Sun-synchronous orbit 500&nbsp;km × 500&nbsp;km for 0.6 t
+
+Final characteristics:<ref name="brochure_rocket07" /><ref name="jaxa20161124">{{cite web|url=http://fanfun.jaxa.jp/jaxatv/files/20161124_epsilon.pdf|script-title=ja:イプシロンロケットについて|publisher=JAXA |language=ja|date=24 November 2016|access-date=25 January 2018}}</ref>
+* Height: 26.0 m
+* Diameter: 2.6 m (max), 2.5 m (fairing)
+* Mass: 95.4 t (standard) / 95.7 t (optional)
+
+=== Epsilon S Block 1===
+The Epsilon rocket's first stage has a common design with the [[SRB-A]]3, the [[solid rocket booster]] of [[H-IIA]]/[[H-IIB|B]]. As the H-IIA family has retired in 2025, continuing the production of SRB-A3 solely for Epsilon would lead to a significant rise in production cost.<ref>{{cite news |last=Torishima |first=Shinya |date=September 18, 2015 |title=イプシロン成功の鍵は「商業打ち上げ」 |url=https://news.mynavi.jp/techplus/article/epsilon_new-3/ |language=ja |newspaper=Mynavi News |access-date=2026-03-03}}</ref> Thus a new Epsilon variant, the '''Epsilon&nbsp;S Block&nbsp;1''' which incorporates commonized parts with the [[H3 (rocket)|H3]], the H-IIA's successor, has been in development. The Epsilon&nbsp;S Block&nbsp;1's first stage will have a common design with [[SRB-3]], the H3's solid rocket booster.
+
+Major changes from Enhanced Epsilon to Epsilon&nbsp;S Block&nbsp;1 are:<ref name="20200612-1-2_j" />
+* The first stage is based on SRB-3, the strap-on solid rocket booster of H3.
+* The third stage designated the E-31 is a new design, whereas Enhanced Epsilon's third stage was based on the M-V's third stage. New third stage is three-axis stabilized, whereas Epsilon's third stage was spin-stabilized. Also the third stage is outside the fairing, whereas Enhanced Epsilon's fairing covered the third stage.
+* The Epsilon&nbsp;S Block&nbsp;1's fourth stage, the Post Boost Stage (PBS) is mandatory, whereas Enhanced Epsilon's PBS was optional.
+* Epsilon&nbsp;S Block&nbsp;1's second stage, the M-35a will have the same performance as Enhanced Epsilon's M-35, but with changes in propellant and insulation.<ref name="uchukai102" />
+
+In June 2023, a ground test of the E-31 was conducted at JAXA's [[Noshiro Rocket Testing Center]].<ref>{{cite web |url=https://www.rocket.jaxa.jp/rocket/epsilon/test/2023/230606.html |title=イプシロンSロケット第3段モータ (E-31) 地上燃焼試験結果 |publisher=[[JAXA]] |date=June 9, 2023 |access-date=2026-03-03 |language=ja}}</ref> Ground testing of the M-35a is scheduled to be conducted in 2026 at the [[Tanegashima Space Center]].<ref name="uchukai102" />
+
+===Epsilon S===
+In order to further increase the payload capacity of Epsilon, the Epsilon&nbsp;S Block&nbsp;1's second stage M-35a is planned to be replaced with a larger solid-rocket motor designated E-21.<ref name="uchukai102" />
+
+Initially, the E-21 was to be introduced simultaniously with the SRB-3 first stage and E-31 third stage. However, on 14 July 2023, a test firing of the E-21 failed.<ref>{{Cite web |title=Japanese space agency's Epsilon small rocket engine explodes in test |url=https://english.kyodonews.net/news/2023/07/ddbdbcf86427-japanese-space-agencys-epsilon-small-rocket-engine-explodes-in-test.html |access-date=2024-11-26 |website=Kyodo News+}}</ref> The root cause was determined to be the "melting and scattering of a metal part from the ignition device", which damaged the propellant and insulation.<ref>{{Cite web |date=2023-12-13 |title=JAXA Identifies Cause of Explosion during Rocket Engine Test |url=https://japannews.yomiuri.co.jp/science-nature/science/20231213-155452/ |access-date=2024-11-26 |website=japannews.yomiuri.co.jp |language=en}}</ref> Corrective measures were implemented and the rocket motor was tested again on 26 November 26 2024; however, the second test also resulted in a failure 49 seconds after ignition.<ref>{{Cite news |last=Yamaguchi |first=Mari |date=November 26, 2024 |title=The engine of Japan's flagship new small rocket explodes during a test for a second time |url=https://apnews.com/article/japan-rocket-engine-fire-explosion-c58b6bd86941f916bb5fb873c645c519 |work=[[AP News]]}}</ref><ref>{{cite news |last1=Sasaki |first1=Ryo |title=Space agency halts Epsilon rocket test after 'boom,' fireball |url=https://www.asahi.com/ajw/articles/15524097 |work=[[The Asahi Shimbun]] |date=26 November 2024}}</ref><ref>{{cite news |last1=Smith |first1=Marcia |title=Japan's Epsilon S Rocket Suffers Another Setback |url=https://spacepolicyonline.com/news/japans-epsilon-s-rocket-suffers-another-setback/ |work=SpacePolicyOnline.com |date=27 November 2024}}</ref>
+
+In July 2025, [[NHK]] reported that JAXA was reviewing its development plans for the Epsilon S. In order to move up plans for a return to flight, the decision was made to defer planned improvements to the second stage and revert to using the proven, existing design of Enhanced Epsilon. While this would entail performance being lower than originally planned, it could enable a launch as early as late 2026.<ref>{{cite news |title=「イプシロンS」ロケットの2段目 従来型で早期実現目指す方針 |url=https://www3.nhk.or.jp/news/html/20250716/k10014864661000.html |work=NHK News |date=16 July 2025 |language=ja-JP}}</ref>
+
+==Launch statistics==
+===Launch outcomes===
+{{ #invoke:Chart | bar chart
+| float   = center
+| width   = 420
+| height  = 320
+| stack   = 1
+| group 1 = 0:0:0:0:0:0:0:0:0:1 <!-- Failure -->
+| group 2 = 0:0:0:0:0:0:0:0:0:0 <!-- Partial -->
+| group 3 = 1:0:0:1:0:1:1:0:1:0 <!-- Success -->
+| group 4 = 0:0:0:0:0:0:0:0:0:0 <!-- Planned -->
+| colors       = FireBrick: Orange: ForestGreen: LightBlue
+| group names  = Failure: Partial failure: Success: Planned
+| x legends    = 2013: '14: '15: '16: '17: '18: '19: 2020: '21: '22
+| y tick marks = 1
+}}
+
+==Launch history==
+Epsilon launch vehicles are launched from a pad at the [[Uchinoura Space Center]] previously used by [[Mu (rocket family)|Mu]] rockets. The first flight, carrying the [[SPRINT-A]] [[scientific satellite]], lifted off at 05:00 [[Coordinated Universal Time|UTC]] (14:00 JST) on 14 September 2013. The launch was conducted at a cost of US$38 million.<ref>{{cite web |url=http://ajw.asahi.com/article/behind_news/social_affairs/AJ201309140070|title=Epsilon rocket all aces this time|publisher=Asahi Shimbun|access-date=September 14, 2013|archive-url=https://web.archive.org/web/20130923012212/http://ajw.asahi.com/article/behind_news/social_affairs/AJ201309140070|archive-date=September 23, 2013}}</ref>
+
+On 27 August 2013, the first planned launch of the launch vehicle had to be aborted 19 seconds before liftoff because of a botched data transmission. A ground-based computer had tried to receive data from the launch vehicle 0.07 seconds before the information was actually transmitted.<ref>{{cite web|url=http://www.japantimes.co.jp/news/2013/09/09/national/launch-rehearsed-for-new-rocket/#.UjRVfRb1s08|title=Launch rehearsed for new rocket|newspaper=Japan Times|date=9 September 2013 |access-date=September 14, 2013}}</ref>
+
+The initial version of Epsilon, E-X had a payload capacity to low Earth orbit of up to 500 kilograms,<ref name=JAXA-interview>{{cite web|url=http://www.jaxa.jp/article/interview/vol58/index_e.html|title=Interview: Yasuhiro Morita, Project Manager, Epsilon Launch Vehicle|publisher=JAXA|access-date=October 29, 2012|archive-date=23 November 2012|archive-url=https://web.archive.org/web/20121123052200/http://www.jaxa.jp/article/interview/vol58/index_e.html}}</ref><ref name=sfn-20121105>{{cite news|url=http://spaceflightnow.com/news/n1211/05epsilon/|title=Japan schedules launch of innovative Epsilon rocket|author=Stephen Clark|publisher=Spaceflight Now|date=November 5, 2012|access-date=November 8, 2012}}</ref> with the Enhanced Epsilon expected to be able to place {{cvt|1200|kg}} into a {{cvt|250|by|500|km}} orbit, or {{cvt|700|kg}} to a circular orbit at {{cvt|500|km}} with the aid of a [[hydrazine]] fueled stage.<ref name=sfn20130914 />
+[[File:Epsilon Launch Vehicle Model.jpg|thumb|423x423px|Mockup of Epsilon]]
+
+{| class="wikitable plainrowheaders"
+|-
+! scope="col" | Flight No.
+! scope="col" | Date / time ([[Coordinated Universal Time|UTC]])
+! scope="col" | Configuration
+
+! scope="col" | Payload
+! scope="col" | Payload mass
+! scope="col" | Orbit
+! scope="col" | Customer
+! scope="col" | Outcome
+|-
+! rowspan=2 | 1
+| 14 September 2013<br />05:00:00
+| E-X, 4&nbsp;stage<ref name=JAXA-launch1>{{cite web|url=http://www.jaxa.jp/press/2013/09/20130914_epsilon_e.html|title=Launch Result of Epsilon-1 with SPRINT-A aboard|publisher=JAXA|date=14 September 2013|access-date=18 September 2013|archive-date=7 April 2014|archive-url=https://web.archive.org/web/20140407064419/http://www.jaxa.jp/press/2013/09/20130914_epsilon_e.html}}</ref>
+
+| [[Hisaki (satellite)|SPRINT-A]] (HISAKI)
+| 340 kg
+| [[Low Earth orbit|LEO]]
+| [[JAXA]]
+| {{Success}}
+|-
+| colspan="8" | Demonstration Flight
+|-
+! rowspan=2 | 2
+| 20 December 2016<br />11:00:00<ref name="jaxa1220">{{cite web|url=http://global.jaxa.jp/press/2016/12/20161220_epsilon2.html|title=Success of Epsilon-2 Launch with ERG Aboard|publisher=JAXA|date=December 20, 2016|access-date=December 20, 2016}}</ref>
+| Enhanced, 3&nbsp;stage
+
+| [[Arase (satellite)|ERG]] (ARASE)
+| 350&nbsp;kg<ref>{{cite news|url=http://global.jaxa.jp/projects/sat/erg/|title=Exploration of energization and Radiation in Geospace (ERG)|publisher=JAXA|access-date=2016-12-20}}</ref>
+| [[Geocentric orbit|Geocentric]]
+| [[JAXA]]
+| {{Success}}
+|-
+| colspan="8" |
+|-
+|-
+! rowspan=2 | 3
+| 17 January 2018<br />21:06:11<ref name="NHKWORLDENAsnaro2">{{cite news|title=JAXA launches Epsilon-3 rocket|url=https://www3.nhk.or.jp/nhkworld/en/news/20180118_08/|access-date=17 January 2018|agency=NHK World |issue=17 January 2018|archive-url=https://web.archive.org/web/20180118064647/https://www3.nhk.or.jp/nhkworld/en/news/20180118_08/|archive-date=January 18, 2018}}</ref>
+| Enhanced, 4&nbsp;stage<ref name="spaceflight101asnaro">{{cite news|url=http://spaceflight101.com/asnaro-2/epsilon-3-launches-asnaro-2/|title=Pre-Dawn Epsilon Liftoff Sends Japanese Radar-Imaging Satellite into Orbit|publisher=Spaceflight101|access-date=17 January 2018|archive-date=18 January 2018|archive-url=https://web.archive.org/web/20180118064701/http://spaceflight101.com/asnaro-2/epsilon-3-launches-asnaro-2/|url-status=dead}}</ref>
+
+| [[Japan Space Systems#ASNARO missions|ASNARO-2]]
+| 570 kg
+| [[Sun-synchronous orbit|SSO]]
+| [[Japan Space Systems]]
+| {{Success}}
+|-
+| colspan="8" |
+|-
+! rowspan=2 | 4
+| 18 January 2019<br />00:50:20<ref>{{cite web|url=https://news.biglobe.ne.jp/topics/domestic/0118/16235.html|title=Epsilon 4 launched by JAXA|date=18 January 2019|access-date=18 January 2019}}</ref>
+| Enhanced, 4&nbsp;stage
+
+| [[RAPIS-1]]<br />[[MicroDragon]]<br />[[RISESAT]]<br />[[ALE-1]]<br />[[OrigamiSat-1]]<br />[[AOBA-VELOX-IV]]<br />[[NEXUS (satellite)|NEXUS]]
+| 200 kg
+| SSO
+| [[JAXA]]
+| {{Success}}
+|-
+| colspan="8" | [[Innovative Satellite Technology Demonstration-1]]; component demonstration and technology validation.<ref>{{cite web|url=http://www.kenkai.jaxa.jp/research/innovative/demotheme.html|title=革新的衛星技術実証1号機に搭載する実証テーマ候補|publisher=JAXA|access-date=2018-01-19|language=ja}}</ref> A new [[Guidance, navigation, and control|Guidance and Control]] system was developed for multiple payload deployment capability.<ref>{{cite conference |url=https://www.eucass.eu/doi/EUCASS2019-0370.pdf |title=The Epsilon Guidance and Control System Contributing to the High Accuracy Injection into the Orbit of the Flights |last1=Tomita |first1=Daiki |last2=Izumi |first2=Hitomi |last3=Tanaka |first3=Kensaku |last4=Noguchi |first4=Yuichi |last5=Yagi |first5=Kazuhiro |last6=Imoto |first6=Takayuki |date=1 July 2019 |publisher=European Conference for AeroSpace Sciences |book-title= |pages= |location=[[Madrid]], [[Spain]] |conference=8th European Conference for Aeronautics and Space Sciences |doi=10.13009/EUCASS2019-370 |access-date=3 March 2026}}</ref>
+|-
+! rowspan=2 | 5
+| 9 November 2021<br />00:55:16<ref>{{cite web|url=https://spaceflightnow.com/launch-schedule/|title=Launch Schedule|publisher=Spaceflight Now|date=30 October 2021|access-date=31 October 2021}}</ref><ref>{{cite web|url=https://www.kenkai.jaxa.jp/kakushin/kakushin02.html|title=革新的衛星技術実証２号機|trans-title=Innovative Satellite Technology Demonstration No. 2|publisher=JAXA|date=June 2021|access-date=August 20, 2021|language=ja}}</ref>
+| Enhanced, 4&nbsp;stage
+
+| [[RAISE-2]]<br />[[HIBARI (satellite)|HIBARI]]<br />[[Z-Sat]]<br />[[DRUMS]]<br />[[TeikyoSat-4]]<br />[[ASTERISC]]<br />[[ARICA]]<br />[[NanoDragon]]<br />[[KOSEN-1]]
+| 110 kg
+| SSO
+| [[JAXA]]
+| {{Success}}
+|-
+| colspan="8" | [[Innovative Satellite Technology Demonstration-2]].
+|-
+! rowspan=2 | 6
+| 12 October 2022 <br />00:50:00<ref name=":0">{{cite web|url=https://www.nasaspaceflight.com/2022/10/epsilon-raise-3/|title=Epsilon launched by JAXA|date=12 October 2022|access-date=12 October 2022}}</ref>
+| Enhanced, 4&nbsp;stage
+
+| [[RAISE-3]]<br />QPS-SAR 3<br />QPS-SAR 4<br />[[MAGNARO]]<br />[[Mitsuba (satellite)|MITSUBA]]<br />[[KOSEN-2]]<br />[[WASEDA-SAT-ZERO]]<br />FSI-SAT
+| 110 kg
+| SSO
+| [[JAXA]], [[iQPS]]
+| {{Failure}}
+|-
+| colspan="8" | RAISE-3 and the six [[CubeSat]]s were part of [[Innovative Satellite Technology Demonstration-3]]. QPS-SAR 3/4 were Epsilon's first commercial satellites launch contracts. Vehicle was destroyed by [[Range safety|flight termination system]] shortly after second stage cutoff due to an [[Spacecraft attitude control|attitude control]] fault.<ref name=":0" /><ref name=sfn-20221018>{{cite news |url=https://spaceflightnow.com/2022/10/18/failure-of-japans-epsilon-rocket-blamed-on-attitude-control-system/ |title=Failure of Japan's Epsilon rocket blamed on attitude control system |last=Clark |first=Stephen |publisher=Spaceflight Now |date=18 October 2022 |access-date=23 October 2022}}</ref> A report regarding the cause has been published and is available for viewing, although it is in Japanese.<ref>{{Cite web |last=宇宙航空研究開発機構 |first=国立研究開発法人 |date=2023-05-19 |title=Report on the investigation into the cause of the launch failure of Epsilon Rocket 6. |url=https://www.jaxa.jp/hq-disclosure/epsilon-6/files/Epsilon-6_report_01.pdf |access-date=2024-03-13}}</ref>
+|}
+
+== Planned launches ==
+{| class="wikitable plainrowheaders"
+! scope="col" | Launch ([[Coordinated Universal Time|UTC]])
+! scope="col" | Configuration
+! scope="col" | Payload
+! scope="col" | Orbit
+! scope="col" | Customer
+|-
+| JFY2026<ref name="jaxa20261016">{{cite web |url=https://www.mext.go.jp/content/20261016-mxt_uchukai01-000052509_0002.pdf |language=Japanese |script-title=ja:イプシロンSロケットの開発状況について |publisher=Ministry of Education, Culture, Sports, Science and Technology |author=JAXA |date=16 October 2026 |access-date=28 October 2026}}</ref>
+| Epsilon&nbsp;S Block&nbsp;1
+| Performance evaluation payload
+| [[Sun-synchronous orbit|SSO]]
+| [[JAXA]]
+|-
+| TBD
+| Epsilon&nbsp;S Block&nbsp;1
+| LIDAR Altimeter Satellite<ref name="uchukai102" />
+| [[Sun-synchronous orbit|SSO]]
+| [[JAXA]]
+|-
+| TBD
+| Epsilon&nbsp;S Block&nbsp;1
+| TBD (JAXA-STEPS rideshare)<ref name="uchukai102" />
+| TBD
+| [[JAXA]]
+|-
+| TBD
+| Epsilon&nbsp;S Block&nbsp;1
+| [[LOTUSat-1]]<ref>{{cite web|url=https://www.jaxa.jp/press/2020/06/20200612-1-1_j.html|language=ja|script-title=ja:ベトナム向け地球観測衛星「LOTUSat-1」のイプシロンロケットによる打上げ受託について|publisher=JAXA |date=12 June 2020|access-date=13 June 2020}}</ref>
+| [[Sun-synchronous orbit|SSO]]
+| [[Vietnam National Space Center|VNSC]]
+|-
+| July 2028<ref>{{cite conference |last=Shimizu |first=Toshifumi |url=https://agu.confex.com/agu/fm23/meetingapp.cgi/Paper/1295860 |title=SH54A-03 The SOLAR-C EUVST mission: Coronal physics advanced by novel EUV spectroscopy |conference=[[American Geophysical Union|AGU23]] |date=15 December 2023 |access-date=26 December 2023}}</ref>
+| Epsilon&nbsp;S
+| [[Solar-C]]<ref>{{cite press release|url=https://www.nasa.gov/press-release/nasa-approves-heliophysics-missions-to-explore-sun-earth-s-aurora|title=NASA Approves Heliophysics Missions to Explore Sun, Earth's Aurora|publisher=NASA|date=December 29, 2020|access-date=December 30, 2020}} {{PD-notice}}</ref><ref>{{cite web|url=https://solar-c.nao.ac.jp/en/instruments.html|title=Instruments {{!}} Next-generation solar-observing satellite Solar-C_EUVST|publisher=NAOJ|access-date=December 30, 2020}}</ref>
+| [[Sun-synchronous orbit|SSO]]
+| [[JAXA]]
+|-
+| November 2028<ref>{{cite conference |url=https://digitalcommons.usu.edu/smallsat/2025/E-S6-2025/4/ |title=Outer Planet Exploration by Novel and Small Spacecraft: JAXA’s OPENS Program Concept and Its First Mission OPENS-0 |last1=Funase |first1=Ryu |last2=Ozaki |first2=Naoya |last3=Yano |first3=Hajime |date=August 2025 |publisher=[[Utah State University]] |book-title= |pages= |location=[[Logan, Utah]] |conference=39th Annual Small Satellite Conference |access-date=3 March 2026}}</ref>
+| Epsilon&nbsp;S with Kick Stage<ref>{{cite web |url=https://www8.cao.go.jp/space/comittee/27-kagaku/kagaku-dai67/siryou1.pdf |title=宇宙科学・探査ミッションの進捗状況について |publisher=[[Cabinet Office (Japan)|Cabinet Office of Japan]] |date=August 6, 2025 |access-date=2026-03-03 |language=ja}}</ref>
+| OPENS-0
+| TBD
+| [[JAXA]]
+|-
+| 2032<ref name="cao-fy07" />
+| Epsilon&nbsp;S
+| JASMINE<ref>{{cite magazine|url=https://www.nao.ac.jp/contents/naoj-news/data/nao_news_0332.pdf|title=JASMINE（赤外線位置天文観測衛星）で拓く天の川中心核と地球型惑星の探査|trans-title=JASMINE (Infrared Astrometry Satellite) will pioneer the exploration of the Milky Way's core and terrestrial planets|page=6|magazine=NAOJ News|issue=332|publisher=National Astronomical Observatory of Japan|date=March 1, 2021|access-date=April 29, 2021|language=ja|issn=0915-8863}}</ref>
+| [[Sun-synchronous orbit|SSO]]
+| [[JAXA]]
+|}
+
+Sources: [[Cabinet Office (Japan)|Cabinet Office of Japan]]<ref name="cao-fy07">{{cite web |url=https://www8.cao.go.jp/space/plan/plan2/kaitei_fy07/kaitei_fy0712.pdf |title=宇宙基本計画工程表 (令和7年度改訂) |trans-title=Basic Plan on Space Policy (2025 Revision) |publisher=[[Cabinet Office (Japan)|Cabinet Office]] |page=49 |date=December 23, 2025 |access-date=2026-03-03 |language=ja}}</ref>
+
+==Internet data leak==
+In November 2012, JAXA reported that there had been a possible leak of rocket data due to a computer virus. JAXA had previously been a victim of cyber-attacks, possibly for [[espionage]] purposes.<ref name=threg-20121130>{{cite news|url=https://www.theregister.com/security/2012/11/30/malware-slurps-rocket-data-from-japanese-space-agency/660537|title=Malware slurps rocket data from Japanese space agency|author=Iain Thomson|newspaper=The Register|date=November 30, 2012 |access-date=December 2, 2012}}</ref> Solid-fuel rocket data potentially has military value,<ref name=threg-20121130 /> and Epsilon is considered as potentially adaptable to an [[intercontinental ballistic missile]].<ref>{{cite news|url=http://www.nationaljournal.com/global-security-newswire/japan-s-new-military-buildup-seen-as-response-to-north-korea-china-20130823|title=Japan's New Military Buildup Seen as Response to North Korea, China|newspaper=National Journal|date=23 August 2013|access-date=24 September 2013}}</ref> The Japan Aerospace Exploration Agency removed the infected computer from its network, and said its [[M-V]] rocket and [[H-IIA]] and [[H-IIB]] rockets may have been compromised.<ref>{{cite news|url=http://www.3news.co.nz/Japans-space-agency-probes-possible-data-leak/tabid/1160/articleID/278923/Default.aspx
+|publisher=3 News NZ|title=Virus hits Japan space programme|date=December 3, 2012|access-date= December 2, 2012|archive-url=https://web.archive.org/web/20130922235440/http://www.3news.co.nz/Japans-space-agency-probes-possible-data-leak/tabid/1160/articleID/278923/Default.aspx|archive-date=September 22, 2013}}</ref>
+
+==See also==
+{{Portal|Spaceflight}}
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+
+==References==
+{{Reflist|refs=
+
+<ref name="20200612-1-2_j">{{cite web|url=https://www.jaxa.jp/press/2020/06/20200612-1-2_j.html|language=ja|script-title=ja:「イプシロンSロケットの開発及び打上げ輸送サービス事業の実施に関する基本協定」の締結について |publisher=JAXA|date=12 June 2020|access-date=13 June 2020}}</ref>
+}}
+
+== External links ==
+{{Commons category|Epsilon (space launch vehicle)}}
+* [http://global.jaxa.jp/projects/rockets/epsilon/ Epsilon launch vehicle], JAXA
+* [http://www.oreilly.co.jp/special/epsilon/  Epsilon Photobook "EPSILON THE ROCKET"]
+* {{YouTube|id=JjZLTQev6Vs|title=イプシロンロケット2号機/The Second Epsilon Launch Vehicle}}
+* [https://www.ihi.co.jp/ia/en/products/space/epsilon/index.html Epsilon Launch Vehicle], IHI Aerospace
+
+{{Expendable launch systems}}
+{{Japanese launch systems}}
+
+[[Category:2013 in spaceflight]]
+[[Category:Solid-fuel rockets]]
+[[Category:Space launch vehicles of Japan]]
+[[Category:Vehicles introduced in 2013]]
+[[Category:Expendable space launch systems]]

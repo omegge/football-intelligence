@@ -1,0 +1,761 @@
+{{Short description|Partially reusable super-heavy-lift launch vehicle by SpaceX}}
+{{Use American English|date=February 2021}}
+{{Use mdy dates|date=July 2025}}
+{{Infobox rocket
+| name           = Falcon Heavy
+| logo           = Falcon Heavy logo.svg
+| logo_upright   = 0.5
+| image          = Roman Space Telescope launch - FH focus.jpg
+| caption        = Launch of [[NASA]]'s [[Nancy Grace Roman Space Telescope]] on Falcon Heavy as the agency's latest [[NASA large strategic science missions|flagship mission]]
+
+| function       = [[Super heavy-lift launch vehicle]]{{efn|If the boosters and center core are recovered, it only qualifies as a [[heavy-lift launch vehicle]].}}
+| manufacturer   = [[SpaceX]]
+| country-origin = [[United States]]
+| cpl = {{idp|
+* Reusable: US$97 million (2022)<ref name=spacex-capabilities>{{cite web|url=https://www.spacex.com/media/Capabilities%26Services.pdf|title=Capabilities & Services|publisher=SpaceX|year=2022|access-date=March 22, 2022|archive-url=https://web.archive.org/web/20220322170331/https://www.spacex.com/media/Capabilities%26Services.pdf|archive-date=March 22, 2022|url-status=dead}}</ref>
+* Expendable: US$150 million (2017)<ref name=cnbc-20180212>{{cite news|url=https://www.cnbc.com/2018/02/12/elon-musk-spacex-falcon-heavy-costs-150-million-at-most.html |title=Elon Musk says the new SpaceX Falcon Heavy rocket crushes its competition on cost|first=Michael|last=Sheetz|publisher=CNBC|date=February 12, 2018|access-date=May 24, 2018|archive-url=https://web.archive.org/web/20180703075838/https://www.cnbc.com/2018/02/12/elon-musk-spacex-falcon-heavy-costs-150-million-at-most.html|archive-date=July 3, 2018|url-status=live}}</ref>
+}}
+| height         = {{convert|229.6|ft|m|order=flip|abbr=on|sigfig=3}}<ref name="sxfh">{{cite web|title=Falcon Heavy|url=https://www.spacex.com/vehicles/falcon-heavy/|publisher=SpaceX|access-date=April 22, 2023|archive-date=April 30, 2023|archive-url=https://web.archive.org/web/20230430094111/https://www.spacex.com/vehicles/falcon-heavy/|url-status=live}}</ref>
+| diameter       = {{cvt|3.7|m}} (each booster)
+| width          = {{cvt|12.2|m}}
+| mass           = {{cvt|1420000|kg}}
+| stages         = 2.5
+
+|capacities = {{Infobox rocket/payload
+  | location     = [[low Earth orbit|LEO]]
+  | inclination  = 28.5°
+  | mass         = {{ubli
+  |{{cvt|63800|kg}} when fully expended<ref name="sxfh"/>{{efn|Theoretical, would need a custom payload adapter}}
+  |{{cvt|57000|kg}} with boosters recovered{{Citation needed|date=December 2024}}
+  |<{{cvt|50000|kg}} with boosters and core recovered{{Citation needed|date=December 2024}}
+  }}
+  }}
+  {{Infobox rocket/payload
+  | location     = [[geosynchronous transfer orbit|GTO]]
+  | inclination  = 27.0°
+  | kilos        = {{cvt|26700|kg}}<ref name="sxfh"/>
+  }}
+  {{Infobox rocket/payload
+  | location     = [[Mars transfer orbit|Mars]]
+  | kilos        = {{cvt|16800|kg}}<ref name="sxfh"/>
+  }}
+| derived_from   = [[Falcon 9]]
+| payloads      = {{flatlist|
+<!--Per infobox instuctions, this is intended to be a list of *notable* payloads, not *all* payloads.-->
+* [[Arabsat-6A]]
+* [[Boeing X-37B]]
+* [[EchoStar XXIV]]
+* ''[[Europa Clipper]]''
+* [[GOES-19]]
+* ''[[Psyche (spacecraft)|Psyche]]''
+* [[ViaSat-3]]
+}}
+| comparable     = {{flatlist|
+* [[Delta IV Heavy]]
+* [[New Glenn]]
+* [[Next Generation Launch Vehicle|NGLV]]
+* [[Vulcan Centaur]]
+}}
+| status         = Active
+|sites           = {{plainlist|
+* [[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+* ''[[Vandenberg Air Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 6|SLC-6]] (future)''
+}}
+| launches       = 14
+| success        = 14
+| landings       = {{idp|
+*Cores: 1 / 3 attempts{{efn|Later lost at sea}}
+*Boosters: 24 / 24 attempts
+}} <!-- UPDATE after each launch -->
+| first          = February 6, 2018 ([[Falcon Heavy test flight|test flight]])
+| last           = October 2, 2026 (NROL-97)
+
+|stagedata = {{Infobox rocket/stage
+  | type         = booster
+  | number       = 2
+  | engines      = 9 × [[SpaceX Merlin|Merlin 1D]] per booster<ref name="sxfh"/>
+  | thrust       =  {{plainlist|
+* {{Abbr|SL|at sea level}}: {{cvt|7600|kN}} each
+* {{Abbr|vac|in vacuum}}: {{cvt|8200|kN}} each
+}}
+  | total        = {{plainlist|
+* {{Abbr|SL|at sea level}}: {{cvt|15200|kN}}
+* {{Abbr|vac|in vacuum}}: {{cvt|16400|kN}}
+}}
+  | SI           = {{plainlist|
+* {{Abbr|SL|at sea level}}: {{cvt|282|isp|km/s}}<ref>{{cite web |title=Falcon 9|work=SpaceX |url=http://www.spacex.com/falcon9|access-date=September 29, 2013|archive-url=https://web.archive.org/web/20130501002858/http://www.spacex.com/falcon9|archive-date=May 1, 2013|date=November 16, 2012 |author1=Spacexcmsadmin }}</ref>
+* {{Abbr|vac|in vacuum}}: {{cvt|311|isp|km/s}}<ref name=msF9Study>{{cite web|last1=Ahmad |first1= Taseer|last2=Ammar |first2= Ahmed|last3=Kamara |first3= Ahmed|last4=Lim |first4= Gabriel|last5=Magowan |first5= Caitlin|last6=Todorova |first6= Blaga|last7=Tse |first7= Yee Cheung|last8=White |first8= Tom |title=The Mars Society Inspiration Mars International Student Design Competition|url=http://members.marssociety.org/inspiration-mars/honorablementions/Spectre%20Mars_UnivOfGlasgow.pdf |website=Mars Society|access-date=October 24, 2015|archive-url=https://web.archive.org/web/20160304045404/http://members.marssociety.org/inspiration-mars/honorablementions/Spectre%20Mars_UnivOfGlasgow.pdf |archive-date=March 4, 2016|url-status=live}}</ref>}}
+  | burntime     = 154.3 seconds
+  | fuel         = [[LOX]] / [[RP-1]]
+  }}
+  {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = First
+  | engines      = 9 × [[SpaceX Merlin|Merlin 1D]]<ref name="sxfh"/>
+  | thrust       = {{plainlist|
+* {{Abbr|SL|at sea level}}: {{cvt|7600|kN}}
+* {{Abbr|vac|in vacuum}}: {{cvt|8200|kN}}
+}}
+  | SI           = {{plainlist|
+* {{Abbr|SL|at sea level}}: {{cvt|282|isp}}
+* {{Abbr|vac|in vacuum}}: {{cvt|311|isp}}
+}}
+  | burntime     = 187 seconds
+  | fuel         = [[LOX]] / [[RP-1]]
+  }}
+  {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = Second
+  | engines      = 1 × [[Merlin 1D Vacuum]]<ref name="sxfh"/>
+  | thrust       = {{cvt|934|kN}}
+  | SI           = {{cvt|348|isp}}
+  | burntime     = 397 seconds
+  | fuel         = [[LOX]] / [[RP-1]]
+  }}
+|payload-location=Inside fairing at top of second stage|family=Falcon 9 Vehicle Family}}
+
+'''Falcon Heavy''' is a [[super heavy-lift launch vehicle]]{{efn|If the boosters and center core are recovered, it only qualifies as a [[heavy-lift launch vehicle]].}} with [[reusable launch vehicle|partial reusability]] that can carry cargo into Earth orbit and beyond. It is designed, manufactured and operated by American [[aerospace manufacturer|aerospace]] company [[SpaceX]].
+
+The rocket consists of a center core on which two [[Falcon 9]] boosters are attached, and a second stage on top of the center core.<ref name="sxf9o20100508" /> Falcon Heavy is one of the highest-capacity launch vehicles in service, alongside [[NASA]]'s [[Space Launch System]] (SLS) and SpaceX's [[SpaceX Starship|Starship]], and has the fourth-highest capacity of any rocket to reach orbit, trailing behind the SLS, [[Energia (rocket)|Energia]] and the [[Saturn V]].
+
+SpaceX conducted [[Falcon Heavy test flight|Falcon Heavy's maiden launch]] on February 6, 2018, at 20:45 [[Coordinated Universal Time|UTC]].<ref name=cbs-harwood/> As a [[Boilerplate (spaceflight)|dummy payload]], the rocket carried [[Elon Musk's Tesla Roadster|a Tesla Roadster]] belonging to SpaceX founder [[Elon Musk]], with a mannequin dubbed "Starman" in the driver's seat.<ref name=bbc>{{cite news |title=Elon Musk's huge Falcon Heavy rocket set for launch|url=https://www.bbc.co.uk/news/science-environment-42950957|access-date=February 6, 2018|work=BBC News|date=February 6, 2018|archive-url=https://web.archive.org/web/20180206061814/http://www.bbc.co.uk/news/science-environment-42950957|archive-date=February 6, 2018|url-status=live}}</ref> The second Falcon Heavy launch occurred on April 11, 2019, and all three booster rockets successfully returned to [[Earth]].<ref>{{citation|last=SpaceX |title=Arabsat-6A Mission|date=August 10, 2018|url=https://www.youtube.com/watch?v=TXMGu2d8c8g|access-date=April 11, 2019|archive-url=https://web.archive.org/web/20190411223155/https://www.youtube.com/watch?v=TXMGu2d8c8g|archive-date=April 11, 2019|url-status=live}}</ref> The third Falcon Heavy launch successfully occurred on June 25, 2019. Since then, Falcon Heavy has been certified for the [[National Security Space Launch]] (NSSL) program.<ref>{{cite web|last1=Erwin|first1=Sandra |title=Air Force certified Falcon Heavy for national security launch but more work needed to meet required orbits|date=September 21, 2019|url=https://spacenews.com/air-force-certified-falcon-heavy-for-national-security-launch-but-more-work-needed-to-meet-required-orbits/|publisher=SpaceNews|access-date=September 22, 2019|archive-date=April 27, 2021|archive-url=http://webarchive.loc.gov/all/20210427122608/https://spacenews.com/air%2Dforce%2Dcertified%2Dfalcon%2Dheavy%2Dfor%2Dnational%2Dsecurity%2Dlaunch%2Dbut%2Dmore%2Dwork%2Dneeded%2Dto%2Dmeet%2Drequired%2Dorbits/|url-status=live}}</ref>
+
+Falcon Heavy was designed to be able to carry humans into space beyond [[low Earth orbit]] (LEO), although {{as of|2018|2|lc=y}}, SpaceX does not intend to transport people on Falcon Heavy, nor pursue the [[human-rating certification]] process to transport NASA [[astronaut]]s.<ref name="wsj">{{cite news|last1=Pasztor|first1=Andy |title=Elon Musk Says SpaceX's New Falcon Heavy Rocket Unlikely to Carry Astronauts|url=https://www.wsj.com/articles/elon-musk-says-spacexs-new-falcon-heavy-rocket-unlikely-to-carry-astronauts-1517876582?mod=rss_Technology|newspaper=The Wall Street Journal|access-date=February 6, 2018|archive-url=https://web.archive.org/web/20180206172108/https://www.wsj.com/articles/elon-musk-says-spacexs-new-falcon-heavy-rocket-unlikely-to-carry-astronauts-1517876582?mod=rss_Technology|archive-date=February 6, 2018|url-status=live}}</ref> Both Falcon Heavy and Falcon 9 are expected to eventually be superseded by the [[SpaceX Starship|Starship]] super-heavy lift launch vehicle, which is currently in development.<ref name="sn20170929">{{cite news |first=Jeff|last=Foust|url=http://spacenews.com/musk-unveils-revised-version-of-giant-interplanetary-launch-system/ |title=Musk unveils revised version of giant interplanetary launch system|publisher=SpaceNews |date=September 29, 2017|access-date=May 3, 2018|archive-url=https://archive.today/20170930093331/http://spacenews.com/musk-unveils-revised-version-of-giant-interplanetary-launch-system/|archive-date=September 30, 2017|url-status=live}}</ref>
+
+== History ==
+Concepts for a Falcon Heavy launch vehicle using three [[Falcon 1]] core boosters, with an approximate payload-to-LEO capacity of two tons,<ref>{{cite news|url=https://hobbyspace.com/AAdmin/archive/Interviews/Systems/ElonMusk.html |title=An Interview with Elon Musk|publisher=HobbySpace|date=August 25, 2003|access-date=February 14, 2022|archive-url=https://web.archive.org/web/20220212192921/https://hobbyspace.com/AAdmin/archive/Interviews/Systems/ElonMusk.html|archive-date=February 12, 2022|url-status=live}}</ref> were initially discussed as early as 2003.<ref>{{cite conference|last1=Musk|first1=Elon|last2=Koenigsmann|first2=Hans|last3=Gurevich|first3=Gwynne|url=https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1745&context=smallsat |title=The Falcon Launch Vehicle – An Attempt at Making Access to Space More Affordable, Reliable and Pleasant|location=Logan, Utah|conference=17th Annual AIAA/USU Conference on Small Satellites|publisher=Utah State University|date=August 14, 2003|access-date=June 14, 2020|archive-date=June 14, 2020|archive-url=https://web.archive.org/web/20200614225022/https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1745&context=smallsat|url-status=live}}</ref> The concept for three core booster stages of the company's then as-yet-unflown [[Falcon 9]] was referred to in 2005 as the ''Falcon 9 Heavy''.<ref name=nsf20051010>{{cite web|last=Gaskill|first=Braddock |url=https://www.nasaspaceflight.com/2005/10/spacex-reveals-falcon-1-halloween-date/ |title=SpaceX reveals Falcon 1 Halloween date|publisher=NASASpaceFlight.com|archive-url=https://web.archive.org/web/20190131093831/https://www.nasaspaceflight.com/2005/10/spacex-reveals-falcon-1-halloween-date/|archive-date=January 31, 2019|url-status=live|date=October 10, 2005|access-date=January 31, 2019}}</ref>
+
+SpaceX unveiled the plan for the Falcon Heavy to the public at a [[Washington, D.C.]], news conference in April 2011, with an initial test flight expected in 2013.<ref name=sfn20110405>{{cite news|last=Clark |first=Stephen|url=http://spaceflightnow.com/news/n1104/05falconheavy/ |title=SpaceX enters the realm of heavy-lift rocketry|publisher=Spaceflight Now|date=April 5, 2011|access-date=September 13, 2017|archive-url=https://web.archive.org/web/20130823003145/http://spaceflightnow.com/news/n1104/05falconheavy/|archive-date=August 23, 2013|url-status=live}}</ref>
+
+A number of factors delayed the planned maiden flight to 2018, including two anomalies with Falcon 9 launch vehicles, which required all engineering resources to be dedicated to failure analysis, halting flight operations for many months. The integration and structural challenges of combining three Falcon 9 cores were more difficult than expected.<ref name=sdc20170720>{{cite web|last=Wall |first=Mike|url=https://www.space.com/37550-elon-musk-spacex-falcon-heavy-maiden-launch.html |title=SpaceX's Big New Rocket May Crash on 1st Flight, Elon Musk Says|publisher=Space.com|archive-url=https://web.archive.org/web/20170721210130/https://www.space.com/37550-elon-musk-spacex-falcon-heavy-maiden-launch.html|archive-date=July 21, 2017|url-status=live|date=July 20, 2017|access-date=July 21, 2017}}</ref>
+
+In July 2017, Elon Musk said, "It actually ended up being way harder to do Falcon Heavy than we thought. ... We were pretty naive about that".<ref name="issR&Dconf20170719-36:00">{{cite AV media |url=https://www.youtube.com/watch?v=BqvBhhTtUm4?t=852 |title=Elon Musk, ISS R&D Conference |date=July 19, 2017 |last=Musk |first=Elon |medium=video |language=en-us |location=ISS R&D Conference, Washington D.C., U.S. |time=36:00–39:50 |access-date=February 5, 2018 |archive-url=https://ghostarchive.org/varchive/youtube/20211113/BqvBhhTtUm4 |archive-date=November 13, 2021 |url-status=live |quote=There is a lot of risk associated with the Falcon Heavy. There is a real good chance that the vehicle does not make it to orbit ... I hope it makes far enough away from the pad that it does not cause pad damage. I would consider even that a win, to be honest. ... I think Falcon Heavy is going to be a great vehicle. There is just so much that is really impossible to test on the ground. We'll do our best. ... It actually ended up being way harder to do Falcon Heavy than we thought. At first it sounds real easy; you just stick two first stages on as strap-on boosters. How hard can that be? But then everything changes. [the loads change, aerodynamics totally change, tripled vibration and acoustics, you break the qualification levels on all the hardware, redesign the center core airframe, separation systems] ... Really way, way more difficult than we originally thought. We were pretty naive about that. ... but optimized, its 2 1/2 times the payload capability of Falcon 9. |via=YouTube}}{{cbignore}}</ref>
+
+The initial test flight for the first Falcon Heavy lifted off on February 6, 2018, at 20:45 UTC, carrying its dummy payload, [[Elon Musk's Tesla Roadster|Elon Musk's personal Tesla Roadster]], beyond Mars orbit.<ref name=cbs-harwood>{{cite news|first=William|last=Harwood |title=SpaceX Falcon Heavy launch puts on spectacular show in maiden flight|work=CBS News|url=https://www.cbsnews.com/news/spacex-falcon-heavy-launch-spectacular-maiden-flight/|date=February 6, 2018|access-date=February 6, 2018|archive-url=https://web.archive.org/web/20180206230140/https://www.cbsnews.com/news/spacex-falcon-heavy-launch-spectacular-maiden-flight/|archive-date=February 6, 2018|url-status=live}}</ref>
+
+=== Conception and funding ===
+Musk first mentioned Falcon Heavy in a September 2005 news update, referring to a customer request from 18 months prior.<ref>{{cite web|last1=Musk|first1=Elon |title=June 2005 through September 2005 Update |work=SpaceX |url=http://www.spacex.com/news/2005/12/19/june-2005-december-2005|access-date=June 24, 2017|date=December 20, 2005|archive-url=https://web.archive.org/web/20170704185552/http://www.spacex.com/news/2005/12/19/june-2005-december-2005|archive-date=July 4, 2017|url-status=live}}</ref> Various solutions using the planned [[Falcon 5]] (which was never flown) had been explored, but the only cost-effective, reliable iteration was one that used a 9-engine first stage—the Falcon 9. The Falcon Heavy was developed using [[private spaceflight|private]] [[Private capital|capital]] with Musk stating that the cost was more than US$500 million. No government financing was provided for its development.<ref name="tsr20140310">{{cite journal |last=Boozer |first=R. D. |date=March 10, 2014 |title=Rocket reusability: a driver of economic growth |url=http://www.thespacereview.com/article/2466/1 |url-status=live |journal=The Space Review |volume=2014 |archive-url=https://web.archive.org/web/20150406202450/http://thespacereview.com/article/2466/1 |archive-date=April 6, 2015 |access-date=March 25, 2014}}</ref>
+
+=== Design and development ===
+[[File:F9 and Heavy visu.png|thumb|upright=1.5|left|From left to right, [[Falcon 9 v1.0]], three versions of [[Falcon 9 v1.1]], three versions of [[Falcon 9 Full Thrust|Falcon 9 v1.2 (Full Thrust)]], three versions of [[Falcon 9 Block 5]], Falcon Heavy and Falcon Heavy Block 5]]
+The Falcon Heavy design is based on [[Falcon 9#Development history|Falcon 9]]'s [[fuselage]] and engines. By 2008, SpaceX had been aiming for the first launch of Falcon 9 in 2009, while "Falcon 9 Heavy would be in a couple of years". Speaking at the 2008 [[Mars Society]] Conference, Musk also indicated that he expected a hydrogen-fueled upper stage would follow two to three years later (which would have been around 2013).<ref>{{cite web|last1=Musk|first1=Elon |title=Transcript – Elon Musk on the future of SpaceX|url=http://shitelonsays.com/transcript/elon-musk-on-the-future-of-spacex-2008-08-23 |website=shitelonsays.com|access-date=June 24, 2017|location=Mars Society Conference, Boulder Colorado|date=August 16, 2008|archive-url=https://web.archive.org/web/20170315172412/http://shitelonsays.com/transcript/elon-musk-on-the-future-of-spacex-2008-08-23|archive-date=March 15, 2017|url-status=dead}}</ref>
+
+By April 2011, the capabilities and performance of the Falcon 9 vehicle were better understood, SpaceX having completed two successful demonstration missions to [[low Earth orbit]] (LEO), one of which included [[SpaceX COTS Demo Flight 1#Second stage|reignition of the second-stage engine]]. At a press conference at the [[National Press Club (United States)|National Press Club]] in Washington, D.C., on April 5, 2011, Musk stated that Falcon Heavy would "carry more payload to orbit or [[escape velocity]] than any vehicle in history, apart from the [[Saturn V]] Moon rocket ... and Soviet [[Energia (rocket)|Energia]] rocket".<ref name=PR-20110815/> In the same year, with the expected increase in demand for both variants, SpaceX announced plans to expand manufacturing capacity "as we build towards the capability of producing a Falcon 9 first stage or Falcon Heavy side booster every week and an upper stage every two weeks".<ref name=PR-20110815>{{cite press release |title=F9/Dragon: Preparing for ISS |url=http://www.spacex.com/news/2013/02/09/f9dragon-preparing-iss|publisher=SpaceX|date=August 15, 2011|access-date=November 14, 2016|archive-url=https://web.archive.org/web/20161115070932/http://www.spacex.com/news/2013/02/09/f9dragon-preparing-iss|archive-date=November 15, 2016|url-status=live}}</ref>
+
+In 2015, SpaceX announced a number of changes to the Falcon Heavy rocket, worked in parallel to the [[Falcon 9 Full Thrust|upgrade of the Falcon 9 v1.1]] launch vehicle.<ref name=sn20150320>{{cite news |last1=de Selding|first1=Peter B. |title=SpaceX Aims To Debut New Version of Falcon 9 this Summer|url=http://spacenews.com/spacex-aims-to-debut-new-version-of-falcon-9-this-summer/|access-date=March 23, 2015 |publisher=SpaceNews|date=March 20, 2015}}</ref> In December 2016, SpaceX released a photo showing the Falcon Heavy interstage at the company headquarters in [[Hawthorne, California]].<ref>{{cite web |url=https://www.instagram.com/p/BOkwrgQAmI8/ |title=Falcon Heavy interstage being prepped at the rocket factory. When FH flies next year, it will be the most powerful operational rocket in the world by a factor of two|date=December 28, 2016|author=SpaceX|publisher=Instagram|access-date=June 24, 2017|archive-url=https://web.archive.org/web/20171203125723/https://www.instagram.com/p/BOkwrgQAmI8/|archive-date=December 3, 2017|url-status=live}}</ref>
+
+=== Testing ===
+By May 2013, a new, partly underground test stand was being built at the [[SpaceX launch facilities|SpaceX Rocket Development and Test Facility]] in [[McGregor, Texas]], specifically to test the triple cores and twenty-seven rocket engines of the Falcon Heavy.<ref>{{cite web |title=Falcon Heavy Test Stand|url=http://wikimapia.org/#lang=en&lat=31.398033&lon=-97.463373&z=19&m=b&show=/27437928/Falcon-Heavy-Test-Stand |access-date=May 6, 2013|archive-url=https://web.archive.org/web/20110826041141/http://www.wikimapia.org/#lang=en&lat=31.398033&lon=-97.463373&z=19&m=b&show=/27437928/Falcon-Heavy-Test-Stand|archive-date=August 26, 2011|url-status=live}}</ref> By May 2017, SpaceX conducted the first static fire test of flight-design Falcon Heavy center core at the McGregor facility.<ref>{{cite news|last1=Berger|first1=Eric |title=SpaceX proves Falcon Heavy is indeed a real rocket with a test firing|url=https://arstechnica.com/science/2017/05/spacex-releases-video-of-falcon-heavy-core-test-firing/|access-date=May 9, 2017|publisher=Ars Technica |date=May 9, 2017|archive-url=https://web.archive.org/web/20170509211329/https://arstechnica.com/science/2017/05/spacex-releases-video-of-falcon-heavy-core-test-firing/|archive-date=May 9, 2017|url-status=live}}</ref><ref>{{cite tweet|user=SpaceX|number=862017305911320577 |title=First static fire test of a Falcon Heavy center core completed at our McGregor, TX rocket development facility last week. |access-date=May 13, 2017|date=May 9, 2017}}</ref>
+
+In July 2017, Musk discussed publicly the challenges of testing a complex launch vehicle like the three-core Falcon Heavy, indicating that a large extent of the new design "is really impossible to test on the ground" and could not be effectively tested independent of actual [[flight test]]s.<ref name=issR&Dconf20170719-36:00 />
+
+By September 2017, all three first stage cores had completed their static fire tests on the ground test stand.<ref>{{cite tweet|user=SpaceX|number=903820580012474369 |title=Falcon Heavy's 3 first stage cores have all completed testing at our rocket development facility in McGregor, Texas|access-date=September 1, 2017|date=September 1, 2017}}</ref> The first Falcon Heavy static fire test was conducted on January 24, 2018.<ref name="staticfireverge"/>
+
+=== Maiden flight ===
+{{Main|Falcon Heavy test flight}}
+
+In April 2011, Musk was planning for a first launch of Falcon Heavy from [[Vandenberg Air Force Base]], California on the United States [[West Coast of the United States|west coast]] in 2013.<ref name=PR-20110815/><ref name=reut20110405>{{cite web|url=https://www.reuters.com/article/space-business-rocket-idUSN0513302920110405 |title=U.S. SpaceX to build heavy-lift, low-cost rocket|access-date=April 5, 2011 |date=April 5, 2011|work=Reuters|archive-url=https://web.archive.org/web/20110408045714/http://www.reuters.com/article/2011/04/05/space-business-rocket-idUSN0513302920110405|archive-date=April 8, 2011|url-status=live}}</ref> SpaceX refurbished [[Vandenberg Space Launch Complex 4|Launch Complex 4E]] at Vandenberg AFB to accommodate Falcon 9 and Heavy. The first launch from the [[Cape Canaveral Space Force Station|Cape Canaveral]], Florida [[East Coast of the United States|east coast]] launch complex was planned for late 2013 or 2014.<ref name=PR-20110405>{{cite press release |title=SpaceX announces launch date for the world's most powerful rocket|url=http://www.spacex.com/press/2012/12/19/spacex-announces-launch-date-worlds-most-powerful-rocket|publisher=SpaceX|date=April 5, 2011|access-date=July 28, 2017 |archive-url=https://web.archive.org/web/20170728161642/http://www.spacex.com/press/2012/12/19/spacex-announces-launch-date-worlds-most-powerful-rocket|archive-date=July 28, 2017|url-status=live}}</ref>
+
+Due partly to the failure of [[SpaceX CRS-7]] in June 2015, SpaceX rescheduled the maiden Falcon Heavy flight in September 2015 to occur no earlier than April 2016.<ref name=sn20150902>{{cite news|last1=Foust|first1=Jeff |title=First Falcon Heavy Launch Scheduled for Spring|url=http://spacenews.com/first-falcon-heavy-launch-scheduled-for-spring/|access-date=September 3, 2015|publisher=SpaceNews|date=September 2, 2015|archive-date=September 2, 2017|archive-url=http://webarchive.loc.gov/all/20170902194426/http://spacenews.com/first%2Dfalcon%2Dheavy%2Dlaunch%2Dscheduled%2Dfor%2Dspring/|url-status=live}}</ref> The flight was to be launched from the refurbished [[Kennedy Space Center Launch Complex 39A]].<ref name="Falcon Heavy 2015 Launch">{{cite web |title=Launch Schedule|url=http://spaceflightnow.com/launch-schedule/|publisher=Spaceflight Now|access-date=January 1, 2016|archive-url=https://web.archive.org/web/20160101234452/http://spaceflightnow.com/launch-schedule/|archive-date=January 1, 2016|url-status=live}}</ref><ref>{{cite news|last=Foust|first=Jeff|url=http://spacenews.com/spacex-seeks-to-accelerate-falcon-9-production-and-launch-rates-this-year/ |title=SpaceX seeks to accelerate Falcon 9 production and launch rates this year|publisher=SpaceNews|date=February 4, 2016|access-date=February 6, 2016|archive-date=February 9, 2016|archive-url=https://archive.today/20160209152801/http://spacenews.com/spacex-seeks-to-accelerate-falcon-9-production-and-launch-rates-this-year/|url-status=live}}</ref> The flight was postponed again to late 2016, early 2017,<ref name="nsf-20160809">{{cite news|url=https://www.nasaspaceflight.com/2016/08/pad-changes-new-era-space-coast/ |title=Pad hardware changes preview new era for Space Coast|publisher=NASASpaceFlight.com|first=Chris|last=Bergin|date=August 9, 2016|access-date=August 16, 2016|archive-url=https://web.archive.org/web/20160817040321/https://www.nasaspaceflight.com/2016/08/pad-changes-new-era-space-coast/|archive-date=August 17, 2016|url-status=live}}</ref> summer 2017,<ref name="red dragon 2020">{{cite news |title=SpaceX is pushing back the target launch date for its first Mars mission|date=February 17, 2017|url=https://www.theverge.com/2017/2/17/14652026/spacex-red-dragon-spacecraft-mars-mission-2020|publisher=The Verge|access-date=February 19, 2017|archive-url=https://web.archive.org/web/20170914083605/https://www.theverge.com/2017/2/17/14652026/spacex-red-dragon-spacecraft-mars-mission-2020 |archive-date=September 14, 2017|url-status=live}}</ref> late 2017<ref>{{cite web|url=http://spaceflightnow.com/launch-schedule/ |title=Launch Schedule|publisher=Spaceflight Now|last=Clark|first=Stephen |date=October 14, 2017|access-date=October 15, 2017|archive-url=https://web.archive.org/web/20161224185459/http://spaceflightnow.com/launch-schedule/|archive-date=December 24, 2016|url-status=live}}</ref> and finally to February 2018.<ref name="sfn_fh_january">{{Cite web|url=https://spaceflightnow.com/2017/11/28/debut-of-spacexs-falcon-heavy-rocket-now-planned-in-january/ |title=Debut of SpaceX's Falcon Heavy rocket now planned early next year|website=spaceflightnow.com|publisher=Spaceflight Now|access-date=November 29, 2017|archive-url=https://web.archive.org/web/20171201000049/https://spaceflightnow.com/2017/11/28/debut-of-spacexs-falcon-heavy-rocket-now-planned-in-january/|archive-date=December 1, 2017|url-status=live}}</ref>
+
+At a July 2017 meeting of the [[International Space Station]] Research and Development meeting in [[Washington, D.C.]], Musk downplayed expectations for the success of the maiden flight:
+<blockquote>There's a real good chance the vehicle won't make it to orbit ... I hope it makes it far enough away from the pad that it does not cause pad damage. I would consider even that a win, to be honest.<ref name=issR&Dconf20170719-36:00/></blockquote>
+
+In December 2017, Musk tweeted that the dummy payload on the maiden Falcon Heavy launch would be [[Elon Musk's Tesla Roadster|his personal Tesla Roadster]] playing [[David Bowie]]'s "[[Space Oddity (song)|Space Oddity]]" (though the song actually used for the launch was "[[Life on Mars (song)|Life on Mars]]"), and that it would be launched into an [[Heliocentric orbit|orbit around the Sun]] that will reach the orbit of [[Mars]].<ref name='P Plait'>{{cite web|last1=Plait|first1=Phil |title=Elon Musk: On the Roadster to Mars|url=https://www.syfy.com/syfywire/elon-musk-on-the-roadster-to-mars|publisher=Syfy Wire|access-date=December 7, 2017|date=December 2, 2017|archive-url=https://web.archive.org/web/20171204061444/http://www.syfy.com/syfywire/elon-musk-on-the-roadster-to-mars|archive-date=December 4, 2017|url-status=live}}</ref><ref name=sn20171202>{{cite web |url=http://spacenews.com/musk-says-tesla-car-will-fly-on-first-falcon-heavy-launch/ |title=Musk says Tesla car will fly on first Falcon Heavy launch|publisher=SpaceNews.com|date=December 2, 2017|access-date=December 3, 2017|archive-url=https://archive.today/20171220171712/http://spacenews.com/musk-says-tesla-car-will-fly-on-first-falcon-heavy-launch/|archive-date=December 20, 2017|url-status=live}}</ref> He released pictures in the following days.<ref>{{cite news|last1=Knapp|first1=Alex |title=Elon Musk Shows Off Photos of a Tesla Roadster Getting Prepped to Go to Mars
+|url=https://www.forbes.com/sites/alexknapp/2017/12/22/elon-musk-shows-off-photos-of-tesla-roadster-prepped-to-go-to-mars/#54f169f47cbb|work=Forbes|access-date=December 23, 2017|date=December 22, 2017 |archive-url=https://web.archive.org/web/20171223005903/https://www.forbes.com/sites/alexknapp/2017/12/22/elon-musk-shows-off-photos-of-tesla-roadster-prepped-to-go-to-mars/#54f169f47cbb|archive-date=December 23, 2017|url-status=live}}</ref> The car had three cameras attached to provide "epic views".<ref name=bbc/>
+
+On December 28, 2017, the Falcon Heavy was moved to the launch pad in preparation of a static fire test of all 27 engines, which was expected on January 19, 2018.<ref>{{cite news |url=https://www.floridatoday.com/story/tech/science/space/2018/01/17/updates-spacex-targeting-falcon-heavy-test-fire-ksc-florida-before-launch/1041353001/ |title=SpaceX Falcon Heavy status updates: Now targeting Friday for test fire at KSC|last=Kelly|first=Emre|date=January 17, 2018|newspaper=Florida Today|access-date=January 18, 2018|archive-url=https://web.archive.org/web/20181104040936/https://www.floridatoday.com/story/tech/science/space/2018/01/17/updates-spacex-targeting-falcon-heavy-test-fire-ksc-florida-before-launch/1041353001/|archive-date=November 4, 2018|url-status=live}}</ref> However, due to the [[January 2018 United States federal government shutdown|U.S. government partial shutdown that began on January 20, 2018]], the testing and launch were further delayed.<ref>{{citation|first=Loren|last=Grush|url=https://www.theverge.com/2018/1/22/16918464/spacex-falcon-heavy-rocket-static-fire-delayed-shutdown |title=Shutdown means SpaceX can't test its Falcon Heavy rocket, creating further delays|date=January 22, 2018|publisher=The Verge|access-date=January 22, 2018|archive-url=https://web.archive.org/web/20180122205914/https://www.theverge.com/2018/1/22/16918464/spacex-falcon-heavy-rocket-static-fire-delayed-shutdown|archive-date=January 22, 2018|url-status=live}}</ref> The static fire test was conducted on January 24, 2018.<ref name="staticfireverge">{{cite news|url=https://www.theverge.com/2018/1/24/16841580/spacex-falcon-heavy-rocket-static-fire-first-launch |title=SpaceX performs crucial test fire of Falcon Heavy, potentially paving way for launch|publisher=The Verge|access-date=January 24, 2018|archive-url=https://web.archive.org/web/20180124200841/https://www.theverge.com/2018/1/24/16841580/spacex-falcon-heavy-rocket-static-fire-first-launch|archive-date=January 24, 2018|url-status=live}}</ref><ref>{{citation|first=Dennis|last=Kapatos |title=01/24/2018 – Historic Falcon 9 Heavy Test Fire!|date=January 24, 2018|url=https://www.youtube.com/watch?v=NuXHriwQB9g|access-date=January 24, 2018|archive-url=https://web.archive.org/web/20180124180829/https://www.youtube.com/watch?v=NuXHriwQB9g|archive-date=January 24, 2018|url-status=live}}</ref> Musk confirmed via [[Twitter]] that the test "was good" and later announced the rocket would be launched on February 6, 2018.<ref name=elon_tweet_27jan>{{cite tweet|user=elonmusk|number=957361443023695872|date=January 27, 2018 |title=Aiming for first flight of Falcon Heavy on February 6 from Apollo launchpad 39A at Cape Kennedy. Easy viewing from the public causeway.}}</ref>
+
+[[File:Falcon Heavy Demo Mission (40126461851).jpg|thumb|[[Falcon Heavy test flight|Maiden launch of the Falcon Heavy]]]]
+On February 6, 2018, after a delay of over two hours due to high winds,<ref name=spax_tween_06feb>{{cite tweet|user=SpaceX|number=960948676557352960|date=February 6, 2018 |title=Continue to monitor the upper level wind shear. New T-0 is 3:45 p.m. EST, 20:45 UTC.}}</ref> Falcon Heavy lifted off at 20:45 UTC.<ref name=cbs-harwood/> Its side boosters landed safely on [[Landing Zones 1 and 2]] a few minutes later.<ref name=elon_tweet_06feb>{{cite tweet|user=elonmusk|number=960980119312453632|date=February 6, 2018 |title=Falcon Heavy side cores have landed at SpaceX's Landing Zones 1 and 2.}}</ref> However, only one of the three engines on the center booster that were intended to restart ignited during descent, causing the booster to be destroyed upon impacting the ocean at a speed of over {{cvt|480|km/h}}.<ref>{{cite news |url=https://gizmodo.com/spacex-recovered-the-falcon-heavys-two-boosters-but-it-1822788896 |title=SpaceX Landed the Falcon Heavy's Two Boosters, But Its Core Clipped Its Drone Ship at 300 MPH|work=Gizmodo |access-date=February 7, 2018|archive-url=https://web.archive.org/web/20180207120708/https://gizmodo.com/spacex-recovered-the-falcon-heavys-two-boosters-but-it-1822788896|archive-date=February 7, 2018|url-status=live}}</ref><ref name=":0">{{cite news|url=https://www.theverge.com/2018/2/6/16980954/spacex-falcon-heavy-rocket-middle-core-failed-landing |title=The middle booster of SpaceX's Falcon Heavy rocket failed to land on its drone ship|publisher=The Verge|access-date=February 7, 2018|archive-url=https://web.archive.org/web/20180207011823/https://www.theverge.com/2018/2/6/16980954/spacex-falcon-heavy-rocket-middle-core-failed-landing|archive-date=February 7, 2018|url-status=live}}</ref>
+
+Initially, Elon Musk tweeted that the Roadster had overshot its planned [[heliocentric orbit]], and would reach the [[asteroid belt]]. Later, observations by telescopes showed that the Roadster would only slightly exceed the orbit of Mars at [[aphelion]].<ref>{{cite news|url=https://www.theverge.com/2018/2/6/16983744/spacex-tesla-falcon-heavy-roadster-orbit-asteroid-belt-elon-musk-mars |title=Elon Musk's Tesla overshot Mars' orbit, but it won't reach the asteroid belt as claimed|publisher=The Verge|access-date=February 27, 2018|archive-url=https://web.archive.org/web/20180208180617/https://www.theverge.com/2018/2/6/16983744/spacex-tesla-falcon-heavy-roadster-orbit-asteroid-belt-elon-musk-mars|archive-date=February 8, 2018|url-status=live}}</ref>
+
+=== Later flights ===
+{{Main|List of Falcon 9 and Falcon Heavy launches}}
+
+[[File:KSC-20190624-PH_KLS01_0056.jpg|thumb|right|upright|Falcon Heavy built to [[Falcon 9 Block 5]] specifications on the launch pad in June 2019]]
+A year after the successful demo flight, SpaceX had signed five commercial contracts worth US$500–750 million, meaning that it had managed to cover the development cost of the rocket.<ref>{{cite web |url=https://www.cnbc.com/2019/02/13/spacex-falcon-heavy-rocket-one-year-later-business-case.html |title=A year after the colossal SpaceX rocket's debut, Falcon Heavy has 'high value' uses – despite skepticism|website=[[CNBC]]|date=February 8, 2019|access-date=November 2, 2019|archive-url=https://web.archive.org/web/20191102202708/https://www.cnbc.com/2019/02/13/spacex-falcon-heavy-rocket-one-year-later-business-case.html|archive-date=November 2, 2019|url-status=live}}</ref> The second flight, and first commercial one, occurred on April 11, 2019,<ref name="Cooper">{{cite web |title=SpaceX Falcon Heavy launch with Arabsat reset for Tuesday|url=https://www.upi.com/Top_News/US/2019/04/05/SpaceX-Falcon-Heavy-launch-with-Arabsat-reset-for-Tuesday/4451554466792/|url-status=live|archive-url=https://web.archive.org/web/20190412223117/https://www.upi.com/Top_News/US/2019/04/05/SpaceX-Falcon-Heavy-launch-with-Arabsat-reset-for-Tuesday/4451554466792/|archive-date=April 12, 2019|access-date=April 12, 2019|work=UPI}}</ref> launching [[Arabsat-6A]], with all three boosters landing successfully for the first time.
+
+The third flight occurred on June 25, 2019, launching the [[Space Test Program|STP-2]] (U.S. Department of Defense Space Test Program) payload.<ref name="Cooper"/> The payload was composed of 25 small spacecraft.<ref name="STP2 payload"/> Operational [[Geostationary transfer orbit]] (GTO) missions for [[Intelsat]] and [[Inmarsat]], which were planned for late 2017, were moved to the [[Falcon 9 Full Thrust]] rocket version as it had become powerful enough to lift those heavy payloads in its expendable configuration.<ref name="sfn-20160830"/><ref name="sn-20161103"/> In June 2022, the [[U.S. Space Force]] certified Falcon Heavy for launching its top secret satellites, with the first such launch being USSF-44 which happened at November 1, 2022;<ref>{{Cite web |last=Wattles |first=Jackie |date=November 1, 2022 |title=SpaceX's Falcon Heavy rocket returns to flight after three years |url=https://www.cnn.com/2022/11/01/business/spacex-falcon-heavy-launch-ussf-44-scn/index.html |access-date=November 1, 2022 |website=CNN |language=en |archive-date=November 1, 2022 |archive-url=https://web.archive.org/web/20221101141012/https://www.cnn.com/2022/11/01/business/spacex-falcon-heavy-launch-ussf-44-scn/index.html |url-status=live }}</ref> and the second of which being USSF-67,<ref>{{Cite web |url=https://www.space.com/spacex-falcon-heavy-ussf-67-mission-success |title=SpaceX's Falcon Heavy rocket launches classified mission for US Space Force |website=[[Space.com]] |date=January 15, 2023 |access-date=January 16, 2023 |archive-date=January 16, 2023 |archive-url=https://web.archive.org/web/20230116014741/https://www.space.com/spacex-falcon-heavy-ussf-67-mission-success |url-status=live }}</ref> which was launched 11 weeks after USSF-44. [[ViaSat]] selected the Falcon Heavy in late 2018 for the launch of its [[ViaSat-3]] satellite which was scheduled to launch in the 2020–2022 timeframe;<ref>{{cite web|url=https://investors.viasat.com/news-releases/news-release-details/viasat-spacex-enter-contract-future-viasat-3-satellite-launch |title=Viasat, SpaceX Enter Contract for a Future ViaSat-3 Satellite Launch|date=October 25, 2018|access-date=October 14, 2024}}</ref> however it would not launch until May 1, 2023.<ref>{{Cite web|url=https://news.viasat.com/newsroom/press-releases/viasat-3-americas-successfully-launched|title=ViaSat-3 Americas Successfully Launched|date=May 1, 2023|website=viasat.com}}</ref> On October 13, 2023, Falcon Heavy embarked on its 8th flight carrying NASA's [[Psyche (spacecraft)|Psyche]] probe to the asteroid [[16 Psyche]]. This mission only had the side boosters return to Earth with the center core expended, a decision made to create more tolerable margins for the mission.
+
+Following the announcement of NASA's [[Artemis program]] of returning humans to the Moon, the Falcon Heavy rocket has been mentioned several times as an alternative to the expensive [[Space Launch System]] (SLS) program, but NASA decided to exclusively use SLS to launch the [[Orion (spacecraft)|Orion capsule]].<ref>{{cite web|url=https://www.cnet.com/news/nasa-head-rules-out-spacex-rockets-for-2024-moon-mission/ |title=NASA head rules out SpaceX rockets for 2024 moon mission |access-date=November 2, 2019|archive-url=https://web.archive.org/web/20190712164252/https://www.cnet.com/news/nasa-head-rules-out-spacex-rockets-for-2024-moon-mission/|publisher=CNET|archive-date=July 12, 2019 |url-status=live}}</ref><ref name='Commercial LVs'>{{cite web|last=Grush|first=Loren|url=https://www.theverge.com/2019/7/18/18629403/nasa-artemis-moon-program-funds-hardware-apollo-11-anniversary |title=NASA's daunting to-do list for sending people back to the Moon|publisher=The Verge|date=July 18, 2019|access-date=August 28, 2019|archive-url=https://web.archive.org/web/20191207085513/https://www.theverge.com/2019/7/18/18629403/nasa-artemis-moon-program-funds-hardware-apollo-11-anniversary|archive-date=December 7, 2019|url-status=live}}</ref> Falcon Heavy was contracted to transport the [[Dragon XL]] spacecraft to the [[Lunar Gateway]]. It was also selected to launch the first two elements of the Lunar Gateway, the [[Power and Propulsion Element]] (PPE), and the [[Habitation and Logistics Outpost]] (HALO).<ref name="nasa-20210709">{{Cite web |last=Dunbar |first=Brian |date=December 18, 2023 |title=Gateway |url=https://www.nasa.gov/mission/gateway |access-date=December 25, 2023 |website=NASA}}</ref> However, in March 2026, NASA announced it would pause development of Gateway and reallocate hardware toward a [[Moonbase|lunar surface base]]; the PPE is to be repurposed for the SR-1 Freedom nuclear-electric propulsion mission, and work on HALO was halted in June 2026.<ref>{{Cite web |last=Berger |first=Eric |date=2026-03-24 |title=NASA kills lunar space station to focus on ambitious Moon base |url=https://arstechnica.com/space/2026/03/nasa-kills-lunar-space-station-to-focus-on-ambitious-moon-base/ |access-date=2026-04-30 |website=Ars Technica |language=en}}</ref> Falcon Heavy will launch [[Astrobotic Technology]]'s Griffin lander as part of the Artemis Program's [[Commercial Lunar Payload Services]] (CLPS) initiative. On October 14, 2024, Falcon Heavy transported NASA's [[Europa Clipper]] into space to explore Jupiter's moon [[Europa (moon)|Europa]].<ref>{{Cite web |title=NASA and SpaceX Set for Europa Clipper Launch on October 14 |url=https://www.spacedaily.com/reports/NASA_and_SpaceX_Set_for_Europa_Clipper_Launch_on_October_14_999.html |access-date=October 12, 2024 |website=Space Daily}}</ref>
+
+== Design ==
+[[File:Falcon Heavy cropped.jpg|thumb|left|upright|Falcon Heavy on NASA launch pad [[Kennedy Space Center Launch Complex 39A|LC-39A]]]]
+
+Falcon Heavy consists of a structurally strengthened Falcon 9 as the "core" component, with two additional [[Falcon 9]] first stages with aerodynamic nose-cones mounted outboard serving as [[Modular rocket|strap-on boosters]],<ref name=sxf9o20100508>{{cite news|url=http://www.spacex.com/falcon9 |title=Falcon 9 Overview|date=May 8, 2010|publisher=SpaceX|url-status=dead|archive-url=https://web.archive.org/web/20140805175724/http://www.spacex.com/falcon9|archive-date=August 5, 2014}}</ref> conceptually similar to the [[Delta IV Heavy]] launcher and proposals for the [[Atlas V#Atlas V Heavy|Atlas V Heavy]] and Russian [[Angara (rocket family)#Angara A5|Angara A5V]]. This triple first stage carries a standard Falcon 9 second stage, which in turn carries the payload in a fairing. Falcon Heavy can carry a payload of {{cvt|63800|kg}} to low Earth orbit, {{cvt|26700|kg}} to [[Geostationary Transfer Orbit]], and {{cvt|16800|kg}} to [[Heliocentric orbit#Trans-Mars injection|trans-Mars injection]].<ref name="Capabilities & Services">{{cite web|date=2020 |title=Falcon Heavy Overview|url=https://www.spacex.com/vehicles/falcon-heavy/|access-date=August 12, 2020|publisher=SpaceX|archive-date=June 17, 2020|archive-url=https://web.archive.org/web/20200617035534/https://www.spacex.com/vehicles/falcon-heavy/|url-status=live}}</ref> The rocket was designed to meet or exceed all current requirements of human rating. The structural safety margins are 40% above flight loads, higher than the 25% margins of other rockets.<ref>{{cite web |title=SpaceX Announces Launch Date for the World's Most Powerful Rocket| date=April 5, 2011 |url=http://www.spaceref.com/news/viewpr.html?pid=33185|publisher=SpaceRef.com|access-date=April 10, 2011|archive-date=January 4, 2013|archive-url=https://archive.today/20130104174313/http://www.spaceref.com/news/viewpr.html?pid=33185|url-status=live}}</ref> Falcon Heavy was designed from the outset to carry humans into space and it would restore the possibility of flying crewed missions to the Moon or Mars.<ref name="sxfh"/>
+
+[[File:SpaceX Testing Merlin 1D Engine In Texas.jpg|thumb|The Merlin 1D engine]]
+The first stage is powered by three Falcon 9 derived cores, each equipped with nine [[Merlin 1D]] engines. The Falcon Heavy has a total sea-level thrust at liftoff of {{cvt|2327|t-f|MN lbf|order=out}}, from the 27 Merlin 1D engines, while thrust rises to {{cvt|2517|t-f|MN lbf|order=out}} as the craft climbs out of the atmosphere.<ref name="sxfh"/> The upper stage is powered by a single Merlin 1D engine modified for vacuum operation, with a thrust of {{cvt|95.2|t-f|kN lbf|order=out}}, an expansion ratio of 117:1 and a nominal burn time of 397&nbsp;seconds. At launch, the center core throttles to full power for a few seconds for additional thrust, then throttles down. This allows a longer burn time. After the side boosters separate, the center core throttles back up to maximum thrust. For added reliability of restart, the engine has dual redundant [[pyrophoric]] igniters ([[Triethylaluminium]]-[[Triethylborane]]) (TEA-TEB).<ref name=sxf9o20100508/> The interstage, which connects the upper and lower stage for Falcon 9, is a carbon fiber [[Aluminium|aluminum]] core composite structure. Stage separation occurs via reusable separation [[collet]]s and a pneumatic pusher system. The Falcon 9 tank walls and domes are made from [[Aluminium–lithium alloy|Aluminum–lithium alloy]]. SpaceX uses an all-[[friction stir welding|friction stir welded]] tank. The second stage tank of Falcon 9 is simply a shorter version of the first stage tank and uses most of the same tooling, material, and manufacturing techniques. This approach reduces manufacturing costs during vehicle production.<ref name=sxf9o20100508/>
+
+[[File:GOES-U Launch (cropped).jpg|thumb|A Falcon Heavy with a second stage mission-extension kit, boosters set up for recovery, and an expendable center core.]]
+
+All three cores of the Falcon Heavy arrange the engines in a structural form SpaceX calls ''Octaweb'', aimed at streamlining the manufacturing process,<ref name="sxn20130802octaweb">{{cite web |title=Octaweb |work=SpaceX |url=http://www.spacex.com/news/2013/04/12/falcon-heavy-octaweb|date=April 12, 2013|access-date=August 2, 2013|archive-url=https://web.archive.org/web/20170703135212/http://www.spacex.com/news/2013/04/12/falcon-heavy-octaweb|archive-date=July 3, 2017|url-status=live |last1=Shanklin |first1=Emily }}</ref> and each core includes four extensible landing legs.<ref name="sxn20130802fh_legs">{{cite web |last1=Shanklin |first1=Emily |title=Landing Legs|work=SpaceX |url=http://www.spacex.com/news/2013/04/12/falcon-heavy-landing-legs|date=April 12, 2013|access-date=August 2, 2013|archive-url=https://web.archive.org/web/20170703135207/http://www.spacex.com/news/2013/04/12/falcon-heavy-landing-legs|archive-date=July 3, 2017|url-status=live}}</ref> To control the descent of the boosters and center core through the atmosphere, SpaceX uses four retractable [[grid fins]] at the top of each of the three Falcon 9 boosters, which extend after separation.<ref>{{cite web|last1=Kremer|first1=Ken |title=Falcon Heavy Rocket Launch and Booster Recovery Featured in Cool New SpaceX Animation|url=http://www.universetoday.com/118549/falcon-heavy-rocket-launch-and-booster-recovery-featured-in-cool-new-spacex-animation/|publisher=Universe Today|access-date=February 12, 2015 |date=January 27, 2015|archive-url=https://web.archive.org/web/20170825183922/https://www.universetoday.com/118549/falcon-heavy-rocket-launch-and-booster-recovery-featured-in-cool-new-spacex-animation/|archive-date=August 25, 2017|url-status=live}}</ref> Immediately after the side boosters separate, three engines in each continue to burn for a few seconds in order to control the booster's trajectory safely away from the rocket.<ref name="sxn20130802fh_legs"/><ref name="faa201304v1">{{Source-attribution|sentence=yes|{{cite report|last=Nield|first=George C. |title=Draft Environmental Impact Statement: SpaceX Texas Launch Site|volume=1|date=April 2014|pages=2–3 |url=http://1.usa.gov/YtxBzo|publisher=Federal Aviation Administration, Office of Commercial Space Transportation|archive-url=https://web.archive.org/web/20131207085028/http://www.faa.gov/about/office_org/headquarters_offices/ast/environmental/nepa_docs/review/documents_progress/spacex_texas_launch_site_environmental_impact_statement/media/SpaceX_Texas_Launch_Site_Draft_EIS_V1.pdf|archive-date=December 7, 2013}} }}</ref> The grid fins then deploy as the boosters turn back to [[Earth]], followed by the extending of the landing legs. The side boosters land softly on the ground in fully/partially reusable launch configuration. The center core continues to fire until stage separation. In fully reusable launches, its grid fins and legs deploy and the center core touches down on a drone ship. If boosters are to be expended, then the landing legs and grid fins are omitted from the vehicle. The landing legs are made of carbon fiber with an aluminum [[honeycomb structure]]. The four legs stow along the sides of each core during liftoff and extend outward and down just before landing.<ref name=pm20120207>{{cite news|last=Simberg|first=Rand |title=Elon Musk on SpaceX's Reusable Rocket Plans |url=http://www.popularmechanics.com/science/space/rockets/elon-musk-on-spacexs-reusable-rocket-plans-6653023|access-date=February 7, 2012|publisher=Popular Mechanics|date=February 8, 2012|archive-url=https://web.archive.org/web/20141006092432/http://www.popularmechanics.com/science/space/rockets/elon-musk-on-spacexs-reusable-rocket-plans-6653023|archive-date=October 6, 2014|url-status=live}}</ref>
+
+Most Falcon Heavy launches have used a second stage equipped with a medium or long mission‑extension kit, which enable a longer coast phase between second‑stage ignitions. The kit includes strengthened [[Composite overwrapped pressure vessel|COPV]] tanks for pressurization control, additional [[TEA-TEB]] ignition fluid, and most visibly, a gray band painted on the metal skin over the [[RP-1]] tank, which absorbs sunlight and helps prevent the propellant from freezing during the long coast phase.<ref name="auto4">{{Cite web |last=Ralph |first=Eric |date=October 11, 2022 |title=SpaceX's first Falcon Heavy launch in three years eyes late-October liftoff |url=https://www.teslarati.com/spacex-falcon-heavy-rocket-first-launch-three-years-take-two/ |access-date=October 11, 2022 |website=TESLARATI |language=en-US |archive-date=October 11, 2022 |archive-url=https://web.archive.org/web/20221011155557/https://www.teslarati.com/spacex-falcon-heavy-rocket-first-launch-three-years-take-two/ |url-status=live }}</ref>
+
+== Rocket specifications ==
+<!-- as of 16 June 2019, 100% of the statements made in this table were sourced from a single primary source. Over time, this is likely to change as multiple editors add statements, and new parameters, to the table. When doing so, you should also add a source citation. -->
+{| class="wikitable sortable mw-collapsible" style="font-size:small; text-align:center;"
+|+Falcon Heavy specifications and characteristics<ref name="EspaceEtExplorationNo51">{{cite magazine |title=Fiche Technique: Falcon Heavy|language=fr|trans-title=Technical data sheet: Falcon Heavy |url=http://www.espace-exploration.com/fr/numeros/672-espace-et-exploration-n%C2%B051|magazine=Espace & Exploration|issue=51|pages=62–63|date=June 2019|access-date=June 16, 2019|archive-url=https://web.archive.org/web/20190616091947/http://www.espace-exploration.com/fr/numeros/672-espace-et-exploration-n%25C2%25B051|archive-date=June 16, 2019|url-status=live}}</ref>
+|-
+! Characteristic
+! First stage core unit<br />(1 × center, 2 × booster)
+! Second stage
+! Payload fairing
+|-
+! Height<ref name=EspaceEtExplorationNo51/>
+| {{cvt|42.6|m}}
+| {{cvt|12.6|m}}
+| {{cvt|13.2|m}}
+|-
+! Diameter<ref name=EspaceEtExplorationNo51/>
+| {{cvt|3.7|m}}
+| {{cvt|3.7|m}}
+| {{cvt|5.2|m}}
+|-
+! Dry mass<ref name=EspaceEtExplorationNo51/>
+| {{cvt|22.2|t|lb}}
+| {{cvt|4|t|lb}}
+| {{cvt|1.7|t|lb}}
+|-
+! Fueled mass
+| {{cvt|433.1|t|lb}}
+| {{cvt|111.5|t|lb}}
+| {{n/a}}
+|-
+! Structure type
+| LOX tank: [[monocoque]]<br />Fuel tank: skin and [[Stringer (aircraft)|stringer]]
+| LOX tank: monocoque<br />Fuel tank: skin and stringer
+| Monocoque halves
+|-
+! Structure material
+| [[Aluminium-lithium alloy|Aluminum–lithium]] skin; [[Aluminium|aluminum]] domes
+| Aluminum–lithium skin; aluminum domes
+| [[Carbon fiber]]
+|-
+! Engine
+| 9 × [[Merlin 1D]]
+| 1 × [[Merlin 1D Vacuum]]
+| rowspan=14 {{n/a}}
+|-
+! Engine type
+| [[Liquid-propellant rocket|Liquid]], [[Gas-generator cycle|gas generator]]
+| Liquid, gas generator
+|-
+! Propellant
+| [[Subcooled]] [[liquid oxygen]], kerosene ([[RP-1]])
+| Liquid oxygen, kerosene (RP-1)
+|-
+! Liquid oxygen tank capacity<ref name=EspaceEtExplorationNo51/>
+| {{cvt|287.4|t|lb}}
+| {{cvt|75.2|t|lb}}
+|-
+! Kerosene tank capacity<ref name=EspaceEtExplorationNo51/>
+| {{cvt|123.5|t|lb}}
+| {{cvt|32.3|t|lb}}
+|-
+! Engine nozzle
+| Gimbaled, 16:1 expansion
+| Gimbaled, 165:1 expansion
+|-
+! Engine designer/manufacturer
+| SpaceX
+| SpaceX
+|-
+! [[Thrust]], stage total
+| {{cvt|2327|t-f|MN lbf|order=out}}, sea level
+| {{cvt|95.2|t-f|kN lbf|order=out}}, vacuum
+|-
+! Propellant feed system
+| [[Turbopump]]
+| Turbopump
+|-
+! [[Throttleable rocket engine|Throttle capability]]
+| Yes: {{cvt|42.7–83.2|t-f|kN lbf|order=out}}, sea level
+| Yes: {{cvt|37–95|t-f|kN lbf|order=out}}, vacuum
+|-
+! [[Rocket engine restart|Restart]] capability
+| Yes, in 3 engines for boostback, reentry, and landing
+| Yes, dual redundant [[triethylaluminum|TEA]]-[[triethylborane|TEB]]<br />[[pyrophoric]] [[Rocket ignition|igniters]]
+|-
+! Tank pressurization
+| Heated [[helium]]
+| Heated helium
+|-
+! Ascent [[Spacecraft attitude control|attitude control]]:<br />[[Pitch (aviation)|pitch]], [[Yaw (rotation)|yaw]]
+| [[Gimbaled thrust|Gimbaled]] engines
+| Gimbaled engine and<br />[[nitrogen]] [[Cold gas thruster|gas thrusters]]
+|-
+! Ascent attitude control:<br />[[Flight dynamics (aircraft)|roll]]
+| Gimbaled engines
+| Nitrogen gas thruster
+|-
+! Coast/descent attitude control
+| Nitrogen gas thrusters and [[grid fins]]
+| Nitrogen gas thruster
+| Nitrogen gas thruster
+|-
+! Shutdown process
+| Commanded
+| Commanded
+| {{n/a}}
+|-
+! [[Separation event|Stage separation]] system
+| Pneumatic
+| {{n/a}}
+| Pneumatic
+|}
+
+The Falcon Heavy uses a {{cvt|4.5|m}} [[interstage]] attached to the first stage core.<ref name=EspaceEtExplorationNo51/> It is a [[Composite material|composite structure]] consisting of an [[Aluminium|aluminum]] [[Honeycomb structure|honeycomb core]] surrounded by [[carbon fiber]] face sheet plies. Unlike for Falcon 9, the black thermal protection layer on the interstage of Block 5 center core boosters is later painted white, as seen in the Falcon Heavy flights so far, probably due to aesthetics of the Falcon Heavy Logo, providing it a greyish color.<ref>{{Cite web |title=SpaceX Falcon Heavy : USSF-67 : KSC LC-39A : 15 January 2023 (22:56 UTC) |url=https://forum.nasaspaceflight.com/index.php?topic=53881.msg2449996#msg2449996 |access-date=January 31, 2023 |website=forum.nasaspaceflight.com |archive-date=January 31, 2023 |archive-url=https://web.archive.org/web/20230131165437/https://forum.nasaspaceflight.com/index.php?topic=53881.msg2449996#msg2449996 |url-status=live }}</ref> The overall length of the vehicle at launch is {{cvt|70|m}}, and the total fueled mass is {{cvt|1420|t|lb}}. Without recovery of any stage, the Falcon Heavy can theoretically inject a {{cvt|63.8|t|lb}} payload into a low Earth orbit, or {{cvt|16.8|t|lb}} to [[Venus]] or [[Mars]].<ref name=EspaceEtExplorationNo51/> However, because of the structural limitations, the maximum weight Falcon Heavy can lift is reduced.<ref name="gao202206">{{cite web |title=GAO-22-105212 – NASA Assessments of Major Projects, June 2022 |url=https://www.gao.gov/assets/gao-22-105212.pdf |publisher=United States Government Accountability Office}}</ref>
+
+The Falcon Heavy includes first-stage [[SpaceX reusable launch system development program#Technologies|recovery systems]], to allow SpaceX to [[Return to launch site|return the first stage boosters to the launch site]] as well as recover the first stage core following landing at an [[Autonomous Spaceport Drone Ship]] barge after completion of primary mission requirements. These systems include four deployable [[Launch vehicle landing gear|landing legs]], which are locked against each first-stage tank core during ascent and deploy just prior to touchdown. Excess propellant reserved for Falcon Heavy first-stage recovery operations will be diverted for use on the primary mission objective, if required, ensuring sufficient performance margins for successful missions. The nominal payload capacity to a [[geostationary transfer orbit]] (GTO) is {{cvt|8|t|lb}} with recovery of all three first-stage cores (the price per launch is US$97 million), versus {{cvt|26.7|t|lb}} in fully expendable mode. The Falcon Heavy can also inject a {{cvt|16|t|lb}} payload into GTO if only the two side boosters are recovered.<ref name=EspaceEtExplorationNo51/>
+
+== Capabilities ==
+[[File:Arabsat-6A Mission (40628437283).jpg|thumb|Twenty-seven Merlin engines firing during launch of [[Arabsat-6A]] in 2019]]
+
+The partially reusable Falcon Heavy falls into the [[heavy-lift launch vehicle|heavy-lift]] range of launch systems, capable of lifting {{cvt|20|-|50|t|lb}} into low Earth orbit (LEO), under the classification system used by a NASA human spaceflight review panel.<ref name=hsf200910>{{Source-attribution|sentence=yes|{{cite web|url=https://www.nasa.gov/pdf/396093main_HSF_Cmte_FinalReport.pdf |title=Seeking a Human Spaceflight Program Worthy of a Great Nation|date=October 2009|publisher=NASA|access-date=June 24, 2017|archive-url=https://web.archive.org/web/20111213100849/http://www.nasa.gov/pdf/396093main_HSF_Cmte_FinalReport.pdf|archive-date=December 13, 2011|url-status=live}} }}</ref> A fully expendable Falcon Heavy is in the [[Super heavy-lift launch vehicle|super heavy-lift]] category with a maximum payload of {{cvt|64|t|lb}} to LEO.
+
+The initial concept (Falcon 9-S9 2005) envisioned payloads of {{cvt|24.75|t|lb}} to LEO, but by April 2011 this was projected to be up to {{cvt|53|t|lb}}<ref name="sxfh-20110404"/> with [[geostationary transfer orbit]] (GTO) payloads up to {{cvt|12|t|lb}}.<ref name=sx20111203/> Later reports in 2011 projected higher payloads beyond LEO, including {{cvt|19|t|lb}} to GTO,<ref>{{cite web |title=SpaceX Brochure|url=http://www.spacex.com/downloads/spacex-brochure.pdf|access-date=June 14, 2011|url-status=dead|archive-url=https://web.archive.org/web/20110809000459/http://www.spacex.com/downloads/spacex-brochure.pdf|archive-date=August 9, 2011}}</ref> {{cvt|16|t|lb}} to [[Trans-lunar injection|translunar trajectory]], and {{cvt|14|t|lb}} on a trans-Martian orbit to [[Mars]].<ref name=spx110405>{{cite web |title=SpaceX Press Conference|url=http://www.spacex.com/multimedia/videos.php?id=60|publisher=SpaceX|access-date=April 16, 2011|archive-url=https://web.archive.org/web/20120320034746/http://www.spacex.com/multimedia/videos.php?id=60|archive-date=March 20, 2012|url-status=live}}</ref><ref name="8m">{{cite web |title=Feasibility of a Dragon-derived Mars lander for scientific and human-precursor investigations|publisher=8m.net|date=October 31, 2011|url=http://digitalvideo.8m.net/SpaceX/RedDragon/karcz-red_dragon-nac-2011-10-29-1.pdf|access-date=May 14, 2012|archive-url=https://web.archive.org/web/20120616154043/http://digitalvideo.8m.net/SpaceX/RedDragon/karcz-red_dragon-nac-2011-10-29-1.pdf|archive-date=June 16, 2012|url-status=live}}</ref>
+
+By late 2013, SpaceX raised the projected GTO payload for Falcon Heavy to {{cvt|21.2|t|lb}}.<ref>{{cite web |title=Capabilities & Services|url=http://www.spacex.com/about/capabilities|year=2013|access-date=March 25, 2014|publisher=SpaceX|url-status=dead|archive-url=https://web.archive.org/web/20131007205105/http://www.spacex.com/about/capabilities|archive-date=October 7, 2013}}</ref>
+
+[[File:Falcon heavy June 2019.jpg|thumb|upright=1.3|Long exposure of a night launch, June 25, 2019]]
+In April 2017, the projected LEO payload for Falcon Heavy was raised from {{cvt|54.4|to|63.8|t|lb}}. The maximum payload is achieved when the rocket flies a fully [[expendable launch system|expendable]] launch profile, not recovering any of the three first-stage boosters.<ref name=spacex-capabilities/> With just the core booster expended, and two side-boosters recovered, Musk estimates the payload penalty to be around 10%, which would still yield over {{cvt|57|t|lb}} of lift capability to LEO.<ref>{{cite tweet|number=963094533830426624 |title=Side boosters landing on droneships & center expended is only ~10% performance penalty vs fully expended. Cost is only slightly higher than an expended F9, so around US$95 million.|user=elonmusk|date=February 12, 2018}}</ref> Returning all three boosters to the launch site rather than landing them on drone ships would yield about 30 t of payload to LEO.<ref name="musk20170929payload">{{cite AV media |url=https://www.youtube.com/watch?v=tdUX3ypDVwI&t=15m35s |title=Becoming a Multiplanet Species |date=September 29, 2017 |last=Musk |first=Elon |medium=video |language=en-us |publisher=SpaceX |location=Adelaide Australia |access-date=December 17, 2018 |archive-url=https://ghostarchive.org/varchive/youtube/20211113/tdUX3ypDVwI |archive-date=November 13, 2021 |url-status=live |via=YouTube}}{{cbignore}}</ref>
+
+{| class="wikitable"
+|+ Maximum theoretical payload capacity
+|-
+! rowspan="2" |Destination
+! colspan="3" |Falcon Heavy
+! rowspan="2" |Falcon 9
+|-
+! August 2013<br />to April 2016
+! May 2016<br />to March 2017
+! Since<br />April 2017
+|-
+| LEO (28.5°) expendable
+| 53 t
+| 54.4 t
+| 63.8 t
+| 22.8 t
+|-
+| GTO (27.0°) expendable
+| 21.2 t
+| 22.2 t
+| 26.7 t
+| 8.3 t
+|-
+| GTO (27.0°) reusable
+| 6.4 t
+| 6.4 t
+| 8 t
+| 5.5 t
+|-
+| Mars
+| 13.2 t
+| 13.6 t
+| 16.8 t
+| 4 t
+|-
+| Pluto
+| –
+| 2.9 t
+| 3.5 t
+| –
+|}
+
+=== Reusability ===
+{{main|SpaceX reusable launch system development program}}
+
+[[File:Falcon Heavy Side Boosters landing on LZ1 and LZ2 - 2018 (25254688767).jpg|thumb|Falcon Heavy [[Reusable launch system|reusable side boosters]] land in unison at [[Cape Canaveral Space Force Station|Cape Canaveral]] [[Landing Zones 1 and 2]] following a [[Falcon Heavy test flight|test flight on February 6, 2018]]]]
+
+From 2013 to 2016, SpaceX conducted parallel development of a reusable rocket architecture for [[Falcon 9]], that applies to parts of Falcon Heavy as well. Early on, SpaceX had expressed hopes that all rocket stages would eventually be [[Reusable launch system|reusable]].<ref name="nsf20090112">{{cite web|url=https://www.nasaspaceflight.com/2009/01/musk-ambition-spacex-aim-for-fully-reusable-falcon-9/ |title=Musk ambition: SpaceX aim for fully reusable Falcon 9|date=January 12, 2009|first=Chris|last=Bergin|publisher=NASASpaceFlight.com|access-date=June 24, 2017|archive-url=https://web.archive.org/web/20170705234507/https://www.nasaspaceflight.com/2009/01/musk-ambition-spacex-aim-for-fully-reusable-falcon-9/|archive-date=July 5, 2017|url-status=live}}</ref> SpaceX has since demonstrated routine land and sea recovery of the [[List of Falcon 9 first-stage boosters|Falcon 9 first stage]], and has successfully recovered multiple [[payload fairing]]s.<ref>{{cite web |title=Fairing Recovery Attempts|url=https://www.spacexfleet.com/fairing-data|publisher=SpaceXFleet|access-date=June 13, 2020|archive-date=June 19, 2020|archive-url=https://web.archive.org/web/20200619175327/https://www.spacexfleet.com/fairing-data|url-status=live}}</ref><ref name="sfn20170331">{{cite web|url=https://spaceflightnow.com/2017/03/31/spacex-flies-rocket-for-second-time-in-historic-test-of-cost-cutting-technology/ |title=SpaceX flies rocket for second time in historic test of cost-cutting technology|date=March 31, 2017|first=Stephen|last=Clark |publisher=Spaceflight Now|access-date=June 24, 2017|archive-url=https://web.archive.org/web/20170609202728/https://spaceflightnow.com/2017/03/31/spacex-flies-rocket-for-second-time-in-historic-test-of-cost-cutting-technology/|archive-date=June 9, 2017|url-status=live}}</ref> In the case of Falcon Heavy, the two outer cores separate from the rocket earlier in the flight, and are thus moving at a lower velocity than in a Falcon 9 launch profile.<ref name="pm20120207"/> For the first flight of Falcon Heavy, SpaceX had considered attempting to recover the second stage,<ref>{{cite tweet|user=elonmusk |number=847882289581359104 |title=Considering trying to bring upper stage back on Falcon Heavy demo flight for full reusability. Odds of success low, but maybe worth a shot.|date=March 31, 2017|access-date=June 24, 2017}}</ref> but did not execute this plan.
+
+Falcon Heavy payload performance to [[geosynchronous transfer orbit]] (GTO) is reduced by the reusable technology, but at a much lower price. When recovering all three booster cores, GTO payload is {{cvt|8|t|lb}}.<ref name=spacex-capabilities/> If only the two outside cores are recovered while the center core is expended, GTO payload would be approximately {{cvt|16|t|lb}}.<ref name=EspaceEtExplorationNo51/> As a comparison, the next-heaviest contemporary rocket until April 2024, the fully expendable Delta IV Heavy, could deliver {{cvt|14.2|t|lb}} to GTO.<ref>{{cite web|url=https://www.ulalaunch.com/rockets/delta-iv/ |title=ULA Delta IV Reference Page|publisher=United Launch Alliance|access-date=February 7, 2018|archive-url=https://web.archive.org/web/20180208023200/https://www.ulalaunch.com/rockets/delta-iv|archive-date=February 8, 2018|url-status=live}}</ref>
+
+=== Propellant crossfeed ===
+Falcon Heavy was originally designed with a "propellant crossfeed" capability, whereby the center core engines would be supplied with fuel and oxidizer from the two side cores until their [[separation event|separation]].<ref name="nss201111">{{cite web|last=Strickland|first=John K. Jr. |title=The SpaceX Falcon Heavy Booster|date=September 2011|url=http://www.nss.org/articles/falconheavy.html |publisher=National Space Society|access-date=November 24, 2012|archive-url=https://web.archive.org/web/20130117112834/http://www.nss.org/articles/falconheavy.html|archive-date=January 17, 2013|url-status=live}}</ref> This approach had previously been proposed by [[Vladimir Chelomei]] for the [[Universal_Rocket#UR-700 |UR-700]] launch system. Operating all engines at full thrust from launch, with fuel supplied mainly from the side boosters, would deplete the side boosters sooner, allowing their earlier separation to reduce the mass being accelerated. This would leave most of the center core propellant available after booster separation.<ref name="prop_cross">{{cite web|url=http://www.spaceref.com/news/viewpr.html?pid=33185 |title=SpaceX Announces Launch Date for the World's Most Powerful Rocket|publisher=SpaceX|date=April 5, 2011|access-date=April 5, 2011|archive-date=January 4, 2013|archive-url=https://archive.today/20130104174313/http://www.spaceref.com/news/viewpr.html?pid=33185|url-status=live}}</ref>
+
+Musk stated in 2016 that crossfeed would not be implemented.<ref>{{cite tweet|user=elonmusk|number=726561442636263425 |title="Does FH expendable performance include crossfeed?" "No cross feed. It would help performance, but is not needed for these numbers".|date=May 1, 2016|access-date=June 24, 2017}}</ref> Instead, the center booster throttles down shortly after liftoff to conserve fuel, and resumes full thrust after the side boosters have separated.<ref name="sxfh"/>
+
+== Launch prices ==
+[[File:Falcon Heavy Launches ViaSat-3 F3 from Kennedy Space Center (9648724).jpg|thumb|A Falcon Heavy launching an [[ViaSat-3]] from [[LC-39A]] in 2026.]]
+At an appearance in May 2004 before the [[United States Senate Committee on Commerce, Science, and Transportation]], Musk testified, "Long term plans call for development of a heavy lift product and even a super-heavy, if there is customer demand. We expect that each size increase would result in a meaningful decrease in cost per pound to orbit. ... Ultimately, I believe US$500 per pound or less is very achievable".<ref name=USsenate200405>{{cite web|url=http://www.spaceref.com/news/viewsr.html?pid=12774|date=May 5, 2004 |title=Space Shuttle and the Future of Space Launch Vehicles|author=Testimony of Elon Musk|publisher=SpaceRef|access-date=June 24, 2017|archive-date=September 9, 2012|archive-url=https://archive.today/20120909215713/http://www.spaceref.com/news/viewsr.html?pid=12774|url-status=live}}</ref> This US$500 per pound ({{cvt|1100|$/kg}}) goal stated by Musk in 2004 is 35% of the cost of the lowest-cost-per-pound [[low Earth orbit|LEO]]-capable launch system in a 2001 study: the [[Zenit (rocket family)|Zenit]], a medium-lift launch vehicle that could carry {{cvt|14|t|lb}} into LEO for US$35–50 million.<ref>{{cite web|last=Sietzen|first=Frank Jr. |title=Spacelift Washington: International Space Transportation Association Faltering; The myth of US$10,000 per pound|url=http://www.spaceref.com/news/viewnews.html?id=301|publisher=SpaceRef|access-date=June 24, 2017|date=March 18, 2001|archive-date=September 13, 2012|archive-url=https://archive.today/20120913114855/http://www.spaceref.com/news/viewnews.html?id=301|url-status=live}}</ref> In 2011, SpaceX stated that the cost of reaching [[low Earth orbit]] could be as low as {{cvt|2200|$/kg}} if an annual rate of four launches can be sustained, and as of 2011 planned to eventually launch as many as 10 Falcon Heavies and 10 Falcon 9s annually.<ref name="spx110405"/>
+
+The published prices for Falcon Heavy launches have changed as development progressed, with announced prices for the various versions of Falcon Heavy priced at US$80–125 million in 2011,<ref name="sxfh-20110404">{{cite web|last=Clark|first=Stephen|url=http://spaceflightnow.com/news/n1104/05falconheavy/ |title=SpaceX enters the realm of heavy-lift rocketry|publisher=Spaceflight Now|date=April 5, 2011|access-date=June 4, 2012|archive-url=https://web.archive.org/web/20130823003145/http://spaceflightnow.com/news/n1104/05falconheavy/|archive-date=August 23, 2013|url-status=live}}</ref> US$83–128 million in 2012,<ref name="sx20111203">{{cite web|url=https://www.spacex.com/vehicles/falcon-heavy/|title=Space Exploration Technologies Corporation – Falcon Heavy|publisher=SpaceX|date=2022|access-date=April 1, 2023|archive-date=April 30, 2023|archive-url=https://web.archive.org/web/20230430094111/https://www.spacex.com/vehicles/falcon-heavy/|url-status=live}}</ref> US$77–135 million in 2013,<ref name=sx20130909>{{cite web|url=http://www.spacex.com/about/capabilities |title=Capabilities and Services |access-date=September 28, 2013|url-status=dead|archive-url=https://web.archive.org/web/20131007205105/http://www.spacex.com/about/capabilities|archive-date=October 7, 2013|date=November 28, 2012}} Retrieved March 25, 2014</ref> US$85 million for up to {{cvt|6.4|t|lb}} to [[Geostationary transfer orbit|GTO]] in 2014, US$90 million for up to {{cvt|8|t|lb}} to GTO in 2016.<ref>{{cite web |url=http://www.spacex.com/about/capabilities |title=Capabilities and Services|work=SpaceX |date=May 3, 2016|archive-url=https://web.archive.org/web/20140702095808/http://www.spacex.com/about/capabilities |archive-date=July 2, 2014 |author1=Spacexcmsadmin }}</ref>
+
+From 2017 to early 2022, the price has been stated at US$150 million for {{cvt|63.8|t|lb}} to LEO or {{cvt|26.7|t|lb}} to GTO (fully expendable).<ref>{{cite web |title=SpaceX|url=http://www.spacex.com/|access-date=June 4, 2020|publisher=SpaceX|archive-date=March 7, 2011|archive-url=https://web.archive.org/web/20110307010135/http://www.spacex.com/|url-status=live}}</ref> This equates to a price of US$2,350 per kg to LEO and US$5,620 per kg to GTO. In 2022, the published price for a reusable launch was $97 million.<ref name="spacex-capabilities2">{{cite web |year=2022 |title=Capabilities & Services |url=https://www.spacex.com/media/Capabilities%26Services.pdf |url-status=dead |archive-url=https://web.archive.org/web/20220322170331/https://www.spacex.com/media/Capabilities%26Services.pdf |archive-date=March 22, 2022 |access-date=March 22, 2022 |publisher=SpaceX }}</ref> In 2022 NASA contracted with SpaceX to launch the [[Nancy Grace Roman Space Telescope]] on a Falcon Heavy for approximately $255 million, including launch service and other mission related costs.<ref>{{Cite web |date=July 19, 2022 |title=NASA Awards Launch Services Contract for Roman Space Telescope |url=http://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-roman-space-telescope |access-date=July 21, 2022 |website=NASA |archive-date=July 20, 2022 |archive-url=https://web.archive.org/web/20220720054133/https://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-roman-space-telescope/ |url-status=live }}</ref>
+
+The nearest competing U.S. rocket was [[United Launch Alliance]]'s [[Delta IV Heavy]] with a LEO payload capacity of {{Cvt|28.4|t|lb}}, could cost more than US$400 million per launch.<ref>{{cite web |title=Preview: Succeed or fail, SpaceX's Falcon Heavy test sure to be a...|url=https://www.planetary.org/articles/20180201-falcon-heavy-demo-preview|publisher=United Launch Alliance|access-date=June 4, 2020|website=ulalaunch.com|archive-date=February 8, 2018|archive-url=https://web.archive.org/web/20180208023200/https://www.ulalaunch.com/rockets/delta-iv|url-status=live}}</ref> The Delta IV Heavy was retired in 2024.
+
+Competitors from 2024 onwards may include [[Blue Origin]]'s [[New Glenn]] (45 t to LEO), [[Relativity Space]]'s [[Terran R]] (34 t to LEO), and United Launch Alliance (ULA) [[Vulcan Centaur]] (27 t to LEO). SpaceX's own [[SpaceX Starship|Starship]] (100+ t to LEO) flew its first commercial mission in September 2026.
+
+== Launches and payloads ==
+{{See also|List of Falcon 9 and Falcon Heavy launches}}
+Due to improvements to the performance of [[Falcon 9]], some of the heavier satellites flown to GTO, such as [[Intelsat 35e]]<ref>{{cite web|url=https://www.teslarati.com/spacex-intelsat-35e-launch-july-2/ |title=SpaceX set to launch massive satellite on July 2nd: 3 flights in 9 days|website=teslarati.com|date=June 27, 2017|access-date=May 16, 2018|archive-url=https://web.archive.org/web/20180517082315/https://www.teslarati.com/spacex-intelsat-35e-launch-july-2/|archive-date=May 17, 2018|url-status=live}}</ref> and [[Inmarsat-5]] F4,<ref>{{cite web|url=http://spacenews.com/inmarsat-juggling-two-launches-says-spacex-to-return-to-flight-in-december/|title=Inmarsat, juggling two launches, says SpaceX to return to flight in December|publisher=SpaceNews|date=November 3, 2016|access-date=December 10, 2016|archive-date=October 1, 2021|archive-url=https://web.archive.org/web/20211001053255/https://spacenews.com/inmarsat-juggling-two-launches-says-spacex-to-return-to-flight-in-december/|url-status=live}}</ref> were launched before the debut of Falcon Heavy. SpaceX anticipated the first commercial Falcon Heavy launch would be three to six months after a successful maiden flight,<ref>{{cite news|url=http://spacenews.com/spacex-set-for-falcon-heavy-debut/|title=SpaceX set for Falcon Heavy debut|first=Jeff|last=Foust|publisher=SpaceNews|date=February 5, 2018|access-date=February 6, 2018|archive-date=October 1, 2021|archive-url=https://web.archive.org/web/20211001053336/https://spacenews.com/spacex-set-for-falcon-heavy-debut/|url-status=live}}</ref><ref name="auto">{{cite web|url=https://arstechnica.com/science/2019/01/spacex-may-launch-the-next-falcon-heavy-rocket-in-less-than-two-months/ |title=After government re-opened, SpaceX sought two Falcon Heavy permits|first=Eric|last=Berger|date=January 29, 2019|publisher=Ars Technica|access-date=February 2, 2019|archive-url=https://web.archive.org/web/20190201224627/https://arstechnica.com/science/2019/01/spacex-may-launch-the-next-falcon-heavy-rocket-in-less-than-two-months/|archive-date=February 1, 2019|url-status=live}}</ref> but due to delays, the first commercial payload, [[Arabsat-6A]] was successfully launched on April 11, 2019, a year and two months after the first flight. SpaceX hoped to have 10 launches every year from 2021 on,<ref>{{Source-attribution|{{cite web|url=https://www.faa.gov/space/environmental/nepa_docs/media/SpaceX_Falcon_Program_Draft_EA_508.pdf |title=Draft Environmental Assessment for SpaceX Falcon Launches at Kennedy Space Center and Cape Canaveral Air Force Station|date=2020|publisher=Federal Aviation Administration|access-date=October 24, 2020|archive-date=February 27, 2020|archive-url=https://web.archive.org/web/20200227193817/https://www.faa.gov/space/environmental/nepa_docs/media/SpaceX_Falcon_Program_Draft_EA_508.pdf|url-status=live}}|sentence=yes}}</ref> but there were no launches in 2020, 2021 or 2025.{{Sticky header}}
+{| class="wikitable sticky-header"
+! Flight No.
+! Launch date ([[UTC]])
+!Launch site
+! Payload
+! Payload mass
+! Orbit
+! Customer
+! Price
+! Outcome
+|-
+! rowspan=2 | 1
+| February 6, 2018<br />20:45<ref name=cbs-harwood />
+|[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+| [[Elon Musk's Tesla Roadster]]
+|~{{cvt|1250|kg|disp=}}<ref name="teslaorbit">{{Source-attribution|{{cite web|url=https://ssd.jpl.nasa.gov/horizons_batch.cgi?batch=1&COMMAND=-143205 |title=Tesla Roadster (AKA: Starman, 2018-017A) |date=March 1, 2018|website=ssd.jpl.nasa.gov|publisher=NASA|access-date=March 15, 2018|archive-url=https://web.archive.org/web/20181222032845/https://ssd.jpl.nasa.gov/horizons_batch.cgi?batch=1&COMMAND=-143205 |archive-date=December 22, 2018|url-status=live}}|sentence=yes}}</ref>
+|[[Heliocentric orbit|Heliocentric]]
+| [[SpaceX]]
+| {{N/A|Internal}}
+| {{Success}}<ref>{{cite news|url=https://www.nytimes.com/2018/02/06/science/falcon-heavy-spacex-launch.html |title=Falcon Heavy, in a Roar of Thunder, Carries SpaceX's Ambition Into Orbit|first=Kenneth |last=Chang|date=February 6, 2018|newspaper=The New York Times|access-date=February 6, 2018|archive-url=https://web.archive.org/web/20180216153657/https://www.nytimes.com/2018/02/06/science/falcon-heavy-spacex-launch.html|archive-date=February 16, 2018|url-status=live}}</ref>
+|-
+| colspan="8" | First demonstration flight launched a Tesla Roadster to a [[heliocentric orbit#Trans-Mars injection|trans-Mars injection heliocentric orbit]].<ref>{{cite tweet|user=elonmusk|author-link=Elon Musk|number=936782477502246912 |title=Payload will be my midnight cherry Tesla Roadster playing Space Oddity. Destination is Mars orbit. Will be in deep space for a billion years or so if it doesn't blow up on ascent.|date=December 1, 2017|access-date=December 2, 2017|first=Elon|last=Musk}}</ref><ref>{{cite tweet|user=SpaceX|number=944329692898664448 |title=A Red Car for the Red Planet http://instagram.com/p/BdA94kVgQhU|date=December 22, 2017|access-date=January 8, 2018}}</ref> Both side boosters returned to the launch site and made simultaneous landings; the center core failed to fully relight on landing and crashed into the water adjacent to the droneship, resulting in damage to the vessel's thrusters.<ref name=":0" />
+|-
+! rowspan=2 | 2
+| April 11, 2019<br />22:35<ref>{{cite web|url=http://www.fox35orlando.com/news/local-news/spacex-s-falcon-heavy-rocket-set-to-launch-wednesday-night |title=Launch of SpaceX Falcon Heavy rocket pushed to Thursday|last=FOX|website=WOFL|date=April 11, 2019|access-date=April 11, 2019|archive-url=https://web.archive.org/web/20190411045325/http://www.fox35orlando.com/news/local-news/spacex-s-falcon-heavy-rocket-set-to-launch-wednesday-night|archive-date=April 11, 2019|url-status=live}}</ref>
+|[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+| [[Arabsat-6A]]
+|{{cvt|6465|kg}}<ref>{{cite web |title=Arabsat 6A |url=https://space.skyrocket.de/doc_sdat/arabsat-6a.htm |url-status=live |archive-url=https://web.archive.org/web/20190716192815/https://space.skyrocket.de/doc_sdat/arabsat-6a.htm |archive-date=July 16, 2019 |access-date=April 13, 2019 |publisher=Gunter's Space Page}}</ref>
+|[[Geostationary transfer orbit|GTO]]
+| [[Arab Satellite Communications Organization|Arabsat]]
+| {{N/A|Undisclosed<ref>{{cite web|url=https://spacenews.com/arabsat-ceo-falcon-heavy-gives-our-satellite-extra-life/|title=Arabsat CEO: Falcon Heavy gives our satellite extra life|date=April 11, 2019|publisher=SpaceNews|access-date=April 12, 2019|archive-date=October 1, 2021|archive-url=https://web.archive.org/web/20211001053256/https://spacenews.com/arabsat-ceo-falcon-heavy-gives-our-satellite-extra-life/|url-status=live}}</ref>}}
+| {{Success}}<ref>{{cite news|last1=Clark|first1=Stephen |title=SpaceX's Falcon Heavy successful in commercial debut|url=https://spaceflightnow.com/2019/04/11/spacexs-falcon-heavy-successful-in-commercial-debut/|access-date=April 12, 2019|publisher=Spaceflight Now|date=April 11, 2019|archive-url=https://web.archive.org/web/20190412135306/https://spaceflightnow.com/2019/04/11/spacexs-falcon-heavy-successful-in-commercial-debut/|archive-date=April 12, 2019|url-status=live}}</ref>
+|-
+| colspan="8" | Heavy communications satellite purchased by the Arab League.<ref name=sn20181218>{{cite web|url=https://spacenews.com/nasa-looking-to-launch-delayed-space-science-missions-in-early-2019/|title=NASA looking to launch delayed space science missions in early 2019|last=Foust|first=Jeff|publisher=SpaceNews|date=December 19, 2018|access-date=February 8, 2018|archive-date=October 1, 2021|archive-url=https://web.archive.org/web/20211001053256/https://spacenews.com/nasa-looking-to-launch-delayed-space-science-missions-in-early-2019/|url-status=live}}</ref> All three boosters landed successfully<ref>{{cite news|last1=Graham|first1=William |title=SpaceX Falcon Heavy launches Arabsat-6A|url=https://www.nasaspaceflight.com/2019/04/spacex-falcon-heavy-second-launch-arabsat-6a/ |publisher=NASASpaceFlight.com|date=April 11, 2019|access-date=April 16, 2019|archive-url=https://web.archive.org/web/20190412004843/https://www.nasaspaceflight.com/2019/04/spacex-falcon-heavy-second-launch-arabsat-6a/|archive-date=April 12, 2019|url-status=live}}</ref> but the center core subsequently fell over and was lost during transport due to heavy seas.<ref>{{cite news|last1=Kelly|first1=Emre |title=SpaceX: Falcon Heavy core booster lost to rough seas en route to Port Canaveral|url=https://eu.floridatoday.com/story/tech/science/space/2019/04/15/spacex-falcon-heavy-core-booster-lost-rough-seas-en-route-port-canaveral/3478452002/|newspaper=Florida Today|date=April 15, 2019|access-date=April 16, 2019|archive-date=October 1, 2021|archive-url=https://web.archive.org/web/20211001053347/https://www.floridatoday.com/story/tech/science/space/2019/04/15/spacex-falcon-heavy-core-booster-lost-rough-seas-en-route-port-canaveral/3478452002/|url-status=live}}</ref> The two side-boosters were reused on the [[STP-2]] launch.<ref name="nsf20190306" /><ref>{{cite web|url=https://www.youtube.com/watch?v=DPfHHls50-w |title=SpaceX to Launch Falcon Heavy Rocket #Nasa @Kennedy Space Center, 5:35pm|work=YouTube|date=April 11, 2019 |access-date=April 18, 2019|archive-url=https://web.archive.org/web/20190417234841/https://www.youtube.com/watch?v=DPfHHls50-w|archive-date=April 17, 2019|url-status=live}}</ref>
+|-
+! rowspan=2 | 3
+| June 25, 2019<br />06:30<ref>{{cite web|url=http://www.launchphotography.com/Delta_4_Atlas_5_Falcon_9_Launch_Viewing.html |title=Rocket Launch Viewing at Cape Canaveral: Where & How to Watch, View and See Atlas 5, Delta 4 & Falcon 9 Launches|website=launchphotography.com|access-date=June 20, 2019|archive-url=https://web.archive.org/web/20160209063848/http://www.launchphotography.com/Delta_4_Atlas_5_Falcon_9_Launch_Viewing.html|archive-date=February 9, 2016|url-status=live}}</ref>
+|[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+| [[USAF]] [[Space Test Program|STP-2]]
+|{{cvt|3700|kg}}
+|[[Low Earth Orbit|LEO]] / [[Medium Earth Orbit|MEO]]
+| [[United States Department of Defense]]
+| US$160.9 million<ref>{{cite web |title=Preview: Succeed or fail, SpaceX's Falcon Heavy test sure to be a...|url=https://www.planetary.org/articles/20180201-falcon-heavy-demo-preview|access-date=September 10, 2020|publisher=The Planetary Society|archive-date=September 21, 2020|archive-url=https://web.archive.org/web/20200921074504/https://www.planetary.org/articles/20180201-falcon-heavy-demo-preview|url-status=live}}</ref>
+| {{Success}}
+|-
+| colspan="8" | The mission supported the [[United States Air Force|U.S. Air Force]] [[National Security Space Launch]] (formerly EELV) certification process for the Falcon Heavy.<ref name=sn20181218 /> The original contract price was US$165 million, which was later reduced due to the Air Force agreeing to the use of reused side boosters. Secondary payloads include orbiters: [[LightSail 2]],<ref name="PSO">{{cite web|url=http://sail.planetary.org |title=Lightsail|publisher=Planetary Society|access-date=April 21, 2015|archive-url=https://web.archive.org/web/20150508054745/http://sail.planetary.org/ |archive-date=May 8, 2015|url-status=live}}</ref> [[Green Propellant Infusion Mission|GPIM]],<ref name="About">{{Source-attribution|sentence=yes|{{cite web|url=http://www.nasa.gov/mission_pages/tdm/green/ |title=About Green Propellant Infusion Mission (GPIM)|access-date=February 26, 2014|year=2014|publisher=NASA|archive-url=https://web.archive.org/web/20130424120132/http://www.nasa.gov/mission_pages/tdm/green/|archive-date=April 24, 2013|url-status= live}} }}</ref><ref name='Ball 2014'>{{cite web|url=http://www.ballaerospace.com/page.jsp?page=281 |title=Green Propellant Infusion Mission (GPIM)|access-date=February 26, 2014|year=2014 |publisher=Ball Aerospace|archive-url=https://web.archive.org/web/20130424145843/http://ballaerospace.com/page.jsp?page=281|archive-date=April 24, 2013|url-status=live}}</ref><ref>{{cite web |url=http://www.ballaerospace.com/file/media/D2082%20GPIM%20TU_313.pdf |title=The Green Propellant Infusion Mission (GPIM) |access-date=February 26, 2014 |date=March 2013 |publisher=Ball Aerospace & Technologies Corp. |url-status=dead |archive-url= https://web.archive.org/web/20151220162042/http://www.ballaerospace.com/file/media/D2082%20GPIM%20TU_313.pdf |archive-date=December 20, 2015}}</ref> OTB (hosting the [[Deep Space Atomic Clock]],<ref>{{Source-attribution|sentence=yes|[https://www.nasa.gov/mission_pages/tdm/clock/overview.html Deep Space Atomic Clock (DSAC) Overview] {{Webarchive |url=https://web.archive.org/web/20190412102243/https://www.nasa.gov/mission_pages/tdm/clock/overview.html|date=April 12, 2019}} NASA Accessed on December 10, 2018 }}</ref><ref>[http://www.ga.com/general-atomics-completes-ready-for-launch-testing-of-orbital-test-bed-satellite General Atomics Completes Ready-For-Launch Testing of Orbital Test Bed Satellite] {{Webarchive |url=https://web.archive.org/web/20181214065003/http://www.ga.com/general-atomics-completes-ready-for-launch-testing-of-orbital-test-bed-satellite|date=December 14, 2018}} General Atomics Electromagnetic Systems, press release on April 3, 2018</ref>) six [[COSMIC-2]] (FORMOSAT-7),<ref>{{cite web|url=http://www.spacex.com/press/2012/12/19/spacex-awarded-two-eelv-class-missions-united-states-air-force |title=SpaceX Awarded Two EELV-Class Missions From The United States Air Force|work=SpaceX |date=December 5, 2012|access-date=June 24, 2017|archive-url=https://web.archive.org/web/20130816022145/http://www.spacex.com/press/2012/12/19/spacex-awarded-two-eelv-class-missions-united-states-air-force|archive-date= August 16, 2013|url-status=live |author1=Spacexcmsadmin }}</ref><ref>{{cite web|url=http://space.skyrocket.de/doc_sdat/formosat-7-cosmic-2.htm |title=FORMOSAT 7 / COSMIC-2|publisher=Gunter's Space Page|access-date=June 24, 2017|archive-url=https://web.archive.org/web/20170603213644/http://space.skyrocket.de/doc_sdat/formosat-7-cosmic-2.htm|archive-date=June 3, 2017|url-status=live}}</ref> Oculus-ASR,<ref name="Oculus-ASR (Nanosat 6)">{{cite web|url=http://space.skyrocket.de/doc_sdat/oculus-asr.htm |title=Oculus-ASR|publisher=Gunter's Space Page|access-date=March 15, 2016|archive-url=https://web.archive.org/web/20160301100212/http://space.skyrocket.de/doc_sdat/oculus-asr.htm|archive-date=March 1, 2016|url-status=live}}</ref> Prox-1,<ref name="PSO" /> and [[Innovative Space-based Radar Antenna Technology|ISAT]].<ref>{{cite web|url=http://spaceflights.news/?p=13208 |title=Falcon overloaded with knowledge – Falcon Heavy rocket under the Space Test Program 2 scheduled in October 2016 |publisher=Spaceflights News|access-date=June 24, 2017|archive-url=https://web.archive.org/web/20170709234507/http://spaceflights.news/?p=13208|archive-date=July 9, 2017|url-status=usurped}}</ref> Successfully reused the boosters from the second Falcon Heavy flight.<ref name="auto" /><ref name="nsf20190306">{{cite web|url=https://www.nasaspaceflight.com/2019/03/falcon-heavy-starlink-headline-spacexs-manifest/ |title=Falcon Heavy and Starlink headline SpaceX's upcoming manifest|date=March 6, 2019|publisher=NASASpaceFlight.com|access-date=April 2, 2019|archive-url=https://web.archive.org/web/20190330063007/https://www.nasaspaceflight.com/2019/03/falcon-heavy-starlink-headline-spacexs-manifest/|archive-date=March 30, 2019|url-status=live}}</ref> Center core failed to land on the droneship and was lost.<ref>{{cite web|url=https://www.inverse.com/article/57032-spacex-watch-falcon-heavy-center-core-narrowly-miss |title=SpaceX, Falcon Heavy center core narrowly miss|date=June 25, 2019 |publisher=Inverse|access-date=June 28, 2019|archive-url=https://web.archive.org/web/20190628162200/https://www.inverse.com/amp/article/57032-spacex-watch-falcon-heavy-center-core-narrowly-miss|archive-date=June 28, 2019|url-status=live}}</ref>
+|-
+! rowspan=2 | 4
+| November 1, 2022<br />13:41<ref>{{cite news|url=https://aerospace.org/article/ussf-44-space-force-successfully-completes-first-mission-falcon-heavy-rocket|title=USSF-44: Space Force successfully completes first mission on Falcon Heavy rocket|date=December 12, 2022|access-date=July 23, 2023|archive-date=July 23, 2023|archive-url=https://web.archive.org/web/20230723091408/https://aerospace.org/article/ussf-44-space-force-successfully-completes-first-mission-falcon-heavy-rocket|url-status=live}}</ref>
+|[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+| [[List of USSF launches|USSF-44]]
+|~{{cvt|3750|kg|disp=}}
+|[[Geostationary Earth orbit|GEO]]
+| [[United States Space Force|U.S. Space Force]], [[Boeing Satellite Development Center#Subsidiaries|Millennium Space Systems]] and [[Lockheed Martin Space]]
+| ~US$130 million{{efn|from a US$297 million contract including two Falcon 9s<ref>{{Source-attribution|sentence=yes|{{cite web|url=https://www.afspc.af.mil/News/Article-Display/Article/1762048/air-force-awards-739-million-launch-service-contracts/ |title=Air Force awards US$739 million launch service contracts|publisher=Air Force Space Command|date=February 19, 2019|access-date=April 12, 2019|archive-url=https://web.archive.org/web/20190412204947/https://www.afspc.af.mil/News/Article-Display/Article/1762048/air-force-awards-739-million-launch-service-contracts/|archive-date=April 12, 2019|url-status=dead}} }}</ref><ref>{{cite web|url=https://www.govconwire.com/2019/02/spacex-wins-potential-297m-contract-for-usaf-nro-satellite-launch-services/ |title=SpaceX Wins Potential US$297 million Contract for USAF, NRO Satellite Launch Services|date=February 20, 2019|access-date=April 12, 2019|archive-url=https://web.archive.org/web/20190412010130/https://www.govconwire.com/2019/02/spacex-wins-potential-297m-contract-for-usaf-nro-satellite-launch-services/|archive-date=April 12, 2019|url-status=live}}</ref>}}
+| {{Success}}
+|-
+| colspan="8" | First classified flight of Falcon Heavy. The contract was awarded to SpaceX for a price of under 30% of that of a typical Delta IV Heavy launch (US$440 million). Payload included two separate satellites and at least three additional rideshare payloads (including ''TETRA-1)''<ref>{{cite web | last1=Messier | first1=Doug | url=http://www.parabolicarc.com/2020/04/25/us-space-force-tetra-1-satellite-prepared-for-launch-after-15-month-integration/ | title=US Space Force TETRA-1 Satellite Prepared for Launch After 15-month Integration – Parabolic Arc | work=Parabolic Arc | date=April 25, 2020 | access-date=September 10, 2020 | archive-date=August 13, 2020 | archive-url=https://web.archive.org/web/20200813113321/http://www.parabolicarc.com/2020/04/25/us-space-force-tetra-1-satellite-prepared-for-launch-after-15-month-integration/ | url-status=live }}</ref> and weighed roughly {{cvt|3.7|t|lb}} at launch.<ref>{{cite web|last=Ralph|first=Eric|date=September 9, 2020 |title=SpaceX's next Falcon Heavy launch slips into 2021|url=https://www.teslarati.com/spacex-next-falcon-heavy-launch-delayed-2021/|access-date=September 10, 2020|publisher=Teslarati|archive-date=September 11, 2020|archive-url=https://web.archive.org/web/20200911152311/https://www.teslarati.com/spacex-next-falcon-heavy-launch-delayed-2021/|url-status=live}}</ref> They were launched in a direct geosynchronous orbit, necessitating for the first time a planned partially expendable launch, that is, to deliberately expend the center core which was configured without grid fins and landing gear needed for a landing,<ref>{{Cite web |title=USSF-44 centre core lacks landing gear and grid fins|url=https://twitter.com/spacex/status/1436489773691113480/photo/1|access-date=September 16, 2021|website=Twitter|language=en|archive-date=September 16, 2021|archive-url=https://web.archive.org/web/20210916134450/https://twitter.com/spacex/status/1436489773691113480/photo/1|url-status=live}}</ref> while the two side-boosters [[Landing Zones 1 and 2|landed at Cape Canaveral Space Force Station]].<ref>{{cite web |author=Clark |first=Stephen |title=After a three-year wait, SpaceX's Falcon Heavy could launch again later this month |url=https://spaceflightnow.com/2022/10/05/after-a-three-year-wait-spacexs-falcon-heavy-could-launch-again-later-this-month/ |url-status=live |archive-url=https://web.archive.org/web/20221005221640/https://spaceflightnow.com/2022/10/05/after-a-three-year-wait-spacexs-falcon-heavy-could-launch-again-later-this-month/ |archive-date=October 5, 2022 |access-date=October 5, 2022 |website=Spaceflight Now |quote=The core stage was expended on the USSF-44, while the rocket’s two side boosters returned to near-simultaneous landings in SpaceX’s recovery zone at Cape Canaveral Space Force Station. A military spokesperson said in 2021 that the Falcon Heavy’s two side boosters on the USSF-44 mission would target landing on two SpaceX drone ships floating downrange in the Atlantic Ocean.}}</ref> It was originally scheduled for Q1 2022, but it was delayed due to payload issues to November 1, 2022.<ref>{{cite web |last=Clark |first=Stephen |url=https://spaceflightnow.com/2022/05/23/launch-of-nasas-psyche-asteroid-mission-delayed-to-late-september/ |title=Launch of NASA's Psyche asteroid mission delayed to late September |work=Spaceflight Now |date=May 23, 2022 |access-date=September 3, 2022 |quote=One of those missions, USSF 44, had been tentatively scheduled for late June, but has been postponed indefinitely.{{nbsp}}... All of the delays to the upcoming Falcon Heavy missions have been caused by payload issues. |archive-date=July 2, 2022 |archive-url=https://web.archive.org/web/20220702133933/https://spaceflightnow.com/2022/05/23/launch-of-nasas-psyche-asteroid-mission-delayed-to-late-september/ |url-status=live }}</ref> The second stage was fitted with a long mission‑extension kit for a long coast phase between second‑stage ignitions. As part of the kit, the stage includes a gray band painted on the metal skin over the RP‑1 tank, which absorbs sunlight and helps prevent the propellant from freezing during the coast.<ref name="auto4"/>
+|-
+! rowspan=2 | 5
+| January 15, 2023<br />22:56<ref>{{cite web |author=Clark |first=Stephen |title=After a three-year wait, SpaceX's Falcon Heavy could launch again later this month |url=https://spaceflightnow.com/2022/10/05/after-a-three-year-wait-spacexs-falcon-heavy-could-launch-again-later-this-month/ |url-status=live |archive-url=https://web.archive.org/web/20221005221640/https://spaceflightnow.com/2022/10/05/after-a-three-year-wait-spacexs-falcon-heavy-could-launch-again-later-this-month/ |archive-date=October 5, 2022 |access-date=October 5, 2022 |website=Spaceflight Now |quote=The Space Force said its USSF-67 mission, which the military says will launch into geosynchronous orbit like USSF-44, is currently scheduled for January.}}</ref>
+|[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+| [[List of USSF launches|USSF-67]]
+|~{{cvt|3750|kg|disp=}}
+|[[Geostationary Earth orbit|GEO]]
+| [[United States Space Force|U.S. Space Force]]
+| US$317 million<br /><small>(includes new infrastructure<ref>{{Cite web |url=https://spacenews.com/spacex-explains-why-the-u-s-space-force-is-paying-316-million-for-a-single-launch/ |website=Space News|title=SpaceX explains why the U.S. Space Force is paying $316 million for a single launch|last=Erwin|first=Sandra |date=November 9, 2020 |access-date=November 10, 2020 |archive-date=June 23, 2023 |archive-url=https://archive.today/20230623030026/https://spacenews.com/spacex-explains-why-the-u-s-space-force-is-paying-316-million-for-a-single-launch/ |url-status=live }}</ref>)</small>
+|{{success}}
+|-
+| colspan="8" | Second classified flight of Falcon Heavy, using a new center core in an expendable configuration (no grid fins or landing gear), while the two boosters were reused<ref name=ussf67sideboosters>{{Cite web |last=Clark |first=Stephen |title=Falcon Heavy rocket on the launch pad for one of SpaceX's most complex missions – Spaceflight Now |url=https://spaceflightnow.com/2022/10/31/falcon-heavy-rocket-on-the-launch-pad-for-one-of-spacexs-most-complex-missions/ |access-date=November 1, 2022 |language=en-US |quote=The next military mission to fly on a Falcon Heavy rocket, named USSF-67, will launch the LDPE 3 spacecraft and a Space Force communications satellite in tandem. That launch is scheduled for January, and will use the same Falcon Heavy side boosters flown on the USSF-44 mission, assuming a successful recovery on the landing zones at Cape Canaveral Space Force Station, the Space Force said. |archive-date=January 1, 2023 |archive-url=https://web.archive.org/web/20230101101348/https://spaceflightnow.com/2022/10/31/falcon-heavy-rocket-on-the-launch-pad-for-one-of-spacexs-most-complex-missions/ |url-status=live }}</ref> side-boosters that [[Landing Zones 1 and 2|landed at Cape Canaveral Space Force Station]]. The second stage was fitted with a long mission‑extension kit. As part of the kit, the stage includes a gray band painted on the metal skin over the RP‑1 tank, which absorbs sunlight and helps prevent the propellant from freezing during the coast.<ref>{{cite web|title=Falcon Heavy could launch three U.S. Space Force missions in 2022|url=https://spacenews.com/falcon-heavy-could-launch-three-u-s-space-force-missions-in-2022//|website=spacenews.com|date=October 31, 2021|access-date=October 31, 2021|archive-date=February 6, 2022|archive-url=https://web.archive.org/web/20220206164822/https://spacenews.com/falcon-heavy-could-launch-three-u-s-space-force-missions-in-2022/|url-status=live}}</ref>
+|-
+! rowspan=4 | 6
+| rowspan=3 | May 1, 2023<br />00:26<ref>{{cite web |url=https://www.nasaspaceflight.com/2023/04/viasat-3-americas/ |title=ViaSat-3 Americas launches on expendable Falcon Heavy |work=[[NASASpaceFlight.com]] |date=April 30, 2023 |access-date=May 1, 2023 |archive-date=April 26, 2023 |archive-url=https://web.archive.org/web/20230426161815/https://www.nasaspaceflight.com/2023/04/viasat-3-americas/ |url-status=live }}</ref>
+| rowspan="3" |[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+| [[ViaSat-3]] F1<ref>{{cite press release|url=http://investors.viasat.com/news-releases/news-release-details/viasat-spacex-enter-contract-future-viasat-3-satellite-launch|title=Viasat, SpaceX Enter Contract for a Future ViaSat-3 Satellite Launch|publisher=ViaSat|date=October 25, 2018|access-date=October 25, 2018|archive-date=July 12, 2023|archive-url=https://web.archive.org/web/20230712110650/https://investors.viasat.com/news-releases/news-release-details/viasat-spacex-enter-contract-future-viasat-3-satellite-launch|url-status=live}}</ref><ref name="SN20181025">{{cite news|url=https://spacenews.com/viasat-books-falcon-heavy-for-viasat-3-launch/|title=Viasat books Falcon Heavy for ViaSat-3 launch|publisher=SpaceNews|first=Caleb|last=Henry|date=October 25, 2018|access-date=October 25, 2018}}</ref>
+| {{cvt|6400|kg}}
+| rowspan="3" | [[Geostationary orbit|GEO]]
+| [[ViaSat]]
+| rowspan="3" {{n/a|Undisclosed}}
+| rowspan="3" {{Success}}
+|-
+| [[Astranis|Aurora 4A (Arcturus)]]<ref>{{cite web |last=Rainbow |first=Jason |url=https://spacenews.com/next-commercial-falcon-heavy-mission-to-launch-debut-astranis-satellite/ |title=Next commercial Falcon Heavy mission to launch debut Astranis satellite |work=[[SpaceNews]] |date=September 23, 2021 |access-date=September 23, 2021 |archive-date=October 1, 2021 |archive-url=https://web.archive.org/web/20211001053258/https://spacenews.com/next-commercial-falcon-heavy-mission-to-launch-debut-astranis-satellite/ |url-status=live }}</ref><ref>{{cite web |url=https://fcc.report/IBFS/SAT-PPL-20210607-00075/8982903.pdf |title=Application for Fixed Satellite Service by Astranis Bermuda Ltd. – Attachment Narrative |work=Astranis Bermuda |publisher=[[Federal Communications Commission|FCC]] |date=June 7, 2021 |access-date=June 10, 2021 |archive-date=June 10, 2021 |archive-url=https://web.archive.org/web/20210610055901/https://fcc.report/IBFS/SAT-PPL-20210607-00075/8982903.pdf |url-status=live }}</ref>
+| {{cvt|300|kg}}
+| [[Astranis]] / [[Pacific Dataport]]
+|-
+| GS-1
+| {{cvt|22|kg}}
+| Gravity Space
+|-
+| colspan="8" | Falcon Heavy was originally slated to launch the Viasat-2 satellite, but due to delays an [[Ariane 5]] [[launch vehicle]] was used.<ref>{{cite web|url=https://spacenews.com/arabsat-falcon-heavy-mission-slated-for-december-january-timeframe/ |title=Arabsat Falcon Heavy mission slated for December–January timeframe|date=June 1, 2018|publisher=SpaceNews|access-date=June 12, 2019}}</ref> Viasat maintained the launch option and delivered its next [[Ka band|Ka-band]] satellite aboard the Falcon Heavy – this one intended to provide service to the [[Americas]] region. Astranis' microGEO satellite Arcturus was manifested in late September 2021. Following a series of MVac engine burns and long periods of coasting, the upper stage of Falcon Heavy deployed the satellite into a near-geosynchronous orbit at approximately T+4:32:27.<ref>{{cite web |url=https://spaceflightnow.com/2018/10/26/viasat-confirms-spacexs-falcon-heavy-will-launch-next-gen-broadband-satellite/ |title=Viasat confirms SpaceX's Falcon Heavy will launch next-gen broadband satellite |publisher=Spaceflight Now|first=Stephen|last=Clark|access-date=April 12, 2019|archive-url=https://web.archive.org/web/20190412011017/https://spaceflightnow.com/2018/10/26/viasat-confirms-spacexs-falcon-heavy-will-launch-next-gen-broadband-satellite/|archive-date=April 12, 2019|url-status=live}}</ref><ref>{{cite web|url=https://www.viasat.com/news/viasat-spacex-enter-contract-future-viasat-3-satellite-launch |title=Viasat, SpaceX Enter Contract for a Future ViaSat-3 Satellite Launch|date=October 25, 2018 |publisher=Viasat|access-date=October 25, 2018|archive-url=https://web.archive.org/web/20181025190003/https://www.viasat.com/news/viasat-spacex-enter-contract-future-viasat-3-satellite-launch|archive-date=October 25, 2018|url-status=live}}</ref> The upper stage went on to successfully deploy the additional payloads, G-Space 1 and Arcturus. This mission was the sixth Falcon‑family launch to use a second stage equipped with the long mission‑extension kit, required for a long coast phase between second‑stage ignitions. As part of the kit, the stage includes a gray band painted on the metal skin over the RP‑1 tank, which absorbs sunlight and helps prevent the propellant from freezing during the coast. This was the first fully expendable mission for Falcon Heavy since its introduction, the center core and side boosters were configured without landing legs or grid fins.
+|-
+! rowspan=2 | 7
+| July 29, 2023<br />03:04<ref>{{cite web |last=Baylor |first=Michael |title=Falcon Heavy – EchoStar 24 (Jupiter 3) |url=https://nextspaceflight.com/launches/details/6944 |url-status=live |archive-url=https://web.archive.org/web/20221107092243/https://nextspaceflight.com/launches/details/6944 |archive-date=November 7, 2022 |access-date=January 6, 2023}}</ref>
+|[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+| [[EchoStar XXIV|Jupiter-3]] ([[EchoStar#Satellite fleet|EchoStar-24]])<ref name=gunterJupiter3>{{cite web |last=Krebs |first=Gunter |url=https://space.skyrocket.de/doc_sdat/jupiter-3.htm |title=Jupiter 3 / EchoStar 24 |work=Gunter's Space Page |date=May 6, 2022 |access-date=May 7, 2022 |archive-date=May 17, 2022 |archive-url=https://web.archive.org/web/20220517133839/https://space.skyrocket.de/doc_sdat/jupiter-3.htm |url-status=live }}</ref>
+|~{{cvt|9200|kg}}
+|[[Geostationary transfer orbit|GTO]]
+| [[EchoStar]]
+| {{n/a|Undisclosed}}
+| {{Success}}
+|-
+| colspan="8" | Heaviest commercial geostationary satellite weighing {{cvt|9200|kg|lb}} at launch. The second stage had a gray band for the same reason as on the USSF-44 flight, but this time it was configured for medium coast phase.<ref name=gunterJupiter3 /> Core expended, two boosters recovered to land. Payload fairing recovery attempted.
+|-
+! rowspan=2 | 8
+|October 13, 2023<br />14:19<ref name="jpl-20221028">{{cite web |date=October 28, 2022 |title=NASA Continues Psyche Asteroid Mission |url=https://www.jpl.nasa.gov/news/nasa-continues-psyche-asteroid-mission |url-status=live |archive-url=https://web.archive.org/web/20221108030113/https://www.jpl.nasa.gov/news/nasa-continues-psyche-asteroid-mission |archive-date=November 8, 2022 |access-date=October 28, 2022 |work=[[JPL]] |publisher=[[NASA]]}}</ref>
+|[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+|''[[Psyche (spacecraft)|Psyche]]''
+|~{{cvt|2608|kg}}
+|[[Heliocentric orbit|Heliocentric]]
+|NASA
+|US$117 million<ref name="NasaPsychePressRelease_2020-28-02">{{Source-attribution|{{cite web|url=https://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-the-psyche-mission/ |title=NASA Awards Launch Services Contract for the Psyche Mission|date=February 28, 2020|publisher=NASA|access-date=February 28, 2020|archive-date=February 28, 2020|archive-url=https://web.archive.org/web/20200228235925/https://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-the-psyche-mission|url-status=live}}|sentence=yes}}</ref>
+|{{Success}}
+|-
+| colspan="8" | Falcon Heavy launched the {{cvt|2.6|t|lb|adj=on}} Psyche orbiter mission into a heliocentric orbit. From there, the [[Psyche (spacecraft)|''Psyche'' spacecraft]] will visit the [[16 Psyche|Psyche]] [[asteroid]] in the [[main asteroid belt]].<ref name=NasaPsychePressRelease_2020-28-02 /> Core expended, two boosters recovered to land. No gray band on second stage as the flight plan did not include long coast phases.
+|-
+! rowspan=2 | 9
+|December 29, 2023<br />01:07<ref>{{cite web |last=Davenport |first=Justin |url=https://www.nasaspaceflight.com/2023/12/otv-7/ |title=Falcon Heavy launches USSF-52 spaceplane |date=December 29, 2023 |access-date=December 29, 2023 |work=NASASpaceFlight}}</ref>
+|[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+| USSF-52 ([[Boeing X-37]]B [[OTV-7]])
+|~{{cvt|6350|kg}} + OTV payload
+|[[High Earth Orbit|HEO]]
+| [[Department of the Air Force Rapid Capabilities Office]]<ref>{{Cite web |date=November 8, 2023 |title=Department of the Air Force scheduled to launch seventh X-37B mission |url=https://www.spaceforce.mil/News/Article-Display/Article/3583347/department-of-the-air-force-scheduled-to-launch-seventh-x-37b-mission/ |access-date=November 30, 2023 |website=United States Space Force |language=en-US |archive-date=November 20, 2023 |archive-url=https://web.archive.org/web/20231120180927/https://www.spaceforce.mil/News/Article-Display/Article/3583347/department-of-the-air-force-scheduled-to-launch-seventh-x-37b-mission/ |url-status=live }}</ref>/[[United States Space Force|U.S. Space Force]]
+| US$149 million<ref>{{cite web|url=https://www.afspc.af.mil/News/Article-Display/Article/1559450/air-force-awards-afspc-52-launch-services-contract-to-spacex/ |title=Air Force Awards AFSPC-52 Launch Services Contract to SpaceX|work=Air Force Space Command (Archived) |publisher=Air Force Space Command|date=June 21, 2018|access-date=September 9, 2021|archive-url=https://web.archive.org/web/20180628050728/https://www.afspc.af.mil/News/Article-Display/Article/1559450/air-force-awards-afspc-52-launch-services-contract-to-spacex/|archive-date=June 28, 2018|url-status=dead}}</ref><ref>{{Cite web |date=August 20, 2021 |title=Contracts For Aug. 20, 2021 |url=https://www.defense.gov/Newsroom/Contracts/Contract/Article/2741226/ |access-date=July 20, 2022 |website=United States Department of Defense |quote=Space Exploration Technologies Corp., Hawthorne, California, has been awarded a $19,226,072 bilateral modification (P00009) to previously awarded Space Force 52 contract FA8811-18-C-0003... ...the total cumulative face value of the contract is $149,226,072. |archive-date=September 2, 2021 |archive-url=https://web.archive.org/web/20210902173631/https://www.defense.gov/Newsroom/Contracts/Contract/Article/2741226/ |url-status=dead }}</ref>
+| {{Success|Success}}
+|-
+| colspan="8" | Third classified flight of Falcon Heavy, awarded in June 2018. This mission was the fourth flight of the second [[Boeing X-37|X-37B]] vehicle and the seventh overall flight in the [[Boeing X-37|X-37B]] program, as well as the first X-37B flight to a [[Highly elliptical orbit|highly elliptical]] [[high Earth orbit]].<ref>{{Cite tweet |number=1755974823119872007 |user=planet4589 |title=Congrats to Tomi Simola for locating the secret X-37B spaceplane. OTV 7 is in a 323 x 38838&nbsp;km x 59.1 deg orbit. Could be testing out a new HEO IR sensor for future early warning satellites – just a wild speculation on my part here. |first=Jonathan |last=McDowell |author-link=Jonathan McDowell |date=February 9, 2024}}</ref><ref>{{cite news|last1=Erwin|first1=Sandra|url=https://spacenews.com/u-s-air-force-x-37b-spaceplane-to-launch-on-a-spacex-falcon-heavy-rocket/|title=U.S. Air Force X-37B spaceplane to launch on a SpaceX Falcon Heavy rocket|publisher=SpaceNews|date=November 8, 2023|access-date=November 11, 2023}}</ref><ref>{{cite web |last1=Clark |first1=Stephen |title=In a surprise move, the military's spaceplane will launch on Falcon Heavy |url=https://arstechnica.com/space/2023/11/in-a-surprise-move-the-militarys-spaceplane-will-launch-on-falcon-heavy/ |publisher=Ars Technica |access-date=November 11, 2023 |date=November 8, 2023 |archive-date=November 10, 2023 |archive-url=https://web.archive.org/web/20231110211350/https://arstechnica.com/space/2023/11/in-a-surprise-move-the-militarys-spaceplane-will-launch-on-falcon-heavy/ |url-status=live }}</ref> It was intended to include NASA's ''Seeds-2'' experiment investigating the effects of space-based radiation on plant seeds during a long-duration spaceflight. The center core expended and the two boosters were recovered to land.<ref>{{Cite web |url=https://www.space.com/space-force-x-37b-spacex-falcon-heavy-1st-launch-dec-2023 |title=SpaceX will launch the Space Force's mysterious X-37B space plane on a Falcon Heavy rocket Dec. 10 |website=[[Space.com]] |date=November 9, 2023 |access-date=November 17, 2023 |archive-date=November 17, 2023 |archive-url=https://web.archive.org/web/20231117201312/https://www.space.com/space-force-x-37b-spacex-falcon-heavy-1st-launch-dec-2023 |url-status=live }}</ref>
+|-
+! rowspan=2 | 10
+| June 25, 2024<br />21:26<ref>{{Cite web |date=June 25, 2024 |title=Powerful GOES-U weather satellite launches to orbit atop SpaceX Falcon Heavy rocket (video) |url=https://www.space.com/spacex-falcon-heavy-goes-u-weather-satellite-launch |access-date=June 25, 2024 |website=Space.com |language=en}}</ref>
+|[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+| [[GOES-19]]
+|{{cvt|5000|kg}}
+|[[Geostationary transfer orbit|GTO]]
+| [[NOAA]]
+| US$152.5 million
+| {{Success}}
+|-
+| colspan="8" | In September 2021, NASA awarded SpaceX a launch services contract for the geostationary [[GOES-19]] weather satellite (known as GOES-U during launch).<ref>{{Cite web|last=Margetta|first=Robert|date=September 10, 2021 |title=NASA Awards Launch Services Contract for GOES-U Mission|url=http://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-goes-u-mission|access-date=September 10, 2021|website=NASA|archive-date=September 11, 2021|archive-url=https://web.archive.org/web/20210911071148/http://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-goes-u-mission/|url-status=live}}</ref> All three Falcon 9 boosters were new. Both side boosters landed at [[Landing Zones 1 and 2]] while the center core was expended. This mission was the fourth Falcon‑family launch to use a second stage with the medium mission‑extension kit for a longer coast between ignitions. Modifications include a gray band painted on the metal skin over the RP‑1 tank that absorbs sunlight to prevent propellant freezing.
+
+|-
+! rowspan=2 | 11
+| October 14, 2024<br />16:06<ref>{{Cite web |date=October 14, 2024 |title=Liftoff of NASA's Europa Clipper! |url=https://blogs.nasa.gov/europaclipper/2024/10/14/liftoff-of-nasas-europa-clipper/ |access-date=October 14, 2024 |website=NASA |language=en}}</ref>
+|[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+| ''[[Europa Clipper]]''
+|{{cvt|6065|kg}}
+|[[Heliocentric orbit|Heliocentric]]
+| [[NASA]]
+| US$178 million<ref>{{Source-attribution|sentence=yes|{{cite press release |url=https://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-the-europa-clipper-mission |title=NASA Awards Launch Services Contract for the Europa Clipper Mission |publisher=[[NASA]] |date=July 23, 2021 |access-date=July 24, 2021 |archive-date=July 23, 2021 |archive-url=https://web.archive.org/web/20210723222308/https://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-the-europa-clipper-mission/ |url-status=live }} }}</ref>
+| {{Success}}
+|-
+| colspan="8" | [[Europa Clipper]] is to conduct a detailed survey of [[Europa (moon)|Europa]] and use a sophisticated suite of science instruments to investigate whether the icy moon has conditions suitable for life. Key mission objectives are to produce high-resolution images of Europa's surface, determine its composition, look for signs of recent or ongoing geological activity, measure the thickness of the moon's icy shell, search for subsurface lakes, and determine the depth and salinity of Europa's ocean. The mission makes flybys of Mars and Earth before arriving at Jupiter in April 2030. The Falcon Heavy for this mission was fully expendable as both the side boosters and core were expended (and configured without landing legs and grid fins). This was the second fully expendable Falcon Heavy mission after Viasat-3 F1 in May 2023.<ref>{{Cite web |title=The Flagship: Europa Clipper Inches Forward, Shackled to the Earth|url=https://www.supercluster.com/editorial/europa-clipper-inches-forward-shackled-to-the-earth|access-date=December 6, 2021|website=Supercluster|language=en|archive-date=November 10, 2021|archive-url=https://web.archive.org/web/20211110104835/https://www.supercluster.com/editorial/europa-clipper-inches-forward-shackled-to-the-earth/|url-status=live}}</ref><ref>{{Cite web|date=February 11, 2021 |title=NASA to use commercial launch vehicle for Europa Clipper|url=https://spacenews.com/nasa-to-use-commercial-launch-vehicle-for-europa-clipper/|access-date=December 6, 2021|website=SpaceNews|language=en-US|archive-date=February 14, 2021|archive-url=https://archive.today/20210214035156/https://spacenews.com/nasa-to-use-commercial-launch-vehicle-for-europa-clipper/|url-status=live}}</ref>
+|-
+! rowspan=2 | 12
+|{{date table sorting|April 29, 2026}}<br />14:13<ref>{{Cite web |date=April 29, 2026 |title=SpaceX launches 6-ton ViaSat-3 F3 satellite on Falcon Heavy rocket |url=https://spaceflightnow.com/2026/04/29/spacex-launches-6-ton-viasat-3-f3-satellite-on-falcon-heavy-rocket/ |access-date=April 29, 2026  |website=Spaceflight Now |language=en}}</ref>
+|[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+|[[ViaSat-3]] F3
+|{{cvt|6400|kg}}
+|[[Geostationary transfer orbit|GTO]]
+|[[ViaSat]]
+|{{n/a|Undisclosed}}
+|{{Success}}
+|-
+| colspan="8" | Ka-band satellite for the APAC region. The mission switched to Falcon Heavy due to delays with [[Ariane 6]]. The center core was expended, while both side boosters were recovered. Boosters [[List of Falcon 9 first-stage boosters#B1072|B1072]] and [[List of Falcon 9 first-stage boosters#B1075|B1075]] flew as the side cores. B1075 had previously flown 21 Falcon 9 missions from [[Vandenberg Space Force Base|Vandenberg]] before being converted into a side booster for this launch. It landed at [[SpaceX Landing Zone 40|LZ-40]], becoming the first Falcon Heavy side booster to touch down at the pad. This mission was the eighth Falcon‑family launch to use a second stage equipped with the medium mission‑extension kit, required for a longer coast phase between second‑stage ignitions. As part of the kit, the stage includes a gray band painted on the metal skin over the RP‑1 tank, which absorbs sunlight and helps prevent the propellant from freezing during the coast.
+|-
+! rowspan=2 | 13
+| {{date table sorting|August 30, 2026}}<br />11:26<ref>{{Cite web |title=Roman Space Telescope Mission |url=https://www.spacex.com/launches/roman |publisher=SpaceX |date=August 30, 2026 |access-date=August 30, 2026}}</ref>
+| [[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+| [[Nancy Grace Roman Space Telescope]]
+| {{cvt|9174|kg}}
+| [[Lagrange point#L2|Sun–Earth L<sub>2</sub>]]
+| [[NASA]] ([[Launch Services Program|LSP]])
+| US$255 million<ref name="auto2">{{cite press release |title=NASA Awards Launch Services Contract for Roman Space Telescope |date=July 19, 2022 |url=https://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-roman-space-telescope |access-date=July 19, 2022 |publisher=[[NASA]]}}</ref>
+| {{Success}}
+|-
+| colspan="8" | NASA space observatory designed to investigate [[Dark energy|dark energy]], search for [[Exoplanet|exoplanets]], and conduct wide-field [[Infrared astronomy|infrared astrophysics]] from the [[Lagrange point#L2|Sun–Earth L<sub>2</sub>]] point. Featuring a 2.4-meter (7.9&nbsp;ft) aperture with a field of view 100 times larger than the [[Hubble Space Telescope]], the mission also serves as a technology demonstrator for advanced coronagraphic imaging.<ref name="auto2"/> The Falcon Heavy center core was expended, while both side boosters were successfully recovered with simultaneous landings at [[Landing Zones 1 and 2|Landing Zone 2]] and [[SpaceX Landing Zone 40|Landing Zone 40]] at Cape Canaveral Space Force Station.
+|-
+! rowspan=2 | 14
+| {{date table sorting|October 2, 2026}}<br />03:54<ref name="auto1">{{Cite web |last=Alaieva |first=Liliia |date=2026-10-02 |title=U.S. intelligence selects Falcon Heavy for a classified mission for the first time |url=https://universemagazine.com/en/u-s-intelligence-selects-falcon-heavy-for-a-classified-mission-for-the-first-time/ |access-date=2026-10-02 |website=Universe Space Tech |language=en-US}}</ref>
+| [[Kennedy Space Center|Kennedy]]
+| [[List of NRO launches|NROL-97]]
+| {{n/a|Undisclosed}}
+| {{n/a|Undisclosed}}
+| [[US National Reconnaissance Office|NRO]]
+| {{n/a|Undisclosed}}
+| {{Success}}
+|-
+| colspan="8" |This marked the first National Reconnaissance Office (NRO) mission launched aboard a Falcon Heavy rocket. Details about the U.S. reconnaissance satellites and their capabilities remain classified.<ref name="auto1"/><ref name=":2">{{Cite web |last=Space Systems Command |date=April 7, 2025 |title=Space Systems Command Releases National Security Space Launch Phase 3 Lane 2 FY25 Mission Assignments |url=https://www.ssc.spaceforce.mil/Newsroom/Article-Display/Article/4148471/space-systems-command-releases-national-security-space-launch-phase-3-lane-2-fy |access-date=April 10, 2025}}</ref>
+|}
+
+=== Future launches ===
+{{Sticky header}}
+{| class="wikitable sticky-header"
+! Date
+! Payload
+! Customer
+! Price
+|-
+| January 2027
+| [[Griffin Mission One]]
+| [[Astrobotic Technology|Astrobotic]] / [[NASA]]
+|
+|-
+| colspan="4" | Astrobotic's Griffin Mission One is a lunar lander contracted by NASA as part of the [[Commercial Lunar Payload Services]] program. The lander, the company's second after [[Peregrine Mission One]], is expected to land in a region of interest in the Moon's south polar region with scientific payloads attached.
+|-
+|2027
+|Griffin Mission Two
+|[[Astrobotic]]
+|
+|-
+| colspan="4" |Astrobotic's third lunar lander mission (second Griffin lander).{{Citation needed|date=October 2026}}<ref>{{cite tweet |number=1650847888916791298 |user=SciGuySpace |title=Astrobotic, which is launching its debut lander on Vulcan, said today it is purchasing a Falcon Heavy for its third lander mission to the Moon. This mission will launch an Astrobotic lander to the Moon's South Pole in 2026. |date=April 25, 2023}}</ref>
+|-
+|2027
+|[[List of NRO Launches|NROL-86]]
+|[[National Reconnaissance Office|NRO]]
+|
+|-
+| colspan="4" |Classified mission for the National Reconnaissance Office.<ref name="auto3">{{Cite web |last=Hitchens |first=Theresa |date=2025-10-03 |title=Space Force taps SpaceX, ULA for first set of critical launches beyond FY27 |url=https://breakingdefense.com/2025/10/space-force-taps-spacex-ula-for-first-set-of-critical-launches-beyond-fy27/ |access-date=2025-10-04 |website=Breaking Defense |language=en-US}}</ref>
+|-
+|2027
+|[[List of USSF launches|USSF-63]]
+|[[US Space Force|USSF]]
+|
+|-
+| colspan="4" |Classified mission for the United States Space Force.<ref name="auto3"/>
+|-
+| 2027
+| [[List of USSF launches|USSF-75]]
+| [[US Space Force|USSF]]
+|
+|-
+| colspan="4" |Classified mission for the United States Space Force.
+|-
+|2027
+|[[List of USSF launches|USSF-155]]
+|[[US Space Force|USSF]]
+|
+|-
+| colspan="4" |Classified mission for the United States Space Force.<ref name="auto3"/>
+|-
+|2027
+|[[List of USSF launches|USSF-174]]
+|[[US Space Force|USSF]]
+|
+|-
+| colspan="4" | Classified mission for the United States Space Force.<ref name=":2" />
+|-
+|2027
+|[[List of USSF launches|USSF-186]]
+|[[US Space Force|USSF]]
+|
+|-
+| colspan="4" |Classified mission for the United States Space Force.<ref name=":2" />
+|-
+|2027
+|[[List of USSF launches|USSF-206]] (WGS-12)
+|[[US Space Force|USSF]]
+|
+|-
+| colspan="4" |[[Wideband Global SATCOM]] satellite.<ref name="auto3"/>
+|-
+
+| July 5, 2028<ref>{{Cite web |title=NASA Awards Launch Services Contract for Dragonfly Mission |url=https://www.nasa.gov/news-release/nasa-awards-launch-services-contract-for-dragonfly-mission/ |last=Donaldson |first=Abbey |date=November 25, 2024 |website=nasa.gov}}</ref>
+| [[Dragonfly (Titan space probe)|Dragonfly]]
+| [[NASA]]
+| US$256.6 million
+|-
+| colspan="4" |  Rotorcraft mission to [[Saturn]]'s moon [[Titan (moon)|Titan]]. Awarded on November 25, 2024. The launch will cost NASA $256.6 million. First Falcon mission to carry an [[Radioisotope thermoelectric generator|RTG]].
+|-
+
+| October 2028<ref>{{Cite web |date=2026-04-16 |title=NASA Begins Implementation for ESA’s Rosalind Franklin Mission to Mars – NASA Science |url=https://science.nasa.gov/blogs/mars-rosa/2026/04/16/nasa-begins-implementation-for-esas-rosalind-franklin-mission-to-mars/ |access-date=2026-04-16 |language=en-US}}</ref><ref>{{Cite web |last=Maglione |first=Mariasole |date=2026-04-16 |title=La NASA ha approvato il supporto alla missione Rosalind Franklin: lancio con Falcon Heavy nel 2028 |url=https://www.astrospace.it/2026/04/16/la-nasa-ha-approvato-il-supporto-alla-missione-rosalind-franklin-lancio-con-falcon-heavy-nel-2028/ |access-date=2026-04-16 |website=AstroSpace |language=it-IT}}</ref>
+| [[Rosalind Franklin (rover)|Rosalind Franklin]]
+| [[ESA]]/[[NASA]]
+|
+|-
+| colspan="4" |  European [[Mars]] rover. The first Falcon mission targeting the surface of Mars ({{as of|2026|4|lc=y}}).
+|-
+| TBA
+| TBA
+| [[Intelsat]]
+|
+|-
+| colspan="4" | This was the first commercial agreement of a Falcon Heavy, and was signed in May 2012.<ref name="spacenews-20180601">{{cite news|url=http://spacenews.com/arabsat-falcon-heavy-mission-slated-for-december-january-timeframe/ |title=Arabsat Falcon Heavy mission slated for December–January timeframe|publisher=SpaceNews|first=Caleb|last=Henry|date=June 1, 2018|access-date=June 2, 2018}}</ref> In 2018, the contract option was still maintained but no definitive payload had been chosen.<ref>{{cite web|url=https://www.express.co.uk/news/science/968954/first-launch-spacex-elon-musk-could-happen-this-year |title=First EVER commercial launch via Elon Musk's SpaceX could happen before end of this year|first=Caitlin|last=Doherty|date=June 4, 2018|website=express.co.uk|access-date=April 12, 2019|archive-url=https://web.archive.org/web/20190412011754/https://www.express.co.uk/news/science/968954/first-launch-spacex-elon-musk-could-happen-this-year|archive-date=April 12, 2019|url-status=live}}</ref>
+|}
+
+=== First commercial contracts ===
+In May 2012, SpaceX announced that [[Intelsat]] had signed the first commercial contract for a Falcon Heavy flight. It was not confirmed at the time when the first Intelsat launch would occur, but the agreement had SpaceX delivering satellites to [[geosynchronous transfer orbit]] (GTO).<ref name=ro20120530>{{cite web |title=SpaceX Announces First Commercial Contract For Launch In 2013 |url=http://www.redorbit.com/news/space/1112544685/spacex-announces-first-commercial-contract-for-launch-in-2013/|date=May 30, 2012|publisher=Red Orbit|access-date=December 15, 2012|archive-url=https://web.archive.org/web/20150924125006/http://www.redorbit.com/news/space/1112544685/spacex-announces-first-commercial-contract-for-launch-in-2013/|archive-date=September 24, 2015|url-status=live}}</ref><ref name=sx20120529>{{cite press release |title=Intelsat Signs First Commercial Falcon Heavy Launch Agreement With SpaceX|url=http://www.spacex.com/press/2012/12/19/intelsat-signs-first-commercial-falcon-heavy-launch-agreement-spacex|date=May 29, 2012|publisher=SpaceX|access-date=December 16, 2012|archive-url=https://web.archive.org/web/20130807100859/http://www.spacex.com/press/2012/12/19/intelsat-signs-first-commercial-falcon-heavy-launch-agreement-spacex|archive-date=August 7, 2013|url-status=live}}</ref> In August 2016, it emerged that this Intelsat contract had been reassigned to a [[Falcon 9 Full Thrust]] mission to deliver [[Intelsat 35e]] into orbit in the third quarter of 2017.<ref name="sfn-20160830">{{cite web|url=http://spaceflightnow.com/2016/08/30/ses-agrees-to-launch-satellite-on-flight-proven-falcon-9-rocket/ |title=SES agrees to launch satellite on "flight-proven" Falcon 9 rocket|publisher=Spaceflight Now|first=Stephen|last=Clark|date=August 30, 2016|access-date=August 31, 2016|archive-url=https://web.archive.org/web/20160831163110/http://spaceflightnow.com/2016/08/30/ses-agrees-to-launch-satellite-on-flight-proven-falcon-9-rocket/|archive-date=August 31, 2016|url-status=live}}</ref> Performance improvements of the [[Falcon 9]] vehicle family since the 2012 announcement, advertising {{cvt|8.3|t|lb}} to GTO for its expendable flight profile,<ref name="spacex-falcon9">{{cite web |title=Falcon 9|url=http://www.spacex.com/falcon9|publisher=SpaceX|access-date=August 30, 2016|url-status=dead|archive-url=https://web.archive.org/web/20140805175724/http://www.spacex.com/falcon9|archive-date=August 5, 2014 |date=November 16, 2012}}</ref> enabled the launch of this 6 t satellite without upgrading to a Falcon Heavy variant.
+
+In 2014, [[Inmarsat]] booked three launches with Falcon Heavy,<ref name=spacenews20140702>{{cite web|last1=de Selding|first1=Peter B. |title=Inmarsat Books Falcon Heavy for up to Three Launches |url=http://www.spacenews.com/article/launch-report/41121inmarsat-books-falcon-heavy-for-up-to-three-launches|archive-url=https://archive.today/20140811203600/http://www.spacenews.com/article/launch-report/41121inmarsat-books-falcon-heavy-for-up-to-three-launches|url-status=dead|archive-date=August 11, 2014|publisher=SpaceNews|date=July 2, 2014|access-date=August 6, 2014}}</ref> but due to delays, switched a payload to [[Ariane 5]] for 2017.<ref name="sn-20161208">{{cite news|url=http://spacenews.com/inmarsat-shifts-satellite-from-spacex-to-arianespace/|title=Inmarsat shifts satellite from SpaceX to Arianespace|publisher=SpaceNews|first=Jeff|last=Foust|date=December 8, 2016|access-date=December 10, 2016|archive-date=October 1, 2021|archive-url=https://web.archive.org/web/20211001053305/https://spacenews.com/inmarsat-shifts-satellite-from-spacex-to-arianespace/|url-status=live}}</ref> Similarly to the [[Intelsat 35e]] case, another satellite from this contract, [[Inmarsat]] 5-F4, was switched to a Falcon 9 Full Thrust due to the increased liftoff capacity.<ref name="sn-20161103">{{cite news|url=http://spacenews.com/inmarsat-juggling-two-launches-says-spacex-to-return-to-flight-in-december/|title=Inmarsat, juggling two launches, says SpaceX to return to flight in December|publisher=SpaceNews|first=Peter B.|last=de Selding|date=November 3, 2016|access-date=June 24, 2017|archive-date=October 1, 2021|archive-url=https://web.archive.org/web/20211001053255/https://spacenews.com/inmarsat-juggling-two-launches-says-spacex-to-return-to-flight-in-december/|url-status=live}}</ref> The remaining contract covered the launch of [[Inmarsat-6 F1]] in 2020 on a [[Falcon 9]].<ref name="gunter-inmarsat6">{{cite web|url=http://space.skyrocket.de/doc_sdat/inmarsat-6.htm |title=Inmarsat-6 F1, 2|publisher=Gunter's Space Page|first=Gunter|last=Krebs|access-date=June 24, 2017|archive-url=https://web.archive.org/web/20170609213617/http://space.skyrocket.de/doc_sdat/inmarsat-6.htm|archive-date=June 9, 2017|url-status=live}}</ref>
+
+=== Department of Defense contracts ===
+In December 2012, SpaceX announced its first Falcon Heavy launch contract with the [[United States Department of Defense]] (DoD). The [[United States Air Force]] [[Space and Missile Systems Center]] awarded SpaceX two [[Evolved Expendable Launch Vehicle]] (EELV)-class missions, including the [[Space Test Program]] 2 (STP-2) mission for Falcon Heavy, originally scheduled to be launched in March 2017,<ref name="Leonard2016">{{cite news|last=David|first=Leonard|url=http://www.space.com/32567-nasa-green-propellant-mission-gpim.html |title=Spacecraft Powered by 'Green' Propellant to Launch in 2017|publisher=Space.com|date=April 13, 2016|access-date=April 15, 2016|archive-url=https://web.archive.org/web/20160415195933/http://www.space.com/32567-nasa-green-propellant-mission-gpim.html |archive-date=April 15, 2016|url-status=live}}</ref><ref name="spacenews-20160809">{{cite news|url=http://spacenews.com/spacex-offers-large-rockets-for-small-satellites/ |title=SpaceX offers large rockets for small satellites|publisher=SpaceNews|first=Jeff|last=Foust|date=August 9, 2016|access-date=August 10, 2016|archive-date=August 10, 2016|archive-url=https://archive.today/20160810233348/http://spacenews.com/spacex-offers-large-rockets-for-small-satellites/|url-status=live}}</ref> to be placed at a near circular orbit at an altitude of {{cvt|700|km|mi}}, with an inclination of 70.0°.<ref name="eoPortal">{{cite news|url=https://directory.eoportal.org/web/eoportal/satellite-missions/content/-/article/dsac-deep-space-atomic-clock- |title=DSAC (Deep Space Atomic Clock)|work=NASA |publisher=Earth Observation Resources|date=2014|access-date=October 28, 2015|archive-url=https://web.archive.org/web/20160306145518/https://directory.eoportal.org/web/eoportal/satellite-missions/content/-/article/dsac-deep-space-atomic-clock-|archive-date=March 6, 2016|url-status=live}}</ref>
+
+In April 2015, SpaceX sent the U.S. Air Force an updated letter of intent outlining a certification process for its Falcon Heavy rocket to launch national security satellites. The process included three successful flights of the Falcon Heavy including two consecutive successful flights, and the letter stated that Falcon Heavy can be ready to fly national security payloads by 2017.<ref name=sn20150415>{{cite news|last1=Gruss|first1=Mike |title=SpaceX Sends Air Force an Outline for Falcon Heavy Certification|url=http://spacenews.com/spacex-sends-air-force-an-outline-for-falcon-heavy-certification/|access-date=April 21, 2015|publisher=SpaceNews|date=April 15, 2015|archive-date=April 16, 2015|archive-url=https://archive.today/20150416033321/http://spacenews.com/spacex-sends-air-force-an-outline-for-falcon-heavy-certification/|url-status=live}}</ref> But in July 2017, SpaceX announced that the first test flight would take place in December 2017, pushing the second launch (Space Test Program 2) to June 2018.<ref name="STP2 payload" /> In May 2018, on the occasion of the first launch of the Falcon 9 [[Falcon 9 Full Thrust Block 5|Block 5]] variant, a further delay to October 2018 was announced, and the launch was eventually pushed to June 25, 2019.<ref name=Cooper /> The STP-2 mission used three Block 5 cores.<ref name="planetary20180511">{{cite news|last1=Davis|first1=Jason |title=LightSail 2 launch slips to Fall|url=http://www.planetary.org/blogs/jason-davis/2018/20180511-lightsail2-launch-slip.html|access-date=May 13, 2018|publisher=The Planetary Society|date=May 11, 2018 |archive-url=https://web.archive.org/web/20180512044225/http://www.planetary.org/blogs/jason-davis/2018/20180511-lightsail2-launch-slip.html|archive-date=May 12, 2018|url-status=live}}</ref>
+
+SpaceX was awarded 40% of the launches in Phase 2 of the [[National Security Space Launch]] (NSSL) contracts, which includes several launches, a vertical integration facility, and development of a larger fairing, from 2024 to 2027.<ref>{{cite news|title=Space Force awards National Security Space Launch Phase 2 launch service contracts to ULA, SpaceX|date=August 7, 2020|url=https://www.af.mil/News/Article-Display/Article/2305576/space-force-awards-national-security-space-launch-phase-2-launch-service-contra/|publisher=United States Air Force|access-date=December 5, 2022|archive-date=December 5, 2022|archive-url=https://web.archive.org/web/20221205172406/https://www.af.mil/News/Article-Display/Article/2305576/space-force-awards-national-security-space-launch-phase-2-launch-service-contra/|url-status=live}}</ref>
+
+==== Space Test Program 2 (STP-2) mission ====
+The payload for the [[Space Test Program|STP-2 mission]] of the Department of Defense included 25 small spacecraft from the U.S. military, NASA, and research institutions:<ref name="STP2 payload">{{Cite web |last=Clark |first=Stephen |date=March 3, 2018 |title=Rideshare mission for U.S. military confirmed as second Falcon Heavy launch – Spaceflight Now |url=https://spaceflightnow.com/2018/03/01/rideshare-mission-for-u-s-military-confirmed-as-second-falcon-heavy-launch/ |access-date=October 22, 2023 |publisher=Spaceflight Now |language=en-US |archive-date=March 3, 2018 |archive-url=https://web.archive.org/web/20180303180516/https://spaceflightnow.com/2018/03/01/rideshare-mission-for-u-s-military-confirmed-as-second-falcon-heavy-launch/ |url-status=live }}</ref>
+
+The [[Green Propellant Infusion Mission]] (GPIM) was a payload; it is a project partly developed by the U.S. Air Force to demonstrate a less-toxic propellant.<ref name="About" /><ref name='NASA PDF 2013'>{{Source-attribution|sentence=yes|{{cite web|url=http://www.nasa.gov/sites/default/files/files/GreenPropellantInfusionMissionProject_v2.pdf |title=Green Propellant Infusion Mission Project|access-date=February 26, 2014|date=July 2013|publisher=NASA |archive-url= https://web.archive.org/web/20140303013030/http://www.nasa.gov/sites/default/files/files/GreenPropellantInfusionMissionProject_v2.pdf|archive-date=March 3, 2014|url-status= live}} }}</ref>
+
+Another secondary payload is the miniaturized [[Deep Space Atomic Clock]] that is expected to facilitate autonomous navigation.<ref>{{Source-attribution|sentence=yes|{{cite news|url=http://www.jpl.nasa.gov/news/news.php?feature=4567 |title=Deep Space Atomic Clock|work=Jet Propulsion Laboratory|publisher=NASA|date=April 27, 2015|access-date=October 28, 2015|archive-url=https://web.archive.org/web/20151210213448/http://www.jpl.nasa.gov/news/news.php?feature=4567|archive-date=December 10, 2015|url-status=live}} }}</ref> The U.S. Air Force Research Laboratory's Demonstration and Science Experiments (DSX) has a mass of {{cvt|500|kg|lb}} and will measure the effects of very low frequency radio waves on space radiation.<ref name="STP2 payload" /> The British 'Orbital Test Bed' payload is hosting several commercial and military experiments.
+
+Other small satellites included Prox 1, built by [[Georgia Tech]] students to test a 3D-printed thruster and a miniaturized [[gyroscope]], [[LightSail 2|LightSail]] by [[The Planetary Society]],<ref name="PSO" /> Oculus-ASR nanosatellite from [[Michigan Tech]],<ref name="Oculus-ASR (Nanosat 6)" /> and [[CubeSat]]s from the [[United States Air Force Academy|U.S. Air Force Academy]], the [[Naval Postgraduate School]], the [[United States Naval Research Laboratory]], the [[University of Texas at Austin]], [[California Polytechnic State University]], and a CubeSat assembled by students at [[Merritt Island High School]] in [[Florida]].<ref name="STP2 payload" />
+
+The Block 5-second stage allowed multiple reignitions to place its many payloads in multiple orbits. The launch was planned to include a {{cvt|5|t|lb}} ballast mass,<ref>{{Cite web |last=Ralph |first=Eric |date=June 10, 2018 |title=SpaceX Falcon Heavy with Block 5 rockets targets November launch debut |url=https://www.teslarati.com/spacex-falcon-heavy-block-5-november-launch/ |access-date=October 22, 2023 |website=TESLARATI |language=en-US |archive-date=December 22, 2018 |archive-url=https://web.archive.org/web/20181222033200/https://www.teslarati.com/spacex-falcon-heavy-block-5-november-launch/ |url-status=live }}</ref> but the ballast mass was later omitted from the {{cvt|3.7|t|lb}} total mass for the payload stack.<ref>{{cite web |url=https://www.teslarati.com/spacex-surprise-falcon-heavy-booster-landing-distance-record/ |title=A SpaceX surprise: Falcon Heavy booster landing to smash distance record|date=June 19, 2019 |access-date=June 20, 2019|archive-url=https://web.archive.org/web/20190620113338/https://www.teslarati.com/spacex-surprise-falcon-heavy-booster-landing-distance-record/|archive-date=June 20, 2019|url-status=live}}</ref>
+
+===NASA contracts===
+====Solar System transport missions====
+In 2011, NASA [[Ames Research Center]] proposed a [[Exploration of Mars|Mars mission]] called [[SpaceX Red Dragon|''Red Dragon'']] that would use a Falcon Heavy as the launch vehicle and trans-Martian injection vehicle, and a variant of the [[Dragon capsule]] to [[Atmospheric entry|enter]] the [[Martian atmosphere]]. The proposed science objectives were to detect [[biosignature]]s and to drill approximately {{cvt|1|m|ft}} underground, in an effort to sample reservoirs of [[Water on Mars#Evidence of frozen water|water ice]] known to exist under the surface. The mission cost {{as of|2011|lc=on}} was projected to be less than US$425 million, not including the launch cost.<ref name=sdc20110731>{{cite news|last=Wall|first=Mike |title="Red Dragon" Mission Mulled as Cheap Search for Mars Life|url=http://www.space.com/12489-nasa-mars-life-private-spaceship-red-dragon.html|access-date=July 31, 2011|publisher=Space.com|date=July 31, 2011|archive-url=https://web.archive.org/web/20111201051520/http://www.space.com/12489-nasa-mars-life-private-spaceship-red-dragon.html|archive-date=December 1, 2011|url-status=live}}</ref> SpaceX 2015 estimation was {{cvt|2000–4000|kg}} to the surface of Mars, with a soft [[retropropulsive landing]] following a limited atmospheric deceleration using a parachute and [[heat shield]].<ref name=nsf20150511>{{cite news|last1=Bergin|first1=Chris |title=Falcon Heavy enabler for Dragon solar system explorer |url=http://www.nasaspaceflight.com/2015/05/falcon-heavy-dragon-solar-system-explorer/|access-date=May 12, 2015|publisher=NASASpaceFlight.com|date=May 11, 2015|archive-url=https://web.archive.org/web/20150513211939/http://www.nasaspaceflight.com/2015/05/falcon-heavy-dragon-solar-system-explorer/|archive-date=May 13, 2015|url-status=live}}</ref> Beyond the ''Red Dragon'' concept, SpaceX was seeing potential for Falcon Heavy and Dragon 2 to carry science payloads across much of the [[Solar System]], particularly to [[Jupiter]]'s moon [[Europa (moon)|Europa]].<ref name=nsf20150511 /> However, SpaceX announced in 2017 that propulsive landing for Dragon 2 would not be developed further, and that the capsule would not receive landing legs. Consequently, the ''Red Dragon'' missions to Mars were canceled in favor of [[SpaceX Starship|Starship]], a larger vehicle using a different landing technology.<ref name="theverge">{{cite news|url=https://www.theverge.com/2017/7/19/15999384/elon-musk-spacex-dragon-capsule-mars-mission |title=Elon Musk suggests SpaceX is scrapping its plans to land Dragon capsules on Mars|archive-url=https://web.archive.org/web/20170731225406/https://www.theverge.com/2017/7/19/15999384/elon-musk-spacex-dragon-capsule-mars-mission|archive-date=July 31, 2017|publisher=The Verge|date=July 19, 2017}}</ref>
+
+==== ''Psyche'', ''Europa Clipper'', and ''Dragonfly'' ====
+[[File:NASA's SpaceX Europa Clipper Launch (KSC-20241014-SPX02 0002).jpg|thumb|The 2024 fully-expended launch of NASA's ''[[Europa Clipper]]''.]]
+NASA chose Falcon Heavy as the launch vehicle for its [[Psyche (spacecraft)|Psyche]] mission to a metallic asteroid; it launched on October 13, 2023.<ref>{{cite web|url=https://blogs.nasa.gov/psyche/2023/10/13/psyche-spacecraft-separates-from-falcon-heavy-second-stage/|title=Psyche Spacecraft Separates From Falcon Heavy Second Stage|date=October 13, 2023|access-date=October 13, 2023|archive-date=October 14, 2023|archive-url=https://web.archive.org/web/20231014201652/https://blogs.nasa.gov/psyche/2023/10/13/psyche-spacecraft-separates-from-falcon-heavy-second-stage/|url-status=live}}</ref> The contract was worth US$117 million.<ref>{{cite web|url=https://spacenews.com/falcon-heavy-to-launch-nasa-psyche-asteroid-mission/ |title=Falcon Heavy to launch NASA Psyche asteroid mission|first=Jeff|last=Foust|date=February 28, 2020|access-date=February 29, 2020|website=spacenews.com|archive-date=March 1, 2020|archive-url=https://archive.today/20200301115859/https://spacenews.com/falcon-heavy-to-launch-nasa-psyche-asteroid-mission/|url-status=live}}</ref><ref>{{cite web|url=https://techcrunch.com/2020/02/28/spacex-wins-the-117-million-launch-contract-to-explore-psyches-heavy-metal-asteroid/ |title=SpaceX wins the $117 million launch contract to explore Psyche's heavy metal asteroid|first=Jonathan|last=Shieber|date=February 29, 2020|access-date=February 29, 2020|publisher=TechCrunch|archive-date=February 29, 2020|archive-url=https://web.archive.org/web/20200229140138/https://techcrunch.com/2020/02/28/spacex-wins-the-117-million-launch-contract-to-explore-psyches-heavy-metal-asteroid/|url-status=live}}</ref><ref>{{cite web|url=https://www.engadget.com/2020/02/28/nasa-psyche-asteroid-mission-spacex/ |title=NASA's Psyche asteroid mission will use a SpaceX Falcon Heavy rocket|first=Mariella|last=Moon|date=February 29, 2020|access-date=February 29, 2020|publisher=Engadget|archive-date=February 29, 2020|archive-url=https://web.archive.org/web/20200229072945/https://www.engadget.com/2020/02/28/nasa-psyche-asteroid-mission-spacex/|url-status=live}}</ref>
+
+''Europa Clipper'' was initially targeted to be launched on an SLS rocket. However, due to extensive delays, in 2021 NASA awarded the launch contract to SpaceX for a fully expendable Falcon Heavy.<ref>{{Cite web |last=Potter |first=Sean |date=July 23, 2021 |title=NASA Awards Launch Services Contract for Europa Clipper Mission |url=http://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-europa-clipper-mission |access-date=October 16, 2022 |website=NASA |archive-date=November 8, 2022 |archive-url=https://web.archive.org/web/20221108221111/http://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-europa-clipper-mission/ |url-status=live }}</ref> It launched on October 14, 2024.<ref name="NSF Europa">{{cite web |last1=Warren |first1=Haygen |title=NASA, SpaceX launch historic Europa Clipper mission to Jupiter |url=https://www.nasaspaceflight.com/2024/10/europa-clipper-launch/ |website=NASA Spaceflight |access-date=December 20, 2024 |date=October 14, 2024}}</ref>
+
+''[[Dragonfly (Titan space probe)|Dragonfly]]'', a rotorcraft mission to Saturn's moon [[Titan (moon)|Titan]], is scheduled to launch on a Falcon Heavy in July 2028.<ref>{{Cite web |title= NASA Awards Launch Services Contract for Dragonfly Mission |url=https://www.nasa.gov/news-release/nasa-awards-launch-services-contract-for-dragonfly-mission |access-date=November 26, 2024}}</ref>
+
+==Gallery==
+<gallery heights=230 widths=170>
+File:Falcon Heavy Demo Mission (39337245145).jpg|[[Falcon Heavy test flight]] launch
+File:Arabsat-6A Mission (40628442293).jpg|Arabsat-6A launch
+File:STP-2 Mission (48129211778).jpg|STP-2 launch
+File:USSF-44, Falcon Heavy, 11-01-2022 (52469536962).jpg|[[USSF-44]] launch
+File:SLD 45 Supports Successful USSF 67 Mission (7600949).jpeg|USSF-67 launch
+File:Falcon Heavy VIASAT 3 1 Launch (7775402).jpg|[[ViaSat-3]] F1 launch
+File:Psyche Launch (NHQ202310130021).jpg|[[Psyche (spacecraft)|Psyche]] launch
+File:X-37B mission (2003366658).jpg|[[OTV-7]] launch
+File:NASA's SpaceX GOES-U Liftoff (KSC-20240625-PH-KMO02 0003).jpg|[[GOES-U]] launch
+File:NASA's SpaceX Europa Clipper Launch (KSC-20241014-PH-AJN01 0022) (cropped).jpg|[[Europa Clipper]] launch
+File:NASA's Nancy Grace Roman Space Telescope Launch (KSC-20260830-PH-SPX01 0002).jpg|[[Nancy Grace Roman Space Telescope]] launch
+File:Nancy Grace Roman Space Telescope launch solar transit (cropped).jpg|[[Nancy Grace Roman Space Telescope|Roman Space Telescope]] launch transiting the Sun
+</gallery>
+
+== See also ==
+{{Portal|Spaceflight|United States|Companies}}
+* [[Comparison of orbital launch systems]]
+* [[Comparison of orbital launchers families]]
+* [[SpaceX Mars transportation infrastructure]] <!-- SpaceX's ambitious plan for an even bigger, more powerful launch vehicle -->
+* [[Saturn C-3]]
+* [[Delta IV Heavy]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://www.spacex.com/vehicles/falcon-heavy/ Falcon Heavy official page]
+* [https://www.youtube.com/watch?v=Tk338VXcb24 Falcon Heavy flight animation], February 2018
+* [https://www.youtube.com/watch?v=I7LJIuB2CHE Elon Musk on how Falcon Heavy will change space travel, The Verge] YouTube
+
+{{SpaceX}}
+{{Falcon rocket launches}}
+{{Reusable launch systems}}
+{{Orbital launch systems}}
+{{US launch systems}}
+
+[[Category:Falcon Heavy| ]]
+[[Category:SpaceX launch vehicles]]
+[[Category:Partially reusable space launch vehicles]]
+[[Category:Vehicles introduced in 2018]]

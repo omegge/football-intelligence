@@ -1,0 +1,130 @@
+{{short description|Launch vehicle}}
+{{Infobox Rocket
+|name           = Long March 6C
+|image          = CZ-6C rendering (cropped).png
+|caption        = Rendering of Long March 6C
+
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[Shanghai Academy of Spaceflight Technology]]
+| country-origin = [[China]]
+
+|height         = {{cvt|43|m}}
+|diameter       = {{cvt|3.35|m}}
+|mass           = {{cvt|217000|kg}}
+|stages         = 2
+
+|capacities = {{Infobox Rocket/Payload
+|location       = [[Low Earth orbit|LEO]]
+|mass           = {{cvt|4500|kg}}}}
+{{Infobox Rocket/Payload
+|location       = {{cvt|500|km}} [[Sun-synchronous orbit|SSO]]<ref name=AJ-CZ6C>{{cite web | url=https://spacenews.com/china-launches-first-long-march-6c-rocket/ | last=Jones | first=Andrew | title=China launches first Long March 6C rocket | publisher=spacenews.com | date=7 May 2024 | access-date=7 May 2024}}</ref> 
+|mass           = {{cvt|2400|kg}}}}
+
+{{Infobox Rocket/Payload
+|location       = {{cvt|700|km}} [[Sun-synchronous orbit|SSO]]
+|mass           = {{cvt|2000|kg}}}}
+
+|family         = [[Long March (rocket family)|Long March]]
+|comparable     = {{Flatlist|
+* [[Delta II]]
+* [[Vega-C]]
+* [[Angara (rocket family)|Angara 1.2]]
+}}
+|status         = Active
+|sites          = [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area LA-9A|LA-9A]]<br/>[[Taiyuan Satellite Launch Center|Taiyuan]] [[Taiyuan Launch Area LC-16 CZ-6C|LC-16,CZ-6C]]
+
+|launches       = 3
+|success        = 3
+|fail           = 
+|partial        = 
+|only           = 
+|first          = 7 May 2024
+|last           = 29 November 2026 ''(most recent)''
+
+|stagedata = 
+
+
+  {{Infobox Rocket/Stage
+  |type         = Stage
+  |stageno      = First
+  |diameter     = {{cvt|3.35|m}}
+  |propmass     = 
+  |engines      = 2 × [[YF-100]]
+  |thrust       = {{cvt|2376|kN}}<ref name="New Generation Cryogenic Quick Launching Launch Vehicle and Development"/>
+  |SI           = {{abbr|SL|at sea level}}: {{cvt|300|kN}}<br />{{abbr|vac|in vacuum}}: {{cvt|335|kN}}<ref name=spacepac>{{cite web|url=http://spacepac.org/wp/china/chinese-yf-100-russian-rd-120-to-power-cz-5|title=Chinese YF-100 (Russian RD-120) to Power CZ-5|publisher=SPACEPAC, The Space Public Affairs Committee|access-date=2015-07-02|archive-date=2017-10-25|archive-url=https://web.archive.org/web/20171025141442/http://spacepac.org/wp/china/chinese-yf-100-russian-rd-120-to-power-cz-5/|url-status=dead}}</ref>
+  |burntime     = 
+  |fuel         = [[kerosene|RP-1]]/[[LOX]]}}
+
+  {{Infobox Rocket/Stage
+  |type         = Stage
+  |stageno      = Second
+  |diameter     = {{cvt|2.9|m}}
+  |propmass     = 
+  |engines      = 1 × [[YF-115]]
+  |thrust       = {{cvt|180|kN}}<ref name="New Generation Cryogenic Quick Launching Launch Vehicle and Development"/>
+  |SI           = {{abbr|vac|in vacuum}}: {{cvt|341.5|kN}}<ref name=shenkongnet>{{cite web|url=http://www.shenkong.net/Explore/1410/ZGXYDYYMYFDJ3-YF100-115ZYTX26045110.htm|title=中国新一代液氧煤油发动机3：YF100/115主要特性 - 深空网 |website=www.shenkong.net|language=Chinese|access-date=2016-04-11|url-status=dead|archiveurl=https://web.archive.org/web/20160304055915/http://www.shenkong.net/Explore/1410/ZGXYDYYMYFDJ3-YF100-115ZYTX26045110.htm|archive-date=2016-03-04}}</ref>
+  |burntime     = 
+  |fuel         = [[kerosene|RP-1]]/[[LOX]]}}
+}}
+The '''Long March 6C (CZ-6C)''' ({{zh|c=长征六号丙运载火箭}}) is a Chinese [[two-stage-to-orbit|two-stage]] [[medium-lift launch vehicle|medium-lift]] [[Liquid-propellant_rocket|liquid-fueled]] [[launch vehicle]] designed and manufactured by [[Shanghai Academy of Spaceflight Technology]], a subsidiary of [[China Aerospace Science and Technology Corporation]]. 
+
+It is employed to launch small and medium-sized military, civilian and commercial satellites to [[Low Earth orbit|LEOs]] and [[Sun-synchronous orbit|Sun-synchronous orbits]]; it is capable of lifting 2,400&nbsp;kg to 500&nbsp;km SSOs.<ref name=AJ-CZ6C />
+
+The rocket is a dual engine first stage variant of the [[Long March 6]]; alternatively, it may be considered to be a slightly shorter single stick variant of the [[Long March 6A]].<ref>{{cite web |title=中国新一代运载火箭将再添新成员！ (China's next generation launch vehicles will receive a new member!) |url=https://www.163.com/dy/article/I7I83PHQ0552MUWE.html |website=163.com |access-date=10 September 2023 |language=Chinese |date=19 June 2023}}</ref> Both the first and second stages of the rocket use [[liquid oxygen]] and [[RP-1]] propellants. 
+
+The rocket undertook a successful maiden launch on 7 May 2024 at 13:21 UTC from North China's Taiyuan Satellite Launch Center.<ref name=AJ-CZ6C />
+
+A rideshare launch opportunity by Long March 6C was sold at an online auction in July 2023, with bidding prices starting at ¥87,000/kg.<ref>{{cite web |title=新聞熱話/衛星發射機會公開拍賣 每公斤8.7萬起 共享長征火箭 港企可競投 |url=http://www.takungpao.com.hk/231106/2023/0710/869873.html |publisher=[[Ta Kung Pao]] |access-date=10 September 2023 |language=Chinese |date=10 July 2023}}</ref>
+
+== List of launches ==
+{{main|List of Long March launches}}
+
+{| class="wikitable"
+! Flight <br>number
+! Serial <br>number
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Result
+|-
+| 1
+| Y2
+| 7 May 2024<br/>03:21
+| [[Taiyuan Satellite Launch Center|Taiyuan]], LA-9A 
+| Haiwangxing 01, Zhixing-1C<br/>KuanfuGuangxue, Gaofen Shipin
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+| 2
+| Y1
+| 25 August 2026<br/>03:21
+| [[Taiyuan Satellite Launch Center|Taiyuan]], LA-9A
+| BaYi-04, JingAn MengXiang-01, Zhongke-14, Zhongke-15, Lingzhi-09, GISTDA Cubesat 1 and JAMX01
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+| 3
+| Y3
+| 29 November 2026<br/>03:53
+| [[Taiyuan Satellite Launch Center|Taiyuan]], LC-16 CZ-6C Pad
+| 4 Satellites
+| [[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|}
+
+==References==
+{{Reflist|30em|refs=
+<ref name="New Generation Cryogenic Quick Launching Launch Vehicle and Development">{{cite journal|author=ZHANG Wei-dong, WANG Dong-bao|title=New Generation Cryogenic Quick Launching Launch Vehicle and Development|journal=Aerospace Shanghai|date=2016}}</ref>
+}}
+
+{{Long March rockets}}
+{{Chinese launch systems}}
+{{Expendable launch systems}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Vehicles introduced in 2023]]
+[[Category:2023 in China]]
+
+
+{{space-stub}}

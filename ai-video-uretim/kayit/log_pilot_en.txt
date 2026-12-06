@@ -1,0 +1,17 @@
+▶ tts
+  ✓ tts: 83.9 sn (CPU 174.2 sn)
+▶ zamanlama_ve_birlestirme
+  ✓ zamanlama_ve_birlestirme: 0.9 sn (CPU 0.9 sn)
+▶ whisper_hizalama
+  ✓ whisper_hizalama: 23.0 sn (CPU 50.6 sn)
+▶ altyazi_esleme
+  ✓ altyazi_esleme: 0.0 sn (CPU 0.0 sn)
+▶ muzik_sfx
+  ✓ muzik_sfx: 8.0 sn (CPU 8.0 sn)
+▶ miks_loudness
+  ✓ miks_loudness: 8.3 sn (CPU 8.2 sn)
+▶ render
+  ✓ render: 693.6 sn (CPU 227.9 sn)
+▶ mux
+  ✓ mux: 3.9 sn (CPU 4.0 sn)
+{"kimlik": "u1_pilot_en", "dil": "en", "motor": "kokoro", "ses": "bm_lewis", "basla": "2026-11-30T06:28:09", "ses_olcum": {"lufs": -14.0, "tepe_dbfs": -1.5, "lra": 3.0}, "cikti": "out/u1_pilot_en/u1_pilot_en_gercekci.mp4", "toplam_duvar_sn": 821.7, "video_sn": 90.1}

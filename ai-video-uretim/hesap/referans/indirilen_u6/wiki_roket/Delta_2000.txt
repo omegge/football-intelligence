@@ -1,0 +1,81 @@
+{{Short description|Series of American expendable launch systems}}
+{{about|the rocket designated Delta 2000 under the old designation system|the new system|Delta II}}
+
+{{Infobox Rocket
+|name           = Delta 2000 series
+|image          = Delta 2914 launching IUE spacecraft.jpg
+|caption        = Launch of [[International Ultraviolet Explorer|IUE]] on a Delta 2914 J-8
+
+|function       = [[Expendable launch system]]
+|country-origin = United States
+|height         = 35 m (114 ft)
+|diameter       = 2.44 m (8 ft)
+|mass           = 130,392 kg (287,465 lb)
+
+ {{Infobox rocket/payload
+|location       = GTO ([[Geostationary transfer orbit]])
+|kilos          = 724 kg
+
+ }}
+|sites          = [[Cape Canaveral Air Force Station|Cape Canaveral]], [[Cape Canaveral Space Launch Complex 17|LC-17]]<br/>[[Vandenberg Air Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 2|SLC-2W]]
+|launches       = 44
+|success        = 43
+|fail           = 1
+|status         = Retired
+|first          = 19 January 1974
+|last           = 6 October 1981
+
+ {{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = Booster
+  |engines      = 9 x [[Castor 2]]
+  |thrust       = {{convert|258.915|kN}}
+  |burntime     = 37 seconds
+  |fuel         = Solid
+  }}
+{{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = First
+  |engines      = 1 x [[RS-27|Delta-Thor RS-27]]
+  |thrust       = {{convert|1030.218|kN}}
+  |burntime     = 223 seconds
+  |fuel         = [[RP-1]]/[[LOX]]
+  }}
+{{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = Second
+  |engines      = 1 x Delta P
+  |thrust       = {{convert|41.923|kN}}
+  |burntime     = 322 seconds
+  |fuel         = [[N2O4|{{N2O4}}]]/[[Aerozine-50]]
+  }}
+{{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = Third
+  |engines      = 1 x [[Burner (rocket stage)|Burner II]]
+  |thrust       = {{convert|43.551|kN}}
+  |burntime     = 42 seconds
+  |fuel         = Solid
+  }}
+}}
+
+The '''Delta 2000 series''' was an American [[expendable launch system]] which was used to conduct forty-four [[orbit]]al launches between 1974 and 1981. It was a member of the [[Delta (rocket family)|Delta]] family of rockets, sometimes called Thorad Delta. Several variants existed, which were differentiated by a [[Delta (rocket family)|four digit numerical code]]. The Delta 1000, 2000 and 3000 series used surplus NASA [[Apollo program]] rocket engines for its first and second stages.
+
+The first stage was an [[Thor (rocket family)|Extended Long Tank Thor]], re-engined with the [[Rocketdyne]] [[RS-27]] replacing the earlier [[MB-3-III]] engine. The RS-27 engine was a rebranded [[H-1 (rocket engine)|H-1]] engine used in the [[Saturn 1B]] with minor changes. Three or nine [[Castor-2]] [[solid rocket booster]]s were attached to increase thrust at lift-off. The [[Delta-P]] second stage used the TRW [[TR-201]] engine. The TR-201 engine was a [[Descent Propulsion System|Lunar Module Descent Engine]] reconfigured for fixed thrust output. Launches which required a three-stage configuration in order to reach higher orbits used the Thiokol [[Star-37D]] or [[Star-37E]] upper stage as an apogee kick motor.
+
+Delta 2000 launches occurred from [[Vandenberg Space Launch Complex 2|Space Launch Complex 2W]] at [[Vandenberg Air Force Base|Vandenberg AFB]] and both pads of [[Cape Canaveral Space Launch Complex 17|Launch Complex 17]] at [[Cape Canaveral Air Force Station|Cape Canaveral]]. Forty-three out of forty-four launches were successful. The single failure being the maiden flight, 19 January 1974, which placed [[Skynet (satellite)|Skynet 2A]] into a useless orbit. A short circuit in an electronics package circuit board (on second stage) left the upper stages and satellite in an unstable low orbit (96 x 3,406 km x 37.6°) that rapidly decayed. An investigation revealed that a substandard coating had been used on the circuit board.<ref>{{cite web|url=http://www.spacelaunchreport.com/thorh10.html|title=Delta 2000 series - Extended Long Tank Delta|publisher=Space Launch Report|date=9 April 2010|last=Kyle|first=Ed|access-date=7 June 2012}}</ref>
+
+The cost of each launch was estimated on average at $28.52 million, depending on the combination of carrier rocket.
+
+== References ==
+{{reflist}}
+
+* {{cite web|url=http://www.astronautix.com/lvs/delta.htm|title=Delta|last=Wade|first=Mark|publisher=[[Encyclopedia Astronautica]]|access-date=2009-02-15|url-status=dead|archive-url=https://web.archive.org/web/20080724064027/http://www.astronautix.com/lvs/delta.htm|archive-date=2008-07-24}}
+* {{cite web|url=http://space.skyrocket.de/doc_lau_fam/thor.htm|title=Thor family|last=Krebs|first=Gunter|publisher=Gunter's Space Page|access-date=2009-02-15}}
+
+{{Expendable launch systems}}
+{{US launch systems}}
+{{Thor and Delta rockets}}
+
+[[Category:Delta (rocket family)]]
+{{rocket-stub}}

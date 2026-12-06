@@ -1,0 +1,171 @@
+{
+ "asamalar": [
+  {
+   "asama": "tts",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 0
+  },
+  {
+   "asama": "tts_kalite_kapisi",
+   "duvar_sn": 0.7,
+   "cpu_sn": 0.6,
+   "tepe_rss_mb_cocuk": 52
+  },
+  {
+   "asama": "zamanlama_ve_birlestirme",
+   "duvar_sn": 1.0,
+   "cpu_sn": 0.9,
+   "tepe_rss_mb_cocuk": 76
+  },
+  {
+   "asama": "whisper_hizalama",
+   "duvar_sn": 42.5,
+   "cpu_sn": 56.4,
+   "tepe_rss_mb_cocuk": 814
+  },
+  {
+   "asama": "altyazi_esleme",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 814
+  },
+  {
+   "asama": "muzik_sfx",
+   "duvar_sn": 8.4,
+   "cpu_sn": 8.4,
+   "tepe_rss_mb_cocuk": 814
+  },
+  {
+   "asama": "miks_loudness",
+   "duvar_sn": 9.2,
+   "cpu_sn": 8.5,
+   "tepe_rss_mb_cocuk": 814
+  },
+  {
+   "asama": "render",
+   "duvar_sn": 297.2,
+   "cpu_sn": 155.9,
+   "tepe_rss_mb_cocuk": 814
+  },
+  {
+   "asama": "mux",
+   "duvar_sn": 4.2,
+   "cpu_sn": 4.3,
+   "tepe_rss_mb_cocuk": 814
+  }
+ ],
+ "kimlik": "u3_pilot_en",
+ "dil": "en",
+ "motor": "kokoro",
+ "ses": "bm_lewis",
+ "basla": "2026-12-04T01:17:36",
+ "tts_kalite": {
+  "kanca": [
+   {
+    "cumle": "Jupiter has no ground. Fall into it, and",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.053,
+      "duyulan": "Jupiter has no ground, fall into it, and the first thing you hit is its air at 54 km per second."
+     }
+    ]
+   }
+  ],
+  "kurallar": [
+   {
+    "cumle": "The rules: you are dropped from rest, at",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.1,
+      "duyulan": "The rules, you are dropped from rest at the distance of the moon I .O. Every number is calculated and labelled."
+     }
+    ]
+   }
+  ],
+  "dusus": [
+   {
+    "cumle": "The fall takes seven hours and seventeen",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.056,
+      "duyulan": "The fall takes 7 hours and 17 minutes. In the final hour alone, your speed doubles from 26 to 54 km per second."
+     }
+    ]
+   }
+  ],
+  "giris": [
+   {
+    "cumle": "About a hundred kilometres above the clo",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "About a hundred kilometres above the clouds, the air pushes back. Peak deceleration, roughly 2 ,000 g strangely, it does not depend on your mass. At the same speed and angle, a person and a probe feel the same."
+     }
+    ]
+   }
+  ],
+  "enerji": [
+   {
+    "cumle": "Your energy equals twenty-five tonnes of",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.043,
+      "duyulan": "Your energy equals 25 tons of TNT, nearly 600 times what it takes to boil you away. You do not land. You become a meteor."
+     }
+    ]
+   }
+  ],
+  "galileo": [
+   {
+    "cumle": "In 1995, NASA's Galileo probe did this o",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.1,
+      "duyulan": "In 1995, NASA's Galileo probe did this on purpose at about 48 km per second. Its heat shield burned from 14 .6 cm to 5 .1."
+     }
+    ]
+   }
+  ],
+  "derin": [
+   {
+    "cumle": "Under its parachute, the probe found no ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.083,
+      "duyulan": "Under its parachute, the probe found no surface, only thicker, hotter air. It sank 132 kilometers past the boiling point of water, then fell silent."
+     }
+    ]
+   }
+  ],
+  "kapanis": [
+   {
+    "cumle": "And it keeps going. More than ten thousa",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.111,
+      "duyulan": "And it keeps going. More than 10 ,000 km down, hydrogen turns into a metal. Jupiter does not have a flaw."
+     }
+    ]
+   }
+  ]
+ },
+ "tts_yeniden_kullanildi": true,
+ "tempo": 1.0,
+ "ses_olcum": {
+  "lufs": -14.0,
+  "tepe_dbfs": -1.5,
+  "lra": 3.6
+ },
+ "cikti": "out/u3_pilot_en/u3_pilot_en_gercekci.mp4",
+ "toplam_duvar_sn": 363.3,
+ "video_sn": 89.0
+}

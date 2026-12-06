@@ -1,0 +1,325 @@
+{{Short description|Fifth version of the SpaceX medium-lift launch vehicle}}
+{{Use mdy dates|date=July 2025}}
+{{Infobox rocket
+|name           = Falcon 9 Block 5
+|image          = {{Photomontage|
+  | photo1a      = NASA’s SpaceX Crew-10 Launch (NHQ202503140017).jpg
+  | photo1b      = SWFO-L1 Launch (54822534800).jpg
+  | size         = 255
+  | spacing      = 3
+  | color        = transparent
+  | color_border = transparent
+  }}
+|caption        = Falcon 9 in its two configurations, with a Dragon 2 spacecraft (left) and payload fairing (right)
+|function       = [[Medium-lift launch vehicle]]
+|manufacturer   = [[SpaceX]]
+|country-origin = [[United States]]
+|cpl            = {{US$|69.75 million|link=yes}} (2024)<ref name="spacex-capabilities"/>
+|height         = {{ubli
+  | {{cvt|69.8|m|ft}} with payload fairing 
+  | {{cvt|65.7|m|ft}} with [[SpaceX Dragon 2|Dragon 2]]{{efn|{{cvt|63.7|m|ft}} with [[SpaceX Dragon 1|Dragon 1]]}}<ref name="spx-user-guide-B5-update">{{cite web |title=Falcon User's Guide |url=https://www.spacex.com/media/falcon_users_guide_042020.pdf |access-date=February 26, 2019 |date=January 14, 2019 |archive-date=December 2, 2020 |archive-url=https://web.archive.org/web/20201202093334/https://www.spacex.com/media/falcon_users_guide_042020.pdf |url-status=dead }}</ref>
+  }}
+|diameter       = {{cvt|3.7|m}}<ref name=spacex-falcon9>{{cite web |title=Falcon 9 |url=https://www.spacex.com/vehicles/falcon-9/ |publisher=SpaceX |access-date=April 30, 2016 |date=November 16, 2012}}</ref>
+|mass           = {{cvt|549000|kg}}<ref name=spacex-falcon9 />
+|stages         = 2
+
+<!----Payloads (optional)---->
+|capacities     =  <!--insert one of the following templates for each payload:-->
+{{Infobox rocket/payload
+|location    = [[Low Earth orbit|LEO]]
+|inclination = 28.5°
+|mass        = {{Unbulleted indent list
+   | Expended: {{cvt|22800|kg}}<ref name=spacex-capabilities>{{cite web|title=Capabilities & Services (2016)|url=http://www.spacex.com/about/capabilities|publisher=SpaceX|access-date=May 3, 2016|date=November 28, 2012|archive-date=August 2, 2013|archive-url=https://web.archive.org/web/20130802105223/http://www.spacex.com/about/capabilities|url-status=dead}}</ref>
+   | Reusable: {{cvt|18500|kg}}<ref name="nsf-20230126">{{Cite news |url=https://everydayastronaut.com/starlink-group-6-39-falcon-9-block-5/ |title= Starlink Group 6-39 – Falcon 9 Block 5 |last=Sesnic |first=Trevor |date=February 25, 2024 |work=Everyday Astronaut |access-date=February 25, 2024 }}</ref>
+   }}
+}}
+{{Infobox rocket/payload
+|location    = [[Geosynchronous transfer orbit|GTO]]
+|inclination = 27°
+|mass        = {{Unbulleted indent list
+   | Expended: {{cvt|8300|kg}}<ref name=spacex-capabilities />
+   | Reusable: {{cvt|5500|kg}}<ref name=spacex-capabilities />
+   }}
+}}
+{{Infobox rocket/payload
+|location    = [[Mars transfer orbit|TMI]]
+|mass        = {{cvt|4000|kg}}<ref name=spacex-capabilities />
+}}
+
+<!----Associated rockets (optional)---->
+|family         = [[Falcon 9]]
+|derived_from   = [[Falcon 9 Full Thrust]]
+|derivatives    = <!--derived rockets, optional-->
+| comparable    = {{flatlist|
+* [[Ariane 5]]
+* [[Atlas V]]
+* [[Long March 3B/E]]
+* [[Proton-M]]
+}}
+
+<!----Launch history (required)---->
+|status         = Active
+|launches       = {{Falcon rocket statistics|F9FTBlock5launch}}
+|success        = {{Falcon rocket statistics|F9FTBlock5success}}
+|fail           = {{Falcon rocket statistics|F9FTBlock5failure}} ([[Starlink]] Group 9{{nbhyph}}3{{efn|Second stage engine disintegration}})
+|partial        = <!-- {{Falcon rocket statistics|F9FTBlock5partial}} -->
+|landings       = {{Falcon rocket statistics|FTBlock5Landingsuccess}} / {{Falcon rocket statistics|FTBlock5Landingattempt}} attempts{{efn|including use as side booster}}
+|first          = May 11, 2018 ([[Bangabandhu-1]])
+|last           = {{Falcon rocket statistics|statsdate}} ''(most recent)''
+|payloads       = {{flatlist|
+* [[SpaceX Dragon]]
+* [[Starlink]]
+* [[Eutelsat OneWeb|OneWeb]]
+* [[Iridium satellite constellation|Iridium NEXT]]
+* [[SpaceX|Transporter & Bandwagon]]
+* [[Double Asteroid Redirection Test|DART]]
+* [[Euclid (spacecraft)|Euclid]]
+* [[Galileo (satellite navigation)|Galileo]]
+* [[GPS Block IIIA]]
+* [[IXPE]]
+* [[Korea Pathfinder Lunar Orbiter|KPLO]]
+* [[Intuitive Machines Nova-C|Nova-C]]
+* [[Plankton, Aerosol, Cloud, ocean Ecosystem|PACE]]
+* [[Hera (space mission)|Hera]]
+* [[WorldView Legion]]
+* [[O3b mPOWER]]
+* [[SPHEREx]]
+* [[Polarimeter to Unify the Corona and Heliosphere|PUNCH]]
+* [[Interstellar Mapping and Acceleration Probe|IMAP]]
+* [[Carruthers Geocorona Observatory|CGO]]
+}}
+
+<!--Stages/boosters (optional)-->
+|stagedata    = <!--insert one of the following templates for each stage:-->
+{{Infobox rocket/stage
+  |type       = stage
+  |diff       = <!--variant of rocket this is used on, optional-->
+  |stageno    = First
+  |name       = <!--name of the stage/booster, optional-->
+  |number     = <!--number of boosters, required if type = booster-->
+  |length     = {{cvt|41.2|m}}
+  |diameter   = <!-- The diameter of all stages is 3.7 m and is listed higher in the infobox. -->
+  |width      = <!--width of a single booster/stage if not axisymmetric, use {{cvt|WIDTH|m}}, optional-->
+  |empty      = <!--empty mass of a single booster/stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+  |gross      = <!--gross (fuelled) mass of a single booster/stage, use {{cvt|GROSSMASS|kg}}, optional-->
+  |propmass   = <!--propellant mass carried by a single booster/stage in kilograms, use {{cvt|PROPMASS|kg}}, optional-->
+  |engines    = 9 × [[Merlin 1D]]
+  |solid      = <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+  |thrust     = {{cvt|7600|kN}}<ref>{{cite web |url=https://www.youtube.com/watch?v=rQEqKZ7CJlk |title=Bangabandhu Satellite-1 Mission |last=SpaceX |date=May 11, 2018 |access-date=February 25, 2019 |via=YouTube}}</ref><ref>{{cite web |url=https://www.spacex.com/falcon9 |title=FALCON 9 |last=SpaceX |publisher=SpaceX |access-date=March 2, 2019 |archive-date=July 15, 2013 |archive-url=https://web.archive.org/web/20130715094112/https://www.spacex.com/falcon9 |url-status=dead }}</ref>
+  |total      = <!--total thrust for all boosters in kN, use {{cvt|THRUST|kN}}, optional-->
+  |SI         = <!--specific impulse of an individual booster/stage, in seconds, use {{convert|ISP_IN_SECONDS|isp}}, optional-->
+  |burntime   = <!--burn time, required-->
+  |fuel       = [[LOX]] / [[RP-1]]<ref name=musk-tweet-20151217>{{cite tweet |user=elonmusk |number=677666779494248449 |date=December 17, 2015 |title= -340 F in this case. Deep cryo increases density and amplifies rocket performance. First time anyone has gone this low for O2. [RP-1 chilled] from 70F to 20 F |access-date = December 19, 2015}}</ref>
+  }}
+
+{{Infobox rocket/stage
+|type       = stage
+|diff       = standard
+|stageno    = Second
+|name       = <!--name of the stage/booster, optional-->
+|number     = <!--number of boosters, required if type = booster-->
+|length     = {{cvt|13.8|m|ftin}}
+|diameter   = <!-- The diameter of all stages is 3.7 m and is listed higher in the infobox. -->
+|width      = <!--width of a single booster/stage if not axisymmetric, use {{cvt|WIDTH|m}}, optional-->
+|empty      = <!--empty mass of a single booster/stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+|gross      = <!--gross (fuelled) mass of a single booster/stage, use {{cvt|GROSSMASS|kg}}, optional-->
+|propmass   = <!--propellant mass carried by a single booster/stage in kilograms, use {{cvt|PROPMASS|kg}}, optional-->
+|engines    = 1 × [[Merlin 1D Vacuum]]
+|thrust     = {{cvt|934|kN}}<ref name=spacex-falcon9 />
+|SI         = 
+|burntime   = 
+|fuel       = [[LOX]] / [[RP-1]]
+}}{{Infobox rocket/stage
+|type       = stage
+|diff       = short nozzle
+|stageno    = Second
+|name       = <!--name of the stage/booster, optional-->
+|number     = <!--number of boosters, required if type = booster-->
+|length     = {{cvt|13.6|m|ftin}}
+|diameter   = <!-- The diameter of all stages is 3.7 m and is listed higher in the infobox. -->
+|width      = <!--width of a single booster/stage if not axisymmetric, use {{cvt|WIDTH|m}}, optional-->
+|empty      = <!--empty mass of a single booster/stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+|gross      = <!--gross (fuelled) mass of a single booster/stage, use {{cvt|GROSSMASS|kg}}, optional-->
+|propmass   = <!--propellant mass carried by a single booster/stage in kilograms, use {{cvt|PROPMASS|kg}}, optional-->
+|engines    = 1 × [[Merlin 1D Vacuum]]
+|thrust     = {{cvt|840|kN}}<ref name=spacex-falcon9 /><!--10% reduction with respect to normal nozzle stage-->
+|SI         = 
+|burntime   = 
+|fuel       = [[LOX]] / [[RP-1]]
+}}
+|sites      = {{ubli
+   | [[Cape Canaveral Space Force Station|Cape Canaveral]], [[Cape Canaveral Space Launch Complex 40|SLC-40]]
+   | [[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39A|LC-39A]]
+   | [[Vandenberg Space Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 4|SLC-4]] & ''[[Vandenberg Space Launch Complex 6|SLC-6]] (planned)''
+   }}
+}}
+
+'''Falcon 9 Block 5''' is a [[Reusable launch system#Partial reusable launch systems|partially reusable]], [[human-rating certification|human-rated]], [[two-stage-to-orbit]], [[medium-lift launch vehicle]]{{efn|If launched in expendable configuration, Falcon 9 has a theoretical payload capability of a [[heavy-lift launch vehicle]]}} designed and manufactured in the United States by [[SpaceX]]. It is the fifth major version of the [[Falcon 9]] family and the third version of the [[Falcon 9 Full Thrust]].<ref>{{cite web|url=https://spacex-info.com/falcon-9-falcon-heavy/|title=Falcon 9 & Falcon Heavy|quote=The v1.2 design was constantly improved upon over time, leading to different sub-versions or “Blocks”. The initial design, flying on the maiden flight, was thus referred to as Block 1. The final design which has largely stayed static since 2018 is the Block 5 variant.|accessdate=February 3, 2021|archive-date=July 21, 2020|archive-url=https://web.archive.org/web/20200721035853/https://spacex-info.com/falcon-9-falcon-heavy/|url-status=dead}}</ref><ref>{{cite web|url=http://acme-engineering.nl/spacex.html|title=Acme Engineering|accessdate=February 3, 2021}}</ref> It is powered by [[SpaceX Merlin|Merlin]] 1D engines burning rocket-grade kerosene ([[RP-1]]) and [[liquid oxygen]] (LOX).
+
+The main changes from Block&nbsp;3 (the original Falcon 9 Full Thrust) to Block&nbsp;5 are higher-thrust engines and improvements to the landing legs along with numerous other small changes to streamline recovery and re-use of [[List of Falcon 9 first-stage boosters|first-stage boosters]] and fairing halves and increase the production rate. Each Block&nbsp;5 booster is designed to fly ten times with only minor maintenance between launches and potentially up to 100 times with periodic refurbishment, while fairing halves have been recovered and reflown countless times.
+
+In 2018, Block&nbsp;5 succeeded the transitional Block&nbsp;4 version. The maiden flight of the Block&nbsp;5 launched the satellite [[Bangabandhu-1]] on May 11, 2018. The [[SpaceX CRS-15|CRS-15]] mission on June 29, 2018, was the last to be launched on a Block&nbsp;4 rocket, completing the transition to an all-Block&nbsp;5 fleet.<ref>{{Cite web |url=https://www.teslarati.com/spacex-transition-all-falcon-9-block-5-launches/ |title=SpaceX will transition all launches to Falcon 9 Block 5 rockets after next mission |last=Ralph |first=Eric |date=June 5, 2018 |website=TESLARATI.com |language=en-US |access-date=February 26, 2019}}</ref><ref>{{Cite web |url=https://www.spacex.com/news/2018/06/29/dragon-resupply-mission-crs-15 |title=Dragon Resupply Mission (CRS-15) |last=Shanklin |first=Emily |date=June 29, 2018 |website=SpaceX |access-date=February 26, 2019 |archive-date=May 24, 2019 |archive-url=https://web.archive.org/web/20190524211848/https://www.spacex.com/news/2018/06/29/dragon-resupply-mission-crs-15 |url-status=dead }}</ref>
+
+== Overview ==
+The Block 5 design changes are principally driven by upgrades needed for NASA's [[Commercial Crew Development|Commercial Crew program]] and [[National Security Space Launch]] requirements.<ref>{{Cite web |title=Falcon-9 v1.2 (Block 5) (Falcon-9FT (Block 5)) |url=https://space.skyrocket.de/doc_lau_det/falcon-9_v1-2_b5.htm |access-date=June 27, 2022 |website=Gunter's Space Page |language=en}}</ref><!-- SpaceX engineers put a lot of design work into the various iterations of F9 from "v1.1" through Blocks 3 and 4 and finally to Block 5 to make the boosters reusable for more than two times. This is NOT a NASA-driven requirement. --> They include performance upgrades, manufacturing improvements, and increase the margin for demanding customers.<ref name="youtube20170217">{{cite web |url=https://www.youtube.com/watch?v=xjXYSJF-7Cs?t=17m12s |title=NASA Holds Pre-launch Briefing at Historic Pad 39A at Kennedy Space Center |date=February 17, 2017 |author=NASA |website=Youtube}} {{PD-notice}}</ref>
+
+In April 2017, SpaceX CEO [[Elon Musk]] said that Block&nbsp;5 will feature 7–8% more thrust by uprating the engines (from {{convert|176000|lbf}} to {{convert|190000|lbf}} per engine).<ref name="sfn_april17">{{Cite news |url=https://spaceflightnow.com/2017/04/04/musk-previews-busy-year-ahead-for-spacex/ |title=Musk previews busy year ahead for SpaceX |work=Spaceflight Now |last=Clark |first=Stephen |date=April 4, 2017 |access-date=April 7, 2018}}</ref> Block&nbsp;5 includes an improved flight control system for an optimized [[angle of attack]] on the descent, lowering landing fuel requirements.
+
+For reusability endurance:
+* expected to be able to fly ten times with only minor maintenance between launches<ref name='Pop Mech 4 May 2018' /><ref name='Verge July 2018'>[https://www.theverge.com/2018/7/21/17590448/spacex-falcon-9-launch-block-5-telstar-19-vantage-telesat SpaceX is about to land a whole lot more rockets]. Loren Grush, ''The Verge''. July 22, 2018.</ref> achieved in 2021<ref>{{cite news|url=https://www.nasaspaceflight.com/2021/05/historic-10th-falcon9-reflight/|title=SpaceX flies historic 10th mission of a Falcon 9 as Starlink constellation expands|date=May 8, 2021|access-date=July 1, 2021}}</ref>
+* potentially fly up to 100 times with periodic refurbishment<ref name='Verge July 2018' /><ref name='Pop Mech 4 May 2018'>[https://www.popularmechanics.com/space/rockets/a20152543/spacex-test-fire-new-falcon-9-block-5/ SpaceX Test-Fires New Falcon 9 Block 5 Rocket Ahead of Maiden Flight (Updated)]. Robin Seemangal, ''Popular Mechanics''. May 4, 2018.</ref><ref>Elon Musk on Twitter: [https://twitter.com/elonmusk/status/1296158590646939649 I don't want be cavalier, but there isn't an obvious limit. 100+ flights are possible. Some parts will need to be replaced or upgraded.]</ref>
+* a reusable heat shield protecting the engines and plumbing at the base of the rocket;
+* more temperature-resistant cast and machined [[titanium]] grid fins;<ref>{{Cite web |url=https://twitter.com/elonmusk/status/878821062326198272 |title=Flying with larger & significantly upgraded hypersonic grid fins. Single piece cast & cut titanium. Can take reentry heat with no shielding. |last=Musk |first=Elon |date=June 24, 2017 |website=@elonmusk |language=en |access-date=March 16, 2018}}</ref>
+* a thermal-protection coating on the first stage to limit reentry heating damage, including a black thermal protection layer on the landing legs, raceway, and interstage;
+* redesigned and requalified more robust and longer life valves;
+* redesigned [[composite overwrapped pressure vessel]]s (COPV 2.0) for [[helium]], to avoid oxygen freezing inside the structure of the tanks that lead to rupture.
+
+For rapid reusability:
+* reduced refurbishment between flights;<ref name='Verge July 2018' />
+* a set of retractable landing legs for rapid recovery and shipping.<ref>{{cite web |url=https://www.popularmechanics.com/space/rockets/a20152543/spacex-test-fire-new-falcon-9-block-5/ |title=SpaceX Test-Fires New Falcon 9 Block 5 Rocket Ahead of Maiden Flight (Updated) |date=May 4, 2018 |publisher=Popular Mechanics}}</ref><!-- This for the first time occurred in May 2019 for the booster used for CRS-17  -->
+* the Octaweb<ref>{{cite web |url=https://www.thespacetechie.com/octaweb-structure/|title=Octaweb Structure|date=July 10, 2021|website=www.thespacetechie.com|archive-url=https://web.archive.org/web/20260304065712/https://www.thespacetechie.com/octaweb-structure/ |archive-date=March 4, 2026}}</ref> structure is bolted together instead of welded, reducing manufacturing time.<ref>{{cite web |url=https://www.reddit.com/r/spacex/comments/8el28f/i_am_andy_lambert_spacexs_vp_of_production_ask_me/dxw4zqn/ |title=I am Andy Lambert, SpaceX's VP of Production. Ask me anything about production & manufacturing, and what it's like to be a part of our team! |date=April 24, 2018 |publisher=reddit.com}}</ref>
+
+== Improvements ==
+Since the debut of Block&nbsp;5, SpaceX has continued to iterate on its design, manufacturing processes, and operational procedures.<ref name="aviationweek.com">{{cite web |title=SpaceX Building Airline-Type Flight Ops For Launch {{!}} Aviation Week Network |url=https://aviationweek.com/defense-space/space/spacex-building-airline-type-flight-ops-launch |access-date=January 15, 2023 |website=aviationweek.com}}</ref> Later Block&nbsp;5 boosters are also easier to prepare for flight, so SpaceX "prefer to retire" older cores by assigning them to expendable missions when possible.<ref>{{Citation |title=Starbase Tour with Elon Musk [PART 2 // Summer 2021] | date=August 7, 2021 |url=https://www.youtube.com/watch?v=SA8ZBJWo73E |access-date=January 15, 2023 |language=en}}</ref>
+
+A pressure relief valve was added to the grid fins’ hydraulic system following a stall that resulted in a landing failure in 2018.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=RbTJvJ6pM2s |title=Elon Musk & NASA/SpaceX DM1 – Post Launch Press Conference |language=en |time=12:02 |access-date=April 13, 2024 |via=www.youtube.com}}</ref><ref>{{Cite web |last=Graham |first=William |date=December 5, 2018 |title=Falcon 9 successfully lofts CRS-16 Dragon enroute to ISS – Booster spins out but soft lands in water |url=https://www.nasaspaceflight.com/2018/12/falcon-9-crs-16-dragon-iss/ |access-date=April 13, 2024 |website=NASASpaceFlight.com |language=en-US}}</ref> Similarly, after a booster was damaged at sea in 2022, much of the fleet was upgraded with "self-leveling" landing legs. These legs help ensure the booster can be properly secured to the Octograbber, even in suboptimal sea states.<ref>{{Cite tweet |number=1739640175183945860 |user=TurkeyBeaver |title=...Tippy boosters occur when you get a certain set of landing conditions that lead to the legs having uneven loading... In this state, securing with the OG is super challenging and often only partial successful. We came up with self leveling legs that immediately equalize leg loads on landing after experiencing a severe tippy booster two years ago on Christmas (first flight of 1069). The fleet is mostly outfitted, but 1058, given its age, was not... |first=Kiko |last=Dontchev}}</ref>
+
+To improve the rocket's performance, SpaceX has tweaked throttle settings and separation timings.<ref name="aviationweek.com" /><ref>{{cite web |last=Clark |first=Stephen |title=SpaceX launches heaviest payload on Falcon 9 rocket – Spaceflight Now |url=https://spaceflightnow.com/2023/01/26/falcon-9-starlink-5-2-coverage/ |access-date=January 27, 2023 |language=en-US}}</ref>
+
+=== COPV 2.0 ===
+Initial Block 5 flights flew with the original COPV design and existing operational mitigations.<ref name="Helium tank">{{cite web |last=Clark |first=Stephen |title=New helium tank for SpaceX crew launches still waiting to fly – Spaceflight Now |url=https://spaceflightnow.com/2018/05/25/new-helium-tank-for-spacex-crew-launches-still-waiting-to-fly/ |access-date=December 6, 2018 |language=en-US}}</ref> COPV 2.0 tanks initially flew on the upper stage only, flying for the first time on the [[Es'hail 2]] mission on November 15, 2018, and for a second time on the December 5, 2018 [[SpaceX CRS-16|CRS-16]] mission.<ref name="Spacenews launch 1050.1">{{cite web |date=December 5, 2018 |title=SpaceX landing mishap won't affect upcoming launches |url=https://spacenews.com/spacex-landing-mishap-wont-affect-upcoming-launches/ |access-date=December 6, 2018 |website=SpaceNews.com}}</ref>
+
+The first booster to feature COPV 2.0s was B1054, which launched GPS III SV01 on December 23, 2018. This was the first mission to fly COPV 2.0 on both stages.<ref>{{Cite web |title=GPS III SV01 (USA-289) {{!}} Falcon 9 Block 5 {{!}} Next Spaceflight |url=https://nextspaceflight.com/launches/details/71/ |access-date=2025-12-15 |website=nextspaceflight.com |language=en}}</ref><ref>{{Cite web |last=Klotz |first=Irene |date=December 20, 2018 |title=SpaceX Falcon 9 that will launch GPS III is first to include COPV 2s on both first and second stage, the configuration needed for seven Commercial Crew certification flights. Previously two F9s flew with new COPVs on upper stage... |url=https://x.com/Free_Space/status/1075777466323460103 |website=X}}</ref>
+
+=== Mission extension kits ===
+[[SpaceX CRS-18]] featured a Falcon mission-extension kit to the standard second stage, which equipped the second stage with a dark-painted band (for thermal control), extra [[Composite overwrapped pressure vessel|COPVs]] for pressurization control, and additional [[TEA-TEB]] ignition fluid. The upgrades afforded the second stage with the endurance needed to inject the payloads directly into geosynchronous or high energy orbit where the second stage needs hours after launch.<ref>{{Cite web |last=Ralph |first=Eric |date=October 11, 2022 |title=SpaceX's first Falcon Heavy launch in three years eyes late-October liftoff |url=https://www.teslarati.com/spacex-falcon-heavy-rocket-first-launch-three-years-take-two/ |access-date=October 11, 2022 |website=TESLARATI |language=en-US}}</ref> Based on mission requirements, they are Medium Coast & Long Coast kits, i.e., the number of helium bottles for pressurization and added batteries for power and other hardware to make sure that the fuel and stages systems operate as long as needed.<ref name=":0" /><ref>{{cite web |title=Falcon rockets use three configurations of their upper stage. How are they different? |date=July 31, 2023 |url=https://www.elonx.net/falcon-rockets-use-three-configurations-of-their-upper-stage-how-are-they-different/}}</ref>
+
+=== Short nozzle second stage ===
+The ''[[List of spaceflight launches in January–June 2023#SpXTransporter7|Transporter-7]]'' mission marked the debut of a second stage with a [[Merlin 1D Vacuum]] engine with a shorter nozzle extension designed to accelerate production and reduce costs. Unlike the first stage, the second stage on the Falcon 9 is not reused. This variant sacrifices 10% thrust in exchange for a 75% reduction in material usage, primarily the rare metal [[niobium]]. As a result, SpaceX can triple its launch frequency using the same amount of this critical resource. Due to its reduced performance, this nozzle is exclusively used on missions with lower performance requirements.<ref name=":0">{{Cite web |last=Sesnic |first=Trevor |date=July 22, 2023 |title=EchoStar 24 {{!}} Falcon Heavy |url=https://everydayastronaut.com/echostar-24-falcon-heavy/ |access-date=July 29, 2023 |website=Everyday Astronaut |language=en-US}}</ref><ref name="TR7">{{cite web |url=https://nextspaceflight.com/launches/details/6808 |title=Transporter 7 |access-date=March 17, 2023}}</ref>
+
+== Human rating ==
+The NASA certification processes of the 2010s<!-- these were new processes for the 2010s and used for the new private launch vehicles; no previous NASA crewed vehicles had seven flights of the rocket before human flight --> specified seven flights of any launch vehicle without major design changes before the vehicle would be [[Human-rating certification|NASA-certified for human spaceflight]], and allowed to fly NASA astronauts.<ref name="Helium tank" /><ref name="Spacenews launch 1050.1" />
+
+The Block 5 design launched astronauts for the first time on May 30, 2020, on a NASA-contracted flight, [[Crew Dragon Demo-2]].<ref>{{Cite web |url=https://blogs.nasa.gov/commercialcrew/2019/02/06/nasa-partners-update-commercial-crew-launch-dates/ |title=NASA, Partners Update Commercial Crew Launch Dates – Commercial Crew Program |website=blogs.nasa.gov |date=February 6, 2019 |language=en-US |access-date=February 26, 2019}} {{PD-notice}}</ref> This was the first crewed orbital spaceflight launched from the United States since the [[STS-135|final Space Shuttle mission]] in 2011, and the first ever operated by a commercial provider.<ref name="bloomberg">{{cite news |url=https://www.bloomberg.com/news/articles/2020-05-30/spacex-set-to-retry-historic-rocket-launch-after-weather-delay|title=SpaceX Speeding Astronauts to Space Station in Landmark Trip|publisher=Bloomberg News|date=May 30, 2020}}</ref>
+
+== Specifications ==
+Specifications and characteristics are as follows:<ref name="sxf9pug20151021">{{cite web|title=Falcon 9 Launch Vehicle Payload User's Guide, Rev 2|url=http://www.spacex.com/sites/spacex/files/falcon_9_users_guide_rev_2.0.pdf|publisher=[[SpaceX]]|access-date=January 27, 2016|date=October 21, 2015|archive-url=https://web.archive.org/web/20170314002928/http://www.spacex.com/sites/spacex/files/falcon_9_users_guide_rev_2.0.pdf|archive-date=March 14, 2017|url-status=dead}}</ref><ref name="slr-datasheet">{{cite web|url=http://www.spacelaunchreport.com/falcon9ft.html |archive-url=https://web.archive.org/web/20151114031953/http://www.spacelaunchreport.com/falcon9ft.html |url-status=usurped |archive-date=November 14, 2015 |title=SpaceX Falcon 9 v1.2 Data Sheet |work= Space Launch Report|date=August 14, 2017|access-date=April 2, 2018}}</ref><ref name="EspaceEtExplorationNo39">{{cite magazine |date=May 2017 |title=Fiche Technique: Falcon-9 |trans-title=Technical data sheet: Falcon 9 |url=http://www.espace-exploration.com/fr/numeros/672-espace-et-exploration-n%C2%B039 |url-status=dead |archive-url=https://web.archive.org/web/20170821172058/http://www.espace-exploration.com/fr/numeros/672-espace-et-exploration-n%C2%B039 |archive-date=August 21, 2017 |access-date=June 27, 2017 |magazine=Espace & Exploration |pages=36–37 |language=fr |issue=39}}</ref><!-- as of January 27, 2016, 100 percent of the statements made in this table were sourced from a single primary source. Over time, this is likely to change as multiple editors add statements, and new parameters, to the table. When doing so, you must ALSO add a source citation, and then we'll need to move the <ref name=sxf9pug20151021 /> citation to clearly support whichever statements are sourced by the October 2015 version of the Payload User's Guide. Added uprated thrust May 1, 2016. -->
+{{sticky header}}
+{| class="wikitable sticky-header" style="font-size:small; text-align:center;" 
+!Characteristic
+!First stage
+!Second stage
+|-
+!Height<ref name="EspaceEtExplorationNo39" />
+|{{cvt|42.6|m}}
+|{{cvt|12.6|m}}
+|-
+!Diameter<ref name="EspaceEtExplorationNo39" />
+|{{cvt|3.7|m}}
+|{{cvt|3.7|m}}
+|-
+!Empty mass{{efn|without propellant}}<ref name="EspaceEtExplorationNo39" />
+|{{cvt|22200|kg}}
+|{{cvt|4000|kg}}
+|-
+!Gross mass{{efn|with propellant}}
+|{{cvt|433100|kg}}
+|{{cvt|111500|kg}}
+|-
+!Structure type
+|LOX tank: [[monocoque]]<br>Fuel tank: skin and [[Stringer (aircraft)|stringer]]
+|LOX tank: monocoque<br>Fuel tank: skin and stringer
+|-
+!Structure material
+| colspan="2" |[[Aluminium-lithium alloy|Aluminum lithium]] skin; [[aluminum]] domes
+|-
+!Engines
+|9 × [[Merlin 1D]]
+|1 × [[Merlin 1D Vacuum]]
+|-
+!Engine type
+| colspan="2" |[[Liquid-propellant rocket|Liquid]], [[Gas-generator cycle|gas-generator]]
+|-
+!Fuel
+| colspan="2" |Kerosene ([[RP-1]])
+|-
+!Oxidizer
+|[[Subcooled]] [[liquid oxygen]] (LOX)
+|Liquid oxygen (LOX)
+|-
+!LOX tank capacity<ref name="EspaceEtExplorationNo39" />
+|{{cvt|287400|kg}}
+|{{cvt|75200|kg}}
+|-
+!RP-1 tank capacity<ref name="EspaceEtExplorationNo39" />
+|{{cvt|123500|kg}}
+|{{cvt|32300|kg}}
+|-
+!Engine nozzle
+|Gimbaled, 16:1 expansion
+|Gimbaled, 165:1 expansion
+|-
+!Total [[thrust]]<ref name="spacex-falcon9" />
+|{{cvt|7607|kN}}
+|{{cvt|934|kN}}
+|-
+!Propellant feed system
+| colspan="2" |[[Turbopump]]
+|-
+![[Throttleable rocket engine|Throttle capability]]<ref name="sxf9pug20151021" />
+|{{cvt|190,000|-|108,300|lbf|kN|order=flip}}<ref>{{Cite web |title=Falcon Users Guide |url=https://www.spacex.com/sites/spacex/files/falcon_users_guide_02182019.pdf |url-status=dead |archive-url=https://web.archive.org/web/20190220122638/https://www.spacex.com/sites/spacex/files/falcon_users_guide_02182019.pdf |archive-date=February 20, 2019 |access-date=February 22, 2019}}</ref><!--<br />(sea level)-->
+|{{cvt|210000|-|81000|lb-f|kN|order=flip}}
+|-
+![[Rocket engine restart|Restart]] capability
+|Yes (only 3 engines for boostback/reentry/landing burns)<!-- no FS restart details provided in the sxf9pug20151021 source beyond the stage includes "first-stage recovery systems" -->
+|Yes, dual redundant [[Triethylaluminum|TEA]]-[[Triethylborane|TEB]]<br>[[pyrophoric]] [[Rocket ignition|igniters]]
+|-
+!Tank pressurization
+| colspan="2" |Heated [[helium]]
+|-
+!Ascent [[Spacecraft attitude control|attitude control]]<!-- the first stage ALSO has a DESCENT attitude control system, but SpaceX did not publicly disclose the specs in the sxf9pug20151021 source, possibly because the [[SpaceX reusable launch system development program]] technology is still running on some launches as an "experimental test", as specifically stated in their recent launches of 22 Dec 2015 and 17 Jan 2016. It would seem that, if another source can be found, we can describe the ACS technology in the first stage too, which is used for the stage turn-around and all attitude control between the boostback and reentry main engine burns when the first stage is operating in a "recovery operations" phase. --><br>([[Pitch (aviation)|pitch]], [[Yaw (rotation)|yaw]])
+|[[Gimbaled thrust|Gimbaled]] engines
+|Gimbaled engine and [[nitrogen]] [[Cold gas thruster|gas thrusters]]
+|-
+!Ascent attitude control<br>([[Flight dynamics (aircraft)|roll]])
+|Gimbaled engine
+|Nitrogen gas thrusters
+|-
+!Coast/descent attitude control
+|Nitrogen gas thrusters and [[grid fins]]
+|Nitrogen gas thrusters
+|-
+!Shutdown process
+| colspan="2" |Commanded
+|}
+
+==Gallery==
+<gallery>
+File:Bangabandhu Satellite-1 Mission (42025498972).jpg|[[Bangladesh Satellite-1]] was the first payload launched by Falcon 9 Block 5
+File:Rocket Dec 2023 - good trail.jpg|Time-lapse photo (243 seconds) of the launch on the night of December 18, 2023
+File:CYGNUS NG-24 Launches from Cape Canaveral Space Force Station (9617819).jpg|Composite image of [[Cygnus NG-24|NG-24]] launch from [[SLC-40]] and subsequent booster landing at LZ-40, capturing both events 8 minutes apart
+</gallery>
+
+== See also ==
+{{Portal|Spaceflight}}
+* [[List of Falcon 9 and Falcon Heavy launches]]
+* [[List of Falcon 9 first-stage boosters#Block 5|List of Falcon 9 Block 5 first-stage boosters]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://www.spacex.com/media/falcon_users_guide_042020.pdf Link to Falcon User's Guide] {{Webarchive|url=https://web.archive.org/web/20201202093334/https://www.spacex.com/media/falcon_users_guide_042020.pdf |date=December 2, 2020 }}, by SpaceX. Updated in January 2019 specifically for Block 5 upgrades.
+
+{{SpaceX}}
+{{Falcon rocket launches}}
+{{Expendable launch systems}}
+{{Reusable launch systems}}
+{{US launch systems}}
+
+[[Category:Partially reusable space launch vehicles]]
+[[Category:Vehicles introduced in 2018]]
+[[Category:Falcon 9|*]]

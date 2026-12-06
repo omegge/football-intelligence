@@ -1,0 +1,387 @@
+{{Short description|Japanese medium-lift launch vehicle}}
+{{Use American English|date=November 2020}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox rocket
+| name           = H3
+| logo           = H3 logo.svg
+| logo_upright   = 0.3
+| image          = H3 rocket launch.jpg
+| caption        = Launch of a H3 rocket carrying the [[Quasi-Zenith Satellite System|QZS-6]] satellite on {{nowrap|2 February 2025}}
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[Mitsubishi Heavy Industries]]
+| country-origin = [[Japan]]
+| cpl-year       = 
+| cpl            = H3{{nbhyph}}30: {{JPYConvert|5|b|year=2023|to=|r=2|force=|lk=|exact=|showdate=|ref=<ref>{{Cite news |date=29 December 2023 |title=Japan's new H3 rocket to blast off in February after failed launch |url=https://www.japantimes.co.jp/news/2023/12/29/japan/jaxa-h3-rocket-launch-february/ |archive-url=https://web.archive.org/web/20231229085111/https://www.japantimes.co.jp/news/2023/12/29/japan/jaxa-h3-rocket-launch-february/ |archive-date=29 December 2023 |access-date=15 June 2026 |work=The Japan Times}}</ref>|mode=|convert=}}
+| height         = {{ubli
+  | With S fairing: {{cvt|57|m}} 
+  | With L or W fairing: {{cvt|63|m}}<ref name="Shimura 2025" />
+  }}
+| diameter       = {{cvt|5.27|m}}<ref name="jaxa20150702"/>
+| mass           = {{ubli
+  | H3{{nbhyph}}30: {{cvt|271|t|lb}}<ref name="F6 Launch Plan" />
+  | H3{{nbhyph}}22: {{cvt|420|t|lb}}<ref name="MHI overview"/>
+  | H3{{nbhyph}}24: {{cvt|575|t|lb}}<ref name="MHI overview"/>
+  }}
+| stages         = 2
+| capacities     = {{Infobox rocket/payload
+  | location     = [[Low-earth orbit|LEO]] ([[International Space Station|ISS]])
+  | altitude     = {{cvt|420|km}}
+  | inclination  = 51.64°
+  | mass         = H3{{nbhyph}}24: {{cvt|16000|kg}}<ref>{{Cite journal |date=2021 |title=基幹ロケット H3 の開発状況と今後の展望 |trans-title=Development Status of H3, Japanese Primary Launch Vehicle, and Future Evolution |url=https://www.mhi.com/jp/technology/review/sites/g/files/jwhtju2326/files/tr/pdf/584/584040.pdf |page=7 |language=ja |volume=58|journal=Mitsubishi Heavy Industries Technical Review|issue=4}}</ref>
+  }}
+{{Infobox rocket/payload
+  | location     = [[Sun-synchronous orbit|SSO]]
+  | altitude     = {{cvt|500|km}}
+  | inclination  = 90°
+  | mass         = H3{{nbhyph}}30: {{cvt|4000|kg}}<ref name="jaxa20150702"/>}}
+  {{Infobox rocket/payload
+  | location     = [[Geostationary transfer orbit|GTO]] ([[Delta-v|Δ-v]] 1,500 m/sec)
+  | mass         = H3{{nbhyph}}24: {{cvt|7900|kg}}<ref name="jaxa20150702"/><ref name="Henry 2019" />
+  }}
+| comparable     = {{flatlist|
+* [[Ariane&nbsp;6]]
+* [[Atlas&nbsp;V]]
+* [[Falcon&nbsp;9]]
+* [[Long March (rocket family)|Long&nbsp;March]]
+** [[Long March 7|7]]
+** [[Long March 8|8]]
+** [[Long March 12|12]]
+* [[LVM3]]
+* [[Soyuz-2]]
+* [[Vulcan Centaur]]
+}}
+| derived_from   = [[H-IIA]]{{,}}[[H-IIB]]
+| status         = Active 
+| sites          = [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]]
+| first          = 7 March 2023
+| last           = 19 October 2026 (''most recent'')
+| launches       = 10
+| success        = 8
+| fail           = 2
+| partial        = 
+| payloads       = {{flatlist|
+* [[ALOS-4]]
+* [[HTV-X]]
+* [[Information Gathering Satellite|IGS]]
+* [[Quasi-Zenith Satellite System|QZSS]]
+}}
+| stagedata      = {{Infobox rocket/stage
+  | type         = booster
+  | name         = [[SRB-A#SRB-3|SRB-3]]
+  | number       = 0, 2 or 4
+  | length       = {{cvt|15|m}}<ref name="F9 Launch Plan">{{Cite web |date=June 2026 |title=Rocket Launch Plan Quasi-Zenith Satellite No. 7 (QZS-7) / H3 Rocket No. 9 (H3-F9) |url=https://www.jaxa.jp/press/2026/06/files/jaxa20260615-1_01.pdf |website=Japan Aerospace Exploration Agency (JAXA) |page=11}}</ref>
+  | diameter     = {{cvt|2.5|m|ftin}}<ref name="F9 Launch Plan" />
+  | empty        = 
+  | gross        = {{cvt|76.2|t|lb}} each<ref name="F9 Launch Plan" />
+  | propmass     = {{cvt|67.2|t|lb}} each<ref name="F9 Launch Plan" />
+  | solid        = yes
+  | thrust       = {{cvt|2300|kN}} each<ref name="F9 Launch Plan" />
+  | total        = {{cvt|4600|or|9200|kN}}<ref name="F9 Launch Plan" />
+  | SI           = {{cvt|283.6|isp}}<ref name="SRB-3">{{Cite web |title=What is SRB-3? |url=https://www.rocket.jaxa.jp/rocket/h3/srb3.html |access-date=18 September 2025 |website=JAXA}}</ref>
+  | burntime     = 110 seconds<ref name="F9 Launch Plan" />
+  | fuel         = 
+  }}
+  {{Infobox rocket/stage
+  | type         = stage<ref>{{Cite journal |date=2021 |title=基幹ロケット H3 の開発状況と今後の展望 |trans-title=Development Status of H3, Japanese Primary Launch Vehicle, and Future Evolution |url=https://www.mhi.com/jp/technology/review/sites/g/files/jwhtju2326/files/tr/pdf/584/584040.pdf |page=7 |language=ja |volume=58|journal=Mitsubishi Heavy Industries Technical Review|issue=4}}</ref>
+  | diff         = 
+  | stageno      = First
+  | name         = 
+  | number       = 
+  | length       = {{cvt|37|m}}<ref name="F9 Launch Plan" />
+  | diameter     = 
+  | empty        = 
+  | gross        = {{cvt|241|t|lb}}<ref name="F6 Launch Plan" />
+  | propmass     = {{cvt|226|t|lb}}<ref name="F6 Launch Plan">{{Cite web |date=8 June 2026 |title=H3ロケット6号機（30形態試験機） 打上げ準備状況 |trans-title=H3 Rocket Flight 6 (Test Vehicle, 30 Configuration) Launch Preparation Status |url=https://www.jaxa.jp/projects/files/youtube/h3f6/jaxa_doc01_20260608.pdf |website=Japan Aerospace Exploration Agency (JAXA) |language=ja}}</ref>
+  | engines      = 2 or 3 × [[LE-9]]
+  | thrust       = {{cvt|2942|or|4413|kN}}<ref name="F9 Launch Plan" /><ref name="F6 Launch Plan" />
+  | SI           = {{cvt|425|isp}}
+  | burntime     = 300 or 225 seconds<ref name="F9 Launch Plan" /><ref name="F6 Launch Plan" />
+  | fuel         = [[LOX]] / [[LH2|LH<sub>2</sub>]]
+  }}
+  {{Infobox rocket/stage
+  | type         = stage
+  | diff         = 
+  | stageno      = Second
+  | name         = 
+  | number       = 
+  | length       = {{cvt|12|m}}<ref name="F9 Launch Plan" />
+  | diameter     = 
+  | empty        = 
+  | gross        = {{cvt|28|t|lb}}
+  | propmass     = {{cvt|24.6|t|lb}}<ref name="F9 Launch Plan" />
+  | engines      = 1 × [[LE-5|LE-5B-3]]<ref name="rocket09"/>
+  | thrust       = {{cvt|137|kN}}<ref name="F9 Launch Plan" />
+  | total        = 
+  | SI           = {{cvt|448|isp}}
+  | burntime     = 699 seconds<ref name="F6 Launch Plan" />
+  | fuel         = [[LOX]] / [[LH2|LH<sub>2</sub>]]
+  }}
+}}
+
+The '''H3''' is a Japanese [[medium-lift launch vehicle]] developed by [[JAXA]] and [[Mitsubishi Heavy Industries]] (MHI). A [[hydrolox]]-fuelled rocket, it is the successor to the [[H-IIA]] and [[H-IIB]] launch vehicles. The H3 uses the [[LE-9]] main engine, which was designed to be less expensive to produce as part of a broader effort to lower launch costs. The rocket has a modular design: its first stage is powered by two or three LE-9 engines and can be fitted with zero, two, or four [[SRB-A#SRB-3|SRB-3]] solid rocket boosters, which are also used on the [[Epsilon (rocket)|Epsilon S]] small-lift launch vehicle. The second stage uses the [[LE-5#LE-5B-3|LE-5B-3]] engine, an upgraded version of the engine family used since the [[H-I]] rocket.
+
+Development of the H3 began in 2013. Its maiden flight in March 2023 failed after the second-stage engine did not ignite. The rocket's first successful flight took place in February 2024.
+
+In addition to launching satellites into Earth orbit, the H3 is used to launch the [[HTV-X]] cargo spacecraft to the [[International Space Station]]. The rocket also successfully launched the [[Martian Moons eXploration]] probe towards [[Mars]] in October 2026, and is planned to launch the [[Lunar Polar Exploration Mission]] probe.
+
+== Development ==
+MHI was responsible for overall development of the H3 and oversees final assembly of the launch vehicle and its liquid-fuel engines. Other major Japanese contributors include [[IHI Corporation]], which produces the liquid-fuel engine [[turbopump]]s and solid-fuel boosters; [[Kawasaki Heavy Industries]], which builds the S- and L-type [[payload fairing]]s; and [[Toray Industries]], which supplies the [[carbon fiber]] and [[synthetic resin]] used in the booster motor cases and fairings.<ref>{{cite web |date=8 July 2015 |script-title=ja:2020年 H3ロケットの目指す姿 |url=https://fanfun.jaxa.jp/jaxatv/files/jaxatv_20150708_h3.pdf |archive-url=https://web.archive.org/web/20221104225302/https://fanfun.jaxa.jp/jaxatv/files/jaxatv_20150708_h3.pdf |archive-date=4 November 2022 |access-date=24 February 2023 |publisher=JAXA |page=30 |language=ja|title=|trans-title=The Vision for the H3 Rocket in 2020}}</ref><ref>{{cite web |date=25 January 2021 |script-title=ja:姿を現した新型国産ロケット「H3」、開発の舞台はいよいよ種子島へ |url=https://news.mynavi.jp/techplus/article/20210125-1671763/ |archive-url=https://web.archive.org/web/20220126215812/https://news.mynavi.jp/techplus/article/20210125-1671763/ |archive-date=26 January 2022 |access-date=24 February 2023 |language=ja|title=|website=Mynavi News|trans-title=The new domestically produced H3 rocket has been unveiled, and the stage of its development is finally shifting to Tanegashima.}}</ref><ref>{{cite web |date=14 February 2023 |script-title=ja:東レのトレカプリプレグ H3ロケットに採用 |url=https://www.gomutimes.co.jp/?p=180548 |archive-url=https://web.archive.org/web/20230224092129/https://www.gomutimes.co.jp/?p=180548 |archive-date=24 February 2023 |access-date=24 February 2023 |publisher=Weekly Gomutimes |language=ja|title=|trans-title=Toray's Torayca Prepreg Selected for H3 Rocket}}</ref> Switzerland-based [[Beyond Gravity]] manufactures the W-type fairing, based on its standard {{Convert|5.4|m|4=-wide|adj=mid}} design also used on [[Ariane 6]] and [[Vulcan Centaur]].<ref>{{cite web |date=10 April 2019 |title=Payload Fairings Supplied by RUAG Space Contracted by MHI for the H3 Launch Vehicle |url=http://www.satnews.com/story.php?number=649017421 |access-date=30 May 2024 |publisher=satnews}}</ref>
+
+Detailed development of the H3 began in 2014 following government approval of the program on 17 May 2013,<ref name="cp20130519" /> with MHI serving as the prime contractor and developing the propulsion system jointly with JAXA.<ref name="Shimura 2025" /> The H3 was designed to serve government and commercial launch markets. Compared with the [[H-IIA]], the H3 was designed with simpler and less expensive engines to reduce manufacturing time, technical risk and overall cost. JAXA and MHI were responsible for preliminary design work, development of new technologies, manufacturing and preparation of ground facilities.<ref>{{Cite web |date=7 March 2023 |title=Japan's new rocket fails after engine issue, in blow to space ambitions |url=https://www.japantimes.co.jp/news/2023/03/07/national/science-health/h3-rocket-fails/ |url-status=live |archive-url=https://web.archive.org/web/20230307211419/https://www.japantimes.co.jp/news/2023/03/07/national/science-health/h3-rocket-fails/ |archive-date=7 March 2023 |access-date=7 March 2023 |website=The Japan Times}}</ref>
+
+As of 2015, the first H3 launch was planned for [[Japanese fiscal year]] (JFY) 2020 in the H3{{nbhyph}}30 configuration, which lacks solid rocket boosters, followed by a booster-equipped version in JFY21.{{Efn|A Japanese Fiscal Year starts in April of the year and ends in March of the next year. For this case, it denotes launch will occur no earlier than 1 April 2021, and no later than 31 March 2022.|name=Note01}}<ref name="jaxa20150702" />
+
+The newly developed [[LE-9]] engine was the key to cost reduction, while increasing thrust and improving safety margins. The engine employs an [[Expander cycle|expander bleed cycle]], a combustion method previously used on the upper-stage [[LE-5#LE-5A|LE-5A]] engine, and never before used on a first-stage.<ref name="nikkei20210202" /> While such cycles typically cannot produce high thrust, the LE-9 was designed to reach {{cvt|1471|kN}}, making its development one of the most significant challenges of the program.<ref name="Mynavi20200924" />
+
+Ground tests of the LE-9 began in April 2017,<ref>{{cite web |script-title=ja:LE-9 燃焼試験 |url=http://www.rocket.jaxa.jp/engine/le9/firingtest.html |url-status=dead |archive-url=https://web.archive.org/web/20200301041356/http://www.rocket.jaxa.jp/engine/le9/firingtest.html |archive-date=1 March 2020 |access-date=21 January 2020 |publisher=JAXA |language=ja|title=|trans-title=LE-9 Combustion Test}}</ref> and the first solid rocket booster tests were conducted in August 2018.<ref name="nhksrbtest" />
+
+During qualification tests of the LE-9 in May 2020, engineers discovered an opening in the combustion chamber wall and a fatigue fracture in the liquid-hydrogen fuel turbopump turbine. Resolving these issues delayed the inaugural H3 launch from its planned 2021 schedule to 2023.<ref name="Shimura 2025" /><ref name="jaxa20220121" />
+
+The first launch attempt on 17 February 2023 was aborted shortly before ignition of the SRB-3 boosters, although the main engines had ignited successfully.<ref>{{cite news |title=Japan's new rocket fails to blast off |url=https://www.koreatimes.co.kr/www/world/2023/02/501_345629.html |url-status=live |archive-url=https://web.archive.org/web/20230218055925/https://www.koreatimes.co.kr/www/world/2023/02/501_345629.html |archive-date=18 February 2023 |access-date=19 February 2023 |agency=Agence France-Presse|date=17 February 2023|work=The Korea Times}}</ref><ref>{{Cite web |author1=Wall |date=17 February 2023 |title=Japan's new H3 rocket aborts 1st-ever launch attempt |url=https://www.space.com/japan-h3-rocket-first-launch-attempt-abort |url-status=live |archive-url=https://web.archive.org/web/20230318013610/https://www.space.com/japan-h3-rocket-first-launch-attempt-abort |archive-date=18 March 2023 |access-date=18 March 2023 |website=Space.com|first=Mike}}</ref><ref>{{Cite web |last=Clark |first=Stephen |title=First launch of Japan's H3 rocket aborted moments before liftoff |url=https://spaceflightnow.com/2023/02/17/first-launch-of-japans-h3-rocket-aborted-moments-before-liftoff/ |url-status=live |archive-url=https://web.archive.org/web/20230319035449/https://spaceflightnow.com/2023/02/17/first-launch-of-japans-h3-rocket-aborted-moments-before-liftoff/ |archive-date=19 March 2023 |access-date=18 March 2023|date=17 February 2023|website=Spaceflight Now}}</ref> The second launch attempt occurred on 7 March 2023 at 01:37:55 [[Coordinated Universal Time|UTC]]. Approximately five minutes and twenty-seven seconds after launch, the second-stage engine failed to ignite. Because the vehicle could not attain the required velocity, JAXA issued a flight termination command 14 minutes and 50 seconds after launch, destroying both the launch vehicle and the [[ALOS-3]] satellite.<ref>{{Cite web |title=Japan launches H3 rocket, destroys it over 2nd stage failure |url=https://abcnews.go.com/International/wireStory/japan-launches-h3-rocket-destroys-2nd-stage-failure-97672795 |url-status=dead |archive-url=https://web.archive.org/web/20230307061733/https://abcnews.go.com/International/wireStory/japan-launches-h3-rocket-destroys-2nd-stage-failure-97672795 |archive-date=7 March 2023 |access-date=7 March 2023 |date=6 March 2023|website=ABC News|place=United States}}</ref><ref>{{Cite web |first= |date=7 March 2023 |title=Japan destroys new H3 rocket after lift-off as second-stage engine fails |url=https://www.thenationalnews.com/world/asia/2023/03/07/japan-h3-rocket-launch-failure/ |url-status=live |archive-url=https://web.archive.org/web/20230307061733/https://www.thenationalnews.com/world/asia/2023/03/07/japan-h3-rocket-launch-failure/ |archive-date=7 March 2023 |access-date=7 March 2023 |website=The National}}</ref><ref>{{Cite web |last=Jones |date=7 March 2023 |title=Japan's new H3 rocket fails on 1st test flight, advanced Earth observation satellite lost |url=https://www.space.com/japan-h3-rocket-fails-1st-test-flight |url-status=live |archive-url=https://web.archive.org/web/20230307064904/https://www.space.com/japan-h3-rocket-fails-1st-test-flight |archive-date=7 March 2023 |access-date=7 March 2023 |website=Space.com|first=Andrew}}</ref><ref>{{Cite news |date=7 March 2023 |title=Japanese rocket and disaster-management satellite destroyed in space after engine failure |url=https://www.abc.net.au/news/2023-03-07/japan-blows-up-rocket-after-engine-failure-in-space/102065166 |url-status=live |archive-url=https://web.archive.org/web/20230318013610/https://www.abc.net.au/news/2023-03-07/japan-blows-up-rocket-after-engine-failure-in-space/102065166 |archive-date=18 March 2023 |access-date=18 March 2023 |location=Australia|work=ABC News}}</ref>
+
+After an investigation into the failure of the first test flight and implementation of corrective measures, the second test vehicle was launched on 17 February 2024.<ref name="Shimura 2025" /> During the mission, the second stage reached its intended orbit, marking the first fully successful H3 flight.<ref>{{cite web |date=17 February 2024 |title=「H3」ロケット2号機 打ち上げ成功 前回の失敗乗り越える |url=https://www3.nhk.or.jp/news/html/20240216/k10014360921000.html|archive-url=https://web.archive.org/web/20240216091720/https://www3.nhk.or.jp/news/html/20240216/k10014360921000.html|url-status=dead|archive-date=16 February 2024|website=NHK|language=ja|trans-title=Launch of Second H3 Rocket Successful; Overcomes Previous Failure}}</ref>
+
+The first flight of the H3-24 configuration occurred on 26 October 2025, carrying the [[HTV-X]] cargo spacecraft on its inaugural mission to the [[International Space Station]].<ref name="h3f7_presskit" /><ref name="JAXA 2025" />
+
+A H3‑22S failed during flight on 22 December 2025. JAXA stated that it suspected the Payload Support Structure failed shortly after fairing separation, causing damage to the second-stage liquid hydrogen tank. The initial second-stage burn lasted 27 seconds longer than planned, consistent with abnormal tank pressurization, and the engine shut down one second after the start of the second burn, consistent with fuel depletion. Video footage showed a large object separating from the vehicle shortly after fairing separation, which investigators believed was the payload.<ref name="JAXA 2026" />
+
+The H3 returned to flight on 12 June 2026 with the first launch of the H3-30 configuration, successfully placing a test payload and several rideshare payloads into orbit.<ref name="Graham 2026" />
+
+== Vehicle description ==
+The H3 is a two-stage launch vehicle. The first stage uses two or three LE-9 engines fueled by {{Convert|225|t|lb}} [[liquid oxygen]] and [[liquid hydrogen]] ([[hydrolox]]) propellants. The first-stage can be fitted with zero, two, or four strap-on SRB-3 [[Solid rocket booster|solid rocket boosters]] (SRBs) derived from the [[SRB-A]] and fueled with [[polybutadiene]]. The second stage is powered by an upgraded LE-5B-3 engine and carries {{Convert|23|t|lb}} of hydrolox propellant.<ref name="mhireview2011">{{cite journal |date=December 2011 |title=Development of the LE-X Engine |url=http://www.mhi.co.jp/technology/review/pdf/e484/e484036.pdf |url-status=live |journal=Mitsubishi Heavy Industries Technical Review |volume=48 |issue=4 |archive-url=https://web.archive.org/web/20150709084847/http://www.mhi.co.jp/technology/review/pdf/e484/e484036.pdf |archive-date=9 July 2015 |access-date=8 July 2015}}</ref><ref name="rocket09">{{cite web |title=H3 Launch Vehicle Brochure |url=http://global.jaxa.jp/activity/pr/brochure/files/rocket09.pdf |url-status=live |archive-url=https://web.archive.org/web/20170211023251/http://global.jaxa.jp/activity/pr/brochure/files/rocket09.pdf |archive-date=11 February 2017 |access-date=20 September 2016}}</ref><ref name="jaxa20150708">{{cite web |date=8 July 2015 |script-title=ja:2020年：H3ロケットの目指す姿 |url=http://fanfun.jaxa.jp/jaxatv/files/jaxatv_20150708_h3.pdf |url-status=live |archive-url=https://web.archive.org/web/20160305142308/http://fanfun.jaxa.jp/jaxatv/files/jaxatv_20150708_h3.pdf |archive-date=5 March 2016 |access-date=8 July 2015 |publisher=JAXA |language=ja|title=|trans-title=2020: The Vision for the H3 Rocket}}</ref>
+
+H3 has dual-launch capability, but MHI has said it is focused on dedicated launches in order to prioritize schedule assurance for customers.<ref name=sn20180712/>
+
+== Variants ==
+H3 configurations are identified by a two-digit number and a letter. The first digit indicates the number of LE-9 engines on the core stage (two or three), while the second digit indicates the number of SRB-3 solid rocket boosters (zero, two, or four). The final letter specifies the payload fairing: short ("S"), long ("L"), or wide ("W"). For example, the H3{{nbhyph}}24L has two LE-9 engines, four SRBs, and a long fairing, while the H3{{nbhyph}}30S has three engines, no SRBs, and a short fairing.<ref name="jaxa20181129_h3" /><ref>{{cite web |script-title=ja:衛星フェアリングとは |url=https://www.rocket.jaxa.jp/rocket/h3/faring.html |url-status=live |archive-url=https://web.archive.org/web/20220925074232/https://www.rocket.jaxa.jp/rocket/h3/faring.html |archive-date=25 September 2022 |access-date=25 September 2022 |publisher=JAXA |language=Japanese|title=|trans-title=What is a satellite fairing?}}</ref>
+
+{{As of|2026}}, five configurations were offered: H3{{nbhyph}}30S, H3{{nbhyph}}22S, H3{{nbhyph}}22L, H3{{nbhyph}}24L, and H3{{nbhyph}}24W.<ref name="MHI overview">{{Cite web |title=Launch Vehicles |url=https://www.mhi.com/business/products-services/space-defense/launch-service/launch-vehicles |access-date=16 June 2026 |website=Mitsubishi Heavy Industries, Ltd. |language=en}}</ref>
+
+The H3{{nbhyph}}32, a proposed variant with three engines and two SRBs, was cancelled in late 2018 after tests showed that the H3{{nbhyph}}22 offered better-than-expected performance, reducing the need for the more powerful version. JAXA cited commercial precedent, noting that SpaceX's Falcon 9 frequently launched satellites into a low [[geostationary transfer orbit]] (GTO), leaving the satellites to raise themselves to a [[geostationary orbit]]. Since commercial clients appeared willing to accept this trade-off, JAXA concluded that customers would prefer the less expensive H3{{nbhyph}}22 even if it required additional onboard satellite propellant.<ref name="jaxa20181129_h3"/>
+
+The H3{{nbhyph}}30 configuration is designed as a low-cost variant, expected to be used primarily by government customers. It can carry a payload of up to {{cvt|4000|kg}} into [[sun-synchronous orbit]] (SSO) for about {{JPYConvert|5|b|year=2023|showdate=no}}, about half the cost of the H-IIA and intended to be on par with SpaceX's Falcon 9.<ref name="jaxa20150702" /><ref name="sn20180712">{{cite news|last=Henry|first=Caleb|url=https://spacenews.com/blue-origin-to-offer-dual-launch-with-new-glenn-after-fifth-mission/|title=Blue Origin to offer dual launch with New Glenn after fifth mission|date=12 July 2018|access-date=5 August 2018|quote=H3 is on track for a 2020 debut with a price meant to be on par with SpaceX's Falcon 9.|work=SpaceNews}}</ref>
+
+The most powerful H3{{nbhyph}}24 variant can deliver more than {{cvt|6000|kg}} of payload to [[trans-lunar injection]] (TLI) and {{cvt|7900|kg}} of payload to GTO.<ref name="Henry 2019">{{Cite news |last=Henry |first=Caleb |date=25 October 2019 |title=Mitsubishi Heavy Industries mulls upgraded H3 rocket variants for lunar missions |url=https://spacenews.com/mitsubishi-heavy-industries-mulls-upgraded-h3-rocket-variants-for-lunar-missions/ |url-status=live |archive-url=https://web.archive.org/web/20211001033532/https://spacenews.com/mitsubishi-heavy-industries-mulls-upgraded-h3-rocket-variants-for-lunar-missions/ |archive-date=1 October 2021 |access-date=12 January 2020 |website=SpaceNews}}</ref>
+
+== Future upgrades ==
+MHI has stated that it plans to address growing demand for low-cost small-satellite launches by introducing rideshare missions capable of carrying multiple payloads on a single H3 launch.<ref name="Shimura 2025">{{Cite journal |last=Shimura |first=Koji |last2=Kitayama |first2=Osamu |last3=Sato |first3=Akihiro |last4=Tanouchi |first4=Hiroaki |last5=Imai |first5=Genta |date=December 2025 |title=Continued Evolution of H3 Launch Vehicle to Achieve Globally Preferred Launch Service |url=https://www.mhi.com/technology/review/sites/g/files/jwhtju2326/files/2025-12/e624120.pdf |access-date=16 June 2026 |journal=Mitsubishi Heavy Industries Technical Review|issue=4|volume=62}}</ref>
+
+As of October 2019, MHI was studying several upgrades for the H3, including an extended second stage and a heavy-lift variant.<ref name="Henry 2019"/> Proposed second-stage improvements included increasing propellant capacity and developing a new upper-stage engine.<ref name="Shimura 2025" />
+
+The proposed heavy-lift configuration would consist of three H3 core stages operating in parallel, similar to the [[Delta IV Heavy]] and [[Falcon Heavy]].<ref>{{Cite web |last=Henry |first=Caleb |date=26 March 2020 |title=MHI pressing through pandemic toward late 2020 H3 rocket debut |url=https://spacenews.com/mhi-pressing-through-pandemic-toward-late-2020-h3-rocket-debut/ |access-date=17 June 2026 |website=SpaceNews |language=en-US}}</ref> The vehicle was projected to place up to {{convert|28300|kg|lb}} into low Earth orbit.<ref name="Henry 2019" />
+
+== Launch history ==
+{{ #invoke:Chart | bar chart
+| float   = center
+| width   = 420
+| height  = 200
+| stack   = 2
+| group 1 = 1: 0: 1: 0: 0 <!-- Failure -->
+| group 2 = 0: 0: 0: 0: 0 <!-- Partial failure -->
+| group 3 = 0: 3: 2: 3: 0 <!-- Success -->
+| group 4 = 0: 0: 0: 0: 6 <!-- Planned -->
+| y tick marks = 6
+| x legends = '23:'24:'25:'26:'27
+| colors  = FireBrick : Orange : ForestGreen : LightBlue
+| group names  = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+}}
+
+===Past launches===
+{{sticky header}}
+{| class="wikitable sticky-header"
+! Flight !! Launch ([[UTC]]) !! Version !! Launch site !! Payload(s) !! Orbit !! Outcome
+|-
+! rowspan=2 | {{Abbr|TF1|Test Flight 1}}
+| 7 March 2023, 01:37:55
+| H3{{nbhyph}}22S
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]]
+| [[ALOS-3]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Failure}}
+|-
+| colspan="6" | First flight of the H3 launch vehicle. The second-stage engine failed to ignite due to an electrical circuit failure between the vehicle controller and the engine igniter during ignition.<ref>{{cite press release |title=Ｈ３ロケット試験機１号機打上げ失敗の原因究明に係る調査・安全小委員会 報告書 【概要】 |trans-title=Summary Report on the Investigation into the Cause of the H3 Rocket Test Vehicle No. 1 Launch Failure |date=26 October 2023 |language=ja |publisher=JAXA |url=https://www.mext.go.jp/content/20231026-mxt_uchukai01-000032422_1.pdf}}</ref><ref name="jaxa20191210" />
+|-
+! rowspan="2" | {{Abbr|TF2|Test Flight 2}}
+| 17 February 2024, 00:22:55
+| H3{{nbhyph}}22S
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]]
+| [[Boilerplate (spaceflight)|VEP-4]] + 2&nbsp;rideshares
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+| colspan="6" |Second test flight of the H3 launch vehicle. Carried JAXA's fourth [[Boilerplate (spaceflight)|Vehicle Evaluation Payload]] (VEP-4) along with rideshares CE-SAT-1E and TIRSAT.<ref>{{cite web |url=https://news.yahoo.co.jp/expert/articles/9341603a0edb6a784ffda63d8a6b05daaa50701d |language=ja |script-title=ja:H3試験機2号機「リスク承知」の相乗り小型衛星を選定 キヤノン電子地球観測衛星を搭載へ |last=Akiyama |first=Ayano |date=27 June 2023 |access-date=29 October 2024|title=|trans-title=Small Satellite Selected for "Risk-Aware" Piggyback Launch on H3 Test Vehicle No. 2; Canon Electronics Earth Observation Satellite to Be Carried}}</ref><ref>{{cite press release |title=H3ロケット試験機2号機の打上げ結果について |trans-title=Launch results of the H3 rocket test vehicle No. 2 |date=17 February 2024 |language=ja |publisher=JAXA |url=https://www.jaxa.jp/press/2024/02/20240217-1_j.html}}</ref>
+|-
+! F3
+| 1 July 2024, 03:06:42<ref>{{cite web |url=https://global.jaxa.jp/press/2024/07/20240701-1_e.html |title=Launch Result of the Advanced Land Observing Satellite-4 "DAICHI-4" (ALOS-4) aboard the third H3 Launch Vehicle (H3 F3) |publisher=JAXA |date=1 July 2024 |access-date=4 July 2024}}</ref>
+| H3{{nbhyph}}22S
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]]
+| [[ALOS-4]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+! F4
+| 4 November 2024, 06:48<ref>{{cite press release |title=H3ロケット4号機によるXバンド防衛通信衛星「きらめき3号」の打上げ結果 |trans-title=Launch result of X-band defense communications satellite "Kirameki-3" by H3 rocket No. 4 |date=4 November 2024 |language=ja |publisher=JAXA |url=https://www.jaxa.jp/press/2024/11/20241104-1_j.html}}</ref><ref name="nsf4">{{cite news |url=https://nextspaceflight.com/launches/details/7083 |title=H3{{nbhyph}}22S {{pipe}} Kirameki 3 }}</ref>
+| H3{{nbhyph}}22S
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]]
+| [[DSN-3]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+! F5
+| 2 February 2025, 08:30<ref>{{cite web |url=https://www.jaxa.jp/press/2025/02/20250202-1_j.html |language=ja |script-title=ja:H3ロケット5号機による「みちびき6号機」（準天頂衛星）の打上げ結果 |publisher=JAXA |date=2 February 2025 |access-date=2 February 2025|title=|trans-title=Launch Results of "Michibiki-6" (Quasi-Zenith Satellite) by H3 Rocket Flight No. 5}}</ref>
+| H3{{nbhyph}}22S
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]]
+| [[QZS-6]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+! rowspan="2" | F7{{efn|Although designated F7 (Flight 7), it was the rocket's sixth flight. F6, the first launch of the H3-30 configuration, was delayed after defects were found during a July 2025 captive firing test.<ref>{{cite news |title=新形態H3ロケット6号機、エンジン燃焼試験で不具合 年度内の打ち上げ不透明に |trans-title=Defects found during captive firing test of H3 rocket flight no. 6 (new configuration), launch within this fiscal year uncertain |url=https://www.sankei.com/article/20250929-7E654NF2CZP7XMZOZ6M5BTXRHU/ |work=[[The Sankei Shimbun]] |date=29 September 2025 |language=ja}}</ref>}}
+| 26 October 2025, 00:00:15
+| H3{{nbhyph}}24W || [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]]
+| [[HTV-X1]]
+| [[Low Earth orbit|LEO]] ([[ISS]])
+| {{Success}}
+|-
+| colspan="6" |First flight of the H3-24 configuration (4 SRBs). First flight of the [[HTV-X]] cargo spacecraft to the [[International Space Station]]. Demonstrated the [[Autonomous Flight Safety System]] and [[Tracking and Data Relay Satellite System|TDRS]] telemetry. These systems are needed to attain the full design capacity of the HTV-X on future missions by allowing the flight to be terminated if anomalies are detected while the rocket is beyond the range of ground control stations.<ref name="h3f7_presskit">{{cite web |url=https://fanfun.jaxa.jp/countdown/htv-x1_h3f7/files/h3f7_presskit.pdf |language=Japanese |title=H3 Flight No. 7 Press Kit |page=136 |publisher=JAXA |date=16 October 2025 |access-date=24 October 2025}}</ref><ref name="JAXA 2025">{{cite press release |title=H3ロケット7号機による新型宇宙ステーション補給機1号機（HTV-X1）の 打上げ結果 |date=26 October 2025 |publisher=JAXA |url=https://www.jaxa.jp/press/2025/10/20251026-1_j.html |language=ja |trans-title=Launch result of new unmanned cargo transfer spacecraft HTV-X1 aboard H3 rocket flight 7}}</ref>
+|-
+! rowspan=2 |F8
+|22 December 2025, 01:51
+|H3{{nbhyph}}22S
+|[[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]]
+|[[QZS-5]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Failure}}
+|-
+| colspan="6" |JAXA suspects the Payload Support Structure failed catastrophically just after fairing separation, causing  damage to the second stage LH₂ tank. The initial second-stage burn lasted 27 seconds longer than planned, consistent with abnormal tank pressurization, followed by an unexpected engine shutdown one second into the second burn, consistent with fuel depletion. Video footage showed a large object separating from the vehicle shortly after fairing separation, believed to be the payload.<ref name="JAXA 2026">{{Cite web |date=20 January 2026 |title=Investigation of the cause of the failure of the launch of the H3 rocket No. 8 |url=https://www.mext.go.jp/content/20260120-mxt_uchukai01-000046812_0002.pdf |access-date=21 January 2026 |website=JAXA}}</ref>
+
+|-
+! rowspan="2" | F6
+|12 June 2026, 00:53:59 
+|H3{{nbhyph}}30S  
+|[[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]]
+|[[Boilerplate (spaceflight)|VEP-5]] + 6&nbsp;rideshares
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+| colspan="6" |First flight of the H3-30 configuration (zero SRBs); Japan's first launch of an all-liquid-propellant orbital rocket.<ref name="Graham 2026">{{Cite news |last=Graham |first=William |date=11 June 2026 |title=Japan's H3 to returns to flight with debut launch of lightest configuration |url=https://www.nasaspaceflight.com/2026/06/h3-return-to-flight/ |access-date=15 June 2026 |website=NASASpaceFlight.com }}</ref> First rocket with only [[expander bleed cycle]] engines. Carried JAXA's fifth [[Boilerplate (spaceflight)|Vehicle Evaluation Payload]] (VEP-5) along with rideshares [[PETREL]], STARS-X, BRO-22, VERTECS, HORN-L, HORN-R.<ref>{{Cite web |title=Launch Schedule of the 6th H3 Launch Vehicle (Type 30 Test Vehicle) |url=https://global.jaxa.jp/press/2026/04/20260424-1_e.html |access-date=8 May 2026 |website=Japan Aerospace Exploration Agency |language=en}}</ref>
+|-
+! rowspan="2" | F9
+|10 August 2026, 19:23:31<ref>{{Cite web |date=2026-08-11 |title=Launch result of MICHIBIKI No. 7, Quasi-Zenith Satellite System (QZS-7) aboard H3 Launch Vehicle flight No.9 |url=https://global.jaxa.jp/press/2026/08/20260811-1_e.html |access-date=2026-08-10 |website=JAXA}}</ref>
+|H3{{nbhyph}}22S
+|[[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]]
+|[[QZS-7]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+| colspan="6" |First H3 night launch.<ref>{{Cite web |date=2026-08-11 |title=Japan Successfully Launches H3 Rocket with Michibiki Satellite |url=https://jen.jiji.com/jc/eng?g=eco&amp;k=2026081100253 |access-date=2026-08-11 |website=Jiji Press}}</ref>
+|-
+! rowspan="2" | F10
+|19 October 2026,<ref name="JAXA1">{{cite web |url=https://global.jaxa.jp/press/2026/08/20260820-1_e.html |title=Launch schedule of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle flight No.10 (H3 F10) |publisher=JAXA |date=20 August 2026 |access-date=20 August 2026}}</ref> 19:41:03<ref>{{Cite web |date=2026-10-20 |title=Launch result of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle flight No.10 |url=https://global.jaxa.jp/press/2026/10/20261020-1_e.html |access-date=2026-10-19 |website=JAXA}}</ref>
+|H3{{nbhyph}}24L
+|[[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]]
+|[[Martian Moons eXploration]] (MMX)
+|[[Heliocentric orbit|TMI]]
+|{{Success}}
+|-
+| colspan="6" |First H3 launch to leave Earth orbit.<ref>{{Cite web |last=Davenport |first=Justin |date=2026-10-19 |title=Japanese MMX mission launches to study Martian moons |url=https://www.nasaspaceflight.com/2026/10/mmx-launch/ |access-date=2026-10-19 |website=NASASpaceFlight.com}}</ref>
+|}
+
+=== Planned launches===
+Planned launches are listed chronologically when firm plans are in place. The order of the later launches is much less certain. Tentative launch dates and mission details are sourced from multiple locations.<ref>{{cite web |url=https://www8.cao.go.jp/space/plan/plan2/kaitei_fy07/kaitei_fy0712.pdf |title=宇宙基本計画工程表 (令和7年度改訂) |trans-title=Basic Plan on Space Policy (2025 Revision) |page=49 |publisher=[[Cabinet Office (Japan)|Cabinet Office]] |date=22 December 2023 |access-date=11 August 2026 |language=ja}}</ref><ref>{{Cite web |title=Launches |url=https://nextspaceflight.com/launches/?f=rocket_105 |access-date=5 May 2026 |website=Next Spaceflight }}</ref> Launches are expected to take place "no earlier than" (NET) the listed date.
+{{sticky-header}}
+{| class="wikitable sticky-header"
+! Launch ([[UTC]]) !! Version !! Launch site !! Payload(s) !! Orbit
+|-
+| 10 January 2027 || H3{{nbhyph}}22S || [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]] || [[Information Gathering Satellite|IGS]]-Optical Diversification 1 ||
+|-
+| H1 2027 || H3{{nbhyph}}24L || [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]] ||  [[ETS-IX]] || GEO 
+|-
+| H1 2027 || H3{{nbhyph}}22S || [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]] || SDA Satellite ||
+|-
+| 2027 || H3{{nbhyph}}24W || [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]] || [[HTV-X2]] || LEO (ISS)
+|-
+| 2027 || H3{{nbhyph}}24W || [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LP2]] || [[HTV-X3]] || LEO (ISS)
+|-
+| 2027 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Eutelsat]] (TBD)<ref>{{cite web |url=https://spacenews.com/eutelsat-signs-multi-launch-agreement-for-mhis-h3-rocket/ |title=Eutelsat signs multi-launch agreement for MHI's H3 rocket |publisher=SpaceNews |date=18 September 2024 |access-date=23 October 2024}}</ref> || 
+|-
+| 2027 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || Mid-Inclination Rideshare: 3 &times; QPS-SAR ([[iQPS]]), ELS-R ([[ElevationSpace]]),<ref>{{cite web |url=https://exolaunch.com/news_158 |title=Exolaunch Secures First Launch from Japan with MHI H3 for Constellation Customers |publisher=Exolaunch |date=14 September 2026 |access-date=14 September 2026}}</ref><ref>{{cite web |url=https://elevation-space.com/posts/news_20260914 |language=Japanese |script-title=ja:ElevationSpace、三菱重工とライドシェア打上げ契約を締結 |publisher=ElevationSpace |date=14 September 2026 |access-date=14 September 2026}}</ref><ref>{{cite web |url=https://i-qps.net/news/4077/ |language=Japanese |script-title=ja:小型SAR衛星3機分の打上げに関して三菱重工とH３ロケットによるライドシェア打上げ契約を締結 |publisher=iQPS |date=14 September 2026 |access-date=14 September 2026}}</ref> 2 &times; StriX ([[Synspective]])<ref>{{cite web |url=https://www.synspective.com/news/mhi_lsa/ |title=Synspective Signs Launch Service Agreement with Mitsubishi Heavy Industries for SAR Satellite Launch on H3 Rocket |publisher=Synspective |date=18 September 2026 |access-date=18 September 2026}}</ref> || LEO
+|-
+| 2027 || H3{{nbhyph}}30S || [[Tanegashima Space Center|Tanegashima]] || [[Information Gathering Satellite|IGS]]-Optical 9 ||
+|-
+| 2028 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Information Gathering Satellite|IGS]]-Optical Diversification 2 ||
+|-
+| Q1 2028 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[MBR Explorer]] ||
+|-
+| 20 April 2028 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[DESTINY+|DESTINY<sup>+</sup>]]<br />[[Ramses (spacecraft)|Ramses]]<ref>{{Cite web |last= |date=24 December 2025 |title=Look up: ESA and JAXA to launch the Ramses mission to observe Apophis |url=https://cosmos.isas.jaxa.jp/look-up-esa-and-jaxa-to-launch-the-ramses-mission-to-observe-apophis/ |url-status=live |archive-url=https://web.archive.org/web/20251227102001/https://cosmos.isas.jaxa.jp/look-up-esa-and-jaxa-to-launch-the-ramses-mission-to-observe-apophis/ |archive-date=27 December 2025 |access-date=27 December 2025 |website=Cosmos |language=en-GB}}</ref> || 
+|-
+| 2028 || H3-24L || [[Tanegashima Space Center|Tanegashima]] || [[LUPEX|LUPEX (Chandrayaan-5)]] || [[Trans-lunar injection|TLI]]
+|-
+| 2028 || H3{{nbhyph}}24W || [[Tanegashima Space Center|Tanegashima]] || [[HTV-X4]] || LEO (ISS)
+|-
+| 2028 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Information Gathering Satellite|IGS]]-Radar Diversification 1 ||
+|-
+| 2028 || H3{{nbhyph}}24W || [[Tanegashima Space Center|Tanegashima]] || [[HTV-X5]] || LEO (ISS)
+|-
+| 2028 || H3{{nbhyph}}22S || [[Tanegashima Space Center|Tanegashima]] || [[ispace Inc.#Mission 3 and beyond|ispace Mission 3]] || [[Trans-lunar injection|TLI]]
+|-
+| 2030 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Information Gathering Satellite|IGS]]-Radar Diversification 2 ||
+|-
+| 2030 || H3{{nbhyph}}24W || [[Tanegashima Space Center|Tanegashima]] || [[HTV-X6]] || LEO (ISS)
+|-
+| 2030 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Himawari (satellite)|Himawari 10]] ||
+|-
+| 2030 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Information Gathering Satellite|IGS]]-Optical 10 ||
+|-
+| 2030~2033<ref>{{cite web |url=https://www.mext.go.jp/content/20260723-mxt_uchukai01-000051168_06.pdf#page=5 |title=中長期の宇宙研究開発の推進方策の検討について (宇宙科学分野) |publisher=[[Cabinet Office (Japan)|Cabinet Office of Japan]] |date=July 23, 2026 |access-date=2026-08-04 |language=ja}}</ref> || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Next Generation Small-Body Sample Return]] (NGSR) ||
+|-
+| 2031 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[QZS-3R]] || [[Geostationary transfer orbit|GTO]]
+|-
+| 2032 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[QZS-8]] || [[Geostationary transfer orbit|GTO]]
+|-
+| 2032 || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Information Gathering Satellite|IGS]]-Radar 9 ||
+|-
+| 2032<ref>{{cite news |date=August 7, 2026 |title=三菱電機、軌道間輸送機開発　H3で32年にも試験機を打ち上げ |url=https://www.nikkan.co.jp/articles/view/00788989 |language=ja |newspaper=[[Nikkan Kogyo Shimbun]] |access-date=2026-08-11}}</ref> || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || Orbital Transfer Vehicle ||
+|-
+| 2036<ref>{{cite web |url=https://www8.cao.go.jp/space/comittee/27-kagaku/kagaku-dai68/siryou2-2.pdf#page=4 |title=宇宙科学・探査ミッションの進捗について |publisher=[[Cabinet Office (Japan)|Cabinet Office of Japan]] |date=November 13, 2025 |access-date=2026-03-06 |language=ja}}</ref> || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[LiteBIRD]] ||
+|-
+| TBD || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Information Gathering Satellite|IGS]]-Radar 10 ||
+|-
+| TBD || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Information Gathering Satellite|IGS]]-Optical Diversification 3 ||
+|-
+| TBD || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Information Gathering Satellite|IGS]]-Optical 11 ||
+|-
+| TBD || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Information Gathering Satellite|IGS]]-Optical Diversification 4 ||
+|-
+| TBD || {{TBA}} || [[Tanegashima Space Center|Tanegashima]] || [[Inmarsat]] (satellite TBD)<ref>{{cite news|title=Inmarsat books Japanese H3 rocket's first commercial launch|first=Caleb |last=Henry|date=6 December 2018|url=https://spacenews.com/inmarsat-books-japanese-h3-rockets-first-commercial-launch/|publisher=[[SpaceNews]]|access-date=12 February 2023}}</ref><ref name="sfn20170919">{{cite news|url=https://spaceflightnow.com/2017/09/19/japans-mhi-wins-deal-to-launch-satellite-for-inmarsat/|title=Japan's MHI wins deal to launch satellite for Inmarsat|first=Stephen|last=Clark|date=19 September 2017|access-date=20 September 2017|archive-date=12 November 2020|archive-url=https://web.archive.org/web/20201112015007/https://spaceflightnow.com/2017/09/19/japans-mhi-wins-deal-to-launch-satellite-for-inmarsat/|url-status=live|work=Spaceflight Now}}</ref>||
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+<references>
+<ref name="jaxa20150702">{{cite web|url=http://www.jaxa.jp/press/2015/07/files/20150702_rocket_j.pdf|script-title=ja:新型基幹ロケットの開発状況について|language=ja|date=2 July 2015|access-date=8 July 2015|archive-date=24 January 2021|archive-url=https://web.archive.org/web/20210124071939/https://www.jaxa.jp/press/2015/07/files/20150702_rocket_j.pdf|url-status=live|title=|trans-title=Status of the development of the new flagship rocket}}</ref>
+<ref name="jaxa20191210">{{cite web|url=http://www.mext.go.jp/kaigisiryo/2019/12/__icsFiles/afieldfile/2019/12/09/1423011_4.pdf|script-title=ja:H3ロケットの開発状況について|language=ja|work=Subcommittee on Space Development and Utilization|date=10 December 2019|access-date=10 December 2019|archive-date=10 December 2019|archive-url=https://web.archive.org/web/20191210124910/http://www.mext.go.jp/kaigisiryo/2019/12/__icsFiles/afieldfile/2019/12/09/1423011_4.pdf|url-status=live|title=|trans-title=On the development status of the H3 rocket}}</ref>
+<ref name="jaxa20181129_h3">{{cite web|url=http://www.jaxa.jp/press/2018/11/files/20181129_h3.pdf|language=ja|script-title=ja:H3ロケットの開発状況について|publisher=JAXA|date=29 November 2018|access-date=29 November 2018|archive-date=29 November 2018|archive-url=https://web.archive.org/web/20181129225159/http://www.jaxa.jp/press/2018/11/files/20181129_h3.pdf|url-status=live|title=|trans-title=On the development status of the H3 rocket}}</ref>
+<ref name="nikkei20210202">{{cite web|url=https://xtech.nikkei.com/atcl/nxt/column/18/01540/00008/|archive-url=https://web.archive.org/web/20220124045358/https://xtech.nikkei.com/atcl/nxt/column/18/01540/00008/ |script-title=ja:H3ロケットの主エンジン「LE-9」熱効率向上で世界初に挑戦|language=ja|author=Matsuura|publisher=Nikkei Business|date=2 February 2021|archive-date=24 January 2022|access-date=23 January 2022|title=|first=Shinya|trans-title=H3 Rocket's "LE-9" Main Engine Aims for World-First Achievement Through Improved Thermal Efficiency}}</ref>
+<ref name="cp20130519">{{cite web|url=https://www.chinapost.com.tw/asia/japan/2013/05/19/378945/Japan-may.htm|archive-url=https://web.archive.org/web/20130909213054/http://www.chinapost.com.tw/asia/japan/2013/05/19/378945/Japan-may.htm|url-status=dead|archive-date=9 September 2013|title=JAXA H3 booster|work=China Post|date=19 May 2013 }}</ref>
+<ref name="Mynavi20200924">{{cite news|url=https://news.mynavi.jp/article/20200924-1332582/|archive-url=https://web.archive.org/web/20201001013217/https://news.mynavi.jp/article/20200924-1332582/|title=H3ロケット開発を襲った"魔物"とは？、エンジンに見つかった技術的課題|language=ja|author=Torishima|date=24 September 2020|archive-date=1 October 2020|first=Shinya|trans-title=What was the "monster" that plagued the H3 rocket's development? Technical issues discovered in the engine.|work=Mynavi news}}</ref>
+<ref name="nhksrbtest">{{cite news|title=Test-firing of booster for H3 rocket|url=https://www3.nhk.or.jp/nhkworld/en/news/20180827_11/|access-date=27 August 2018|agency=NHK World|date=27 August 2018|archive-date=28 August 2018|archive-url=https://web.archive.org/web/20180828001834/https://www3.nhk.or.jp/nhkworld/en/news/20180827_11/|url-status=dead}}</ref>
+<ref name="jaxa20220121">{{cite web|url=https://www.jaxa.jp/press/2022/01/20220121-1_j.html|title=H3ロケットの試験機1号機の打上げについて|language=ja|publisher=JAXA|date=21 January 2022|access-date=21 January 2022|archive-date=2 December 2022|archive-url=https://web.archive.org/web/20221202090250/https://www.jaxa.jp/press/2022/01/20220121-1_j.html|url-status=live|trans-title=Regarding the Launch of the H3 Rocket Test Flight No. 1}}</ref>
+</references>
+
+== External links ==
+{{commons category|H3 (rocket)}}
+
+* [http://global.jaxa.jp/projects/rockets/h3/ JAXA H3 English page]
+* [https://www.jaxa.jp/projects/pr/brochure/pdf/01/rocket09.pdf JAXA H3 pamphlet]
+* [https://global.jaxa.jp/activity/pr/jaxas/pdf/jaxatoday010_A3.pdf JAXA TODAY No. 10]
+
+{{Portal bar|Spaceflight}}
+{{Mitsubishi Heavy Industries}}
+{{Japanese launch systems}}
+{{Expendable launch systems}}
+
+[[Category:Mitsubishi Heavy Industries space launch vehicles|H-III]]
+[[Category:Expendable space launch systems]]

@@ -1,0 +1,223 @@
+{{Short description|American expendable launch system}}
+{{Use mdy dates|date=October 2018}}
+{{Infobox rocket
+|image = Atlas I launching CRRES satellite1.jpg
+|caption = Launch of the maiden flight of the Atlas I, with the [[CRRES]] satellite
+|name = Atlas I
+|function = [[Expendable launch system]]
+|manufacturer = [[General Dynamics]]<br>[[Lockheed Martin]]
+|country-origin= United States
+|height= 43.90m
+|alt-height= 144.00 ft
+|diameter = 3.05m
+|alt-diameter = 10 ft
+|mass = 164,300kg
+|alt-mass = 362,200 lb
+|stages=2.5
+<!----Payloads (optional)---->
+|capacities =  
+  {{Infobox rocket/payload
+  |location =  {{cvt|185|km}} [[Low Earth orbit|LEO]]
+  |kilos    =  {{cvt|5900|kg}}<ref name="gunter">{{cite web|title=Atlas-1 (Atlas I)|publisher=Gunter's Space Page|author=Gunter D. Krebs|url=https://space.skyrocket.de/doc_lau_det/atlas-1.htm|access-date=17 July 2022}}</ref>
+  }}
+  {{Infobox rocket/payload
+  |location =  [[Geostationary transfer orbit|GTO]]
+  |kilos    =  {{cvt|2375|kg}}<ref name="mpg">{{cite web|title=Atlas Mission Planner's Guide|url=https://archive.org/details/DTIC_ADA258845/page/n33/mode/2up?q=atlas|author=General Dynamics| date=April 1992 |access-date=17 July 2022}}</ref>
+  }}
+|family = [[Atlas (rocket family)|Atlas]]
+|status = Retired
+|sites = [[Cape Canaveral Air Force Station Launch Complex 36|LC-36B]], [[Cape Canaveral Air Force Station|Cape Canaveral]]
+|launches = 11
+|success = 8
+|fail = 3
+|first=July 25, 1990
+|last=April 25, 1997
+{{Infobox rocket/stage
+  |type       =  booster
+  |name       =  MA-5<ref name="ma5">{{cite web|title=Variants of the "stage and a half" drive system (MA) of the Atlas rocket|url=http://www.b14643.de/Spacerockets/Diverse/Atlas_MA-drive-system/index.htm|author=Norbert Brügge|access-date=17 July 2022|url-status=usurped|archiveurl=https://web.archive.org/web/20160120060326/http://www.b14643.de/Spacerockets/Diverse/Atlas_MA-drive-system/index.htm|archivedate=20 January 2016}}</ref>
+  |number     =  1
+  |engines    =  2 LR-89-7
+  |thrust     =  {{cvt|1901.6|kN}}<ref name="ma5"/>
+  |total      =  <!--total thrust for all boosters in kN, use {{cvt|THRUST|kN}}, optional-->
+  |SI         =  {{cvt|293.4|isp}}
+  |burntime   =  155 seconds<ref name="mpg"/>
+  |fuel       =  [[RP-1]] / [[LOX]]
+  }}
+{{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  First
+  |engines    =  1 [[LR-105-7]]
+  |thrust     =  {{cvt|386.4|kN}}<ref name="ma5"/>
+  |SI         =  {{cvt|316|isp}}
+  |burntime   =  266 seconds<ref name="mpg"/>
+  |fuel       =  [[RP-1]] / [[LOX]]
+  }}
+{{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  Second
+  |name       =  [[Centaur (rocket stage)|Centaur]]
+  |engines    =  2 [[RL10]]A
+  |thrust     =  {{cvt|147|kN}}
+  |SI         =  {{cvt|449|isp}}
+  |burntime   =  410 seconds<ref name="mpg"/>
+  |fuel       =  [[Liquid hydrogen|LH{{sub|2}}]] / [[LOX]]
+  }}
+}}
+
+The '''Atlas I''' was a US [[expendable launch system]] manufactured by [[General Dynamics]] and [[Lockheed Martin]] in the 1990s to launch a variety of satellites. It was largely a commercial rebrand of the [[Atlas G]] (although it did fly multiple government payloads), but did feature several electrical and guidance improvements.<ref name="astronautix">{{Cite web|title=Atlas I|url=http://www.astronautix.com/a/atlasi.html|author=Mark Wade|archive-url=https://web.archive.org/web/20161016025613/http://www.astronautix.com/a/atlasi.html|url-status=dead|archive-date=October 16, 2016|access-date=2020-08-18|website=www.astronautix.com}}</ref> Atlas I did not feature any major payload capacity improvements over its predecessor<ref name=gunter/> but did offer a larger payload fairing option.<ref name="mpg"/> Eleven launches took place, with three failures.
+
+Atlas I would be further developed and improved upon to produce the highly successful [[Atlas II]] rocket.<ref name="mpg"/>
+
+==Background==
+The production line of [[Atlas G]], the predecessor to Atlas I, was wound down and eventually mothballed in the 1980s as the [[Space Shuttle]] came online. The Shuttle's promise of a rapid launch cadence and lower launch costs resulted in dwindling demand for Atlas, and expendable rockets as a whole. However, the [[Space Shuttle Challenger disaster]] in January 1986 caused second-guessing of the Shuttle's ability, and renewed interest in uncrewed expendable launch vehicles. Atlas G production would now be restarted, under the name Atlas I, sporting guidance upgrades.<ref name=slr>{{cite web |last1=Kyle |first1=Ed |title=Atlas: Flown Variants |url=https://www.spacelaunchreport.com/atlasflew.html |archive-url=https://web.archive.org/web/20220321061510/https://www.spacelaunchreport.com/aclv3cb.html |url-status=dead |archive-date=March 21, 2022 |website=spacelaunchreport.com}}</ref> In June 1987, General Dynamics committed $100M to acquire long-lead procurement items to support the build of 18 vehicles for sale commercially.<ref>{{citation|title=General Dynamics Corp. plans to build 18 Atlas-Centaur rockets|url=https://www.upi.com/Archives/1987/06/15/General-Dynamics-Corp-plans-to-build-18-Atlas-Centaur-rockets/7276550728000/|date=June 15, 1987|access-date=September 29, 2022|work=UPI.com}}</ref>
+
+The "I" in "Atlas I" can cause confusion, as all previous Atlas rockets were designated using letters, ending with the [[Atlas H]]. However, subsequent rockets were designated using Roman numerals, starting with the [[Atlas II]]. Officially, the "I" is the Roman numeral "1".
+
+==Design==
+Atlas I was the last use of the classic Atlas design with three engines, a jettisonable booster section, and two vernier engines. While retaining most of those features, [[Atlas II]] replaced the verniers with a [[hydrazine]] roll control system.<ref name="mpg"/>
+[[File:Atlas I with CRRES satellite.jpg|thumb|upright=1.0|left|An Atlas I (serial number AC-69) on Pad 36B prior to launch of the [[CRRES]] satellite in 1990.]]
+[[File:Atlas I with GOES-J on launch pad.jpg|thumb|upright=1.0|right|An Atlas I (serial number AC-77) on Pad 36B before the launch of the GOES-J weather satellite in 1995.]]
+
+=== Atlas first stage ===
+The first stage of the Atlas I was essentially a copy of the first stage of the [[Atlas G]].<ref name="mpg"/> It featured 2 LR-89-7 booster engines, one LR-105-7 sustainer engine, and 2 LR-101 vernier engines for roll control. The structure of the first stage consisted of stainless steel balloon tanks, much like earlier Atlas rockets. The sustainer and vernier engines were mounted onto this tank structure. The two booster engines, however, were mounted to their own cylindrical skirt structure attached to the bottom of the tanks. Each LR-89-7 had its own turbopump to feed propellants into the combustion chamber, but the two engines shared a single common gas generator.<ref name="ma5"/> The complete sustainer and booster engine assembly was referred to as the [[MA-5 (rocket stage)|MA-5]].
+
+The booster engines, along with their support structure and plumbing, would drop away in one piece during flight. As the sustainer engine was more efficient than the booster engines, dropping the booster engines increased the stage's performance.<ref name="ma5"/> The LR-105-7 sustainer engine and LR-101 vernier engines shut down when all propellant in the first stage tanks was depleted, around four and a half minutes after liftoff. Toward the end of the first stage burn, the payload fairing was jettisoned.<ref name="mpg"/>
+
+Atlas I featured the same first-stage engines as the Atlas G. They would later be replaced on the [[Atlas II]] with better-performing engines derived from the [[RS-27]].<ref name="ma5"/>
+
+=== Centaur upper stage ===
+The upper stage of the Atlas I was the Centaur I stage, derived from earlier models of [[Centaur (rocket stage)|Centaur]] that also flew atop Atlas boosters. Centaur I featured two RL10-A-3A engines burning liquid hydrogen and liquid oxygen, making the stage extremely efficient. To help slow the boiloff of liquid hydrogen in the tanks, Centaur featured fiberglass insulation panels that were jettisoned 25 seconds after the first stage booster engines were jettisoned.<ref name="astronautix"/> Centaur I was the last version of the stage to feature separating insulation panels.
+
+Centaur could be reignited to propel payloads to a geostationary transfer orbit, which was by far the most common flight profile on Atlas I.<ref name="gunter"/> The maximum coast time of Centaur (essentially the stage's mission lifetime on orbit) was around 90 minutes when the stage was equipped with a long-coast kit. This kit included a larger battery, increased helium storage, additional shielding on the stage, and an extra bottle for hydrazine.<ref name=mpg />
+
+=== Star 48B third stage ===
+General Dynamics offered an optional [[Star-48B|Star 48B]] third stage for Earth-departure launches. This small solid rocket motor would help give payloads a final push away from Earth shortly after separating from Centaur. Although Star motors flew on other Atlas rockets, they never flew on Atlas I.<ref name=mpg />
+
+=== Payload fairing ===
+Two fairing models were available for the Atlas I:<ref name=mpg />
+*'''Medium''', with a diameter of {{convert|3.3|m|ft|abbr=on}}, a height of {{convert|10.4|m|ft|abbr=on}}, and a mass of {{convert|1,409|kg|lb|abbr=on}}
+*'''Large''', with a diameter of {{convert|4.2|m|ft|abbr=on}}, a height of {{convert|12.2|m|ft|abbr=on}}, and a mass of {{convert|2,087|kg|lb|abbr=on}}
+
+Both fairing models were also offered on the [[Atlas II]] series of rockets,<ref name=mpg /> and the Large model continued to fly until 2022 on the [[Atlas V]].<ref>{{cite web |author=United Launch Alliance|url=https://www.ulalaunch.com/rockets/atlas-v | title=Atlas V Website|website=ulalaunch.com|access-date=17 July 2022}}</ref>
+
+The payload mass numbers for Atlas I were based on vehicles flying with a {{convert|4.2|m|ft|abbr=on}}-diameter Large fairing. If a vehicle flew using a Medium fairing, the lower mass of the fairing would enable an approximately {{convert|135|kg|lb|abbr=on}} increase in payload capacity to a geostationary transfer orbit.<ref name=mpg />
+
+==Launch history==
+{| class="wikitable"
+|-
+! rowspan="2" |Flight No.
+!rowspan="2"| Date/Time (GMT)
+!colspan="2"| Serial Number
+!rowspan="2"| Payload
+!rowspan="2"| Outcome
+!rowspan="2"| Remarks
+|-
+!Atlas
+!Centaur
+|-
+|1
+| July 25, 1990, 19:21
+| AC-69
+| 5049
+| [[CRRES]]
+| {{Success}}
+| Maiden flight of Atlas I. The CRRES spacecraft operated for ~15 months when contact was lost. Issue was presumed to be on-board battery failure.<ref>{{cite web|title=Combined Release and Radiation Effects Satellite|url=https://science.nasa.gov/missions/crres|access-date=September 29, 2022|work=science.nasa.gov}}</ref>
+|-
+|2
+| April 18, 1991, 23:30
+| AC-70
+| 5050
+| [[Yuri 3H]]
+| {{Failure}}
+| RSO destruct at T+441 seconds. Due to management<ref>{{Cite web|url=http://www.thespacereview.com/article/1321/1|title = The Space Review: Launch failures: An Atlas Groundhog Day}}</ref> schedule and cost pressure during the postflight analysis, engineers made a quick but wrong conclusion that one Centaur engine failed to start due to debris lodged in the LH2 turbopump. The real problem was LH2 mixing with atmospheric nitrogen to form a plug of solid nitrogen in a Centaur engine valve. This resulted in the engine not developing thrust and the twin engine Centaur tumbled out of control. The problem would resurface again in Atlas AC-71.
+|-
+|3
+| March 14, 1992, 00:00
+| AC-72
+| 5052
+| [[Galaxy 5]]
+| {{Success}}
+|
+|-
+|4
+| August 22, 1992, 22:40
+| AC-71
+| 5051
+| [[Galaxy 1R]]
+| {{Failure}}
+| Centaur engine failure followed by RSO destruct. Just like the 1991 launch, this incident was caused by LH2 mixing with atmospheric nitrogen to form a plug of solid nitrogen in a Centaur engine valve. The condition was caused by an experimental procedure to increase performance by cooling the Centaur engines prior to ignition. The procedure was not fully tested under flight like conditions. This time management gave full authority to examine every possible cause until the root was found.
+|-
+|5
+| March 25, 1993, 21:38
+| AC-74
+| 5054
+| [[UHF (satellite)|UHF F-1]]
+| {{Failure}}
+| An improperly torqued set screw caused the Atlas sustainer engine to drop to 75% thrust starting at T+25 seconds. By booster staging at T+120 seconds, sustainer thrust was down to 60%. The payload was placed in an unusable orbit. This was the last failed launch involving an Atlas vehicle.
+|-
+|6
+| September 3, 1993, 11:17
+| AC-75
+| 5055
+| [[UHF (satellite)|UHF F-2]] (USA-95)
+| {{Success}}
+|
+|-
+|7
+| April 13, 1994, 06:04
+| AC-73
+| 5053
+| [[GOES 8|GOES-I]] (GOES-8)
+| {{Success}}
+|
+|-
+|8
+| June 24, 1994, 13:50
+| AC-76
+| 5056
+| [[UHF (satellite)|UHF F-3]] (USA-104)
+| {{Success}}
+|
+|-
+|9
+| May 23, 1995, 05:52
+| AC-77
+| 5057
+| [[GOES 9|GOES-J]] (GOES-9)
+| {{Success}}
+|
+|-
+|10
+| April 30, 1996, 04:31
+| AC-78
+| 5058
+| [[BeppoSAX]]
+| {{Success}}
+|
+|-
+|11
+| April 25, 1997, 05:49
+| AC-79
+| 5059
+| [[GOES 10|GOES-K]] (GOES-10)
+| {{Success}}
+| Final flight of Atlas I<ref>{{cite web|url = http://www.ilslaunch.com/newsroom/news-releases/atlas-i-successfully-launches-goes-k|title = Atlas I Successfully Launches GOES-K|date=April 25, 1997|publisher=International Launch Services|access-date = March 16, 2013}}</ref>
+
+|}
+
+==See also==
+
+*[[Comparison of orbital launchers families]]
+*[[Atlas G]]
+*[[Atlas H]]
+*[[Atlas II]]
+*[[Atlas (rocket family)]]
+
+==References==
+{{reflist}}
+
+{{Atlas rockets}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Atlas (rocket family)]]

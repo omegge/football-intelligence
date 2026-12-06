@@ -1,0 +1,320 @@
+{{Short description|Chinese medium-lift carrier rocket}}
+{{Infobox rocket
+| name           = Long March 12
+| image          = CZ-12 rendering.jpg 
+| caption        = Rendering of a Long March 12 
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[Shanghai Academy of Spaceflight Technology]]
+| country-origin = [[China]]
+| height         = {{convert|62|m|ftin|0|abbr=on}}
+| diameter       = {{convert|3.8|m|ftin|0|abbr=on}}
+| mass           = {{convert|433|t|lb|0|abbr=on}}
+| stages         = 2 
+| capacities     = {{Infobox rocket/payload
+  | location     = [[Low Earth orbit|LEO]] 
+  | mass         = {{convert|12000|kg|abbr=on}}
+  | altitude     = {{convert|200|km|abbr=on}}
+  }}{{Infobox rocket/payload
+  | location     = [[Low Earth orbit|LEO]] 
+  | mass         = {{convert|10000|kg|abbr=on}}
+  | altitude     = {{convert|300|km|abbr=on}}
+  }}{{Infobox rocket/payload
+  | location     = [[Sun-synchronous orbit|SSO]] 
+  | mass         = {{convert|6000|kg|abbr=on}}
+  | altitude     = {{convert|700|km|abbr=on}}
+  }}
+| family         = [[Long March (rocket family)|Long March]]
+|comparable= {{flatlist|
+* [[Long&nbsp;March&nbsp;7]]
+* [[Long&nbsp;March&nbsp;8]]
+* [[Angara&nbsp;A5]]
+* [[Ariane&nbsp;6]]
+* [[Atlas&nbsp;V]]
+* [[Falcon&nbsp;9]]
+* [[GSLV]]
+* [[H3 (rocket)|H3]]
+* [[LVM3]]
+* [[Soyuz-2]]
+* [[Zenit 2]]
+}}
+| status         = Active
+| sites          = [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| launches       = 10
+| success        = 10
+| fail           = 
+| partial        = <!--total number of launches resulting in partial failure (e.g. incorrect orbit but still usable), optional-->
+| other_outcome  = <!--number of launches with unknown outcomes (or in progress), optional-->
+| first          = 30 November 2024
+| last           = 8 November 2026 (''most recent'')
+| stagedata      = {{Infobox rocket/stage
+  | type         = stage
+  | diff         = <!-- variant of rocket this is used on, optional -->
+  | stageno      = First
+  | name         = 
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | propmass     = 
+  | engines      = 4{{nnbsp}}×{{nnbsp}}[[YF-100|YF-100K]]
+  | thrust       = {{cvt|5000|kN}}
+  | SI           = 
+  | burntime     = 
+  | fuel         = [[RP-1]]{{nnbsp}}/{{nnbsp}}[[LOX]]
+  }}{{Infobox rocket/stage
+  | type         = stage
+  | diff         = <!-- variant of rocket this is used on, optional -->
+  | stageno      = Second
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | propmass     = 
+  | engines      = 2{{nnbsp}}×{{nnbsp}}[[YF-115]]
+  | thrust       = {{cvt|360|kN}}
+  | SI           = 
+  | burntime     = 
+  | fuel         = [[RP-1]]{{nnbsp}}/{{nnbsp}}[[LOX]]<ref>{{Cite web|url=https://arstechnica.com/space/2024/12/you-can-add-another-new-rocket-to-chinas-growing-stable-of-launch-vehicles/|title=Over the weekend, China debuted a new rocket on the nation's path to the Moon|first=Stephen|last=Clark|date=December 2, 2024|website=Ars Technica}}</ref>
+  }}
+}}
+
+The '''Long March 12''' ('''LM-12''', {{Lang-zh|c=长征十二号运载火箭|p='''Chang Zheng 12'''}}, '''CZ-12''') is a Chinese [[kerolox]] [[medium-lift launch vehicle]] manufactured by [[Shanghai Academy of Spaceflight Technology]]. Capable of placing at least {{Convert|12|t|lb}} of payload in [[low Earth orbit]] (LEO) and at least {{Convert|6|t|lb}} in a {{Convert|700|km}} [[Sun-synchronous orbit]], it first launched in November 2024, from [[Wenchang Space Launch Site]].<ref name=AJ-26022024 /><ref name=AJ-30112024 />
+
+The CZ-12 has flown six launches up to June 2026, all to LEO with a ''[[Guowang]]'' [[satellite internet constellation]] payload. Its first stage is powered by four [[YF-100|YF-100K]] engines while its second stage is powered by two [[YF-115]] engines. It is more economical than the medium-lift/[[Heavy-lift launch vehicle|heavy-lift]] [[Long March 7]], which was designed to become [[Human-rating certification|human-rated]].<ref>{{Cite web |last=Jones |first=Andrew |date=2024-11-30 |title=China launches first Long March 12 from new commercial spaceport in boost for country's lunar plans |url=https://spacenews.com/china-launches-first-long-march-12-from-new-commercial-spaceport-in-boost-for-countrys-lunar-plans/ |access-date=2026-07-17 |website=SpaceNews |language=en-US}}</ref>
+
+There are also two reusable versions of the rocket, [[Long March 12A]] and [[Long March 12B]]. The CZ-12A variant first flew in December 2025; it successfully reached orbit although the initial first-stage recovery attempt was not successful.<ref name="NSF-23122025" /><ref name="AJ-02012025" /> The CZ-12B, a commercially-oriented variant, first flew in June 2026; first stage recovery was not attempted.
+
+== History and details ==
+=== CZ-12 ===
+On 26 February 2024, the [[China Aerospace Science and Technology Corporation]] (CASC) released its annual "Blue Book" which detailed the company's launch plans for the coming year; one of the projects revealed in the Blue Book is the new Long March 12 medium-lift rocket.<ref name=AJ-26022024 />   Long March 12 (CZ-12) is designed as a two-stage rocket: its first stage is powered by four [[YF-100|YF-100K]] 1250 KN engines using [[RP-1]] and [[liquid oxygen]] while its second stage is powered by two [[YF-115]] 180&nbsp;kN engines also using RP-1/LOX. The rocket offers two payload fairing choices, one with a diameter of 5.2 metres and another with a diameter of 4.2 metres.<ref name="240226news" />
+
+CZ-12 has a stage diameter of 3.8 metres, a first for China. It is launched from the new commercial launch site located at China's coastal spaceport in [[Wenchang Commercial Space Launch Site|Wenchang]].<ref name=SC-29022024 />
+
+The maiden launch of the new rocket occurred at 14:25 [[Universal Time|UTC]] on 30 November 2024 from the Hainan International Commercial Aerospace Launch Site. There were two payloads on the launch: the “Satellite Internet Technology Test Satellite” and the “Technology Test Satellite-3”. Notably, this launch featured the new [[YF-100|YF-100K]] rocket engine in its initial orbital launch attempt; the engine is a critical component of the under-development superheavy-lift [[Long March 10]] lunar rocket. In addition, the maiden launch of the CZ-12 also constitutes the debut launch from the new Hainan commercial launch site.<ref name=AJ-30112024 />
+
+=== CZ-12A reusable variant ===
+{{Main|Long March 12A}}
+SAST introduced a variant with a reusable first stage, the Long March 12A (CZ-12A), on 23 December 2025. The initial attempt to recover the first stage of the new rocket during its December 2025 first flight was not successful although the rocket successfully placed a mass simulator in orbit. The [[Long March 12A|CZ-12A]] employs rocket engines based on methane for fuel and liquid-oxygen for the fuel's oxidizer; the CZ-12A's methane-based first-stage engines are built by commercial providers.<ref name = "NSF-23122025" /> Despite the different fuel, it has the same 3.8 m diameter as the CZ-12.
+
+=== CZ-12B reusable variant ===
+{{main|Long March 12B}}
+The China Aerospace Science and Technology Corporation Commercial Rocket Co., Ltd. (CACL) is also developing a more powerful variant of the CZ-12A carrier rocket, currently known as the Long March 12B.<ref name = "NSF-23122025" /><ref name="AJ-16012026" /> CACL is an R&D and operations oriented commercial joint venture that appears to operate under the state-owned China Aerospace Science and Technology Corporation (CASC). 
+
+CZ-12B has a 4.37 m diameter (in contrast to the 3.8 m diameter of both CZ-12 and CZ-12A). A static fire test of the CZ-12B first stage took place on 16 January 2026 at the Dongfeng Commercial Space Innovation Test Zone within the [[Jiuquan Satellite Launch Center]], northwest China.<ref name="AJ-16012026" /> Its first launch occurred on 1 June 2026.
+
+== Launch statistics ==
+CZ-12 only, not including CZ-12A or CZ-12B.
+{{ #invoke:Chart | bar chart
+| height = 250
+| width = 400
+| y tick marks = 7
+| stack = 1
+| x legends = 2024:2025:2026:2027
+| group 1 =  0: 0: 0: 0  <!-- fail -->
+| group 2 =  0: 0: 0: 0  <!-- part fail -->
+| group 3 =  1: 3: 6: 0  <!-- Success -->
+| group 4 =  0: 0: 1: 0  <!-- Planned -->
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+}}
+
+== List of launches ==
+
+{{main|List of Long March launches}}
+{| class="wikitable" style="text-align:center;"
+!| Flight Number 
+!| Serial number
+!| Date/Time ([[Coordinated Universal Time|UTC]])
+!| Launch site
+!| Payload
+!| Orbit
+!| Result
+!| Note
+|-
+| 1
+| Y1
+| 30 November 2024<br/>14:25
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| [[Guowang|Hulianwang Jishu Shiyan 5A]]<br/>JSW-03
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+| Maiden flight of Long March 12. - First flight of [[YF-100|YF-100K]] engines. - First launch from WC-LC-2
+|-
+| 2
+| Y2
+| 4 August 2025<br/>10:21
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| [[Guowang|Hulianwang]] × 9 (SatNet LEO Group 07)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+| 
+|-
+| 3
+| Y3
+| 10 November 2025<br/>02:41
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| [[Guowang|Hulianwang]] × 9 (SatNet LEO Group 13)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|
+|-
+| 4
+| Y4
+| 11 December 2025<br/>23:00
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| [[Guowang|Hulianwang]] × 9 (SatNet LEO Group 16)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+| 
+|-
+| 5
+| Y5
+| 19 January 2026<br/>07:48
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| [[Guowang|Hulianwang]] × 9 (SatNet LEO Group 19)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+| 
+|-
+| 6
+| Y7
+| 17 June 2026<br/>02:44
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| [[Guowang|Huliangwang]] × 9 (SatNet LEO Group 22)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+| 
+|-
+| 7
+| Y8
+| 16 August 2026<br/>04:10
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| [[Guowang|Huliangwang]] × 9 (SatNet LEO Group 24)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|
+|-
+| 8
+| Y9
+| 17 September 2026<br/>00:32
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| [[Guowang|Huliangwang]] × 9 (SatNet LEO Group 25)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|
+|-
+| 9
+| Y10
+| 9 October 2026<br/>19:27
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| [[Guowang|Huliangwang]] × 9 (SatNet LEO Group 27)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|
+|-
+| 10
+| Y11
+| 8 November 2026<br/>20:24
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| [[Guowang|Huliangwang]] × 9 (SatNet LEO Group 29)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|
+|-
+| 11
+| Y?
+| 10 December 2026<br/>07:00
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-2
+| [[Guowang|Huliangwang]] × 9 (SatNet LEO Group ??)
+| [[Low Earth orbit|LEO]]
+| {{Planned}}
+|
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[China National Space Administration]]
+* [[List of Long March launches (2025-2029)]]
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name= "AJ-26022024">{{cite web
+| url=https://spacenews.com/chinas-2024-space-plans-include-100-launches-and-moon-sample-return-mission/ 
+| last=Jones 
+| first=Andrew 
+| title=China's 2024 space plans include 100 launches and moon sample return mission 
+| publisher=spacenews.com 
+| date=26 February 2024 
+| access-date=26 February 2024}}
+</ref>
+
+<ref name= "AJ-30112024">{{cite web 
+| url=https://spacenews.com/china-launches-first-long-march-12-from-new-commercial-spaceport-in-boost-for-countrys-lunar-plans/ 
+| last=Jones 
+| first=Andrew 
+| title=China launches first Long March 12 from new commercial spaceport in boost for country's lunar plans  
+| publisher=spacenews.com 
+| date=30 November 2024 
+| access-date=4 December 2024}}
+</ref>
+
+<ref name = "AJ-02012025">{{cite web
+| url=https://spacenews.com/china-to-debut-new-long-march-and-commercial-rockets-in-2025/
+| last=Jones
+| first=Andrew
+| title=China to debut new Long March and commercial rockets in 2025
+| publisher=spacenews.com
+| date=2 January 2025
+| access-date=3 January 2025}}
+</ref>
+
+<ref name= "240226news">{{cite news
+|url=http://www.xinhuanet.com/20240226/5b34b596413a467eaa1d1f7d8faf976b/c.html 
+|title=长征十二号运载火箭计划今年首飞
+|publisher=新华网
+|date=26 February 2024}}
+</ref>
+
+<ref name= "SC-29022024">{{cite web
+| url=https://www.space.com/china-new-long-march-rockets-2024
+| last=Jones
+| first=Andrew
+| title=China to debut new Long March rockets in 2024
+| publisher=space.com
+| date=29 February 2024
+| access-date=5 March 2024}}
+</ref>
+
+<ref name = "NSF-23122025">{{Cite web 
+| title = Re: Maiden - CZ-12A (Y1) - Jiuquan - December 23, 2025 (02:00 UTC) - Landing Failure 
+| url = https://forum.nasaspaceflight.com/index.php?topic=63839.msg2745899#msg2745899
+| date = 23 December 2025
+| access-date = 23 December 2025
+| website = nasaspaceflight.com}}
+</ref>
+
+<ref name="AJ-16012026">{{Cite web 
+| url=https://spacenews.com/china-conducts-static-fire-test-of-new-reusable-long-march-12b-rocket/
+| last=Jones
+| first=Andrew
+| title=China conducts static fire test of new reusable Long March 12B rocket
+| publisher=spacenews.com
+| date=16 January 2026
+| access-date=16 January 2026}}
+</ref>
+
+}}
+
+{{Long March rockets}}
+{{Chinese launch systems}}
+{{CNSA space program}}
+{{Space exploration lists and timelines}}
+{{Rocket families}}
+{{Expendable launch systems}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Chinese brands]]

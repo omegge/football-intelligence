@@ -1,0 +1,124 @@
+{{Short description|Soviet carrier rocket}}
+{{about|the rocket|the satellite|Kosmos 1|the solar sail|Cosmos 1}}
+{{Infobox rocket
+|name =Kosmos-1
+|function =[[Orbit]]al [[carrier rocket]]
+|manufacturer =[[Mikhail Yangel|Yangel]]
+|country-origin =[[Soviet Union]]
+|height ={{convert|26.3|m|ft}}
+|diameter ={{convert|2.4|m|ft}}
+|mass = {{convert|107500|kg|lb}}
+|stages = 2
+|capacities=  {{Infobox Rocket/Payload
+  |location=[[Low Earth orbit|LEO]]
+  |kilos    = {{convert|1400|kg|lb}}
+  }}
+|status = Retired
+|sites = [[Baikonur Cosmodrome Site 41|Site 41/15]], [[Baikonur Cosmodrome|Baikonur]]
+|first=18 August 1964
+|last=28 December 1965
+|launches =8
+|success =7
+|fail =1
+|stagedata    =  
+  {{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = First
+  |name       = [[R-14 Chusovaya|R-14]]
+  |engines    = 1 [[RD-216]]
+  |thrust     = {{convert|1740|kN|lbf}}
+  |SI         = 292 sec
+  |burntime   = 130 seconds
+  |fuel       = [[IRFNA]]/[[UDMH]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = Second
+  |name       = [[S3 (rocket stage)|S3]]
+  |engines    = 1 [[11D49]]
+  |thrust     = {{convert|156|kN|lbf}}
+  |SI         = 303 sec
+  |burntime   = 375 seconds
+  |fuel       = [[IRFNA]]/[[UDMH]]
+  }}
+}}
+
+The '''Kosmos-1''' ([[GRAU]] Index: '''65S3''',<ref name="GSP-K1">{{cite web|url=http://space.skyrocket.de/doc_lau_det/kosmos-1.htm|title=Kosmos-1 (65S3)|last=Krebs|first=Gunter|publisher=Gunter's Space Page|access-date=2008-10-24}}</ref> also known as '''Cosmos-1''') was a [[Soviet Union|Soviet]] [[carrier rocket]] ([[Kosmos (rocket family)]]), derived from the [[R-14 Chusovaya|R-14]] missile, which orbited satellites in 1964 and 1965. It served as an interim, and was quickly replaced by the [[Kosmos-3]]. Eight were flown, all launched from [[Baikonur Cosmodrome Site 41|Site 41/15]] at the [[Baikonur Cosmodrome]].
+
+Initial development was authorised in October 1961,<ref name="EA-K3">{{cite web|url=http://www.astronautix.com/lvs/kosmos3.htm|archive-url=https://web.archive.org/web/20080906135113/http://www.astronautix.com/lvs/kosmos3.htm|url-status=dead|archive-date=September 6, 2008|title=Kosmos 3|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=2008-10-24}}</ref> leading to a maiden flight on 18 August 1964, carrying three [[Strela (satellite)|Strela]] satellites. Strela-1 satellites were flown on seven flights, three on each of the first four and five on the next three. The eighth and final  flight carried one. All flights were successful except the second.<ref name="GSP-K1" /><ref name="EA-K3" />
+
+==Launch history==
+
+{{Main|List of Kosmos launches}}
+
+{| class="wikitable"
+|-
+! Date and time (GMT)<ref name="EA-K3"/> 
+! Serial No.
+! Payload<ref name="GSP-K1" />
+! [[Cosmos (satellite)|Kosmos]]<br>designations<ref name="EA-S1">{{cite web|url=http://www.astronautix.com/craft/strela1.htm|title=Strela 1|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=2008-10-24|url-status=dead|archive-url=https://web.archive.org/web/20081007011702/http://www.astronautix.com/craft/strela1.htm|archive-date=2008-10-07}}</ref>
+! Outcome
+|-
+| 18 August 1964, 09:15
+| 02L
+| 3 x [[Strela (satellite)|Strela-1]]
+| [[Kosmos 38]]<br>[[Kosmos 39]]<br>[[Kosmos 40]]
+| {{Success}}
+|-
+| 23 October 1964
+| 01L
+| 3 x [[Strela (satellite)|Strela-1]]
+| N/A
+| {{Failure}}<br>(cause unknown)
+|-
+| 21 February 1965, 11:00
+| 03L
+| 3 x [[Strela (satellite)|Strela-1]]
+| [[Kosmos 54]]<br>[[Kosmos 55]]<br>[[Kosmos 56]]
+| {{Success}}
+|-
+| 15 March 1965, 11:00
+| 04L
+| 3 x [[Strela (satellite)|Strela-1]]
+| [[Kosmos 61]]<br>[[Kosmos 62]]<br>[[Kosmos 63]]
+| {{Success}}
+|-
+| 16 July 1965, 03:31
+| 05L
+| 5 x [[Strela (satellite)|Strela-1]]
+| [[Kosmos 71]]<br>[[Kosmos 72]]<br>[[Kosmos 73]]<br>[[Kosmos 74]]<br>[[Kosmos 75]]
+| {{Success}}
+|-
+| 3 September 1965, 14:00
+| 07LS
+| 5 x [[Strela (satellite)|Strela-1]]
+| [[Kosmos 80]]<br>[[Kosmos 81]]<br>[[Kosmos 82]]<br>[[Kosmos 83]]<br>[[Kosmos 84]]
+| {{Success}}
+|-
+| 18 September 1965, 07:59
+| 08LS
+| 5 x [[Strela (satellite)|Strela-1]]
+| [[Kosmos 86]]<br>[[Kosmos 87]]<br>[[Kosmos 88]]<br>[[Kosmos 89]]<br>[[Kosmos 90]]
+| {{Success}}
+|-
+| 28 December 1965, 12:30
+| 09LP
+| 1 x [[Strela (satellite)|Strela-2]]
+| [[Kosmos 103]]<ref name="EA-S2">{{cite web|url=http://www.astronautix.com/craft/strela2.htm|title=Strela 2|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=2008-10-24|url-status=dead|archive-url=https://web.archive.org/web/20120601233954/http://www.astronautix.com/craft/strela2.htm|archive-date=2012-06-01}}</ref>
+| {{Success}}
+|}
+
+==See also==
+*[[Kosmos-2I]]
+*[[Kosmos-3M]]
+
+==References==
+{{reflist}}
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:Vehicles introduced in 1964]]
+[[Category:1964 in spaceflight]]
+[[Category:1965 in spaceflight]]

@@ -1,0 +1,128 @@
+{{Short description|Partially reusable orbital launch vehicle by Galactic Energy}}
+{{redirect-distinguish|Pallas 1|2 Pallas}}
+{{Infobox Rocket
+|name           = Pallas-1
+|image          =
+|caption        =
+
+|function       = [[Launch Vehicle]]
+|manufacturer   = [[Galactic Energy]]
+|country-origin = China
+
+|height         = {{cvt|52|m}}
+|diameter       = {{cvt|3.35|m}}
+|mass           = {{cvt|283000|kg}}
+|stages         = 3
+
+|capacities = {{Infobox Rocket/Payload
+|location       = {{cvt|400|km}} [[Low Earth orbit|LEO]]
+|mass           = {{cvt|7000|kg}}<ref>{{cite web |last=Jones |first=Andrew |url=https://spacenews.com/galactic-energy-registers-sixth-consecutive-successful-launch/ |title=Galactic Energy registers sixth consecutive successful launch |work=[[SpaceNews]] |date=22 July 2023 |access-date=12 November 2026}}</ref>}}
+{{Infobox Rocket/Payload
+|location       = {{cvt|700|km}} [[Sun-synchronous orbit|SSO]]
+|mass           = {{cvt|3000|kg}}}}
+
+|family         = 
+|comparable     = [[GSLV]], [[Long March 4A]], [[Nuri (rocket)|Nuri]], [[ZQ-2]]
+|status         = Active
+|sites          =
+
+|launches       = 1
+|success        = 1
+|fail           = 
+|partial        = 
+|first          = 1 September 2026
+|last           =
+
+|stagedata = 
+  {{Infobox Rocket/Stage
+  |type         = Stage
+  |stageno      = First
+  |diameter     = {{cvt|3.35|m}}
+  |propmass     = 
+  |engines      = 7 [[Galactic Energy Welkin|Welkin]]
+  |thrust       = {{cvt|3500|kN}}
+  |SI           = 
+  |burntime     = 151 seconds
+  |fuel         = [[kerosene|RP-1]]/[[LOX]]}}
+
+  {{Infobox Rocket/Stage
+  |type         = Stage
+  |stageno      = Second
+  |diameter     = {{cvt|3.35|m}}
+  |propmass     =
+  |engines      = 1 [[Galactic Energy Welkin|Welkin]] Vac
+  |thrust       = {{cvt|600|kN}}
+  |SI           = 
+  |burntime     = 186 seconds
+  |fuel         = [[kerosene|RP-1]]/[[LOX]]}}
+
+  {{Infobox Rocket/Stage
+  |type         = Stage
+  |stageno      = Third
+  |diameter     = {{cvt|3.35|m}}
+  |engines      = 
+  |thrust       = 
+  |SI           = 
+  |burntime     = 
+  |fuel         = 
+}}
+}}
+
+The '''Pallas-1''' ({{lang-zh|s=智神星一号|p=Zhìshénxīng Yī-hào|l=Zhishenxing-1}}) is a [[Medium-lift launch vehicle|medium-lift orbital launch vehicle]] under development by [[Galactic Energy]].<ref name=GE-C1-2020/> It features seven [[Galactic Energy Welkin|Welkin]] engines burning [[RP-1]] and liquid oxygen ([[kerolox]]) in its first stage.<ref name="auto1">{{cite web |url=https://mp.weixin.qq.com/s?__biz=MzU2NzUzMzIzNQ==&mid=2247489281&idx=1&sn=98cf05fdd705189f354ec4a8037f711f&chksm=fc9a9cddcbed15cb91ea4c2bf53a6007aa5864e724b06b91d08e9db431089aab85183ea2d035&cur_album_id=2201845022742970369&scene=178&subscene=10000&clicktime=1712111321&enterid=1712111321&sessionid=0&ascene=7&fasttmpl_type=0&fasttmpl_fullversion=7144342-en_US-zip&fasttmpl_flag=0&realreporttime=1712111321904#rd |title=智神星一号液体运载火箭圆满完成控制系统半实物仿真试验 |date=23 February 2024 |access-date=12 November 2026|language=zh|trans-title=The Pallas-1 liquid-fueled launch vehicle has successfully completed the hardware-in-the-loop simulation test of its control system.|website=mp.weixin.qq.com}}</ref> The first stage will have legs and grid fins to allow for stage recovery by vertical landing (much like the SpaceX [[Falcon 9]]).<ref name="GE-C1-2020">{{cite web |last=Jones |first=Andrew |url=https://spectrum.ieee.org/galactic-energy-prepares-ceres1-rocket-first-launch |title=Galactic Energy Prepares Ceres-1 Rocket for First Launch |work=[[IEEE Spectrum]] |date=20 March 2020 |access-date=12 November 2026}}</ref>
+
+Pallas-1 is a two-stage rocket standing {{Convert|52|m|ft}} and weighing 283-tonne, planned to be capable of placing a 7-tonne payload into [[low Earth orbit]] (LEO), or a 3-tonne payload into a 700-kilometer [[Sun-synchronous orbit]] (SSO).<ref name="Yahoo_Tech2026-1" /><ref>{{Cite web |date=6 August 2026 |title=Galactic Energy’s Reusable Pallas-1 Launcher Nears First Flight {{!}} Aviation Week |url=https://aviationweek.com/space/launch-vehicles-propulsion/galactic-energys-reusable-pallas-1-launcher-nears-first-flight |access-date=12 November 2026 |website=aviationweek.com}}</ref> The first launch of the rocket successfully took place on 1 September 2026. Using three Pallas-1 booster cores as its first stage, '''Pallas-1B''' ({{lang-zh|s=智神星一号乙}}) will be capable of putting a 17.5-tonne payload into low Earth orbit.<ref name="auto1" />
+
+== First flight ==
+The Pallas-1 launch vehicle made a successful debut flight at 02:00 on 1 September 2026 from the [[Jiuquan Satellite Launch Center]].<ref name = "XH-01092026" /> Galactic Energy said the flight went to plan and entered its designated orbit. The launch was the first use of the company's own launch facility dedicated to its Pallas-series liquid rockets. It marked an important step in Galactic Energy's strategy of developing solid- and liquid-propellant launch vehicles in parallel.<ref name="www.globalsecurity.org2026-1">{{Cite web |date=1 September 2026 |title=Chinese commercial space firm Galactic Energy's reusable Pallas-1 rocket makes successful maiden orbital flight |url=https://www.globalsecurity.org/space/library/news/2026/space-260901-globaltimes01.htm |access-date=12 November 2026 |website=www.globalsecurity.org}}</ref><ref name="Yahoo_Tech2026-1">{{Cite web |date=2 September 2026 |title=China's private, reusable Pallas-1 rocket aces debut launch (video) |url=https://tech.yahoo.com/science/articles/chinas-private-reusable-pallas-1-200000525.html |access-date=12 November 2026 |website=Yahoo Tech |language=en-US}}</ref>
+
+== Propulsion ==
+The first stage is powered by seven CQ-50 reusable liquid oxygen-kerosene engines developed by Galactic Energy, a configuration that provides propulsion redundancy and meets the requirements for future first-stage recovery. The first stage did not attempt a landing on the debut flight. Galactic Energy is taking a phased approach, rather than attempting orbital insertion and booster recovery at the same time. The company calls Pallas-1 one of its core vehicles for large-scale low Earth orbit satellite constellations and for launching relatively large spacecraft. It wants to make the Pallas series a high-efficiency, lower-cost launch service for commercial satellite operators as constellation deployment accelerates.<ref name="www.globalsecurity.org2026-1" /><ref name="Yahoo_Tech2026-1" />
+
+== Launches ==
+
+{| class="wikitable"
+! Serial<br />No.
+! Rocket & serial
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Outcome
+! Booster<br />Recovery
+|-
+! rowspan=2 | 1
+|Pallas-1
+|data-sort-value="August 2025" | 1 September 2026<br />02:00
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+|Boilerplate (Demo flight)
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|{{No attempt}}
+|-
+| colspan=7 | First test flight of Pallas-1
+|}
+
+==References==
+{{reflist|refs=
+
+<ref name = "XH-01092026">{{cite web
+| last1 = 李
+| first1 = 国利
+| last2 = 张
+| first2 = 艳
+| url=https://www.news.cn/20260901/a48d06485ab943b2965121bd726c41ac/c.html
+| title=智神星一号运载火箭首次发射成功
+| publisher=XINHUAnet.com
+| date=1 September 2026
+| access-date=12 November 2026}}
+</ref>
+
+}}
+
+{{Chinese launch systems}}
+{{Expendable launch systems}}
+{{Reusable launch systems}}
+
+[[Category:Space launch vehicles of China]]
+[[Category:VTVL rockets]]
+[[Category:Reusable launch systems]]

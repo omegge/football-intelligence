@@ -1,0 +1,337 @@
+{{Short description|First South Korean orbital launch vehicle developed domestically}}
+{{Use American English|date=March 2021}}
+{{Use dmy dates|date=March 2021}}
+{{Infobox rocket
+| name = Nuri (KSLV-II)
+| logo = 
+| logo_size = 
+| image = KSLV-II Nuri Launch 2021-10-21.jpg
+| caption = KSLV-II Nuri launching from the Launch Pad 2 at Naro Space Center, 21 October 2021.
+| upright = 
+| function = [[Small-lift launch vehicle|Small]]/[[Medium-lift launch vehicle]]
+| manufacturer = {{indented plainlist|
+* [[Korea Aerospace Research Institute]] (design)
+* [[Korea Aerospace Industries]] (final assembly)<ref name="K">{{cite web|url=http://dongascience.donga.com/news.php?idx=44301|title=한국 토종 우주발사체 누리호는 300개 기업이 함께 만들고 있다|date=25 February 2021|access-date=26 February 2021|website=dongascience.donga.com|language=ko|trans-title=South Korea's homegrown space launch vehicle, Nuri, is being built through the collaboration of 300 companies.}}</ref>
+* [[Hanwha Aerospace]] (engine manufacturing)
+* [[Hyundai Heavy Industries]] (launchpad)
+}}
+| country-origin = [[South Korea]]
+| pcost = {{SK won|1.96 trillion|link=yes}} (spaceport included)<ref>{{cite web|url=https://www.korea.kr/news/pressReleaseView.do?newsId=156371785|title=국내 기술로 독자 개발 중인 한국형발사체 누리호 공개|date=19 January 2020|access-date=26 February 2021|language=ko|trans-title=Nuri, the Korean launch vehicle being independently developed with domestic technology, unveiled.|website=Korean Ministry of Science and Technology Information and Communication}}</ref>
+| cpl = 
+| cpl-year = 
+| height = {{cvt|47.2|m}}<ref name=KARI />
+| diameter = {{cvt|3.5|m}}
+| mass = {{cvt|200000|kg}}
+| stages = 3
+| capacities = {{Infobox rocket/payload
+ | location = [[Low Earth orbit|LEO]]
+ | altitude = {{cvt|200|km}}
+ | inclination = 
+ | mass = {{cvt|3300|kg}}
+ }}
+ {{Infobox rocket/payload
+ | location = [[Sun-synchronous orbit|SSO]]
+ | altitude = {{cvt|700|km}}
+ | inclination = 
+ | mass = {{cvt|1900|kg}}<ref name="누리호 탑재 중량 1.5t→1.9t으로 성능 '업'" />
+ }}
+ {{Infobox rocket/payload
+ | location = [[Geostationary transfer orbit|GTO]]
+ | altitude = 
+ | inclination = 
+ | mass = {{cvt|1000|kg}}<ref>{{cite web|url=http://www.sanhak.co.kr/news/articleView.html?idxno=20447|title=2조 규모의 '차세대발사체(KSLV-III)' 개발 사업, 예타 조사 통과|date=29 November 2022|access-date=23 January 2023|website=sanhak|language=ko|trans-title=2-Trillion-Won 'Next-Generation Launch Vehicle (KSLV-III)' Development Project Passes Feasibility Study}}</ref>
+ }}
+ | comparable = 
+| status = Active
+| sites = [[Naro Space Center|Naro]], LC-2
+| launches = 5
+| success = 4
+| fail = 1
+| other_outcome = 
+| first = 21 October 2021
+| last = 7 October 2026 (''most recent'')
+| payloads = 
+| stagedata = {{Infobox rocket/stage
+ | type = stage
+ | diff = <!--variant of rocket this is used on, optional-->
+ | stageno = First
+ | name = 
+ | length = {{cvt|21.6|m}}
+ | diameter = {{cvt|3.5|m}}
+ | empty = <!--empty mass of a single stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+ | gross = <!--gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional-->
+ | propmass = <!--propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional-->
+ | engines = 4{{nnbsp}}×{{nnbsp}}[[KRE-075]]
+ | thrust = {{Abbr|SL|at sea level}}: {{cvt|2942|kN}}<br />{{Abbr|vac|in vacuum}}: {{cvt|759000|lb-f|kN|order=flip}}
+ | SI = {{Abbr|SL|at sea level}}: {{cvt|261.7|isp}}<br />{{Abbr|vac|in vacuum}}: {{cvt|298.6|isp}}
+ | burntime = 127 seconds
+ | fuel = [[Liquid oxygen|LOX]]{{nnbsp}}/{{nnbsp}}[[Jet fuel|Jet A-1]]
+ }}
+ {{Infobox rocket/stage
+ | type = stage
+ | diff = 
+ | stageno = Second
+ | name = 
+ | length = <!--length of a single stage in metres, use {{cvt|LENGTH|m}}, optional-->
+ | diameter = {{cvt|2.6|m}}
+ | empty = <!--empty mass of a single stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+ | gross = <!--gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional-->
+ | propmass = <!--propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional-->
+ | engines = 1{{nnbsp}}×{{nnbsp}}KRE-075
+ | thrust = {{cvt|788|kN}}
+ | SI = {{cvt|315.4|isp}}
+ | burntime = 148 seconds
+ | fuel = [[Liquid oxygen|LOX]]{{nnbsp}}/{{nnbsp}}[[Jet fuel|Jet A-1]]
+ }}
+ {{Infobox rocket/stage
+ | type = stage
+ | diff = 
+ | stageno = Third
+ | name = 
+ | length = {{cvt|3.5|m}}
+ | diameter = {{cvt|2.6|m}}
+ | empty = <!--empty mass of a single stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+ | gross = <!--gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional-->
+ | propmass = <!--propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional-->
+ | engines = 1{{nnbsp}}×{{nnbsp}}KRE-007
+ | thrust = {{cvt|68.7|kN}}
+ | SI = {{cvt|325.1|isp}}
+ | burntime = 498 seconds
+ | fuel = [[Liquid oxygen|LOX]]{{nnbsp}}/{{nnbsp}}[[Jet fuel|Jet A-1]]
+ }}
+}}
+
+'''Nuri''' ({{korean|hangul=누리|lit=world}}), also known as '''KSLV-II''' ('''Korean Space Launch Vehicle-II'''),<ref name="BBC1">{{cite web|url=https://www.bbc.com/news/world-asia-58990718 |title=South Korea launches first homegrown space rocket Nuri|publisher=BBC News|date=21 October 2021|access-date=22 October 2021}}</ref> is an expendable, [[three-stage-to-orbit]], [[small-lift launch vehicle]],{{efn|Under the Roscosmos classification. It would be a medium-lift launch vehicle under the NASA classification.}} the second one developed by [[South Korea]], and the successor to [[Naro-1]] (KSLV-1)<ref>{{cite web|title=[출처: 중앙일보] 설계부터 제작까지 100% 국산 로켓 내달 발사|url=https://news.joins.com/article/22950063 |publisher=[[JoongAng Ilbo]]|date=7 September 2018|language=ko|trans-title=[Source: JoongAng Ilbo] 100% domestically produced rocket—from design to manufacturing—to launch next month.|access-date=7 September 2018}}</ref> It is developed by [[Korea Aerospace Research Institute]] (KARI).<ref>{{cite web |url=https://en.yna.co.kr/view/AEN20201229002900320|title=South Korea delays launch of first homegrown space rocket|publisher=[[Yonhap News Agency]]|date=29 December 2020|access-date=28 December 2020}}</ref><ref>{{cite news|last=Ko|first=Jun-tae|url=https://www.koreajoongangdaily.com/business/space-the-final-frontier-but-not-for-much-longer/11530472|title=Space: The final frontier, but not for much longer|newspaper=[[Korea JoongAng Daily]]|date=7 June 2019|access-date=2 October 2019}}</ref><ref name="KARI">{{cite web|title=Korea Space Launch Vehicle KSLV-II|publisher=Korea Aerospace Research Institute|url=https://www.kari.re.kr/eng/sub03_03_01.do|archive-url=https://web.archive.org/web/20160229030855/http://www.kari.re.kr/eng/sub03_03_01.do|archive-date=29 February 2016|url-status=dead|access-date=7 December 2016}}</ref><!---- The original link used to go to 'Korea Space Launch Vehicle KSLV-II' but now erroneusly goes to 'Multipurpose Satellites(Arirang)' --><ref name=":0">{{cite web|title=South Korea's KSLV-II conducts maiden launch|url=https://www.nasaspaceflight.com/2021/10/kslv-nuri-maiden-launch/|date=2021-10-21|access-date=2021-10-21|website=NASASpaceFlight.com}}</ref> All three stages use Korean developed launch vehicle engines, making Nuri the first orbital launch vehicle entirely developed and manufactured in South Korea.
+
+== History ==
+The South Korean government decided to fund the development of relatively cheap and reliable rockets competitive enough for the commercial launch market.<ref>{{cite web|url=https://imnews.imbc.com/replay/2022/nwdesk/article/6381235_35744.html|title=다가온 '뉴 스페이스' 시대‥"민간에 누리호 기술 이전"|publisher=[[MBC News]]|date=22 June 2022|accessdate=24 June 2022|author=Ayeong|first=Kim|language=ko|trans-title=The 'New Space' Era Is Here... "Nuri Rocket Technology to Be Transferred to the Private Sector"}}</ref>
+
+On 21 October 2021, Nuri made its initial orbital launch attempt at 08:00 UTC and it launched a {{cvt|1500|kg}} dummy satellite payload into what was planned to be a {{cvt|700|km}} [[Sun-synchronous orbit]] (SSO). However, despite the payload reaching the targeted apogee (700&nbsp;km), the third stage shut down about 46 seconds earlier than planned and the payload did not achieve orbital speed.<ref name=":0" /><ref name=":1">{{cite news|url=https://apnews.com/article/space-launches-technology-science-south-korea-eba9af4f1dec9751133fd7052b9da146|title=South Korea test launches 1st domestically made space rocket|newspaper=Ap News|date=21 October 2021|access-date=21 October 2021}}</ref><ref>{{cite web|url=https://en.yna.co.kr/view/AEN20211021006600320|last=Wonju |first=Yi|title=(3rd LD) South Korea fails to put dummy satellite into orbit|work=[[Yonhap News Agency]]|date=2021-10-21|access-date=2021-10-21}}</ref>
+
+Nuri made its second flight on 21 June 2022, 07:00 UTC, with a payload of {{cvt|1500|kg}} including a {{cvt|1300|kg}} dummy satellite payload and a {{cvt|180|kg}} performance verification satellite (PVSAT) including four cube satellites. The second launch was successful, putting all the satellites onto the {{cvt|700|km}} [[Sun-synchronous orbit]] (SSO).<ref name=sfn20220621 /> As a result of this launch, South Korea became the seventh country in the world with the ability to put a satellite with a mass of at least one ton, into orbit.<ref>{{cite web | url=https://english.kyodonews.net/news/2022/06/292e01462a69-update1-s-korea-succeeds-in-putting-satellites-into-orbit-7th-in-world.html?phrase=masks&words= | title=South Korea succeeds in putting satellites into orbit, 7th in world |date=21 June 2022 |publisher=Kyodo News|access-date=27 June 2022}}</ref><ref>{{cite web | url=https://www.koreaherald.com/view.php?ud=20220621000810 | title=S. Korea joins elite space club as 7th member | date=21 June 2022 |website=The Korea Herald|access-date=27 June 2022}}</ref>
+
+After the two test launches, Nuri showed higher than expected performance, increasing its payload from 1,500&nbsp;kg (3,300 Ib) to 1,900&nbsp;kg (4,200 Ib).<ref name="누리호 탑재 중량 1.5t→1.9t으로 성능 '업'">{{cite web|url=https://www.dongascience.com/news.php?idx=57409|title=누리호 탑재 중량 1.5t→1.9t으로 성능 '업'|publisher=[[Donga Science]]|date=4 Dec 2022|language=ko|trans-title=Nuri Rocket Payload Capacity Upgraded from 1.5t to 1.9t|access-date=14 January 2023}}</ref>
+
+Nuri is the first launch vehicle developed with domestic, South Korean, technology throughout all processes, including design, manufacturing, and testing. With its successful launch, South Korea became the seventh country in the world to have a [[Liquid-propellant rocket|medium-sized liquid-propellant rocket]] engine over 75 tons.<ref>{{Cite web |title=Nuri, the Korea launch vehicle |url=https://www.kari.re.kr/eng/sub03_04_01.do |website=KARI|access-date=21 February 2024}}</ref>
+
+== Specification ==
+[[File:Second launch of the Korean Space Launch Vehicle-II on 21 June 2022.webm|left|thumb|The second launch of KSLV-II at the [[Naro Space Center]], 21 June 2022]]
+
+Nuri (KSLV-II) is a three-stage launch vehicle. The first stage booster uses four KRE-075 SL engines generating 266.4 tons of thrust with a [[specific impulse]] of 289.1 seconds. The second stage booster uses a single KRE-075 Vacuum engine, which has a wider nozzle for increased efficiency in vacuum with a specific impulse of 315.4 seconds. The third stage booster uses one KRE-007 engine with a specific impulse of 325.1 seconds. Both engine models use [[Jet fuel|Jet A-1]] as fuel and [[liquid oxygen]] (LOX) as oxidizer.<ref name="nuri 1">{{cite web|url=https://www.kari.re.kr/kor/sub03_04_01.do|title=한국형발사체 누리호|publisher=[[Korea Aerospace Research Institute]]|date=25 June 2021|archiveurl=https://web.archive.org/web/20220623113853/https://www.kari.re.kr/kor/sub03_04_01.do|archivedate=23 June 2022|accessdate=23 June 2022|author=|language=ko|trans-title=Korean launch vehicle Nuriho}}</ref>
+
+== Development ==
+When technology development for Nuri began by October 2010,<ref name="nuri 1" /><ref name="sciencetimes">{{cite web|url=https://www.sciencetimes.co.kr/news/%EB%88%84%EB%A6%AC%ED%98%B8-%EC%84%A4%EA%B3%84%EB%B6%80%ED%84%B0-1%EC%B0%A8-%EB%B0%9C%EC%82%AC%EA%B9%8C%EC%A7%80-11%EB%85%84-7%EA%B0%9C%EC%9B%94%EC%9D%98-%EC%9D%BC%EC%A7%80/|title=[누리호] 설계부터 1차 발사까지 11년 7개월의 일지|publisher=Science Times|date=22 October 2021|archiveurl=https://web.archive.org/web/20220624152345/https://www.sciencetimes.co.kr/news/%EB%88%84%EB%A6%AC%ED%98%B8-%EC%84%A4%EA%B3%84%EB%B6%80%ED%84%B0-1%EC%B0%A8-%EB%B0%9C%EC%82%AC%EA%B9%8C%EC%A7%80-11%EB%85%84-7%EA%B0%9C%EC%9B%94%EC%9D%98-%EC%9D%BC%EC%A7%80/|archivedate=24 June 2022|accessdate=24 June 2022|author=|language=ko|trans-title=[Nuri] A Timeline of 11 Years and 7 Months: From Design to the First Launch}}</ref> the overall design goal was to develop a new [[expendable launch system|expendable]] [[Medium-lift launch vehicle|medium-lift]] [[launch vehicle]] that was entirely South Korean. Nuri first reached orbit in June 2022. The total cost of the development program was approximately US$1.5 billion.<ref name=sfn20220621>{{cite news |title=South Korea's all-domestic satellite launcher reaches orbit for first time |url=https://spaceflightnow.com/2022/06/21/south-koreas-all-domestic-satellite-launcher-reaches-orbit-on-test-flight/ |last=Clark|first=Stephen |work=Spaceflight Now |date=21 June 2022 |access-date=22 June 2022 }}</ref>
+
+=== Engine development ===
+{{Main|KRE-075}}
+* In March 2014, the first combustion test of the 7-ton class combustor,<ref name="nuri 1" /><ref name="sciencetimes" /> was successfully completed, and the total assembly and initial ignition test of the KRE-007 engine started in July 2015. In addition, the first phase of the project was completed with the addition of a three-stage engine combustion test facility and a combustor combustion test facility. However, the problem of combustion instability in the KRE-075 burner required rework.<ref name="nuri 1" /><ref name="sciencetimes" />
+
+[[File:Third launch of the Korean Space Launch Vehicle-II on 25 May 2023.webm|left|thumb|thumbtime=1:29|230px|The third launch on 25 May 2023]]
+
+* [[Hanwha Vision|Hanwha Techwin]] Co. signed on 25 January 2016, a 14.1 billion won (US$11.77 million) contract with the Korea Aerospace Research Institute (KARI) to produce both types of liquid propellant rocket engines for Nuri.<ref>{{cite web|url=http://www.businesskorea.co.kr/news/articleView.html?idxno=13691|title=Hanwha Techwin to Produce Liquid Rocket Engine for Korea Space Launch Vehicle|date=26 January 2016 |website=Business Korea|access-date=7 February 2019}}</ref>
+* On 8 January 2016, the second phase of the project was carried out to overcome the difficulties of combustor [[combustion instability]] and welding technology of the liquid engine fuel tank, and a combustion test of the KRE-075 engine for a few seconds was successful.<ref name="nuri 1" /><ref name="sciencetimes" />
+* On 3 May 2016, the KRE-075 engine underwent a 1.5 second long spark ignition test. It was later fired for 75 seconds on 8 June 2016. Following these successes, on 20 July 2016, at 1:39 pm, the final target combustion time of 145 seconds (147 seconds) was achieved. During the [[Rocket engine test facility|ground test]], the engine performed nominally, with all values such as combustion safety and combustion thrust within the expected error range. During an actual launch, the first stage engine is expected to burn for 127 seconds and the second stage engine for 143 seconds.
+* Starting from October 2016 to October 2021, there have been over 184 combustion tests of the second prototype KRE-075 engine.<ref name="nuri 2">{{cite web|url=https://www.korea.kr/news/visualNewsView.do?newsId=148894430|title=누리호는 어떻게 구성되어 있을까요?|publisher=[[Ministry of Science and ICT]]|date=19 October 2021|archiveurl=https://web.archive.org/web/20220624155140/https://www.korea.kr/news/visualNewsView.do?newsId=148894430|archivedate=24 June 2022|accessdate=24 June 2022|author=|language=ko|trans-title=How is Nuri structured?}}</ref>
+
+==== KRE-075 sea level engine ====
+[[File:한국형발사체 75톤급 액체엔진 시험모델 1호기 시험부 장착 (3).jpg|thumb|upright=1.0|right|KRE-075 engine]]
+
+{| class="wikitable"
+! Fuel
+| Jet A-1 / LOX
+|-
+! Thrust
+| {{Abbr|SL|at sea level}}: {{cvt|2942|kN}}, {{Abbr|vac|in vacuum}}: {{cvt|759000|lb-f|kN|order=flip}}
+|-
+! Specific impulse
+| {{Abbr|SL|at sea level}}: {{cvt|261.7|isp}}, {{Abbr|vac|in vacuum}}: {{cvt|298.6|isp}}
+|-
+! Height
+| {{cvt|2.9|m}}
+|-
+! Diameter
+| {{cvt|2|m}}
+|-
+! Cycle
+| Gas generator
+|}
+
+The KRE-075 engine was developed in April 2016 after the 30 tf engine development program.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=n1bi61y8qhw |title=[KARI]연비가 향상된 로켓엔진 연소시험(100초) 공개 |date=6 December 2018 |last= |language=ko |publisher=Korea Aerospace Research Institute KARI TV |trans-title=[KARI] Combustion Test (100 Seconds) of Rocket Engine with Improved Fuel Efficiency Revealed |access-date=7 February 2019 |archive-url=https://ghostarchive.org/varchive/youtube/20211118/n1bi61y8qhw |archive-date=2021-11-18 |url-status=live |via=YouTube}}
+
+{{cbignore}}</ref><ref name="nuri 1" />
+
+==== KRE-075 vacuum engine ====
+{| class="wikitable sortable"
+! Fuel
+| Jet A-1 / LOX
+|-
+! Thrust
+| {{cvt|803000|lb-f|kN|order=flip}}
+|-
+! Specific impulse
+| {{cvt|315.4|isp}}
+|-
+! Cycle
+| Gas generator
+|}
+
+==== KRE-007 engine ====
+{| class="wikitable sortable"
+! Fuel
+| Jet A-1 / LOX
+|-
+! Thrust
+| {{cvt|70000|lb-f|kN|order=flip}}
+|-
+! Specific impulse
+| {{cvt|325.1|isp}}
+|-
+! Cycle
+| Gas generator
+|}
+
+=== KSLV-II TLV ===
+The '''Test Launch Vehicle''' ('''TLV''') was a single stage launch vehicle (with a planned two stage version), qualifying the performance of the KRE-075 engine which powers the KSLV-II. The TLV was {{cvt|25.8|m}} in length, {{cvt|2.6|m}} in diameter, and with a mass of 52.1 tons. The main-stage [[liquid rocket propellant]] engine was fully gimballed.<ref>{{cite tweet |title=올 10월로 다가올 #시험발사체 조립 장면 타임랩스 영상으로 만나 보시죠!|last=|date=10 September 2018|access-date=7 February 2019|number=1039052196443172865|user=kari2030|author=Korea Aerospace Research Institute|language=ko|trans-title=Check out this time-lapse video showing the assembly of the test launch vehicle, scheduled for launch this October!}}</ref><ref>{{cite web|url=https://www.kari.re.kr/kor/kariimg/view.do?idx=1082&mno=sub05_01|title=사진 > KARI IMAGE|website=kari.re.kr|access-date=7 February 2019|language=ko|trans-title=picture > KARI IMAGE}}</ref> With the 2nd stage engine installed, the two-stage version of TLV could perform as a small satellite launch vehicle.<ref>{{cite news|title=South Korea’s Innospace succeeds in test launch
+|first=Park |last=Si-soo |date=March 21, 2023 |url=https://spacenews.com/south-koreas-innospace-succeeds-in-test-launch/ |publisher=Space News |access-date=May 11, 2025}}</ref>
+
+==== 2018 flight ====
+{| class="wikitable sortable"
+|-
+| Wet Mass || 52.1 tons<ref name="servimg.com">{{cite web|url=https://i.servimg.com/u/f48/19/39/35/83/scree261.jpg|title=KSLV-II TLV Specifications|access-date=December 4, 2022}}</ref>
+|-
+| Dry Mass || 38 tons
+|-
+| Height || 25.8 m
+|-
+| Diameter || 2.6 m
+|-
+| Stages || 1
+|-
+| Engine || 1 KRE-075
+|-
+| Payload || mass simulator
+|}
+
+The TLV was launched from the [[Naro Space Center]] in [[Goheung County|Goheung]], [[South Jeolla Province]], on 28 November 2018. The main objective of the first suborbital flight was for the single-stage rocket's main engine to burn 140 seconds, reaching a 100&nbsp;km altitude before splashing down in the sea between [[Jeju Island]] and [[Okinawa Island]].<ref>{{cite web |url=https://en.yna.co.kr/view/AEN20181128003900320|title=South Korea to test launch space rocket engine|last=Han-joo |first=Kim|publisher=[[Yonhap News Agency]]|date=28 November 2018|access-date=7 February 2019}}</ref>
+
+The maiden flight was first delayed from 25 October 2018 for one month, due to abnormal readings detected in the launch vehicle propellant pressurization system.<ref>{{cite web |url=http://english.yonhapnews.co.kr/business/2018/10/17/0504000000AEN20181017011100320.html|title=S. Korea delays test launch of space rocket engine|publisher=Yonhal News Agency|date=2018-10-17|access-date=2019-02-07}}</ref> The test flight was then rescheduled for 28 November 2018, at 07:00 [[Coordinated Universal Time|UTC]] (16:00 [[Time in South Korea|KST]]). No payload was to be placed into orbit.<ref>{{cite tweet|title=11월 28일, 한국형발사체 '누리호'의 엔진시험을 위한 시험발사체 발사가 추진될 예정입니다.|last= |date=13 November 2018|access-date=7 February 2019|number=1062254241513795584|user=kari2030|author=Korea Aerospace Research Institute|language=ko|trans-title=On November 28, a test launch vehicle is scheduled to be launched to test the engine of Nuri, the Korean launch vehicle.}}</ref>
+
+The launch of the TLV while deemed successful with its main engine burning for 151 seconds in a 10-minute flight,<ref>{{cite web|url=https://en.yna.co.kr/view/AEN20181128003952320|title=(2nd LD) Space rocket engine burn time test meets target goal|last=Han-joo |first=Kim|publisher=[[Yonhap News Agency]]|date=28 November 2018|access-date=7 February 2019}}</ref> was not broadcast live.<ref>{{cite tweet |title=#시험발사체 발사 성공! 발사 모습을 영상으로 공개합니다.|last=|date=27 November 2018 |access-date=7 February 2019|number=1067684625529503745|user=kari2030|author=Korea Aerospace Research Institute|language=ko|trans-title=#TestLaunchVehicle launch successful! We are releasing a video of the launch.}}</ref> After reaching a maximum altitude of {{cvt|209|km}}, the launch vehicle stage splashed down in the [[Pacific Ocean]], {{cvt|429|km}} southeast of Jeju Island.<ref>{{cite web |url=https://en.yna.co.kr/view/AEN20181128008452320|title=South Korea successfully tests space rocket engine|last=Han-joo |first=Kim|publisher=[[Yonhap News Agency]]|date=28 November 2018|access-date=7 February 2019}}</ref>
+
+As the TLV was meant to serve as a test craft, and as the flight ended in a success, there was not a second TLV launch.
+
+=== Canceled future version (KSLV-IIA) ===
+As of 2020, further improvements were planned to be added after the success of KSLV-II program, under the name of '''KSLV-IIA'''.<ref>{{Cite report
+ |title= 2020년도 예비타당성조사 보고서 한국형발사체 고도화 사업|trans-title = 2020 Preliminary Feasibility Study Report on the Korean Launch Vehicle Upgrade Project|publisher= Korea Institute of S&T Evaluation and Planning (KISTEP)|date= 23 August 2021 |url= https://www.kistep.re.kr/reportDetail.es?mid=a10305070000&rpt_tp=831-003&rpt_no=RES0220210170 |access-date = 25 October 2025 |language=ko |format= PDF}}</ref> With mainly increasing the thrust of the KRE-075 of the first stage from {{cvt|735|kN}} to {{cvt|804|kN}} and specific impulse from 261.7 seconds to 315.4 seconds, this would have increased the capacity of a payload to 700&nbsp;km SSO to increase from 1900&nbsp;kg to 2200&nbsp;kg. The overall size of the rocket was also planned to grow, to the height of 54&nbsp;m and wet mass of 232 tons.
+
+[[Ministry of Science and ICT]] canceled the plan in 2021, criticizing it for lacking of challenge, and not reflecting the abolition of [[South Korea Ballistic Missile Range Guidelines]].<ref>{{Cite web |first=Kang|last= Min-gu |date=2021-07-05 |title=[일문일답]임혜숙 "예타 탈락 누리호 개량 사업 보완해 도전" |url=https://www.edaily.co.kr/News/Read?newsId=02633846629111568&mediaCodeNo=257 |website=Edaily |language=ko|trans-title=[Q&A] Lim Hye-sook: "We Will Revise and Resubmit the Nuri Upgrade Project After Preliminary Feasibility Study Rejection"|access-date=2025-10-25}}</ref> Subsequently, the ministry decided to develop [[KSLV-III]] instead of upgrading KSLV-II.
+
+== Usage ==
+Nuri will be used in launching several [[Earth observation satellite]]s, such as [[KOMPSAT]], medium-class satellites and LEO reconnaissance satellites. It is planned to support South Korea's Moon exploration mission to send orbiters and landers. Nuri will be South Korea's first launch vehicle to enter the commercial launch service market. The launch cost is estimated to be around US$30 million, which is cheaper than its Asian counterparts. This will allow for South Korea to provide cheap launch services for [[Southeast Asia]] countries.<ref>{{Cite web |last=Gu-hui |date=2021-10-30 |title=[더스페셜리스트] 가성비 떨어지는 누리호? 그래도 쏴야 하는 이유 |url=https://news.sbs.co.kr/news/endPage.do?news_id=N1006516679 |access-date=2022-05-04 |website=SBS news |language=ko|first=Jeong|trans-title=[The Specialist] Is Nuri Not Cost-Effective? Here's Why We Must Launch It Anyway}}</ref>
+
+South Korea plans to launch a high-weight rocket named KSLV-3 in 2030 instead of improving the KSLV-2. The decision is aimed at narrowing the technology gap with other countries.<ref>{{Cite web |last=Ha-nee |first=Shin |date=2023-03-30 |title=Nuri rocket launch set for mid-May to late-June |url=https://www.koreajoongangdaily.com/business/nuri-rocket-launch-set-for-midmay-to-latejune/11265340 |access-date=2023-10-13 |website=JoongAng Daily}}</ref>
+
+Instead, it plans to develop a low-cost rocket that miniaturizes the KSLV-2 and is considering launching a military satellite to monitor North Korea.<ref>{{Cite web |last= |date=2020-04-06 |title=항우연, 소형발사체 개발 도전 |trans-title=KARI Takes on Small Launch Vehicle Development |url=https://www.etnews.com/20200406000129?SNS=00002 |access-date=2023-10-13 |website=Electronic Times |language=ko}}</ref>
+
+==Launches==
+{| class="wikitable plainrowheaders"
+! scope="col" | Flight No.
+! scope="col" | Date / time ([[Coordinated Universal Time|UTC]])
+! scope="col" | Payload
+! scope="col" | Payload mass
+! scope="col" | Orbit
+! scope="col" | Customer
+! scope="col" | Launch <br />outcome
+|-
+! rowspan=2 | 1
+| October 21, 2021, 08:00
+| Nuri Test Payload 1
+| {{cvt|1500|kg}}
+| [[Low Earth orbit|LEO]] (planned)
+| [[Korea Aerospace Research Institute|KARI]]
+| {{Failure}}<ref name=":0" />
+|-
+| colspan="6" |Third stage shut down 46 seconds early, failed to reach orbit<ref>{{Cite web |title=Independently made Nuri rocket takes S. Korea into stratosphere |url=https://english.hani.co.kr/arti/english_edition/e_national/1016274.html |access-date=2022-06-14 |website=[[The Hankyoreh]]|date=2021-10-22}}</ref>
+|-
+! rowspan=2 | 2
+| June 21, 2022, 07:00<ref>{{cite web |last=Kanayama |first=Lee |url=https://www.nasaspaceflight.com/2022/06/nuri-second-test-flight/ |title=KARI reaches orbit on second test flight of domestic Nuri rocket |work=[[NASASpaceFlight]] |date=21 June 2022 |access-date=31 March 2023}}</ref>
+| Nuri Test Payload 2 (1.3 tons), PVSAT (180&nbsp;kg, with 4 [[CubeSat]]s)<ref>{{Cite web |last=Dong-woo |first=Chang |date=2022-06-13 |title=Final preparations under way for 2nd launch of S. Korean space rocket |url=https://en.yna.co.kr/view/AEN20220613004300320 |access-date=2022-06-14 |website=[[Yonhap News Agency]] }}</ref>
+| {{cvt|1500|kg}}
+| [[Sun-synchronous orbit|SSO]]
+| [[Korea Aerospace Research Institute|KARI]]
+| {{Success}}<ref>{{Cite web |date=2022-06-21 |title=(URGENT) Nuri rocket's performance verification satellite reaches orbit:gov't |url=https://en.yna.co.kr/view/AEN20220621008400320?section=business/health |access-date=2022-06-21 |website=[[Yonhap News Agency]] |language=en}}</ref>
+|-
+| colspan="6" |
+|-
+! rowspan=2 | 3
+| May 25, 2023, 09:24<ref>{{cite web |last=Davenport |first=Justin |url=https://www.nasaspaceflight.com/2023/05/third-nuri-flight/ |title=South Korea launches research satellites on third Nuri flight |date=25 May 2023 |access-date=25 May 2023 |work=NASASpaceFlight}}</ref>
+| NEXTSat-2, [[SNIPE (satellite)|SNIPE]] 1,2,3,4, JLC-101-v1-2, Lumir-T1, KSAT3U
+| {{cvt|240|kg}}
+| [[Sun-synchronous orbit|SSO]]
+| [[KAIST]], [[Korea Astronomy and Space Science Institute|KASI]]
+| {{Success}}<ref>{{cite news |last1=Shin |first1=Hyonhee |last2=Choi |first2=Soo-Hyang |date=May 25, 2023 |title=South Korea says homegrown space rocket put satellites into orbit |url=https://www.reuters.com/technology/space/south-korea-launch-homegrown-space-rocket-thursday-2023-05-25/ |work=Reuters |location=Seoul |access-date=}}</ref>
+|-
+| colspan="6" |
+|-
+! rowspan=2 | 4
+| November 26, 2025, 16:13<ref>{{cite web |url=https://nextspaceflight.com/launches/details/7086 |title=CAS500-3 |access-date=1 July 2025}}</ref>
+| [[CAS500]] 3, Domestic device and component verification satellite 1, 11 CubeSats<ref>{{Cite web |date=2025-09-30 |title=올해 11월 27일, 누리호 4차 발사|url=https://www.kasa.go.kr/bbs/BBSMSTR_000000000010/B000000002146Wf0gZ4.do?mno=sub01_01_01 |access-date=2025-10-25 |website=[[Korea AeroSpace Administration]] |language=ko|trans-title=4th launch of Nuri scheduled for November 27 this year}}</ref>
+| {{cvt|655.7|kg}}
+| [[Sun-synchronous orbit|SSO]]
+| [[KARI]]
+| {{Success}}
+|-
+| colspan="6" |
+|-
+! rowspan=2 | 5
+|October 7, 2026, 03:25
+|10 CubeSats, NEONSAT 2,3,4,5,6<ref name="YNA 2026-10-07">{{cite web|url=https://www.yna.co.kr/view/AKR20261006073700017|title=[누리호 성공] 설계부터 5차 발사까지…16년간의 여정|publisher=[[Yonhap News Agency]]|date=7 October 2026|archiveurl=https://web.archive.org/web/20261007091133/https://www.yna.co.kr/view/AKR20261006073700017|archivedate=7 October 2026|accessdate=7 October 2026|author1=Park Sang-hyeon}}</ref>
+|{{cvt|1071|kg}}<ref name="YNA 2026-10-07" />
+| [[Sun-synchronous orbit|SSO]]
+| [[KARI]]
+| {{Success}}
+|-
+| colspan="6" |
+|-
+! rowspan=2 | 6
+| 2027
+| NEXTSat 3, Domestic Device and Component Verification Satellite 3, NEONSAT 7,8,9,10,11
+|
+|[[Sun-synchronous orbit|SSO]]
+|[[KARI]]
+|{{Planned}}
+|-
+| colspan="6" |
+|}
+
+== See also ==
+{{Portal|Spaceflight}}
+* [[KSLV-I]]
+* [[KSLV-III]]
+* [[Naro Space Center]]
+* [[KARI]]
+* [[SNIPE (satellite)|SNIPE]]
+* [[Vega (rocket)|Vega]]
+* [[PSLV]]
+* [[South Korean space program]]
+* [[Comparison of orbital launcher families]]
+* [[Comparison of orbital launch systems]]
+* [[Comparison of orbital rocket engines]]
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Commons category|KSLV-II}}
+
+{{Expendable launch systems}}
+{{South Korean launch systems}}
+{{KAI aircraft}}
+
+[[Category:Space launch vehicles of South Korea]]
+[[Category:Korea Aerospace Industries spacecraft|Nuri]]
+[[Category:2021 in South Korea]]
+[[Category:Korea Aerospace Research Institute]]

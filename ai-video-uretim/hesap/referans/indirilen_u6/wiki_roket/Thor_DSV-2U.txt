@@ -1,0 +1,75 @@
+{{Short description|United States expendable launch vehicle}}
+{{Infobox Rocket
+|image = Thor DSV-2U launch with DMSP-5D-F5 satellite.jpg
+|caption = Launch of the last Thor DSV-2U carrying [[Defense Meteorological Satellite Program|DMSP-5D1 F5]]
+|function = [[Expendable launch system]]
+|country-origin = United States
+|sites = [[Vandenberg Air Force Base|Vandenberg]] [[Vandenberg AFB Space Launch Complex 10|SLC-10W]]
+|launches = 5
+|success = 4
+|fail = 1
+|status = Retired
+|first = September 11 1976
+|last = July 15 1980
+|mass=49500 kg|stages=3|LEO-payload=500 kg|stage1engines=LR79-7|stage1thrust=758.71 kN|stage1name=Thor DM-19|stage1SI=282|stage1time=165|stage1fuel=LOx/Kerosene|stage2name=Star 37XE|stage2time=66|stage2fuel=solid|stage2thrust=45 kN|stage2engines=TE-M-714-4|stage3fuel=solid|stage3name=Star-37S-ISS|stage3thrust=51.1 kN|stage3engines=TE-M-364-15|stage3time=60}}
+The '''Thor DSV-2U''' or '''Thor LV-2F Star-37XE Star-37S-ISS''' was an American [[expendable launch system]] used to launch five [[Defense Meteorological Satellite Program|DMSP]] [[weather satellite]]s between 1976 and 1980.<ref name=":0">{{Cite web |title=Thor-LV2F Star-37XE Star-37-S-ISS |url=https://space.skyrocket.de/doc_lau_det/thor-lv2f_star-37xe_star-37s_iss.htm |access-date=2024-04-12 |website=Gunter's Space Page |language=en}}</ref><ref name=":1">{{Cite web |title=Thor DSV-2U |url=http://www.astronautix.com/t/thordsv-2u.html |access-date=2024-10-11 |website=www.astronautix.com}}</ref> It was a member of the [[Thor (rocket family)|Thor]] family of rockets, and a derivative of the [[Thor DSV-2]].<ref name=":0" /><ref>{{Cite web |last=Wade |first=Mark |date=2013-08-17 |title=Delta |url=http://astronautix.com/lvs/delta.htm |access-date=2024-04-12 |archive-url=https://web.archive.org/web/20130817180906/http://astronautix.com/lvs/delta.htm |archive-date=2013-08-17 }}</ref>
+
+The first stage was a [[PGM-17 Thor|Thor]] missile in the DM-19 configuration. A [[Star (rocket stage)#Star 37|Star-37]]XE was used as the second stage, and the third stage was a Star-37S-ISS. 
+
+Thor boosters used an erector system to hoist them up to the pad. While common on Soviet launch vehicles, this method was unusual in the US space program.
+
+== Launches ==
+Thor DSV-2U was launched five times between 1976 and 1980 from [[Vandenberg AFB Space Launch Complex 10|Space Launch Complex 10W]] at the [[Vandenberg Air Force Base]].<ref name=":0" /><ref name=":1" /> 
+
+All launches carried [[Defense Meteorological Satellite Program#Block 5D|DMSP 5D-1]] satellites The final launch (Thor 304) occurred on July 14, 1980 and was a failure.
+{| class="wikitable sortable"
+|+'''Thor DSV-2U launches<ref name=":0" /><ref name=":1" />'''
+!Serial number
+!Launch date
+!Name
+!Status
+|-
+|172
+|11 Sep 1976
+|DMSP 5D-1/F1
+|In orbit; aka AMS 1
+|-
+|183     
+|5 Jun 1977
+|DMSP 5D-1/F2
+|In orbit; aka AMS 2
+|-
+|143     
+|1 May 1978
+|DMSP 5D-1/F3
+|In orbit; aka AMS 3
+|-
+|264     
+|6 Jun 1979
+|DMSP 5D-1/F4
+|In orbit; aka AMS 4
+|-
+|304
+|14 July 1980
+|DMSP 5D-1/F5
+|Failed to orbit; aka AMS 5
+|}
+
+=== Thor 304 failure ===
+Thor 304 had been erected on the pad a few weeks before launch, and during this step, a connecting pin in the erector broke and sent the rocket falling back down to ground level. Launch crews examined the Thor for damage, but could not find any outward indication of it. The booster passed routine preflight systems checks and liftoff took place at 6:22 PM PST on July 14, 1980. 
+
+Shortly after liftoff, the Thor's telemetry system failed, but weather conditions and visibility were excellent, and the booster could be tracked visually for over two minutes. Telemetry from the DMSP satellite indicated that it was operating properly. SECO took place on time, as did the second stage burn. Third stage burn began, and then after about four seconds, all telemetry abruptly ceased. 
+
+The initial assumption was that the third stage exploded, and initial [[Air force|Air Force]] press releases about the launch stated such. However, radar tracking showed that the third stage motor continued operating as it drove the DMSP into the Pacific Ocean. 
+
+The investigation board concluded that connectors in the electrical interface between the second and third stage had been jolted loose by the erector mishap several weeks earlier. After second stage burnout, staging failed to take place due to the misaligned connectors, and the third stage motor thus fired with the spent second stage still attached to it. The force from the third stage motor burning managed to tear the second stage free, but in doing so, it ripped out wiring in the base of the third stage, which shorted out the guidance computer and caused it to direct the stage and spacecraft down into the ocean. Much like the DMSP failure in 1976, the incident was attributed to poor program management.<ref>{{Cite web|url=http://www.thespacereview.com/article/1287/1|title = The Space Review: Launch failures: Two Thors, one problem}}</ref>
+
+==References==
+{{Reflist}}{{Expendable launch systems}}
+{{US launch systems}}
+{{Thor and Delta rockets}}
+
+[[Category:Thor (rocket family)]]
+
+
+{{rocket-stub}}

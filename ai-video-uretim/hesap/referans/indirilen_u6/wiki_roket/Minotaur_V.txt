@@ -1,0 +1,123 @@
+{{short description|American expendable launch system}}
+{{Use mdy dates|date=April 2026}}
+{{infobox rocket
+| name         = Minotaur V
+| image        = Minotaur V carrying LADEE at MARS Pad 0B 2013-09-04.jpg
+| caption      = The Minotaur V at LP-0B before the launch of [[LADEE]]
+| function     = [[Small-lift launch vehicle]]
+| manufacturer = {{Ubli
+   | [[Orbital Sciences Corporation|Orbital Sciences]] (2013–2015)
+   | [[Orbital ATK]] (2015–2018)
+   | [[Northrop Grumman]] (2018–present)
+   }}
+| cpl          = $46 million<ref>{{cite web |author=Brinton |first=Turner |date=February 24, 2010 |title=GAO Denies SpaceX Contract Protest |url=https://spacenews.com/gao-denies-spacex-contract-protest/ |access-date=April 20, 2025 |website=SpaceNews}}</ref> (2010)
+| country-origin = United States
+| height        = {{cvt|24.56|m}}<ref name=LADEEpresskit>{{cite web |title=Lunar Atmosphere and Dust Environment Explorer (LADEE) Launch |url=https://www.nasa.gov/sites/default/files/files/LADEE-Press-Kit-08292013.pdf |publisher=[[NASA]] |access-date=September 8, 2013}}</ref> 
+| diameter     = {{cvt|2.34|m}}<ref name=LADEEpresskit/>
+| mass         = {{cvt|89,373|kg}}<ref name=LADEEpresskit/>
+| stages       = 5
+| status       = Active, no planned launches
+| sites        = [[Mid-Atlantic Regional Spaceport|Wallops Island]], [[Mid-Atlantic Regional Spaceport#LP-0B|LP{{nbhyph}}0B]]
+| first        = September 7, 2013
+| launches     = 1
+| success      = 1
+| capacities   = {{Infobox Rocket/Payload
+  | location   = [[Medium Earth Orbit|MTO]]
+  | mass       = {{cvt|650|kg}}<ref name=guide/>
+  }}{{Infobox Rocket/Payload
+  | location   = [[Geosynchronous transfer orbit|GTO]]
+  | mass       = {{cvt|532|kg}}<ref name=guide/>
+  }}{{Infobox Rocket/Payload
+  | location   = [[Trans Lunar Injection|TLI]]
+  | mass       = {{cvt|342|kg}}<ref name=guide/>
+  }}
+| family       = [[Minotaur (rocket)|Minotaur]]
+| derived_from = {{hlist|[[LGM-118 Peacekeeper]]|[[Minotaur IV+]]}}
+| stagedata    = {{Infobox Rocket/Stage
+  | type       = stage
+  | stageno    = First
+  | name       = [[LGM-118 Peacekeeper|SR-118]]
+  | thrust     = {{cvt|2224|kN}}<ref name=guide/>
+  | SI         = {{cvt|229|isp}}<ref name="MinV"/>
+  | burntime   = 56.6 seconds
+  | fuel       = [[Hydroxyl-terminated polybutadiene|HTPB]]
+  }}{{Infobox Rocket/Stage
+  | type       = stage
+  | stageno    = Second
+  | name       = [[LGM-118 Peacekeeper|SR-119]]
+  | thrust     = {{cvt|1223|kN}}<ref name=guide/>
+  | SI         = {{cvt|308|isp}}<ref name=MinV/>
+  | burntime   = 61 seconds
+  | fuel       = [[Hydroxyl-terminated polybutadiene|HTPB]]
+  }}{{Infobox Rocket/Stage
+  | type       = stage
+  | stageno    = Third
+  | name       = [[LGM-118 Peacekeeper|SR-120]]
+  | thrust     = {{cvt|289|kN}}<ref name=guide/>
+  | SI         = {{cvt|300|isp}}<ref name=MinV/>
+  | burntime   = 72 seconds
+  | fuel       = NEPE
+  }}{{Infobox Rocket/Stage
+  | type       = stage
+  | stageno    = Fourth
+  | name       = [[Star 48|Star 48BV]]
+  | thrust     = {{cvt|68.6|kN}}<ref name=MinV/>
+  | SI         = {{cvt|288|isp}}<ref name=MinV/>
+  | burntime   = 84.1 seconds
+  | fuel       = [[Hydroxyl-terminated polybutadiene|HTPB]]
+  }}{{Infobox Rocket/Stage
+  | type       = stage
+  | stageno    = Fifth
+  | name       = [[Star 37]]FM/FMV
+  | thrust     = '''FM:''' {{cvt|54.8|kN}}<ref name=MinV/><br />'''FMV:''' {{cvt|55.6|kN}}
+  | SI         = '''FM:''' {{cvt|290|isp}}<ref name=MinV/><br />'''FMV:''' {{cvt|294|isp}}
+  | burntime   = 62.7 seconds
+  | fuel       = [[Hydroxyl-terminated polybutadiene|HTPB]]
+  }}
+}}
+
+'''Minotaur&nbsp;V''' is a [[small-lift launch vehicle]] repurposed from the retired [[LGM-118 Peacekeeper]], an [[intercontinental ballistic missile]] (ICBM). Minotaur V was developed by [[Orbital Sciences Corporation]] (now absorbed into [[Northrop Grumman]]) and made its maiden, and to date only, flight on September 7, 2013, carrying the [[LADEE]] (Lunar Atmosphere and Dust Environment Explorer) spacecraft for [[NASA]].<ref>{{cite web |title=Lunar Atmosphere and Dust Environment Explorer (LADEE) Mission website |url=http://www.nasa.gov/mission_pages/LADEE/main/ |url-status=dead |archive-url=https://web.archive.org/web/20100329231345/http://www.nasa.gov/mission_pages/LADEE/main/ |archive-date=March 29, 2010 |access-date=July 20, 2012 |publisher=[[NASA]]}}</ref> Although Minotaur V is still offered for launch services, no further flights are scheduled as of 2026.
+
+==Design==
+[[File:LADEE_Encapsulated_in_the_Fairing_%289674482640%29.jpg|thumb|left|upright| [[LADEE]] prepared for fairing encapsulation ahead of its launch in 2013. The [[Star 37|Star 37FM]] fifth stage is visible as the silver cylinder directly below the spacecraft.]]
+Minotaur V is a five-stage launch vehicle designed by [[Orbital Sciences]] (now owned by [[Northrop Grumman]]) to place up to {{convert|630|kg}} of payload into a [[geosynchronous transfer orbit]] or {{convert|342|kg}} on a [[trans-lunar injection|trans-lunar]] trajectory.<ref name=MTVFactsheet>{{cite web |url=http://www.orbital.com/NewsInfo/Publications/Minotaur_V_Fact.pdf |title=Fact Sheet |work=Minotaur V |publisher=[[Orbital Sciences Corporation]] |archive-url=https://web.archive.org/web/20060311040203/http://www.orbital.com/NewsInfo/Publications/Minotaur_V_Fact.pdf |access-date=January 22, 2013|archive-date=March 11, 2006 }}</ref> It is derived from the [[Minotaur IV]] rocket and is essentially a [[Minotaur IV#Minotaur IV+|Minotaur IV+]] with an added fifth stage to improve performance to highly-elliptical orbits.<ref name="guide">{{Cite web |author= |date=September 10, 2020 |title=Minotaur IV, V, VI User's Guide |url=https://www.northropgrumman.com/wp-content/uploads/Minotaur-IV-VI-User-Guide.pdf |access-date=May 14, 2024 |website=Northrop Grumman}}</ref>
+
+Minotaur V's first stage SR118 motor provides {{convert|2224|kN}} of thrust during its 56.6-second burn, followed immediately after by stage separation and second-stage ignition. The second stage, powered by an SR119 motor, burns for 61 seconds and provides an average thrust of {{convert|1223|kN}}. The third stage then burns for 72 seconds, with an average thrust of {{convert|289|kN}}. After third stage shutdown and separation, the vehicle coasts before igniting the [[Star 48|Star 48BV]] fourth stage. The first four stages all have [[thrust vector control]], allowing them to steer the rocket downrange by gimballing the motor nozzles. The second and third stages also feature extendable nozzles, allowing for improved performance in the upper portions of Earth's atmosphere as well as the vacuum of space.
+
+The fifth stage consists of a [[Star 37]] motor, which burns for 62.7 seconds and is responsible for deploying the payload into its final orbit.<ref name=MinV/> Two variants are available, one with a 60 RPM [[spin stabilization|spin-stabilized]] Star-37FM upper stage, and the other with a Star-37FMV capable of [[3-axis stabilized spacecraft|three-axis stabilization]].<ref name=MTVFactsheet/> The Star-37FMV upper stage is heavier than the FM variant by {{convert|22|kg}}, reducing payload capacity, but can allow for finer control.<ref name="MinV">{{Cite web |url=https://spaceflight101.com/members/wp-content/uploads/sites/54/2017/02/Minotaur-V.pdf |title=Minotaur V Launch Vehicle |first=Patrick |last=Blau |date=July 2, 2017 |access-date=May 15, 2024 |website=spaceflight101.com |archive-url=https://web.archive.org/web/20240515062113/https://spaceflight101.com/members/wp-content/uploads/sites/54/2017/02/Minotaur-V.pdf |archive-date=May 15, 2024 }}</ref> The FMV variant also notably features a larger nozzle than the FM, providing slightly higher thrust and [[specific impulse]].<ref name=MinV/>
+
+The first 3 stages make up the majority of the rocket's body, while the smaller fourth stage is housed in a hollow cylindrical structure referred to as the "Guidance and Control Assembly skirt" (GCA skirt). The fifth stage is housed within the payload fairing, sitting atop an adaptor to the fourth stage below it.<ref name=guide/>
+
+Minotaur V uses the same standard {{convert|92|in|m|abbr=on}}-diameter carbon-composite payload fairing as the other Minotaur IV variants.<ref name=guide/><ref name=MinV/> A larger {{convert|110|in|m|abbr=on}}-diameter composite fairing is also available for larger payloads. To date, no Minotaur rockets have flown with the larger fairing option.
+
+==Launch pads==
+[[Vandenberg AFB Space Launch Complex 8|Space Launch Complex 8]] at the [[Vandenberg Space Force Base]], [[Mid-Atlantic Regional Spaceport Launch Pad 0|Pad 0B]] at the [[Mid-Atlantic Regional Spaceport]] (MARS), and [[Kodiak Launch Complex Pad 1|Pad 1]] of the [[Kodiak Launch Complex]] are all capable of accommodating Minotaur V. As of 2026, the vehicle has only launched from MARS.<ref>{{cite web |url=http://space.skyrocket.de/doc_lau/minotaur-4.htm |title=Minotaur-3/-4/-5 (OSP-2 Peacekeeper SLV) |first=Gunter |last=Krebs |publisher=Gunter's Space Page |access-date=January 22, 2013}}</ref>
+
+==Launch history==
+The only Minotaur V launch occurred on September 7, 2013, at 03:27 UTC from [[Mid-Atlantic Regional Spaceport Launch Pad 0|Launch Pad 0B]] at the [[Mid-Atlantic Regional Spaceport]] in Virginia.  The payload for the maiden flight was the [[LADEE]] [[Moon|lunar]] exoatmosphere science spacecraft (SATCAT: 39246, decay date: April 18, 2014).<ref name="sfn-20130907">{{cite news |author=Clark |first=Stephen |date=September 7, 2013 |title=Moon mission blasts off, overcomes pointing problem |url=http://www.spaceflightnow.com/minotaur/ladee/130907launch/#.Uisgjn_b0_s |access-date=September 7, 2013 |work=Spaceflight Now}}</ref> 
+While now separated from the LADEE spacecraft, both the fourth and fifth stages of the Minotaur V reached orbit, and became [[:Category:Derelict satellites orbiting Earth|derelict satellites]] in [[Geocentric orbit|Earth orbit]] (SATCAT: 39248, decay date: November 27, 2013).<ref name="nsf20130906">
+{{cite web |last=Graham |first=William |date=September 6, 2013 |title=Orbital's Minotaur V launches LADEE mission to the Moon |url=http://www.nasaspaceflight.com/2013/09/orbitals-minotaur-v-launch-ladee-mission-moon/ |access-date=September 8, 2013 |website=[[NASAspaceflight.com]]}}</ref><!-- update: the rocket stages that entered orbit are now not derelict satellites as they have re-entered a long time ago; I looked up Celestrak database and wrote down the SATCAT numbers and decay dates of all catalogued objects from the 7 September 2013 launch-->
+
+{| class="wikitable"
+! Flight
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Outcome
+|-
+!1
+|September 7, 2013, 03:27
+|[[Mid-Atlantic Regional Spaceport|Wallops Island]], [[Mid-Atlantic Regional Spaceport#LP-0B|LP{{nbhyph}}0B]]
+|[[LADEE]]
+|[[Lunar transfer orbit|LTO]]
+|{{Success}}
+|}
+
+==References==
+{{Reflist}}
+{{Orbital Sciences Corporation|state=collapsed}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Minotaur (rocket family)]]

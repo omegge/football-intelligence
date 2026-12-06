@@ -1,0 +1,409 @@
+{{short description|Chinese orbital carrier rocket}}
+{{More citations needed|date=February 2025}}
+{{Use British English|date=March 2020}}
+{{Use dmy dates|date=March 2020}}
+{{Infobox rocket
+| image          = CZ-3C rendering.jpg
+| caption        = Rendering of Long March 3C
+
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[China Academy of Launch Vehicle Technology]]
+| country-origin = [[China]]
+
+| status         = Active
+
+| sites          = [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]] and [[Xichang Launch Area 3|LA-3]]
+| height         = {{plainlist|
+* '''3C:''' {{cvt|54.8|m}}<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/cz3c.htm|title=CZ-3C|first=Mark|last=Wade|publisher=Encyclopedia Astronautica|access-date=2008-04-26|url-status=dead |archive-url=https://web.archive.org/web/20080601181331/http://www.astronautix.com/lvs/cz3c.htm|archive-date=2008-06-01}}</ref>
+* '''3C/E:''' {{cvt|55.64|m}}<ref name="Long March 3C/E Tianlian 1D">{{Cite web|url=https://nextspaceflight.com/launches/details/2105|title=Long March 3C/E &#124; Tianlian 1D|access-date=21 January 2021|archive-date=28 January 2021|archive-url=https://web.archive.org/web/20210128041648/https://nextspaceflight.com/launches/details/2105|url-status=live}}</ref>
+}}
+| diameter       = {{cvt|3.35|m}}<ref name="EA"/>
+| mass           = {{cvt|345000|kg}}
+| stages         = 3
+| launches       = {{flatlist|
+* 20 <!-- UPDATE after each launch -->
+** '''3C:''' 12
+** '''3C/E:''' 8 <!--UPDATE after each launch -->
+}}
+| success        = {{flatlist|
+* 20 <!-- UPDATE after each launch -->
+** '''3C:''' 12
+** '''3C/E:''' 8 <!--UPDATE after each launch -->
+}}
+| first          = {{plainlist|
+* '''3C:''' 25 April 2008
+* '''3C/E:''' 23 October 2014
+}}
+| last           = {{plainlist|
+* '''3C:''' 1 February 2016 <!-- UPDATE after each launch -->
+* '''3C/E:''' 5 September 2025 <!-- UPDATE after each launch --> }}
+|payloads       = {{flatlist|[[Chang'e 2]], [[Chang'e 5-T1]]
+}}
+| capacities     = 
+  {{Infobox Rocket/Payload
+  | location     = [[Low Earth orbit|LEO]]
+  | kilos        = '''3C:''' {{cvt|8000|kg}}<ref>{{Cite web|url=https://nextspaceflight.com/launches/details/5165|title=Long March 3C &#124; Chang'e 2|access-date=21 January 2021|archive-date=3 February 2021|archive-url=https://web.archive.org/web/20210203220336/https://nextspaceflight.com/launches/details/5165|url-status=live}}</ref><br/>'''3C/E:''' {{cvt|8000|kg}}<ref name="Long March 3C/E Tianlian 1D" />
+  }}
+  {{Infobox Rocket/Payload
+  | location     = [[Geosynchronous transfer orbit|GTO]]
+  | kilos        = '''3C:''' {{cvt|3800|kg}}<ref name="CGWIC_User_Manual">{{cite web|url=http://www.cgwic.com/LaunchServices/Download/manual/LM-3A%20Series%20Launch%20Vehicles%20User%27s%20Manual%20Issue%202011.pdf|title=LM-3A Series Launch Vehicle User's Manual - Issue 2011|publisher=China Great Wall Industries Corporation|access-date=2015-08-09|archive-date=20 December 2016|archive-url=https://web.archive.org/web/20161220124025/http://www.cgwic.com/LaunchServices/Download/manual/LM-3A%20Series%20Launch%20Vehicles%20User%27s%20Manual%20Issue%202011.pdf|url-status=live}}</ref><ref name="GSP">{{cite web|url=http://space.skyrocket.de/doc_lau_det/cz-3c.htm|title=CZ-3C (Chang Zheng-3C)|author=Gunter Krebs|publisher=Gunter's Space Page|access-date=2008-04-26|archive-date=28 November 2016|archive-url=https://web.archive.org/web/20161128005847/http://space.skyrocket.de/doc_lau_det/cz-3c.htm|url-status=live}}</ref><br/>'''3C/E:''' {{cvt|3900|kg}}
+  }}
+  {{Infobox Rocket/Payload
+  | location     = [[Heliocentric orbit|HCO]]
+  | kilos        = {{cvt|2400|kg}}<ref name="CGWIC_User_Manual"/><ref name="GSP"/>
+  }}
+| family         = [[Long March rocket|Long March]]
+| stagedata      = {{Infobox rocket/stage
+| type           = booster
+| diff           = 3C
+| number         = 2
+| length         = {{cvt|15.33|m}}
+| diameter       = {{cvt|2.25|m}}
+| empty          = <!-- {{cvt|3200|kg}} -->
+| gross          = <!-- {{cvt|41000|kg}} -->
+| propmass       = {{cvt|37700|kg}}
+| engines        = 1 [[YF-20|YF-25]]
+| thrust         = {{cvt|740.4|kN}}
+| SI             = {{cvt|2556.2|m/s}}
+| burntime       = 127 seconds
+| fuel           = [[N2O4|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type           = booster
+| diff           = 3C/E
+| number         = 2
+| length         = {{cvt|16.1|m}}
+| diameter       = {{cvt|2.25|m}}
+| empty          = 
+| gross          = 
+| propmass       = {{cvt|41100|kg}}
+| engines        = 1 [[YF-20|YF-25]]
+| thrust         = {{cvt|740.4|kN}}
+| SI             = {{cvt|2556.2|m/s}}
+| burntime       = 140 seconds
+| fuel           = [[N2O4|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type           = stage
+| stageno        = First
+| diff           = 3C
+| length         = {{cvt|23.27|m}}
+| diameter       = {{cvt|3.35|m}}
+| empty          = <!-- {{cvt|9000|kg}} -->
+| gross          = <!-- {{cvt|179000|kg}} -->
+| propmass       = {{cvt|171800|kg}}
+| engines        = 4 [[YF-20|YF-21C]]
+| thrust         = {{cvt|2961.6|kN}}
+| SI             = {{cvt|2556.5|m/s}}
+| burntime       = 145 seconds
+| fuel           = [[N2O4|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type           = stage
+| stageno        = First
+| diff           = 3C/E
+| length         = {{cvt|24.76|m}}
+| diameter       = {{cvt|3.35|m}}
+| empty          = <!-- {{cvt|9000|kg}} -->
+| gross          = <!-- {{cvt|179000|kg}} -->
+| propmass       = {{cvt|186200|kg}}
+| engines        = 4 [[YF-20|YF-21C]]
+| thrust         = {{cvt|2961.6|kN}}
+| SI             = {{cvt|2556.5|m/s}}
+| burntime       = 158 seconds
+| fuel           = [[N2O4|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type           = stage
+| stageno        = Second
+| length         = {{cvt|12.92|m}}
+| diameter       = {{cvt|3.35|m}}
+| empty          = <!-- {{cvt|5000|kg}} -->
+| gross          = <!-- {{cvt|55000|kg}} -->
+| propmass       = {{cvt|49400|kg}}
+| engines        = 1 [[YF-20|YF-24E]] (YF-22E (Main)<br/>4 x YF-23C (Vernier))
+| thrust         = {{cvt|742|kN}} (Main)<br/>{{cvt|47.1|kN}} (Vernier)
+| SI             = {{cvt|2922.57|m/s}} (Main)<br/>{{cvt|2910.5|m/s}} (Vernier)
+| burntime       = 185 seconds
+| fuel           = [[N2O4|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type           = stage
+| stageno        = Third
+| length         = {{cvt|12.38|m}}
+| diameter       = {{cvt|3.0|m}}
+| empty          = <!-- {{cvt|2800|kg}} -->
+| gross          = <!-- {{cvt|21000|kg}} -->
+| propmass       = {{cvt|18200|kg}}
+| engines        = 2 × [[YF-75]]
+| thrust         = {{cvt|167.17|kN}}
+| SI             = {{cvt|4295|m/s}}
+| burntime       = 487 seconds
+| fuel           = [[LH2|LH<sub>2</sub>]] / [[LOX]]
+}}
+
+{{Infobox rocket/stage
+| type           = stage
+| stageno        = Fourth
+| diff           = optional
+| name           = [[YZ-1]]
+| engines        = 1 × [[YF-50]]D
+| thrust         = {{cvt|6.5|kN}}
+| SI             = {{cvt|315.5|isp}}
+| burntime       = 
+| fuel           = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+}}
+
+The '''Long March 3C''' ({{lang-zh|s=长征三号丙火箭|t=長征三號丙火箭|p=Chángzhēng Sānhào Bǐng Huǒjiàn}}), also known as the '''Changzheng 3C''', '''CZ-3C''' and '''LM-3C''', is a Chinese [[orbit]]al [[launch vehicle]]. It is launched from Launch Complex 2 and 3 at the [[Xichang Satellite Launch Center]] (XSLC). A three-stage rocket with two strap-on [[liquid rocket booster]]s, it is a member of the [[Long March 3 rocket family]], and was derived from the [[Long March 3B]]. It was designed to fill a gap in payload capacities between the [[Long March 3A]] and [[Long March 3B|3B]].
+
+== Launch statistics ==
+{{ #invoke:Chart | bar chart
+| height = 300
+| width = 800
+| stack = 1
+<!-- years 2008     2010                  2015                  2020                  2025  -->
+| group 1 =  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0: 0  <!-- Failure -->
+| group 2 =  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0: 0   <!-- Partial failiure -->
+| group 3 =  1:  1:    4:  1:  3:  0:  1:    1:  3:  0:  1:  1:    0:  1:  0:  0:  0:    2: 0   <!-- Success -->
+| group 4 =  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0: 0   <!-- Planned -->
+
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 2008 :: 2010 :: 2012:: 2014: : 2016:: 2018:: 2020 ::2022::2024:: 2026
+}}
+
+== Launches ==
+It made its maiden flight on 25 April 2008, at 15:35 [[Coordinated Universal Time|UTC]]. The payload for the first launch was the [[Tianlian I|Tianlian I-01]] [[Communications satellite|data relay communications satellite]]. The second carried the [[BeiDou|Compass-G2]] [[Satellite navigation|navigation satellite]] and was conducted on 14 April 2009. The third launch was made on 16 January 2010, with the [[BeiDou|Compass-G1]] satellite. The fourth carrying the [[BeiDou|Compass-G3]] navigation satellite was launched on 2 June 2010. On 1 October 2010, it successfully launched China's second lunar probe, [[Chang'e 2]].
+
+An enhanced version, named Long March 3C/E, debuted during the launch of [[Chang'e 5-T1]] on 23 October 2014.<ref>{{cite web|last1=Barbosa|first1=Rui C.|title=China launches lunar sample return test mission|url=http://www.nasaspaceflight.com/2014/10/china-lunar-sample-return-test-mission/|publisher=NASASpaceFlight.com|date=23 October 2014|access-date=10 August 2015|archive-date=23 October 2014|archive-url=https://web.archive.org/web/20141023233948/http://www.nasaspaceflight.com/2014/10/china-lunar-sample-return-test-mission/|url-status=live}}</ref> On 30 March 2015, the [[Yuanzheng]] [[Multistage rocket|upper stage]] was used on top of a Long March 3C launch vehicle for the first time.<ref>{{cite web|last1=Barbosa|first1=Rui C.|title=Long March 3C in secretive launch with new Upper Stage|url=http://www.nasaspaceflight.com/2015/03/long-march-3c-launch-new-upper-stage/|publisher=NASASpaceFlight.com|date=30 March 2015|access-date=10 August 2015|archive-date=2 April 2015|archive-url=https://web.archive.org/web/20150402104525/http://www.nasaspaceflight.com/2015/03/long-march-3c-launch-new-upper-stage/|url-status=live}}</ref>
+
+== List of launches ==
+{{main|List of Long March launches}}
+
+{| class="wikitable"
+! Flight number
+! Serial number
+! Date (UTC)
+! Launch site
+! Version
+! Payload
+! Orbit
+! Result
+|-
+| 1
+| Y1
+| 25 April 2008<br/>15:35
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C
+| [[Tianlian I|Tianlian I-01]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 2
+| Y3
+| 14 April 2009<br/>16:16
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C
+| [[BeiDou|Compass-G2]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 3
+| Y2
+| 16 January 2010<br />16:12
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C
+| [[BeiDou|Compass-G1]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 4
+| Y4
+| 2 June 2010<br/>15:53
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C
+| [[BeiDou|Compass-G3]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 5
+| Y7
+| 1 October 2010<br/>10:59
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C
+| [[Chang'e 2]]
+| [[Lunar transfer orbit|LTO]]
+| {{Success}}
+|-
+
+| 6
+| Y5
+| 31 October 2010<br/>16:26
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C
+| [[BeiDou|Compass-G4]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 7
+| Y8
+| 11 July 2011<br/>15:41
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C
+| [[Tianlian I|Tianlian I-02]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 8
+| Y6
+| 24 February 2012<br/>16:12
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C
+| [[BeiDou|Compass-G5]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 9
+| Y9
+| 25 July 2012<br/>15:43
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C
+| [[Tianlian I|Tianlian I-03]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 10
+| Y10
+| 25 October 2012<br/>15:33
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C
+| [[BeiDou|Compass-G6]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 11
+| Y12
+| 23 October 2014<br/>18:00
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C/E
+| [[Chang'e 5-T1]]
+| [[Lunar transfer orbit|LTO]]
+| {{Success}}
+|-
+
+| 12
+| Y11
+| 30 March 2015<br/>13:52
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C / [[Yuanzheng|YZ-1]]
+| [[BeiDou|BDS I1-S]]
+| [[Geosynchronous orbit|GSO]]
+| {{Success}}
+|-
+
+| 13
+| Y14
+| 1 February 2016<br/>07:29
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C / [[Yuanzheng|YZ-1]]
+| [[BeiDou|BDS M3-S]]
+| [[Medium Earth orbit|MEO]]
+| {{Success}}
+|-
+
+| 14
+| Y15
+| 12 June 2016<br/>15:30
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 3|LA-3]]
+| 3C/E
+| [[BeiDou|Compass-G7]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 15
+| Y13
+| 22 November 2016<br/>15:24
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C/E
+| [[Tianlian I|Tianlian I-04]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 16
+| Y17
+| 24 December 2018<br/>16:53
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 3|LA-3]]
+| 3C/E
+| [[Tongxin Jishu Shiyan|TJS-3]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 17
+| Y16
+| 17 May 2019<br/>15:48
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C/E
+| [[BeiDou|Compass-G8]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 18
+| Y18
+| 6 July 2021<br/>15:53
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C/E
+| [[Tianlian I|Tianlian I-05]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 19
+| Y19
+| 12 May 2025<br/>18:09
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 3|LA-3]]
+| 3C/E
+| [[Tongxin Jishu Shiyan|TJS-19]]
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 20
+| Y20<br/>(YZ-1 Y18)
+| 5 September 2025<br/>02:34
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3C/E + [[Yuanzheng|YZ-1]]
+| [[Shiyan (satellite)|Shiyan 29]]
+| [[Geosynchronous orbit|GSO]]
+| {{Success}}
+|-
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[List of Long March launches (2025-2029)]]
+
+== References ==
+{{Reflist|30em}}
+
+{{Long March rockets}}
+{{Expendable launch systems}}
+{{CLEP}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Vehicles introduced in 2008]]
+[[Category:Long stubs with short prose]]

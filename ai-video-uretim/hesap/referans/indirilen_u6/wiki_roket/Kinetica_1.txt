@@ -1,0 +1,363 @@
+{{Short description|Orbital launch vehicle by CAS Space}}
+{{Use dmy dates|date=May 2025}}
+{{Infobox rocket
+|name           = Kinetica 1
+|image          = Kinetica 1 Y3 launch.jpg
+|caption        = Kinetica 1 launching on its third flight in 2024.
+|manufacturer   = [[CAS Space]]
+|country-origin = [[China]]
+|height         = {{cvt|29.7|m}}
+|diameter       = {{cvt|2.65|m}}
+|mass           = {{cvt|135|tonnes|lb}}
+|stages         = 4
+|capacities     = {{Infobox rocket/payload
+  | location    = [[Low Earth orbit|LEO]]
+  | mass        = {{cvt|2000|kg}}
+}}
+{{Infobox rocket/payload
+  | location    = [[Sun-synchronous orbit|SSO]]
+  | mass        = {{cvt|1500|kg}}
+}}
+|function       = [[Orbit]]al [[launch vehicle]]
+|sites          = [[Jiuquan Satellite Launch Center]]<br />Sea Launch Platform
+|status         = Active
+|first          = 27 July 2022
+|last           = 1 December 2026
+|launches       = 17
+|success        = 16
+|fail           = 1
+|partial        = 0
+|stagedata={{Infobox rocket/stage
+  |type         = stage
+  |stageno      = First
+  |name         = SP70
+  |engines      = 1 [[solid-propellant rocket|solid]]
+  |thrust       = {{convert|2066.8|kN}}
+  |fuel         = Solid
+  }}
+
+  {{Infobox rocket/stage
+  |type         = stage
+  |stageno      = Second
+  |engines      = 1 solid
+  |thrust       = {{convert|1081.2|kN}}
+  |fuel         = Solid
+  }}
+
+  {{Infobox rocket/stage
+  |type         = stage
+  |stageno      = Third
+  |engines      = 1 solid
+  |thrust       = {{convert|439.3|kN}}
+  |fuel         = Solid
+  }}
+
+  {{Infobox rocket/stage
+  |type         = stage
+  |stageno      = Fourth
+  |engines      = 1 solid
+  |thrust       = {{convert|78|kN}}
+  |fuel         = Solid
+  }}
+}}
+'''Kinetica 1''' ({{zh|s=力箭一号|p=Lìjiàn yī hào|l=Powerful Rocket-1}}, also known as '''Lijian-1''', ''LJ-1'') is a Chinese [[Small-lift launch vehicle|small-lift]] [[orbit]]al [[launch vehicle]] developed by [[CAS Space]].<ref>{{cite web |date=13 February 2023 |title=Introducing Kinetica, a launch vehicle series for a shared space age |url=http://en.cas-space.com/index/index/newsDetail?id=29 |website=cas-space.com |publisher=[[CAS Space]] |access-date=2023-03-01}}</ref><ref>{{cite magazine |last=Jones |first=Andrew |date=3 January 2022 |title=China aims to complete space station in another huge year in space |url=https://spacenews.com/china-aims-to-complete-space-station-in-another-huge-year-in-space/ |magazine=[[SpaceNews]] |access-date=2025-05-23}}</ref>
+
+== Design ==
+Kinetica 1 is {{cvt|30|m}} tall, {{cvt|2.65|m}} in diameter and weighs {{cvt|135|t}}. It consists of four solid-fuel stages. It is capable of lifting {{cvt|1.5|t}} to a {{cvt|500|km}} [[Sun-synchronous orbit]] (SSO) or {{cvt|2|t}} to [[low Earth orbit]] (LEO).<ref>{{cite web |title=力箭一号运载火箭 |url=http://www.cas-space.com/product?t=1 |website=cas-space.com |language=zh |publisher=[[CAS Space]] |access-date=2022-07-25}}</ref><ref>{{cite magazine |last=Jones |first=Andrew |date=6 April 2021 |title=Guangzhou moves to establish Chinese commercial space cluster |url=https://spacenews.com/guangzhou-moves-to-establish-chinese-commercial-space-cluster/ |magazine=[[SpaceNews]] |access-date=2025-05-23}}</ref>
+
+== History ==
+CAS Space conducted ground tests for the four-stage Kinetica 1 in November 2021.<ref>{{cite magazine |last=Jones |first=Andrew |date=18 March 2022 |title=China is developing new solid rockets to boost overall space capabilities |url=https://spacenews.com/china-is-developing-new-solid-rockets-to-boost-overall-space-capabilities/ |magazine=[[SpaceNews]] |access-date=2025-05-23}}</ref> Its [[maiden flight]] was conducted from the [[Jiuquan Satellite Launch Center]] (JSLC) on 27 July 2022, sending 6 satellites into SSO.<ref>{{cite web |editor-last=Zhao |editor-first=Yang |date=27 July 2022 |title=一箭6星！力箭一号运载火箭首飞成功 |url=http://www.news.cn/politics/2022-07/27/c_1128867572.htm |website=news.cn |language=zh |publisher=[[Xinhuanet]] |access-date=2025-05-23}}</ref>
+
+== Launch statistics ==
+=== Launch outcomes ===
+
+{{#invoke:Chart | bar chart
+| height = 200
+| width = 600
+| stack = 1
+<!--        22  23  24  25    26  27  28  -->
+| group 1 =  0:  0:  1:  0:   0:  0:  0 <!-- failed -->
+| group 2 =  0:  0:  0:  0:   0:  0:  0 <!-- Partial fail -->
+| group 3 =  1:  1:  3:  5:   6:  0:  0 <!-- Success -->
+| group 4 =  0:  0:  0:  0:   0:  0:  0 <!-- Planned -->
+
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 2022 : 2023 : 2024 : 2025 : 2026 : 2027 : 2028
+| y tick marks = 6  <!-- adjust to avoid long decimal fractions on y axis -->
+}}
+
+== Launches ==
+{| class="wikitable"
+! Flight number
+! Serial number
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Result
+! Note
+
+|-
+!1
+|Y1
+|27 July 2022<br />04:12
+|LS-130, [[Jiuquan Satellite Launch Center|JSLC]]
+|SATech 01<br />Dianci Zuzhuang Shiyan × 2<br />GNSS-R<br />Jinan-1<br />Nanyue Science Satellite
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|Maiden flight of Kinetica 1
+
+|-
+!2
+|Y2
+|7 June 2023<br />04:10
+|LS-130, JSLC
+|[[Shiyan (satellite)|Shiyan 24A/B]]<br />Fucheng-1<br />Xi'an Hangtou-8<br />CXPD (X Shexian Pianzheng Lifang)<br />Tianyi 26<br />''20 undisclosed satellites''
+|SSO
+|{{Success}}
+|
+
+|-
+!3
+|Y3
+|23 January 2024<br />04:03
+|LS-130, JSLC
+|Taijing-1-03<br />Taijing-2-02<br />Taijing-2-04<br />Taijing-3-02<br />Taijing-4-03
+|SSO
+|{{Success}}
+|
+
+|-
+!4
+|Y4
+|24 September 2024<br />23:33
+|LS-130, JSLC
+|Zhongke-01/02<br />Jilin-1 SAR-01A<br />Yunyao-21/22
+|SSO
+|{{Success}}
+|
+
+|-
+!5
+|Y5
+|11 November 2024<br />04:03
+|LS-130, JSLC
+|[[Shiyan (satellite)|Shiyan-26 A, B, C]]<br />[[Jilin-1#High-resolution satellites|Jilin-1 Gaofen-05B]]<br />[[Jilin-1#Other satellites|Jilin-1 Pingtai-02A 03]]<br />Yunyao-1 31-36<br />Xiguang-1 04, 05<br />OmanSat 1<br />[[Tianyan (satellite)|Tianyan-24]]
+|SSO
+|{{Success}}
+|
+
+|-
+!6
+|Y6
+|27 December 2024<br />01:03
+|LS-130, JSLC
+|Dier-3 (B300-L01)<br />Yunyao-1 × 6<br />Yinglong 1<br />Yangwang 2<br />Yixian A<br />CASAA-Sat
+|SSO
+|{{Failure}}
+|Third stage instability.<ref>{{cite web |last=Mansfield |first=Simon |date=28 December 2024 |title=Launch of China's Lijian 1 Y6 commercial rocket ends in failure |url=https://www.spacedaily.com/reports/Launch_of_Chinas_Lijian_1_Y6_commercial_rocket_ends_in_failure_999.html |website=Space Daily |access-date=2025-05-23}}</ref>
+
+|-
+!7
+|Y7
+|21 May 2025<br />04:05
+|LS-130, JSLC
+|Taijing-3 04<br />Taijing-4 02A<br />Xingrui-11<br />Xingjiyuan-1<br />Lifangti-108 001<br />Xiguang-1 02 (Tanli)
+|SSO
+|{{Success}}
+|
+|-
+!8
+|Y10
+|19 August 2025<br/>07:33<ref name="XH-19082025" />
+|LS-130, JSLC
+|AIRSAT 05 (Hashiao-2/Zhongke-05)<br/>Duogongneng Shiyan 2-01<br/>Duogongneng Shiyan 2-02<br/>Duogongneng Shiyan 2-03 (Tiantuo 6)<br/>Tianyan-26 (Henan Ligong-2)<br/>Thumbsat-1<br/>Thumbsat-2<br/>
+|SSO
+|{{Success}}
+| <ref name="XH-19082025">{{cite web |last1=李 |first1=国利 |last2=王 |first2= 晨宇 |date=19 August 2025 |title=一箭七星！力箭一号遥十运载火箭发射成功 |url=http://www.news.cn/tech/20250819/02ac1f6c8ca24c68a4a8fd4960a40329/c.html |website=XinhuaNet.com |access-date=19 August 2025}}</ref>
+|-
+!9
+|Y8
+|19 October 2025<br/>03:33<ref name = "XH-19102025" />
+|LS-130, JSLC
+|PRSC-HS1<br/>AIRSAT-03 (Zhongke 03)<br/>AIRSAT-04 (Zhongke 04)<ref name="XH-19102025" />
+|SSO
+|{{Success}}
+|
+|-
+!10
+|Y9
+|9 November 2025<br/>03:32
+|LS-130, JSLC
+|Chutian-2 01<br/>Chutian-2 02 
+|SSO
+|{{Success}}
+| 
+|-
+!11
+|Y11<ref name=here>{{cite web |url=https://x.com/cas_space/status/1980060556372398568?t=5H9Gy3l7yJ5pAeOhlfjzdQ&s=19 |title=Here comes the mission recap video (some people seem to have already posted it on X). Mission Y9 is scheduled for early November, followed by Mission Y11 and Y12. |work=X (Previously Twitter) |access-date=1 October 2025}}</ref>
+|10 December 2025<br/>04:03
+|LS-130, JSLC
+|Satellite 813 (United Arab Emirates)<br/>Jilin-1 Gaofen 07B-01/07C-01/07D-01<br/>Dongpo-15<br/>Yixing-2 09<br/>Yixian-A<br/>SPNEX (Egypt)<br/>Slipper2Sat (Nepal)
+|SSO
+|{{Success}}
+| Payload deployment was reported as not being coordinated with other satellite operators, leading to a near-collision with a [[Starlink]] satellite.<ref>{{cite news |last1=Wall |first1=Mike |title=Spacecraft from Chinese launch nearly slammed into Starlink satellite, SpaceX says |url=https://www.space.com/space-exploration/satellites/spacecraft-from-chinese-launch-nearly-slammed-into-starlink-satellite-spacex-says |access-date=1 April 2026 |publisher=Space.com |date=13 December 2025}}</ref>
+|-
+!12
+|Y12
+|14 April 2026<br/>04:03<ref name = "XH-14042026" />
+|LS-130, JSLC
+|Jilin-1 Gaofen 07 A02 x 8
+|SSO
+|{{Success}}
+|
+|-
+!13
+|Y13
+|15 May 2026<br/>04:33<ref name = "XH-15052026" />
+|LS-130, JSLC
+|{{plainlist|
+* Taijing-3 05A 
+* Taijing-3 05B 
+* Tianyi 50 
+* Tianyan 27 
+* Jilin-1 Gaofen 05D55 
+}}
+|SSO
+|{{Success}}
+|
+|-
+!14
+|Y14
+|15 June 2026<br/>03:44<ref name = "XH-15062026" />
+|LS-130, JSLC
+|{{plainlist|
+* Jilin-1 Gaofen-04D 01-02
+* Jilin-1 Gaofen-05D 01-02
+* Jilin-1 Gaofen-07C 04
+* Jilin-1 Gaofen-07D 02-04
+}}
+|SSO
+|{{Success}}
+|
+|-
+!15
+|Y15
+|23 July 2026<br/>23:33
+|LS-130, JSLC
+|5 Satellites
+|SSO
+|{{Success}}
+|
+|-
+!16
+|Y18
+|20 September 2026<br/>04:03<ref name = "XH-20092026" />
+|LS-130, JSLC
+|QinLing 01, 02 + 7 other Satellites
+|SSO
+|{{Success}}
+|
+|-
+!17
+|Y17
+|1 December 2026<br/>01:49<ref name = "CHN-01122026" />
+|Special converted barge (Dong Fang Hang Tian Gang) in the<br/>South China Sea (off the coast of Guangdong)
+|Tiangang Xitong Group 01 (A, B, C)
+|SSO
+|{{Success}}
+|First sea launch of Kinetica 1.
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[Comparison of orbital launcher families]]
+* [[Comparison of orbital launch systems]]
+* [[Expendable launch system]]
+* [[Lists of rockets]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name = "XH-19102025">{{cite web
+| last1=李
+| first1=国利
+| last2=王
+| first2=晨宇
+| url=http://www.news.cn/tech/20251019/77ab29cd94d24c8c8f568104926d7939/c.html
+| title=一箭三星！力箭一号遥八运载火箭发射成功
+| publisher=XINHUAnet.com
+| date=19 October 2025
+| access-date=19 October 2025}}
+</ref>
+
+<ref name = "XH-14042026">{{cite web
+| last1=李
+| first1=国利
+| last2=王
+| first2=晨宇
+| url=https://www.news.cn/tech/20260414/2ac0cb963ff44e049f44b24069a6cdc0/c.html
+| title=一箭八星！我国成功发射吉星高分07A02星等卫星
+| publisher=XINHUAnet.com
+| date=14 April 2026
+| access-date=14 April 2026}}
+</ref>
+
+<ref name = "XH-15052026">{{cite web
+| last1=李
+| first1=国利
+| last2=王
+| first2=晨宇
+| url=https://www.news.cn/tech/20260515/ca33174d6001436381e39d7da94729ca/c.html
+| title=我国成功发射泰景三号05A星等5颗卫星 
+| publisher=XINHUAnet.com
+| date=15 May 2026
+| access-date=15 May 2026}}
+</ref>
+
+<ref name = "XH-15062026">{{cite web
+| last1=李
+| first1=国利
+| last2=李
+| first2=欣媛
+| url=https://www.news.cn/tech/20260615/c9b9b4fc56c544ba8928432b7d6722cf/c.html
+| title=一箭8星！我国成功发射吉星高分07C04星等8颗卫星
+| publisher=XINHUAnet.com
+| date=15 June 2026
+| access-date=15 June 2026}}
+</ref>
+
+<ref name = "XH-20092026">{{cite web
+| last1=李
+| first1=国利
+| last2=张
+| first2=艳
+| url=https://www.news.cn/20260920/f6b2bf90cd574f8c98675ab8a27ccbf9/c.html
+| title=我国成功发射秦岭卫星01、02星等9颗卫星
+| publisher=XINHUAnet.com
+| date=20 September 2026
+| access-date=20 September 2026}}
+</ref>
+
+<ref name = "CHN-01122026">{{cite web
+| last1=马
+| first1=帅莎
+| last2=李
+| first2=宸
+| url=https://www.chinanews.com.cn/gn/2026/12-01/10740441.shtml
+| title=我国成功发射天罡系统01组卫星
+| publisher=Chinanews.com.cn
+| date=1 December 2026
+| access-date=1 December 2026}}
+</ref>
+
+}}
+
+{{Orbital launch systems}}
+{{Chinese launch systems}}
+
+[[Category:Solid-fuel rockets]]
+[[Category:Space launch vehicles of China]]
+[[Category:Vehicles introduced in 2022]]
