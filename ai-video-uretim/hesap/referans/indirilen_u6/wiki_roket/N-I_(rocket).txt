@@ -1,0 +1,187 @@
+{{Short description|Booster}}
+{{about|the Japanese rocket|the Soviet rocket|N1 (rocket)}}
+{{Use dmy dates|date=October 2020}}
+{{Infobox Rocket
+|name = N-I
+|image=N-I.svg
+|upright = 0.25
+|caption = The N-I rocket<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/delta.htm|title=Delta|first=Mark|last=Wade|publisher=[[Encyclopedia Astronautica]]|access-date=3 September 2008|url-status=dead|archive-url=https://web.archive.org/web/20130817180906/http://astronautix.com/lvs/delta.htm|archive-date=17 August 2013|df=dmy-all}}</ref>
+|function       = [[Small-lift launch vehicle]]
+|manufacturer   = [[McDonnell Douglas]] (design)<br>[[Mitsubishi Heavy Industries]] (production)
+|country-origin = United States (design)<br>Japan (production)
+|height       = {{cvt|34|m|ft}}<ref name="EA" />
+|diameter     = {{cvt|2.44|m|ft}}
+|mass         = {{cvt|131330|kg|lb}}<ref name="EA" />
+|stages       = 2 or 3
+|capacities = 
+{{Infobox Rocket/Payload
+|location = [[Low Earth orbit|LEO]]
+|kilos    = {{cvt|1200|kg|lb}}<ref name="EA" />
+}}
+{{Infobox Rocket/Payload
+|location = [[Geosynchronous transfer orbit|GTO]]
+|kilos    = {{cvt|360|kg|lb}}<ref name="EA" />
+}}
+|family        = [[Delta (rocket family)|Delta]]
+|derived_from  = 
+|derivatives   = [[N-II (rocket)|N-II]]
+|comparable    = 
+|status        = Retired
+|sites         = [[Tanegashima Space Center|Tanegashima]], [[Osaki Launch Complex|Osaki]]
+|launches      = 7
+|success       = 6
+|first         = 9 September 1975
+|last          = 3 September 1982
+|stagedata    = {{Infobox rocket/stage
+  |type       = booster
+  |name       = [[Castor (rocket)|Castor 2]]
+  |number     = 3<ref name="JAXA-archive">{{cite web|url=http://jda.jaxa.jp/jda/p1_e.php|title=JAXA Digital Archives|publisher=Japan Aerospace Exploration Agency|access-date=1 October 2009|url-status=dead|archive-url=https://web.archive.org/web/20090909144812/http://jda.jaxa.jp/jda/p1_e.php|archive-date=9 September 2009}}</ref>
+  |solid      = yes
+  |thrust     = {{cvt|258.9|kN}} each
+  |total      = {{cvt|776.7|kN}}
+  |SI         = {{cvt|262|isp}}
+  |burntime   = 37 seconds
+  |fuel       = [[Solid rocket|Solid]]
+  }}{{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = First
+  |name       = [[Thor (rocket)|Thor-ELT]]
+  |engines    = 1{{nnbsp}}×{{nnbsp}}[[MB-3-3]]
+  |thrust     = {{cvt|866.7|kN}}
+  |SI         = {{cvt|290|isp}}
+  |burntime   = 270 seconds
+  |fuel       = [[RP-1]]{{nnbsp}}/{{nnbsp}}[[LOX]]
+  }}{{Infobox Rocket/Stage
+|type       = stage
+|name       =
+|stageno    = Second
+|engines    = 1{{nnbsp}}×{{nnbsp}}[[LE-3]]
+|thrust     = {{cvt|52.9|kN}}
+|SI         = {{cvt|290|isp}}
+|burntime   = 246 seconds
+|fuel       = {{Chem2|N2O4|link=Dinitrogen tetroxide}}{{nnbsp}}/{{nnbsp}}[[Aerozine 50|A-50]]
+}}
+{{Infobox Rocket/Stage
+|type       = stage
+|name       = [[Star-37N]]
+|stageno    = Third
+|diff       = optional
+|solid      = yes
+|thrust     = {{cvt|45|kN}}
+|SI         = {{cvt|290|isp}}
+|burntime   = 42 seconds
+|fuel       = [[solid rocket|Solid]]
+}}
+|fail=1}}
+
+The '''N-I''' or '''N-1''' was a derivative of the American [[Thor-Delta]] rocket produced under license in Japan. The "N" stood for "Nippon" (Japan). The vehicle used a [[Thor (rocket)|Long Tank Thor]] first stage derived from the [[PGM-17 Thor]] intermediate-range ballistic missile, a [[Mitsubishi Heavy Industries]]-designed [[LE-3]] engine on the second stage,<ref>{{cite web|url=https://www.jstage.jst.go.jp/article/jjsass1969/32/362/32_362_127/_pdf/-char/ja|title=N-Iロケット開発の歩み|publisher=NASDA|access-date=10 February 2011|last=Takenaka|first=Yukihiko|language=ja|trans-title=The Development History of the N-I Rocket}}</ref><ref name="MHInagoya">{{cite web|url=http://202.228.55.2/ngpsw/introduction/history/index.html|title=三菱重工 名古屋誘導推進システム製作所 事業所紹介 沿革|publisher=Mitsubishi Heavy Industries|access-date=10 February 2011|url-status=dead|archive-url=https://web.archive.org/web/20110704102309/http://202.228.55.2/ngpsw/introduction/history/index.html|archive-date=4 July 2011|language=ja|trans-title=Mitsubishi Heavy Industries, Ltd. — Nagoya Guidance & Propulsion Systems Works: Site Overview — History}}</ref><ref>{{cite web|url=http://www.mext.go.jp/b_menu/hakusho/html/hpaa198201/hpaa198201_2_030.html|title=第1部 創造性豊かな科学技術を求めて 第2章 自主技術開発への展開 第3節 先導的・基盤的科学技術分野における自主技術開発の展開 2.宇宙開発|publisher=Ministry of Education, Culture, Sports, Science and Technology|access-date=10 February 2011|archive-url=https://web.archive.org/web/20080615025750/http://www.mext.go.jp/b_menu/hakusho/html/hpaa198201/hpaa198201_2_030.html|archive-date=15 June 2008|url-status=dead|language=ja|trans-title=Part 1: In Pursuit of Creative Science and Technology — Chapter 2: Advancing Independent Technology Development — Section 3: The Development of Independent Technology in Leading and Fundamental Scientific and Technological Fields — 2. Space Development}}</ref> and three [[Castor (rocket)|Castor 2]] solid rocket motors. An optional third stage, the [[Star-37|Star-37N]] solid motor, was used on three of the seven launches.
+
+Seven N-I rockets were launched between 1975 and 1982, after which the vehicle was replaced by the [[N-II (rocket)|N-II]]. Six launches were successful. The fifth flight failed after the payload and third stage collided shortly after separation.
+
+On 29 February 1976, the second N-I launch conducted the only orbital launch on a leap day, as of February 2024.<ref name="x">{{cite web|url=https://www.space.com/32093-space-station-leap-day-spaceflight-history.html|title=Space Station Command Change Is One Giant Leap (Day) for Space History|first=Robert|last=Pearlman|date=29 February 2016 |access-date=2 November 2017|website=[[Space.com]]}}</ref>
+
+==Launch history==
+[[File:Rocket-Namba.jpg|thumb|upright|Mock up of N-1]]
+{{sticky-header}}
+{| class="wikitable sticky-header"
+! scope="col" | Flight
+! scope="col" | Date ([[Coordinated Universal Time|UTC]])
+! scope="col" | Launch site
+! scope="col" | Payload<ref>{{Cite web |title=N-I Launch Vehicle |url=https://global.jaxa.jp/projects/rockets/n1/ |access-date=2024-02-18 |website=JAXA {{!}} Japan Aerospace Exploration Agency }}</ref>
+! scope="col" | Payload mass
+! scope="col" | Orbit
+! scope="col" | Outcome
+|-
+! rowspan="2" | F1
+| 9 September 1975<br>05:30<ref name="JSR">{{cite web|url=http://planet4589.org/space/lvdb/launch/Thor|title=Thor|first=Jonathan|last=McDowell|work=Orbital and Suborbital Launch Database|publisher=[[Jonathan's Space Report]]|access-date=31 August 2008|archive-date=1 August 2020|archive-url=https://web.archive.org/web/20200801135201/http://planet4589.org/space/lvdb/launch/Thor|url-status=dead}}</ref>
+| [[Tanegashima Space Center|Tanegashima]], [[Osaki Launch Complex|Osaki]]
+| ETS-I
+| {{cvt|82.5|kg}}<ref name=":0">{{Cite web |title=Engineering Test Satellite I "KIKU-1" (ETS-I) |url=https://global.jaxa.jp/projects/sat/ets1/ |access-date=2024-02-18 |website=JAXA {{!}} Japan Aerospace Exploration Agency }}</ref>
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| colspan="6" |ETS-I (Engineering Test Satellite I, nicknamed Kiku-1) was the first satellite launched by the [[National Space Development Agency of Japan|NASDA]]. It had the objective of acquiring information on N-series launch vehicles, orbit injection, and tracking and control.<ref name=":0" /> It ceased operations on 28 April 1982.
+|-
+! rowspan="2" | F2
+| 29 February 1976<br>03:30<ref name="JSR" />
+| [[Tanegashima Space Center|Tanegashima]], [[Osaki Launch Complex|Osaki]]
+| ISS
+| {{cvt|139|kg}}<ref name=":1">{{Cite web |title=Ionosphere Sounding Satellite "UME" (ISS) |url=https://global.jaxa.jp/projects/sat/iss/ |access-date=2024-02-18 |website=JAXA {{!}} Japan Aerospace Exploration Agency }}</ref>
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| colspan="6" |ISS (Ionosphere Sounding Satellite, nicknamed UME) was used to monitor radio waves in the ionosphere and forecast conditions for shortwave communications.<ref name=":1" /> A power supply issue caused Ume to stop functioning one month after launch.<ref>{{Cite web |title=ISS a, b (Ume 1, 2) |url=https://space.skyrocket.de/doc_sdat/iss-a.htm |access-date=2024-02-18 |website=Gunter's Space Page |language=en}}</ref>
+|-
+! rowspan=2 | F3
+| 23 February 1977<br>08:50<ref name="JSR" />
+| [[Tanegashima Space Center|Tanegashima]], [[Osaki Launch Complex|Osaki]]
+| ETS-II
+| {{cvt|130|kg}}<ref name=":2">{{Cite web |title=Engineering Test Satellite II "KIKU-2" (ETS-II) |url=https://global.jaxa.jp/projects/sat/ets2/ |access-date=2024-02-18 |website=JAXA {{!}} Japan Aerospace Exploration Agency }}</ref>
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+| colspan="6" |3rd stage used. ETS-II (Engineering Test Satellite II, nicknamed Kiku-2) was NASDA's first satellite launched to GEO.<ref name=":2" /> It was intended to gather data on geostationary satellite launch, tracking, control, orbit maintenance, and attitude control as well as carrying out experiments on communications equipment. Kiku-2 ceased operations on 10 December 1990, leaving GEO.
+|-
+! rowspan="2" | F4
+| 16 February 1978<br>04:00<ref name="JSR" />
+| [[Tanegashima Space Center|Tanegashima]], [[Osaki Launch Complex|Osaki]]
+| ISS-b
+| {{cvt|141|kg}}<ref name=":1" />
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| colspan="6" |ISS-b (Ionosphere Sounding Satellite b, nicknamed UME-2) had similar goals to the original UME satellite, but was much more successful in carrying them out. While it was originally intended to gather data for only a year and a half, UME-2 ceased operations on 23 February 1983.
+|-
+! rowspan=2 | F5
+| 6 February 1979<br>08:46<ref name="JSR" />
+| [[Tanegashima Space Center|Tanegashima]], [[Osaki Launch Complex|Osaki]]
+| ECS
+| {{cvt|130|kg}}<ref name=":3">{{Cite web |title=Experimental Communications Satellites "Ayame" (ECS) |url=https://global.jaxa.jp/projects/sat/ecs/ |access-date=2024-02-18 |website=JAXA {{!}} Japan Aerospace Exploration Agency }}</ref>
+| [[Geosynchronous transfer orbit|GTO]]
+| {{failure}}
+|-
+| colspan="6" |3rd stage used. ECS (Experimental Communications Satellite, nicknamed Ayame). Satellite and third stage collided shortly after separation.<ref name=":3" /> The satellite had the intention of conducting millimeter wave experiments.
+|-
+! rowspan=2 | F6
+| 22 February 1980<br>08:35<ref name="JSR" />
+| [[Tanegashima Space Center|Tanegashima]], [[Osaki Launch Complex|Osaki]]
+| ECS-b
+| {{cvt|130|kg}}<ref name=":3" />
+| [[Geosynchronous transfer orbit|GTO]]
+| {{Success}}
+|-
+| colspan="6" |3rd stage used. ECS-b (Experimental Communications Satellite b, nicknamed Ayame-2). Repeat of the ECS mission. Satellite stopped transmitting shortly after separation.
+|-
+! rowspan="2" | F9{{efn|Flights 7 and 8 used the N-II rocket}}
+| 3 September 1982<br>05:00<ref name="JSR" />
+| [[Tanegashima Space Center|Tanegashima]], [[Osaki Launch Complex|Osaki]]
+| ETS-III
+| {{cvt|385|kg}}<ref name=":4">{{Cite web |title=Engineering Test Satellite III "KIKU-4" (ETS-III) |url=https://global.jaxa.jp/projects/sat/ets3/ |access-date=2024-02-18 |website=JAXA {{!}} Japan Aerospace Exploration Agency }}</ref>
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| colspan="6" |ETS-III (Engineering Test Satellite III, nicknamed Kiku-4) was developed to acquire data on designing earth observation satellites with high power requirements.<ref name=":4" /> ETS-III completed testing of three-axis attitude control, deployable solar panels, movable heat control, and ion engine operation. On 8 April 1985, the satellite ran out of fuel and ceased operation.
+|}
+{{notelist}}
+
+==See also==
+* [[Comparison of orbital launchers families]]
+*[[Delta rocket]]
+*[[H-I]]
+*[[H-II]]
+*[[H-IIA]]
+*[[N-II (rocket)]]
+*[[PGM-17 Thor]]
+
+==References==
+{{reflist|colwidth=30em}}
+
+{{Mitsubishi Heavy Industries}}
+{{Expendable launch systems}}
+{{Japanese launch systems}}
+{{Thor and Delta rockets}}
+
+[[Category:Mitsubishi Heavy Industries space launch vehicles]]
+[[Category:Thor (rocket family)]]
+[[Category:Vehicles introduced in 1975]]
+[[Category:Japan–United States relations]]

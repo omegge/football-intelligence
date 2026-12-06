@@ -1,0 +1,98 @@
+{{Short description|Russian rocket}}
+{{more citations needed|date=August 2014}}
+{{Use British English|date=March 2020}}
+{{Use dmy dates|date=March 2020}}
+{{Infobox rocket
+|name = Voskhod (R-7 11A57)
+|image = Voskhod Rocket.png
+|caption = Voskhod rocket
+|upright = 0.4
+|function = [[Medium-lift launch vehicle]]
+|manufacturer = [[OKB-1]]
+|country-origin = [[Soviet Union]]
+|height = {{cvt|30.84|m}}
+|diameter = {{cvt|2.99|m|ft}}
+|mass = {{cvt|298400|kg}}
+|stages = 3
+|capacities = {{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |kilos    = {{cvt|5900|kg}}
+  }}
+|family = [[R-7 (rocket family)|R-7]]
+|status = Retired
+|sites = {{Indented plainlist|
+* [[Baikonur Cosmodrome|Baikonur]], Sites [[Gagarin's Start|1/5]] & [[Baikonur Cosmodrome Site 31|31/6]]
+* [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 41|Site 41/1]]
+}}
+|first = 16 November 1963
+|last = 29 June 1976
+|launches = 300
+|success = 287
+|fail = 13
+|payloads = [[Voskhod spacecraft]]<br/>[[Zenit (satellite)]]
+|stagedata = {{Infobox rocket/stage
+  | type          = booster
+  | diff          = First stage
+  | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.}}
+  | number        = 4
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-107]]
+  | thrust        = {{cvt|995.4|kN}}
+  | total         = {{cvt|{{#expr:995.4*4}}|kN}}
+  | SI            = {{cvt|257|isp}}
+  | burntime      = 119 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox rocket/stage
+  | stageno       = Second
+  | type          = stage
+  | diff          = core
+  | name          = Block A
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-108]]
+  | thrust        = {{cvt|941|kN}}
+  | SI            = {{cvt|248|isp}}
+  | burntime      = 301 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox rocket/stage
+  | stageno       = Third
+  | type          = stage
+  | name          = Block I{{efn|This is a transliteration of the tenth letter of the Cyrillic alphabet (И), which also carries the numerical value 10 in [[Cyrillic numerals]]. A [[sense-for-sense translation]] would use a [[Roman numeral]], 'Block X'.}}
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-0107]]
+  | thrust        = {{cvt|294|kN}}
+  | SI            = {{cvt|330|isp}}
+  | burntime      = 240 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+}}
+[[File:Voskhod Rocket.stl|thumb|Interactive 3D model of the Voskhod rocket]] 
+
+'''Voskhod''' ({{langx|ru|Восход|4=ascent/dawn}}, [[Main Missile and Artillery Directorate|GRAU]] index: '''11A57''', [[Sheldon names|Sheldon]]: '''A-2''', [[NATO reporting name#US Department of Defense variations|DoD]]: '''SL-4''')<ref>{{Cite web |title=Western Designations of Soviet/Russian and Chinese Military Aircraft and Missiles |url=https://www.designation-systems.net/non-us/wdrc.html |access-date=2026-07-30 |website=www.designation-systems.net}}</ref> was Soviet [[medium-lift launch vehicle]], a derivative of the [[R-7 Semyorka|R-7]], an [[ICBM]]. The Voskhod rocket was designed for the [[human spaceflight]] [[Voskhod programme|programme]] but later used for launching [[Zenit (satellite)|Zenit]] [[reconnaissance satellite]]s.<ref>{{cite book|last1=Barensky|first1=C. Lardier, Stefan|title=The Soyuz launch vehicle the two lives of an engineering triumph|date=2013|publisher=Springer|location=New York|isbn=978-1-4614-5459-5|page=160|url=https://books.google.com/books?id=CWRIAAAAQBAJ&pg=PA160}}</ref><ref>{{cite book|last1=Hall |first1=Rex|last2=Shayler|first2=David J.|title=The rocket men: Vostok & Voskhod, the first Soviet manned spaceflights|date=2001|publisher=Springer [u.a.]|location=London [u.a.]|isbn=978-1-85233-391-1 |page=226|url=https://books.google.com/books?id=zndYLKa26wAC&pg=PA226}}</ref> It was essentially an 8K78/8K78M minus the Blok L stage and spec-wise was a halfway between the two boosters, with the former's older, lower-spec engines and the latter's improved Blok I design. Its first flight was on 16 November 1963 when it successfully launched a Zenit satellite from LC-1/5 at Baikonur. Boosters used in the Voskhod program had a man-rated version of the RD-0107 engine; this version was known as the RD-0108.<ref>{{cite web|last1=Kruse|first1=Richard|title=Historic Spacecraft - Soviet and Russian Rockets|url=http://historicspacecraft.com/Rockets_Russian.html#Voskhod|website=HistoricSpacecraft.com|publisher=Historic Spacecraft|access-date=19 July 2014}}</ref>
+
+Starting in 1966, the 11A57 adopted the standardized 11A511 core with the more powerful 8D74M first stage engines, however the Blok I stage continued using the RD-0107 engine rather than the RD-0110. Around 300 were flown from Baikonur and Plesetsk through 1976, almost all of them used to launch Zenit reconnaissance satellites (one exception was the Intercosmos 6 satellite in 1973).
+
+The newer 11A511U core had been introduced in 1973, but the existing stock of 11A57s took another three years to use up.
+
+The rocket had a streak of 86 consecutive successful launches between 11 September 1967 and 9 July 1970.
+
+== See also ==
+* [[Voskhod programme]]
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+{{R-7 rockets}}
+
+[[Category:1963 in spaceflight]]
+[[Category:1964 in spaceflight]]
+[[Category:1965 in spaceflight]]
+[[Category:1973 in spaceflight]]
+[[Category:1974 in spaceflight]]
+[[Category:Voskhod programme]]
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:R-7 (rocket family)]]
+[[Category:Vehicles introduced in 1963]]

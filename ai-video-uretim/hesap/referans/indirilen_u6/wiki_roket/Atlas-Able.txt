@@ -1,0 +1,130 @@
+{{Short description|American expendable launch system}}
+{{Infobox rocket
+|name = Atlas-Able
+|image = Atlas-D Able - Pioneer P-3.jpg
+|caption = The Atlas-D Able rocket carrying [[Pioneer P-3]], sitting on Cape Canaveral's Launch Complex 14.
+|manufacturer = Convair Division of [[General Dynamics]]
+|country-origin = United States
+|status = Retired
+|sites = [[Cape Canaveral Air Force Station Launch Complex 12|LC-12]], [[Cape Canaveral Air Force Station Launch Complex 13|''13'']] & [[Cape Canaveral Air Force Station Launch Complex 14|14]], [[Cape Canaveral Air Force Station|Cape Canaveral]]
+|fail = 3
+|launches = 3
+|first = 26 November 1959
+|last = 15 December 1960
+|height=28 m (91 ft)
+|diameter=3.05 m (10 ft)
+|stages = 3.5
+{{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  Booster 
+  |number     =  1 
+  |name       =  Half Stage
+  |length     =  <!--length of a single booster/stage in metres, optional, use {{convert}}-->
+  |diameter   =  <!--diameter of a single booster/stage, optional in metres, use {{convert}}-->
+  |width      =  <!--width of a single booster/stage if not axisymmetric, optional, use {{convert}}-->
+  |empty      =  <!--empty mass of a single booster/stage in kilograms, optional, use {{convert}}-->
+  |gross      =  <!--gross (fuelled) mass of a single booster/stage, optional-->
+  |engines    =  2
+  |thrust     =  {{convert|300000|lbf|kN|abbr=on}}<br /> Atlas D
+  |total      =  {{convert|360000|lbf|kN|abbr=on}}<br /> Atlas D
+  |SI         =  <!--specific impulse of an individual booster/stage, in secs, optional-->
+  |burntime   =  <!--burn time, required-->
+  |fuel       =  [[RP-1]]/[[LOX]]
+  }}
+{{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  First
+  |name       =  Sustainer
+  |length     =  <!--length of a single booster/stage in metres, optional, use {{convert}}-->
+  |diameter   =  <!--diameter of a single booster/stage, optional in metres, use {{convert}}-->
+  |empty      =  <!--empty mass of a single booster/stage in kilograms, optional, use {{convert}}-->
+  |gross      =  <!--gross (fuelled) mass of a single booster/stage, optional-->
+  |engines    =  1
+  |thrust     =  {{convert|60000|lbf|kN|abbr=on}}<br /> Atlas D
+  |SI         =  <!--specific impulse of an individual booster/stage, in secs, optional-->
+  |burntime   =  <!--burn time, required-->
+  |fuel       =  [[RP-1]]/[[LOX]]
+}}
+{{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  Second
+  |name       =  [[Able (rocket stage)|Able]]
+  |engines    =  1 [[AJ10]]-37
+  |thrust     =  {{convert|7800|lbf|kN|abbr=on}}
+  |SI         =  270
+  |burntime   =  115
+  |fuel       =  Nitric Acid / UDMH
+}}
+{{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  Third
+  |name       =  Altair
+  |engines    =  1
+  |fuel       =  solid
+}}
+<!----Payloads (optional)---->
+|capacities =  
+  {{Infobox rocket/payload
+  |location =  [[Trans-lunar injection]]
+  |kilos    =  {{cvt|168|kg}}
+  }}
+}}
+The '''Atlas-Able''' was an American [[expendable launch system]] derived from the [[SM-65 Atlas]] missile. It was a member of the [[Atlas (rocket family)|Atlas family]] of rockets, and was used to launch several [[Pioneer program|Pioneer]] spacecraft towards the [[Moon]]. Of the five Atlas-Able rockets built, two failed during [[static firing]]s, and the other three failed to reach orbit.<ref name="EA">{{Cite web |last=Wade |date=2008-08-14 |title=Atlas |url=http://www.astronautix.com/lvs/atlas.htm |access-date=2024-09-19 |website=Encyclopedia Astronautica|archive-url=https://web.archive.org/web/20080814122431/http://www.astronautix.com/lvs/atlas.htm |archive-date=2008-08-14 }}</ref>
+
+The Atlas-Able was a three-and-a-half-stage rocket, with a [[stage and a half|stage-and-a-half]] Atlas missile as the first stage, an [[Able (rocket stage)|Able]] second stage, and an [[Altair (rocket stage)|Altair]] third stage.<ref name=":0">{{Cite web |last=Krebs |first=Gunter D. |title=Atlas-D Able |website=Gunter's Space Page |access-date=July 6, 2025 |url=https://space.skyrocket.de/doc_lau_det/atlas-d_able.htm|language=en}}</ref>
+
+The first Atlas-Able used an [[SM-65C Atlas|Atlas C]] as the first stage,<ref name=":1">{{Cite web |last=Krebs |first=Gunter D. |title=Atlas-C Able |website=Gunter's Space Page |access-date=July 6, 2025 |url=https://space.skyrocket.de/doc_lau_det/atlas-c_able.htm |language=en}}</ref> and was intended to carry [[Pioneer P-1]], but  exploded during a static fire test on 24 September 1959.<ref>{{Cite web |last=LePage |first=Andrew |date=December 13, 2010 |title=The Pioneer lunar orbiters: a forgotten failure |url=https://www.thespacereview.com/article/1741/1 |access-date=2024-09-19 |website=The Space Review}}</ref>
+
+The remaining Pioneer launches used [[SM-65D Atlas|Atlas D]] missiles. Launches were conducted from Launch Complexes [[Cape Canaveral Air Force Station Launch Complex 12|12]] and [[Cape Canaveral Air Force Station Launch Complex 14|14]] at the [[Cape Canaveral Air Force Station]]. One launch was planned from [[Cape Canaveral Air Force Station Launch Complex 13|Launch Complex 13]]; this became the second Atlas-Able to be destroyed during a static firing, and hence never launched.<ref name="EA" />
+
+== Launches ==
+{| class="wikitable sortable"
+|+Launches of Atlas-Able<ref name=":0" /><ref name=":1" />
+!Date
+!Serial No.
+!Mission
+!Launch site
+!Outcome
+!Photo
+|-
+| -
+|Atlas 9C
+|[[Pioneer P-1]]
+|[[Cape Canaveral Launch Complex 12|LC-12]]
+|Failure. Explosion during a static fire test.<ref>{{cite news|title=U.S. Moon Rocket Blows Up in Static Test |url=https://www.newspapers.com/article/tulare-advance-register-us-moon-rocket/176040736/ |date=September 24, 1959|publisher=Tulare Advance-Register|via=newspapers.com|access-date=July 6, 2025}}</ref>
+|[[File:Atlas C Able.JPG|100x100px]]
+|-
+|26 November 1959
+|Atlas 20D
+|[[Pioneer P-3]]
+|[[Cape Canaveral Launch Complex 14|LC-14]]
+|Failure. The payload fairing broke up at 45 seconds after liftoff, causing loss of the upper stage and payload.<ref name="siddiqi2002"/>{{rp|24}}
+|[[File:Atlas Able 1959 Nov 26.JPG|100x100px]]
+|-
+|25 September 1960
+|Atlas 80D
+|[[Pioneer P-30]]
+|[[Cape Canaveral Launch Complex 12|LC-12]]
+|Failure.<ref>{{cite news|title=U.S. Fails In Pioneer Shot|publisher=Standard-Speaker |date= September 26, 1960|page=2 |url=https://www.newspapers.com/article/standard-speaker-us-fails-in-pioneer-s/176042003/ |via=newspapers.com|access-date=July 6, 2025}}</ref> A propellant feed on the second stage had a malfunction.<ref name="siddiqi2002">{{cite report|first=A.A. |last=Siddiqi |title=Deep Space Chronicle (SP-2002-4524) |publisher=NASA |date=2002 |url=https://www.nasa.gov/wp-content/uploads/2023/04/sp-4524.pdf|access-date=May 24, 2025}}</ref>{{rp|26}}
+
+|[[File:Atlas-Able.jpg|frameless|106x106px]]
+|
+|-
+|15 December 1960
+|Atlas 91D
+|[[Pioneer P-31]]
+|[[Cape Canaveral Launch Complex 12|LC-12]]
+| rowspan="2" |Failure.<ref>{{cite news|title=Reach of U.S. Scientists Into Space Still Exceeds Grasp Of Their Rockets|first=John W. |last=Finney |publisher=The Bangor Daily News|date=December 17, 1960 |page=7|url=https://www.newspapers.com/article/the-bangor-daily-news-reach-of-us-scie/176041359/|via=newspapers.com |access-date=July 6, 2025}}</ref> Vibration and/or debris from the Able adapter section ruptured the liquid oxygen tank of Atlas, causing an explosion.
+|[[File:Atlas Able 1960 Dec 15.jpg|100x100px]]
+|}
+{{clear|left}}
+
+==References==
+{{reflist}}
+
+{{Atlas rockets}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Rockets and missiles]]
+[[Category:Atlas (rocket family)]]

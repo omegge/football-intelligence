@@ -1,0 +1,194 @@
+{{Short description|Expendable launch system used by NASA}}
+{{Use American English|date=August 2026}}
+{{Use mdy dates|date=October 2018}}
+{{Infobox Rocket
+| image = Titan 3E Centaur launches Voyager 2.jpg
+| caption = Launch of a Titan IIIE with ''[[Voyager 2]]''
+| function = [[Expendable launch system]]
+| manufacturer = [[Martin Marietta]]<br>Convair Aerospace Division of [[General Dynamics]]<br>(prime contractor for the third stage [[Centaur (rocket stage)|Centaur D-1T]])
+| country-origin = United States
+| height = {{cvt|48.8|m|sp=us}}<ref name="Hydrogen"/>{{rp|142}}
+| diameter = {{cvt|3.05|m|sp=us}}<ref name="Hydrogen"/>{{rp|142}}
+| mass = {{cvt|632970|kg|sp=us}}
+| stages = 3 with an option for 4
+| family = [[Titan (rocket family)|Titan]]
+| status = Retired
+| sites = [[Cape Canaveral Air Force Station Space Launch Complex 41|Launch Complex 41]]<br>[[Cape Canaveral Air Force Station]]<br>[[Cape Canaveral, Florida]]
+| launches = 7
+| success = 6
+| fail = 1
+| first= February 11, 1974
+| last= September 5, 1977
+| payloads = [[Voyager program|Voyager]] ([[Voyager 1|1]] / [[Voyager 2|2]])<br/>[[Viking program|Viking]] ([[Viking 1|1]] / [[Viking 2|2]])<br/>[[Helios probes|Helios (A / B)]]
+|capacities =
+  {{Infobox Rocket/Payload
+  | location =  [[Low Earth orbit]]
+  | kilos    =  {{cvt|15400|kg}}
+  }}
+  {{Infobox Rocket/Payload
+  | location =  [[Heliocentric orbit]] ([[Mars|TMI]])
+  | kilos    =  {{cvt|3700|kg}}
+  }}
+| stagedata    =
+  {{Infobox Rocket/Stage
+  | name       =  Solid Rocket Boosters
+  | stageno    =  Zero
+  | type       =  Booster
+  | number     =  2
+  | engines    =  [[UA1205]]<br>Chemical Systems Division of [[United Technologies]]<ref name="Hydrogen"/>{{rp|142}}<br>(two, five-segment, strap-on boosters)
+  | solid      =  Yes
+  | thrust     =  {{cvt|5339|kN}}<br>(each booster)<ref name="Summary">{{cite report | url=https://ntrs.nasa.gov/api/citations/19750004937/downloads/19750004937.pdf | title=Titan IIIE/Centaur D-IT Systems Summary | author1=Convair Aerospace Division of General Dynamics | author2=Martin Marietta Aerospace | publisher=[[National Aeronautics and Space Administration]] | date=September 1973 | access-date=June 5, 2018 |archive-url=https://web.archive.org/web/20220415155804/https://ntrs.nasa.gov/api/citations/19750004937/downloads/19750004937.pdf |archive-date=2022-04-15 |url-status=live }}</ref>{{rp|2-1}}
+  | SI         =  {{cvt|266|isp}}<ref name="Summary"/>{{rp|2-1}}
+  | burntime   =  117 seconds<ref name="Summary"/>{{rp|1–2}}
+  | fuels       =  [[Aluminum|Powdered aluminum]]<br>[[Ammonium perchlorate]]<ref name="Summary"/>{{rp|2-1}}
+  }}
+  {{Infobox Rocket/Stage
+  | name       =  Core First Stage
+  | type       =  Stage
+  | stageno    =  First
+  | number of engines    =  1
+  | engines    =  [[LR-87#LR87-11/LR-87-11A|LR87-11]] (one)<br>[[Aerojet]]<ref name="Hydrogen"/>{{rp|142}}
+  | thrust     =  {{cvt|2313|kN}}<ref name="Summary"/>{{rp|2-1}}<br>or<br>{{cvt|2091|kN}}<ref name="Hydrogen"/>{{rp|142}}
+  | SI         =  {{cvt|301.1|isp}}<ref name="Summary"/>{{rp|2-1}}
+  | burntime   =  146 seconds<ref name="Summary"/>{{rp|1–2}}
+  | fuel       =  [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Aerozine 50]]<ref name="Summary"/>{{rp|2-1}}
+  }}
+  {{Infobox Rocket/Stage
+  | name       =  Core Second Stage
+  | type       =  Stage
+  | stageno    =  Second
+  | number of engines = 1
+  | engines    =  [[LR-91|LR91-11]] (one))<br>Aerojet<ref name="Hydrogen"/>{{rp|142}}
+  | thrust     =  {{cvt|449|kN}}<ref name="Summary"/>{{rp|2-1}}<br>or<br>{{cvt|444.8|kN}}<ref name="Hydrogen"/>{{rp|142}}
+  | SI         =  {{cvt|318.7|isp}}<ref name="Summary"/>{{rp|2-1}}
+  | burntime   =  210 seconds<ref name="Summary"/>{{rp|1–3}}
+  | fuel       =  [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Aerozine 50]]<ref name="Summary"/>{{rp|2-1}}
+  }}
+  {{Infobox Rocket/Stage
+  | type       =  stage
+  | name       =  [[Centaur (rocket stage)|Centaur D-1T]]
+  | stageno    =  Third
+  | engines    =  [[RL10|RL10A-3]] (two)<br>Pratt & Whitney Aircraft Division of the United Aircraft Corporation<ref name="Summary"/>{{rp|1–6}}
+  | thrust     =  {{cvt|66.7|kN}} (each engine)<ref name="Hydrogen"/>{{rp|142}}
+  | SI         =  {{cvt|444|isp}}
+  | burntime   =  470 seconds
+  | fuel       =  [[Liquid hydrogen|LH<sub>2</sub>]] / [[Liquid oxygen|LOX]]<ref name="Summary"/>{{rp|1–4}}
+  }}
+  {{Infobox Rocket/Stage
+  | type       =  Stage
+  | name       =  [[Star (rocket stage)#Star 37|Star 37E]]
+  | stageno    =  Fourth
+  | engines    =  1 solid<br>[[Thiokol]]
+  | thrust     =  {{cvt|68|kN}}
+  | SI         =  {{cvt|283.6|isp}}<ref>{{cite web | url=http://space.skyrocket.de/doc_eng/star-37.htm | title=Star-37 | last=Krebs | first=Gunter | publisher=Gunter's Space Page | date=February 14, 2011 | access-date=June 6, 2018}}</ref>
+  | burntime   =  42 seconds
+  | fuel       =  Solid
+  }}
+}}
+
+The '''Titan IIIE''' or '''Titan 3E''', also known as the '''Titan III-Centaur''', was an American [[expendable launch system]]. Launched seven times between 1974 and 1977,<ref name="EA">{{cite web | url=http://www.astronautix.com/lvs/titan.htm | archive-url=https://web.archive.org/web/20080805095233/http://www.astronautix.com/lvs/titan.htm | url-status=dead | archive-date=August 5, 2008 | title=Titan | last=Wade | first=Mark | publisher=Encyclopedia Astronautica | access-date=January 25, 2009}}</ref> it enabled several high-profile [[NASA]] missions, including the [[Voyager program|Voyager]] and [[Viking program|Viking]] planetary probes and the joint West Germany-U.S. [[Helios (spacecraft)|Helios spacecraft]]. All seven launches were conducted from [[Cape Canaveral Air Force Station Launch Complex 41]] in [[Cape Canaveral, Florida]].
+
+==Development==
+
+In the early 1960s, NASA's long-range plan was to continue using [[Atlas-Centaur]] until a [[Reusable launch vehicle|reusable launch system]] or a [[Nuclear propulsion#Spacecraft|nuclear-powered upper stage]] could be developed. To help fund the escalating [[Vietnam War]] and the new [[War on Poverty]], Congress drastically reduced the funding of the civilian space program. In addition, further development of the reusable launch vehicle was postponed. NASA needed a launch vehicle more powerful than Atlas-Centaur to send heavier planetary probes like Viking and Voyager into space in the 1970s. So, NASA began in 1967 to consider the possibility of mating a Centaur upper stage with the [[Titan III]].<ref name="Hydrogen">{{cite book | url=https://history.nasa.gov/SP-4230.pdf | title=Taming Liquid Hydrogen: The Centaur Upper Stage Rocket 1958-2002 | last1=Dawson | first1=Virginia | last2=Bowles | first2=Mark | year=2004 | publisher=[[National Aeronautics and Space Administration]]}}</ref>{{rp|140}} On June 26, NASA contracted with [[Martin Marietta]] to study its feasibility. By March 1969, this combination looked promising. NASA assigned management of the vehicle to the [[Glenn Research Center|NASA Lewis Research Center]] (now known as the NASA John H. Glenn Research Center at Lewis Field) with follow-on contracts with Martin Marietta to develop what became the Titan IIIE and [[General Dynamics]] to adapt the Centaur D-1.<ref>{{cite book | url=https://books.google.com/books?id=BtJ1COIv6xQC&pg=PT70 | title=The Development of Propulsion Technology for U.S. Space-Launch Vehicles, 1926-1991 | author=J. D. Hunley | publisher=Texas A&M University Press | year=2013 | access-date=June 6, 2018 | page=89 | isbn=9781603449878}}</ref>
+
+Several modifications to the Centaur were necessary to accommodate the more powerful booster. The most obvious change was enclosing Centaur in a large [[payload fairing|shroud]] to protect the stage and payload during ascent. The shroud made it possible to improve Centaur's insulation and thereby increase its [[parking orbit|coast time in orbit]] from thirty minutes when launched on an [[Atlas-Centaur]] to over five hours on the Titan IIIE. Because Centaur was wider than the Titan's core stage, a tapering interface was required. This interface needed insulation to prevent Titan's ambient-temperature [[hypergolic propellant]]s from causing the boil-off of Centaur's [[cryogenic fuel]]s. The Centaur stage also contained the guidance system for the entire launch vehicle.
+
+A four-stage configuration was available, with a [[Star-37E]] being the additional upper stage. This was used for the two Helios launches.<ref name="GSP-Star">{{cite web | url=http://space.skyrocket.de/doc_lau_det/titan-3e_centaur-d1t_star-37e.htm | title=Titan-3E Centaur-D1T Star-37E | last=Krebs | first=Gunter | publisher=Gunter's Space Page | access-date=January 25, 2009}}</ref> Star-37E stages were also used on the two Voyager launches, but the stages were considered part of the payload instead of part of the rocket.<ref name="GSP">{{cite web | url=http://space.skyrocket.de/doc_lau_det/titan-3e_centaur-d1t.htm | title=Titan-3E Centaur-D1T | last=Krebs | first=Gunter | publisher=Gunter's Space Page | access-date=January 25, 2009}}</ref>
+
+==Flights==
+
+The first launch of the Titan IIIE on February 11, 1974, was a failure. As a "Proof Flight", it was planned to have the same trajectory as the Viking mission to Mars that was scheduled for launch in 1975. The original plan was for this flight to carry the Viking Dynamic Simulator (VDS), a model of the Viking spacecraft. Engineers at the Lewis Research Center, however, ultimately persuaded their colleagues to put the [[Sphinx (satellite)|Sphinx satellite]] on the flight in addition to the VDS. The mission of the satellite was to measure the interaction of space plasmas with the satellite's high-voltage surfaces. The Titan phase of the flight was largely uneventful and second stage cutoff and Centaur separation were effected at T+469 seconds. However, the Centaur failed to start. A backup command from the missile programmer at T+525 seconds failed to initiate main engine start.<ref name="Hydrogen"/>{{rp|145}} With the Centaur in free-fall, the [[Range safety|Range Safety]] station in [[Antigua]] sent the destruct command at T+748 seconds.<ref name="Hydrogen"/>{{rp|145}}
+
+Examination of telemetry data revealed that the Centaur's LOX boost pump did not activate, preventing proper mainstage engine operation from being achieved. The guidance system issued a shutdown command after the first engine start attempt due to insufficient acceleration. After the second attempt, it entered coasting mode as it would have had orbital injection been achieved. Initial suspicions that the Centaur had been damaged by colliding with the second stage were disproven by accelerometer data and instead it was suspected that loose debris or ice had caused the boost pump to seize up. To reduce the chance of a second failure, prelaunch procedures were implemented to verify that Centaur's pumps were free and unobstructed. Nearly four years passed before the cause of the failure was determined: an improperly installed mounting bracket inside the liquid oxygen (LOX) tank. This bracket held a LOX regulator in place. The technician responsible for installing it had found that the normal tool used to screw bolts into place was too short to reach the bracket. He thus used a slightly longer socket wrench that gave him more reach. Before the technician retired, he failed to inform his successor about this. When the new technician attempted to attach the bolt with the wrench specified in the assembly instructions, the wrench was too short and prevented him from screwing it into place properly. The bolt came loose, fell off, and got sucked into one of the LOX boost pumps, which jammed the pump and prevented its operation. Despite the failure, at least one important goal was achieved. The Centaur's bulging shroud was proven to be aerodynamically stable during flight and had jettisoned properly and on schedule. One other minor problem was evident: At T+179 seconds, Titan thrust assembly #2 experienced a 2% thrust decay. This was accompanied by a small drop in turbopump speed and gas generator performance. Consequently, the Titan core stage cut off two seconds later than nominal. The anomaly was traced to a cover on an unused instrumentation port on the turbine inlet coming loose during launch, allowing hot gas from the gas generator to leak out of it.<ref name="Hydrogen"/>{{rp|145–6}}
+
+The next flight of the Titan IIIE was on December 10, 1974, carrying the ''[[Helios (spacecraft)|Helios-A]]'' spacecraft. This mission was successful, as were all subsequent launches.
+
+''[[Voyager 1]]''{{'}}s launch almost failed because Titan's second stage shut down too early, leaving {{convert|1200|lb}} of propellant unburned.<ref name="Hydrogen"/>{{rp|160}} To compensate, the Centaur's on-board computers ordered a burn that was far longer than planned. At cutoff, the Centaur was only 3.4 seconds from propellant exhaustion. If the same failure had occurred during ''Voyager 2''{{'}}s launch a few weeks earlier, the Centaur would have run out of propellant before the probe reached the correct trajectory. Jupiter was in a more favorable position vis-à-vis Earth during the launch of ''Voyager 1'' than during the launch of ''Voyager 2''.<ref name="Hydrogen"/>{{rp|160}}
+
+==Launch history==
+{| class="wikitable" border="1"
+|-
+! rowspan=2 | Date/Time (GMT)
+! colspan=2 | S/N
+! rowspan=2 | Payload
+! rowspan=2 | Outcome
+! rowspan=2 | Remarks
+|-
+! Titan
+! Centaur
+|-
+| February 11, 1974<br/>13:48:02
+| 23E-1
+| TC-1
+| [[Sphinx (satellite)|''Sphinx'']]
+| {{Failure}}
+| Centaur [[liquid oxygen]] [[turbopump]] malfunction. RSO destruct at T+742 seconds.
+|-
+| December 10, 1974<br/>07:11:02
+| 23E-2
+| TC-2
+| [[Helios (spacecraft)|''Helios-A'']]
+| {{Success}}
+| First space probe to orbit closer to the [[Sun]] than [[Mercury (planet)|Mercury]].
+|-
+| August 20, 1975<br/>21:22:00
+| 23E-4
+| TC-4
+| ''[[Viking 1]]''
+| {{Success}}
+| Carried the Viking 1 orbiter and lander to [[Mars]].
+|-
+| September 9, 1975<br/>18:39:00
+| 23E-3
+| TC-3
+| ''[[Viking 2]]''
+| {{Success}}
+| Carried the Viking 2 orbiter and lander to Mars.
+|-
+| January 15, 1976<br/>05:34:00
+| 23E-5
+| TC-5
+| [[Helios (spacecraft)|''Helios-B'']]
+| {{Success}}
+| Once held the record for a space probe's fastest velocity relative to the Sun. Now held by [[Parker Solar Probe]].
+|-
+| August 20, 1977<br/>14:29:44
+| 23E-7
+| TC-7
+| ''[[Voyager 2]]''
+| {{Success}}
+| Additionally boosted by a [[Star (rocket stage)#Star 37|Star 37E]] upper stage.<br>Flew by [[Jupiter]], [[Saturn]], [[Uranus]], and [[Neptune]], thereby completing the [[Grand Tour program|Mariner Jupiter-Saturn Program]]. It left the [[Solar System]] in November 2018.
+|-
+| September 5, 1977<br/>12:56:01
+| 23E-6
+| TC-6
+| ''[[Voyager 1]]''
+| {{Success}}
+| Titan malfunction caused premature second-stage engine cutoff, but successfully compensated by extended Centaur burn.<br>Additionally boosted by a Star 37E upper stage.<br>Flew by Jupiter and Saturn. Exited the Solar System's [[heliosphere]] in 2012. The most distant human-made object from Earth.
+|}
+<gallery>
+File:First Titan-Centaur Launch Test - GPN-2003-00040.jpg|Titan 23E-1 with [[Sphinx (satellite)|''Sphinx'']]
+File:Titan 3E Centaur with Helios 1.jpg|Titan 23E-2 with [[Helios (spacecraft)|''Helios-A'']]
+File:Titan 3E-Centaur launches with Viking 1.jpg|Titan 23E-4 with ''[[Viking 1]]''
+File:Titan IIIE Centaur with Viking 2 on Launch Complex 41.jpg|Titan 23E-3 with ''[[Viking 2]]''
+File:Helios B launch.jpg|Titan 23E-5 with [[Helios (spacecraft)|''Helios-B'']]
+File:Titan 3E Centaur launches Voyager 2.jpg|Titan 23E-7 with ''[[Voyager 2]]'' 
+File:Titan IIIE Centaur 1977.jpg|Titan 23E-6 with ''[[Voyager 1]]''
+</gallery>
+
+==Design==
+[[Image:TitanIIIE booster.png|thumb|400px|left|'''Schematics of Titan IIIE with two solid rocket motors''' (Stage 0) and the Titan III core vehicle Stages I and II]]
+{{-}}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commons category-inline|Titan IIIE}}
+
+{{Expendable launch systems}}
+{{US launch systems}}
+{{Titan rockets}}
+
+[[Category:Titan (rocket family)]]

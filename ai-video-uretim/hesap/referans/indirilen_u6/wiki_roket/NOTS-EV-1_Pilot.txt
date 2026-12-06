@@ -1,0 +1,179 @@
+{{Short description|U.S. expendable launch system}}
+{{Infobox rocket
+|image         = Project Pilot launch.jpg
+|caption       = Pilot rocket after launch
+|function      = [[Expendable launch system]]<br/>[[Anti-satellite weapon]]
+|manufacturer  = [[United States Navy]]
+|country-origin= United States
+|height        = {{convert|4.4|m}}
+|diameter      = {{convert|0.76|m}}
+|mass          = {{convert|950|kg}}
+|stages        = Five
+|capacities = 
+  {{Infobox Rocket/Payload
+  |location = [[Low Earth orbit|LEO]]
+  |kilos    = {{convert|1.05|kg}}<ref name="SV">{{cite web|url=http://ftp.seds.org/pub/info/newsletters/spaceviews/text/spaceviews.9807.txt |title=NOTSNIK: The Navy's Secret Satellite Program |last=LePage |first=Andrew J. |date=July 1998 |publisher=Spaceviews |access-date=2009-01-17 |url-status=dead |archive-url=https://web.archive.org/web/20030521151023/http://ftp.seds.org/pub/info/newsletters/spaceviews/text/spaceviews.9807.txt |archive-date=May 21, 2003 }}</ref>
+  }}
+|status   = Retired
+|sites    = [[China Lake]] [[China Lake Launch Complex G2|LC-G2]]<br/>[[Naval Air Station Point Mugu|Point Mugu NAS]]
+|launches = 4 Pilot-1<br/>6 Pilot-2
+|success  = 0
+|fail     = 10
+|first    = Pilot-1: 1958-07-04<br/>Pilot-2: 1958-07-25
+|last     = Pilot-1: 1958-08-17<br/>Pilot-2: 1958-08-28
+|payloads = [[Pilot (satellite)|Pilot]]
+|stagedata  = 
+  {{Infobox Rocket/Stage
+  |type     =  booster
+  |diff     =  Pilot-2
+  |name     =  [[F4D Skyray]]
+  |number   =  1
+  |engines  =  1 [[Pratt & Whitney J57|J57-8]]
+  |thrust   =  {{convert|71.14|kN}}
+  |fuel     =  [[JP-4]]/[[Air]]
+  }}
+  {{Infobox Rocket/Stage
+  |type     =  stage
+  |stageno  =  First
+  |engines  =  2 [[HOTROC]]
+  |thrust   =  {{convert|63.2|kN}}
+  |burntime =  4.9 seconds
+  |fuel     =  [[Solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type     =  stage
+  |stageno  =  Second
+  |engines  =  2 [[HOTROC]]
+  |thrust   =  {{convert|63.2|kN}}
+  |burntime =  4.9 seconds
+  |fuel     =  [[Solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type     =  stage
+  |stageno  =  Third
+  |engines  =  1 [[X-241]]
+  |thrust   =  {{convert|12.1|kN}}
+  |burntime =  36 seconds
+  |fuel     =  [[Solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type     =  stage
+  |stageno  =  Fourth
+  |engines  =  1 [[NOTS-8]]
+  |thrust   =  {{convert|5.1|kN}}
+  |burntime =  5.7 seconds
+  |fuel     =  [[Solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type     =  stage
+  |stageno  =  Fifth
+  |engines  =  1 [[NOTS-3SM]]
+  |thrust   =  {{convert|700|N}}
+  |burntime =  1 second
+  |fuel     =  [[Solid rocket|Solid]]
+  }}
+}}
+
+The '''NOTS-EV-1 Pilot''', better known as '''NOTSNIK''' (pronounced nots''nik'' a play on "sputnik") was an [[expendable launch system]] and [[anti-satellite weapon]] developed by the [[United States Navy]]'s [[Naval Air Weapons Station China Lake|United States Naval Ordnance Test Station]] (NOTS).<ref name="ASW">{{cite web|url=http://www.aerospaceweb.org/question/spacecraft/q0271.shtml|title=NOTSNIK, Project Pilot & Project Caleb|last=Scott|first=Jeff|date=2006-04-23|publisher=Aerospaceweb.org|access-date=2009-01-17}}</ref> NOTSNIK began as an in-house project using available NOTS funds. The [[Advanced Research Projects Agency]] later supplied some funds for the program.<ref>Babcock 2008, p. 438.</ref> The program involved creating transistorized sensors to detect nuclear explosions from the [[Operation Argus]] tests. Ten were launched during July and August 1958, all of which failed. It was the first air-launched rocket to be used for an [[orbit]]al launch attempt; however, none was recorded as having reached orbit. Following the third orbital launch attempt a NOTS engineer at the tracking station in Christchurch, New Zealand reported receiving a weak signal from the spacecraft;<ref>Babcock 2008, p. 441.</ref> This was never confirmed,<ref name="GSP">{{cite web|url=http://space.skyrocket.de/doc_lau/nots1.htm|title=Pilot (NOTS-EV-1, NOTSNIK)|last=Krebs|first=Gunter|publisher=Gunter's Space Page|access-date=2009-01-17}}</ref> and the launches were not catalogued as having reached orbit.<ref name="JSR">{{cite web|url=http://planet4589.org/space/lvdb/lis/F.lis|title=Orbital Launch Failures|last=McDowell|first=Jonathan|work=Orbital and Suborbital Launch Database|publisher=Jonathan's Space Page|access-date=2009-01-17|archive-date=2012-08-20|archive-url=https://web.archive.org/web/20120820161707/http://planet4589.org/space/lvdb/lis/F.lis|url-status=dead}}</ref> The Pilot rocket was part of [[Project Pilot]].<ref name="EA">{{cite web|url=http://www.astronautix.com/p/projectpilot.html|title=Project Pilot|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=2018-02-10|url-status=dead|archive-url=https://web.archive.org/web/20081230070244/http://www.astronautix.com/lvs/propilot.htm|archive-date=2008-12-30}}</ref>
+
+== Overview ==
+Two variants of the Pilot rocket were built; the '''Pilot-1''',<ref name="EA"/> with [[battleship (rocketry)|battleship]] second to fifth stages,<ref name="GSP1">{{cite web|url=http://space.skyrocket.de/doc_lau_det/pilot_1st.htm|title=Pilot 1 stage (NOTS-EV-1)|last=Krebs|first=Gunter|publisher=Gunter's Space Page|access-date=2009-01-17}}</ref> was used for ground-launched atmospheric tests from [[China Lake]], and the '''Pilot-2''',<ref name="EA"/> an air-launched version, was used for orbital launch attempts. Orbital launches were conducted from a stripped–down jet carrier aircraft, an [[F4D Skyray|F4D–1 Skyray]], flying from [[Naval Air Station Point Mugu|Point Mugu Naval Air Station]],<ref name="GSP2">{{cite web|url=http://space.skyrocket.de/doc_lau_det/pilot.htm|title=Pilot (NOTS-EV-1)|last=Krebs|first=Gunter|publisher=Gunter's Space Page|access-date=2009-01-17}}</ref> and releasing the rocket over the [[Santa Barbara Channel Drop Zone]].<ref name="EA"/> Of the ten launches, four were of Pilot-1s, and the rest Pilot-2s.<ref name="GSP"/>
+
+The first air–launch was performed on 25 July 1958 by NOTS research pilot William West, a career US Navy officer. The flight originated from China Lake's airstrip at Inyokern. The jet fighter was placed into a steep climb. The rocket released automatically at {{convert|41,000|ft|m}}, and three seconds later the first two HOTROCs ignited. The first flight was a failure. The second air–launch, in August, ended in a HOTROC explosion. On the third attempt the F4D pilot reported that the missile exploded, just like the first two had. Radio contact with the ground was lost during the second–stage burn, but the rocket appeared on film, departing over the horizon. Though objects believed to be the nozzle seal, and perhaps missile or fin skin were seen departing the disappearing missile.<ref>Babcock 2008, p. 441.</ref> A NOTS engineer, Frank St. George at the  tracking station at Christchurch New Zealand alone of the four stations which remained listening reported a faint single beep at the predicted time during the first orbital windows.<ref>Babcock 2008, p. 441.</ref> No further signal was received, so the mission was also declared a failure.
+
+Project Pilot was cancelled in August 1958, and replaced by the [[NOTS-EV-2 Caleb]];<ref name="DS">{{cite web|url=http://www.designation-systems.net/dusrm/app4/notsnik.html|title=NOTS NOTS-EV-1 Pilot (NOTSNIK)|last=Parsch|first=Andreas|date=2003-10-17|work=Directory of U.S. Military Rockets and Missiles, Appendix 4|publisher=Designation-Systems.Net|access-date=2009-01-17}}</ref> The project remained [[classified information|classified]] until 1994.<ref name="SV"/> Following this series of tests, and the follow-on Caleb program being riddled with multiple failures, US Secretary of Defense [[Robert McNamara]] decided to terminate the Navy's space program and assign all responsibility to the US Air Force.
+
+==Launch history==
+{| class="wikitable" border="1"
+|-
+! Date
+! Configuration
+! Payload
+! Function
+! Cause of failure
+|-
+| 1958-07-04
+| Pilot-1
+| N/A
+| Test
+| Exploded one second after launch<ref name="GSP1"/>
+|-
+| 1958-07-18
+| Pilot-1
+| N/A
+| Test
+| Exploded on launch pad<ref name="GSP1"/>
+|-
+| 1958-07-25
+| Pilot-2
+| Pilot-1
+| Test
+| Unexpected loss of signal<ref name="EA"/>
+|-
+| 1958-08-12
+| Pilot-2
+| Pilot-2
+| Test
+| Exploded during first stage ignition<ref name="SV"/>
+|-
+| 1958-08-16
+| Pilot-1
+| N/A
+| Test
+| Structural failure 3.2 seconds after launch<ref name="GSP1"/>
+|-
+| 1958-08-17
+| Pilot-1
+| N/A
+| Test
+| Structural failure 3 seconds after launch<ref name="GSP1"/>
+|-
+| 1958-08-22
+| Pilot-2
+| Pilot-3
+| Test
+| Unexpected loss of signal<ref name="EA"/>
+|-
+| 1958-08-25
+| Pilot-2
+| Pilot-4
+| Radiation research
+| Exploded during first stage ignition<ref name="SV"/>
+|-
+| 1958-08-26
+| Pilot-2
+| Pilot-5
+| Radiation research
+| Failed to ignite<ref name="GSP2"/>
+|-
+| 1958-08-28
+| Pilot-2
+| Pilot-6
+| Radiation research
+| Only one second stage engine ignited<ref name="SV"/>
+|-
+|}
+
+==See also==
+*[[Jaguar (American rocket)|Jaguar]], sounding rocket launched from B-57
+
+==References==
+{{reflist}}
+
+==Further reading==
+* {{cite book|last1=Babcock|first1=Elisabeth|title=Magnificent Mavericks: transition of the Naval Ordnance Test Station from Rocket station to research, development, test, and evaluation center 1948-58|date=2008|publisher=Naval Historical Center and the Naval Air Systems Command|location= Washington D.C.}}
+* Babcock (1961) ''Development of the Corporal: the embryo of the army missile program'' Vol 1. ABMA unclassified report, Redstone Arsenal, Alabama.
+
+
+==External links==
+{{commonscat-inline|Project Pilot}}
+
+{{USN missiles}}
+{{Air-launched launchers}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Air launch carrier aircraft]]
+[[Category:Equipment of the United States Navy]]
+[[Category:Anti-satellite missiles]]
+[[Category:Space launch vehicles of the United States]]

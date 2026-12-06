@@ -1,0 +1,200 @@
+{{Short description|Russian heavy-lift launch vehicle}}
+{{Infobox rocket
+| name           = Angara A5
+| image          = Launch of the Angara-A5 from the Plesetsk cosmodrome (2025-06-19) 05.jpg
+| caption        = First operational launch of Angara-A5 from Plesetsk cosmodrome 
+| function       = [[Heavy-lift launch vehicle]]
+| manufacturer   = [[Khrunichev State Research and Production Space Center|Khrunichev]]{{,}}[[Chemical Automatics Design Bureau|KBKhA]]
+| country-origin = Russia
+| cpl            = US$100 million (2021) <ref name="NSF20211224">{{cite web|url=https://nextspaceflight.com/launches/details/4924|title=MGM n°3|date=24 December 2021|access-date=24 December 2021}}</ref>
+| height         = {{cvt|55.4|m}}
+| diameter       =
+| width          = {{cvt|8.86|m}}
+| mass           = {{cvt|171500|-|790000|kg}}
+| stages         = 2-3
+| capacities     = {{Infobox rocket/payload
+  | location     = [[Low Earth orbit|LEO]] (Plesetsk)
+  | mass         = {{cvt|24500|kg}}
+  }}{{Infobox rocket/payload
+  | location     = [[Geostationary transfer orbit|GTO]] (Plesetsk)
+  | mass         = {{cvt|5400|kg}} - {{cvt|7500|kg}}
+  }}
+| family         = [[Angara (rocket family)|Angara]]
+| comparable     = [[Naro-1]]
+| status         = Active
+| sites          = [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35]]<br/>[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]
+| launches       = 5
+| success        = 4
+| fail           =
+| partial        = 1
+| first          = 23 December 2014
+| last           = 19 June 2025 ''(most recent)''
+| stagedata      = {{Infobox rocket/stage
+  | type         = booster
+  | name         = [[Universal Rocket Module|URM-1]]
+  | number       = 4
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | engines      = 1 × [[RD-191]]
+  | thrust       = {{cvt|1920|kN}}
+  | total        = {{cvt|7680|kN}}
+  | SI           = {{cvt|310.7|isp}}
+  | burntime     = 214 seconds
+  | fuel         = [[LOX]] / [[RP-1]]
+  }}{{Infobox rocket/stage
+  | stageno      = First
+  | type         = stage
+  | name         = [[Universal Rocket Module|URM-1]]
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | engines      = 1 × [[RD-191]]
+  | thrust       = {{cvt|1920|kN}}
+  | SI           = {{cvt|310.7|isp}}
+  | burntime     = 325 seconds
+  | fuel         = [[LOX]] / [[RP-1]]
+  }}{{Infobox rocket/stage
+  | stageno      = Second
+  | type         = stage
+  | name         = [[Universal Rocket Module|URM-2]]
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | propmass     = 
+  | engines      = 1 × [[RD-0124A]]
+  | thrust       = {{cvt|294.3|kN}}
+  | SI           = {{cvt|359|isp}}
+  | burntime     = 424 seconds
+  | fuel         = [[LOX]] / [[RP-1]]
+  }}{{Infobox rocket/stage
+  | stageno      = Third
+  | type         = stage
+  | name         = [[Briz (rocket stage)|Briz-M]] (optional)
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | engines      = 1 × [[S5.98M]]
+  | thrust       = {{cvt|19.6|kN}}
+  | SI           = {{cvt|326|isp}}
+  | burntime     = 3,000 seconds
+  | fuel         = {{chem2|N2O4|link=Dinitrogen tetroxide}} / [[UDMH]]
+  }}{{Infobox rocket/stage
+  | stageno      = Third
+  | type         = stage
+  | name         = [[Blok DM-03]] (optional)
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | engines      = 1 × [[RD-58MF]]
+  | thrust       = {{cvt|19.6|kN}}
+  | SI           = {{cvt|326|isp}}
+  | burntime     = 3,000 seconds
+  | fuel         = [[LOX]] / [[RP-1]]
+  }}{{Infobox rocket/stage
+  | stageno      = Third
+  | type         = stage
+  | name         = [[KVTK (rocket stage)|KVTK]] (optional, under development)
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | engines      = 1 × [[RD-0146D]]
+  | thrust       = {{cvt|68.6|kN}}
+  | SI           = {{cvt|463|isp}}
+  | burntime     = 1,350 seconds
+  | fuel         = [[LOX]] / [[LH2|LH<sub>2</sub>]]
+  }}
+}}
+
+'''Angara A5''' ({{langx|ru|Ангара-А5}}), is a Russian [[Expendable launch system|expendable]] [[heavy lift launch vehicle]] which consists of one URM-1 core and four URM-1 boosters, a {{convert|3.6|m|ft|adj=on}} URM-2 second stage, and an upper stage, either the [[Briz (rocket stage)|Briz-M]], [[Blok DM-03]] or the [[KVTK (rocket stage)|KVTK]].<ref name=":0">{{Cite web |date=2017-01-18 |title=ГКНПЦ имени М.В.Хруничева {{!}} Семейство ракет-носителей "Ангара" |url=http://www.khrunichev.ru/main.php?id=44 |access-date=2023-11-26 |archive-url=https://web.archive.org/web/20170118135419/http://www.khrunichev.ru/main.php?id=44 |archive-date=2017-01-18 }}</ref> Weighing {{convert|773|t|lb}} at lift-off, Angara A5 has a payload capacity of {{convert|24.5|t|lb}} to a {{cvt|200|km|mi}} x 60° orbit. Angara A5 is able to deliver {{convert|5.4|t|lb}} to [[Geostationary transfer orbit|GTO]] with Briz-M, or {{convert|7.5|t|lb}} to the same orbit with KVTK.<ref name=":0" /> Adding a kick stage increases the height of the rocket.
+
+In the Angara A5, the four URM-1s used as boosters operate at full thrust for approximately 214 seconds, then separate. The URM-1 forming the vehicle's core is operated at full thrust for lift off, then throttled down to 30% to conserve propellant. The core is throttled back up after the boosters have separated and continues burning for another 110 seconds.<ref>{{Cite web |date=2015-09-25 |title=Angara A5 - Spaceflight101 |url=http://www.spaceflight101.com/angara-a5.html |access-date=2023-11-26 |archive-url=https://web.archive.org/web/20150925203609/http://www.spaceflight101.com/angara-a5.html |archive-date=2015-09-25 }}</ref>
+
+The first Angara A5 test flight was launched on 23 December 2014. The second test flight was launched on 14 December 2020 from Plesetsk.<ref>{{Cite web |title=Launch Schedule – Spaceflight Now |url=https://spaceflightnow.com/launch-schedule/ |access-date=2023-11-26 |language=en-US}}</ref>
+
+Some official models show the Angara carrying an [[Orel (spacecraft)|Orel]] crew capsule [[spacecraft]] with an [[Launch escape system|abort tower]].
+
+== Launch statistics ==
+=== Launch outcomes ===
+<!-- [based on New Glenn] PLEASE READ - Only add missions that are also represented in the list. If the mission is not in the list with sources, don't add it to the chart. Any mission that is labeled as part of a rideshare launch should not be in this chart. -->
+
+{{#invoke:Chart | bar chart
+<!-- UPDATE after each launch -->
+| float        = center
+| height       = 200
+| width        = 500
+| y tick marks = 1   <!-- adjust when max changes to avoid decimal fraction y-ticks -->
+| stack        = 1
+<!-- year       14 15 16 17 18 19 20 21 22 23 24 25 26 27 -->
+| group 1      = 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 0  <!-- Loss before launch -->
+| group 2      = 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 0  <!-- Loss after launch -->
+| group 3      = 0: 0: 0: 0: 0: 0: 0: 1: 0: 0: 0: 0: 0: 0  <!-- Partial failure -->
+| group 4      = 1: 0: 0: 0: 0: 0: 1: 0: 0: 0: 1: 1: 0: 0  <!-- Success -->
+| group 5      = 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 0: 1  <!-- Planned  -->
+| colors       = Black : DarkRed : Goldenrod : ForestGreen : LightBlue  <!-- Don't change colors without consensus; colorblind accessibility needs to be checked -->
+| group names = Loss before launch : Loss during flight : Partial failure : Success : Planned
+| x legends   = 2014::::::2020::2022::'24:'25:'26:'27
+}}
+
+== Launches ==
+{{Main|"Angara" launch vehicles launches list}}
+{{Launch log|OneSite=yes}}
+
+{{Launch|date=23 December 2014<br/>05:57|configuration=Angara A5 / [[Briz (rocket stage)|Briz-M]]|serial=71751|site=[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35]]|outcome=Success|spacecraft=IPM №1 (MGM №1)|user=[[Russian Space Forces|RVSN RF]]|function=[[Boilerplate (spaceflight)|Mass simulator]] {{cvt|2000|kg}}|orbit=[[Low Earth orbit|LEO]]<ref>{{cite web |url=http://ria.ru/space/20141223/1039717866.html|title=Russia made its first test launch "Angara-A5"|agency=RIA Novosti|date=December 23, 2014|access-date=December 23, 2014}}</ref>|remarks=Maiden flight of Angara A5, mass simulator intentionally not separated from Briz-M upper stage<ref>{{cite web|url=http://itar-tass.com/kosmos/1668132|title=Разгонный блок "Бриз-М" вывел на целевую орбиту условный спутник, запущенный на "Ангаре"|trans-title=Briz-M upper stage brought satellite to orbit, launched by Angara|language=Russian|agency=ITAR-TASS|date=December 23, 2014|access-date=December 23, 2014}}</ref> Orbital test flight No.1.}}
+
+{{Launch|date=14 December 2020<br/>05:50<ref>{{cite web|last=Zak|first=Anatoly|url=http://www.russianspaceweb.com/angara5-flight2.html|title=Second mission of the Angara-5 rocket |publisher=RussianSpaceWeb.com|date=3 October 2020|access-date=14 December 2020}}</ref>|configuration=Angara A5 / [[Briz (rocket stage)|Briz-M]]|serial=71752|site=[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35/1]]|outcome=Success|spacecraft=IPM №2 (MGM №2)|user=[[Russian Space Forces|RVSN RF]]|function=[[Boilerplate (spaceflight)|Mass simulator]] {{cvt|2400|kg}}|orbit=[[Geosynchronous orbit|GSO]]|remarks=Second orbital test flight. Orbital test flight No.2.}}
+
+{{Launch|date=27 December 2021<br/>19:00<ref>{{cite web |last=Mooney |first=Justin |url=https://www.nasaspaceflight.com/2021/12/angara-mgm-3/ |title=Russia launches third and final Angara A5 demonstration mission |work=[[NASASpaceFlight]] |date=27 December 2021 |access-date=30 December 2021}}</ref><ref>{{cite web |url=https://www.militarynews.ru/story.asp?rid=1&nid=563128&lang=RU |title=Третий испытательный пуск тяжелой ракеты "Ангара-А5" осуществлен с космодрома Плесецк - Минобороны РФ |trans-title=The third test launch of the Angara-A5 heavy rocket was carried out from the Plesetsk cosmodrome - Russian Defense Ministry |work=[[Interfax]] |date=27 December 2021 |access-date=30 December 2021 |language=ru}}</ref>|configuration=Angara A5 / [[Blok DM-03|Persei]]|serial=71753|site=[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35/1]]|outcome=Partial Failure|spacecraft=IPN №1 (MGM №3)|user=[[Russian Space Forces|RVSN RF]]|function=[[Boilerplate (spaceflight)|Mass simulator]] {{cvt|5400|kg}}|orbit=[[Supersynchronous orbit#Geocentric supersynchronous orbits|Geocentric supersynchronous]]|remarks=First flight test of Blok DM-03 upper stage variant for Angara. Upper stage failed to restart for 2nd burn, leaving upper stage and payload in low Earth orbit. They decayed from orbit after about two weeks. Orbital test flight No.3.}}
+
+{{Launch|date= 11 April 2024<br/>09:00|configuration=Angara A5 / [[Blok DM-03|Orion]]|serial=72901|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=Success|spacecraft=GMM-KA<br/>Gagarinets<br/>Dummy Cubesat|user= [[Roscosmos]]|function=[[Boilerplate (spaceflight)|Mass simulator]]|orbit=[[Geostationary orbit|GEO]]<br/>[[Low Earth orbit|LEO]]|remarks=First flight test of the Angara A5 from Vostochny Cosmodrome (Vostochny Angara Test Flight). Orbital test flight No.4.}}
+
+{{Launch |date=19 June 2025<br/>03:00<ref>{{Cite web |last=Zak |first=Anatoly |date=2025-06-18 |title=Angara-5 carries its first payloads |url=https://www.russianspaceweb.com/angara5-flight5.html |access-date=2025-06-19 |website=RussianSpaceWeb.com}}</ref> |configuration=Angara A5 / [[Briz-M]] |serial=71754 |site=[[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35/1]] |outcome=Success |spacecraft=[[List of Kosmos satellites (2501–2750)|Kosmos 2589]] (14F166A №1)<br/>[[List of Kosmos satellites (2501–2750)|Kosmos 2590]] (14F166A Subsat 1) |user=[[Russian Space Forces|RVSN RF]] |function= Classified |orbit=[[Geosynchronous orbit|GEO]] |remarks= First operational launch of Angara A5. A new long fairing is used in this launch.}}
+
+|colspan=6 style="background: silver; font-weight: bold;"|Future Launches
+|-
+
+{{Launch|date=2028<ref name="kp-20230815">{{cite tweet |author=Katya Pavlushchenko |user=katlinengrey |number=1691378590745534464 |title=Both the first uncrewed test flight and the first crewed test flight of the planned #Oryol spacecraft are scheduled for 2028, said the chief designer of ROS (it's not a misprint, now they call it ROS instead of ROSS), deputy director of RSC Energia Vladimir Kozhevnikov. |date=15 August 2023}}</ref>|configuration=Angara A5|serial=|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=TBD|spacecraft=[[Orel (spacecraft)|Orel]]|user=[[Roscosmos]]|function=[[Space capsule]]|orbit=[[Low Earth Orbit|LEO]]|remarks=Uncrewed test launch of Orel spacecraft.}}
+
+{{Launch|date=2028<ref name="kp-20230815"/><ref name="ria-20200213">{{cite web|url=https://ria.ru/20200213/1564630880.html|title=Определен срок полета российского корабля "Орел" с экипажем на МКС|trans-title=The scheduled time for the first crewed flight of the Russian spacecraft Orel to the ISS has been determined|agency=RIA Novosti|date=13 February 2020|access-date=28 April 2021|language=ru}}</ref>|configuration=Angara A5P|serial=|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=TBD|spacecraft=[[Orel (spacecraft)|Orel]]|user=[[Roscosmos]]|function=[[Space capsule]]|orbit=[[Low Earth Orbit|LEO]]|remarks=Uncrewed test launch of Orel to the International Space Station. First flight of the Angara A5P, a crew-rated variant of the Angara A5.<ref name="tass-20191106">{{cite web|url=https://tass.com/science/1087207|title=Russia to create Angara-A5P rocket for manned space launches by 2024|agency=TASS|date=6 November 2019|access-date=28 April 2021}}</ref>}}
+
+{{Launch|date=2028<ref name="kp-20230815"/><ref name="tass-20191106"/>|configuration=Angara A5P|serial=|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=TBD|spacecraft=[[Orel (spacecraft)|Orel]]|user=[[Roscosmos]]|function=[[Space capsule]]|orbit=[[Low Earth Orbit|LEO]]|remarks=Crewed test launch of Orel to the International Space Station.}}
+
+{{Launch|date=2029<ref name="nei-20260204">{{cite news |last=Honney |first=Tracey |url=https://www.neimagazine.com/news/russia-resets-lunar-programme/ |title=Russia resets lunar programme |work=Nuclear Engineering International |date=4 February 2026 |access-date=24 March 2026}}</ref>|configuration=Angara A5|serial=|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=TBD|spacecraft=[[Luna 27|Luna 27A]]|user=[[Roscosmos]]|function=[[Lunar lander]]|orbit=[[Selenocentric orbit|Selenocentric]]|remarks=Third mission of Luna-Glob Programme.}}
+
+{{Launch|date=NET 2029<ref name="ria-20200213"/>|configuration=Angara A5P|serial=|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=TBD|spacecraft=[[Orel (spacecraft)|Orel]]|user=[[Roscosmos]]|function=[[Space capsule]]|orbit=[[Low Earth Orbit|LEO]]|remarks=Crewed Orel flight test.}}
+
+{{Launch|date=2030<ref name="nei-20260204" />|configuration=Angara A5|serial=|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=TBD|spacecraft=[[Luna 27|Luna 27B]]|user=[[Roscosmos]]|function=[[Lunar lander]]|orbit=[[Selenocentric orbit|Selenocentric]]|remarks=Fourth mission of Luna-Glob Programme.}}
+
+{{Launch|date=NET 2030<ref name="ria-20200213"/>|configuration=Angara A5P|serial=|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=TBD|spacecraft=[[Orel (spacecraft)|Orel]]|user=[[Roscosmos]]|function=[[Space capsule]]|orbit=[[Low Earth Orbit|LEO]]|remarks=Crewed Orel flight test.}}
+
+{{Launch|date=2031<ref name="rsw-20260128">{{cite web |last=Zak |first=Anatoly |url=https://www.russianspaceweb.com/spacecraft-science-2026.html |title=Russian space science program faces widening years-long gap |work=RussianSpaceWeb |date=28 January 2026 |access-date=24 March 2026}}</ref>|configuration=Angara A5M / [[Blok DM-03|DM-03]]|serial=|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=TBD|spacecraft=[[Spektr-UV]]|user=[[Roscosmos]]|function=[[Ultraviolet]] [[space telescope]]|orbit=[[Inclined geosynchronous orbit|IGSO]]|remarks=}}
+
+{{Launch|date=2032<ref name="rsw-20260128" />|configuration=Angara A5|serial=|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=TBD|spacecraft=[[Luna 29]]|user=[[Roscosmos]]|function=[[Lunar orbiter]]|orbit=[[Selenocentric orbit|Selenocentric]]|remarks=Fifth mission of Luna-Glob Programme.}}
+
+{{Launch|date=2034<ref name="nei-20260204" />|configuration=Angara A5 / [[Blok DM-03|DM-03]]|serial=|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=TBD|spacecraft=[[Luna 28]]|user=[[Roscosmos]]|function=[[Lunar lander]] / [[Sample-return mission|Lunar sample return]]|orbit=[[Selenocentric orbit|Selenocentric]]|remarks=Lunar sample-return mission.}}
+
+{{Launch|date=2035<ref name="rsw-20260128" />|configuration=Angara A5V|serial=|site=[[Vostochny Cosmodrome|Vostochny]], [[Vostochny Cosmodrome Site 1A|Site 1A]]|outcome=TBD|spacecraft=[[Spektr-M]]|user=[[Roscosmos]]|function=Millimeter wavelength [[space telescope]]|orbit=[[Sun-Earth L2]] Lagrange Point|remarks=}}
+|}
+
+==See also==
+* [[Angara-1.2pp]]
+* [[Angara 1.2]]
+
+== References ==
+<references />
+
+==External links==
+*[https://www.youtube.com/watch?v=BLWrsJGiZsE First "Angara A5" launch from "Vostochny" Cosmodrome]
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+{{RD-170 rocket engine family}}
+
+[[Category:Space launch vehicles of Russia]]
+[[Category:Vehicles introduced in 2014]]

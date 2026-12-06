@@ -1,0 +1,153 @@
+{{Short description|Space launch vehicle}}
+{{Infobox Rocket
+|name = Minotaur I
+|image = NFIRE1.jpg
+|caption = Minotaur I with [[NFIRE]] at MARS
+|function = Small expendable launch system
+| manufacturer = {{Ubli
+   | [[Orbital Sciences Corporation|Orbital Sciences]] (2000–2015)
+   | [[Orbital ATK]] (2015–2018)
+   | [[Northrop Grumman]] (2018–present)
+   }}
+|country-origin = United States
+|height = {{convert|19.21|m}}
+|diameter = {{convert|1.67|m}}
+|mass = {{convert|36200|kg}}
+|stages = 4 or 5
+|capacities =  
+  {{Infobox Rocket/Payload
+  |location =  [[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|580|kg}} }}
+  {{Infobox Rocket/Payload
+  |location =  [[sun synchronous orbit|SSO]]
+  |kilos    =  {{convert|331|kg}} }}
+|status = Active
+|sites = {{Unbulleted list
+   | [[Vandenberg SFB|Vandenberg]], [[Vandenberg Space Launch Complex 8|SLC-8]]
+   | [[Mid-Atlantic Regional Spaceport|Wallops Island]], [[Mid-Atlantic Regional Spaceport#LP-0B|LP-0B]]
+   }}
+|first= 27 January 2000
+|last= 18 June 2024
+|launches = 13
+|success = 13
+|stagedata    =  
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  First
+  |name       =  [[M55A1]]
+  |engines    =  1 [[solid rocket|Solid]]
+  |thrust     =  {{convert|935|kN}}
+  |burntime   =  
+  |fuel       =  [[solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  Second
+  |name       =  [[SR19 (rocket stage)|SR19]]
+  |engines    =  1 [[solid rocket|Solid]]
+  |thrust     =  {{convert|268|kN}}
+  |burntime   =  
+  |fuel       =  [[solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  Third
+  |name       =  [[Orion (rocket stage)|Orion 50XL]]
+  |engines    =  1 [[solid rocket|Solid]]
+  |thrust     =  {{convert|118.2|kN}}
+  |burntime   =  74 seconds
+  |fuel       =   [[solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  Fourth
+  |name       =  [[Orion (rocket stage)|Orion 38]]
+  |engines    =  1 [[solid rocket|Solid]]
+  |thrust     =  {{convert|34.8|kN}}
+  |burntime   =  68 seconds
+  |fuel       =  [[solid rocket|Solid]]
+  }}
+}}
+The '''Minotaur I''', or just '''Minotaur''' is an American [[expendable launch system]] derived from the [[LGM-30 Minuteman|Minuteman II]] missile.<ref name=minotaur-factsheet /> It is used to launch [[Small satellite|small satellites]] for the [[Us government|US Government]], and is a member of the [[Minotaur (rocket family)|Minotaur]] family of rockets produced by [[Orbital Sciences Corporation]] (now [[Northrop Grumman]]).<ref>{{Cite web|title=Minotaur Rocket|url=https://www.northropgrumman.com/space/minotaur-rocket|access-date=2021-06-07|website=Northrop Grumman|language=en-US}}</ref>
+
+==Vehicle==
+Minotaur I rockets consist of the [[M55A1]] [[Multistage rocket|first stage]] and [[SR19 (rocket stage)|SR19]] second stage of a decommissioned Minuteman missile.<ref name="minotaur-factsheet" /> The [[Orion (rocket stage)|Orion 50XL]] and [[Orion (rocket stage)|Orion 38]], from the [[Pegasus (rocket)|Pegasus]] rocket, are used as third and fourth stages. A HAPS (Hydrazine Auxiliary Propulsion System) upper stage can also be flown if greater precision is needed, or the rocket needs to be able to maneuver to deploy multiple payloads.<ref name="minotaur-i-user-guide">{{cite web|title=Minotaur I User's Guide - Release 3.0|url=http://www.orbitalatk.com/flight-systems/space-launch-vehicles/minotaur/docs/MinotaurI_UG.pdf|publisher=[[Orbital Sciences Corporation]]|access-date=1 September 2015}}</ref> It can place up to {{convert|580|kg}} of payload into a {{convert|185|km|adj=on|sp=us}} [[low Earth orbit]] at 28.5 degrees of [[inclination]].<ref name="minotaur-factsheet">{{cite web |url=https://www.nasa.gov/centers/wallops/pdf/326336main_Minotaur_I_Fact.pdf |title=Minotaur I Space Launch Vehicle—Fact Sheet |year=2006 |work=[[Orbital Sciences]] |publisher=[[NASA]] |access-date=15 June 2021 |archive-date=6 July 2022 |archive-url=https://web.archive.org/web/20220706195329/https://www.nasa.gov/centers/wallops/pdf/326336main_Minotaur_I_Fact.pdf |url-status=dead}}</ref>
+
+The Minotaur I is 69 feet tall and 5 feet wide.<ref>{{Cite web|title=NASA - TacSat-2 Mission Information|url=https://www.nasa.gov/centers/wallops/missions/tacsat2.html|access-date=2021-08-03|website=www.nasa.gov|language=en|archive-date=2022-06-28|archive-url=https://web.archive.org/web/20220628204209/https://www.nasa.gov/centers/wallops/missions/tacsat2.html|url-status=dead}}</ref>
+
+Initially Minotaur I launches are conducted from [[Vandenberg AFB Space Launch Complex 8|Space Launch Complex 8]] at the [[Vandenberg Air Force Base]]. Starting with the launch of [[TacSat-2]] in December 2006, launches have also been conducted from [[Mid-Atlantic Regional Spaceport Launch Pad 0|Pad 0B]] at the [[Mid-Atlantic Regional Spaceport]] on [[Wallops Island]].<ref name=minotaur-i-user-guide/>
+
+==Launch history==
+There have been thirteen launches of the Minotaur I, all successful. 
+
+{| class="wikitable sortable"
+|+ Minotaur I launch history
+|-
+! Flight
+!Date ([[UTC]])!! Payload !! Launch pad !! Trajectory !! Result
+|-
+| 1
+|January 27, 2000<br />03:03:06 ||[[JAWSat]] (P98-1) ([[FalconSat1]] / [[ASUSat1]] / [[OCSE (satellite)|OCSE]] / [[OPAL (satellite)|OPAL]]) || [[Vandenberg Air Force Base|Vandenberg]] [[Vandenberg AFB Space Launch Complex 8|SLC-8]] || LEO || {{Success}}<ref>{{cite web|last=Ray|first=Justin|title=Spaceflight Now - Minotaur Mission Report - Mission Status Center - JAWSAT|url=http://www.spaceflightnow.com/osp/jawsat/status.html|access-date=21 April 2013}}</ref> 
+|-
+| 2
+|July 19, 2000<br />20:09:00 ||[[MightySat-2|MightySat II.1]] (Sindri, P99-1) / [[MEMS 2A]] / [[MEMS 2B]] || Vandenberg SLC-8 || LEO || {{Success}}<ref>{{cite web|last=Ray|first=Justin|title=Spaceflight Now - Minotaur Mission Report - Mission Status Center - Mightysat 2.1|url=http://www.spaceflightnow.com/osp/msat2.1/status.html|access-date=21 April 2013}}</ref> 
+|-
+| 3
+|April 11, 2005<br />13:35:00 ||[[XSS-11]] || [[File:Minotaur rocket launch.jpg|frameless|150x150px]]<br>Vandenberg SLC-8 || LEO || {{Success}}<ref>{{cite web|last=Ray|first=Justin|title=Minotaur rocket launches U.S. military spacecraft|url=http://www.spaceflightnow.com/minotaur/xss11/|publisher=Spaceflight Now|access-date=21 April 2013}}</ref> 
+|-
+| 4
+|September 23, 2005<br />02:24:00 ||[[Streak (STP-R1)]] || [[File:Minotaur 1 with Streak (23 Sep. 2005).jpg|frameless|150x150px]]<br>Vandenberg SLC-8 || LEO || {{Success}}<ref>{{cite web|last=Ray|first=Justin|title=Rocket launch paints sky with breath-taking scene|url=http://www.spaceflightnow.com/minotaur/stpr1/|publisher=Spaceflight Now|access-date=21 April 2013}}</ref> 
+|-
+| 5
+|April 15, 2006<br />01:40:00 ||[[Constellation Observing System for Meteorology, Ionosphere, and Climate|COSMIC (FORMOSAT-3)]] || Vandenberg SLC-8 || LEO || {{Success}}<ref>{{cite web|last=Ray|first=Justin|title=Spaceflight Now - Minotaur Mission Report - Mission Status Center - COSMIC|url=http://www.spaceflightnow.com/minotaur/cosmic/status.html|publisher=Spaceflight Now|access-date=21 April 2013}}</ref> 
+|-
+| 6
+|December 16, 2006<br />12:00 ||[[TacSat-2]] / [[GeneSat-1]] || [[File:Minotaur awaiting launch.jpg|frameless|150x150px]]<br>[[Mid-Atlantic Regional Spaceport|MARS]] [[Mid-Atlantic Regional Spaceport Launch Pad 0|LP-0B]] || LEO || {{Success}}<ref>{{cite web|last=Clark|first=Stephen|title=Minotaur rocket makes sunrise ascent from Virginia|url=http://www.spaceflightnow.com/minotaur/tacsat2/|publisher=Spaceflight Now|access-date=21 April 2013}}</ref> 
+|-
+| 7
+|April 24, 2007<br />06:48 ||[[Near Field Infrared Experiment|NFIRE]] || [[File:NFIRE1.jpg|frameless|150x150px]]<br>MARS LP-0B || LEO || {{Success}}<ref>{{cite web|last=Ray|first=Justin|title=Missile research spacecraft soars into orbit from Virginia|url=http://www.spaceflightnow.com/minotaur/nfire/|publisher=Spaceflight Now|access-date=21 April 2013}}</ref> 
+|-
+| 8
+|May 19, 2009<br />23:55 ||[[TacSat-3]] || [[File:TacSat3 launch 090518-F-9999B-001 (cropped).jpg|frameless|150x150px]]<br>MARS LP-0B || LEO || {{Success}}<ref>{{cite web|last=Clark|first=Stephen|title=Minotaur lofts experimental satellite for U.S. military|url=http://www.spaceflightnow.com/minotaur/tacsat3/|publisher=Spaceflight Now|access-date=21 April 2013}}</ref>
+|-
+| 9
+|February 6, 2011<br />12:26 ||[[USA-225]] (NROL-66) || [[File:Minotaur-1 NROL-66.jpg|frameless|150x150px]]<br>Vandenberg SLC-8 || LEO || {{Success}}<ref>{{cite web|title=Orbital Successfully Launches Minotaur I Rocket for U.S. Air Force|url=http://www.orbital.com/NewsInfo/release.asp?prid=763|publisher=[[Orbital Sciences Corporation]]|access-date=21 April 2013}}</ref>
+|-
+| 10
+|June 30, 2011<br />03:09 ||[[ORS-1]] || | [[File:Minotaur I with ORS-1 on MARS pad 0B (110622-F-PF707-001).jpg|frameless|150x150px]]<br>[[Mid-Atlantic Regional Spaceport|MARS]] [[Mid-Atlantic Regional Spaceport Launch Pad 0|LP-0B]] || LEO || {{Success}}<ref>{{cite web|title=Orbital Successfully Launches Minotaur I Rocket Carrying ORS-1 Satellite for the U.S. Air Force|url=http://www.orbital.com/NewsInfo/release.asp?prid=777|publisher=[[Orbital Sciences Corporation]]|access-date=21 April 2013}}</ref> 
+|-
+| 11
+|November 20, 2013<br />01:15 ||[[ORS-3]],<ref>
+{{cite web|title=Media Accreditation Open for ORS-3 Mission from Wallops in November|url=http://www.nasa.gov/press/2013/october/media-accreditation-open-for-ors-3-mission-from-wallops-in-november|work=[[NASA]]|date=30 October 2013|access-date=30 October 2013}}</ref> [[STPSat-3]] and 28 [[CubeSat]] satellites<ref>{{cite web|title=Orbital's Minotaur I successfully lofts multitude of payloads|date=19 November 2013 |url=http://www.nasaspaceflight.com/2013/11/orbital-minotaur-1-multitude-payloads/|publisher=[[NASASpaceFlight.com]]|access-date=20 November 2013}}</ref> || | [[File:Minotaur-1 ors-3 wd13-156-067 0.jpg|frameless|150x150px]]<br>MARS LP-0B || LEO || {{Success}}<ref>{{cite web|title=Orbital Successfully Launches Minotaur I Rocket Supporting ORS-3 Mission for the U.S. Air Force|url=https://online.wsj.com/article/PR-CO-20131119-914856.html?dsk=y|publisher=[[Wall Street Journal]]|access-date=20 November 2013}}</ref>
+|-
+| 12
+|June 15, 2021<br />13:35 || [[NROL]]-111 || | MARS LP-0B || [[Low Earth orbit|LEO]] || {{Success}}<ref>{{cite web |url=https://news.northropgrumman.com/news/releases/northrop-grumman-successfully-launches-minotaur-i-rocket-for-the-national-reconnaissance-office |title=Northrop Grumman Successfully Launches Minotaur I Rocket for the National Reconnaissance Office |work=[[Northrop Grumman]] |date=15 June 2021 |access-date=15 June 2021 |archive-date=14 September 2021 |archive-url=https://web.archive.org/web/20210914000154/https://news.northropgrumman.com/news/releases/northrop-grumman-successfully-launches-minotaur-i-rocket-for-the-national-reconnaissance-office |url-status=dead }}</ref>
+|-
+|13
+|June 18, 2024<br />07:01
+|Mk21A reentry vehicle test
+|[[File:MINOTAUR I ROCKET LAUNCHES FROM VSFB (8505466).jpg|frameless|100x100px]]<br>Vandenberg TP-01
+|Suborbital
+|{{Success}}<ref>{{Cite web |last=Hadley |first=Greg |date=2024-06-18 |title=Air Force, Lockheed Test New Reentry Vehicle for Sentinel ICBM |url=https://www.airandspaceforces.com/air-force-lockheed-test-new-reentry-vehicle-sentinel/ |access-date=2024-06-29 |website=Air & Space Forces Magazine |language=en-US}}</ref>
+|}
+
+==See also==
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+
+==References==
+{{reflist}}
+{{refbegin}}
+*{{cite web|url=http://www.orbital.com/NewsInfo/Publications/Minotaur_I_Fact.pdf|title=Fact Sheet|work=Minotaur I|publisher=Orbital Sciences Corporation|access-date=2009-04-28}}
+*{{cite web|url=http://www.orbital.com/SpaceLaunch/Minotaur/I/minotaur_history.shtml|title=Minotaur Mission History|work=Minotaur I|publisher=Orbital Sciences Corporation|access-date=2009-04-28}}
+*{{cite web|url=http://www.orbitalatk.com/flight-systems/space-launch-vehicles/minotaur/docs/MinotaurI_UG.pdf|title=Minotaur I Users Guide|work=Minotaur I|publisher=Orbital Sciences Corporation|access-date=2015-09-01}}
+*{{cite web|url=http://www.astronautix.com/lvs/minotaur.htm|title=Minotaur|first=Mark|last=Wade|publisher=[[Encyclopedia Astronautica]]|access-date=2009-04-28|url-status=dead|archive-url=https://web.archive.org/web/20090508113707/http://www.astronautix.com/lvs/minotaur.htm|archive-date=2009-05-08}}
+*{{cite web|url=http://space.skyrocket.de/doc_lau/minotaur-1.htm|title=Minotaur-1 (OSP-SLV)|first=Gunter|last=Krebs|publisher=Gunter's Space Page|access-date=2009-04-28}}
+*{{cite web|url=http://space.skyrocket.de/doc_lau_det/minotaur-1.htm|title=Minotaur-1 (OSP-SLV)|first=Gunter|last=Krebs|publisher=Gunter's Space Page|access-date=2009-04-28}}
+*{{cite web|url=http://space.skyrocket.de/doc_lau_det/minotaur-1_haps.htm|title=Minotaur-1 HAPS (OSP-SLV)|first=Gunter|last=Krebs|publisher=Gunter's Space Page|access-date=2009-04-28}}
+{{refend}}
+{{-}}{{Orbital Sciences Corporation|state=collapsed}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Minotaur (rocket family)]]

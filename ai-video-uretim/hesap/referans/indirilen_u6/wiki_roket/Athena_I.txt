@@ -1,0 +1,90 @@
+{{Short description|American small space launch rocket}}
+{{about|the rocket|the laptop|Athena 1 (computer)|other first Athenas|Athena (disambiguation)}}
+{{Infobox rocket
+|name = Athena I
+|image = Athena 1 rocket launching from Kodiak Island.jpg
+|caption = Launch of an Athena I on the Kodiak Star mission.
+|manufacturer = [[Lockheed Martin]]<br>[[Alliant Techsystems]]
+|function = Small [[expendable launch system]]
+|country-origin = United States
+|status = Retired
+|sites = {{plainlist|
+* [[CCAFS|Cape Canaveral]] [[LC-46]]
+* [[Vandenberg AFB]] [[SLC-6]]
+* [[Kodiak Launch Complex]]
+}}
+|success = 3
+|fail = 1
+|launches = 4
+|first = 15 August 1995
+|last = 30 September 2001
+|family      =  [[Athena (rocket family)|Athena]]
+|derivatives =  [[Athena II]]
+|comparable  =  [[Falcon 1]]<br/>[[Minotaur IV]]<br/>[[Taurus (rocket)|Taurus]]
+|height       =  {{convert|18.9|m}}
+|diameter     =  {{convert|2.36|m}}
+|mass         =  {{convert|66300|kg}}
+|stages       =  Three
+|capacities =  
+  {{Infobox rocket/Payload
+  |location =  [[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|820|kg}}
+  }}
+  {{Infobox rocket/Payload
+  |location =  [[Sun-synchronous orbit|SSO]]
+  |kilos    =  {{convert|360|kg}}
+  }}
+|stagedata={{Infobox rocket/Stage
+  |type       = stage
+  |stageno    = First
+  |name       = [[Castor 120]]
+  |engines    = 1 [[solid-fuel rocket|solid]]
+  |thrust     = {{convert|1900|kN}}
+  |SI         = 280 sec
+  |burntime   = 83 seconds
+  |fuel       = [[Hydroxyl-terminated polybutadiene|HTPB]]/[[Ammonium perchlorate|AP]]
+  }} {{Infobox rocket/Stage
+  |type       = stage
+ 
+  |stageno    = Second
+  |name       = [[Orbus 21D]]
+  |engines    = 1 solid
+  |thrust     = {{convert|189.2|kN}}
+  |SI         = 293 sec
+  |burntime   = 150 seconds
+  |fuel       = HTPB/AP
+  }}  {{Infobox rocket/Stage
+  |type       = stage
+  |stageno    = Third
+  |name       = [[Orbital Adjustment Module|OAM]]
+  |engines    =  4 [[MR-107]]
+  |thrust     =  {{convert|882|N}}
+  |SI         =  222 sec
+  |burntime   =  1,500 seconds
+  |fuel       = [[Hydrazine]]
+  }}
+}}
+The '''Athena I''', known as the '''Lockheed Launch Vehicle''' ('''LLV''') at the time of its first flight and '''Lockheed Martin Launch Vehicle''' ('''LMLV''') at the time of its second flight,<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/athena.htm |title=Athena |last=Wade |first=Mark |publisher=Encyclopedia Astronautica |access-date=26 March 2010 |archive-url=https://web.archive.org/web/20100329150041/http://www.astronautix.com/lvs/athena.htm |archive-date=29 March 2010 |url-status=dead }}</ref> was an American small [[expendable launch system]] which was used for four launches between 1995 and 2001. It is a member of the [[Athena (rocket family)|Athena]] family of rockets, along with the larger [[Athena II]].<ref name="2G">{{cite web|url=http://www.lockheedmartin.com/news/press_releases/2010/0325_ss_athena.html |title=Lockheed Martin and ATK Announce 2nd Generation Athena Launch Vehicles |date=25 March 2010 |publisher=Lockheed Martin |access-date=26 March 2010 |archive-url=https://web.archive.org/web/20100328161229/http://www.lockheedmartin.com/news/press_releases/2010/0325_ss_athena.html |archive-date=28 March 2010 |url-status=dead }}</ref>
+
+The Athena I is a three-stage rocket, consisting of solid first and second stages, and a [[monopropellant]] liquid-fuelled third stage. The first stage is a [[Castor 120]], which is also used on some versions of the [[Taurus (rocket)|Taurus]] rocket. An [[Orbus 21D]] motor was used as the second stage on launches up to 2001.<ref name="OSC-TII">{{cite web|url=http://www.orbital.com/NewsInfo/Publications/TaurusII_Bro.pdf|title=Taurus II|publisher=Orbital Sciences Corporation|access-date=26 March 2010| archive-url= https://web.archive.org/web/20100326170415/http://www.orbital.com/NewsInfo/Publications/TaurusII_Bro.pdf| archive-date= 26 March 2010 | url-status= live}}</ref> The third stage is an [[Orbital Adjustment Module]], fuelled by [[hydrazine]] and propelled by four [[MR-107]] engines, which is used for final insertion.<ref name="GSP">{{cite web|url=http://space.skyrocket.de/doc_lau/athena-llv.htm|title=Athena (LLV / LMLV)|last=Krebs|first=Gunter|publisher=Gunter's Space Page|access-date=26 March 2010| archive-url= https://web.archive.org/web/20100213074354/http://space.skyrocket.de/doc_lau/athena-llv.htm| archive-date= 13 February 2010 | url-status= live}}</ref><ref name="OAM">{{cite web|url=http://www.astronautix.com/stages/oam.htm|title=OAM|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=26 March 2010| archive-url= https://web.archive.org/web/20100401041052/http://www.astronautix.com/stages/oam.htm| archive-date= 1 April 2010 | url-status= dead}}</ref>
+
+Prior to its retirement in 2001, Athena I launches were made from [[Vandenberg AFB Space Launch Complex 6|Space Launch Complex 6]] at [[Vandenberg Air Force Base]], [[Spaceport Florida Launch Complex 46|Launch Complex 46]] at [[Spaceport Florida]], and [[Kodiak Launch Complex Pad 1|Pad 1]] of the [[Kodiak Launch Complex]].
+
+Four Athena I launches have been conducted, with one failure. Its maiden flight was conducted from SLC-6 at Vandenberg, and lifted off at 22:30 [[UTC]] on 15 August 1995. It was intended to place [[GemStar-1]] into orbit, however the rocket was destroyed by the [[range safety officer]] after the failure of its [[thrust vectoring]] system resulted in a loss of control. The launch was the first from SLC-6, which had originally been built for the [[Titan (rocket family)|Titan III]] rocket for launches of the [[Manned Orbital Laboratory]], and was later rebuilt for polar orbit [[Space Shuttle]] launches. Both MOL and polar Shuttle flights were cancelled before any launches were made from SLC-6.
+The next Athena I launch was on 23 August 1997, and successfully placed the [[Lewis (satellite)|Lewis]] satellite into orbit for [[NASA]]. This launch also took place from SLC-6 at Vandenberg. The third Athena I launch was from LC-46 at Spaceport Florida, and took place on 27 January 1999. The payload, [[ROCSAT-1]], was the first satellite to be operated by the [[Republic of China]]. The fourth launch, which was conducted on 30 September 2001, was the first orbital launch to be made from Kodiak Island. Known as the ''Kodiak Star'' mission,<ref>{{cite web|url=http://www-pao.ksc.nasa.gov/kscpao/nasafact/kstar.htm |title=Athena I Kodiak Star Launch |date=10 September 2001 |publisher=NASA |access-date=26 March 2010 |url-status=dead |archive-url=https://web.archive.org/web/20100527223337/http://www-pao.ksc.nasa.gov/kscpao/nasafact/kstar.htm |archive-date=27 May 2010 }}</ref> it successfully placed the [[Starshine 3]], [[PicoSAT|PicoSAT 9]], [[PCSat]] and [[SAPPHIRE]] satellites into orbit.<ref name="JSR-LL">{{cite web|url=http://planet4589.org/space/log/launchlog.txt|title=Launch Log|last=McDowell|first=Jonathan|publisher=Jonathan's Space Page|access-date=26 March 2010| archive-url= https://web.archive.org/web/20100507025754/http://planet4589.org/space/log/launchlog.txt| archive-date= 7 May 2010 | url-status= live}}</ref>
+
+==See also==
+*[[ALV X-1]]
+*[[Comparison of small lift launch systems]]
+*[[Comparison of solid-fuelled orbital launch systems]]
+*[[Antares (rocket)]]
+
+==References==
+{{reflist}}
+
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Space launch vehicles of the United States]]
+[[Category:Lockheed Martin space launch vehicles]]
+[[Category:Alliant Techsystems]]

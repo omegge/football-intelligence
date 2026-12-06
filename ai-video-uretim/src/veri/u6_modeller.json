@@ -1,0 +1,438 @@
+{
+ "roket_sayisi": {
+  "deger": 413,
+  "sinif": "SAYIM",
+  "kaynak": "Wikipedia iki karşılaştırma tablosu, yörünge denemesi yapmış yapılandırmalar"
+ },
+ "durum_sayilari": {
+  "deger": {
+   "aktif": 93,
+   "test": 13,
+   "emekli": 307
+  },
+  "sinif": "SAYIM",
+  "kaynak": "aynı"
+ },
+ "boyu_bilinen": {
+  "deger": 412,
+  "sinif": "SAYIM",
+  "kaynak": "aynı"
+ },
+ "iki_kaynak_durumu": {
+  "deger": {
+   "uyumlu": 234,
+   "farkli": 79,
+   "tek_kaynak": 100
+  },
+  "sinif": "SAYIM",
+  "kaynak": "tablo boyu vs makale infobox boyu (±%3)"
+ },
+ "cap_bilinen": {
+  "deger": 314,
+  "sinif": "SAYIM",
+  "kaynak": "makale infobox"
+ },
+ "en_uzun_5": {
+  "deger": [
+   {
+    "ad": "Starship Block 3",
+    "boy_m": 124.4,
+    "ilk": 2026,
+    "iki_kaynak": "uyumlu",
+    "makale_boy": [
+     121.3
+    ]
+   },
+   {
+    "ad": "Saturn V",
+    "boy_m": 110.6,
+    "ilk": 1967,
+    "iki_kaynak": "uyumlu",
+    "makale_boy": [
+     110.64240000000001
+    ]
+   },
+   {
+    "ad": "N1",
+    "boy_m": 105.3,
+    "ilk": 1969,
+    "iki_kaynak": "uyumlu",
+    "makale_boy": [
+     105.3
+    ]
+   },
+   {
+    "ad": "SLS Block 1",
+    "boy_m": 98.3,
+    "ilk": 2022,
+    "iki_kaynak": "uyumlu",
+    "makale_boy": [
+     98.1456
+    ]
+   },
+   {
+    "ad": "New Glenn 7x2",
+    "boy_m": 98.0,
+    "ilk": 2025,
+    "iki_kaynak": "uyumlu",
+    "makale_boy": [
+     98.0
+    ]
+   }
+  ],
+  "sinif": "OLCUM",
+  "kaynak": "tablo"
+ },
+ "en_kisa_5": {
+  "deger": [
+   {
+    "ad": "Pilot II",
+    "boy_m": 4.4,
+    "ilk": 1958,
+    "firlatma": 10.0
+   },
+   {
+    "ad": "SS-520",
+    "boy_m": 9.5,
+    "ilk": 2017,
+    "firlatma": 2.0
+   },
+   {
+    "ad": "Rocket 3.2",
+    "boy_m": 11.6,
+    "ilk": 2020,
+    "firlatma": 1.0
+   },
+   {
+    "ad": "Rocket 3.1",
+    "boy_m": 11.6,
+    "ilk": 2020,
+    "firlatma": 1.0
+   },
+   {
+    "ad": "Rocket 3.0",
+    "boy_m": 11.6,
+    "ilk": 2020,
+    "firlatma": 1.0
+   }
+  ],
+  "sinif": "OLCUM",
+  "kaynak": "tablo"
+ },
+ "ss520": {
+  "deger": {
+   "boy_m": 9.5,
+   "tarih": "2018-02-03",
+   "yuk_kg": 4,
+   "kaynak": "S-Series (rocket family): SS-520-5, 3 Şub 2018, TRICOM-1R 3U CubeSat yörüngede"
+  },
+  "sinif": "OLCUM",
+  "kaynak": "S-Series (rocket family): SS-520-5, 3 Şub 2018, TRICOM-1R 3U CubeSat yörüngede"
+ },
+ "toplam_firlatma": {
+  "deger": 7590,
+  "sinif": "SAYIM",
+  "kaynak": "tablo 'launches' sütunu + EK_FIRLATMA (Falcon şablonu)"
+ },
+ "firlatmasi_bilinmeyen": {
+  "deger": [
+   "Long March 10A",
+   "Soyuz-5 (Irtysh)",
+   "Long March 1D"
+  ],
+  "sinif": "SAYIM",
+  "kaynak": "tabloda boş"
+ },
+ "en_cok_ucan": {
+  "deger": [
+   {
+    "ad": "Soyuz-U",
+    "firlatma": 786,
+    "boy_m": 51.1,
+    "yillar": [
+     1973,
+     2017
+    ]
+   },
+   {
+    "ad": "Falcon 9 Block 5",
+    "firlatma": 651,
+    "boy_m": 70.0,
+    "yillar": [
+     2018,
+     2026
+    ]
+   },
+   {
+    "ad": "Kosmos-3M",
+    "firlatma": 445,
+    "boy_m": 32.4,
+    "yillar": [
+     1967,
+     2010
+    ]
+   },
+   {
+    "ad": "Proton-K",
+    "firlatma": 311,
+    "boy_m": 50.0,
+    "yillar": [
+     1965,
+     2012
+    ]
+   },
+   {
+    "ad": "Voskhod",
+    "firlatma": 299,
+    "boy_m": 44.1,
+    "yillar": [
+     1963,
+     1976
+    ]
+   },
+   {
+    "ad": "Molniya-M",
+    "firlatma": 280,
+    "boy_m": 43.4,
+    "yillar": [
+     1965,
+     2010
+    ]
+   },
+   {
+    "ad": "Atlas-Centaur",
+    "firlatma": 148,
+    "boy_m": 38.8,
+    "yillar": [
+     1962,
+     1983
+    ]
+   },
+   {
+    "ad": "Space Shuttle",
+    "firlatma": 135,
+    "boy_m": 56.1,
+    "yillar": [
+     1981,
+     2011
+    ]
+   }
+  ],
+  "sinif": "SAYIM",
+  "kaynak": "tablo"
+ },
+ "tek_ucus_sayisi": {
+  "deger": 84,
+  "sinif": "SAYIM",
+  "kaynak": "tablo: yalnızca 1 fırlatma yapmış yapılandırma"
+ },
+ "ilk10_payi": {
+  "deger": 0.4353096179183136,
+  "sinif": "SAYIM",
+  "kaynak": "en çok uçan 10 yapılandırmanın toplam fırlatmadaki payı"
+ },
+ "ulke_yapilandirma": {
+  "deger": {
+   "ABD": 195,
+   "Çin": 66,
+   "SSCB/Rusya": 55,
+   "Avrupa": 25,
+   "Japonya": 20,
+   "Hindistan": 14,
+   "İran": 8,
+   "Ukrayna": 6,
+   "Kuzey Kore": 4,
+   "Güney Kore": 3,
+   "İsrail": 3,
+   "Japonya + ABD": 3,
+   "SSCB/Rusya + Ukrayna": 3,
+   "SSCB/Rusya + Avrupa": 2,
+   "ABD + Yeni Zelanda": 1,
+   "Avustralya": 1,
+   "Kuzey Kore + SSCB/Rusya": 1,
+   "Birleşik Krallık": 1,
+   "Güney Kore + SSCB/Rusya": 1,
+   "Brezilya": 1
+  },
+  "sinif": "SAYIM",
+  "kaynak": "tablo 'Origin' (karma kökenler ham kodla kalır)"
+ },
+ "ulke_firlatma": {
+  "deger": {
+   "SSCB/Rusya": 3100,
+   "ABD": 2606,
+   "Çin": 799,
+   "Avrupa": 319,
+   "SSCB/Rusya + Ukrayna": 264,
+   "Japonya": 122,
+   "Hindistan": 104,
+   "ABD + Yeni Zelanda": 93,
+   "Ukrayna": 70,
+   "SSCB/Rusya + Avrupa": 27,
+   "İran": 24,
+   "Japonya + ABD": 24,
+   "İsrail": 13,
+   "Kuzey Kore": 9,
+   "Güney Kore": 7,
+   "Güney Kore + SSCB/Rusya": 3,
+   "Birleşik Krallık": 2,
+   "Brezilya": 2,
+   "Avustralya": 1,
+   "Kuzey Kore + SSCB/Rusya": 1
+  },
+  "sinif": "SAYIM",
+  "kaynak": "aynı"
+ },
+ "boy_rekor_zinciri": {
+  "deger": [
+   {
+    "yil": 1957,
+    "ad": "Sputnik 8K71PS",
+    "boy_m": 30.0,
+    "iki_kaynak": "uyumlu"
+   },
+   {
+    "yil": 1958,
+    "ad": "Sputnik 8A91",
+    "boy_m": 31.1,
+    "iki_kaynak": "farkli"
+   },
+   {
+    "yil": 1960,
+    "ad": "Molniya",
+    "boy_m": 43.4,
+    "iki_kaynak": "uyumlu"
+   },
+   {
+    "yil": 1961,
+    "ad": "Saturn I",
+    "boy_m": 57.4,
+    "iki_kaynak": "uyumlu"
+   },
+   {
+    "yil": 1966,
+    "ad": "Saturn IB",
+    "boy_m": 68.1,
+    "iki_kaynak": "farkli"
+   },
+   {
+    "yil": 1967,
+    "ad": "Saturn V",
+    "boy_m": 110.6,
+    "iki_kaynak": "uyumlu"
+   },
+   {
+    "yil": 2026,
+    "ad": "Starship Block 3",
+    "boy_m": 124.4,
+    "iki_kaynak": "uyumlu"
+   }
+  ],
+  "sinif": "SAYIM",
+  "kaynak": "tablo boyu, ilk uçuş yılına göre"
+ },
+ "on_yil_medyan_boy": {
+  "deger": {
+   "1950": {
+    "n": 14,
+    "medyan_m": 26.9
+   },
+   "1960": {
+    "n": 76,
+    "medyan_m": 31.0
+   },
+   "1970": {
+    "n": 55,
+    "medyan_m": 34.0
+   },
+   "1980": {
+    "n": 32,
+    "medyan_m": 39.4
+   },
+   "1990": {
+    "n": 53,
+    "medyan_m": 38.8
+   },
+   "2000": {
+    "n": 49,
+    "medyan_m": 49.5
+   },
+   "2010": {
+    "n": 60,
+    "medyan_m": 44.1
+   },
+   "2020": {
+    "n": 72,
+    "medyan_m": 47.2
+   }
+  },
+  "sinif": "SAYIM",
+  "kaynak": "ilk uçuş on yılı"
+ },
+ "uc_uca_km": {
+  "deger": 15.90679,
+  "sinif": "ANALITIK",
+  "kaynak": "boyu bilinen tüm yapılandırmaların boy toplamı"
+ },
+ "boy_yuk_fit": {
+  "deger": {
+   "n": 348,
+   "a": -2.4043037426021527,
+   "us": 3.6499514409816847,
+   "r2": 0.6894433638327535
+  },
+  "sinif": "ANALITIK",
+  "kaynak": "log10(LEO kg) = a + us·log10(boy m); en küçük kareler"
+ },
+ "yapilar": {
+  "deger": {
+   "ozgurluk_heykeli": {
+    "en": "Statue of Liberty (ground to torch)",
+    "tr": "Özgürlük Heykeli (zeminden meşaleye)",
+    "m": 92.9894,
+    "kaynak": "Statue of Liberty: 305 ft 1 in",
+    "saturn_orani": 1.1893828758976828
+   },
+   "big_ben": {
+    "en": "Big Ben (Elizabeth Tower)",
+    "tr": "Big Ben (Elizabeth Kulesi)",
+    "m": 96.3168,
+    "kaynak": "Big Ben: 316 ft",
+    "saturn_orani": 1.1482939632545932
+   },
+   "galata": {
+    "en": "Galata Tower",
+    "tr": "Galata Kulesi",
+    "m": 62.59,
+    "kaynak": "Galata Tower: 62.59 m (zeminden çatı ucuna)",
+    "saturn_orani": 1.7670554401661605
+   },
+   "piramit": {
+    "en": "Great Pyramid of Giza (original)",
+    "tr": "Büyük Giza Piramidi (özgün)",
+    "m": 146.6,
+    "kaynak": "Great Pyramid of Giza: özgün 146.6 m, bugün 138.5 m",
+    "saturn_orani": 0.7544338335607094
+   }
+  },
+  "sinif": "OLCUM",
+  "kaynak": "Wikipedia yapı makaleleri"
+ },
+ "soyuz_u": {
+  "deger": {
+   "tablo": 786.0,
+   "makale": 786
+  },
+  "sinif": "OLCUM",
+  "kaynak": "iki Wikipedia sayfası"
+ },
+ "sputnik1": {
+  "deger": {
+   "cap_m": 0.585,
+   "kutle_kg": 83.6,
+   "kaynak": "Sputnik 1"
+  },
+  "sinif": "OLCUM",
+  "kaynak": "Sputnik 1"
+ }
+}

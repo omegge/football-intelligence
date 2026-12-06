@@ -1,0 +1,204 @@
+{{Short description|Indian small-lift launch vehicle developed by Skyroot Aerospace}}
+{{Use Indian English|date=May 2026}}
+{{Use dmy dates|date=May 2026}}
+{{Infobox Rocket
+| name                = Vikram-1
+| image               = [[File:Skyroot’s Vikram-I on the Launch Pad at SDSC SHAR.webp|290px]]
+| caption             = Vikram-1 on the First Launch Pad at SDSC SHAR 
+| function            = [[Small-lift launch vehicle]]
+| manufacturer        = [[Skyroot Aerospace]]
+| country-origin      = India
+| pcost               = {{US$|70 million<ref>{{Cite web |last=Vance |first=Ashlee |date=2026-11-18 |title=Inside India’s Space Boom - EP 97 Skyroot Aerospace |url=https://www.corememory.com/p/inside-indias-space-boom-ep-97-skyroot-aerospace-rockets |access-date=2026-11-21 |website=www.corememory.com |language=en}}</ref>|link=yes}}
+| cpl                 = {{US$|3.5 million}}
+| height              = {{cvt|24|m}}
+| diameter            = {{cvt|1.7|m}}
+| mass                =
+| stages              = 4
+| capacities          = 
+{{Infobox rocket/Payload
+| location            = [[Low Earth orbit|LEO]]
+| altitude            = 500&nbsp;km
+| inclination         = 45°
+| mass                = 1: {{cvt|350|kg}}<br/>1U: {{cvt|550|kg}}
+}}
+{{Infobox rocket/Payload
+| location            = [[Polar orbit|SSPO]]
+| altitude            = 500&nbsp;km
+| mass                = {{cvt|260|kg}}
+}}
+| status              = Active
+| sites               = {{ubil
+ | [[Satish Dhawan Space Centre]]
+ | [[SSLV Launch Complex]]
+ }}
+| launches            = 1 
+| success             = 1 
+| fail                = 
+| partial             = 
+| first               = 18 July 2026
+| last                = 
+| payloads            = 
+| stagedata           = 
+{{Infobox rocket/stage
+| type                = stage
+| stageno             = First
+| engines             = Kalam-1200
+| length              = 
+| diameter            = {{cvt|1.7|m}}
+| solid               = yes
+| thrust              = {{cvt|1000|kN}}
+| burntime            =
+| SI                  = 
+| fuel                = Solid
+| empty               = 
+| gross               = 
+| propmass            = 
+}}
+{{Infobox rocket/stage
+| type                = stage
+| stageno             = Second
+| length              = 
+| diameter            = {{cvt|1.5|m}}
+| engines             = Kalam-250
+| thrust              = {{cvt|250|kN}}
+| SI                  = 
+| burntime            = 
+| fuel                = Solid
+| empty               = 
+| gross               = 
+| propmass            = 
+}}
+{{Infobox rocket/stage
+| type                = stage
+| stageno             = Third
+| length              = 
+| diameter            = {{cvt|1.5|m}}
+| engines             = Kalam-100
+| solid               = yes
+| thrust              = {{cvt|100|kN}}
+| SI                  =
+| burntime            =
+| fuel                = Solid
+| empty               = 
+| gross               = 
+| propmass            =
+}}
+{{Infobox rocket/stage
+| type                = stage
+| stageno             = Fourth
+| length              =
+| diameter            = {{cvt|1.5|m}}
+| engines             = 4 x [[Raman (rocket engine)|Raman-1]], 1 x [[Raman (rocket engine)|Raman-2]], & 4 x [[Raman (rocket engine)|Raman Mini]]
+| thrust              = {{cvt|5.26|kN}} 
+| SI                  =
+| burntime            = 
+| fuel                = [[N2O4]]/[[Monomethylhydrazine|MMH]]
+| empty               =  
+| gross               =  
+| propmass            =
+}}
+| comparable          = {{flatlist|
+* [[Agnibaan]]
+* [[Firefly Alpha|Alpha]]
+* [[Rocket Lab Electron|Electron]]
+* [[Small Satellite Launch Vehicle|SSLV]]}}
+}}
+
+'''Vikram-1''' ([[Sanskrit]], {{literally|Brave}}, also known as '''Vikram-I''') is a four-stage, [[Expendable launch system|expendable]] orbital [[small-lift launch vehicle]] developed by [[Skyroot Aerospace]]. Its first three stages are [[Solid-propellant rocket|solid stages]], while the fourth stage is a [[Liquid-propellant rocket|liquid stage]], powered by [[hypergolic propellant]].
+
+The first flight, known as Aagaman, flew on 18 July 2026. The launch was a success, making India the third country with a private orbital launch capability, after the U.S. and China.<ref>{{Cite web |date=2026-07-17 |title='The dawn of a new space era': Vikram-1, India's 1st private orbital rocket, aces debut launch |url=https://www.space.com/space-exploration/launches-spacecraft/skyroot-aerospace-india-first-private-orbital-launch-vikram-1 |access-date=2026-07-18 |website=Space |language=en}}</ref><ref>{{Cite web |last=Foust |first=Jeff |date=2026-07-18 |title=Skyroot Aerospace reaches orbit on first Vikram-1 launch |url=https://spacenews.com/skyroot-aerospace-reaches-orbit-on-first-vikram-1-launch/ |access-date=2026-07-18 |website=SpaceNews |language=en-US}}</ref>
+
+== Development ==
+[[File:Vikram-1.svg|thumb|left|upright=0.35|Schematic representation of Vikram-1]]
+
+Skyroot Aerospace unveiled the Vikram-1 launch vehicle in October 2023 at its MAX-Q headquarters in [[Hyderabad]].<ref>{{Cite web |last=Thathoo |first=Chetan |date=2023-10-24 |title=Shooting For The Stars: Skyroot Unveils Orbital Rocket Vikram-I At Its New HQ In Hyderabad |url=https://inc42.com/buzz/shooting-for-the-moon-skyroot-unveils-orbital-rocket-vikram-i-at-its-new-hq-in-hyderabad/ |access-date=2026-05-24 |website=Inc42 Media |language=en}}</ref> The rocket is named after [[Vikram Sarabhai]], often described as the father of the Indian space program.<ref>{{Cite web |title=India's first privately developed rocket reaches orbit on dramatic debut launch |url=https://arstechnica.com/space/2026/07/indias-first-privately-developed-rocket-reaches-orbit-on-dramatic-debut-launch/ |date=2026-07-19 |access-date=2026-07-24 |website=Ars Technica |language=en}}</ref> The company stated that the rocket was developed to serve the growing global [[small satellite]] launch market.<ref name=":3">{{Cite web |title=Skyroot {{!}} On-Demand Space Launch Vehicles |url=https://www.skyroot.in/ |access-date=2026-07-18 |website=www.skyroot.in |language=en}}</ref>
+
+The vehicle's development followed the successful launch of the suborbital demonstrator [[Vikram-S]] in November 2022, which made Skyroot the first Indian private company to launch a rocket from [[ISRO]]'s launch facilities.<ref>{{Cite web |title=India successfully launches Vikram-S, first privately made rocket |url=https://www.aljazeera.com/news/2022/11/18/india-successfully-launches-vikram-s-first-privately-made-rocket |access-date=2026-05-24 |website=Al Jazeera |language=en}}</ref>
+
+In May 2022, Skyroot completed a full-duration static test of the Kalam-100 solid rocket stage, a component of Vikram-1. Additional qualification tests, including stage separation tests and avionics validation, were carried out through 2024 and 2025.<ref>{{Cite web |last=Alamalhodaei |first=Aria |date=2022-05-20 |title=Skyroot successfully completes full-duration stage test |url=https://techcrunch.com/2022/05/20/indian-launch-startup-skyroot-successfully-completes-full-duration-stage-test/ |access-date=2026-05-24 |website=TechCrunch |language=en-US}}</ref>
+
+In November 2025, Prime Minister [[Narendra Modi]] unveiled the flight-ready configuration of Vikram-1 during the inauguration of Skyroot's Infinity Campus in Hyderabad.<ref>{{Cite web |title=PM Modi to inaugurate Skyroot's Infinity Campus, unveil Vikram-I Orbital Rocket today |url=https://ddnews.gov.in/en/pm-to-inaugurate-skyroots-infinity-campus-unveil-vikram-i-orbital-rocket-on-november-27/ |archive-url=https://web.archive.org/web/20251208154942/https://ddnews.gov.in/en/pm-to-inaugurate-skyroots-infinity-campus-unveil-vikram-i-orbital-rocket-on-november-27/ |archive-date=2025-12-08 |access-date=2026-05-24 |website=ddnews.gov.in |language=en-US}}</ref>
+
+== Design ==
+Vikram-1 is a four-stage orbital launch vehicle approximately {{convert|20|m|ftin}} tall and {{convert|1.7|m|ftin}} in diameter.<ref>{{Cite web |date=2026-04-26 |title=Skyroot readies Vikram-1 for India's first private orbital launch - Manufacturing Today India |url=https://www.manufacturingtodayindia.com/skyroot-readies-vikram-1-for-indias-first-private-orbital-launch |access-date=2026-05-24 |language=en-US}}</ref> The first three stages use solid propulsion, while the upper kick stage uses liquid propulsion for orbital insertion and adjustment manoeuvres.<ref name=":2">{{Cite web |title=India's Skyroot launches Vikram-1 in first private orbital rocket mission |url=https://www.reuters.com/science/indias-skyroot-launches-vikram-1-first-private-orbital-rocket-mission-2026-07-18/}}</ref> The rocket incorporates [[Carbon-fiber reinforced polymer|carbon-composite]] airframes intended to reduce structural mass. Skyroot has also stated that the vehicle uses [[3D printing|3D-printed]] liquid engines and modular avionics systems.<ref>{{Cite web |title=Skyroot Aerospace and Dhawan-II's More Powerful 3D-Printed Cryogenic Engine |url=https://www.cryogenicsociety.org/index.php?option=com_dailyplanetblog&view=entry&category=industry-news&id=178:skyroot-aerospace-and-dhawan-ii-s-more-powerful-3d-printed-cryogenic-engine |access-date=2026-05-24 |website=www.cryogenicsociety.org}}</ref>
+
+The Kalam-250 has [[Thrust vectoring|thrust vector control]] for steering. The OAM (Orbital Adjustment Module) upper stage features [[Reaction control system|RCS thrusters]] for attitude control.<ref>{{Cite news |last= |first= |date=2024-03-28 |title=Skyroot successfully test fires Stage-2 of Vikram 1 space launch vehicle |url=https://www.thehindu.com/news/national/hyderabad-based-skyroot-successfully-test-fires-kalam-250-stage-2-of-vikram-1-space-launch-vehicle/article68001573.ece |archive-url=https://web.archive.org/web/20240329014727/https://www.thehindu.com/news/national/hyderabad-based-skyroot-successfully-test-fires-kalam-250-stage-2-of-vikram-1-space-launch-vehicle/article68001573.ece |url-status=live |archive-date=29 March 2024 |access-date=2026-07-29 |work=The Hindu |language=en-IN |url-access=limited|issn=0971-751X}}</ref> Skyroot advertises Vikram-1 as a responsive launch system capable of rapid integration and launch operations with minimal launch infrastructure requirements.<ref>{{Cite web |title=MSN |url=https://www.msn.com/en-in/news/insight/skyroot-aerospace-nears-maiden-orbital-rocket-launch-milestone/gm-GMCAD8DC86?gemSnapshotKey=GMCAD8DC86-snapshot-3&uxmode=ruby |access-date=2026-05-24 |website=www.msn.com}}</ref> It is capable of conducting dedicated launches or rideshare missions.<ref name=":3" />
+
+== Pricing ==
+In an interview to [[Republic World]] on 31 August, the [[Chief financial officer|CFO]] of the company revealed the pricing of  Vikram-1 roughly within {{US$|3.5 million|link=no}}, claiming to be the most economical rocket built in the world, comparing with other peer launch vehicles in the world around {{US$|10 million|link=no}} to {{US$|12 million|link=no}}.<ref name="Reference-1">{{Cite AV media |url=https://www.youtube.com/watch?v=IiozrLt-7SM |title=How Much Does A Private Rocket Launch Cost? Skyroot's CFO Explains |date=2026-08-31 |last=Republic World |access-date=2026-10-18 |via=YouTube}}</ref> The CFO also mentioned [[Rocket Lab]]'s cost per launch achieving US$6 million to US$7 million after 100 successful launches. Projecting company's advantage at first launch, pricing around the half of [[Rocket Lab Electron|Electron]]'s current cost.<ref name="Reference-1" />
+
+== Launch history ==
+The inaugural flight of this launch vehicle was the Aagaman ([[Sanskrit]], 'Arrival') mission on 18 July 2026, which successfully launched miniaturized satellites into low Earth orbit.<ref name=":2" /><ref name=":1">{{Cite web |last= |first= |date=2026-07-17 |title='The dawn of a new space era': Vikram-1, India's 1st private orbital rocket, aces debut launch |url=https://www.space.com/space-exploration/launches-spacecraft/skyroot-aerospace-india-first-private-orbital-launch-vikram-1 |access-date=2026-07-18 |website=Space |language=en}}</ref><ref>{{Cite web |date=2026-05-11 |title=With Skyroot at the head of the class, India's private space industry seeks to take off |url=https://arstechnica.com/space/2026/05/with-skyroot-at-the-head-of-the-class-indias-private-space-industry-seeks-to-take-off/ |access-date=2026-05-20 |website=Ars Technica |language=en}}</ref> Skyroot described Aagaman as a test flight and stated that it planned to conduct additional test flights before beginning routine commercial launches. The mission's payload was injected into orbit approximately 15 minutes after liftoff.<ref>{{cite news |title=India's Skyroot launches Vikram-1 in first private orbital rocket mission |url=https://www.reuters.com/science/indias-skyroot-launches-vikram-1-first-private-orbital-rocket-mission-2026-07-18/ |date=18 July 2026 |access-date=20 July 2026 |work=Reuters}}</ref>
+
+{| class="wikitable plainrowheaders" style="width: 100%;"
+|-
+! scope="col" | Date / time ([[Coordinated Universal Time|UTC]])
+! scope="col" | Rocket<br />(configuration)
+! scope="col" | Launch site
+! scope="col" | Payload
+! scope="col" | Orbit
+! scope="col" | Status
+|-
+| rowspan="2" |18 July 2026<br/>06:35:30
+| Vikram-1
+| [[Satish Dhawan Space Centre#First Launch Pad|Satish Dhawan FLP]]
+| {{plainlist|
+* {{flagicon|India}} SCOPE<ref name="payloads">{{cite web |title=Vikram-1 |url=https://space.skyrocket.de/doc_lau/vikram-1.htm |website=Gunther's Space Page |access-date=24 July 2026}}</ref>
+* {{flagicon|India}} SOLARAS S3<ref name="payloads"/>
+* {{flagicon|India}} EMBRACE<ref name="payloads"/>
+* Mission Aagaman<ref name="payloads"/>
+** {{flagicon|Germany}} UD3PP<ref name="Aagaman">{{cite web |title=Mission Aagaman |url=https://space.skyrocket.de/doc_sdat/mission-aagaman.htm |website=Gunther's Space Page |access-date=24 July 2026}}</ref>
+** {{flagicon|Germany}} mD3RN<ref name="Aagaman"/>
+** {{flagicon|India}} COSMIC BLOOM<ref name="Aagaman"/>
+** {{flagicon|India}} MICRO ART TRIBUTE<ref name="Aagaman"/>
+}}
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| colspan="7" | 'Mission Aagaman', the maiden flight of Vikram-1. Cosmoserve Space's robotic arm Embrace and an on-orbit demonstration from [[Germany|German]] company DCUBED were hosted on the upper stage of the mission. The rocket successfully reached orbit on its first attempt.<ref name=":1" />
+|-
+| rowspan="3" |Q1 2027
+| Vikram-1
+| Satish Dhawan
+| rowspan="2" |{{flagicon|USA}} [[Reflect Orbital]]
+| rowspan="2" |[[Low Earth orbit|LEO]]
+| {{Planned}}
+|-
+| Vikram-1U
+| [[Satish Dhawan Space Centre|Satish Dhawan]]
+| {{Planned}}
+|-
+| colspan="7" | Two launch orders from Reflect Orbital. First launch will be Vikram-1, second will be Vikram-1U<ref>{{Cite web |last=Orbital |first=Reflect |title=Reflect Orbital Purchases Two Skyroot Launches |url=https://www.prnewswire.com/news-releases/reflect-orbital-purchases-two-skyroot-launches-302907939.html |access-date=2026-10-15 |website=www.prnewswire.com |language=en}}</ref>. Maiden flight of Vikram-1U configuration of Vikram-1 with additional solid rocket boosters.<ref>{{Cite web |last=Foust |first=Jeff |date=2026-07-08 |title=Skyroot prepares for first orbital launch attempt |url=https://spacenews.com/skyroot-prepares-for-first-orbital-launch-attempt/ |access-date=2026-07-17 |website=SpaceNews |language=en-US}}</ref> Flight will have a dedicated payload from US-based Reflect orbital.<ref>{{Cite news |last=Bharadhwaj |first=Swathi |date=2026-10-14 |title=US startup books 2 Skyroot launches onboard Vikram rockets |url=https://timesofindia.indiatimes.com/city/hyderabad/reflect-orbital-of-us-books-two-skyroot-aerospace-launches-onboard-vikram-rockets/articleshow/134944632.cms |access-date=2026-10-14 |work=The Times of India |issn=0971-8257}}</ref>
+|-
+| rowspan="3" |TBA
+| Vikram-1
+| [[Satish Dhawan Space Centre|Satish Dhawan]]
+|{{flagicon|Germany}} [[Exolaunch]]<br>{{flagicon|India}} HEX20<br>{{flagicon|Italy}} OhmSpace
+| [[Low Earth orbit|LEO]]
+| {{Planned}}
+|-
+| colspan="7" | Skyroot partnered with Germany's Exolaunch, India's HEX20 and Italy's OhmSpace for Vikram-1's second orbital test flight. The mission will carry two CubeSats, including NILA III, which will test electric propulsion technology.<ref>{{Cite news |date=2026-11-19 |title=Skyroot partners Exolaunch, HEX20, OhmSpace in three nation collaboration for second Vikram-1 test flight |url=https://timesofindia.indiatimes.com/city/hyderabad/skyroot-partners-exolaunch-hex20-ohmspace-in-three-nation-collaboration-for-second-vikram-1-test-flight/articleshow/135996079.cms |access-date=2026-11-20 |work=The Times of India |issn=0971-8257}}</ref>
+|-
+|}
+
+== See also ==
+* [[Vikram-2]]
+* [[Small Satellite Launch Vehicle|SSLV]]
+* [[Agnibaan]]
+* [[Space industry of India]]
+* [[List of Vikram launches]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://skyroot.in/}}
+
+{{Expendable launch systems}}
+{{Indian space programme}}
+
+[[Category:Expendable space launch systems]]
+[[Category:Space launch vehicles of India]]
+[[Category:Private space launch vehicles]]
+[[Category:Vehicles introduced in 2026]]
+[[Category:Indian inventions]]

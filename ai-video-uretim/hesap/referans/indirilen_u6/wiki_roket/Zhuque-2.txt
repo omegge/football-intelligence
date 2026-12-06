@@ -1,0 +1,334 @@
+{{Short description|Orbital launch vehicle by LandSpace}}
+{{Use American English|date=July 2023}}
+{{Use dmy dates|date=July 2023}}
+{{Infobox rocket
+| name           = Zhuque-2
+| logo           = 
+| logo_alt       = 
+| image          = Zhuque-2.jpg
+| alt            = 
+| caption        = Rendering of Zhuque-2
+| function       = [[Orbital spaceflight|Orbital]] [[launch vehicle]]
+| manufacturer   = [[LandSpace]]
+| country-origin = [[China]]
+| cpl            = 
+| height         = {{plainlist|
+* '''Zhuque-2''': {{cvt|49.5|m}}
+* '''Zhuque-2E''' (block 1): {{cvt|47.8|m}}
+* '''Zhuque-2E''' (block 2): {{cvt|55.9|m}}<ref name = "SN-AJ-14052026" />
+}}
+| diameter       = {{cvt|3.35|m}}
+| mass           = {{plainlist|
+* '''Zhuque-2''': {{cvt |219000|kg|lb}}
+* '''Zhuque-2E''' (block 1): {{cvt |220000|kg|lb}}
+* '''Zhuque-2E''' (block 2): {{cvt |267000|kg|lb}}
+}}
+| stages         = 2
+| capacities =
+  {{Infobox rocket/payload
+  |location      = [[low Earth orbit|LEO]]
+  |altitude = {{cvt|200|km}}
+  |inclination   = 
+  |kilos         = '''Zhuque-2''': {{cvt |4000|kg| lb}}<br />'''Zhuque-2E''': {{cvt |6000|kg| lb}}<ref name = "SN-AJ-14052026" />
+  }}
+  {{Infobox rocket/payload
+  |location      = [[Sun-synchronous orbit|SSO]]
+  |kilos         = '''Zhuque-2''': {{cvt |1500|kg| lb}}<br />'''Zhuque-2E''': {{cvt |4000|kg| lb}}<ref name = "SN-AJ-14052026" />
+  }}
+
+|derivatives     = 
+|status          = {{plainlist|
+* '''Zhuque-2''': Retired
+* '''Zhuque-2E''': Active
+}}
+|sites           = {{plainlist|
+* [[Jiuquan Satellite Launch Center|Jiuquan]] Site 96
+}}
+|launches        = 10
+|success         = 8
+|fail            = 2
+|partial         = 
+|other_outcome   = 
+|landings        = 
+|first           = 14 December 2022
+|last            = 14 October 2026, ''most recent''
+|stagedata = 
+  {{Infobox rocket/stage
+  |type          = stage
+  |stageno       = First
+  |name          = <!-- name of the stage optional -->
+  |length        = <!-- length of a single stage in metres, use {{cvt|LENGTH|m}}, optional -->
+  |diameter      = <!-- diameter of a single stage in metres, use {{cvt|DIAMETER|m}}, optional -->
+  |empty         = <!-- empty mass of a single stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  |gross         = <!-- gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional -->
+  |propmass      = <!-- propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional -->
+  |engines       = {{plainlist|
+* '''Zhuque-2''': 4 × [[TQ-12]]
+* '''Zhuque-2E''': 4 × [[TQ-12|TQ-12A]]
+}}
+  |thrust        = {{plainlist|
+* '''Zhuque-2''': {{cvt|2680| kN| t-f lbf}}
+* '''Zhuque-2E''' (block 1): {{cvt|2880| kN| t-f lbf}}
+* '''Zhuque-2E''' (block 2): {{cvt|3312| kN| t-f lbf}}
+}}
+  |SI            = 
+  |fuel          = [[LOX]] / [[Methane|CH<sub>4</sub>]]
+  }}
+  {{Infobox rocket/stage
+  |type          = stage
+  |stageno       = Second
+  |length        = <!-- length of a single stage in metres, use {{cvt|LENGTH|m}}, optional -->
+  |diameter      = <!-- diameter of a single stage in metres, use {{cvt|DIAMETER|m}}, optional -->
+  |empty         = <!-- empty mass of a single stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  |gross         = <!-- gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional -->
+  |propmass      = <!-- propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional -->
+  |engines       = {{plainlist|
+* '''Zhuque-2''': 1 × [[TQ-12]] Vac + 1 × [[TQ-11]] ([[Vernier thruster|Vernier]])
+* '''Zhuque-2E''': 1 × [[TQ-15|TQ-15A]]
+}}
+  |thrust        = {{plainlist|
+* '''Zhuque-2''': {{cvt| 777.67| kN| t-f lbf}}
+* '''Zhuque-2E''': {{cvt| 836| kN| t-f lbf}}
+}}
+  |SI            = 
+  |burntime      = 
+  |fuel          = [[LOX]] / [[Methane|CH<sub>4</sub>]]
+  }}
+
+}}
+
+[[File:世界首个成功入轨发射的液氧甲烷火箭升空 蓝箭航天CEO：中国民营航天站到世界第一梯队2.png|thumb|right|Zhuque-2 Launch]]
+'''Zhuque-2''' ({{lang-zh|s=朱雀二号|p=Zhūquè èr hào|l=[[Zhuque]]-2}}, ''ZQ-2'') is a Chinese medium-class [[orbit]]al [[launch vehicle]] developed by [[LandSpace]]. It is a [[liquid-fuelled rocket]] powered by [[liquid oxygen]] and [[liquid methane]] (methalox) and was the first methane-fueled rocket to reach orbit.<ref name="nsf-20230712">{{cite web |last=Beil |first=Adrian |url=https://www.nasaspaceflight.com/2023/07/zhuque-2-launch2/ |title=LandSpace claims win in the methane race to orbit via second ZhuQue-2 launch |work=[[NASASpaceFlight]] |date=12 July 2023 |access-date=12 July 2023}}</ref><ref>{{cite web|url=https://www.reuters.com/technology/space/china-beats-rivals-successfully-launch-first-methane-liquid-rocket-2023-07-12/ |title=China beats rivals to successfully launch first methane-liquid rocket |work=Reuters |date=12 July 2023 }}</ref>
+
+== Design ==
+Zhuque-2 has a liftoff weight of 216 [[tonne]]s and uses 4 [[TQ-12]] [[methalox]] engines in the first stage, each with a thrust of {{convert|67|t-f|kN|lk=on}}.<ref name=TQ-12-a>[http://global.chinadaily.com.cn/a/201905/20/WS5ce20121a3104842260bc8bd.html ''Advanced rocket engine ready for space mission'' May 2019]</ref><ref>{{usurped|1=[https://web.archive.org/web/20190528132902/https://rocketrundown.com/landspace-completes-hot-fire-test-of-groundbreaking-tq-12-methalox-engine/ ''LandSpace Completes Hot Fire Test of Groundbreaking TQ-12 Methalox Engine'' May 2019]}}</ref> The second stage uses one vacuum-optimized TQ-12 with a thrust of {{convert|80|t-f|kN}} in combination with a [[TQ-11]] engine ({{convert|8|t-f|kN}} thrust), which acts as a [[vernier thruster]].<ref>{{cite web |last1=Lan |first1=Chen |last2=Myrrhe |first2=Jacqueline |url=http://www.thespacereview.com/article/3787/1 |title=Will LandSpace be China's SpaceX? |work=[[The Space Review]] |date=3 September 2019 |access-date=28 November 2021}}</ref>
+
+Zhuque-2 is capable of lifting 6,000&nbsp;kg of payload into a 200&nbsp;km [[low Earth orbit]] and 4,000&nbsp;kg of payload into a 500&nbsp;km [[Sun-synchronous orbit]].<ref name="nsf-20230712"/><ref>Zhuque-2 Y2 is only capable of lifting 1,500&nbsp;kg of payload into a SSO yet. {{Cite web |url=https://www.landspace.com/news-detail.html?itemid=35 |title=热烈庆祝全球首枚液氧甲烷运载火箭成功入轨——朱雀二号遥二发射圆满成功！ |language=zh-CN |quote=运载能力为500km太阳同步轨道1.5吨，后续改进型可实现500km太阳同步轨道运载能力4吨。|publisher=LandSpace |date=2023-07-13 |accessdate=2023-08-01}}</ref>
+
+== History ==
+In May 2019, LandSpace performed test firings of its liquid-methane and liquid-oxygen fuelled TQ-12 rocket engine at its test facility at [[Huzhou]], [[Zhejiang]] province. LandSpace's head of research and development, Ge Minghe, says that the engine has a [[thrust]] of 80&nbsp;tonnes-force. The Huzhou facility will be able to produce about 15 ZQ-2 rockets and 200 TQ-12 engines starting in 2022, according to CEO, Zhang Changwu.<ref name=TQ-12-test>[http://www.spacedaily.com/reports/Advanced_rocket_engine_ready_for_space_mission_999.html Advanced rocket engine ready for space mission], Space Daily, 2019-05-21.</ref><ref name=sn-20200605>{{cite news |url=https://spacenews.com/chinese-private-launch-firms-advance-with-methane-engines-launch-preparations-and-new-funding/ |title=Chinese private launch firms advance with methane engines, launch preparations and new funding |last=Jones |first=Andrew |publisher=SpaceNews |date=5 June 2020 |access-date=23 June 2020}}</ref>{{update inline|date=May 2024}}
+
+On 14 December 2022, LandSpace conducted the debut flight of Zhuque-2, but failed to reach orbit due to an early shutdown of its second-stage vernier engines after the second-stage main engines apparently completed a successful burn. It was the world's first orbital launch attempt by a methane-fueled launch vehicle.<ref>{{cite web |last=Beil |first=Adrian |url=https://www.nasaspaceflight.com/2022/12/zhuque2-debut/ |title=Chinese Zhuque-2 fails during first methalox orbital launch attempt |work=[[NASASpaceFlight]] |date=14 December 2022 |access-date=15 December 2022}}</ref>
+
+In March 2023, LandSpace confirmed that the second Zhuque-2 launch vehicle had completed assembly and was undergoing preparations for a launch attempt in the coming months.<ref>{{cite web |last=Beil |first=Adrian |url=https://www.nasaspaceflight.com/2023/03/zhuque2-flight-2/ |title=LandSpace readies for the second flight of ZhuQue-2 amid launch salvo |work=[[NASASpaceFlight]] |date=31 March 2023 |access-date=31 March 2023}}</ref>
+
+On 12 July 2023, Zhuque-2 became the first methane-fueled launch vehicle to reach orbit after a successful second flight.<ref name="nsf-20230712"/><ref>{{cite web|title=China's Landspace reaches orbit with methane-powered Zhuque-2 rocket|date=12 July 2023 |url=https://spacenews.com/chinas-landspace-reaches-orbit-with-methane-powered-zhuque-2-rocket/|publisher=Spacenews.com|access-date=12 July 2023}}</ref>
+
+==Variant==
+=== Zhuque-2E ===
+
+[[File:Zhuque-2E propellant dump over Wisconsin.jpg|alt=Bluish-white streaks, like the tail of a comet, glow in the night sky over a dark site over silhouetted trees and red lights from astronomers.|thumb|Dumped methalox propellant from the upper stage of Zhuque-2E flight Y5, rendered visible by sunlight]]
+
+An enhanced version of the rocket, the Zhuque-2E, successfully placed two satellites into orbit on 27 November 2024. The new version of the rocket differs from the initial variant by featuring a common bulkhead tank structure, a new [[TQ-15]] liquid oxygen and methane engine with thrust vectoring capabilities on the second stage, and a new [[niobium alloy]] nozzle extension on the enhanced [[TQ-15|TQ-15A]] engine.<ref name="SN-27112024">{{Cite web |last=Jones |first=Andrew |date=27 November 2024 |title=Landspace puts 2 satellites in orbit with enhanced Zhuque-2 rocket |url=https://spacenews.com/landspace-puts-2-satellites-in-orbit-with-enhanced-zhuque-2-rocket/ |access-date=27 November 2024 |website=SpaceNews |language=en-US}}</ref>
+
+==== ZQ-2E (Block 2) ====
+The Zhuque-2E (Y5), launched on 14 May 2026, is the first of the Block 2 subvariant of the launch vehicle. Various improvements were included on the Block 2 variant which allow the launch vehicle to reach its full designed capabilities such as lifting {{cvt |6000|kg| lb}} to Low Earth orbit and {{cvt |4000|kg| lb}} to a 500 kilometre [[Sun-synchronous orbit|SSO]] orbit. Improvements over the base ZQ-2E include: lengthened first-stage tanks, full [[subcooled propellant]] loading, a three-ignition second stage allowing orbital disposal, and an accelerated [[launch campaign]] and launch cycle. According to Spacenews.com, the 14 May 2026 article wrote, "...launch successfully inserted a 2,800-kilogram customized payload described as a 'large-scale constellation deployment experiment' into a 900-kilometer polar orbit, ... The mission demonstrated high-mass payload launch capability and readiness for multi-satellite launch services, the company said in a post-launch statement, as it looks to secure launch contracts from China’s megaconstellation projects."<ref name = "SN-AJ-14052026" />
+
+== Launch statistics ==
+=== Launch outcomes ===
+{{ #invoke:Chart | bar chart
+| float   = center
+| width   = 420
+| height  = 200
+| stack   = 2
+| group 1 = 1:0:0:1:0:0 <!-- Failure -->
+| group 2 = 0:0:0:0:0:0 <!-- Partial failure -->
+| group 3 = 0:2:1:1:4:0 <!-- Success -->
+| group 4 = 0:0:0:0:0:0 <!-- Planned -->
+| y tick marks = 4
+| colors  = FireBrick : Orange : ForestGreen : LightBlue
+| group names  = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = '22:'23:'24:'25:'26:'27
+}}
+
+== Launches ==
+[[File:世界首个成功入轨发射的液氧甲烷火箭升空.webm|thumb|right|Zhuque-2 Y2 launch]]
+{| class="wikitable plainrowheaders sticky-header"
+! Flight<br />No.
+! Rocket, serial
+! scope="col" | Date and<br />time ([[Coordinated Universal Time|UTC]])
+! scope="col" | Payload
+! scope="col" | Orbit
+! scope="col" | Launch site
+! scope="col" | Outcome
+|-
+! rowspan=2 | 1
+| Zhuque-2 Y1
+| 14 December 2022<br />08:30<ref name=":1">{{cite news |last1=Fernholz |first1=Tim |title=The SpaceX of China aims to commercialize a mysterious rocket on the world stage |url=https://qz.com/791879/landspace-the-spacex-of-china-plans-to-commercially-launch-a-rocket-based-on-the-long-march-11 |publisher=Quartz (publication)}}</ref>
+| Zhixing 1B<br/>Various 
+| [[Sun-synchronous orbit|SSO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan, Site 96]]
+| {{Failure}}
+|-
+| colspan=6 | Maiden flight of Zhuque-2. Vernier engines failed during second-stage main-engine shutdown due to excessive forces damaging liquid-oxygen feed line.<br />First launch vehicle using liquid methane propellant to reach space (100&nbsp;km altitude).
+|-
+! rowspan=2 | 2
+| Zhuque-2 Y2
+| 12 July 2023<br />01:00<ref name="nsf-20230712"/>
+| No payload (Flight test)
+| [[Sun-synchronous orbit|SSO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan, Site 96]]
+| {{Success}}
+|-
+| colspan=6 | First launch vehicle using liquid methane propellant to reach orbit.
+|-
+! rowspan=2 | 3
+| Zhuque-2 Y3
+| 8 December 2023<br/>23:39<ref>{{cite web |last=Beil |first=Adrian |url=https://www.nasaspaceflight.com/2023/12/zhuque-2-y3/ |title=ZhuQue-2 launches on third flight |date=8 December 2023 |access-date=9 December 2023 |work=NASASpaceFlight}}</ref>
+| Honghu-1<br/>Honghu-2<br/>Tianyi 33
+| [[Sun-synchronous orbit|SSO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan, Site 96]]
+| {{Success}}
+|-
+| colspan=6 | First methane launch vehicle to launch payloads into orbit. Last launch of Zhuque-2, Future launches will happen on upgraded Zhuque-2E.
+|-
+! rowspan=2 | 4
+| Zhuque-2E Y1
+| 27 November 2024<br/>02:00<ref name="SN-27112024" />
+| Guangchuan 01<br/>Guangchuan 02
+| [[Low Earth orbit|LEO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan, Site 96]]
+| {{Success}}
+|-
+| colspan=6 | Maiden flight of Zhuque-2E, featuring a second stage without vernier thrusters.
+|-
+! rowspan=2 | 5
+| Zhuque-2E Y2
+| 17 May 2025<br/>04:12<ref name = "XH-17052025" />
+| Tianyi-29<br>Tianyi-34<br>Tianyi-35<br>Tianyi-42<br>Tianyi-45<br>Tianyi-46
+| [[Sun-synchronous orbit|SSO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan, Site 96]]
+| {{Success}}
+|-
+| colspan=6 | Second flight of Zhuque-2E.
+|-
+! rowspan=2 | 6
+| Zhuque-2E Y3
+| 15 August 2025<br/>01:17
+| GuangChuan × 4
+| [[Sun-synchronous orbit|SSO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan, Site 96]]
+| {{Failure}}
+|-
+| colspan=6 | Third flight of Zhuque-2E. According to Landspace, a voltage issue in the second stage triggered the activation of the launch vehicle's self-destruct system resulting in the loss of the vehicle and the satellites.<ref name = "SN-AJ-14052026" />
+|-
+! rowspan=2 | 7
+| Zhuque-2E Y5
+| 14 May 2026<br/>03:00<ref name = "XH-14052026" />
+| Experimental test mass<ref name = "SN-AJ-14052026" />
+| [[Sun-synchronous orbit|SSO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan, Site 96]]
+| {{Success}}
+|-
+| colspan=6 | Return to flight mission. Fourth flight of Zhuque-2E; first flight of ZQ-2E (Block 2) with lengthened first stage and improved takeoff thrust.<ref name = "SN-AJ-14052026" />
+|-
+! rowspan=2 | 8
+| Zhuque-2E Y6
+| 9 June 2026<br/>08:23
+|  Qianfan DTC 01<br>China Mobile 02
+| [[Sun-synchronous orbit|SSO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan, Site 96]]
+| {{Success}}
+|-
+| colspan=6 | Second flight of ZQ-2E (Block 2). Upper stage broke apart shortly after separation.<ref>{{Cite news |last=Clark |first=Stephen |date=June 15, 2026 |title=A Chinese rocket breaks apart dangerously close to the Starlink constellation |url=https://arstechnica.com/space/2026/06/a-chinese-rocket-breaks-apart-dangerously-close-to-the-starlink-constellation/ |access-date=2026-06-19 |work=Ars Technica |language=en}}</ref><ref name = "XH-09062026" />
+|-
+! rowspan=2 | 9
+| Zhuque-2E Y7
+| 15 September 2026<br/>06:26
+| Qianfan Jigui Group 19
+| [[Sun-synchronous orbit|SSO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan, Site 96]]
+| {{Success}}
+|-
+| colspan=6 | 10 satellites for the [[Qianfan]] (Thousand Sails) megaconstallation.
+|-
+! rowspan=2 | 10
+| Zhuque-2E Y4
+| 14 October 2026<br/>11:40<ref name = "XH-14102026" />
+| Xingshidai-39,44-50<br />Guangchuan-03,04
+| [[Sun-synchronous orbit|SSO]]
+| [[Jiuquan Satellite Launch Center|Jiuquan, Site 96]]
+| {{Success}}
+|-
+| colspan=6 | Ten satellites launched on this flight.
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[Comparison of orbital launcher families]]
+* [[Comparison of orbital launch systems]]
+* [[Expendable launch system]]
+* [[Lists of rockets]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name = "XH-17052025">{{cite web
+| last1 = 李
+| first1 = 国利
+| last2 = 王
+| first2 = 晨宇
+| url=http://www.news.cn/politics/20250517/2ce82815733b425198a61113d33b8fc5/c.html
+| title=朱雀二号改进型遥二运载火箭发射成功
+| publisher=XINHUAnet.com
+| date=17 May 2025
+| access-date=17 May 2025}}
+</ref>
+
+<ref name = "XH-14052026">{{cite web
+| last1 = 李
+| first1 = 国利
+| last2 = 王
+| first2 = 晨宇
+| url=https://www.news.cn/politics/20260514/1290683e398e4d5c97a0019788155d5c/c.html
+| title=朱雀二号改进型遥五运载火箭发射成功
+| publisher=XINHUAnet.com
+| date=14 May 2026
+| access-date=14 May 2026}}
+</ref>
+
+<ref name = "SN-AJ-14052026">{{cite web
+| last1 = Jones
+| first1 = Andrew
+| url=https://spacenews.com/landspace-launches-improved-zhuque-2e-long-march-6a-lofts-new-qianfan-satellite-group/
+| title=Landspace launches improved Zhuque-2E, Long March 6A lofts new Qianfan satellite group
+| publisher=Spacenews.com
+| date=14 May 2026
+| access-date=15 May 2026}}
+</ref>
+
+<ref name = "XH-09062026">{{cite web
+| last1 = 顾
+| first1 = 天成
+| last2 = 高
+| first2 = 亢
+| url=https://www.news.cn/tech/20260609/1a2ca8ac166f4a6b84a7ffb1b1befe3c/c.html
+| title=朱雀二号遥六发射成功 将开展手机直连卫星试验
+| publisher=XINHUAnet.com
+| date=9 June 2026
+| access-date=9 June 2026}}
+</ref>
+
+<ref name = "XH-14102026">{{cite web
+| last1 = 李
+| first1 = 国利
+| last2 = 张
+| first2 = 艳
+| url = https://www.news.cn/tech/20261014/d346559fb7fb40d6ab5db3820d4f1941/c.html
+| title = 一箭十星 朱雀二号改进型遥四运载火箭发射成功
+| publisher=XINHUAnet.com
+| date=14 October 2026
+| access-date=14 October 2026}}
+</ref>
+
+}}
+
+{{Expendable launch systems}}
+{{Chinese launch systems}}
+
+[[Category:Vehicles introduced in 2022]]
+[[Category:Space launch vehicles of China]]
+[[Category:Private space launch vehicles]]
+[[Category:LandSpace]]
+[[Category:2022 establishments in China]]

@@ -1,0 +1,111 @@
+{{Short description|American expendable launch system}}
+{{Use American English|date=August 2026}}
+{{Infobox Rocket
+|image = Titan-3A with LES-1 satellite 11-02-1965.jpg
+|caption = Launch of a Titan IIIA in November 1965, carrying [[LES-1]]
+|function = Prototype [[expendable launch system]]
+|manufacturer = [[Martin Marietta]]
+|country-origin = United States
+|height = {{convert|42|m}}
+|diameter = {{convert|3.05|m}}
+|mass = {{convert|161730|kg}}
+|stages = 3
+|family = [[Titan (rocket family)|Titan]]
+|status = retired
+|sites = [[Cape Canaveral Air Force Station Launch Complex 20|LC-20]], [[Cape Canaveral Air Force Station|Cape Canaveral]]
+|launches = 4
+|success = 3
+|fail = 1
+|first= 1 September 1964
+|last= 6 May 1965
+|capacities =  
+  {{Infobox Rocket/Payload
+  |location =  [[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|3100|kg}}
+  }}
+|stagedata    =  
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  First
+  |engines    =  2 [[LR-87|LR87-9]]
+  |thrust     =  {{convert|1941.7|kN}}
+  |SI         =  304s
+  |burntime   =  164 seconds
+  |fuel       =  [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Aerozine 50]]
+  }}  
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  Second
+  |engines    =  1 [[LR-91|LR91-9]]
+  |thrust     =  {{convert|453.7|kN}}
+  |SI         =  316 sec
+  |burntime   =  184 seconds
+  |fuel       =  [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Aerozine 50]]
+  }} 
+  {{Infobox Rocket/Stage
+  |name       =  [[Transtage]]
+  |type       =  stage
+  |stageno    =  Third
+  |engines    =  2 [[AJ-10|AJ10-138]]
+  |thrust     =  {{convert|71|kN}}
+  |SI         =  311 sec
+  |burntime   =  440 seconds
+  |fuel       =  [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Aerozine 50]]
+  }}
+}}
+
+The '''Titan IIIA''' or '''Titan 3A''' was an American [[expendable launch system]], launched four times in 1964 and 1965,<ref name="GSP">{{cite web|url=http://space.skyrocket.de/doc_lau_det/titan-3a.htm|title=Titan-3A|last=Krebs|first=Gunter|publisher=Gunter's Space Page|access-date=2009-01-25}}</ref> to test the [[Transtage]] upper stage which was intended for use on the larger [[Titan IIIC]]. The Transtage was mounted atop two core stages derived from the [[LGM-25C Titan II|Titan II]]. The Titan IIIA was also used as the core of the Titan IIIC.
+
+Part of the [[Titan (rocket family)|Titan rocket family]], the Titan IIIA made its first flight on 1 September 1964. However, the Transtage failed to pressurize, resulting in a premature cutoff and failure to reach orbit.<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/titan.htm|archive-url=https://web.archive.org/web/20080805095233/http://www.astronautix.com/lvs/titan.htm|url-status=dead|archive-date=August 5, 2008|title=Titan|last=Wade|first=Mark|publisher=[[Encyclopedia Astronautica]]|access-date=2009-01-25}}</ref> A second test on 10 December was successful. Two further launches occurred in 1965 with [[Lincoln Experimental Satellite]]s, before the Titan IIIA was retired.
+
+==Launch history==
+{{Main|List of Titan launches}}
+{| class="wikitable" border="1"
+|-
+! Date/time (GMT)
+! S/N
+! Payload
+! Outcome
+! Remarks
+|-
+| 1 September 1964<br/>15:00:06<ref name="JSR">{{cite web|url=http://planet4589.org/space/lvdb/launch/Titan|title=Titan|last=McDowell|first=Jonathan|work=Launch Vehicles Database|publisher=Jonathan's Space Page|access-date=2009-01-25|archive-date=2008-10-06|archive-url=https://web.archive.org/web/20081006222826/http://www.planet4589.org/space/lvdb/launch/Titan|url-status=dead}}</ref>
+| 3A-2<ref name="GSP"/>
+| N/A
+| {{Failure}}
+| Transtage test flight<br/>Transtage failed to pressurize
+|-
+| 10 December 1964<br/>16:52:33<ref name="JSR"/>
+| 3A-1<ref name="GSP"/>
+| N/A
+| {{Success}}
+| Transtage test flight
+|-
+| 11 February 1965<br/>15:19:05<ref name="JSR"/>
+| 3A-3<ref name="GSP"/>
+| [[Lincoln Experimental Satellite|LES-1]]
+| {{Success}}
+| 
+|-
+| 6 May 1965<br/>15:00:03<ref name="JSR"/>
+| 3A-4<ref name="GSP"/>
+| [[Lincoln Experimental Satellite|LES-2]]/[[Lincoln Calibration Sphere 1|LCS-1]]
+| {{Success}}
+| 
+|}
+
+==References==
+{{reflist}}
+*{{Cite web|url=https://b14643.eu/Spacerockets_2/United_States_6/Titan_III/Description/Frame.htm|archive-url=https://web.archive.org/web/20081030073359/http://www.b14643.de/Spacerockets_2/United_States_6/Titan_III/Description/Frame.htm|url-status=live|archive-date=October 30, 2008|title=Titan IIIA Propulsion|last=Krebs|first=Gunter|date=2016|website=b14643.eu|access-date=2017-06-19}}
+*{{Cite web|url=http://www.spacelaunchreport.com/Titan-3A-Card.jpg|title=Space Launch Report|last=Kyle|first=Ed|date=1 February 2016|website=spacelaunchreport.com|access-date=24 June 2017}}
+
+==External links==
+{{commons category-inline|Titan IIIA}}
+
+{{Expendable launch systems}}
+{{US launch systems}}
+{{Titan rockets}}
+
+[[Category:Titan (rocket family)]]
+
+
+{{rocket-stub}}

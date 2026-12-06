@@ -1,0 +1,205 @@
+{{Short description|Chinese medium-lift reusable carrier rocket}}
+{{For|Methalox variant|Long March 12A}}
+{{Infobox rocket
+| name           = Long March 12B
+| image          = 
+| caption        = 
+| function       = [[Medium-lift launch vehicle|Medium-lift]] to [[Heavy-lift launch vehicle|heavy-lift]] launch vehicle
+| manufacturer   = China Aerospace Science and Technology Corporation Commercial Rocket Co., Ltd.
+| country-origin = [[China]]
+| height         = ~{{convert|72|m|ftin|0|abbr=on}}
+| diameter       = {{convert|4.37|m|ftin|0|abbr=on}}
+| mass           = > {{convert|437000|kg|abbr=on}}
+| stages         = 2 
+| capacities     = {{Infobox rocket/payload
+  | location     = [[Low Earth orbit|LEO]] 
+  | mass         = ~{{convert|20000|kg|abbr=on}} expendable, {{convert|12000|kg|abbr=on}} reusable<ref name = "NSF-16012026" /><ref name = "NSF-02062026" />
+  | altitude     = {{convert|200|km|abbr=on}}
+  }}{{Infobox rocket/payload
+  | location     = [[Sun-synchronous orbit|SSO]] 
+  | mass         = ~{{convert|12000|kg|abbr=on}} expendable<ref name = "NSF-16012026" />
+  | altitude     = {{convert|500|km|abbr=on}}
+  }}
+| family         = [[Long March (rocket family)|Long March]]
+|comparable= {{flatlist|
+* [[Long&nbsp;March&nbsp;7]]
+* [[Long&nbsp;March&nbsp;8]]
+* [[Long&nbsp;March&nbsp;12]]
+* [[Angara&nbsp;A5]]
+* [[Ariane&nbsp;6]]
+* [[Atlas&nbsp;V]]
+* [[Falcon&nbsp;9]]
+* [[GSLV]]
+* [[H3 (rocket)|H3]]
+* [[LVM3]]
+* [[Soyuz-2]]
+* [[Zenit 2]]
+}}
+| status         = Active
+| sites          = [[Jiuquan Satellite Launch Center|Jiuquan]], CZ-12 pad
+| launches       = 1
+| success        = 1
+| fail           = 0
+| partial        = <!--total number of launches resulting in partial failure (e.g. incorrect orbit but still usable), optional-->
+| other_outcome  = <!--number of launches with unknown outcomes (or in progress), optional-->
+| first          = 1 June 2026
+| last           = 
+| stagedata      = {{Infobox rocket/stage
+  | type         = stage
+  | diff         = <!-- variant of rocket this is used on, optional -->
+  | stageno      = First
+  | name         = 
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | propmass     = 
+  | engines      = 9{{nnbsp}}×{{nnbsp}}[[YF-102 (rocket engine)|YF102R]]<ref name="CIC-17012026" />
+  | thrust       = {{convert|7515|kN|lbf|abbr=on}}
+  | SI           = {{convert|275.3|isp}}
+  | burntime     = 
+  | fuel         = [[RP-1]]{{nnbsp}}/{{nnbsp}}[[LOX]]
+  }}{{Infobox rocket/stage
+  | type         = stage
+  | diff         = <!-- variant of rocket this is used on, optional -->
+  | stageno      = Second
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | propmass     = 
+  | engines      = [[YF-102 (rocket engine)|YF-102RV]]<ref name="CIC-17012026" /><ref name = "NSF-02062026" />
+  | thrust       = {{convert|835|kN|lbf|abbr=on}}
+  | SI           = 
+  | burntime     = 
+  | fuel         = [[RP-1]]{{nnbsp}}/{{nnbsp}}[[LOX]]
+  }}
+}}
+
+The '''Long March 12B''' ({{Lang-zh|c=长征十二号乙运载火箭|p='''Chang Zheng 12B'''}}, abbreviated '''LM-12B''' or '''CZ-12B'''), is a Chinese [[Two-stage-to-orbit|two-stage]] [[Reusable launch vehicle|reusable]] [[Medium-lift launch vehicle|medium-lift]] to [[Heavy-lift launch vehicle|heavy-lift]] launch vehicle, a commercially-oriented variant of the [[Long March 12]]. Its maiden flight in June 2026, from [[Jiuquan Satellite Launch Center]], was successful, while booster recovery was not attempted.<ref name="XH-01062026" />
+
+Both CZ-12B stages are [[kerolox]]-fuelled and four meters in diameter. The first stage, powered by nine [[YF-102 (rocket engine)|YF-102R]] engines, is designed to be reused after stage-recovery via [[VTVL|propulsive landing]]. The second stage is powered by a single [[YF-102 (rocket engine)|YF-102RV]] engine. The rocket is being developed by the China Aerospace Science and Technology Corporation Commercial Rocket Co., Ltd. (CACL), operating under the state-owned [[China Aerospace Science and Technology Corporation]] (CASC). 
+
+== History ==
+CACL has described the CZ-12B as a 4-meter-diameter class rocket using a kerosene and liquid oxygen propellant mix, unlike the CZ-12A which uses methane and liquid oxygen. CACL further describes the CZ-12B as having a “20-ton-class low Earth orbit carrying capacity”, this is likely in an expendable mode.<ref name="AJ-16012026" />
+
+A static fire test of the rocket's first stage occurred on 16 January 2026 at the Dongfeng Commercial Space Innovation Test Zone within the Jiuquan Satellite Launch Center in northwest China.<ref name="AJ-16012026" /> The first launch of the CZ-12B occurred on 1 June 2026; the mission was a success and placed the 08 Group of the Qianfan Constellation into polar orbits.<ref name = "XH-01062026" />
+
+== Design ==
+The diameter of the CZ-12B rocket is determined by three factors during the design stage: (1) the requirement to accommodate nine engines in the rocket's first stage in order to increase payload capacity, (2) available options for transporting the manufactured rocket stages from the factory to the launch site, and (3) the rocket's length to diameter ratio. In particular, the relative ease of transporting the stages by road rather than by rail, coupled with the size of the YF-102R engines, constrained the rocket diameter to between 4.2 and 4.5 metres. Additionally, considerations such as the rocket's vibrational mode and structural response to external loads during launch prompted the design team to choose a length-to-diameter ratio of about 16 with an overall rocket length of about 72 metres. These design choices resulted in the team ultimately choosing a rocket diameter of 4.37 metres for the CZ-12B from the "preferred number system" (a list of preferred rocket diameters determined via calculations and modeling).<ref name = "NSF-02062026" />
+
+According to Shan Lei of the China Aerospace Science and Technology Corporation, the design team selected the YF-102R and YF-102RV for the CZ-12B due to the robustness and relative simplicity of the engines' [[Gas-generator cycle|open cycle]] design (as compared to engines based on the [[staged combustion cycle]]) which speeds up the development process at the expense of some degree of engine efficiency. In addition, these engines have the capability for multiple restarts and allow for a wide range of thrust adjustments which open up the prospect for stage recovery and reuse: the YF-102R engines use a high-flow-rate needle-type injector to inject propellant through the central needle for mixing and combustion which is a relatively simple method that facilitates thrust adjustment. Finally, the compact layout of the nine engines first-stage CZ-12B design also argues for the choice of the YF-102R because it uses a 'post-pump oscillation mechanism': “The turbopump doesn’t swing; only the thrust chamber section swings. The swing mechanism is small, so it occupies less lateral space,” said Shan Lei.<ref name = "NSF-02062026" />
+
+== Launch statistics ==
+{{ #invoke:Chart | bar chart
+| height = 200
+| width = 400
+| y tick marks = 1
+| stack = 1
+| group 1 =  0: 0  <!-- fail -->
+| group 2 =  0: 0  <!-- part fail -->
+| group 3 =  1: 0  <!-- Success -->
+| group 4 =  0: 0  <!-- Planned -->
+
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 2026:2027
+}}
+
+== List of launches ==
+{{main|List of Long March launches}}
+
+{{sticky-header}}
+{| class="wikitable sticky-header"
+! Flight
+! Launch ([[Coordinated Universal Time|UTC]])
+! Payload
+! Orbit
+! Launch site
+! Outcome
+! Booster recovery
+|-
+! rowspan=2 | Y1
+| 1 June 2026<br>08:40<ref name="XH-01062026" />
+| [[Qianfan]] Polar Group 08
+| [[Polar orbit|Polar]]
+| [[Jiuquan Satellite Launch Center|Jiuquan]], CZ-12 pad
+| {{Success}}
+| Not attempted
+|-
+| colspan="6" |First flight of the CZ-12B. First stage recovery was not attempted.
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[Long March 12]]
+* [[Long March 12A]]
+* [[Comparison of orbital launcher families]]
+* [[Comparison of orbital launch systems]]
+* [[Reusable launch vehicle]]
+* [[Expendable launch system]]
+* [[Lists of rockets]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name = "NSF-16012026">{{Cite web 
+| title = Re: Inaugural launch - CZ-12B - JSLC - NET(?) March or before late January (Reply #2)
+| url = https://forum.nasaspaceflight.com/index.php?topic=64209.msg2751456#msg2751456
+| date = 16 January 2026
+| access-date = 16 January 2026
+| website = nasaspaceflight.com}}
+</ref>
+
+<ref name="AJ-16012026">{{Cite web 
+| url=https://spacenews.com/china-conducts-static-fire-test-of-new-reusable-long-march-12b-rocket/
+| last=Jones
+| first=Andrew
+| title=China conducts static fire test of new reusable Long March 12B rocket
+| publisher=spacenews.com
+| date=16 January 2026
+| access-date=16 January 2026}}
+</ref>
+
+<ref name="CIC-17012026">{{Cite web 
+| url=https://www.china-in-space.com/p/reusable-long-march-12b-fires-up
+| last=C
+| first=Jack
+| title=Reusable Long March 12B fires up ahead of first flight
+| publisher=china-in-space.com
+| date=17 January 2026
+| access-date=17 January 2026}}
+</ref>
+
+<ref name = "XH-01062026">{{cite web
+| last1=李
+| first1=国利
+| last2=王
+| first2=晨宇
+| url=https://www.news.cn/tech/20260601/1ada8c7ef02a405587e678bdfb4e6cd9/c.html
+| title=长征十二号乙遥一运载火箭发射成功
+| publisher=XINHUAnet.com
+| date=1 June 2026
+| access-date=1 June 2026}}
+</ref>
+
+<ref name = "NSF-02062026">{{Cite web 
+| title = Re: Qianfan Jigui 08A/B - CZ-12B (Y1) - JSLC - June 1, 2026 (08:40 UTC) (Reply #36)
+| url = https://forum.nasaspaceflight.com/index.php?topic=64209.msg2794406#msg2794406
+| date = 2 June 2026
+| access-date = 4 June 2026
+| website = nasaspaceflight.com}}
+</ref>
+
+}}
+
+{{Long March rockets}}
+{{Chinese launch systems}}
+{{CNSA space program}}
+{{Space exploration lists and timelines}}
+{{Rocket families}}
+{{Reusable launch systems}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Chinese brands]]

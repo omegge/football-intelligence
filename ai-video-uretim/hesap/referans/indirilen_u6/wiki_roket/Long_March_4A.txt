@@ -1,0 +1,73 @@
+{{Short description|Chinese orbital carrier rocket}}
+{{Infobox rocket
+| image          = CZ-4A rendering (cropped).jpg
+| caption        = Rendering of Long March 4A
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[China Academy of Launch Vehicle Technology]]
+| country-origin = [[China]]
+|status        =  Retired
+|sites         =  [[Taiyuan Launch Area 7|LA-7]], [[Taiyuan Satellite Launch Center|TSLC]]
+|height        =  {{convert|41.9|m|ft}}<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/cz4a.htm|title=CZ-4A|author=Mark Wade|publisher=[[Encyclopedia Astronautica]]|access-date=2008-04-27|url-status=dead|archive-url=https://web.archive.org/web/20080226092924/http://www.astronautix.com/lvs/cz4a.htm|archive-date=2008-02-26}}</ref>
+|diameter      =  {{convert|3.35|m|ft}}<ref name="EA" />
+|mass          =  {{convert|249000|kg|lb}}<ref name="EA" />
+|stages        =  3
+|launches      =  2
+|success       =  2
+|first         =  6 September 1988
+|last          =  3 September 1990
+|capacities    =
+  {{Infobox Rocket/Payload
+  |location=[[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|4000|kg|lb}}<ref name="GSP">{{cite web|url=http://space.skyrocket.de/doc_lau_det/cz-4.htm|title=CZ-4 (Chang Zheng-4)|author=Gunter Krebs|publisher=Gunter's Space Page|access-date=2008-04-27}}</ref>
+  }}
+  {{Infobox Rocket/Payload
+  |location=[[Sun synchronous orbit|SSO]]
+  |kilos    =  {{convert|1500|kg|lb}}<ref name="GSP" />
+  }}
+|family     =  [[Long March rocket|Long March]]
+|derivatives=  [[Long March 4B]]
+}}
+
+The '''Long March 4A''' ({{zh|长征四号甲火箭}}), also known as the '''Changzheng 4A''', '''CZ-4A''' and '''LM-4A''', sometimes misidentified as the '''Long March 4''' due to the lack of any such designated rocket, was a Chinese [[orbit]]al [[carrier rocket]]. It was launched from Launch Area 7 at the [[Taiyuan Satellite Launch Center]]. It was a three-stage rocket, used for two launches in 1988 and 1990. On its maiden flight, on 6 September 1988, it placed the [[Fengyun|FY-1A]] [[weather satellite]] into orbit. On its second, and final, flight it launched another weather satellite, [[Fengyun|FY-1B]].
+
+A month after the launch of FY-1B, the third-stage of the CZ-4A launch vehicle exploded in a 895 x 880 km orbit, creating more than 100 pieces of space debris. This incident led to a redesign of the rocket to include a residual propellant venting system. A venting system was not included in the 4A because of the concern that it would damage the satellite. It was replaced by a derivative, the [[Long March 4B]], which first flew in 1999. The Long March 4B offers a more powerful third stage, and a larger payload fairing.<ref>{{Cite report|url=https://orbitaldebris.jsc.nasa.gov/library/HOOSF_16e.pdf |title=History of On-orbit Satellite Fragmentations |publisher=NASA Orbital Debris Program Office |year=2008 |edition=16th |pages=28 |archive-url=https://web.archive.org/web/20240722220024/https://orbitaldebris.jsc.nasa.gov/library/HOOSF_16e.pdf |archive-date=22 July 2024|date=|access-date=15 November 2026}}</ref>
+
+== History ==
+Both Long March 4A flights carried experimental [[Fengyun-1C|Fengyun-1]] weather satellites, China's first polar-orbiting meteorological satellites, which were built by the [[Shanghai Academy of Spaceflight Technology]] and operated by the [[China Meteorological Administration]]. FY-1A, which weighed 750 kg, was launched on 6 September 1988 UTC (7 September local time), and the 880 kg FY-1B followed on 3 September 1990 together with two QQW balloon satellites. Both spacecraft were three-axis stabilized, using nitrogen cold-gas thrusters and reaction wheels for attitude control, with gyros and horizon sensors to determine attitude. Two solar arrays about 3.5 m long each provided a combined 800 W. The Long March 4A placed them in orbits of roughly 900 km altitude with an inclination of about 99°.<ref>{{Cite web |date=21 July 2011 |title=Feng Yun FY-1 - China's Earth Observation Systems |url=https://www.globalsecurity.org/space/world/china/fy-1.htm |access-date=15 November 2026 |website=www.globalsecurity.org}}</ref><ref>{{Cite web |date=11 June 2025 |title=Feng Yun 1A, 1B, 1C, 1D |url=https://space.skyrocket.de/doc_sdat/fy-1.htm |access-date=15 November 2026 |website=Gunter's Space Page |language=en}}</ref>
+
+== List of launches ==
+{{main|List of Long March launches}}
+{| class="wikitable"
+! Flight No.
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Result
+|-
+|1
+|September 6, 1988<br />20:30
+|[[Taiyuan Launch Area 7|LA-7]], [[Taiyuan Satellite Launch Center|TSLC]]
+|[[Fengyun|Fengyun 1A]]
+|[[Sun Synchronous orbit|SSO]]
+|{{Success}}
+|-
+|2
+|September 3, 1990<br />00:53
+|LA-7, TSLC
+|[[Fengyun|Fengyun 1B]]
+|[[Sun Synchronous orbit|SSO]]
+|{{Success}}
+|-
+|}
+
+==References==
+{{reflist}}
+
+{{Portal|Spaceflight|China}}
+{{Expendable launch systems}}
+{{Chinese space program}}
+{{Long March rockets}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Spacecraft that broke apart in space]]

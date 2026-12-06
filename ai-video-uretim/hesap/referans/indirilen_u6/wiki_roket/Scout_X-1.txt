@@ -1,0 +1,159 @@
+{{Short description|U.S. sounding and orbital rocket, 1960-1961}}
+{{Use American English|date=December 2020}}
+{{Use dmy dates|date=December 2020}}
+{{Infobox Rocket
+| name           = Scout X-1
+| image          = Scout X-1 with Explorer 9 Feb 16 1961.JPG
+| caption        = Launch of [[Explorer 9]] on a Scout X-1
+| upright        = 1.2
+
+| function       = [[Expendable launch system]]<br/>[[Sounding rocket]]
+| manufacturer   = [[Vought]]
+| country-origin = United States
+
+| height         = {{cvt|25|m}}
+| diameter       = {{cvt|1.01|m}}
+| mass           = {{cvt|16240|kg}}
+
+| stages         = 4
+| family         = [[Scout (rocket family)|Scout]]
+| derivatives    = [[Scout X-1A]]<br/>[[RM-89 Blue Scout I|Blue Scout I]]<br/>[[RM-90 Blue Scout II|Blue Scout II]]
+| status         = Retired
+| sites          = [[Wallops Flight Facility|Wallops]] [[Wallops Flight Facility Launch Area 3|LA-3]]
+
+| launches       = 7
+| success        = 3
+| fail           = 4
+| first          = 1960-07-02
+| last           = 1961-10-19
+
+|stagedata =
+  {{Infobox Rocket/Stage
+  | type         = Stage
+  | stageno      = First
+  | name         = [[Algol 1B]]
+  | engines      = 1 [[solid rocket|solid]]
+  | thrust       = {{cvt|471|kN}}
+  | SI           = 236 seconds
+  | burntime     = 40 seconds
+  | fuel         = [[solid rocket|Solid]]
+
+  }} {{Infobox Rocket/Stage
+  | type         = Stage
+  | stageno      = Second
+  | name         = [[Castor 1A]]
+  | engines      = 1 [[solid rocket|solid]]
+  | thrust       = {{cvt|286|kN}}
+  | SI           = 247 seconds
+  | burntime     = 27 seconds
+  | fuel         = [[solid rocket|Solid]]
+
+  }} {{Infobox Rocket/Stage
+  | type         = Stage
+  | stageno      = Third
+  | name         = [[Antares 1A]]
+  | engines      = 1 [[X-254]]
+  | thrust       = {{cvt|60|kN}}
+  | SI           = 256 seconds
+  | burntime     = 39 seconds
+  | fuel         = [[solid rocket|Solid]]
+
+  }} {{Infobox Rocket/Stage
+  | type         = Stage
+  | stageno      = Fourth
+  | name         = [[Altair (rocket stage)|Altair 1A]] 
+  | engines      = 1 [[Altair_(rocket_stage)#Altair|X-248A]]
+  | thrust       = {{cvt|14|kN}}
+  | SI           = 255 seconds
+  | burntime     = 40 seconds
+  | fuel         = [[solid rocket|Solid]]
+  }} 
+}}
+
+'''Scout X-1''' was an American [[expendable launch system]] and [[sounding rocket]] which was flown seven times between August 1960 and October 1961. Four [[orbit]]al and three [[suborbital]] launches were made, with four of the launches resulting in failures.<ref name=":0">{{Cite web |title=Scout-X1 |url=https://space.skyrocket.de/doc_lau_det/scout-x1.htm |access-date=2023-10-17 |website=Gunter's Space Page |language=en|last=Krebs|first=Gunter}}</ref>
+
+The Scout X-1 was similar to the [[Scout X]] test vehicle which was launched in April 1960, however it had live second and fourth stages, as opposed to the [[battleship (rocketry)|battleship]] versions used on the Scout X. It also featured an improved first stage, using an [[Algol (rocket stage)|Algol]] 1B instead of the earlier Algol 1A used on the Scout X.<ref name=":0" /><ref name=":1">{{Cite web |title=Scout X-1 |url=http://www.astronautix.com/s/scoutx-1.html |access-date=2023-10-17 |website=www.astronautix.com|last=Wade|first=Mark|publisher=Encyclopedia Astronautica}}</ref>
+
+Several derivatives of the Scout X-1 were also flown. The [[United States Navy]] developed the [[RM-89 Blue Scout I|Blue Scout]], which was a three-stage [[sounding rocket]], and the [[RM-90 Blue Scout II|Blue Scout II]] which was almost identical to the Scout X-1. The [[Scout X-1A]], a five-stage variant of the Scout X-1, was used for a single suborbital launch in March 1962. It featured an improved first stage, and a [[NOTS-17]] upper stage.
+
+== Launches ==
+Scout X-1 was flown seven times between August 1960 and October 1961 from [[Wallops Flight Facility Launch Area 3|Launch Area 3]] at the [[Wallops Flight Facility]].<ref name=":0" /><ref name=":1" />
+
+The maiden flight was a suborbital test of the rocket's systems, and was conducted on 2 July 1960, with the rocket launching at 00:04 GMT. Following this, a suborbital radiation experiment was successfully launched on 4 October 1960. The first orbital launch attempt, with the [[S-56 (satellite)|S-56]] satellite, was made on 4 December 1960, and ended in failure after the second stage malfunctioned.<ref name=":0" /><ref name=":1" />
+
+On 16 February 1961, a Scout X-1 successfully placed [[Explorer 9]], a reflight of the failed S-56, into Earth orbit, in the first successful orbital launch to be conducted by a [[Scout (rocket family)|Scout]] rocket. The next launch attempt on 30 June 1961 carried the [[S-55 (satellite)|S-55]] satellite, but this did not reach orbit because the third stage failed to ignite. A reflight of S-55, [[Explorer 13]], was launched on 25 August 1961, but reached a lower than planned orbit, and was unusable. The final flight of the Scout X-1 was made on 19 October 1961, carrying [[plasma (physics)|plasma]] and [[aeronomy]] research payloads on a suborbital trajectory. This launch was successful.<ref name=":0" /><ref name=":1" />
+{| class="wikitable"
+!Date
+!Serial
+!Agency
+!Apogee (km)
+!Mission Description
+|-
+|1960 July 2
+|ST-1
+|NASA
+|1380
+|[[File:Scout ST-1 rocket-02.png|frameless]]
+Suborbital test, failure
+|-
+|1960 October 4
+|ST-2
+|NASA
+|5600
+|[[File:Scout ST-2 rocket-02.png|frameless]]
+Radiation Probe Plasma mission
+|-
+|1960 December 4
+|ST-3
+|NASA
+|
+|[[File:Scout rocket assembly.jpg|frameless]]
+[[S-56 (satellite)|S-56]], failure (second stage malfunction)
+|-
+|1961 February 16
+|ST-4
+|USAF
+|2433
+|[[File:Scout X-1 with Explorer 9 Feb 16 1961 2.JPG|frameless]]
+[[Explorer 9]]
+|-
+|1961 June 30
+|ST-5
+|NASA
+|
+|[[S-55 (satellite)|S-55]], failure (third stage did not ignite)
+|-
+|1961 August 25
+|ST-6
+|NASA
+|
+|[[Explorer 13]], partial failure
+|-
+|1961 October 19
+|ST-7
+|NASA
+|6855
+|P-21 Plasma / aeronomy mission
+|}
+== See also ==
+
+* [[Scout (rocket family)|Scout]]
+* [[Scout X-1A]]
+* [[RM-89 Blue Scout I|Blue Scout I]]
+* [[RM-90 Blue Scout II|Blue Scout II]]
+
+== References ==
+{{Portal|Spaceflight}}
+{{Reflist|2}}
+
+{{refbegin}}
+* {{cite web|url=http://planet4589.org/space/lvdb/launch/Scout|title=Scout|last=McDowell|first=Jonathan|work=Orbital & Suborbital Launch Database|publisher=Jonathan's Space Report|access-date=2009-06-19|archive-date=11 August 2020|archive-url=https://web.archive.org/web/20200811120928/http://planet4589.org/space/lvdb/launch/Scout|url-status=dead}}
+* {{cite web|url=http://www.designation-systems.net/dusrm/app3/lv-1.html|title=LTV SLV-1 Scout|publisher=Directory of U.S. Military Rockets and Missiles|work=Appendix 3: Space Vehicles|first=Jos|last=Heyman|author2=Parsch, Andreas|date=2007-07-09|access-date=2009-06-19}}
+{{refend}}
+
+{{Scout rockets}}
+{{Orbital launch systems}}
+
+[[Category:1960 in spaceflight]]
+[[Category:1961 in spaceflight]]
+[[Category:Scout (rocket family)|X-1]]

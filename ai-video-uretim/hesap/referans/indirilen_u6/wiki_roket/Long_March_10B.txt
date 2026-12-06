@@ -1,0 +1,249 @@
+{{Short description|Chinese commercial medium-lift rocket}}
+{{Infobox rocket
+|name=Long March 10B
+|image= CZ-10B rendering.png
+|caption=
+|function=[[Medium-lift launch vehicle]]
+|manufacturer=[[China Academy of Launch Vehicle Technology]] (CALT)<ref name="reuters">{{cite web|url=https://www.reuters.com/science/china-successfully-tests-sea-based-rocket-booster-recovery-system-state-media-2026-07-10/ |title=China successfully tests sea-based rocket booster recovery system |work=Reuters |date=10 July 2026 }}</ref> of the [[China Aerospace Science and Technology Corporation]] (CASC)<ref name="nyt">{{cite web|url=https://www.nytimes.com/2026/07/10/world/asia/china-space-reusable-rocket-launch-spacex.html |title=With a Successful Rocket Launch, China Clears a Key Hurdle in Race With SpaceX |website=The New York Times |date=10 July 2026 |first1=Selam |last1=Gebrekidan |first2=Pei-Lin |last2=Wu }}</ref>
+|country-origin=[[People's Republic of China]]
+|pcost=<!--project cost, optional-->
+|cpl=<!--cost per launch, optional-->
+|alt-cpl=<!--cost in alternative currency, optional-->
+|height={{cvt|70.2|m}}<ref name = "NSF-07032026" />
+|diameter={{cvt|5|m|ftin}}
+|mass=<!--{{cvt|2189000|kg}-->
+|stages=2
+|capacities={{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |altitude = {{cvt|200|km}} 
+  |mass     = {{cvt|16000|kg}} with booster recovery
+  }}{{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |altitude = {{cvt|900|km}} 
+  |mass     = {{cvt|11000|kg}} with booster recovery
+  }}
+|family=[[Long March (rocket family)|Long March]]
+|derived_from=[[Long March 10]]
+|comparable={{plainlist|
+*[[Long March 7]]
+*[[Neutron (rocket)|Neutron]]
+*[[Zhuque-3]]
+*[[Falcon 9]]
+}}
+|status=Active
+|sites=[[Wenchang Commercial Space Launch Site|Wenchang Commercial]]
+|launches=1
+|success=1
+|fail=
+|partial=<!--total number of launches resulting in partial failure (e.g. incorrect orbit but still usable), optional-->
+|other_outcome=<!--number of launches with unknown outcomes (or in progress), optional-->
+|first=10 July 2026
+|last=<!--date of final flight, optional-->
+|payloads=
+|stagedata={{Infobox rocket/stage
+  | type         = stage
+  | diff         = <!-- variant of rocket this is used on, optional -->
+  | stageno      = First
+  | name         = 
+  | length       = 
+  | empty        = 
+  | gross        =  
+  | propmass     =  
+  | engines      = 7 × [[YF-100#Versions|YF-100K]]
+  | thrust       = {{Abbr|SL|at sea level}}: {{cvt|8750|kN}}<br/>{{Abbr|vac|in vacuum}}: {{cvt|9772|kN}}
+  | SI           = {{Abbr|SL|at sea level}}: {{cvt|301.6|isp}}<br/>{{Abbr|vac|in vacuum}}: {{cvt|337|isp}}
+  | burntime     = 155 seconds
+  | fuel         = [[RP-1]]{{nnbsp}}/{{nnbsp}}[[LOX]]
+  }}{{Infobox rocket/stage
+  | type         = stage
+  | diff         = <!-- variant of rocket this is used on, optional -->
+  | stageno      = Second
+  | length       = 
+  | empty        = 
+  | gross        = 
+  | propmass     = 
+  | engines      = 1 × YF-219<ref name = "NSF-07032026" />
+  | thrust       = <!--{{cvt|2920|kN}}-->
+  | SI           = <!--{{cvt|352.3|isp}}-->
+  | burntime     = 
+  | fuel         = [[Methane|CH<sub>4</sub>]]{{nnbsp}}/{{nnbsp}}[[LOX]]
+  }}
+}}
+
+'''Long March 10B''' ('''LM-10B''', {{lang-zh||p=Chángzhēng shí hào yǐ|s=长征十号乙}}, '''CZ-10B''') is a [[Reusable launch vehicle|partially reusable]] [[Two-stage-to-orbit|two-stage]] [[medium-lift launch vehicle]] developed by China Rocket, the [[Commercial use of space|commercial launch]] subsidiary of [[China Academy of Launch Vehicle Technology]] (CALT).<ref name="reuters"/><ref name="nyt"/> It is the third in the [[Long March 10]] series of rockets and is derived using technologies developed for the [[Long March 10#Long March 10A variant|Long March 10A]].<ref name="AJ-SN-31122025" />
+
+Similar to the heavy-lift [[Long March 5]], the CZ-10B stages have a five-meter diameter. Like other CZ-10 variants, the [[kerolox]] first stage is powered by seven [[YF-100#Versions|YF-100K]] engines. The second stage uses one [[YF-219 (rocket engine)|YF-219]] [[methalox]] engine. Like other 21st century Long March designs, the CZ-10B launches from China's southernmost [[Wenchang Space Launch Site]].
+
+The CZ-10B's maiden flight in July 2026 successfully achieved orbit and booster recovery, using a net-based catching system on a [[Floating launch vehicle operations platform|floating landing platform]] in the [[South China Sea]].<ref name="STDaily-maidenFlight" /><ref>{{cite web|url=https://www.bbc.co.uk/news/articles/cm2rmmx86pdo |title=China lands reusable rocket for first time, state media says |website=BBC News |date=10 July 2026 |first=Peter |last=Hoskins }}</ref> This marked the first orbital booster recovery by the [[Chinese space program]], the second country to achieve this after the United States, and the first recovery of any rocket using a net-based system.<ref name="wsj">{{cite web|url=https://www.wsj.com/tech/china-successfully-launches-reusable-rocket-in-a-win-for-space-program-a891c5c6 |title=China Successfully Launches Reusable Rocket in a Win for Space Program |website=Wall Street Journal |date=10 July 2026 |first=Katrina |last=Northrop }}</ref><ref>{{cite web|url=https://spacenews.com/china-becomes-second-country-to-recover-orbital-booster-with-long-march-10b/ |title=China becomes second country to recover orbital booster with Long March 10B |website=Space News |date=10 July 2026 |first=Andrew |last=Jones }}</ref>
+
+== Overview ==
+The Long March 10B is closely related to the [[Long March 10]] family (from which the Long March 10B is derived), which is designed to fly the [[Mengzhou (spacecraft)|Mengzhou spacecraft]] to the moon.<ref name="sd"/>
+
+In December 2025, a representative from China Rocket, the commercial arm of [[China Academy of Launch Vehicle Technology|CALT]], presented plans for a commercial variant of the [[Long March 10#Long March 10A variant|Long March 10A]] during the [[Wenchang]] International Aviation and Aerospace Forum 2025. This new variant, the ''Long March 10B'', will have a payload capacity of at least 16 tonnes, likely in a reusable mode, to a 200&nbsp;km low Earth orbit, and at least 11 tonnes to a 900&nbsp;km orbit at 50 degrees orbital inclination.<ref name="AJ-SN-31122025" />
+
+In a July 2026 interview, Qian Hang, from the First Academy of the [[China Aerospace Science and Technology Corporation]] (CASC), referred to the Long March 10B as the "younger sibling' of the [[Long March 10A]]. Long March 10A is designed to carry [[crewed spacecraft]] to [[low Earth orbit]] (LEO) and is a comprehensively upgraded evolution of the older [[Long March 2F]] and [[Long March 7]] launchers. Thus, the Long March 10B is configured to gather flight data for the Long March 10A, thereby reducing development risks and enhancing the reliability of future crewed missions. In addition, the 10B variant will verify new technologies for the recovery. The Long March 10B will also reuse recovered first-stage boosters from Long March 10A missions and, by using a more powerful liquid methane-based second stage, generate greater lifting capacity than the latter. Unlike the Long March 10A, the 10B variant will be aimed at providing launch services for China's commercial space sector.<ref name="NSF-10072026" /><ref name="VOC-10072026" />
+
+==Design==
+The Long March 10B is a [[medium-lift launch vehicle]] at {{cvt|10|m|ft}} tall and {{cvt|5|m|ft}} in diameter. It features two stages, with the first stage powered by seven [[YF-100|YF-100K]] engines. The booster can deliver up to {{cvt|16|t|lb}} in recoverable configuration to [[low Earth orbit]]. It's primarily designed for cargo missions.<ref>{{cite web|url=https://www.scmp.com/news/china/science/article/3360069/china-recovers-long-march-10b-reusable-rocket-maiden-launch |title=China recovers reusable rocket used in the maiden launch of Long March 10B |website=South China Morning Post |date=10 July 2026 |first1=Victoria |last1=Belain |first2=Xin |last2=Ling }}</ref>
+
+The new Long March 10B inherits the first stage of the Long March 10A but reportedly will use a more powerful second stage that employs methane and liquid oxygen as fuel and oxidizer, respectively. There may also be an additional commercial variant tentatively named the Long March 10C.<ref name = "NSF-25122025" /><ref name = "WB-25122025" /> The first stage of the Long March 10B, just as the Long March-10A variant, will be recoverable via a "wire recovery apparatus" located on a recovery vessel after launch from the [[HICAL|Wenchang Commercial Space Launch Site]] on [[Hainan|Hainan Island]]. The first stage of the rocket is equipped with hooks that will catch the wire network on the recovery ship; the tensioned wires are carried by rail-mounted dollies, which automatically position themselves to optimize the likelihood that the rocket will successfully "catch" the wires, akin to a fighter aircraft landing on an [[aircraft carrier]].<ref name="AJ-SN-31122025" /><ref name="NSF-wires" /><ref name="ntg">{{cite web|url=https://www.naijatechguide.com/net-vs-legs-how-chinas-long-march-10b-rocket-landing-is-different-from-spacex-falcon-9.html |title=Net vs. Legs: How China’s Long March-10B Rocket Landing Is Different From SpaceX’s Falcon 9 |website=Naija Tech Guide |date=10 July 2026 |first=Paschal |last=Okafor }}</reF>
+
+Net-based booster recovery differs from landing-leg systems primarily in the location of the recovery hardware. Reusable rockets like Falcon 9 carry the landing legs and reinforced support structures throughout the flight, whereas the Long March 10B places the recovery system and shock-absorbing equipment on the landing [[barge]], leaving the booster with only lightweight hooks to catch [[Arresting wire|arresting wires]]. This reduces booster mass, simplifies its structure, and increases payload capacity, while the larger capture area of a net could tolerate greater landing error in difficult maritime conditions.<ref name="ntg"/><ref>{{cite web|url=https://arstechnica.com/space/2026/07/china-recovered-its-first-reusable-rocket-and-showed-a-new-way-to-do-it/ |title=China recovered its first reusable rocket and showed a new way to do it |website=Ars Technica |date=10 July 2026 |first=Stephen |last=Clark }}</ref>
+[[File:Cable-Net Rocket Recovery System Illustration.jpg|500px|thumb|center|alt=Illustration of flexible cable-net recovery of a landing rocket.|The Long March 10B net recovery system. Illustration of flexible cable-net recovery of a landing rocket.]]
+
+== Launches ==
+=== Debut launch ===
+[[File:长征十号乙运载火箭首飞任务圆满成功 中国重复使用运载火箭技术取得历史性突破 03.png|thumb|The Long March 10B first stage decelerates into the [[Floating launch vehicle operations platform|floating]] net recovery system on its maiden flight, [[South China Sea]], 10 July 2026.]]
+The first launch of the Long March 10B took place at 4:15 (UTC) on 10 July 2026. The upper stage successfully placed a satellite into its designated orbit.<ref name="Xihuan-News">{{Cite web |title=China's Long March-10B rocket makes maiden flight, achieving controlled first-stage recovery for first time |url=https://english.news.cn/20260710/04fbec2aa1ea4cbcad89a31d553cef00/c.html |date=2026-07-10 |website=Xinhua |language=en}}</ref> The first-stage booster was successfully recovered using the wire-based recovery system fitted on the ''Linghangzhe'' (Navigator) recovery ship.<ref name="sd">{{cite web|url=https://spacedaily.com/sd-china-just-caught-a-rocket-booster-in-a-net-at-sea-and-the-detail-everyone-missed-is-that-the-refly-is-scheduled-before-the-stage-has-even-finished-cooling/ |title=On July 10, 2026 |website=Space Daily |date=10 July 2026 }}</ref> Long March 10B is the first system in China and the fourth launcher system in the world to achieve first-stage recovery during an orbital or sub-orbital launch attempt, after [[Falcon 9]] (2015), [[SpaceX Starship|Starship]] (2024), and [[New Glenn]] (2025).  It is the first system to successfully recover a booster using a net-based system.<ref>{{cite web|url=https://www.scientificamerican.com/article/chinas-long-march-10b-rocket-successfully-launches-and-lands-in-a-global-spaceflight-milestone/ |title=China’s long march to reusable rocketry hits another milestone |website=Scientific American |date=10 July 2026 |first=Lee |last=Billings }}</ref> This was China's third attempt at rocket booster recovery in orbital flights, following [[LandSpace]]'s [[Zhuque-3]] and SAST's [[Long March 12A]].<ref>{{cite web|url=https://www.ft.com/content/211f093c-2666-4f6c-a7fe-ee92f6f78795?syn-25a6b1a6=1 |title=China claims rocket first as it catches booster in floating sea net |website=Financial Times |date=10 July 2026 |first=William |last=Langley }}</ref>
+
+=== List of launches ===
+{| class="wikitable" plainrowheaders sticky-header" 
+! Flight<br />No.
+! Rocket
+! Stage 1 Serial No.
+! scope="col" | Date/Time<br />([[Coordinated Universal Time|UTC]])
+! scope="col" | Payload
+! scope="col" | Orbit
+! scope="col" | Launch site
+! scope="col" | Outcome
+! scope="col" | Booster<br />Recovery
+
+|-
+! rowspan=2 | 1
+| CZ-10B
+| X1B-1
+| 10 July 2026<br/>04:15<ref name = "NSF-24062026" />
+| CX-26
+| [[low Earth orbit|LEO]]
+| [[Wenchang Commercial Space Launch Site|WCSLS]] LC-2
+| {{Success}}
+| {{Success}}
+|-
+| colspan=8 | Debut orbital flight of CZ-10B, a partially reusable, cargo-optimized variant of the CZ-10 series for launching China's Satellite Internet megaconstellation.<ref name="AJ-SN-31122025" /> First successful recovery of a first-stage booster during an orbital launch attempt by China.<ref name = "STDaily-maidenFlight" />
+|-
+! rowspan=2 | 2
+| CZ-10B
+| X1B-2
+| {{abbr|NET|No earlier than}} 2026
+| TBA
+| [[low Earth orbit|LEO]]
+| [[Wenchang Commercial Space Launch Site|WCSLS]] LC-2
+| {{Planned}}
+| {{Planned}}
+|-
+| colspan=8 | The recovered first stage from the first flight is scheduled to be reflown on this mission.<ref>{{cite web |title=weibo-post|url=https://m.weibo.cn/status/5319118223841995|date= 10 July 2026}}</ref>
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* {{Annotated link|China National Space Administration}}
+* [[List of Long March launches (2025-2029)]]
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+* {{Annotated link|Falcon 9}}
+* {{Annotated link|Long March 10}}
+* {{Annotated link|Space program of China}}
+* {{Annotated link|Arresting gear}}
+
+== References ==
+{{Reflist|refs=
+
+<ref name="AJ-SN-31122025">{{cite web
+| last = Jones
+| first = Andrew
+| url = https://spacenews.com/china-to-debut-reusable-long-march-10-derived-rocket-in-first-half-of-2026/
+| title = China to debut reusable Long March 10-derived rocket in first half of 2026
+| date = 31 December 2025
+| access-date = 31 December 2025
+| work = [[SpaceNews]]}}
+</ref>
+
+<ref name = "NSF-25122025">{{Cite web 
+| title = Re: China to have new rockets 
+| url = https://forum.nasaspaceflight.com/index.php?topic=8447.msg2746313#msg2746313
+| date = 25 December 2025
+| access-date = 25 December 2025
+| website = nasaspaceflight.com}}
+</ref>
+
+<ref name = "WB-25122025">{{Cite web 
+| title = 长十乙，预计明年航天日前后完成首飞, 二级使用液氧甲烷 
+| url = https://weibo.com/2780279265/QjyAJnbpa
+| date = 25 December 2025
+| access-date = 25 December 2025
+| website = weibo.com}}
+</ref>
+
+<ref name = "NSF-24062026">{{Cite web 
+| title = Inaugural launch - CZ-10B - HCSLS - July 10-13, 2026 (~06:00 UTC), (Reply #41)
+| url = https://forum.nasaspaceflight.com/index.php?topic=64102.msg2799895#msg2799895
+| date = 24 June 2026
+| access-date = 25 June 2026
+| website = nasaspaceflight.com}}
+</ref>
+
+<ref name = "NSF-07032026">{{Cite web 
+| title = Re: China to have new rockets (Reply #986) on: 03/05/2026 01:04 pm
+| url = https://forum.nasaspaceflight.com/index.php?topic=8447.msg2766138#msg2766138
+| date = 5 March 2026
+| access-date = 7 March 2026
+| website = nasaspaceflight.com}}
+</ref>
+
+<ref name = "NSF-wires">{{Cite web 
+| title = Proposed Chinese wire-based booster catching mechanism (Reply #27)
+| url = https://forum.nasaspaceflight.com/index.php?topic=61130.msg2700942#msg2700942
+| date = 13 July 2025
+| access-date = 17 April 2026
+| website = nasaspaceflight.com}}
+</ref>
+
+<ref name="STDaily-maidenFlight">{{Cite news 
+| last1 = Fu
+| first1 = Yifei
+| last2 = He
+| first2 = Peicong
+| title = 长征十号乙火箭首飞成功，回收成功！
+| url = https://www.stdaily.com/web/gdxw/2026-07/10/content_545300.html
+| work = [[Science and Technology Daily]]
+| editor-last1 = Sun
+| editor-first1 = Ying
+| language=zh
+| date = 2026-07-10
+| access-date = 2026-07-10
+| archive-url = https://web.archive.org/web/20260710044922/https://www.stdaily.com/web/gdxw/2026-07/10/content_545300.html
+| archive-date = 2026-07-10
+| url-status = live}}
+</ref>
+
+<ref name = "NSF-10072026">{{Cite web 
+| title = Re: China to have new rockets (Reply #1014) on: 10/07/2026 07:54 pm
+| url = https://forum.nasaspaceflight.com/index.php?topic=8447.msg2804676#msg2804676
+| date = 10 July 2026
+| access-date = 10 July 2026
+| website = nasaspaceflight.com}}
+</ref>
+
+<ref name="VOC-10072026">{{Cite web 
+| last1 = 杨
+| first1 = 宇光
+| title = 长十系列火箭家族，如何构建我国航天运输新体系?
+| url = https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=2225536072798971493&toc_style_id=feeds_default&track_id=57E5DF95-156D-448C-9241-9008465B6B7B_805392909094&share_to=copy_url
+| date = 10 July 2026
+| access-date = 10 July 2026
+| website = cctv.com (Voice of China)}}
+</ref>
+
+}}
+
+
+{{Long March rockets}}
+{{Chinese launch systems}}
+{{CNSA space program}}
+{{Space exploration lists and timelines}}
+{{Rocket families}}
+{{Reusable launch systems}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Chinese brands]]
+[[Category:Partially reusable space launch vehicles]]

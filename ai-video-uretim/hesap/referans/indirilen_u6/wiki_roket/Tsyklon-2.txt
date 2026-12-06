@@ -1,0 +1,87 @@
+{{Short description|Soviet-Ukrainian carrier rocket}}
+{{Infobox rocket
+|image=Tsyklon-2.svg
+|upright=0.3
+|caption=Illustration of Tsyklon-2
+
+|name = Tsyklon-2 (Tsiklon-2/Tsyklon-M)
+|function = [[Carrier rocket]]
+|manufacturer = [[Yuzhmash]]
+|country-origin = [[Soviet Union]], later [[Ukraine]]
+
+|height = {{cvt|39.7|m}}<ref name=Tsiklon>{{cite web|title=Tsiklon-2|url=http://www.astronautix.com/lvs/tsiklon2.htm|publisher=[[Encyclopedia Astronautica]]|access-date=25 July 2013|url-status=dead|archive-url=https://web.archive.org/web/20130522020053/http://www.astronautix.com/lvs/tsiklon2.htm|archive-date=22 May 2013}}</ref>
+|diameter = {{cvt|3|m}}
+|mass = {{cvt|182000|kg}}
+|stages = 2
+
+|capacities = {{Infobox rocket/payload|location=[[low Earth orbit]]|mass={{cvt|2820|kg}}}}
+
+|family = [[R-36 (missile)|R-36]], [[Tsyklon]]
+|comparable = [[Delta II]]
+
+|status = Retired
+|sites = [[Baikonur Cosmodrome]] LC-90
+|launches = 106
+|success = 105
+|fail = 1
+|first= 6 August 1969
+|last= 24 June 2006
+|payloads = [[IS-A]]/[[IS-P]]<br>[[RORSAT]]<br>[[EORSAT]]
+
+|stagedata =
+    {{Infobox rocket/Stage
+    |type = stage
+    |stageno = First
+    |name = 11S681
+    |engines = 1 [[RD-251]]
+    |thrust = {{cvt|2640|kN}}
+    |SI = 301 sec
+    |burntime = 120 seconds
+    |fuel = {{N2O4}} / [[UDMH]]
+    }}
+    {{Infobox rocket/Stage
+    |type = stage
+    |stageno = Second
+    |name = 11S682
+    |engines = 1 [[RD-252]]
+    |thrust = {{cvt|940|kN}}
+    |SI = 317 sec
+    |burntime = 160 seconds
+    |fuel = {{N2O4}} / [[UDMH]]
+    }}
+}}
+
+The '''Tsyklon-2''' ({{Langx|uk|Циклон-2|lit=Cyclone-2}}), also known as '''Tsiklon-2''' and '''Tsyklon-M''' (known as '''SL-11''' by the United States [[United States Department of Defense|DoD]]), [[GRAU]] index 11K69, was a  [[Soviet Union|Soviet]], later [[Ukraine|Ukrainian]], [[orbit]]al [[carrier rocket]] used from the 1960s to the late 2000s. 
+The rocket had 106 launches, one suborbital and 105 orbital, with only one failure and
+92 consecutive successful launches, from 
+27 December 1973 with the launch of Kosmos 626 to
+25 June 2006 with the final flight of the Tsyklon-2,
+.
+
+==History==
+A derivative of the [[R-36 (missile)|R-36]] [[ICBM]], and a member of the [[Tsyklon]] family, the Tsyklon-2 made its maiden flight on 6 August 1969, and conducted 106 flights, the last one occurring on 24 June 2006. It was the most reliable Soviet/Russian carrier rocket ever used, and launched more than 100 times having failed only once, and the second most reliable carrier rocket overall, behind the [[Atlas II]] that was launched only 63 times.<ref>{{Cite web|url=https://space.skyrocket.de/doc_lau/tsiklon.htm|title = Tsiklon}}</ref> Along with other [[R-36 (missile)|R-36]] family member [[Tsyklon-3]], the Tsyklon-2 was retired in favor of new-generation and all-Russian carrier rockets, such as the [[Angara rocket|Angara]] and Soyuz-2.
+
+==Description==
+Like the Tsyklon-3, the Tsyklon-2 was derived from the R-36 ''Scarp'' ICBM. However, it did not have a third stage, like the Tsyklon-3 did, also it was slightly shorter and had a lower weight mass when fueled.<ref>{{Cite web|url=http://www.russianspaceweb.com/tsyklon.html|title = Tsyklon-2, 3 &#124; 11K67, 11K68 &#124; SL-11, 14, &#124; F-1, 2}}</ref>
+
+==See also==
+*[[List of Tsyklon launches]]
+*[[Angara rocket]]
+*[[Dnepr (rocket)|Dnepr rocket]]
+*[[Tsyklon]]
+
+==External links==
+*[https://web.archive.org/web/20130522020053/http://www.astronautix.com/lvs/tsiklon2.htm Encyclopedia Astronautica- Tsyklon 2]
+
+==References==
+{{reflist}}
+{{Ukrainian launch vehicles|state=expanded}}
+{{Expendable launch systems}}
+{{Russian launch vehicles}}
+
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:Two-stage-to-orbit]]
+[[Category:Tsyklon (rocket family)]]
+
+
+{{rocket-stub}}

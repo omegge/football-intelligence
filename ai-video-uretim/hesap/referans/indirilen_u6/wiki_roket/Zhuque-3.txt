@@ -1,0 +1,351 @@
+{{Short description|Partly reusable Orbital launch vehicle by LandSpace of China}}
+{{Use American English|date=October 2025}}
+{{Use dmy dates|date=October 2025}}
+{{Infobox rocket
+| name           = Zhuque-3
+| logo           = 
+| logo_alt       = 
+| image          = Zhuque-3 rendering.png
+| alt            = 
+| caption        = A rendering of the Zhuque-3
+| function       = [[Orbital spaceflight|Orbital]] [[launch vehicle]]
+| manufacturer   = [[LandSpace]]
+| country-origin = [[China]]
+| cpl            = 
+| height         = '''Zhuque-3''': {{cvt|65.9|m}}<br />'''Zhuque-3E''': {{cvt|76.2|m}}
+| diameter       = {{cvt|4.5|m}}
+| mass           = '''Zhuque-3''': {{cvt |550000|kg|lb}}<br />'''Zhuque-3E''': {{cvt|654500|kg|lb}}
+| stages         = 2
+| capacities =
+  {{Infobox rocket/payload
+  |location      = [[low Earth orbit]] (LEO) 450 km
+  |inclination   = 
+  |kilos         = '''Zhuque-3''': {{cvt |11800|kg| lb}} (expended)<br />{{cvt |8000|kg| lb}} (recovered; down-range)<br />'''Zhuque-3E''': {{cvt |21300|kg| lb}} (expended)<br />{{cvt |18300|kg| lb}} (recovered; down-range)<br />{{cvt |12500|kg| lb}} (recovered; back to launch point)
+  }}
+<!--  {{Infobox rocket/payload
+  |location      = 
+  |kilos         = 
+  }} -->
+
+|derivatives     = 
+|status          = {{plainlist|
+* '''Zhuque-3''': Active
+* '''Zhuque-3E''': Under development
+}}
+|sites           = {{plainlist|
+* [[Jiuquan Satellite Launch Center|Jiuquan]] Site 96
+}}
+|launches        = {{flatlist|
+* 2
+}}
+|success         = {{flatlist|
+* 2
+}}
+|fail            = 
+|partial         = 
+|other_outcome   = 
+|landings        = 1
+|first           = 3 December 2025<br/>04:00 UTC<ref name="NSF-26112025" />
+|last            = 18 August 2026<br/>23:35 UTC<ref name="XH-18082026" />
+|stagedata = 
+  {{Infobox rocket/stage
+  |type          = stage
+  |stageno       = First
+  |name          = <!-- name of the stage optional -->
+  |length        = <!-- length of a single stage in metres, use {{cvt|LENGTH|m}}, optional -->
+  |diameter      = <!-- diameter of a single stage in metres, use {{cvt|DIAMETER|m}}, optional -->
+  |empty         = <!-- empty mass of a single stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  |gross         = <!-- gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional -->
+  |propmass      = <!-- propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional -->
+  |engines       = '''Zhuque-3''': 9 × [[TQ-12]]A<br />'''Zhuque-3E''': 9 × [[TQ-12]]B
+  |thrust        = {{plainlist|
+* '''Zhuque-3''': {{cvt|7200| kN| t-f lbf}} Sea-Level
+* '''Zhuque-3E''': {{cvt|9000| kN| t-f lbf}} Sea-Level
+}}
+  |SI            = 
+  |fuel          = [[LOX]] / [[Methane|CH<sub>4</sub>]]
+  }}
+  {{Infobox rocket/stage
+  |type          = stage
+  |stageno       = Second
+  |length        = <!-- length of a single stage in metres, use {{cvt|LENGTH|m}}, optional -->
+  |diameter      = <!-- diameter of a single stage in metres, use {{cvt|DIAMETER|m}}, optional -->
+  |empty         = <!-- empty mass of a single stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  |gross         = <!-- gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional -->
+  |propmass      = <!-- propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional -->
+  |engines       = '''Zhuque-3''': 1 × [[TQ-15|TQ-15A]] Vacuum<br />'''Zhuque-3E''': 1 × [[TQ-15|TQ-15B]] Vacuum
+  |thrust        = {{plainlist|
+* '''Zhuque-3''': {{cvt| 944.4| kN| t-f lbf}} Vacuum
+* '''Zhuque-3E''': {{cvt| 1183| kN| t-f lbf}} Vacuum
+}}
+  |SI            = 
+  |burntime      = 
+  |fuel          = [[LOX]] / [[Methane|CH<sub>4</sub>]]
+  }}
+
+}}
+
+'''Zhuque-3''' ('''ZQ-3''', {{lang-zh|c=朱雀三号|links=no|tr=[[Vermilion Bird]] 3}}) is a two-stage, medium-to-heavy, [[Reusable launch vehicle#Partially reusable launch systems|partially reusable]] launch vehicle made of stainless steel and powered by liquid methane fuel. It is the third in a series of orbital-class launch vehicles developed by [[LandSpace]], a Chinese commercial [[space launch]] provider based in [[Beijing]].
+
+The maiden flight of Zhuque-3 occurred on 3 December 2025. LandSpace's attempt to achieve first-stage recovery during the rocket's maiden flight proved to be unsuccessful; recovery was achieved on 18 August 2026, when the booster successfully landed downrange during the rocket's second flight.
+
+== Design ==
+{{anchor|Zhuque-3E}}Zhuque-3E (ZQ-3E) is the version that is expected to be the workhorse for this family of launch vehicles. ZQ-3E will be equipped with nine [[Tianque-12|Tianque-12B]] engines, five of which can gimbal while four are fixed; the first stage of the rocket is designed to be recoverable and reusable for up to twenty launches. ZQ-3E's second stage will use a single [[TQ-15|TQ-15B]] engine. The rocket will be 76.2 meters in length, 4.5 meters in diameter, and have a liftoff weight of approximately 660 tonnes. Its planned payload capacity to low Earth orbit is about 21 tonnes in expendable mode, 18.3 tonnes when the first stage is recovered downrange, and 12.5 tonnes when the first stage returns to the launch site.
+
+Zhuque-3 (ZQ-3), the initial version of the rocket which was used on the rocket's first flight, is less powerful in performance and specifications than the ZQ-3E. The ZQ-3 is about 66 meters in length with a mass of about 550 tonnes.<ref name = "AJ-21102025" /> It uses slightly lower thrust engines on each stage, the [[Tianque-12|TQ-12A]] and [[TQ-15|TQ-15A]]. When landing, 5 engines are relit for the initial landing burn. The vehicle then downselects to three, and seconds later to simply the center engine, which it uses until touchdown.
+
+== Development history ==
+On 19 January 2024, Landspace conducted a successful vertical takeoff and vertical landing (VTVL) test using the Zhuque-3 VTVL-1 test vehicle at [[Jiuquan Satellite Launch Center]] (JSLC). The test stage, powered by a single Tianque-12 engine, flew for approximately 60 seconds and reached a height of about {{convert|350|m|ft}}. Landspace reported a landing accuracy of about {{convert|2.4|m|ft}} and a touchdown speed of approximately {{convert|0.75|m/s|mph}}.<ref name="sn-20240119" /> Additionally, the company had previously announced plans to develop a 200-tonne class full-flow staged combustion engine [[BF-20]], which is expected to be ready by 2028 for a future version of Zhuque-3.<ref name="sn-20231209" />
+
+On 11 September 2024, the Zhuque-3 VTVL-1 test stage completed another successful vertical-takeoff-vertical-landing test at its JSLC. The test flight lasted about 200 seconds and achieved a maximum height in excess of {{convert|10|km|mi}}. The flight also featured a mid-air engine cutoff test at about 113 seconds after liftoff and an engine reignition test about 40 seconds later when the test stage was at a height of about {{convert|4640|m|ft}}; this engine cutoff and reignition sequence during a VTVL attempt represented a first for any Chinese rocket manufacturing entities. During the period when its engine was not in active operation, the test stage employed a cold gas [[Reaction control system|attitude control reaction system]] in addition to four [[Grid fin|grid fins]] to control its gliding descent. The test stage completed its landing sequence at a concrete pad located about {{convert|3.2|km|mi}} away from its launch point; the precise landing spot was {{convert|1.7|m|ft}} away from the nominal center of the landing pad.<ref name="sn-20240911" />
+
+On 20 June 2025, LandSpace conducted a static fire of a ZhuQue-3 booster test article (not a flight ready booster) at the JSLC. The test was performed on the actual launch pad for ZhuQue-3, similar to how Starship's [[SpaceX Super Heavy|Super Heavy booster]] is static fired on the OLM. For this test, the article was filled with propellant, partly to mimic inflight conditions but likely also to prevent an [[Tianlong-3#Accidental launch during static fire test|accidental flight]]. The test article featured nine TQ-12A engines, generating a maximum of 769 tons of thrust during the 45 second static fire. The five engines which can gimbal also performed tests. In an official statement, LandSpace hailed the test as completely successful and instrumental to the success of ZhuQue 3.<ref name="CinSp-20062025" />
+
+From October 18 until October 20, 2025, LandSpace conducted a full-scale propellant-loading rehearsal and first-stage static fire test in preparation for the maiden launch of the Zhuque-3. Next, the company will proceed to conduct vertical-integration rehearsals involving the second-stage and the payload fairing before returning the rocket to relevant test areas for inspection and maintenance.
+
+=== Maiden launch ===
+The first launch of the base Zhuque-3 occurred on 03 December 2025 at 04:00 UTC.<ref name="NSF-26112025" /> The payload successfully reached orbit, but the first stage booster experienced an anomaly during the final recovery phase and crashed near the planned landing site. In a video, the booster appeared to catch fire while still in the air as the engine were supposed to ignite.<ref name="SCMP-03122025" /> According to the [[Xinhua News Agency]], "an abnormal combustion occurred" during the recovery process thereby preventing a soft landing on the recovery site and resulting in the failure of the recovery test.<ref name="XH-03122025" />
+
+On 6 December 2025, LandSpace announced that despite the unsuccessful attempt to recover the first-stage booster on 3 December 2025, the company nevertheless succeeded in verifying the structural thermal protection system, overall aerodynamic layout design, and attitude control capabilities of the first-stage booster during its "supersonic reentry aerodynamic glide phase" ("超音速再入气动滑行阶段"). The December 3rd recovery attempt also allowed the company to verify the first-stage's composite attitude control strategy which involves the use of a cold-gas reaction control system combined with the employment of grid-fins. Finally, the booster landing attempt gave LandSpace sufficient data to verify the precision of the booster's recovery guidance algorithm during both the "reentry ignition phase" ("再入点火段") and the reentry glide phase.<ref name="XH-06122025" />
+
+[[Image:静态点火试验中的朱雀三号运载火箭（遥一）.jpg|thumb|right|alt=|Static firing test of the Zhuque-3 in October 2025 at the Jiuquan Satellite Launch Center in China.]]
+
+=== First-stage recovery success ===
+On 18 August 2026, the ZQ-3 (Y2) rocket launched from the Dongfeng Commercial Space Innovation Test Zone within the [[Jiuquan Satellite Launch Center]] at 23:35 UTC.<ref>{{Cite web |last=Caton |first=Ryan |date=2026-08-19 |title=Zhuque-3 Completes Second Flight with Successful First-Stage Landing |url=https://www.nasaspaceflight.com/2026/08/zhuque-3-second-flight-successful-landing/ |access-date=2026-08-19 |website=NASASpaceFlight.com}}</ref> The orbital mission was successful and sent the Honghu-03 satellite into orbit. The rocket's first stage successfully landed approximately 390 kilometres downrange at a landing pad located in Minqin county, Gansu province at 23:43 UTC, a little more than 8 minutes later; with this successful landing, Zhuque-3 became the second Chinese launcher to achieve first-stage recovery during an orbital launch attempt (after the successful 10 July 2026 recovery of the [[Long March 10B]] 1st-stage at sea), but the first successful Chinese stage-recovery that was accomplished via landing legs on land.<ref name="XH-18082026" />
+
+Technical changes implemented in the Y2 rocket compared to the Y1 rocket (which failed in its December 2025 landing attempt) include: improved landing reliability by reducing the number of engines employed for the 1st-stage's landing burn, adding a "predicted landing point" to the stage's on-board autonomous safety control system, and improved thermal protection on the first-stage structure to better guard against the heat of reentry.<ref name="sn-18082026" /> A company representative stated that they are targeting a relaunch of the recovered first-stage in the next six months.<ref name=":0">{{Cite web |last=Jones |first=Andrew |date=2026-08-21 |title=Landspace aims to refly recovered Zhuque-3 booster within six months |url=https://spacenews.com/landspace-aims-to-refly-recovered-zhuque-3-booster-within-six-months/ |access-date=2026-08-22 |website=SpaceNews |language=en-US}}</ref>
+
+== Future plans ==
+According to China National Radio, Zhuque-3 is expected to launch the new reusable [[Haolong (spacecraft)|Haolong]] cargo [[spaceplane]] built by the [[Chengdu Aircraft Design Institute]], an arm of the [[Aviation Industry Corporation]] (AVIC); the cargo space shuttle is one of two lower cost resupply vehicles selected by [[China Manned Space Agency|CMSA]] to provide greater cargo-return capabilities and resupply redundancy for the [[Tiangong Space Station]]. The Zhuque-3 is also expected to begin launch missions for China's [[Guowang]] broadband communications [[megaconstellation]].<ref name="sn-20250204" /><ref name="sc120725" />
+
+== Launches ==
+
+{| class="wikitable" plainrowheaders sticky-header" style="text-align:center;"
+! Flight<br />No.
+! Rocket
+! Serial No.
+! scope="col" | Date/Time<br />([[Coordinated Universal Time|UTC]])
+! scope="col" | Launch site
+! scope="col" | Payload
+! scope="col" | Orbit
+! scope="col" | Outcome
+! scope="col" | Booster<br />Recovery
+
+|-
+! rowspan=2 | 1
+| ZQ-3
+| Y1
+| 3 December 2025,<br/>04:00<ref name="NSF-26112025" /><ref name="SCMP-03122025" />
+| [[Jiuquan Satellite Launch Center|Jiuquan]], Site-96
+| Mass Simulator
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+| {{Failure}}
+|-
+| colspan=8 style="text-align:left;" | First flight of Zhuque-3. Orbital mission successful; first stage landing anomaly during final landing burn.<ref name="SCMP-03122025" />
+|-
+! rowspan=2 | 2
+| ZQ-3
+| Y2
+| 18 August 2026,<br/>23:35<ref name="XH-18082026" /><ref name="NXS-08182026" /><ref name="NSF-08182026" />
+| [[Jiuquan Satellite Launch Center|Jiuquan]], Site-96
+| Honghu-03<br/>(鸿鹄03星)<ref name="XH-18082026" />
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+| {{Partial failure|Successful landing,<br> Failed recovery}}<br>{{Coord|38|26|42|N|103|28|50|E|display=inline,title}}
+|-
+| colspan=8 style="text-align:left;" | Second successful 1st-stage recovery by a Chinese launch provider during an orbital launch attempt, first successful Chinese 1st-stage landing using landing legs. A fire broke out after landing causing one of the legs to fail and the booster tipped over.<ref>{{Cite web |last1=Smith |first1=Martin |last2=Bergin |first2=Chris |date=2026-08-23 |title=LandSpace’s Zhuque-3 topples following milestone landing |url=https://www.nasaspaceflight.com/2026/08/landspaces-zhuque-3-topples/ |access-date=2026-08-23 |website=NASASpaceFlight.com |language=en-US}}</ref>
+
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[BF-20]] FFSC engine to be used in Zhuque-3
+* [[LandSpace]]
+* [[Comparison of orbital launcher families]]
+* [[Comparison of orbital launch systems]]
+* [[Reusable launch vehicle]]
+* [[Expendable launch system]]
+* [[Lists of rockets]]
+
+===Launch systems of comparable class and technology===
+''(Reusable methane-fueled medium lift-off systems)''
+* [[Long March 12A]]
+* [[I-Space_(Chinese_company)#Hyperbola-3|i-Space Hyperbola-3]]
+* [[Rocket_Lab_Neutron|Rocket Lab Neutron]]
+* [[Soyuz-7]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name="sn-20231209">{{Cite web
+| last=Jones
+| first=Andrew
+| title=Landspace launches third methane Zhuque-2, targets 2025 launch of new stainless steel rocket
+| url=https://spacenews.com/landspace-launches-third-methane-zhuque-2-targets-2025-launch-of-new-stainless-steel-rocket/
+| access-date=2023-12-09
+| website=spacenews.com
+| date=9 December 2023
+| language=en}}
+</ref>
+
+<ref name = "AJ-21102025">{{cite web
+| last=Jones
+| first=Andrew
+| url=https://spacenews.com/landspace-begins-final-preparations-for-chinas-first-orbital-launch-and-landing-attempt/
+| title=Landspace begins final preparations for China’s first orbital launch and landing attempt
+| publisher=spacenews.com
+| date=21 October 2025
+| access-date=21 October 2025}}
+</ref>
+
+<ref name="sn-20240119">{{Cite web
+| last=Jones
+| first=Andrew
+| title=China's Landspace conducts first VTVL test for reusable stainless steel rocket
+| url=https://spacenews.com/chinas-landspace-conducts-first-vtvl-test-for-reusable-stainless-steel-rocket/
+| access-date=20 January 2024
+| website=spacenews.com
+| date=19 January 2024
+| language=en}}
+</ref>
+
+<ref name="sn-20240911">{{Cite web
+| last=Jones
+| first=Andrew
+| title=Landspace completes 10-kilometer reusable rocket test, eyes 2025 orbital launch
+| url=https://spacenews.com/landspace-completes-10-kilometer-reusable-rocket-test-eyes-2025-orbital-launch/
+| access-date=11 September 2024
+| website=spacenews.com
+| date=11 September 2024
+| language=en}}
+</ref>
+
+<ref name="CinSp-20062025">{{Cite web 
+| last=Congram
+| first=Jack
+| date=June 20, 2025
+| title=LandSpace Fires up Reusable Zhuque-3 Booster!
+| url=https://www.china-in-space.com/p/landspace-fires-up-reusable-zhuque?r=2kueuj&utm_campaign=post&utm_medium=web
+| access-date=August 8, 2025
+| website=China In Space}}
+</ref>
+
+<ref name="sc120725">{{cite web
+| url=https://www.space.com/space-exploration/launches-spacecraft/chinese-company-landspace-aims-to-debut-its-reusable-methane-rocket-this-year-video
+| title=Chinese company Landspace aims to debut its reusable methane rocket this year
+| last=Jones
+| first=Andrew
+| date=12 July 2025
+| publisher=Space.com}}
+</ref>
+
+<ref name="sn-20250204">{{Cite web
+| last=Jones
+| first=Andrew
+| title=China to launch 2 new space station cargo spacecraft on commercial rockets in 2025
+| url=https://spacenews.com/china-to-launch-2-new-space-station-cargo-spacecraft-on-commercial-rockets-in-2025/
+| access-date=4 February 2025
+| website=spacenews.com 
+| date=4 February 2025
+| language=en}}
+</ref>
+
+<ref name="NSF-26112025">{{Cite web
+| title = Re: Maiden - Zhuque-3 (Y1) - Jiuquan - December 3 2025, Reply #75
+| url = https://forum.nasaspaceflight.com/index.php?topic=62366.msg2739701#msg2739701
+| website=nasaspaceflight.com
+| date=3 December 2025
+| access-date=3 December 2025
+| language=en}}
+</ref>
+
+<ref name="SCMP-03122025">{{Cite web
+| title = China’s first reusable rocket Zhuque-3 makes maiden voyage but recovery attempt fails
+| url = https://www.scmp.com/news/china/science/article/3335004/chinas-first-reusable-rocket-zhuque-3-makes-maiden-voyage-recovery-attempt-fails
+| access-date=3 December 2025
+| website=scmp.com
+| date=3 December 2025
+| language=en}}
+</ref>
+
+<ref name="XH-03122025">{{Cite web
+| last1 = 宋
+| first1 = 晨
+| last2 = 郭
+| first2 = 宇靖
+| url = http://www.news.cn/tech/20251203/4128c29394394d5a83450c7f4aea4ba6/c.html
+| title = 朱雀三号重复使用运载火箭发射入轨
+| website=XinhuaNet.com 
+| access-date=3 December 2025
+| date=3 December 2025
+| language=zh}}
+</ref>
+
+<ref name="XH-06122025">{{Cite web
+| last1 = 吉
+| first1 = 宁
+| last2 = 宋
+| first2 = 晨
+| url = http://www.news.cn/tech/20251206/c9adecd52c8d4548a796893986fb77ef/c.html
+| title = 蓝箭航天披露朱雀三号火箭一级回收验证细节 
+| website= XinhuaNet.com 
+| access-date= 6 December 2025
+| date= 6 December 2025
+| language=zh}}
+</ref>
+
+<ref name = "NXS-08182026">{{Cite web
+| url=https://nextspaceflight.com/launches/details/8308/
+| title= LANDSCAPE / Flight 2
+| publisher=nextspaceflight.com
+| date=18 August 2026
+| access-date=18 August 2026}}
+</ref>
+
+<ref name = "NSF-08182026">{{Cite web
+| last1 = Davenport
+| first1 = Justin
+| url=https://www.nasaspaceflight.com/2026/08/launch-preview-081726/
+| title= Launch Preview: Chang’e 7 headlines week of Chinese and Starlin launches
+| publisher=nasaspaceflight.com
+| date=17 August 2026
+| access-date=18 August 2026}}
+</ref>
+
+<ref name="XH-18082026">{{Cite web
+| last1 = 李
+| first1 = 国利
+| last2 = 李
+| first2 = 欣媛
+| url = https://www.news.cn/20260819/c985736a354d4e2495f61ec39c53a1de/c.html
+| title = 朱雀三号遥二运载火箭发射成功 一子级成功着陆预定位置
+| website=XinhuaNet.com 
+| access-date=19 August 2026
+| date=19 August 2026
+| language=zh}}
+</ref>
+
+<ref name="sn-18082026">{{Cite web
+| last=Jones
+| first=Andrew
+| title=China's Landspace recovers booster with second orbital launch of Zhuque-3 rocket
+| url=https://spacenews.com/chinas-landspace-recovers-booster-with-second-orbital-launch-of-zhuque-3-rocket/
+| access-date=18 August 2026
+| website=spacenews.com 
+| date=18 August 2026
+| language=en}}
+</ref>
+
+}}
+
+{{Orbital launch systems}}
+{{Chinese launch systems}}
+{{Reusable launch systems}}
+
+[[Category:Space launch vehicles of China]]
+[[Category:LandSpace]]
+[[Category:Private space launch vehicles]]
+[[Category:Vehicles introduced in 2025]]
+[[Category:2025 establishments in China]]
+[[Category:Partially reusable space launch vehicles]]

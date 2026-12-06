@@ -1,0 +1,233 @@
+{{Short description|Brazilian Space Agency satellite launcher}}
+{{For|the naval missile-firing system|Vertical launching system}}
+{{Infobox rocket
+|name = VLS-1<br />''Veículo Lançador de Satélites''
+|image = [[File:VLS-1.svg|80px]]
+|imsize = 
+|caption = VLS-1
+|function = Orbital [[launch vehicle]]
+|manufacturer = [[Brazilian General Command for Aerospace Technology|CTA]]
+|country-origin = Brazil
+|height = {{cvt|19.5|m|ft}}
+|diameter = {{cvt|1.01|m|ft}}
+|mass = {{cvt|50700|kg|lb}}
+|stages = 3
+|capacities = {{Infobox rocket/payload|location=[[low Earth orbit]]|mass={{cvt|380|kg|lb}}}}
+|status = Cancelled<ref name="jornaldosindct.sindct.org.br"/>
+|sites = [[Alcântara Launch Center|Alcântara]] VLS Pad
+|launches = 2
+|fail = 2
+|other_outcome = 1 (pad explosion in 2003)
+|first = 2 November 1997<br/>([[VLS-1 V01]])
+|last = 11 December 1999<br/>([[VLS-1 V02]])
+|stagedata =
+  {{Infobox rocket/stage
+  |type       =  booster
+  |name       =  S-43
+  |number     =  4
+  |engines    =  1 [[solid rocket booster]]
+  |solid      =  yes
+  |total      =  {{cvt|303|kN|lbf}}
+  |SI         =  {{cvt|225|isp}}
+  |burntime   =  59 seconds
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |stageno = First
+  |name       =  S-43TM
+  |engines    =  1 [[solid rocket booster]]
+  |solid      =  yes
+  |total      =  {{cvt|320.6|kN|lbf}}
+  |SI         =  {{cvt|277|isp}}
+  |burntime   =  58 seconds
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |stageno = Second
+  |name       =  [[S-40 rocket engine|S-40TM]]
+  |engines    =  1 [[solid rocket booster]]
+  |solid      =  yes
+  |total      =  {{cvt|208.39|kN|lbf}}
+  |SI         =  {{cvt|275|isp}}
+  |burntime   =  56 seconds
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |stageno = Third
+  |name       =   [[S-44 rocket engine|S-44]]
+  |engines    =  1 [[solid rocket booster]]
+  |solid      =  yes
+  |total      =  {{cvt|33.24|kN|lbf}}
+  |SI         =  {{cvt|282|isp}}
+  |burntime   =  68 seconds}}|success=0}}
+{{Wikisource|pt|Portal:Veículo Lançador de Satélites|Veículo Lançador de Satélites}}
+The '''''VLS-1''''' ({{Langx|pt|Veículo Lançador de Satélites}}) was the [[Brazilian Space Agency]]'s main [[satellite launch vehicle]].<ref>{{cite web |title=Veículo Lançador de Satélites (VLS) |trans-title=Satellite Launch Vehicle (VLS) |url=http://www.aeb.gov.br/ |url-status=dead |archive-url=https://web.archive.org/web/20101224235650/http://www.aeb.gov.br/ |archive-date=2010-12-24 |access-date=2011-12-12 |publisher=Brazilian Space Agency |language=pt}}</ref> The launch vehicle would have been capable of launching [[satellite]]s into [[orbit]]. The launch site was located at the [[Alcântara Launch Center]]<ref>{{Cite web |title=CLA - Centro de Lançamento de Alcântara |trans-title=CLA - Alcântara Launch Center |url=http://www.cla.fab.mil.br |url-status=dead |archive-url=https://web.archive.org/web/20130718171441/http://www.cla.aer.mil.br/ |archive-date=2013-07-18 |access-date=2012-03-06 |language=pt}}</ref> due to its proximity to the [[equator]].
+
+Associated vehicles include the [[Sonda (rocket)#Sonda I|Sonda I]], [[Sonda (rocket)#Sonda II|Sonda II]], [[Sonda (rocket)#Sonda III|Sonda III]] and [[Sonda (rocket)#Sonda IV|Sonda IV]], the [[VS-30]], [[VS-40]] and [[VSB-30]].
+
+The VLS was cancelled after decades of development and high expenditures with poor results and a failed association with Ukraine that slowed the program for years.<ref>{{Cite web |title=Problemas de "Governança" e Gestão Explicam em Parte Extinção do VLS-1 |trans-title="Governance" and Management Problems Partly Explain the Extinction of the VLS-1 |url=http://brazilianspace.blogspot.com.ar/2016/05/problemas-de-governanca-e-gestao.html |language=pt}}</ref><ref name="jornaldosindct.sindct.org.br">{{cite web |title=Problemas de "governança" e gestão explicam em parte extinção do VLS-1 |trans-title=Problems with "governance" and management partly explain the extinction of the VLS-1. |url=http://jornaldosindct.sindct.org.br/index.php?q=node/615 |archive-url=https://web.archive.org/web/20160816173922/http://jornaldosindct.sindct.org.br/index.php?q=node%2F615 |archive-date=2016-08-16 |website=jornaldosindct.sindct.org.br |language=pt}}</ref>
+
+==History==
+VLS-1 development started in 1984, after the first launch of the Sonda IV rocket. To date, three prototypes have been built and two launches attempted, departing from the Alcântara Launch Center. During the V1 and V2 prototype launches (VLS-1 V1 and VLS-1 V2) technical problems prevented mission success, but allowed the testing of several vehicle components. The V3 prototype exploded on the launch pad on 22 August 2003, two days before its intended launch date. The [[2003 Alcântara VLS accident]] caused a considerable setback to the Brazilian space program. The V4 prototype was expected to be launched in 2016.<ref name="FAB">{{Cite web |title=Saiba como está o projeto Veículo Lançador de Satélite (VLS) |trans-title=Find out how the Satellite Launch Vehicle (VLS) project is progressing. |url=http://www.fab.mil.br/portal/capa/index.php?mostra=9073 |url-status=dead |archive-url=https://archive.today/20120801122631/http://www.fab.mil.br/portal/capa/index.php?mostra=9073 |archive-date=2012-08-01 |access-date=2012-03-06 |website=Brazilian Air Force |language=pt}}</ref>
+
+The project was terminated by Brazilian Space Agency in 2016.<ref>{{Cite web|url=http://space.skyrocket.de/doc_lau/vls.htm|title=VLS|website=space.skyrocket.de|access-date=2016-05-07}}</ref>
+
+The {{lang|pt|[[Department of Aerospace Science and Technology|Departamento de Ciência e Tecnologia Aeroespacial]]}} (DCTA) (Department of Aerospace Science and Technology) and the [[Brazilian Space Agency|Agência Espacial Brasileira (AEB)]] (Brazilian Space Agency) informed on public audience before the VLS-1 project ended by the [[Brazilian Senate|Senado Federal]] (Federal Senate) on February 16, 2016.{{Citation needed|date=January 2021}}
+
+==VLS-1 schedule==
+
+===Initial flight test schedule===
+{| class="wikitable"
+! # !! Photo !! Vehicle !! Payload !! Date !! Place !! Result
+|- 
+|1||  || VLS-R1 || - || 1985 December 1 || [[Alcântara Launch Center|CLA]] || Failure, apogee of 10&nbsp;km.
+|- 
+|2||  || VLS-R2 || - || 1989 May 18 || CLA || Apogee of 50&nbsp;km.
+|- 
+|3|||| [[VLS-1 V01]] || SCD-2A || 1997 November 2 || CLA || in-flight failure
+|- 
+|4|||| [[VLS-1 V02]] || SACI 2 || 1999 December 11 || CLA || in-flight failure
+|- 
+|5|| [[File:Vls 1 v03.jpg|64px]] || [[VLS-1 V03]]|| SATEC || 2003 || CLA || pad explosion on 2003 August 22
+|- 
+|}
+
+
+===Final schedule===
+The V04 prototype was originally scheduled for launch in 2006. Further testing has resumed in 2008. The final VLS-1 schedule was as follows:<ref name="aeb.gov.br">{{Cite journal |date=2012 |title=Motor L5 |url=https://www.gov.br/aeb/pt-br/centrais-de-conteudo/publicacoes/institucional/revistas-pdf/013revista-peb-jan-jun-2012.pdf |journal=Espaço Brasileiro |language=pt |issue=12 |pages=12 |issn=1981-1187}}</ref>
+
+{| class="wikitable"
+! # !! Photo !! Vehicle !! Payload !! Date !! Place !! Result
+|-      
+|1|| [[File:Vls1-mockup-test.jpg|112px]] || mockup ||  electrical tests with a mockup rocket<ref>{{Cite journal |last=Duarte |first=Leandro |date=2010 |title=Torre Móvel de Integração é concluida |trans-title=Mobile Integration Tower is completed. |url=https://www.gov.br/aeb/pt-br/centrais-de-conteudo/publicacoes/institucional/revistas-pdf/010revista-peb-out-nov-dez-2010.pdf |journal=Espaço Brasileiro |language=pt |volume=10 |pages=16 |issn=1981-1187}}</ref><ref>{{Cite web|url=http://www.parabolicarc.com/2011/10/11/brazil-iae-conducts-vls-qualification-tests/|title=Brazil: IAE Conducts VLS Qualification Tests – Parabolic Arc|access-date=2012-04-20|archive-date=2012-04-10|archive-url=https://web.archive.org/web/20120410201257/http://www.parabolicarc.com/2011/10/11/brazil-iae-conducts-vls-qualification-tests/|url-status=dead}}</ref> || 2012 || [[Alcântara Launch Center|CLA]] || Success
+|- 
+|2||  || VLS-1 XVT-01 VSISNAV || only first two stages active || 2016 || CLA || canceled
+|-
+
+|- 
+|3||  || VLS-1 V-04 ||  satellite launch || 2018 || CLA || canceled
+|- 
+|}
+
+==VLS Configurations==
+{{Unreferenced section|date=January 2021}}
+
+===VLS-R1 test vehicle (1985)===
+The VLS-R1 test vehicle had two stages, arranged in the following configuration:
+* Stage 1 - four S-20 rocket engines
+* Stage 2 - one dummy S-20 rocket engine
+
+===VLS-R2 test vehicle (1989)===
+The VLS-R2 test vehicle had two stages, arranged in the following configuration:
+* Stage 1 - four S-20 rocket engines
+* Stage 2 - one S-20 rocket engine
+
+===VLS-XVI 01 sub-orbital test vehicle (2016, planned)===
+The VLS-XVI 01 sub-orbital test vehicle has three solid fuel rocket stages and boosters, arranged in the following configuration:
+* Stage 0 - four S-43 rocket engines
+* Stage 1 - one S-43TM rocket engine
+* Stage 2 - dummy [[S-40 rocket engine|S-40TM rocket engine]]
+* Stage 3 - dummy [[S-44 rocket engine]]
+
+=== VLS-1 operational configuration (2018, planned)===
+The VLS-1 has three solid fuel rocket stages and boosters, arranged in the following configuration:
+* Stage 0 - four S-43 rocket engines
+* Stage 1 - one S-43TM rocket engine
+* Stage 2 - one S-40TM rocket engine
+* Stage 3 - one S-44 rocket engine
+
+The rocket has four 400N [[Reaction Control System|RCS]] jets, located on the top of the third stage.
+
+==Developments==
+
+===VLM===
+{{main|VLM (rocket)}}
+
+The '''[[VLM (rocket)|VLM]]''' (''Veículo Lançador de Microssatélites'') based on the [[S50 rocket engine]] is being studied, with the objective of orbiting satellites up to 150&nbsp;kg in circular orbits ranging from 250 to 700&nbsp;km. It will be a three-stage rocket, expected to launch the [[Sharp Edge Flight Experiment#SHEFEX III|SHEFEX III]] mission by the [[German Aerospace Center|German Aerospace Center (DLR)]] in 2023.<ref name="forum.nasaspaceflight.com">{{Cite web |title=Brazilian space plans: from 2011 forward |url=https://forum.nasaspaceflight.com/index.php?topic=25591.msg821657 |access-date=2012-03-06 |website=forum.nasaspaceflight.com}}</ref><ref>{{cite web |title=Brazilian Space |url=http://brazilianspace.blogspot.com/ |access-date=2011-12-12 |website=Brazilianspace.blogspot.com}}</ref><ref>{{cite web |url=http://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10663/1150_read-4517/#gallery/6932 |title=VLM: veículo lançador de microsatélites, launch vehicle for SHEFEX-3 |publisher=German Aerospace Center (DLR) |access-date=2013-05-24 |archive-date=2014-09-03 |archive-url=https://web.archive.org/web/20140903075715/http://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10663/1150_read-4517/#gallery/6932 |url-status=dead }}</ref>
+
+==="Cruzeiro do Sul" (Southern Cross) program===
+====VLS Alfa====
+In the framework of the proposed [[Cruzeiro do Sul program]],<ref>{{Cite web |title=Instituto de Aeronáutica e Espaço |trans-title=Institute of Aeronautics and Space |url=http://www.iae.cta.br/?action=cruzeirodosul |url-status=live |archive-url=https://web.archive.org/web/20111107170232/http://www.iae.cta.br/?action=cruzeirodosul |archive-date=2011-11-07 |access-date=2012-06-13 |language=pt}}</ref> the VLS-1 rocket is the basis of the '''[[VLS Alfa]]''' project.
+
+L5 rocket based configuration -  three-stage rocket, with the upper stage being liquid-fuel, putting 200 to 400&nbsp;kg satellites into low equatorial orbits:
+* Stage 0 - four S-43 rocket engines
+* Stage 1 - one S-43TM rocket engine
+* Stage 2 - one S-40TM rocket engine
+* Stage 3 - one L5 rocket engine<ref name="aeb.gov.br" />
+
+L75 rocket based configuration - two-stage rocket, with the upper stage being liquid-fuel, putting 500&nbsp;kg satellites equatorial orbits up to 750&nbsp;km:
+* Stage 0 - four S-43 rocket engines
+* Stage 1 - one S-43TM rocket engine
+* Stage 2 - one L75 rocket engine<ref name="aeb.gov.br"/>
+
+{| class="wikitable"
+! # !! Photo !! Vehicle !! Payload !! Date !! Place !! Result
+|-      
+|1||  || VLS Alfa XVT-01 ||  -  || 2015 || - || -
+|- 
+|2||  || VLS Alfa XVT-02 ||  - || 2016 || - || -
+|- 
+|3||  || VLS Alfa V-01 ||  -  || 2017 || - || -
+|- 
+|4||  || VLS Alfa V-02 ||  [[SARA Orbital]]   || 2018 || - || -
+|- 
+|5||  || VLS Alfa V-03 ||  -  || 2020 || - || -
+|-
+|}
+
+====VLS Beta====
+The '''[[VLS Beta]]''' is another related project, intended to lift up to 800&nbsp;kg payloads to an 800&nbsp;km equatorial orbit. Its first flight was planned for 2020.<ref>{{cite web |title=Brasil planeja lançar foguetes ao espaço nos próximos anos; veja cronograma |trans-title=Brazil plans to launch rockets into space in the coming years; see the schedule. |url=http://noticias.terra.com.br/ciencia/espaco/brasil-planeja-lancar-foguetes-ao-espaco-nos-proximos-anos-veja-cronograma,c74c0be5076a0410VgnVCM20000099cceb0aRCRD.html |publisher=Terra |language=pt}}</ref><ref>{{cite web |date=22 May 2024 |title=Acesso autônomo ao espaço - Onde o Brasil quer chegar |trans-title=Autonomous access to space - Where does Brazil want to go? |url=http://www.sindct.org.br/index.php?q=node/2877 |publisher=SindcCT |language=pt}}</ref>
+
+Three-stage rocket, with the upper two stages being liquid-fuel.
+* Stage 1 - one P40 solid rocket engine
+* Stage 2 - one L300 rocket engines<ref>{{Cite web|url=https://iae.dcta.mil.br/index.php/todos-os-projetos/todos-os-projetos-desenvolvidos/projetos-vls-beta|title = VLS Beta}}</ref>
+* Stage 3 - one L75 rocket engine<ref name="aeb.gov.br"/>
+
+Projected flights are:<ref name="forum.nasaspaceflight.com"/>
+
+{| class="wikitable"
+! # !! Photo !! Vehicle !! Payload !! Date !! Place !! Result
+|-      
+|1||  || VLS Beta XVT-01 ||  -  || 2018 || - || -
+|- 
+|2||  || VLS Beta XVT-02 ||  - || 2019 || - || -
+|- 
+|3||  || VLS Beta V-01 ||  -  || 2020 || - || -
+|- 
+|}
+
+==== VLS Gama ====
+The '''[[VLS Gama]]''' is intended to carry up to 1000&nbsp;kg payloads to an 800&nbsp;km polar orbit. Three-stage liquid-fuel rocket.
+
+==== VLS Delta ====
+The '''[[VLS Delta]]''' is capable of placing 2000&nbsp;kg payloads in a geostationary orbit. Three-stage liquid-fuel rocket (VLS BETA body) with two solid fuel boosters.
+
+==== VLS Epsilon ====
+The '''[[VLS Epsilon]]''' is capable of placing 4000&nbsp;kg payloads in a geostationary orbit. Three-stage liquid-fuel rocket (VLS BETA body) with two liquid-fuel boosters.
+
+==Gallery==
+<gallery mode="packed">
+File:Memorial Aeroespacial Brasileiro (São José dos Campos, Brazil) 1.jpg|VLS-1 real size mockup
+File:Motor vls1.jpg|Engine
+File:Motor vls2.jpg|Engine test
+</gallery>
+
+==See also==
+* [[Comparison of orbital launchers families]]
+
+==References==
+<references />
+
+==External links==
+{{commons category|VLS-1}}
+* [http://www.spacedaily.com/2006/081021133100.9xsdd6we.html   Brazil hopes to launch satellite rocket in 2011]
+* [http://panoramaespacial.blogspot.com/2008/05/atualizaes-sobre-o-projeto-do-vls.html   Atualizações sobre o Projeto do VLS]
+* [http://www.agencia.fapesp.br/materia/9251/noticias/vls-tera-teste-em-setembro.htm   VLS terá teste em Setembro] {{Webarchive|url=https://web.archive.org/web/20090828014603/http://www.agencia.fapesp.br/materia/9251/noticias/vls-tera-teste-em-setembro.htm |date=2009-08-28 }}
+
+{{Brazil space program}}
+
+{{Expendable launch systems}}
+
+[[Category:Rockets and missiles]]
+[[Category:Space launch vehicles of Brazil]]
+[[Category:Expendable space launch systems]]

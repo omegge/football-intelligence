@@ -1,0 +1,169 @@
+{{Short description|Chinese satellite launch vehicle}}
+
+<!-- Note: The following pages were redirects to [[Hyperbola-1 (rocket)]] before draftification:
+* [[Hyperbola-1]]
+* [[User:Puck1737172/sandbox]]
+-->
+{{Infobox Rocket|name=Hyperbola-1|function=[[Launch vehicle]]|manufacturer=[[i-Space (Chinese company)|i-Space]]|country-origin=[[China]]|cpl={{US$|5 million}}|capacities={{Infobox Rocket/Payload
+  | location     = [[Low Earth orbit]]
+  | kilos        = {{cvt|300|kg}}
+}} {{Infobox Rocket/Payload
+  | location     = [[Sun-synchronous orbit|SSO]]
+  | kilos        = {{cvt|260|kg}}
+}}|height={{cvt|24|m}}|diameter={{cvt|1.4|m}}|mass={{cvt|42000|kg}}|stages=4|status=Active|launches=8|success=4|fail=4|partial=0|first=25 July 2019|last=29 July 2025|comparable=[[Ceres-1]], [[Minotaur IV]]|stagedata={{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = First
+  |engines    = 1 [[solid rocket|Solid]]
+  |thrust     = {{convert|770|kN}}
+  |burntime   = 56 seconds
+  |fuel       = [[Solid rocket|Solid]]
+  }}
+{{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = Second
+  |engines    = 1 [[solid rocket|Solid]]
+  |thrust     = {{convert|597|kN}}
+  |burntime   = 60 seconds
+  |fuel       = [[Solid rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = Third
+  |engines    = 1 [[solid rocket|Solid]]
+  |thrust     = {{convert|195|kN}}
+  |burntime   = 56 seconds
+  |fuel       = [[Solid rocket|Solid]]
+  }}
+ {{Infobox Rocket/Stage
+  |type       = stage
+  |stageno    = Fourth
+  |engines    = 1 [[solid rocket|Solid]]
+  |thrust     = {{convert|60|kN}}
+  |burntime   = 50 seconds
+  |fuel       = [[Solid rocket|Solid]]
+  }}|sites=[[Jiuquan Satellite Launch Center|JSLC]]}}
+
+The '''Hyperbola-1''' (aka '''Shuangquxian-1''', '''SQX-1''') ({{lang-zh|双曲线一号}}) rocket is 20.8&nbsp;m (68&nbsp;ft) tall, 1.4 m (4&nbsp;ft 7 in) in diameter and weighs 31 t (34 tons). It consists of four all solid fuel stages, guided by liquid fuel attitude control engines.<ref name=":0">{{Cite web |title=星际荣耀 |url=http://www.i-space.com.cn/index.php?m=content&c=index&a=lists&catid=4 |access-date=2024-06-02 |website=www.i-space.com.cn}}</ref> It can launch 300&nbsp;kg (660&nbsp;lb) into [[low Earth orbit]] (LEO) and {{cvt|260|kg}} into [[Sun synchronous orbit]] (SSO).<ref>{{Cite web |date=2018-04-08 |title="双曲线一号S火箭"首飞成功!星际荣耀近期型谱计划出炉! {{!}} 航天爱好者网 |url=http://www.spaceflightfans.cn/29636.html |access-date=2024-06-02 |archive-url=https://web.archive.org/web/20180408105426/http://www.spaceflightfans.cn/29636.html |archive-date=2018-04-08 }}</ref><ref>{{Cite web |title=Shuang Quxian-1 (SQX-1, Hyperbola-1) |url=https://space.skyrocket.de/doc_lau/shuang-quxian-1.htm |access-date=2026-10-19 |website=Gunter's Space Page |language=en}}</ref> The rocket might be based on Chinese military missiles (perhaps [[DF-11]] or [[DF-15]]). The first stage of the rocket is equipped with four [[grid fin]]s.<ref name=":0" /> The launch price is reported around US$5 million.<ref name="auto">{{Cite web |title=Chinese Private-Sector Company Launches a History-Making Rocket |url=https://www.engineering.com/story/chinese-private-sector-company-launches-a-history-making-rocket |access-date=2024-06-02 |website=Engineering.com}}</ref>
+
+__TOC__
+
+==History==
+The successful maiden flight was on 25 July 2019, at 05:00 [[Coordinated Universal Time|UTC]] from [[Jiuquan Satellite Launch Center]].<ref>{{Cite web |last=Huang |first=Echo |date=2019-07-25 |title=A private Chinese space firm successfully launched a rocket into orbit |url=https://qz.com/1674426/ispace-to-attempt-chinas-third-private-rocket-launch |access-date=2024-06-02 |website=Quartz |language=en}}</ref> It launched from a movable supporting platform.<ref name="auto"/> It placed numerous payloads,<ref>{{Cite web |last=Todd |first=David |date=2019-07-25 |title=Chinese commercial launch firm iSpace launches cubesats on its Hyperbola-1 rocket |url=https://www.seradata.com/chinese-commercial-launch-firm-ispace-launches-cubesats-on-its-hyperbola-1-rocket/ |access-date=2024-06-02 |website=Seradata |language=en-GB}}</ref> among them the CAS-7B amateur radio satellite, into orbit 300&nbsp;km (190&nbsp;mi) above [[Earth]]. CAS-7B decayed from orbit 6 August 2019.<ref>{{Cite web |title=Technical details for satellite CAS 7B |url=https://www.n2yo.com//satellite/?s=44443 |access-date=2024-06-02 |website=N2YO.com - Real Time Satellite Tracking and Predictions}}</ref> It was the first Chinese private company to achieve orbit (orbital launches of other private companies before had failed).<ref>{{Cite web |title=Chinese private company reaches orbit for first time – Spaceflight Now |url=https://spaceflightnow.com/2019/07/25/chinese-private-company-reaches-orbit-for-first-time/ |access-date=2024-06-02 |language=en-US}}</ref>
+
+A second launch occurred on 1 February 2021, at 08:15 UTC (16:15 Beijing Time) from [[Jiuquan Satellite Launch Center]] with 6 unidentified satellites but failed to reach orbit.<ref name="auto3">{{Cite web |last=Bergin |first=Chris |date=2021-02-01 |title=Chinese Hyperbola-1 rocket fails during its second launch |url=https://www.nasaspaceflight.com/2021/02/chinese-hyperbola-1-rocket-fails-second-launch/ |access-date=2024-06-02 |website=NASASpaceFlight.com |language=en-US}}</ref> A subsequent investigation revealed that a piece of insulation had broken off and got stuck in the turning mechanism of [[grid fin]] Number IV. When the piece was blown away, the control system then suddenly overcompensated, resulting in the rocket being ripped apart by excessive aerodynamic forces.<ref name="auto2">{{Cite web |last=Mooney |first=Justin |date=2022-05-13 |title=Hyperbola-1, China's first privately-owned rocket, fails in 2nd consecutive return to flight mission |url=https://www.nasaspaceflight.com/2022/05/hyperbola-1-failure-may-2022/ |access-date=2024-06-02 |website=NASASpaceFlight.com |language=en-US}}</ref> The rocket was named "[[A Book from the Sky|Tianshu]]" because its outer fuselage was covered with the artistic creations (images of compound made-up Chinese characters) of the contemporary artist Xu Bing.<ref name="auto3"/>
+
+iSpace launched a third Hyperbola-1 solid-rocket vehicle on 3 August 2021.<ref name="auto1">{{Cite web |last=Jones |first=Andrew |date=2021-08-03 |title=Mystery surrounds Chinese private rocket launch attempt |url=https://spacenews.com/mystery-surrounds-chinese-private-rocket-launch-attempt/ |access-date=2024-06-02 |website=SpaceNews |language=en-US}}</ref> [[SpaceNews]] was reporting the same day that the outcome of the launch was unknown, but that amateur video of the launch had been posted, but then deleted from Chinese social media.<ref name="auto1"/> After most of the day had passed, the Chinese official media [[Xinhua]] reported that the launch was unsuccessful due to off-nominal performance of the rocket which resulted in a failure to achieve orbit.<ref>{{Cite web |title=Flight test of China's commercial carrier rocket fails - Xinhua {{!}} English.news.cn |url=http://www.xinhuanet.com/english/2021-08/03/c_1310105568.htm |access-date=2024-06-02 |website=www.xinhuanet.com}}</ref> An official statement released by the company itself the following day clarified that the failure was caused by a malfunctioning in the fairing separation process, that precluded the payload from reaching the target orbit. A fourth launch attempt on May 13, 2022, was unsuccessful as well.<ref name="auto2"/>
+
+In April 2023, i-Space performed a fifth launch of the Hyperbola-1 which successfully reached orbit without a payload,<ref>{{Cite web |last=Jones |first=Andrew |date=2023-11-02 |title=China's iSpace launches and lands rocket test stage |url=https://spacenews.com/chinas-ispace-launches-and-lands-rocket-test-stage/ |access-date=2024-06-02 |website=SpaceNews |language=en-US}}</ref> and then followed with another launch on 17 December 2023 that placed the DEAR-1 satellite from Chinese company Azspace into a 500 kilometre [[Sun-synchronous orbit|SSO]] orbit.<ref>{{Cite web |title=我国成功发射双曲线一号商业运载火箭-新闻-上海证券报·中国证券网 |url=https://news.cnstock.com/news,bwkx-202312-5164921.htm |access-date=2024-06-02 |website=news.cnstock.com}}</ref>
+
+== Launches ==
+The following table indicates the launches to date:<ref>{{Cite web |title=Shuang Quxian-1 (SQX-1, Hyperbola-1) |url=https://space.skyrocket.de/doc_lau/shuang-quxian-1.htm |access-date=2024-06-02 |website=Gunter's Space Page |language=en}}</ref><ref name="cnstock2023Dec">{{cite web |date=17 December 2023 |title=我国成功发射双曲线一号商业运载火箭 |url=https://news.cnstock.com/news,bwkx-202312-5164921.htm |access-date=17 December 2023 |work=Shanghai Securities News}}</ref><ref name="Dec23Sohu">{{cite web |date=17 December 2023 |title=刚刚, "梁溪号"卫星发射升空! |url=https://it.sohu.com/a/744806992_121117482 |access-date=18 December 2023 |work=[[Sohu]]}}</ref>
+{| class="wikitable"
+!Flight number
+!Launch vehicle
+!Serial number
+!Date (UTC)
+!Launch site
+!Payload
+!Orbit
+!Results
+|-
+|1
+|Hyperbola-1
+|Y1
+|25 July 2019
+05:00
+|LS-95A, [[Jiuquan Satellite Launch Center|JSLC]]
+|CAS-7B<br/>Hangtian KKG Fazhang sat
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|2
+|Hyperbola-1
+|Y2
+|1 February 2021
+08:15
+|LS-95A, [[Jiuquan Satellite Launch Center|JSLC]]
+|undisclosed payloads
+|[[Sun-synchronous orbit|SSO]]
+|{{Failure}}
+|-
+|3
+|Hyperbola-1 
+|Y5
+|3 August 2021
+07:39
+|LS-95B, [[Jiuquan Satellite Launch Center|JSLC]]
+|[[Jilin-1]] Mofang-01A
+|[[Sun-synchronous orbit|SSO]]
+|{{Failure}}
+|-
+|4
+|Hyperbola-1 
+|Y4
+|13 May 2022
+07:09
+|LS-95B, [[Jiuquan Satellite Launch Center|JSLC]]
+|[[Jilin-1]] Mofang-01A (R)<br/>Golden Bauhinia-1 04
+|[[Sun-synchronous orbit|SSO]]
+|{{Failure}}
+|-
+|5
+|Hyperbola-1 
+|Y6
+|7 April 2023
+04:00
+|LS-95A, [[Jiuquan Satellite Launch Center|JSLC]]
+|Lianyungang (Dummy Payload)
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|6
+|Hyperbola-1 
+|Y7
+|17 December 2023
+07:00
+|LS-95A, [[Jiuquan Satellite Launch Center|JSLC]]
+|Liangxi-1 (DEAR-1)
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|7
+|Hyperbola-1 
+|Y8
+|11 July 2024
+07:00
+|LS-95A, [[Jiuquan Satellite Launch Center|JSLC]]
+|Yunyao-1 15-17
+|[[Sun-synchronous orbit|SSO]]
+|{{Failure}}
+|-
+|8
+|Hyperbola-1 
+|Y10
+|29 July 2025
+04:11
+|LS-95A, [[Jiuquan Satellite Launch Center|JSLC]]
+|Kunpeng-03
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|9
+|Hyperbola-1 
+|Y?
+|NET December 2025
+04:00
+|LS-95A, [[Jiuquan Satellite Launch Center|JSLC]]
+|TBD
+|
+|{{Planned}}
+|}
+
+==References==
+{{Reflist}}
+
+{{Orbital launch systems}}
+{{Chinese launch systems}}
+
+[[Category:Space launch vehicles of China]]
+[[Category:Private space launch vehicles]]

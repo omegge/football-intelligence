@@ -1,0 +1,195 @@
+{{Short description|Orbital launch vehicle by Space Pioneer}}
+{{Infobox rocket
+| name           = Tianlong-3
+| logo           = 
+| logo_alt       = 
+| image          =
+| alt            = 
+| caption        =
+| function       = [[Orbital spaceflight|Orbital]] [[launch vehicle]]
+| manufacturer   = [[Space Pioneer]]
+| country-origin = [[China]]
+| cpl            = 
+| height         = {{cvt|71|m}}
+| diameter       = {{cvt|3.8|m}}
+| mass           = {{cvt |590|t|lb}}
+| stages         = 2
+| capacities =
+  {{Infobox rocket/payload
+  |location      = [[Low Earth orbit]] (LEO)
+  |inclination   = 
+  |kilos         = {{cvt |17|t|lb}}
+  }}
+  {{Infobox rocket/payload
+  |location      = [[Sun-synchronous orbit]] (SSO)
+  |kilos         = {{cvt |14|t|lb}}
+  }}
+
+|derivatives     = 
+|status          = Active
+|sites           = {{plainlist|
+* [[Jiuquan Satellite Launch Center|Jiuquan]]
+* [[Wenchang Commercial Space Launch Site|Wenchang Commercial]] LC-2 
+}}
+|launches        = 1
+|success         = 
+|fail            = 1
+|partial         = 
+|other_outcome   = 
+|landings        = 
+|first           = 3 April 2026
+|last            = 
+|stagedata = 
+  {{Infobox rocket/stage
+  |type          = stage
+  |stageno       = First
+  |name          = <!-- name of the stage optional -->
+  |length        = <!-- length of a single stage in metres, use {{cvt|LENGTH|m}}, optional -->
+  |diameter      = <!-- diameter of a single stage in metres, use {{cvt|DIAMETER|m}}, optional -->
+  |empty         = <!-- empty mass of a single stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  |gross         = <!-- gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional -->
+  |propmass      = <!-- propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional -->
+  |engines       = {{plainlist|
+* 9 x [[TH-12]]
+}}
+  |thrust        = {{cvt|8.0|MN| t-f lbf}}
+  |SI            = 
+  |fuel          = [[LOX]] / [[RP-1]]
+  }}
+  {{Infobox rocket/stage
+  |type          = stage
+  |stageno       = Second
+  |length        = <!-- length of a single stage in metres, use {{cvt|LENGTH|m}}, optional -->
+  |diameter      = <!-- diameter of a single stage in metres, use {{cvt|DIAMETER|m}}, optional -->
+  |empty         = <!-- empty mass of a single stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  |gross         = <!-- gross (fuelled) mass of a single stage, use {{cvt|GROSSMASS|kg}}, optional -->
+  |propmass      = <!-- propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional -->
+  |engines       = 1 x [[TH-12]] Vac
+  |thrust        = {{cvt| 1350| kN| t-f lbf}}
+  |SI            = 
+  |burntime      = 
+  |fuel          = [[LOX]] / [[RP-1]]
+  }}
+}}
+
+'''Tianlong-3''' ({{zh|s=天龙三号|p=Tiānlóng sān hào|l=[[Tianlong|Heavenly Dragon]] 3}}, ''TL-3'') is a medium-lift [[orbital launch vehicle]] developed by the Chinese private aerospace manufacturer [[Space Pioneer]]. It is designed to be [[Reusable launch vehicle|partially reusable]], with the first stage capable of performing an autonomous vertical landing and being reused up to 10 times. Tianlong-3 is part of Space Pioneer's efforts to develop low-cost, reusable launch vehicles to compete in the growing commercial launch market. It aims to provide launch services for medium-sized payloads to [[low Earth orbit]] (LEO) and [[sun-synchronous orbit]] (SSO).<ref name="cnsf-20231130" /><ref name="spacenewsjune23" /><ref name="spacenewsoct23">{{cite web |last1=Jones |first1=Andrew |title=China's Space Pioneer raise funding for its Falcon 9-class rocket |url=https://spacenews.com/chinas-space-pioneer-raise-funding-for-its-falcon-9-class-rocket/ |website=SpaceNews |access-date=10 March 2024 |date=31 October 2023}}</ref>
+
+== Design ==
+=== First stage ===
+The first stage of the Tianlong-3 is equipped with 9 [[Tianhuo-12]] (TH-12) liquid oxygen/kerosene engines. Each engine has a vacuum thrust of 1,350&nbsp;kN, a vacuum specific impulse of 335 s, a sea-level thrust of 1,090&nbsp;kN, a sea-level specific impulse of 285 s, a throttling range of 40%~110%, and a thrust-to-weight ratio of 163. The engines utilize a gas generator cycle and feature pump-fed gimbaling.<ref name="spacenewsjune23">{{cite web |last1=Jones |first1=Andrew |title=Chinese company plans to launch rocket comparable to Falcon 9 in 2024 |url=https://spacenews.com/chinese-company-plans-to-launch-rocket-comparable-to-falcon-9-in-2024/ |website=SpaceNews |access-date=10 March 2024 |date=27 June 2023}}</ref><ref name="tl3official">{{cite web |title=天龙系列 - 天兵科技 |url=http://www.spacepioneer.cc/tianlong/TL3 |website=www.spacepioneer.cc |access-date=11 March 2024}}</ref>
+
+The first stage propellant tanks have a diameter of 3.8 meters<ref name="tl3official" /> and use the same triangular grid-stiffened shell structure as the 3.35-meter-diameter tanks of the [[Tianlong-2]] first stage.{{cn|date=December 2025}}
+
+=== Second stage ===
+The second stage of the Tianlong-3 is equipped with a single vacuum-optimized version of the Tianhuo-12 engine, designated as TH-12V.<ref name="tl3official" />
+
+=== Payload fairing ===
+The standard payload fairing of the Tianlong-3 has a diameter of 4.2 m, a height of 12 m, and can accommodate payloads with a diameter of up to 3.8 m and a height of up to 10 m. An enhanced version of the fairing, with a diameter of 5.2 m and a height of 14 m, is also available.<ref name="tl3official" />
+
+=== Orbital insertion accuracy ===
+The Tianlong-3 is designed to achieve high orbital insertion accuracy, with a semi-major axis deviation of ≤ 5&nbsp;km, an orbital inclination deviation of ≤ 0.07°, an eccentricity deviation of ≤ 0.003, an attitude angle deviation of ≤ 0.5°, and an attitude angular velocity deviation of ≤ 0.5°/s.<ref>{{cite web |last1=Liu |first1=Xinglong |title=Development Prospect of Medium and Large Liquid Launch Vehicle Technology |url=https://ccaf.casicloud.com/en |website=The 9th China (International) Commercial Aerospace Forum |access-date=11 March 2024 |archive-date=11 March 2024 |archive-url=https://web.archive.org/web/20240311033434/https://ccaf.casicloud.com/en |url-status=dead }}</ref>
+
+== Development history ==
+=== Tianhuo-12 engine ===
+{{main article|TH-12}}
+On July 24, 2023, the Tianhuo-12 (TH-12) engine, designed for the Tianlong-3 rocket, successfully completed a full-duration hot fire test. The test utilized an engine in the flight configuration of the first Tianlong-3 rocket and was conducted at rated conditions for a single burn duration of 100 seconds, accumulating a total test duration of 200 seconds. This test demonstrated that the engine met the flight requirements for the Tianlong-3 rocket.<ref>{{cite web |author1=Space Pioneer |title=热烈庆祝天兵科技百吨级液体火箭发动机 首飞状态全系统长程热试车圆满成功 |url=https://mp.weixin.qq.com/s/i4dCgr6_miHZ6GEno_RBFA |access-date=11 March 2024 |archive-url=https://web.archive.org/web/20240311032507/https://mp.weixin.qq.com/s/i4dCgr6_miHZ6GEno_RBFA |archive-date=2024-03-11 |language=zh-cn}}</ref>
+
+In early January 2024, the TH-12 engine completed a calibration hot fire test for the first flight batch. The test, conducted using an engine in the flight configuration of the first Tianlong-3 rocket, subjected the engine to a 50-second process verification test at rated conditions. During the test, the engine demonstrated rapid startup, smooth operation, and normal shutdown.<ref>{{cite web |title=热烈庆祝天兵科技天龙三号批产发动机校准试车圆满成功 |url=https://mp.weixin.qq.com/s/i5KRutcccubbzUZunIsfHQ |access-date=11 March 2024 |archive-date=2024-03-11 |archive-url=https://web.archive.org/web/20240311032712/https://mp.weixin.qq.com/s/i5KRutcccubbzUZunIsfHQ |language=zh-cn}}</ref>
+
+Later in January 2024, the TH-12 engine underwent a spot check hot fire test for the first flight batch, fully simulating the flight conditions of the inaugural Tianlong-3 launch. The test involved 6 consecutive ignitions of the engine without removal from the test stand, accumulating a total test duration exceeding 1,000 seconds. Notably, the single engine operating time during the test surpassed the planned flight duration by a factor of 6.<ref>{{cite web |title=热烈庆祝天兵科技天龙三号首飞批次发动机抽检试车圆满成功 |url=https://mp.weixin.qq.com/s/zjPm7xF3OcLhQQn42s08eA |access-date=11 March 2024 |archive-url=https://web.archive.org/web/20240311032824/https://mp.weixin.qq.com/s/zjPm7xF3OcLhQQn42s08eA |archive-date=2024-03-11 |language=zh-cn}}</ref>
+
+===Accidental launch during static fire test===
+On June 30, 2024, a Tianlong-3 first stage detached from its stand during a [[Launch vehicle system tests#Static fire|static fire test]] due to a structural failure, resulting in an unintentional liftoff.<ref name="ajfi-1">{{cite tweet |author=Andrew Jones |user=AJ_FI |number=1807339807640518690 |title=Wow. This is apparently what was supposed to be a STATIC FIRE TEST today of a Tianlong-3 first stage by China's Space Pioneer. That's catastrophic, not static. Firm was targeting an orbital launch in the coming months. https://m.weibo.cn/detail/5050998629862652 |date=30 June 2024}}</ref><ref name="tt-1">{{cite web |title=关于天龙三号大型液体运载火箭一子级动力系统试车的情况说明 |url=https://mp.weixin.qq.com/s/6K2mdDWviOlk30oU-JH90Q |access-date=30 June 2024 |archive-url= https://web.archive.org/web/20240630112213/https://mp.weixin.qq.com/s/6K2mdDWviOlk30oU-JH90Q |archive-date=2024-06-30 |language=zh-cn}}</ref> The errant stage crashed and exploded in the mountains {{convert|1.5|km|1}} southwest of the test stand at the Gongyi Engine Test Facility, and no casualties were reported.<ref>{{cite tweet |author=Andrew Jones |user=AJ_FI |number=1807357187963998458 |title=Good news is that there are no casualties so far, according to The Paper. https://m.weibo.cn/status/Olpi2wMGc?refer_flag=1001030103_&jumpfrom=weibocom |date=30 June 2024}}</ref> The test stand was {{convert|5|km|1}} from the centre of [[Gongyi]], a city of 800.000 inhabitants, and less than {{convert|1|km|1}} from a smaller village.<ref>{{cite web |url=https://arstechnica.com/space/2024/07/chinese-space-firm-unintentionally-launches-its-new-rocket/ |title=Chinese space firm unintentionally launches its new rocket |last=Berger |first=Eric |date=July 1, 2024 |website=Ars Technica |access-date=July 2, 2024}}</ref> 
+
+A patent issued in 2023 for the test stand, previously used for [[Tianlong-2]], describes a maximum load-bearing capacity of {{convert|600|t-f|MN lbf}}.<ref>{{cite patent |country=CN |number=219714748U |inventor=王海琛, 冯飞飞, 宋波, 张志涛, 张伟, 石浩, 丁泉 |invent1=王海琛 |status=patent |title=一种运载火箭动力系统试车用支撑结构 |pubdate=2023-09-19 |fdate=2023-02-09}}</ref>{{rp|9}} [[Space Pioneer]] stated that the nine-engine first stage had reached a thrust of {{convert|820|t-f|MN lbf}} prior to failure with {{convert|200|t|lb}} of fuel remaining, suggesting the partially-fueled first stage's net thrust may have exceeded the test stand's designed capacity.<ref name="tt-1"></ref><ref>{{cite web |url=https://www.heise.de/en/news/Engine-test-Chinese-Tianlong-3-rocket-launches-unintentionally-and-explodes-9785618.html |title=Engine test: Chinese Tianlong-3 rocket launches unintentionally and explodes |last=Bünte |first=Oliver |date=July 1, 2024 |website=Heise online |access-date=July 2, 2024}}</ref><ref>{{cite tweet |user=mcrs987 |number=1807622897243988344 |title=Funny side note, after a little bit of investigation w/ others, the patent for the pad (which was originally for Tianlong-2) was only designed to support up to 600t of force. T3Y1 has a thrust of 820t, w/ 220t of propellant by the time cutoff occurred How on earth was this supposed to work lol https://m.weibo.cn/status/Olw7R1ZVh?jumpfrom=weibocom}}</ref>
+
+{| class="wikitable"
+|+
+! Rocket & Serial
+! Flight No. 
+! Date (UTC)
+! Payload
+! Orbit
+! Launch site
+! Outcome
+! Notes
+|-
+|Tianlong-3 first stage
+|N/A
+|June 30, 2024
+|N/A
+|N/A
+|[[Space Pioneer|Gongyi Engine Test Facility]]
+| {{failure|Unintentional Launch}}
+| Planned static fire test with a duration of 30 seconds, vehicle broke free from the test stand after ignition.<ref>{{cite web |last1=Jones |first1=Andrew |url=https://spacenews.com/chinese-rocket-static-fire-test-results-in-unintended-launch-and-huge-explosion/ |website=SpaceNews |access-date=1 July 2024 |title=Chinese rocket static-fire test results in unintended launch and huge explosion |date=June 30, 2024}}</ref>
+|-
+|}
+
+== Flight history ==
+
+=== Maiden flight ===
+The booster completed a successful static fire test on September 15, 2025.<ref>{{cite news|url=https://english.news.cn/20250915/93af6a7aef1246ffa1657bd3a6cc0c47/c.html|title=China successfully conducts first-stage propulsion system test for Tianlong-3 rocket|date=15 September 2025}}</ref>
+
+The maiden flight of the Tianlong-3 rocket launched from [[Jiuquan Satellite Launch Center]] on April 3, 2026, but suffered an anomaly shortly after takeoff.<ref>https://spacenews.com/chinas-commercial-tianlong-3-rocket-fails-on-debut-launch/</ref> Although the first stage of the rocket is designed for reusability, it was not planned to be recovered during this inaugural launch.<ref>{{cite web |title=大推力液体火箭发动机运抵张家港 助力"天龙三号"冲刺首飞 |url=https://weibo.com/tv/show/1034:5004960908116021 |access-date=11 March 2024 |language=zh-cn}}</ref>
+
+=== List of launches ===
+{| class="wikitable"
+|+
+! Flight<br> No. 
+! Rocket &<br> Serial No.
+! Date (UTC)
+! Payload
+! Orbit
+! Launch site
+! Outcome
+! Booster<br />recovery
+! Notes
+|-
+|1
+|Tianlong-3 Y1
+|3 April 2026<br/>04:17:00
+|Demo Flight
+|[[Sun-synchronous orbit|SSO]]
+|[[Jiuquan Satellite Launch Center|Jiuquan]]
+| {{Failure}}
+| Not attempted
+| <ref>{{cite web|title=China's Space Pioneer says reusable rocket's maiden flight fails|url=https://www.reuters.com/business/aerospace-defense/chinas-space-pioneer-says-reusable-rockets-maiden-flight-fails-2026-04-03/|date=3 April 2026|author=Eduardo Baptista|work=Reuter}}</ref>
+|-
+|2
+|Tianlong-3 Y2
+|{{Unknown|TBD}}
+|Various
+|[[Sun-synchronous orbit|SSO]]
+|[[Wenchang Commercial Space Launch Site|Wenchang Commercial, LC-2]]
+| {{Planned}}
+| TBD
+| <ref name="cnsf-20231130">{{cite tweet |author=China 'N Asia Spaceflight |user=CNSpaceflight |number=1730274941197484237 |title=A leaked photo shows SPACE-PIONEER is targeting next June for the maiden launch of Tianlong-3, 14t to 500km SSO, from Wenchang commercial launch pad#2, which is still under construction. 2 more launches are planned for September & November from Wenchang & Jiuquan, 11t to 800km |date=30 November 2023}}</ref>
+|-
+|3 
+|Tianlong-3 Y3
+|{{Unknown|TBD}}
+|Various
+|[[Sun-synchronous orbit|SSO]]
+|[[Wenchang Commercial Space Launch Site|Wenchang Commercial, LC-2]]
+| {{Planned}}
+| TBD
+| <ref name="cnsf-20231130">{{cite tweet |author=China 'N Asia Spaceflight |user=CNSpaceflight |number=1730274941197484237 |title=A leaked photo shows SPACE-PIONEER is targeting next June for the maiden launch of Tianlong-3, 14t to 500km SSO, from Wenchang commercial launch pad#2, which is still under construction. 2 more launches are planned for September & November from Wenchang & Jiuquan, 11t to 800km |date=30 November 2023}}</ref>
+|-
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[Comparison of orbital launcher families]]
+* [[Comparison of orbital launch systems]]
+* [[Expendable launch system]]
+* [[Lists of rockets]]
+
+== References ==
+{{Reflist}}
+
+{{Expendable launch systems}}
+{{Chinese launch systems}}
+
+[[Category:VTVL rockets]]
+[[Category:Reusable launch systems]]
+[[Category:Space launch vehicles of China]]

@@ -1,0 +1,85 @@
+{{Short description|Expendable carrier rocket}}
+<!--  -->
+{{Infobox Rocket
+|image   = [[File:Zenit-3SL.svg|80px]]
+|caption =  Zenit-3SL
+|function       = [[Carrier rocket]]
+|manufacturer   = [[Yuzhmash]] (Zenit)<br/>[[RKK Energia]] (Block-DM)<br/>[[Boeing]] (fairing)
+|country-origin = [[Ukraine]]
+|height       =  {{convert|59.6|m}}
+|diameter     =  {{convert|3.9|m}}
+|mass         =  {{convert|462200|kg}}
+|stages       =  Three
+|capacities =
+  {{Infobox Rocket/Payload
+  |location = [[Geosynchronous transfer orbit|GTO]]
+  |kilos    =  {{convert|6160|kg}}<ref>{{Cite web|url=http://www.sea-launch.com/launch/11320|title=Launch System : Performance|website=www.sea-launch.com|access-date=2016-04-07|archive-date=2016-04-01|archive-url=https://web.archive.org/web/20160401141436/http://www.sea-launch.com/launch/11320|url-status=dead}}</ref>
+  }}
+|family      = [[Zenit (rocket family)|Zenit]]
+|derivatives = [[Zenit-3SLB]]
+|status   =  Retired
+|sites    = [[Ocean Odyssey]]
+|launches =  36
+|success  =  32
+|fail     =  3
+|partial  =  1
+|first    =  28 March 1999 (test flight)
+|last     =  26 May 2014 ([[Eutelsat 3B]])
+|stagedata    =
+  {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  First
+  |engines    =  1 [[RD-171]]
+  |thrust     =  {{convert|8180|kN}}
+  |SI         =  337 sec
+  |burntime   =  150 seconds
+  |fuel       = [[RP-1]]/[[LOX]]
+  }} {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  Second
+  |engines    =  1 [[RD-120]]<br/>1 [[RD-8]]
+  |thrust     =  {{convert|912|kN}}<br/>{{convert|79.5|kN}}
+  |SI         =  349 sec
+  |burntime   =  315 seconds
+  |fuel       = [[RP-1]]/[[LOX]]
+  }} {{Infobox Rocket/Stage
+  |name       = [[Block DM-SL]]
+  |type       =  Stage
+  |stageno    =  Third
+  |engines    =  1 [[RD-58M]]
+  |thrust     =  {{convert|84.9|kN}}
+  |SI         =  352 sec
+  |burntime   =  650 seconds
+  |fuel       = [[RP-1]]/[[LOX]]
+  }}
+}}
+The '''Zenit-3SL''' was an [[expendable launch system|expendable]] [[carrier rocket]] operated by [[Sea Launch]]. First flown in 1999,<ref name="EA">{{Cite web|url=http://www.astronautix.com/lvs/zenit.htm|archive-url=https://web.archive.org/web/20030828154920/http://astronautix.com/lvs/zenit.htm|url-status=dead|archive-date=August 28, 2003|title=Zenit|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=2009-04-14}}</ref> it was launched 36 times, with three failures and one partial failure. It was a member of the [[Zenit (rocket family)|Zenit]] family of rockets, and is built by the [[Yuzhnoye Design Bureau]]. [[RKK Energia]] produced the [[Block DM-SL]] [[upper stage]], whilst the [[payload fairing]] was produced by [[Boeing]].<ref name="SL">{{Cite web|url=http://www.sea-launch.com/sllaunch_vehicle.htm|title=The Rocket - Zenit-3SL|publisher=Sea Launch|access-date=2009-04-14|url-status=dead|archive-url=https://web.archive.org/web/20090404002737/http://www.sea-launch.com/sllaunch_vehicle.htm|archive-date=2009-04-04}}</ref> Launches were conducted from the [[Ocean Odyssey]] platform anchored on the [[equator]] in the [[Pacific Ocean]], at a point with 154°W [[longitude]], about 370 kilometres east of [[Kiritimati]].
+
+==History==
+The Zenit-3SL design began in the late 1980s as the Zenit-3, a proposed replacement for the [[Proton-K]], which would have used a [[Zenit-2]] rocket with a [[Block D]] upper stage. This proposal was shelved after the [[dissolution of the Soviet Union|dissolution]] of the [[Soviet Union]], as Russia inherited the space programme, however the Zenit was manufactured in [[Ukrainian SSR]]. Boeing became involved in the programme in 1994. The design was subsequently modified, with a modified version of the [[Block DM]] replacing the Block D.<ref name="EA"/><ref>{{Cite web|url=http://www.orbireport.com/Launchers/Zenit_3SL/|title=Zenit 3SL|publisher=Orbital Report News Agency|access-date=2009-04-14|url-status=dead|archive-url=https://web.archive.org/web/20061029193722/http://www.orbireport.com/Launchers/Zenit_3SL/|archive-date=2006-10-29}}</ref>
+
+Sea Launch integrated the rockets in [[California]], and transferred them to Odyssey via the ''[[Sea Launch Commander]]'' for transportation to the launch site. Once at the launch site, the rocket was erected on the platform, and a three-day countdown was initiated. The countdown was fully automated,<ref name=nkau>{{Cite web|url=http://www.nkau.gov.ua/nsau/catalogNEW.nsf/0/EFB7A4C2121BE0F6C2256E8B0044EBA8?OpenDocument&Lang=E |title=Zenit-3SL |work=Launch Vehicles |publisher=National Space Agency of Ukraine |access-date=2009-04-14 |url-status=dead |archive-url=https://web.archive.org/web/20070927012634/http://www.nkau.gov.ua/nsau/catalogNEW.nsf/0/EFB7A4C2121BE0F6C2256E8B0044EBA8?OpenDocument&Lang=E |archive-date=September 27, 2007 }}</ref> and personnel were evacuated from the launch platform to ''Commander'' prior to launch.
+
+Zenit-3SL launches predominantly carried [[communications satellite]]s into [[geosynchronous transfer orbit]]s. As of 2009, the only payload to be launched by a Zenit-3SL that was not a communications satellite was a [[DemoSat]], on the maiden flight. The only launch to be conducted to an orbit other than GTO was that of [[ICO F-1]], which was intended to be placed into [[medium Earth orbit]], however the rocket failed to reach orbit.
+
+==Reliability==
+Of thirty-six rockets launched, three failed, with a fourth placing its payload into an incorrect, but recoverable orbit. The first failure occurred during the third flight, on 12 March 2000, when a software error resulted in the premature cutoff of the second stage, leaving the [[ICO F-1]] satellite unable to reach orbit.<ref>{{Cite web|url=http://www.spacelaunchreport.com/log2000.html|title=2000 Launch Stats|last=Kyle|first=Ed|date=2006-10-30|publisher=Space Launch Report|access-date=2009-04-14}}</ref>
+
+On 29 June 2004, during the launch of [[Apstar 5]], the upper stage shut down 54 seconds early due to a wiring fault,<ref>{{Cite web|url=http://www.spacelaunchreport.com/log2004.html|title=2004 Launch Stats|last=Kyle|first=Ed|date=2006-10-30|publisher=Space Launch Report|access-date=2009-04-14}}</ref> leaving the satellite in a lower than planned orbit. The spacecraft raised itself to the correct orbit by means of its onboard manoeuvring engines, at the expense of fuel intended for stationkeeping once in the correct [[orbit]].
+
+On 30 January 2007, a Zenit-3SL exploded on the launch pad after an engine failure caused by debris in the [[turbopump]]. The payload on that flight was the [[NSS-8]] [[communications satellite]] for [[SES New Skies]].<ref>{{Cite web|url=http://www.spacelaunchreport.com/log2007.html|title=2007 Launch Stats|last=Kyle|first=Ed|date=2007-12-26|publisher=Space Launch Report|access-date=2009-04-14}}</ref> This caused a considerable amount of downtime whilst damage to the launch platform was repaired.
+
+On 1 February 2013, during the launch of Intelsat-27, a Zenit-3SL launch vehicle suffered a premature engine shutdown, as the rocket strayed from its lift-off trajectory, plunging into the Pacific Ocean shortly after launch.<ref>{{cite news|title=Failure to Sea Launch: Zenit 3SL Racks Up Another Loss – UPDATE|first=Jason |last=Rhian|date=February 5, 2013|url=https://www.americaspace.com/2013/02/05/failure-to-sea-launch-zenit-3sl-racks-up-another-loss/|website=americaspace.com|access-date=February 5, 2023}}</ref>
+
+==See also==
+{{Portal|Spaceflight}}
+* [[List_of_software_bugs#Space|List of software bugs]]
+
+==References==
+{{Reflist}}
+
+{{Ukrainian launch vehicles|state=expanded}}
+{{expendable launch systems}}
+
+[[Category:Zenit (rocket family)]]
+[[Category:Vehicles introduced in 1999]]

@@ -1,0 +1,277 @@
+{{Short description|Space launch vehicle}}
+{{Use American English|date=July 2020}}
+{{Use mdy dates|date=April 2026}}
+{{infobox rocket
+| image        = Minotaur-4-Lite HTV-2a 2.jpg
+| caption      = Launch of the first Minotaur&nbsp;IV Lite
+| name         = Minotaur&nbsp;IV
+| function     = [[Small-lift launch vehicle]]
+| manufacturer = [[Northrop Grumman]]
+| cpl          = $50 million<ref>{{cite web |title=Minotaur rocket poised to send research to new heights |date=November 18, 2010 | author       = Stephen Clark |publisher=Spaceflight Now |url=http://spaceflightnow.com/minotaur/stps26/101118preview/}}</ref> (2010)
+| height       = {{cvt|23.88|m}}
+| diameter     = {{cvt|2.34|m}}
+| mass         = {{cvt|86300|kg}}
+
+| stages       = 4
+| status       = Active
+| sites        = {{Unbulleted list
+   | [[Cape Canaveral Space Force Station|Cape Canaveral]], [[Cape Canaveral Launch Complex 46|SLC-46]]
+   | [[Pacific Spaceport Complex – Alaska|Kodiak Island]], LP-1
+   | [[Vandenberg SFB|Vandenberg]], [[Vandenberg Space Launch Complex 8|SLC-8]]
+   | [[Mid-Atlantic Regional Spaceport|Wallops Island]], [[Mid-Atlantic Regional Spaceport#LP-0B|LP-0B]]
+   }}
+| first        = April 22, 2010
+| last         = April 7, 2026 (''most recent'')
+
+| launches     = 9
+| success      = 9
+| capacities   = 
+  {{Infobox Rocket/Payload
+  |location    = [[Low Earth orbit|LEO]]
+  |altitude    = {{cvt|200|km}}
+  |inclination = 28.5°
+  |mass        = '''IV:''' {{cvt|1591|kg}}<br />'''IV+:''' {{cvt|1837|kg}}<ref name="guide">{{Cite web |url=https://www.northropgrumman.com/wp-content/uploads/Minotaur-IV-VI-User-Guide.pdf |title=Minotaur&nbsp;IV, V, VI User's Guide |date=September 10, 2020 |access-date=May 14, 2024 |author=Northrop Grumman |website=northropgrumman.com}}</ref>
+  }}
+ {{Infobox Rocket/Payload
+  |location   = [[Sub-orbital spaceflight|sub-orbital]]
+  |mass       = '''IV Lite:''' {{cvt|3000|kg}}<ref name=guide/>
+  }}
+| family       = [[Minotaur (rocket)|Minotaur]]
+| derived_from = [[LGM-118 Peacekeeper]]
+| derivatives  = {{hlist|[[Minotaur&nbsp;V]]|[[Minotaur&nbsp;VI]]}}
+| stagedata    = {{Infobox Rocket/Stage
+  | type       = stage
+  | stageno    = First
+  | name       = [[LGM-118 Peacekeeper|SR-118]]
+  | thrust     = {{cvt|2224|kN}}<ref name=guide/>
+  | SI         = {{cvt|229|isp}}<ref name="MinV">{{Cite web |url=https://spaceflight101.com/members/wp-content/uploads/sites/54/2017/02/Minotaur-V.pdf |title=Minotaur V Launch Vehicle |first=Patrick |last=Blau |date=July 2, 2017 |access-date=May 15, 2024 |website=spaceflight101.com |archive-url=https://web.archive.org/web/20240515062113/https://spaceflight101.com/members/wp-content/uploads/sites/54/2017/02/Minotaur-V.pdf |archive-date=May 15, 2024 }}</ref>
+  | burntime   = 56.6 seconds
+  | fuel       = [[Hydroxyl-terminated polybutadiene|HTPB]]
+  }}{{Infobox Rocket/Stage
+  | type       = stage
+  | stageno    = Second
+  | name       = [[LGM-118 Peacekeeper|SR-119]]
+  | thrust     = {{cvt|1223|kN}}<ref name=guide/>
+  | SI         = {{cvt|308|isp}}<ref name=MinV/>
+  | burntime   = 61 seconds
+  | fuel       = [[Hydroxyl-terminated polybutadiene|HTPB]]
+  }}{{Infobox Rocket/Stage
+  | type       = stage
+  | stageno    = Third
+  | name       = [[LGM-118 Peacekeeper|SR-120]]
+  | thrust     = {{cvt|289|kN}}<ref name=guide/>
+  | SI         = {{cvt|300|isp}}<ref name=MinV/>
+  | burntime   = 72 seconds
+  | fuel       = NEPE
+  }}{{Infobox Rocket/Stage
+  | type       = stage
+  | stageno    = Fourth
+  | diff       = Minotaur&nbsp;IV
+  | name       = [[Orion (rocket stage)|Orion 38]]
+  | thrust     = {{cvt|32.2|kN}}
+  | SI         = {{cvt|288|isp}}
+  | burntime   = 67.7 seconds
+  | fuel       = [[Hydroxyl-terminated polybutadiene|HTPB]]
+  }}{{Infobox Rocket/Stage
+  | type       = stage
+  | stageno    = Fourth
+  | diff       = Minotaur&nbsp;IV+
+  | name       = [[Star 48|Star 48BV]]
+  | thrust     = {{cvt|68.6|kN}}
+  | SI         = {{cvt|288|isp}}
+  | burntime   = 84.1 seconds
+  | fuel       = [[Hydroxyl-terminated polybutadiene|HTPB]]
+  }}
+}}
+
+'''Minotaur&nbsp;IV''', also known as '''Peacekeeper SLV''' and '''OSP-2 PK''', is a [[small-lift launch vehicle]] repurposed from the retired [[LGM-118 Peacekeeper]], an [[intercontinental ballistic missile]] (ICBM). It is operated by [[Northrop Grumman]] and first flew on April 22, 2010, carrying the [[DARPA Falcon Project#Follow on hypersonic program|HTV-2a]] Hypersonic Test Vehicle.<ref>{{cite press release |title=Orbital Successfully Launches First Minotaur IV Rocket for U.S. Air Force |date=April 27, 2010 |publisher=[[Orbital Sciences Corporation]] |url=http://www.orbital.com/NewsInfo/release.asp?prid=732}}</ref><ref>{{cite web |url=https://www.af.mil/News/story/id/123200332/ |title=Air Force Space Officials Prepare To Launch First Minotaur&nbsp;IV |publisher=[[Air Force Public Affairs Agency|Air Force News Service]] |date=April 16, 2010 |archive-url=https://archive.today/20120729045246/http://www.af.mil/news/story.asp?id=123200332 |archive-date=July 29, 2012 |url-status=live}}</ref><ref>{{cite news |first=William |last=Graham |url=http://www.nasaspaceflight.com/2010/04/first-minotaur-iv-launch-with-hypersonic-test-vehicle/ |title=First Minotaur IV launches with Hypersonic Test Vehicle |website=nasaspaceflight.com |publisher=[[NASASpaceflight]] |date=April 22, 2010}}</ref>  Its first orbital launch occurred on September 26, 2010, placing the [[Space Based Space Surveillance]] (SBSS) satellite into orbit for the [[United States Air Force]].
+
+Part of the [[Minotaur (rocket family)|Minotaur family]] of [[Solid-propellant rocket|solid-fuel launch vehicles]] repurposed from retired ICBMs, the four-stage Minotaur&nbsp;IV can deliver up to {{convert|1591|kg}} to [[low Earth orbit]].<ref name="guide"/><ref name="gunter">{{cite web |url=http://space.skyrocket.de/doc_lau/minotaur-4.htm |title=Minotaur-3/-4/-5 (OSP-2 Peacekeeper SLV) |first=Gunter |last=Krebs |publisher=Gunter's Space Page |access-date=March 4, 2009}}</ref> Its first three stages use decommissioned Peacekeeper missile motors, while the baseline fourth stage is an [[Orion (rocket stage)|Orion 38]]. The enhanced '''Minotaur&nbsp;IV+''' replaces this with a [[Star 48BV]] upper stage, while the three-stage '''Minotaur&nbsp;IV Lite''' omits the fourth stage for [[Sub-orbital spaceflight|suborbital]] missions. A five-stage derivative, [[Minotaur&nbsp;V]], flew on September 7, 2013.
+
+Launches have been conducted from [[Vandenberg Space Launch Complex 8|SLC-8]] at [[Vandenberg Space Force Base]], [[Mid-Atlantic Regional Spaceport Launch Pad 0|LP-0B]] at the [[Mid-Atlantic Regional Spaceport]], [[Cape Canaveral Launch Complex 46|SLC-46]] at [[Cape Canaveral Space Force Station]], and Pad 1 at the [[Pacific Spaceport Complex – Alaska]].
+
+== Description ==
+[[File:Minotaur-4-Lite_HTV-2b.jpg|thumb|left|upright|Minotaur&nbsp;IV Lite at [[Vandenberg Space Launch Complex 8|Vandenberg SLC-8]] prior to the launch of HTV-2b in 2011]]
+
+The Minotaur&nbsp;IV was developed by [[Orbital Sciences]] (now owned by [[Northrop Grumman]]) as part of the [[United States Air Force]]'s Orbital Suborbital Program.<ref name="gunter"/> There are three variants available: Minotaur&nbsp;IV, IV+, and IV Lite. Minotaur&nbsp;IV and IV+ are used for [[low Earth orbit]] missions, while Minotaur&nbsp;IV Lite is intended for suborbital launches, such as testing prototype hypersonic vehicles. The separate [[Minotaur V]] and [[Minotaur VI]] variants are also available, with the former optimized for high-energy trajectories such as [[geostationary transfer orbit]] or [[trans-lunar injection]], and the latter intended for heavier low Earth orbit missions.
+
+The Minotaur&nbsp;IV family is derived from the LGM-118 Peacekeeper [[Intercontinental ballistic missile]] (ICBM), deployed from 1985 until 2005. The Minotaur&nbsp;IV family utilizes decommissioned Peacekeeper solid rocket motors, which compose the first three stages in all Minotaur&nbsp;IV rockets and derivatives. This relatively simple architecture allows Minotaur to be launched from essentially anywhere in the United States through the use of mobile launch facilities, although this capability has never been needed.<ref name="guide"/> Because of its use of decommissioned ICBM components, Minotaur&nbsp;IV can only be used to launch US government missions.
+
+=== Minotaur&nbsp;IV ===
+[[File:Minotaur_IV_exploded-view_diagram.svg|thumb|left|upright|An [[exploded view]] of the Minotaur&nbsp;IV rocket]]
+The standard Minotaur&nbsp;IV rocket is composed of four stages. The first stage SR118 motor provides {{convert|2224|kN}} of thrust during its 56.6-second burn, followed immediately after by stage separation and second-stage ignition. The second stage, powered by an SR119 motor, burns for 61 seconds and provides an average thrust of {{convert|1223|kN}}. The third stage then burns for 72 seconds, with an average thrust of {{convert|289|kN}}. The initial three stages all have [[thrust vector control]], allowing them to steer the rocket downrange by gimballing the motor nozzles. The second and third stages also feature extendable nozzles, allowing for improved performance in the upper portions of Earth's atmosphere as well as the vacuum of space.
+
+The fourth stage of the Minotaur&nbsp;IV is the Orion 38 motor, which is also used in the [[Minotaur-C]], [[Minotaur I]], [[Pegasus (rocket)|Pegasus]], and [[Ground-Based Interceptor]] rockets. This motor performs the final orbital insertion burn for the payload. Like the first three stages, the Orion 38 also features thrust vectoring, with a 5-degree range of motion.<ref name="guide"/>
+
+The first 3 stages make up the majority of the rocket's body, while the smaller fourth stage is housed in a hollow cylindrical structure referred to as the "Guidance and Control Assembly skirt" (GCA skirt). The payload then mounts to the fourth stage via a structural adaptor.<ref name=guide/>
+
+For the [[ORS-5]] mission, Minotaur&nbsp;IV was outfitted with a second Orion 38 motor (for a total of five stages) to allow the payload to be inserted into an equatorial orbit. In addition, the STP-S26 mission featured a Hydrazine Auxiliary Propulsion System (HAPS) to demonstrate additional orbital maneuvering capability after the payloads were deployed. The HAPS was developed for the Pegasus rocket to fine-tune the payload's orbit since solid motors are not capable of precise orbit adjustments.
+
+The Minotaur&nbsp;IV family features a standard {{convert|92|in|m|abbr=on}}-diameter carbon-composite payload fairing.<ref name=guide/><ref name=MinV/> A larger {{convert|110|in|m|abbr=on}}-diameter composite fairing is also available for larger payloads. To date, no Minotaur rockets have flown with the larger fairing option.
+
+=== Minotaur&nbsp;IV+ ===
+The Minotaur&nbsp;IV+ is a higher-performance variant of the Minotaur&nbsp;IV. The first three stages are identical to the base model, but the Orion 38 fourth stage is replaced with a Star 48BV motor. The Star motor features more propellant than the Orion motor, allowing the rocket to carry roughly {{cvt|200|kg}} of extra payload to low-Earth orbit, or can allow for payloads to be sent to higher, elliptical orbits. The Star 48BV burns for 85.2 seconds with an average thrust of {{convert|68.63|kN}} and also features thrust vectoring, which is uncommon for Star 48 motors.<ref name=guide/> The Star 48 motor has also seen use on the [[Atlas V]], [[Delta IV]], and [[Space Shuttle]], alongside over 70 missions on the [[Delta II]].
+
+Minotaur&nbsp;IV+ was further evolved to create the [[Minotaur V]] rocket, which adds an extra Star 37FM stage to the vehicle for improved high-energy performance. This configuration has only flown once as of 2025 and is not scheduled for any further launches. In addition, the more powerful [[Minotaur VI]] and Minotaur VI+ concepts were based on the Minotaur&nbsp;IV+, featuring an additional SR118 motor as the first stage to improve vehicle performance. However, neither Minotaur VI variant has flown and no flights are scheduled as of 2025.
+
+=== Minotaur&nbsp;IV Lite ===
+The Minotaur&nbsp;IV Lite is a suborbital configuration of Minotaur&nbsp;IV. It features the same first three stages as the standard variant but lacks a fourth stage. The IV Lite is intended for suborbital missions, allowing government customers to test new technologies like hypersonic aircraft or missile interception. As of 2025, the Minotaur&nbsp;IV Lite has only flown twice, both times in support of the [[DARPA Falcon Project#Follow on hypersonic program|HTV-2]] program.
+
+This variant is similar to the unflown [[Minotaur III]] rocket, which was also intended to perform suborbital missions.
+
+== Launch history ==
+{| class="wikitable"
+!Flight No.
+!Date/Time (UTC)
+!Variant
+!Launch site
+!Payload
+!Trajectory
+!Outcome
+!Remarks
+|-
+!1
+|April 22, 2010, 23:00
+|Minotaur&nbsp;IV Lite
+|[[Vandenberg Space Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 8|SLC-8]]
+|[[DARPA Falcon Project#Follow on hypersonic program|HTV-2a]]
+|Suborbital
+|{{Success}}
+|Successful launch, but payload failed
+|-
+!2
+|September 26, 2010, 04:41<ref name="MSDB">{{cite web |url=http://msdb.gsfc.nasa.gov/launches.php |title=Launches |last1=Schaub |first1=Michael B. |last2=Schwartz |first2=Patrick C. |work=Mission Set Database |publisher=[[NASA]] |access-date=April 23, 2010 |url-status=dead |archive-url=https://web.archive.org/web/20090320221234/http://msdb.gsfc.nasa.gov/launches.php |archive-date=March 20, 2009}} {{PD-notice}}</ref>
+|Minotaur&nbsp;IV
+|[[Vandenberg Space Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 8|SLC-8]]
+|[[SBSS]]
+|SSO
+|{{Success}}
+|
+|-
+!3
+|November 20, 2010, 01:25<ref name="MSDB"/>
+|Minotaur&nbsp;IV
+|[[Pacific Spaceport Complex – Alaska|Kodiak Island]], LP-1
+| nowrap | STPSAT-2<br />[[FASTRAC-A]]<br/>[[FASTRAC-B]]<br />[[FalconSat-5]]<br />[[FASTSAT]]<br />[[O/OREOS]]<br />[[RAX]]<br />[[NanoSail-D2]]
+|LEO
+|{{Success}}
+|[[STP-S26]] launch. Included a [[Hydrazine]] Auxiliary Propulsion System (HAPS) to take the vehicle to a secondary orbit after placing payloads into the primary orbit.
+|-
+!4
+|August 11, 2011, 14:45<ref>{{cite web |url=http://www.space.com/12601-darpa-falcon-hypersonic-aircraft-launch-test-htv-2.html |title=DARPA Readies Hypersonic Aircraft for Mach 20 Launch Test |last=Hope |first=Dan |website=[[Space.com]] |date=August 10, 2011 |access-date=August 10, 2011}}</ref>
+|Minotaur&nbsp;IV Lite
+|[[Vandenberg Space Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 8|SLC-8]]
+|[[DARPA Falcon Project#Follow on hypersonic program|HTV-2b]]
+|Suborbital
+|{{Success}}
+|Successful launch, but payload failed
+|-
+!5
+|September 27, 2011, 15:49
+|Minotaur&nbsp;IV+
+|[[Pacific Spaceport Complex – Alaska|Kodiak Island]], LP-1
+|[[TacSat-4]]
+|LEO
+|{{Success}}
+|First Minotaur&nbsp;IV+ launch
+|-
+!6
+|August 26, 2017, 06:04
+|Minotaur&nbsp;IV
+|[[Cape Canaveral Space Force Station|Cape Canaveral]], [[Cape Canaveral Launch Complex 46|SLC-46]]
+|[[ORS-5]]
+|LEO<ref name="sfn20150709">{{cite web |last1=Clark |first1=Stephen |title=Minotaur rocket selected to launch military satellite in 2017 |url=http://spaceflightnow.com/2015/07/09/minotaur-rocket-selected-to-launch-military-satellite-in-2017/ |publisher=Spaceflight Now}}</ref>
+|{{Success}}
+|Flew in a 5-stage configuration, using an extra Orion 38 motor to put ORS-5 into an equatorial orbit.
+|-
+!7
+|July 15, 2020, 13:46
+|Minotaur&nbsp;IV
+|[[Mid-Atlantic Regional Spaceport|Wallops Island]], [[Mid-Atlantic Regional Spaceport#LP-0B|LP-0B]]
+|[[List of NRO launches#Launch history|NROL-129]]
+|LEO<ref name="sfn20150709" />
+|{{Success}}
+|Carried four payloads (USA-305 to USA-308). First NRO launch on a Minotaur&nbsp;IV and first from Virginia's Space Coast.<ref name="nrol-129-press-kit">{{cite web |title=NROL-129 Launch Press Kit |publisher=NRO |url=https://www.nro.gov/Portals/65/documents/news/Press%20Kit_Launch_NROL-129.pdf |access-date=July 9, 2020}} {{PD-notice}}</ref>
+|-
+!8
+|16 April 2025, 19:33
+|Minotaur&nbsp;IV
+|[[Vandenberg Space Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 8|SLC-8]]
+|[[List of NRO launches#Launch history|NROL-174]]
+|LEO
+|{{Success}}
+|The first Minotaur&nbsp;IV to launch from Vandenberg since 2011.<ref name="nrol-174-press-kit">{{cite web |title=NROL-174 Launch Press Kit |publisher=NRO |url=https://www.nro.gov/Portals/135/Documents/news/Press%20Kits/10417_Press%20Kit%20book_Launch_NROL-174_4.9.25.pdf|access-date=April 19, 2025}}</ref> Likely carried 2 payloads.<ref name="planet4589">{{Cite tweet |author=Jonathan McDowell |user=planet4589 |number=1913038525361963347 |date= April 17, 2025|title=Now confirmed from Space-Track data that the Apr 12 Starshield launch had 22 satellites and the Apr 16 Minotaur launch had 2 payloads |access-date=April 19, 2025 |link=https://x.com/planet4589/status/1913038525361963347}}</ref>
+|-
+!9
+|7 April 2026, 11:33
+|Minotaur&nbsp;IV
+|[[Vandenberg Space Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 8|SLC-8]]
+|STPSat-7 & 10&nbsp;rideshares
+|LEO
+|{{Success}}
+|STP-S29A mission<ref>{{cite web |last=Erwin |first=Sandra |url=https://spacenews.com/astra-wins-11-5-million-contract-to-launch-military-experimental-payloads/ |title=Astra wins $11.5 million contract to launch military experimental payloads |date=April 22, 2023 |access-date=April 30, 2023 |work=SpaceNews.com}}</ref>
+|}
+
+=== Planned launches ===
+{| class="wikitable"
+!Date/Time (UTC)
+!Variant
+!Launch site
+!Payload
+!Trajectory
+!Remarks
+|-
+|NET 2026
+|Minotaur&nbsp;IV
+|[[Vandenberg Space Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 8|SLC{{nbhyph}}8]]
+|EWS-OD 1
+|[[Low Earth Orbit|LEO]]
+|USSF-261S-A mission<ref>{{cite web |url=https://www.ssc.spaceforce.mil/LinkClick.aspx?fileticket=-vdVwK15vfM%3d&portalid=3 |title=Space Systems Command Awards $45.5M Launch Service Order to Northrop Grumman Systems Corporation for Prototype EWS Mission |date=May 25, 2023 |access-date=May 25, 2023 |work=NASASpaceFlight}}</ref>
+|-
+|TBD
+|Minotaur&nbsp;IV Lite
+|[[Vandenberg Space Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 8|SLC{{nbhyph}}8]]
+|Conventional Strike Missile (CSM)
+|Suborbital|Suborbital
+|-
+|TBD
+|Minotaur&nbsp;IV
+|
+|?
+|
+[[Low Earth orbit|LEO]]
+|ORS mission
+|-
+|TBD
+|Minotaur&nbsp;IV
+|
+|?
+|
+[[Low Earth orbit|LEO]]
+|ORS mission
+|}
+
+== STP-S26 ==
+The third Minotaur&nbsp;IV launch, also known as STP-S26, carried eight payloads to orbit. It was the 29th small launch vehicle mission in STP's 49-year history of flying DoD space experiments<ref name="spacenews">{{cite web |last1=Brinton |first1=Turner |title=Air Force's STP-S26 Mission Loaded with New Technologies |url=http://spacenews.com/air-forces-stp-s26-mission-loaded-new-technologies/ |website=spacenews.com |publisher=[[SpaceNews]] |date=November 12, 2010 |access-date=December 8, 2016}}</ref> and was intended to extend previous standard interface development efforts, implementing a number of capabilities aimed at enabling responsive access to space for small experimental satellites and payloads. STP-S26 launched at 01:25 UTC on November 20, 2010, from the [[Kodiak Launch Complex]]. The launch facility contractor was [[Pacific Spaceport Complex – Alaska|Alaska Aerospace Corporation]] (AAC). The payloads were released into a {{convert|650|km}} orbit before the Hydrazine Auxiliary Propulsion System (HAPS) upper stage was demonstrated by raising its orbital altitude to {{convert|1200|km}} and deploying two ballast payloads.
+
+The primary objective of the STP-S26 launch was to deploy STPSAT-2 (USA-287) while also demonstrating the ability of the Minotaur&nbsp;IV to carry additional payloads by deploying [[FASTSAT]], [[FASTRAC]], [[RAX]], [[O/OREOS]], and [[USA-221|FalconSat-5]]. A Hydrazine Auxiliary Propulsion System (HAPS) upper stage was flown aboard the Minotaur to demonstrate its ability to deploy payloads to multiple orbits; however, only mass simulators were deployed after the HAPS burn.
+
+The launch marked the first flight of an STP-SIV (Standard Interface Vehicle) satellite, the first use of the ''Multi Mission Satellite Operations Center Ground System Architecture'' (MMSOC GSA), the first flight of the Minotaur&nbsp;IV's Multi-payload Adapter (MPA), the first use of a HAPS to obtain multiple orbits on a Minotaur&nbsp;IV flight, the first Minotaur launch from [[Pacific Spaceport Complex – Alaska|Kodiak Launch Complex]] (KLC), and the first deployment of CubeSats from a Minotaur&nbsp;IV via Poly-PicoSatellite Orbital Deployers (P-Pods).<ref name="spacenews"/>
+
+== See also ==
+{{Portal|Spaceflight}}
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20111004150859/http://fastrac.ae.utexas.edu/news/archive.php?news_id=29%2F FASTRAC Ready To Go Into Space]
+* [http://www.akaerospace.com/ Alaskan Aerospace Corp official website]
+{{Orbital Sciences Corporation|state=collapsed}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:2009 in spaceflight]]
+[[Category:Minotaur (rocket family)]]

@@ -1,0 +1,222 @@
+{{short description|Expendable launch vehicle}}
+{{No orbit for payload}}
+{{Infobox rocket
+|name = Atlas H
+|image = Atlas-H.jpg
+|caption = Launch of the last Atlas H with NOSS-9.
+|manufacturer = [[Convair]]/[[General Dynamics]]
+|function = [[Expendable launch system]]
+|country-origin = United States
+|status = Retired
+|sites = [[Vandenberg AFB Space Launch Complex 3|SLC-3E]], [[Vandenberg Air Force Base|Vandenberg]]
+|success = 5
+|launches = 5
+|first = 9 February 1983
+|last = 15 May 1987
+|stagedata=<!--insert one of the following templates for each stage:-->
+
+{{Infobox rocket/stage
+  |type       =  booster
+  |stageno    =  <!--position of stage in rocket, spelled out (eg. First, Second, etc), required-->
+  |number     =  1
+  |length     =  <!--length of a single booster/stage in metres, optional, use {{convert}}-->
+  |diameter   =  <!--diameter of a single booster/stage, optional in metres, use {{convert}}-->
+  |width      =  <!--width of a single booster/stage if not axisymmetric, optional, use {{convert}}-->
+  |empty      =  <!--empty mass of a single booster/stage in kilograms, optional, use {{convert}}-->
+  |gross      =  <!--gross (fuelled) mass of a single booster/stage, optional-->
+  |engines    =  2 LR-89-7
+  |thrust     =  
+  |total      =  {{convert|1901.6 |kN|lbf|abbr=on}}
+  |SI         =  293.4 s <!--specific impulse of an individual booster/stage, in secs, optional-->
+  |burntime   =  155 seconds<!--burn time, required-->
+  |fuel       =  [[RP-1]]/[[LOX]]
+  }}
+{{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  First
+  |length     =  <!--length of a single booster/stage in metres, optional, use {{convert}}-->
+  |diameter   =  <!--diameter of a single booster/stage, optional in metres, use {{convert}}-->
+  |empty      =  <!--empty mass of a single booster/stage in kilograms, optional, use {{convert}}-->
+  |gross      =  <!--gross (fuelled) mass of a single booster/stage, optional-->
+  |engines    =  1 [[LR-105-7]]
+  |thrust     =  {{convert|386.4|kN|lbf|abbr=on}}<br /> Atlas D
+  |SI         =  316 s<!--specific impulse of an individual booster/stage, in secs, optional-->
+  |burntime   = 266  seconds<!--burn time, required-->
+  |fuel       =  [[RP-1]]/[[LOX]]
+}}}}
+The '''Atlas H''' was an American [[expendable launch system]] derived from the [[SM-65 Atlas]] missile.<ref name=":0">{{Cite web |title=Atlas H |url=http://www.astronautix.com/a/atlash.html |access-date=2023-10-09 |website=www.astronautix.com}}</ref> It was a member of the [[Atlas (rocket family)|Atlas]] family of rockets, and was used to launch five clusters of [[Naval Ocean Surveillance System|NOSS]] satellites for the US [[National Reconnaissance Office]].<ref name=":0" /> Two flights also carried [[Living Plume Shield (satellite)|LiPS]] satellites, as secondary payloads for the [[United States Naval Research Laboratory]].<ref name=":0" />
+
+The Atlas H was a [[stage and a half]] rocket, using the enhanced Atlas rocket designed for use as the first stage of the [[Atlas G]] rocket,<ref name="EA">[https://web.archive.org/web/20080814122431/http://www.astronautix.com/lvs/atlas.htm Encyclopedia Astronautica - Atlas]</ref> which differed from the Atlas H in having a [[Centaur (rocket stage)|Centaur]] upper stage. This stage was later reused as the first stage of the [[Atlas I]]. In practice, an [[MSD (rocket stage)|MSD]] [[upper stage]] was flown on all five launches.<ref>[http://space.skyrocket.de/doc_lau_det/atlas-h_msd.htm Gunter's Space Page - Atlas-H MSD]</ref>
+
+Atlas H could put a payload of 3,630&nbsp;kg (8,000&nbsp;lb) into [[low Earth orbit]], or a payload of 2,255&nbsp;kg (4,971&nbsp;lb) into a [[geostationary transfer orbit]].<ref name=":0" />
+
+== Launches ==
+The Atlas H was launched five times from Vandenberg [[Vandenberg Space Launch Complex 3|SLC3E]]:<ref name=":0" />
+{| class="wikitable sortable"
+!Date
+!Mission
+!Mass (kg)
+!Apogee (km)
+!Perigee (km)
+!Inclination º
+|-
+| rowspan="7" |1983 February 9
+|NOSS 4 - PARCAE 5 / OPS 0252
+|700
+|1,186
+|1,063
+|63.40
+|-
+|SSB - SSU
+|700
+|1,489
+|733
+|63.40
+|-
+|SSD (NOSS 4) - NOSS-Subsat 4-4
+|
+|1,419
+|796
+|63.40
+|-
+|SSC - SSU
+|
+|1,173
+|1,043
+|63.50
+|-
+|SSA - SSU
+|
+|1,166
+|1,051
+|63.40
+|-
+|SSA (NOSS 4) - NOSS-Subsat 4-1 / OPS 0252 DEB
+|
+|1,164
+|1,051
+|63.50
+|-
+|LIPS 2
+|
+|1,399
+|822
+|63.30
+|-
+| rowspan="4" |1983 June 9
+|NOSS 5 - PARCAE 6 / OPS 6432
+|700
+|1,167
+|1,049
+|63.40
+|-
+|GB1 - SSU
+|
+|1,167
+|1,049
+|63.40
+|-
+|GB3 - SSU
+|
+|1,166
+|1,049
+|63.40
+|-
+|GB2 - SSU
+|
+|1,167
+|1,049
+|63.40
+|-
+| rowspan="4" |1984 February 5
+|NOSS 6 - PARCAE 7 / OPS 8737
+|700
+|1,172
+|1,052
+|63.40
+|-
+|JD1 - SSU
+|
+|1,172
+|1,052
+|63.40
+|-
+|JD2 - SSU
+|
+|1,172
+|1,052
+|63.40
+|-
+|JD3 - SSU
+|
+|1,172
+|1,052
+|63.40
+|-
+| rowspan="4" |1986 February 9
+|USA 15 - PARCAE 8
+|700
+|1,166
+|1,049
+|63.00
+|-
+|USA 18 - SSU
+|
+|1,407
+|817
+|63.41
+|-
+|USA 16 - SSU
+|
+|1,161
+|1,055
+|63.00
+|-
+|USA 17 - SSU
+|
+|1,165
+|1,055
+|63.00
+|-
+| rowspan="5" |1987 May 15
+|USA 22 - PARCAE 9
+|700
+|1,179
+|1,045
+|62.90
+|-
+|LIPS 3
+|
+|1,316
+|899
+|63.40
+|-
+|USA 25 - SSU
+|
+|1,178
+|1,035
+|62.60
+|-
+|USA 24 - SSU
+|
+|1,184
+|1,046
+|63.20
+|-
+|USA 23 - SSU
+|
+|1,170
+|1,039
+|63.40
+|}
+
+
+==References==
+{{reflist}}
+
+{{Atlas rockets}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Rockets and missiles]]
+[[Category:Atlas (rocket family)]]

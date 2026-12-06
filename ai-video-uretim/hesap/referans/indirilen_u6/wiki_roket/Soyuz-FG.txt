@@ -1,0 +1,821 @@
+{{short description|Launch vehicle}}
+{{about|the Soyuz-FG rocket|other Soyuz variants|Soyuz (rocket family)}}
+{{use dmy dates|date=October 2018}}
+{{Infobox rocket
+|name = Soyuz-FG
+|image = Soyuz TMA-3 launch.jpg
+|caption = The launch of [[Soyuz TMA-3]] atop a Soyuz-FG rocket.
+|function = [[Medium-lift launch vehicle]]
+|manufacturer = [[Progress Rocket Space Centre|RKTs Progress]]
+|country-origin = Russia
+|cpl-year =
+|cpl = {{RUB|773,600,000|link=yes}} (2012)<ref name="Zak 2019" />
+|height = {{cvt|51|m}}<ref name="Zak 2019" />
+|diameter = {{cvt|2.7-3.715|m|ft}}<ref name="Zak 2019" />
+|mass = {{cvt|310,000-313,000|kg}}<ref name="Zak 2019" />
+|stages = {{plainlist|
+* '''FG''': 3
+* '''FG/Fregat''': 4
+   }}
+|capacities = {{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]<ref name="Zak 2019" /><ref name="samspace-fg">{{cite web|title=SOYUZ-FG Launch Vehicle|url=http://en.samspace.ru/products/launch_vehicles/rn_soyuz_fg/|website=TsSKB-Progress|access-date=1 April 2016}}</ref>
+  |altitude = {{cvt|200|km}}
+  |inclination = 51.8°
+  |mass = {{plainlist|
+* '''FG''': {{cvt|6900|kg}}
+* '''FG/Fregat''': {{cvt|7,800|kg}}{{citation needed|date=April 2016}}
+}}
+}}
+|family = [[R-7 (rocket family)|R-7]] ([[Soyuz (rocket family)|Soyuz]])
+|derived_from = [[Soyuz-U]]
+|derivatives = [[Soyuz-2]]
+|status = Retired
+|sites = [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|LC-1/5]] and [[Baikonur Cosmodrome Site 31|LC-31/6]]
+|launches = {{Unbulleted list
+   | 70:
+   | {{in5|3}} '''FG''': 60<ref name=gunter-soyuz-fg>{{cite web |url=http://space.skyrocket.de/doc_lau_det/soyuz-fg.htm |title=Soyuz-FG (11A511U-FG) |work=Gunter's Space Page |first=Gunter |last=Krebs |access-date=4 December 2018 }}</ref>
+   | {{in5|3}} '''FG/Fregat''': 10<ref name=gunter-soyuz-fg-fregat>{{cite web |url=http://space.skyrocket.de/doc_lau_det/soyuz-fg_fregat.htm |title=Soyuz-FG Fregat (11A511U-FG) |work=Gunter's Space Page |first=Gunter |last=Krebs |access-date=2 April 2016 }}</ref>
+   }}
+|success = 69
+|fail = 1 ([[Soyuz MS-10]])
+|first = 20 May 2001 ([[Progress&nbsp;M1-6]])
+|last = 25 September 2019 ([[Soyuz&nbsp;MS-15]])
+|payloads= {{hlist
+ | [[Soyuz-TMA]]
+ | [[Soyuz-MS]]
+ | [[Progress (spacecraft)|Progress]]
+ | [[Venus Express]]
+}}
+|stagedata    =  <!--insert one of the following templates for each stage:-->
+ {{Infobox rocket/stage
+ | type          = booster
+ | diff          = First stage
+ |name           = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.<ref name="roscosmos-soyuz-fg">{{Cite web|url=http://www.federalspace.ru/467/|title=ФЕДЕРАЛЬНОЕ КОСМИЧЕСКОЕ АГЕНТСТВО (РОСКОСМОС)|website=www.federalspace.ru|access-date=2016-04-07|archive-date=28 April 2016|archive-url=https://web.archive.org/web/20160428150307/http://www.federalspace.ru/467/|url-status=dead}}</ref>
+}}
+ | length        = {{cvt|19.6|m}}
+ | diameter      = {{cvt|2.68|m}}
+ | empty         = {{cvt|3800|kg}}
+ | gross         = {{cvt|43400|kg}}
+ | propmass      = {{cvt|40350|kg}}<ref name="Zak 2019" />
+ | engines       = 1 × [[RD-107A]]
+ | thrust        = {{ubl
+   | {{abbr|SL|at sea level}}: {{cvt|838.5|kN}}
+   | {{abbr|vac|in vacuum}}: {{cvt|1021.3|kN}}
+   }}
+ | SI            = {{ubl
+   | {{abbr|SL|at sea level}}: {{cvt|263.3|isp}}
+   | {{abbr|vac|in vacuum}}: {{cvt|320.2|isp}}
+   }}
+ | burntime      = 118 seconds
+ | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+ }}
+ {{Infobox rocket/stage
+ | stageno       = Second
+ | type          = stage
+ | diff          = core
+ | name          = Block A<ref name="roscosmos-soyuz-fg" />
+ | length        = {{cvt|27.1|m}}
+ | diameter      = {{cvt|2.95|m}}
+ | empty         = {{cvt|6550|kg}}
+ | gross         = {{cvt|99500|kg}}
+ | propmass      = {{cvt|92600|kg}}<ref name="Zak 2019" />
+ | engines       = 1 × [[RD-108A]]<!-- number and type of engines used on each individual stage, required -->
+ | thrust        = {{ubl
+   | {{abbr|SL|at sea level}}: {{cvt|792.41|kN}}
+   | {{abbr|vac|in vacuum}}: {{cvt|921.86|kN}}
+   }}
+ | SI            = {{ubl
+   | {{abbr|SL|at sea level}}: {{convert|257.7|isp|abbr=on}}
+   | {{abbr|vac|in vacuum}}: {{convert|320.6|isp|abbr=on}}
+   }}
+ | burntime      = 286 seconds
+ | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+ }}
+ {{Infobox rocket/stage
+ | stageno       = Third
+ | type          = stage
+ | name          = Block I{{efn|This is a transliteration of the tenth letter of the Cyrillic alphabet (И), which also carries the numerical value 10 in [[Cyrillic numerals]]. A [[sense-for-sense translation]] would use a [[Roman numeral]], 'Block X'.}}
+ | length        = {{cvt|6.7|m}}
+ | diameter      = {{cvt|2.66|m}}
+ | empty         = {{cvt|2410|kg}}
+ | gross         = {{cvt|25300|kg}}
+ | propmass      = {{cvt|22800|kg}}<ref name="Zak 2019" />
+ | engines       = 1 × [[RD-0110]]
+ | thrust        = {{cvt|297.93|kN}}
+ | SI            = {{cvt|326|isp}}
+ | burntime      = 230 seconds
+ | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+ }}
+ {{Infobox rocket/stage
+ | stageno       = Fourth
+ | type          = stage
+ | diff          = optional
+ | name          = [[Fregat]]<ref name="lavochkin-fregat">{{cite web|script-title=ru:Конструкция разгонного блока "Фрегат"|url=http://www.laspace.ru/rus/fregat_construction.php|website=NPO Lavochkin|access-date=10 March 2016|language=ru|archive-url=https://web.archive.org/web/20151226122333/http://www.laspace.ru/rus/fregat_construction.php|archive-date=26 December 2015|url-status=dead}}</ref>
+ | length        = {{cvt|1.5|m}}
+ | diameter      = {{cvt|3.35|m}}
+ | empty         = {{cvt|930|kg}}
+ | propmass      = {{cvt|5250|kg}}
+ | engines       = 1 × [[S5.92]]
+ | thrust        = {{cvt|19.85|kN}}
+ | SI            = {{cvt|333.2|isp}}
+ | burntime      = Up to 1,100 seconds (up to 20 starts)
+ | fuel          = {{chem2|N2O4|link=dinitrogen tetroxide}} / [[UDMH]]
+ }}
+}}
+The '''Soyuz-FG''' was an improved variant of the [[Soyuz-U]] launch vehicle from the [[R-7 (rocket family)|R-7 rocket family]], developed by the [[Progress Rocket Space Centre]] in Samara, Russia. It featured upgraded first and second stage engines, [[RD-107A]] and [[RD-108A]], respectively, with enhanced injector heads that improved combustion efficiency and specific impulse. The designation "FG" refers to ''forsunochnaya golovka'' (''injector head'') in Russian.<ref name="Zak 2019">{{Cite web |last=Zak |first=Anatoly |last2=Chabot |first2=Alain |date=25 September 2019 |title=Soyuz-FG |url=https://www.russianspaceweb.com/soyuz-fg.html |access-date=12 November 2024 |website=RussianSpaceWeb.com}}</ref>
+
+Soyuz-FG made its maiden flight on 20 May 2001, delivering a [[Progress (spacecraft)|Progress]] cargo spacecraft to the [[International Space Station]] (ISS). It became the primary vehicle for launching crewed [[Soyuz TMA]], [[Soyuz TMA-M]], and [[Soyuz MS]] spacecraft from 2002 until its retirement in 2019.<ref name="Zak retirement">{{cite web |last=Zak |first=Anatoly |title=Soyuz-FG's long road to retirement |url=http://www.russianspaceweb.com/soyuz-fg.html |website=Russian Space Web |access-date=19 October 2017}}</ref>
+
+Launches occurred from the [[Baikonur Cosmodrome]] in Kazakhstan: crewed missions from [[Gagarin's Start]] (Site 1/5) and satellite launches from Site 31/6.
+
+== Design ==
+Soyuz-FG was introduced in May 2001 as a transitional solution while the more advanced [[Soyuz-2]] was still in development. Development of the upgraded [[RD-107A]] (boosters) and [[RD-108A]] (core) engines outpaced the rest of the Soyuz-2 rocket. The availability of the upgraded engines allowed their early use on Soyuz-FG, while Soyuz-U continued using existing engine stockpiles.<ref name="Zak 2019" />
+
+The RD-107A and RD-108A engines, replaced the older [[RD-107]] and [[RD-108]] units, switching from 260 two-component centrifugal injectors to over 1,000 one-component injectors. This refinement enabled more complete propellant combustion, reduced high-frequency vibrations in combustion chambers, and improved [[specific impulse]] by {{convert|5|isp}}, a five percent improvement, which allowed for a payload increase of {{Convert|250 to 300|kg}}.<ref name="Zak 2019" /><ref name="lprd-rd1073">{{Cite web |title=ЖРД РД-107 и РД-108 и их модификации |trans-title=RD-107 and RD-108 and their modifications |url=http://www.lpre.de/energomash/RD-107/index.htm |access-date=11 May 2025 |language=ru}}</ref>
+
+For uncrewed missions, Soyuz-FG could fly with a [[Fregat]] upper stage, built by [[Lavochkin]] in Khimki. The first flight of this configuration took place on 2 June 2003, with a total of ten such launches marketed by the European-Russian company [[Starsem]].<ref name="gunter-soyuz-fg-fregat" />
+
+Soyuz-FG flew 70 times, with one failure on 11 October 2018 during the launch of [[Soyuz MS-10]]. A faulty sensor led to a booster collision with the core stage shortly after liftoff, triggering an emergency abort. The crew—NASA astronaut [[Nick Hague]] and Russian cosmonaut [[Aleksey Ovchinin]]—safely returned to Earth.<ref name="AT-20181101">{{cite news |last=Berger |first=Eric |title=Dramatic footage of Soyuz accident shows rocket booster collision – For the second human launch in a row, there's a likely quality control issue. |url=https://arstechnica.com/science/2018/11/dramatic-footage-of-soyuz-accident-shows-rocket-booster-collision/ |date=1 November 2018 |work=[[Ars Technica]] |access-date=1 November 2018 }}</ref>
+
+Following the MS-15 launch on 25 September 2019, Soyuz-FG was retired in favor of the fully digital Soyuz-2, which offers more precise guidance and greater mission flexibility.<ref name="Zak 2019" />
+
+== Launch history ==
+{| class="wikitable sortable collapsible"
+|-
+! Date and time ([[UTC]])
+! Configuration
+! Serial number
+! Launch site
+! Result
+! Payload
+! Remarks
+|-
+| 20 May 2001 <br /> 22:32
+| Soyuz-FG
+| К15000-001
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Progress M1-6]]
+| [[International Space Station|ISS]] resupply
+
+|-
+| 26 November 2001 <br /> 18:24
+| Soyuz-FG
+| Ф15000-002
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Progress M1-7]]
+| [[International Space Station|ISS]] resupply <br /> [[Kolibri (satellite)|Kolibri 2000]]
+
+|-
+| 25 September 2002 <br /> 16:58
+| Soyuz-FG
+| Э15000-003
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Progress spacecraft|Progress M1-9]]
+| [[International Space Station|ISS]] resupply
+
+|-
+| 30 October 2002 <br /> 16:58
+| Soyuz-FG
+| Э15000-004
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-1]]
+| [[Human spaceflight|Crewed flight]] with 3 [[cosmonauts]] <br /> ISS escape craft
+
+|-
+| 26 April 2003 <br /> 03:53
+| Soyuz-FG
+| Э15000-006
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-2]]
+| Crewed flight with 2 cosmonauts <br /> ISS [[Expedition 7]]
+
+|-
+| rowspan=2 | 2 June 2003 <br /> 18:24
+| rowspan=2 | Soyuz-FG/Fregat
+| rowspan=2 | Э15000-005/<br />ST-11
+| rowspan=2 | [[Baikonur Cosmodrome|Baikonur]] [[Baikonur Cosmodrome Site 31|LC-31/6]]
+| rowspan=2   {{Success}}
+| [[Mars Express]]<ref>{{cite web |url=http://www.astronautix.com/lvs/soyuzfg.htm |title=Soyuz FG |publisher=Encyclopedia Astronautica |url-status=dead |archive-url=https://web.archive.org/web/20071013062713/http://www.astronautix.com/lvs/soyuzfg.htm |archive-date=2007-10-13 }}</ref>
+| [[Mars]] orbiter
+|-
+| [[Beagle 2]]
+| [[Mars]] lander <br /> Spacecraft failed after landing
+
+|-
+| 18 October 2003 <br /> 05:38
+| Soyuz-FG
+| Д15000-007
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-3]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 8]]
+
+|-
+| 27 December 2003 <br /> 21:30
+| Soyuz-FG/Fregat
+| Д15000-008/<br />ST-12
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| [[AMOS-2]]
+| [[Communications satellite]]
+
+|-
+| 19 April 2004 <br /> 05:19
+| Soyuz-FG
+| Ж15000-009
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-4]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 9]]
+
+|-
+| 14 October 2004 <br /> 03:06
+| Soyuz-FG
+| Ж15000-012
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-5]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 10]]
+
+|-
+| 15 April 2005 <br /> 00:46
+| Soyuz-FG
+| Ж15000-014
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-6]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 11]]
+
+|-
+| 13 August 2005 <br /> 23:28
+| Soyuz-FG/Fregat
+| Ж15000-011/<br />ST-13
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| [[Galaxy 14]]
+| Communications satellite
+
+|-
+| 1 October 2005 <br /> 03:54
+| Soyuz-FG
+| П15000-017
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-7]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 12]]
+
+|-
+| 9 November 2005 <br /> 03:33
+| Soyuz-FG/Fregat
+| Ж15000-010/<br />ST-14
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| [[Venus Express]]
+| [[Venus]] orbiter
+
+|-
+| 28 December 2005 <br /> 05:19
+| Soyuz-FG/Fregat
+| П15000-015/<br />ST-15
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| [[GIOVE-A]]
+| Navigation satellite
+
+|-
+| 30 March 2006 <br /> 02:30
+| Soyuz-FG
+| П15000-018
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-8]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 13]]
+
+|-
+| 18 September 2006 <br /> 04:08
+| Soyuz-FG
+| Ц15000-023
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-9]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 14]]
+
+|-
+| 7 April 2007 <br /> 17:31
+| Soyuz-FG
+| Ц15000-019
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-10]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 15]]
+
+|-
+| 29 May 2007 <br /> 20:31
+| Soyuz-FG/Fregat
+| Ц15000-021
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| nowrap | [[Globalstar]] × 4
+| Communications satellites
+
+|-
+| 10 October 2007 <br /> 13:22 [http://news.bbc.co.uk/1/hi/world/asia-pacific/7037901.stm]
+| Soyuz-FG
+| Ц15000-020
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-11]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 16]]
+
+|-
+| 20 October 2007 <br /> 20:12
+| Soyuz-FG/Fregat
+| Ц15000-022
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| [[Globalstar]] × 4
+| Communications satellites
+
+|-
+| 14 December 2007 <br /> 13:17
+| Soyuz-FG/Fregat
+| Ц15000-025
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| [[RADARSAT-2]]
+| Earth observation
+
+|-
+| 8 April 2008 <br /> 11:16
+| Soyuz-FG
+| Ш15000-024
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-12]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 17]] <br /> First South Korean in space.
+
+|-
+| 26 April 2008 <br /> 22:16
+| Soyuz-FG/Fregat
+| П15000-016
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| [[GIOVE-B]]
+| Navigation satellite
+
+|-
+| 12 October 2008 <br /> 07:01
+| Soyuz-FG
+| Ш15000-026
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-13]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 18]]
+
+|-
+| 26 March 2009 <br /> 11:49
+| Soyuz-FG
+| Ю15000-027
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-14]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 19]]
+
+|-
+| 27 May 2009 <br /> 10:34 [http://news.bbc.co.uk/1/hi/sci/tech/8069419.stm]
+| Soyuz-FG
+| Ю15000-030
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-15]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 20]]
+
+|-
+| 30 September 2009 <br /> 07:14
+| Soyuz-FG
+| Б15000-029
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-16]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 21]]
+
+|-
+| 20 December 2009 <br /> 21:52
+| Soyuz-FG
+| Б15000-031
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-17]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 22]]
+
+|-
+| 2 April 2010 <br /> 04:04
+| Soyuz-FG
+| Ю15000-028
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-18]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 23]]
+
+|-
+| 15 June 2010 <br /> 21:35
+| Soyuz-FG
+| Б15000-032
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-19]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 24]]
+
+|-
+| 7 October 2010 <br /> 23:10
+| Soyuz-FG
+| Б15000-035
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| nowrap | [[Soyuz TMA-01M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 25]]
+
+|-
+| 15 December 2010 <br /> 19:09
+| Soyuz-FG
+| Б15000-034
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-20]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 26]]
+
+|-
+| 4 April 2011 <br /> 22:18
+| Soyuz-FG
+| И15000-036
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-21]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 27]]
+
+|-
+| 7 June 2011 <br /> 20:12
+| Soyuz-FG
+| И15000-037
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-02M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 28]]
+
+|-
+| 14 November 2011 <br /> 04:14
+| Soyuz-FG
+| И15000-038
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-22]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 29]]
+
+|-
+| 21 December 2011 <br /> 13:16
+| Soyuz-FG
+| Л15000-039
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-03M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 30]]/31
+
+|-
+| 15 May 2012 <br /> 03:01
+| Soyuz-FG
+| Л15000-041
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-04M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 31]]/32
+
+|-
+| 15 July 2012 <br /> 02:40
+| Soyuz-FG
+| Л15000-042
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-05M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 32]]/33
+
+|-
+| 22 July 2012 <br /> 06:41
+| Soyuz-FG/Fregat
+| Б15000-033
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| {{plainlist|
+* [[Kanopus-V]] №1
+* [[BelKA-2]]
+* [[Zond-PP]]
+* [[TET-1]]
+* [[exactView]] 1
+}}
+| Earth observation and technology demonstration satellites
+
+|-
+| 23 October 2012 <br /> 10:51
+| Soyuz-FG
+| Л15000-044
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| [[Soyuz TMA-06M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 33 (ISS)|Expedition 33]]/34
+
+|-
+| 19 December 2012 <br /> 12:12
+| Soyuz-FG
+| Л15000-040
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-07M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 34]]/35
+
+|-
+| 28 March 2013 <br /> 20:43
+| Soyuz-FG
+| Е15000-043
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-08M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 35]]/36
+
+|-
+| 28 May 2013 <br /> 20:31
+| Soyuz-FG
+| Е15000-045
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-09M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 36]]/37
+
+|-
+| 25 September 2013 <br /> 20:58
+| Soyuz-FG
+| Е15000-046
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-10M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 37]]/38
+
+|-
+| 7 November 2013 <br /> 04:14
+| Soyuz-FG
+| Т15000-048
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-11M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 38]]/39
+
+|-
+
+| 25 March 2014 <br /> 21:17
+| Soyuz-FG
+| Т15000-047
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-12M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 39]]/40
+
+|-
+| 28 May 2014 <br /> 19:57
+| Soyuz-FG
+| Т15000-049
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-13M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 40]]/41
+
+|-
+| 25 September 2014 <br /> 20:25
+| Soyuz-FG
+| Т15000-050
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-14M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 41]]/42
+
+|-
+| 23 November 2014 <br /> 21:01
+| Soyuz-FG
+| T15000-051
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| [[Soyuz TMA-15M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 42]]/43
+
+|-
+| 27 March 2015 <br /> 19:42
+| Soyuz-FG
+| G15000-053
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-16M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 43]]/44
+
+|-
+| 22 July 2015 <br /> 21:03
+| Soyuz-FG
+| G15000-052
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-17M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 44]]/45
+
+|-
+| 2 September 2015 <br /> 04:38
+| Soyuz-FG
+| G15000-054
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-18M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 45]]/46
+
+|-
+| 15 December 2015 <br /> 11:03
+| Soyuz-FG
+| G15000-055
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-19M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 46]]/47
+
+|-
+| 18 March 2016 <br /> 21:26
+| Soyuz-FG
+| R15000-057
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz TMA-20M]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 47]]/48
+
+|-
+| 7 July 2016 <br /> 01:36
+| Soyuz-FG
+| R15000-056
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-01]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 48]]/49
+
+|-
+| 19 October 2016 <br /> 08:05
+| Soyuz-FG
+| R15000-059
+| [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+| {{Success}}
+| [[Soyuz MS-02]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 49]]/50
+
+|-
+| 17 November 2016 <br /> 20:20
+| Soyuz-FG
+| R15000-060
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-03]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 50]]/51
+
+|-
+| 20 April 2017 <br /> 07:13
+| Soyuz-FG
+| U15000-065
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-04]]
+| Crewed flight with 2 cosmonauts <br /> ISS [[Expedition 51]]/52
+
+|-
+| 28 July 2017 <br /> 15:40
+| Soyuz-FG
+| R15000-058
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-05]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 52]]/53
+
+|-
+| 12 September 2017 <br /> 21:17
+| Soyuz-FG
+| U15000-063
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-06]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 53]]/54
+
+|-
+| 17 December 2017 <br /> 07:21
+| Soyuz-FG
+| R15000-061
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-07]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 54]]/55
+
+|-
+| 21 March 2018 <br /> 17:44
+| Soyuz-FG
+| N15000-066
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-08]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 55]]/56
+
+|-
+| 6 June 2018 <br /> 11:12
+| Soyuz-FG
+| U15000-064
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-09]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 56]]/57
+
+|-
+| 11 October 2018 <br /> 08:40
+| Soyuz-FG
+| N15000-062
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Failure}}
+| [[Soyuz MS-10]]
+| Crewed flight with 2 cosmonauts <br /> Planned for ISS [[Expedition 57]] <br /> Aborted during ascent; crew landed safely.
+
+|-
+| 16 November 2018 <br /> 18:14
+| Soyuz-FG
+| N15000-068
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Progress MS-10]]
+| [[International Space Station|ISS]] resupply
+
+|-
+| 3 December 2018 <br /> 11:31
+| Soyuz-FG
+| N15000-067
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-11]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 57]]/58/59
+
+|-
+| 14 March 2019 <br /> 19:14
+| Soyuz-FG
+| N15000-070
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-12]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 59]]/60
+
+|-
+| 20 July 2019 <br /> 16:28
+| Soyuz-FG
+| N15000-069
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-13]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 60]]/61
+
+|-
+| 25 September 2019<ref>{{cite news |url=http://novosti-kosmonavtiki.ru/news/37181/ |script-title=ru:Источник: Россия отправит к МКС семь кораблей и модуль "Наука" в 2019 году |language=ru |trans-title=Russia plans to send seven missions to ISS in 2019 including Nauka module |publisher=Novosti kosmonavtiki |date=1 October 2018 |access-date=27 October 2018}}</ref> <br /> 13:57:43
+| Soyuz-FG
+| N15000-071
+| [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+| {{Success}}
+| [[Soyuz MS-15]]
+| Crewed flight with 3 cosmonauts <br /> ISS [[Expedition 61]]/62 <br /> Last flight of Soyuz-FG variant, to be replaced by [[Soyuz-2]] for future crewed missions.
+
+|}
+
+== See also ==
+[[File:Soyuz TMA-13 arrives at Baikonur Cosmodrome launch pad.jpg|thumb|right|250px|The [[Soyuz TMA-13]] spacecraft arrives at the launch pad at the [[Baikonur Cosmodrome]] in [[Kazakhstan]] 10 October 2008.]]
+* [[Soyuz (spacecraft)]]
+* [[Soyuz programme]]
+* [[Russian Federal Space Agency]]
+* [[Starsem]]
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+*{{cite web|url=http://planet4589.org/space/log/launchlog.txt|title=Launch Log|first=Jonathan|last=McDowell|work=Jonathan's Space Page|access-date=28 March 2013}}
+*{{cite web|url=http://planet4589.org/space/log/satcat.txt|title=Satellite Catalog|first=Jonathan|last=McDowell|work=Jonathan's Space Page|access-date=28 March 2013}}
+{{reflist}}
+
+== External links ==
+{{Commons category|Soyuz-FG}}
+* [https://web.archive.org/web/20120117100101/http://www.roscosmos.ru/main.php?id=17&oid=32 Russian Federal Space Agency about Soyuz-FG] {{in lang|ru}}
+* [http://en.samspace.ru/products/launch_vehicles/rn_soyuz_fg/ LV's manufacturer TsSKB-Progress about Soyuz-FG]
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+{{R-7 rockets}}
+
+[[Category:Soyuz programme]]
+[[Category:R-7 (rocket family)]]
+[[Category:Space launch vehicles of Russia]]
+[[Category:Vehicles introduced in 2001]]

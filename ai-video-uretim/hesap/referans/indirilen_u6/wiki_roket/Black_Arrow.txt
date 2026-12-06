@@ -1,0 +1,198 @@
+{{short description|British satellite carrier rocket developed during the 1960s}}
+{{Other uses}}
+{{Use dmy dates|date=February 2017}}
+{{Infobox rocket
+|image = Black Arrow.jpg
+|caption = A mockup of the Black Arrow in the [[rocket garden|rocket park]] at Woomera.
+|name = Black Arrow
+|function = [[launch vehicle|Carrier rocket]]
+|manufacturer = {{plainlist|
+* [[Royal Aircraft Establishment]]
+* [[Westland Aircraft]]}}
+|country-origin= United Kingdom
+|height = {{convert|13|m}}<ref name="EA"/>
+|diameter ={{convert|2|m}}<ref name="Hill 2006 gen"/>
+|mass = {{convert|18130|kg}}<ref name="EA"/>
+|stages = 3
+|capacities =
+ {{Infobox Rocket/Payload|location=[[Low Earth orbit|LEO]]{{No orbit for payload inline|date=September 2020}}|altitude={{cvt|220|km}}|kilos={{convert|135|kg}}<ref name="Hill 2006 gen"/>}}
+ {{Infobox Rocket/Payload|location=LEO{{No orbit for payload inline|date=September 2020}}|altitude={{cvt|500|km}}|kilos={{convert|102|kg}}<ref name="Hill 2006 gen"/>}}
+|status = Retired
+|sites = [[Woomera Prohibited Area|Woomera]] [[Woomera Launch Area 5|LA-5B]]
+|launches = 2 (+2 suborbital)
+|success = 1 (+1 suborbital)
+|fail = 1 (+1 suborbital)
+|first= 27 June 1969<ref name="EA"/>
+|last= 28 October 1971<ref name="EA"/>
+|stagedata =
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  First
+  |engines    =  [[Gamma (Rocket engine)|Gamma 8]]
+  |thrust     =  {{convert|256.4|kN}}
+  |SI         =  {{convert|265|isp}}
+  |burntime   =  131 seconds
+  |fuel       =  [[RP-1]]/[[High Test Peroxide|HTP]]
+  }}{{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  Second
+  |engines    =  [[Gamma (Rocket engine)|Gamma 2]]
+  |thrust     =  {{convert|68.2|kN}}
+  |SI         =  {{convert|265|isp}}
+  |burntime   =  116 seconds
+  |fuel       =  RP-1/HTP
+  }}{{Infobox Rocket/Stage
+  |type       =  stage
+  |name       =  [[Waxwing (Rocket motor)|Waxwing]]
+  |stageno    =  Third
+  |engines    =  1 [[Solid-fuel rocket|solid]]
+  |thrust     =  {{convert|27.3|kN}}
+  |SI         =  {{convert|278|isp}}
+  |burntime   =  55 seconds
+  |fuel       =  Solid
+  }}
+}}
+<section begin=BA-rocketry/>
+'''Black Arrow''', officially capitalised '''BLACK ARROW''',<ref name="Gibson">Gibson and Buttler 2007, {{page needed|date=November 2023}}.</ref> was a British [[Liquid-propellant rocket|liquid-fuelled]] [[Multistage rocket|three-stage]] [[expendable launch system]]. In 1971 Black Arrow's fourth final flight placed the [[Prospero X-3|Prospero]] satellite into [[low Earth orbit]], the first and only successful orbital launch conducted by the United Kingdom. 
+
+Black Arrow originated from studies by the [[Royal Aircraft Establishment]] for carrier rockets based on the earlier [[Black Knight (rocket)|Black Knight]] rocket;<noinclude><ref name="Millard"/></noinclude> the project was authorised by the British government in late 1964. Development of Black Arrow was largely performed by the prime contractor, the British aerospace company [[Saunders-Roe]], and later undertaken by [[Westland Aircraft]] as the result of a merger. Both the first and second stage engines were produced by [[Bristol Siddeley]] at their factory in [[Ansty, Warwickshire|Ansty]], [[Warwickshire]]. Assembly of the first and second stages was carried out at [[Cowes|East Cowes]] on the [[Isle of Wight]]. Once manufactured, each Black Arrow vehicle was transported by ship to Australia prior to being launched from the [[RAAF Woomera Range Complex]].
+
+Black Arrow was a three-stage rocket, fuelled by [[RP-1]] [[kerosene|paraffin (kerosene)]] and [[high-test peroxide]], a concentrated form of [[hydrogen peroxide]] (85% hydrogen peroxide + 15% water).<noinclude><ref name="timeshift"/></noinclude> While the first two stages featured [[thrust vectoring]] to provide attitude control,<ref name="Millard"/> the third stage did not have an attitude control system, and instead relied upon [[spin stabilization]] along with a [[reaction control system]]. The first stage was designed to be compatible with [[Blue Streak (missile)|Blue Streak]], as well as to be interchangeable with [[Europa (rocket)#Second stage|Coralie]].<ref name="Hill 2006 131"/> Furthermore, several derivatives of Black Arrow were proposed to provide for increased payload capacity.
+
+A total of four launches of Black Arrow were performed between 1969 and 1971, the first two being demonstration flights to prove the launcher's capabilities. While the first and third flights were failures, the second and fourth flights were successful.<noinclude><ref name="Hill 2006 gen"/></noinclude> After Prospero's launch, British officials decided to discontinue the programme in favour of using American [[Scout (rocket family)|Scout rockets]] instead, the [[Ministry of Defence (United Kingdom)|Ministry of Defence]] having calculated this option to be cheaper than continuing with Black Arrow.<noinclude><ref name="cancellation"/></noinclude><section end=BA-rocketry/> The final Black Arrow to be completed, which never flew, has been preserved intact at the [[Science Museum, London]], along with the flight spare for the Prospero satellite.
+
+==Development==
+Black Arrow originated from a Royal Aircraft Establishment proposal for a rocket capable of placing a {{convert|317|lb|adj=on}} payload into [[low Earth orbit]],{{No orbit for payload inline|date=September 2020}} in order to test systems designed for larger spacecraft.<ref name="Hill 2006 188">Hill 2006, p. 188.</ref> In the autumn of 1964, the programme was authorised by [[Conservative Party (UK)|Conservative]] [[Ministry of Aviation|Aviation Minister]] [[Julian Amery, Baron Amery of Lustleigh|Julian Amery]].<ref name="Hill 2006 227">Hill 2006, p. 227.</ref> Then, following a [[1964 United Kingdom general election|general election]] in October, the incoming [[Labour Party (UK)|Labour]] government put the project on hold to reduce expenditure.<ref name="F4">{{cite web |url = http://www.fathom.com/course/21701717/session4.html |title = Session 4 |work = Black Arrow: British Rocket Science and the Cold War |publisher = Science Museum |access-date = 9 March 2009 |archive-url = https://web.archive.org/web/20071025154109/http://www.fathom.com/course/21701717/session4.html |archive-date = 25 October 2007 |url-status = dead |df = dmy-all}}</ref> Following another [[1966 United Kingdom general election|election]], the British government approved the continuation of the programme with several modifications, including the reduction of the test programme from five to three launches. The maiden launch was set for 1968.<ref name="F5">{{cite web |url = http://www.fathom.com/course/21701717/session5.html |title = Session 5 |work = Black Arrow: British Rocket Science and the Cold War |publisher = Science Museum |access-date = 9 March 2009 |archive-url = https://web.archive.org/web/20070607170555/http://www.fathom.com/course/21701717/session5.html |archive-date = 7 June 2007 |url-status = dead}}</ref><ref name = "harvey 84">Harvey 2003, p. 84.</ref>
+
+Initial development was conducted by the British aerospace manufacturer [[Saunders-Roe]], which merged into [[Westland Aircraft]] in 1964.<ref name="Hill 2006 22193">Hill 2006, pp. 22, 193.</ref> Westland was subsequently the prime contractor for the Black Arrow, and assembled the first and second stages at [[Cowes|East Cowes]] on the [[Isle of Wight]], later testing the rockets from the 1950s up until the rocket launch on 28 October 1971.<ref>{{Cite web |title = VIDEO Isle of Wight marks 50 years since historic space race rocket programme |url = https://www.countypress.co.uk/news/19678759.video-isle-wight-black-arrow-50-years-satellite-launch/ |access-date = 21 February 2022 |website = Isle of Wight County Press |date = 28 October 2021 |language = en-gb}}</ref> The British powerplant specialist [[Bristol Siddeley]] produced the first and second stage engines at a factory in [[Ansty, Warwickshire]].<ref name="Hill 2006 2930">Hill 2006, pp. 29-30.</ref> The engines were test fired at the factory before being shipped to the Isle of Wight, where they were integrated into the rocket and the first stage engines were fired again at [[High Down (Isle of Wight)|High Down]].<ref name="HighDown">{{cite web |url = http://www.hengistbury-head.co.uk/highdown.htm |title = High Down, Isle of Wight |last = Rees |first = Bill |publisher = Hengistbury Head: An Introduction |access-date = 9 March 2009 |url-status=dead|archive-url=https://web.archive.org/web/20090724121138/http://www.hengistbury-head.co.uk/highdown.htm |archive-date = 24 July 2009 |df = dmy-all}}</ref> [[Bristol Aerojet]] produced the third stage in [[Somerset]], while the [[Explosives Research and Development Establishment]] produced its [[solid-fuel rocket|solid propellant]] in [[Waltham Abbey (town)|Waltham Abbey]], [[Essex]].<ref name="Millard"/> The [[Rocket Propulsion Establishment]], based in [[Westcott, Buckinghamshire]], was responsible for the design and integration of the stage.<ref name="Millard">Millard 2001, {{page needed|date=November 2023}}.</ref><ref name = "harvey 20">Harvey 2003, p. 20.</ref>
+
+The majority of the technology and systems used on Black Arrow had already been developed or flight-proven on the [[Black Knight (rocket)|Black Knight]] rocket, or the [[Blue Steel missile]].<ref name="Millard"/> Black Arrow was designed to reuse as much technology from the earlier programmes as possible in order to reduce costs, and simplify the development process.<ref name = "harvey 37">Harvey 2003, p. 37.</ref> Many senior staff of the Black Knight programme transferred directly to Black Arrow, including the Chief Missile Scientist [[Roy Dommett]], the Chief Design Engineer [[Ray Wheeler]], and the Deputy Chief Engineer John Underwood.<ref>{{cite episode |series = [[The One Show]] |station = [[BBC One]] |airdate = 5 August 2009 |minutes = 17}}</ref> Despite this effort, the programme encountered more difficulties and greater costs than had originally been anticipated.<ref name="Hill 2006 213">Hill 2006, p. 213.</ref> This outcome was in no small part due to the austere budget of £3 million per year.<ref name = "harvey 84">Harvey 2003, p. 84.</ref><ref name = "Hill 2006 52">Hill 2006, p. 52.</ref>
+
+The name ''Black Arrow'' came from the [[Ministry of Supply]] policy of assigning designations consisting of a colour and a noun, unofficially known as [[List of Rainbow Codes|Rainbow Codes]], to research programmes conducted by the [[British Armed Forces|Armed Forces]].<ref name="Gibson"/><ref name="Hill 2006 16">Hill 2006, p. 16.</ref> Despite this naming convention, the programme was officially a civilian venture.<ref name="Hill 2006 16197">Hill 2006, pp. 16, 197.</ref> It was unofficially nicknamed the "Lipstick Rocket", as the fairing, which was painted bright red for visibility, made the rocket resemble a tube of [[lipstick]].<ref>{{cite web |last1 = Shillito |first1 = Paul |title = Black Arrow : The Lipstick Rocket – A Very British Space Program |url = https://curious-droid.com/323/black-arrow-lipstick-rocket-british-space-program/ |website = Curious Droid |access-date = 14 June 2023 |date = 8 October 2017}}</ref>
+
+==Vehicle==
+[[File:BlackArrowCR3.svg|alt=|left|thumb|428x428px|Cutaway diagram, showing the positions of fuel and oxidiser tanks, engines, and the third stage inside the fairing.]]
+Black Arrow was a relatively compact launch vehicle, being particularly slender as well as possibly being the shortest rocket ever to place a satellite into orbit.<ref name = "harvey 86"/> The first and second stages of the Black Arrow were fuelled by RP-1 paraffin (kerosene), burnt using high test peroxide as an [[Oxidizing agent|oxidiser]].<ref name="timeshift"/><ref name = "harvey 846">Harvey 2003, pp. 84-86.</ref> Due to the optimum mixture ratio being about 7, a larger oxidiser tank was required compared to many contemporary launch systems.<ref name="EA-Prop">{{cite web |url = http://www.astronautix.com/props/h2oosene.htm |title = H2O2/Kerosene |last = Wade |first = Mark |publisher = Encyclopedia Astronautica |access-date = 29 July 2009 |url-status = dead |archive-url = https://web.archive.org/web/20091022131131/http://www.astronautix.com/props/h2oosene.htm |archive-date = 22 October 2009 |df = dmy-all}}</ref> The oxidiser tanks were located below the fuel tanks, following the practice of putting the more dense propellant at the top in order move the [[Center of mass|centre of gravity]] higher and make the rocket more stable, when in flight,<ref>{{Cite web |url = https://www.grc.nasa.gov/www/k-12/rocket/rktstab.html |title = Rocket Stability |website = www.grc.nasa.gov}}</ref> and thus easier to control.<ref name="Millard"/> This arrangement had been pioneered by Germany and the United States, whereas the [[Soviet Union]] had placed oxidiser tanks above fuel tanks, making it easier to fill the lower tank first.<ref name="Soyuz">{{cite web |url = http://www.astronautix.com/lvs/soyuz.htm |title = Soyuz |last = Wade |first = Mark |publisher = Encyclopedia Astronautica |access-date = 29 July 2009 |url-status = dead |archive-url = https://web.archive.org/web/20100107163113/http://astronautix.com/lvs/soyuz.htm |archive-date = 7 January 2010 }}</ref>
+
+[[Thrust vectoring]] was used to provide attitude control on the first two stages.<ref name="Millard"/> The eight first stage [[combustion chamber]]s were arranged in pairs which could [[gimbal]] either way along one axis.<ref name="Millard"/> Two of the pairs were arranged perpendicular to the other two, and when all four pairs were used together, they provided [[flight dynamics|roll, pitch, and yaw]] control.<ref name="Millard"/> The second stage had two combustion chambers, which could gimbal along two axes, providing the same level of control. During a [[coast phase]] after second stage cut-off, the rocket was controlled by a [[reaction control system]].<ref name="Millard"/> The third stage did not have an attitude control system, and was instead [[spin stabilization|spin-stabilised]].<ref name="Hill 2006 gen">Hill 2006, {{page needed|date=November 2023}}.</ref> The guidance system used was derived from that of the cancelled [[BAC TSR-2]] [[bomber]].<ref name = "harvey 86">Harvey 2003, p. 86.</ref>
+
+The first stage was powered by a single [[Bristol Siddeley Gamma|Gamma 8]] engine, which burned for 127 seconds.<ref name="Hill 2006 gen"/> The Gamma 8 was an eight-chamber engine, derived from the Gamma 301 engine used on the Black Knight.<ref name="Hill 2006 38">Hill 2006, p. 38.</ref> It was {{convert|6.9|m}} long, and had a diameter of {{convert|2|m}}, the same diameter as the French [[Europa (rocket)#Second stage|Coralie]].<ref name="Hill 2006 gen"/> Coralie was used as the second stage of the [[Europa (rocket)|Europa]] rocket. Black Arrow had the same diameter as Coralie to make it compatible with [[Blue Streak (missile)|Blue Streak]], which was used as the first stage of Europa.<ref name="Hill 2006 131"/> This would have allowed Black Arrow's payload capacity to have been increased, and would also have allowed Britain to use the first stage of Black Arrow as a backup to the Coralie.<ref name="UKSpace-diagram">{{cite web |url = http://spaceuk.org/ba/ba_dimensions.htm |title = BA Sectional |publisher = Space UK |first = C. N. |last = Hill |access-date = 8 March 2009 |archive-url = https://web.archive.org/web/20080102003534/http://www.spaceuk.org/ba/ba_dimensions.htm |archive-date = 2 January 2008 |url-status = usurped}}</ref> For this reason, all dimensions in the original specification were given in [[imperial units]] except the first stage diameter, which was given in [[metric units]].<ref name="Hill 2006 131">Hill 2006, p. 131.</ref>
+
+The first and second stages were connected by an [[interstage]] structure containing four [[Siskin IB]] [[separation motor|separation]] and [[ullage motor]]s, which separated and ignited seven seconds after the first stage had cut off.<ref name="Millard"/><ref name="SpaceUK-Solids">{{cite web |url = http://www.spaceuk.org/solids/solidsdata.htm |archive-url = https://web.archive.org/web/20050118023453/http://www.spaceuk.org/solids/solidsdata.htm |url-status = usurped |archive-date = 18 January 2005 |title = Solid Fuel Motors |last = Hill |first = C. N |publisher = Space UK |access-date = 29 July 2009}}</ref> The interstage separated from the second stage six seconds later. The second stage, which was {{convert|2.9|m}} long and measured {{convert|1.37|m}} in diameter, was powered by a two-chamber Gamma 2 engine<ref>{{cite web |url = http://www.flightglobal.com/airspace/photos/missilespacesystemscutaways/royal-aircraft-establishment-black-arrow-cutaway-9670.aspx |title = Gamma 2 Engine |work = Royal Aircraft Establishment Black Arrow Cutaway |publisher = Airspace |access-date = 4 March 2009 |archive-url = https://web.archive.org/web/20090131170506/http://www.flightglobal.com/airspace/photos/missilespacesystemscutaways/royal-aircraft-establishment-black-arrow-cutaway-9670.aspx |url-status = live |archive-date = 31 January 2009}}</ref> which ignited shortly after the separation motors, and continued to burn for 123 seconds.<ref name="Hill 2006 gen"/> Three minutes after launch, during the second stage burn, the [[payload fairing]] separated.<ref name="Hill 2006 gen"/>
+
+[[File:Black Arrow 2.jpg|thumb|left|The first two stages and open payload fairing of R4 on display at the [[Science Museum, London|Science Museum]] in London]]
+About 257 seconds into the flight, the second stage cut off, and the rocket entered a coast phase to [[apsis|apogee]].<ref name="Hill 2006 gen"/> Immediately after cut-off, the second stage attitude control system was pressurised. During the coast the correct orientation for third stage separation was maintained by means of the attitude control system.<ref name="Hill 2006 gen"/> Towards the end of the coast period, the third stage was spun up to a rate of 3&nbsp;hertz (180&nbsp;rpm) by means of six [[Imp (rocket engine)|Imp]] rockets.<ref name="Hill 2006 gen"/> Five seconds later, the third stage separated,<ref name="Millard"/> and following ten more seconds of coasting, it ignited. The third stage was a [[Waxwing (Rocket motor)|Waxwing]] solid rocket motor, which burned for 55 seconds.<ref name="Hill 2006 gen"/>
+
+Just over a minute after the third stage had burned out, the payload was released, and [[gas generator]]s were used to push the spacecraft and spent upper stage apart.<ref name="Hill 2006 gen"/> The delay between burnout and separation was intended to reduce the risk of [[recontact]] between the upper stage and payload due to residual thrust. However, following spacecraft separation on the R3 launch, the upper stage collided with the Prospero satellite,<ref name="Hill 2006 gen"/> damaging one of the spacecraft's communications antennae.<ref name="Parkin">{{cite journal |title = The performance of Black Arrow in the launch of the Prospero satellite |journal = Journal of the British Interplanetary Society |volume = 28 |pages = 263 |last = Parkin |first = L. W. |date = April 1975 |bibcode = 1975JBIS...28..263P}}</ref> Despite this, the spacecraft was still able to complete its mission successfully.<ref name="Parkin"/> On the R3 launch, the ascent took {{convert|710|s}} from liftoff to spacecraft separation.<ref name="Hill 2006 gen"/>
+
+Although none were ever built, several derivatives of Black Arrow were also proposed, typically focused upon increasing its payload capacity.<ref name="Hill 2006 189">Hill 2006, p. 189.</ref> In its standard configuration, Black Arrow was not capable of launching some contemporary satellites up to a sufficient altitude to achieve [[geostationary orbit]].<ref name="Hill 2006 127193">Hill 2006, pp. 127, 202.</ref> Accordingly, one proposal was to add eight Raven solid rocket motors from the [[Skylark (rocket)|Skylark]] programme to the first stage as [[booster rocket]]s.<ref name="Millard"/> Another suggestion was to mount the entire rocket atop a Blue Streak missile,<ref name="Hill 2006 1312232">Hill 2006, pp. 131-132, 232.</ref><ref name = "harvey 38">Harvey 2003, p. 38.</ref> while a third proposal involved replacing the Gamma engines with the more powerful [[Larch (rocket engine)|Larch]].<ref name="Millard"/>
+
+==Launches==
+[[File:Black Arrow.svg|right|thumb|80px|The colour scheme used on all flights except R0, with stripes on the first stage for determining roll angle, and a coloured fairing to increase visibility.]]
+Four Black Arrows were launched between 1969 and 1971.<ref name = "harvey 8689">Harvey 2003, pp. 86-89.</ref> The first two launches were demonstration flights, with [[Battleship (rocketry)|battleship third stages]] and a [[Boilerplate (spaceflight)|boilerplate payload]]. On the maiden flight, an electrical fault caused a pair of first stage combustion chambers to pivot back and forth.<ref>Harland and Lorenz 2006, pp. 97-98.</ref> Before it cleared the launch pad, the rocket was rolling erratically, and about a minute later it began to disintegrate. After the first stage engine failed, and the rocket began to fall back to earth, it was destroyed by [[range safety]].<ref name="Once">{{cite video |people = Stracy, Mathew; Myerscough, Joe |title = Once We Had A Rocket |url = http://www.space.co.uk/DataBank/VideoGallery/OnceWeHadARocket/tabid/682/Default.aspx |archive-url = https://web.archive.org/web/20090214021223/http://space.co.uk/DataBank/VideoGallery/OnceWeHadARocket/tabid/682/Default.aspx |url-status = dead |archive-date = 14 February 2009 |format = flv |medium = Documentary |publisher = Space.co.uk |access-date = 9 March 2009}}</ref><ref name = "harvey 867">Harvey 2003, pp. 86-87.</ref> This initial failure was a considerable blow to the programme, particularly as there were insufficient financial reserves to accommodate a second unsuccessful launch. The second Black Arrow vehicle was returned to Britain for inspection and fixes ahead of the next launch.<ref name = "harvey 87">Harvey 2003, p. 87.</ref>
+
+The second launch, performed on 4 March 1970, was entirely successful.<ref name = "harvey 87"/> On 2 September 1970, the third launch of the Black Arrow took place; it was the first all-up launch as well as Britain's first attempt to launch a satellite. This launch failed due to a leak in the second stage oxidiser pressurisation system, which caused it to cut out early. The third stage fired, but the rocket did not reach orbit, and [[atmospheric re-entry|re-entered]] over the [[Gulf of Carpentaria]].<ref name="UKSpace">{{cite web |url = http://www.spaceuk.org/ba/ba.htm |title = Black Arrow |publisher = SpaceUK |first = C. N. |last = Hill |access-date = 9 March 2009 |archive-url = https://web.archive.org/web/20071225203224/http://www.spaceuk.org/ba/ba.htm |archive-date = 25 December 2007 |url-status = usurped}}</ref> An extensive programme review was conducted in the aftermath of the third launch, which determined that Black Arrow's design had no fundamental flaws and that only minor modifications were required.<ref name = "harvey 88"/>
+
+The fourth launch, performed on 28 October 1971, successfully orbited the [[Prospero X-3|Prospero]] (before the R2 mission, it was named Puck) satellite, making the United Kingdom the [[Timeline of first orbital launches by country|sixth nation]] to place a satellite into orbit by means of an indigenously developed carrier rocket. The satellite, also known as X-3, was named Prospero after the character [[Prospero]] in [[William Shakespeare|Shakespeare's]] ''[[The Tempest]]''. The name was chosen as a reference to events in the play, in which Prospero, a sorcerer, gives up his powers.<ref>{{cite web |url = http://www.geocities.com/CapeCanaveral/Launchpad/6133/blackarrow.html |title = Black Arrow |first = Stephen |last = O'Brien |publisher = Britain in Space |access-date = 9 March 2009 |archive-url = https://web.archive.org/web/20090829225449/http://geocities.com/CapeCanaveral/Launchpad/6133/blackarrow.html |archive-date = 29 August 2009 |url-status = dead }}</ref> Prior to the cancellation of the Black Arrow programme, the satellite was to be named after [[Puck (Shakespeare)|Puck]] from ''[[A Midsummer Night's Dream]]''.<ref name="timeshift">{{cite episode |title = British Space Race |series = Timeshift |network = [[BBC]] |station = [[BBC Four]]}}</ref>
+
+All four launches were conducted from [[Woomera Launch Area 5|Launch Area 5B]] at the [[RAAF Woomera Range Complex]] in Australia, which had previously been used as a test site for the [[Black Knight (rocket)|Black Knight rocket]].<ref name="Hill 2006 13">Hill 2006, p. 13.</ref> During the development programme, launch sites in [[Barbados]], [[Uist]], and [[Norfolk]] were also considered. The launch sites at Uist and Norfolk were rejected because the former was too remote, while there was a risk that a rocket launched from the latter might drop spent stages on an [[oil platform|oil rig]] in the [[North Sea]].<ref name = "harvey 86"/><ref>{{cite web |url = http://www.spaceuk.org/ba/northsea.htm |title = North Sea |work = Black Arrow |publisher = SpaceUK |first = C. N. |last = Hill |access-date = 9 March 2009 |archive-url = https://web.archive.org/web/20071223093306/http://www.spaceuk.org/ba/northsea.htm |archive-date = 23 December 2007 |url-status = usurped}}</ref>
+
+{| class="wikitable"
+![[Serial number]]
+!Launch date/time (GMT)
+!Payload
+!Outcome
+!Remarks
+|-
+|R0
+|28 June 1969, 22:58<ref name="EA">{{cite web |url = http://www.astronautix.com/lvs/blaarrow.htm |title = Black Arrow |first = Mark |last = Wade |publisher = Encyclopedia Astronautica |access-date = 9 March 2009 |archive-url = https://web.archive.org/web/20071206111804/http://www.astronautix.com/lvs/blaarrow.htm |archive-date = 6 December 2007 |url-status = dead |df = dmy-all}}</ref>
+|None
+|{{Failure}}
+|Suborbital test of first and second stages, thrust vectoring failed<ref name="Once"/>
+|-
+|R1
+|4 March 1970, 21:15<ref name="EA"/>
+|None
+|{{Success}}
+|Suborbital test of first and second stages
+|-
+|R2
+|2 September 1970, 00:34<ref name="EA"/>
+|[[Orba X-2|Orba]]<ref name="EA"/>
+|{{Failure}}
+|Second stage failed to pressurise
+|-
+|R3
+|28 October 1971, 04:09<ref name="UN-reg">{{cite web |url = http://www.unoosa.org/oosa/download.do?file_uid=886 |title = Information Furnished in Conformity with General Assembly Resolution 1721 B (XVI) by States Launching Objects into Orbit or Beyond |last = Crowe |first = C. T. |date = 5 November 1971 |work = Committee on the Peaceful Uses of Outer Space |publisher = [[United Nations]] |access-date = 14 March 2009 |format = pdf |url-status = dead |archive-url = https://web.archive.org/web/20110928115825/http://www.unoosa.org/oosa/download.do?file_uid=886 |archive-date = 28 September 2011 |df = dmy-all}}</ref>
+|[[Prospero X-3|Prospero]]<ref name="UN-reg"/>
+|{{Success}}
+|Successfully reached Earth orbit
+|-
+|R4
+|colspan=3 align=center|Not launched
+|Preserved at the [[Science Museum (London)|Science Museum]] in [[London]]<ref name="Millard"/>
+|}
+
+==Cancellation==
+[[File:Black Arrow satellite deployment 2020.jpg|thumb|left|Black Arrow R4 on display in the Science Museum, with the stages and fairing separated, and the flight spare of the Prospero satellite]]
+The [[Department of Trade and Industry (United Kingdom)|Minister of State for Trade and Industry]], [[Frederick Corfield]], announced the cancellation of the Black Arrow project in the [[House of Commons of the United Kingdom|House of Commons]] on 29 July 1971.<ref name="Hill 2006 14">Hill 2006, p. 14.</ref><ref name = "harvey 88">Harvey 2003, p. 88.</ref> Britain would instead focus its space activities on building satellites and rely on foreign launch vehicles.<ref name = "harvey 912">Harvey 2003, pp. 90-91.</ref> As the R3 rocket had already been shipped to the launch site, the second stage having arrived three days earlier, permission was given for it to be launched.<ref name="Hill 2006 gen"/>
+
+The programme was cancelled on economic grounds, as the Ministry of Defence decided that it would be cheaper to use the American Scout rocket, which had a similar payload capacity, for future launches.<ref name="cancellation">{{cite web |url = http://www.spaceuk.org/ba/blackarrowcancellation.htm |title = Black Arrow Cancellation |publisher = Space UK |first = C. N. |last = Hill |access-date = 29 March 2009 |archive-url = https://web.archive.org/web/20090607023215/http://spaceuk.org/ba/blackarrowcancellation.htm |url-status = usurped |archive-date = 7 June 2009}}</ref><ref name = "harvey 90">Harvey 2003, p. 90.</ref><ref name = "Hill 2006 340">Hill 2006, p. 340.</ref> Prior to the cancellation of Black Arrow, [[NASA]] had offered to launch British payloads for free; however, this offer was withdrawn following the decision to cancel Black Arrow.<ref name="Hill 2006 gen"/>
+
+The final Black Arrow to be completed was R4, which did not fly, and is preserved in the Science Museum, London, along with the flight spare for the ''Prospero'' satellite.<ref name="exhibit">{{cite web |title = Black Arrow R4 launch vehicle, 1971 |url = https://collection.sciencemuseumgroup.org.uk/objects/co8065340/black-arrow-r4-launch-vehicle-1971-rockets-satellite-launchers-launch-vehicles |publisher = Science Museum |access-date = 5 May 2020 |df = dmy-all}}</ref><ref name = "harvey 89">Harvey 2003, p. 89.</ref> A replica of the Black Arrow rocket stands in the [[Rocket garden|Rocket Park]] at Woomera. In addition, the remains of the first stage of Black Arrow R3 were recovered from the [[Anna Creek station|Anna Creek cattle station]] and were displayed in the [[William Creek, South Australia|William Creek]] Memorial Park.<ref>{{cite web |url = http://www.geocities.com/CapeCanaveral/Launchpad/6133/archive.html |title = Image Archive |first = Stephen |last = O'Brien |publisher = Britain in Space |access-date = 9 March 2009 |archive-url = https://web.archive.org/web/20050812010724/http://www.geocities.com/CapeCanaveral/Launchpad/6133/archive.html |archive-date = 12 August 2005}}</ref> Due to weather and vandalism related damage, the first stage was returned to the United Kingdom in an initiative led by [[Skyrora]] to preserve the artefact.<ref>{{cite news |url = https://www.bbc.co.uk/news/uk-scotland-46938858 |title = Black Arrow: UK space rocket returns home from Australia |publisher = [[BBC News]] |date = 21 January 2019 |access-date = 21 January 2019}}</ref> It was displayed in [[Penicuik]], Scotland, in early 2019; as of Spring 2024, the rocket is on loan to the [[Farnborough Air Sciences Trust]] Museum.<ref>{{cite web |url = https://www.skyrora.com/post/the-history-of-the-uk-black-arrow-rocket-programme |title = The History of the UK's Black Arrow Rocket Programme |work = [[Skyrora]] |date = 26 May 2021 |access-date = 19 July 2021}}</ref><ref name=":0">{{cite web |last1=Burks |first1=Ethan |title=Black Arrow - How a Country Loses Orbital Rocketry Capability |url=http://libarchstor2.uah.edu/digitalcollections/exhibits/show/uah-in-london/black-arrow-orbital-capability |website=UAH Archives, Special Collections, & Digital Initiatives |access-date=20 January 2025}}</ref>
+
+[[File:Black Arrow R3 Stage 1.JPG|thumb|right|The first stage of Black Arrow R3, on display at William Creek following its return to Earth]]
+The launch facilities at Woomera were demolished within a year of the final flight,<ref name="Millard"/> and half of the engineers who had worked on the programme were laid off.<ref name="Once"/> The [[X-4 satellite]], which had been manifested for launch by Black Arrow R4, was eventually launched on 9 March 1974, by an American Scout D-1 rocket flying from [[Vandenberg AFB Space Launch Complex 5|Space Launch Complex 5]] at the [[Vandenberg Air Force Base]] in [[California]].<ref>{{cite web |url = http://www.astronautix.com/lvs/scout.htm |title = Scout |first = Mark |last = Wade |publisher = Encyclopedia Astronautica |access-date = 9 March 2008 |archive-url = https://web.archive.org/web/20090427095747/http://astronautix.com/lvs/scout.htm |url-status = dead |archive-date = 27 April 2009}}</ref>
+
+As of 2024, the United Kingdom is the only country to have successfully developed and then abandoned a satellite launch capability.<ref name="BBC News">{{cite web |url = https://news.bbc.co.uk/1/hi/magazine/3388535.stm |work = Magazine |publisher = BBC News Online |title = Britain's first space pioneers |first = Brian |last = Wheeler |date = 12 January 2004 |access-date = 9 March 2009 |archive-url = https://web.archive.org/web/20071012134226/http://news.bbc.co.uk/1/hi/magazine/3388535.stm |archive-date = 12 October 2007 |url-status = live}}</ref><ref name=":0" /> All other countries that have developed such a capability have retained it either through their own space programme or, in the case of France, through its involvement in the [[Ariane (rocket family)|Ariane]] programme.<ref name="BBC News"/> However, a second British launch vehicle, the [[Skyrora]], is currently under development.<ref>{{cite web |title=Skyrora XL Rocket|url = https://skyrora.com/product/skyrora-xl/|work = [[Skyrora]] |date = 2025 |access-date = 22 February 2025}}</ref>
+
+{{clear|right}}
+
+==See also==
+{{Portal|Rocketry|Spaceflight}}
+{{Commons category|Black Arrow}}
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+* [[Ariel 1]]
+* [[British National Space Centre]]
+* [[Diamant]]
+* [[Juno I]]
+* [[Lambda (rocket family)]]
+* [[Satellite Launch Vehicle]]
+* [[Sputnik (rocket)]]
+* [[Black Knight (rocket)|Black Knight]]
+
+==References==
+===Citations===
+{{Reflist|colwidth=30em}}
+
+===Bibliography===
+* {{cite book |last1 = Gibson |first1 = Chris |last2 = Buttler |first2 = Tony |title = British Secret Projects: Hypersonics, Ramjets & Missiles |publisher = Midland Publishing |location = England |year = 2007 |edition = 2007 |isbn= 9 78-1-85780-258-0}}
+* {{cite book |last1 = Harland |first1 = David M. |last2 = Lorenz |first2 = Ralph D. |title = Space Systems Failures |editor1 = Mason, John |editor2 = Whyte, Alex |publisher = Springer-Praxis |location = Berlin, Germany |year = 2005 |edition = 2006 |pages = 97–98|isbn = 0-387-21519-0}}
+* {{cite book |last = Harvey |first = Brian |title = Europe's Space Programme: To Ariane and Beyond |publisher = Springer |year = 2003 |isbn = 1-85233-722-2}}
+* {{cite book |last = Hill |first = C. N. |title = A Vertical Empire: The History of the UK Rocket and Space Programme, 1950–1971 |publisher = Imperial College Press |location = London |year = 2001 |edition = 2006 |chapter = Black Arrow |isbn = 1-86094-268-7}}
+* {{cite book |last = Millard |first = Douglas |title = The Black Arrow Rocket: A History of a Satellite Launch Vehicle and its Engines |publisher = Science Museum |location = London |year = 2001 |isbn = 1-900747-41-3}}
+
+==External links==
+* [http://sounds.bl.uk/View.aspx?item=021M-C1379X0035XX-0011V0.xml Listen Ray Wheeler, Chief Design Engineer, discussing Black Arrow] - part of a life story interview recorded for [http://www.bl.uk/historyofscience An Oral History of British Science] {{Webarchive|url=https://web.archive.org/web/20201106034719/http://www.bl.uk/historyofscience |date=6 November 2020 }} at the British Library
+* [[BBC Radio 4]] – [https://web.archive.org/web/20080630002451/http://www.bbc.co.uk/radio4/archivehour/pip/d97r6/ ''"The Archive Hour – Britain's Space Race"'']. 11 August 2007.
+
+{{Black Arrow}}
+{{UKColdWarProjects}}
+{{Expendable launch systems}}
+{{European launch systems}}
+{{Politics of outer space}}
+
+{{Good article}}
+
+{{Use British English|date=January 2014}}
+
+[[Category:1969 in spaceflight]]
+[[Category:1971 in spaceflight]]
+[[Category:Cold War military equipment of the United Kingdom]]
+[[Category:High-test peroxide]]
+[[Category:Saunders-Roe]]
+[[Category:Space programme of the United Kingdom]]
+[[Category:Space launch vehicles of the United Kingdom]]
+[[Category:History of science and technology in the United Kingdom]]
+[[Category:Rainbow code]]

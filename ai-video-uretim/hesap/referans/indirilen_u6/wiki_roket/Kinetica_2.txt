@@ -1,0 +1,154 @@
+{{Short description|Orbital launch vehicle by CAS Space}}
+{{Use dmy dates|date=May 2025}}
+{{Infobox rocket
+|name           = Kinetica 2
+|image          =Lijian-2 Y1 launch 02.png 
+|caption        = 
+|manufacturer   = [[CAS Space]]
+|country-origin = [[China]]
+|height         = {{cvt|53|m}}
+|diameter       = {{cvt|3.35|m}}
+|mass           ={{cvt|625|t}} 
+|stages         = 2
+|capacities     = {{Infobox rocket/payload
+  | location    = [[Low Earth orbit|LEO]]
+  | mass        = {{cvt|12000|kg}}
+}}
+{{Infobox rocket/payload
+  | location    = [[Sun-synchronous orbit|500&nbsp;km SSO]]
+  | mass        = {{cvt|8000|kg}}<ref name="AJ-SN-30032026" />
+}}
+|function       = [[Orbit]]al [[launch vehicle]]
+|sites          = [[Jiuquan Satellite Launch Center]]
+|status         = Active
+|launches       = 2
+|success        = 2
+|fail           = 0
+|partial        = 0
+|first          = 30 March 2026
+|last           = 3 November 2026
+|stagedata={{Infobox rocket/stage
+  |type         = stage
+  |stageno      = First
+  |name         = 
+  |engines      = 3 x [[YF-102 (rocket engine)|YF-102]]<ref name="AJ-SN-30032026" />
+  |thrust       = 3 x {{convert|835|kN|lbf|abbr=on}} ('''Sea level:''')
+  |fuel         = [[RP-1]]/[[LOX]]
+  }}
+
+{{Infobox rocket/stage
+  |type         = booster
+  |stageno      = 
+  |name         = 
+  |number       = 2
+  |engines      = 3 x [[YF-102 (rocket engine)|YF-102]]<ref name="AJ-SN-30032026" />
+  |thrust       = 3 x {{convert|835|kN|lbf|abbr=on}} ('''Sea level:''')
+  |fuel         = [[RP-1]]/[[LOX]]
+  }}
+
+  {{Infobox rocket/stage
+  |type         = stage
+  |stageno      = Second
+  |engines      = 1 x [[YF-102 (rocket engine)|YF-102V]]<ref name = "NSF-30032026" />
+  |thrust       = 
+  |fuel         = [[RP-1]]/[[LOX]]
+  }}
+
+}}
+'''Kinetica 2''' ({{zh|s=力箭二号|p=Lìjiàn èr hào|l=Powerful Rocket-2}}, also known as '''Lijian-2''', ''LJ-2'') is a Chinese [[Medium-lift launch vehicle|medium-lift]] [[orbit]]al [[launch vehicle]] developed by [[CAS Space]].
+
+== Design ==
+Kinetica 2 uses two [[liquid-propellant rocket]] stages. In its initial configuration, first stage propulsion uses a [[modular rocket]] design with three identical rockets strapped together side-by-side.<ref>{{Cite web|url=https://www.space.com/space-exploration/launches-spacecraft/a-new-rocket-sea-launches-and-more-chinese-company-cas-space-is-thinking-big|title=A new rocket, sea launches and more: Chinese company CAS Space is thinking big|author=Andrew Jones|date=9 October 2025|website=Space|accessdate=18 June 2026}}</ref> It is capable of lifting {{cvt|12|t}} to [[low Earth orbit]] (LEO) or {{cvt|8.0|t}} to a {{cvt|500|km}} [[Sun-synchronous orbit]] (SSO).<ref>{{cite web |title=力箭二号液体运载火箭将于2025年首飞，拟执行重要发射任务 |url=https://mp.weixin.qq.com/s?__biz=Mzg5NDA5NTY3MA==&mid=2247515731&idx=1&sn=467db33654d972be0e0486c85139c6a9&chksm=c026260af751af1c4501e46a963679ddf1adad3e394e23f7a58fb512556027be516e3520529b&cur_album_id=1937377174450126852|language=zh |publisher=[[CAS Space]] |access-date=2022-07-25}}</ref><ref name="AJ-SN-30032026" /> In plans for the first stage and booster recovery by 2027.<ref name="kinetica 2">{{Cite web |date=2024-03-29 |title=中科宇航提升火箭发射效率——航班化发射卫星渐成现实 |url=http://www.ce.cn/xwzx/gnsz/gdxw/202403/29/t20240329_38951716.shtml |access-date=2024-04-04 | website=Ce.cn}}</ref>
+
+== History ==
+CAS Space conducted ground tests for the 2-stage Kinetica 2 in 2025. Its [[maiden flight]] was conducted from the [[Jiuquan Satellite Launch Center]] (JSLC) on 30 March 2026, sending two satellites and prototype cargo vessel [[Qingzhou (spacecraft)|Qingzhou]] for the Chinese Space Station into a SSO orbit.<ref name="AJ-SN-30032026" />
+
+== Heavy variant ==
+A more powerful version of Kinetica 2 would have four (rather than two) boosters around the center core. In an IPO filing for trading on the [[Shanghai Stock Exchange]], CAS Space has indicated the first flight of the Kinetica 2 Heavy is planned for 2028.<ref>{{Cite web|url=https://finance.sina.com.cn/jjxw/2026-03-31/doc-inhswxzv9120183.shtml|title=中科宇航IPO获受理：拟募资41.8亿元加码可复用技术，全系列首飞时间表公布|date=31 March 2026|website=Finance.sina.com.cn|access-date=18 June 2026}}</ref>
+
+== Launch statistics ==
+=== Launch outcomes ===
+{{ #invoke:Chart | bar chart
+| height = 200
+| width = 600
+| stack = 2
+<!--           26  27  28  -->
+| group 1 =    0:  0:  0 <!-- failed -->
+| group 2 =    0:  0:  0 <!-- Partial fail -->
+| group 3 =    2:  0:  0 <!-- Success -->
+| group 4 =    0:  0:  0 <!-- Planned -->
+
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 2026 : 2027 : 2028
+| y tick marks = 1  <!-- adjust to avoid long decimal fractions on y axis -->
+}}
+
+== Launches ==
+{| class="wikitable"
+! Flight number
+! Serial number
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Result
+! Note
+
+|-
+!1
+|Y1
+|30 March 2026<br />11:00
+|LS-140, JSLC
+| New March 01, [[Qingzhou (spacecraft)|Qingzhou]] Spacecraft Demo Flight, TS 01
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|First Orbital Flight of Kinetica 2.
+|-
+!2
+|Y2
+|3 November 2026<br />00:15
+|LS-140, JSLC
+| [[Qianfan]] × 18 (G60 Polar Group #17)
+| [[Polar orbit|Polar]]
+|{{Success}}
+|
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[Comparison of orbital launcher families]]
+* [[Comparison of orbital launch systems]]
+* [[Expendable launch system]]
+* [[Lists of rockets]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name="AJ-SN-30032026">{{cite web
+| last = Jones
+| first = Andrew
+| url = https://spacenews.com/chinas-kinetica-2-rocket-debuts-successfully-sending-prototype-cargo-spacecraft-to-orbit/
+| title = China’s Kinetica-2 rocket debuts successfully, sending prototype cargo spacecraft to orbit
+| date = 30 March 2026
+| access-date = 30 March 2026
+| work = [[SpaceNews]]}}
+</ref>
+
+<ref name = "NSF-30032026">{{Cite web 
+| title = Re: Xinzhengcheng 01/02 & Tianshi 01 - Lijian-2 - JSLC - March 30, 2026 (11:00 UTC), Reply #63
+| url = https://forum.nasaspaceflight.com/index.php?topic=60005.msg2773578#msg2773578
+| date = 30 March 2026
+| access-date = 30 March 2026
+| website = nasaspaceflight.com}}
+</ref>
+
+}}
+
+{{Orbital launch systems}}
+{{Chinese launch systems}}
+
+[[Category:Space launch vehicles of China]]
+[[Category:Vehicles introduced in 2022]]
+[[Category:2026 in spaceflight]]

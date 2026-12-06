@@ -1,0 +1,374 @@
+{{Short description|Two-stage, air-launched rocket by Virgin Orbit}}
+{{Use American English|date=January 2019}}
+{{Use dmy dates|date=October 2019}}
+{{Infobox rocket
+| name           = LauncherOne
+| image          = [[File:LauncherOne Diagram.svg|125px]]
+| caption        = LauncherOne diagram
+| upright        = 1.0
+| manufacturer   = [[Virgin Orbit]]
+| country-origin = [[United States]]
+| pcost          = US$700 million<ref>{{cite web|last1=Dawkins|first1=David|title=Inside Virgin Orbit, Richard Branson's Small Satellite Bid To Match Musk And Bezos In The Billionaire Space Race|url=https://www.forbes.com/sites/daviddawkins/2020/09/06/inside-virgin-orbit-richard-bransons-small-satellite-bid-to-match-musk-and-bezos-in-the-billionaire-space-race/#6dffb6ee7ab9|work=Forbes|access-date=6 September 2020|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203211/https://www.forbes.com/sites/daviddawkins/2020/09/06/inside-virgin-orbit-richard-bransons-small-satellite-bid-to-match-musk-and-bezos-in-the-billionaire-space-race/#6dffb6ee7ab9|url-status=live}}</ref>
+| cpl            = US$12 million<ref name="Oberhaus"/>
+
+| height         = Approx. {{cvt|21.3|m}}<ref name=LauncherOne_guide>{{cite web|url=https://virginorbit.com/wp-content/uploads/2020/09/LauncherOne-Service-Guide-August-2020.pdf|title=Launcherone Service Guide |website=virginorbit.com|access-date=16 June 2021|archive-url=https://web.archive.org/web/20210507125828/https://virginorbit.com/wp-content/uploads/2020/09/LauncherOne-Service-Guide-August-2020.pdf|archive-date=2021-05-07}}</ref>
+| mass           = Approx. 30 tons
+| stages         = 2<ref name=LauncherOne_guide/> 
+
+| family         = [[Air launch to orbit]]
+| derivatives    = 
+| comparable     = [[Electron (rocket)|Electron]], [[Vector-H]], [[Falcon 1]], [[Pegasus (rocket)|Pegasus]]
+| sites          = {{ubli
+ | [[Mojave Air and Space Port]], California
+ | [[Newquay Airport]], United Kingdom
+}}
+
+| capacities     = {{Infobox rocket/payload
+  | location     = 500 km [[Sun-synchronous orbit|SSO]]<ref name=LauncherOne_guide/>
+  | kilos        = {{cvt|300|kg}}
+ }}
+ {{Infobox rocket/payload
+  | location     = 230 km [[Low Earth orbit|LEO]]<ref name=LauncherOne_guide/>
+  | kilos        = {{cvt|500|kg}}
+ }}
+| stagedata      = {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = First
+  | length       = 
+  | diameter     = {{cvt|1.8|m}}<ref name=specs/><ref name=LauncherOne_guide/>
+  | engines      = [[NewtonThree]] (N3)
+  | thrust       = '''Vacuum:''' {{cvt|326.8|kN}}
+  | SI           = 
+  | burntime     = Approx. 180 seconds
+  | fuel         = [[RP-1]]/[[Liquid oxygen|LOX]]
+ }}
+ {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = Second
+  | length       = 
+  | diameter     = {{cvt|1.5|m}}<ref name=specs/>
+  | engines      = [[NewtonFour]] (N4)
+  | thrust       = '''Vacuum:''' {{cvt|22.2|kN}}<ref>{{cite web|title=A New Approach to Proven Technology|url=https://virginorbit.com/technology/|publisher=Virgin Orvit|url-status=live|access-date=18 January 2021|archive-date=17 January 2021|archive-url=https://web.archive.org/web/20210117214058/https://virginorbit.com/technology/}}</ref>
+  | SI           = 
+  | burntime     = Approx. 360 seconds
+  | fuel         = [[RP-1]]/[[Liquid oxygen|LOX]]
+ }}
+| status         = Retired
+| launches       = 6
+| success        = 4
+| fail           = 2
+| first          = 25 May 2020
+| last           = 9 January 2023
+}}
+
+'''LauncherOne''' was a [[Two-stage-to-orbit|two-stage]] [[orbital launch vehicle]] developed and flown by [[Virgin Orbit]] that had operational flights from 2021 to 2023, after being in development from 2007 to 2020. It was an [[air launch to orbit|air-launched]] rocket, designed to carry [[Small satellite |smallsat]] payloads of up to {{cvt|300|kg}} into [[Sun-synchronous orbit]] (SSO),<ref name=LauncherOne_guide/> following [[air launch]] from a [[Mother ship|carrier aircraft]] at [[Altitude|high altitude]]. The rocket was carried to the [[upper atmosphere]] on a modified [[Boeing 747-400]], named ''[[Cosmic Girl (aircraft)|Cosmic Girl]]'', and released over ocean. Initial work on the program was done by [[Virgin Galactic]], another [[Virgin Group]] subsidiary, before a separate entity — [[Virgin Orbit]] — was formed in 2017 to complete development and operate the [[launch service provider]] business separately from the passenger-carrying Virgin Galactic business.
+
+The first successful flight was on 17 January 2021, which delivered a payload of 10 [[CubeSat]]s to [[low Earth orbit]] (LEO).<ref name="WaPo-Davenport"/> Three further launches successfully reached orbit. An initial test flight was unsuccessful on 25 May 2020, when the rocket failed to reach space.<ref name="SFN20200525">{{cite web |url=https://spaceflightnow.com/2020/05/25/virgin-orbits-air-launched-rocket-fails-on-first-test-flight/ |title=Virgin Orbits air-launched rocket fails on first test flight |publisher=Spaceflight Now |date=25 May 2020 |access-date=25 May 2020 |archive-date=4 February 2021 |archive-url=https://web.archive.org/web/20210204104255/https://spaceflightnow.com/2020/05/25/virgin-orbits-air-launched-rocket-fails-on-first-test-flight/ |url-status=live}}</ref> The final flight on 9 January 2023 also failed to reach orbit.
+
+LauncherOne was the first [[liquid propellant rocket |all liquid-fuelled]] air-launched orbital rocket.<ref name="Burghardt">{{cite news|url=https://www.nasaspaceflight.com/2021/01/launcherone-second-attempt-nasa-cubesats/|title=LauncherOne reaches orbit on second attempt with NASA CubeSats|author=Thomas Burghardt|publisher=NASASpaceFlight.com|date=2021-01-17|access-date=18 January 2021|archive-date=2 March 2021|archive-url=https://web.archive.org/web/20210302113243/https://www.nasaspaceflight.com/2021/01/launcherone-second-attempt-nasa-cubesats/|url-status=live}}</ref>
+
+From 2007 to 2015, Virgin had intended LauncherOne to be a somewhat smaller vehicle with a {{cvt|200|kg}} payload to low Earth orbit. In 2015, Virgin modified the vehicle design to better target their intended market, and increased the vehicle payload capacity to {{cvt|300|kg}} launched to a {{cvt|500|km}} Sun-synchronous orbit, suitable for [[CubeSat]]s and small payloads. Virgin Orbit targeted a launch price around US$12 million for the rocket.<ref name="Oberhaus">{{cite news|url=https://www.wired.com/story/virgin-orbit-just-launched-a-rocket-from-a-747/|title=Virgin Orbit Just Launched a Rocket From a 747|publisher=Wired (magazine)|author=Daniel Oberhaus|date=2021-01-17|access-date=2021-01-17|archive-date=19 January 2021|archive-url=https://web.archive.org/web/20210119120850/https://www.wired.com/story/virgin-orbit-just-launched-a-rocket-from-a-747/|url-status=live}}</ref>
+
+With Virgin Orbit shutting down all operations after bankruptcy in 2023, the vehicle is unlikely to see additional launches.<ref>{{Cite web |last=Sheetz |first=Michael |date=2023-05-23 |title=Virgin Orbit sells assets in bankruptcy auction to Rocket Lab, Stratolaunch and Vast's Launcher |url=https://www.cnbc.com/2023/05/23/virgin-orbit-bankruptcy-sale-rocket-lab-stratolaunch-vasts-launcher.html |access-date=2023-05-23 |website=CNBC |language=en}}</ref>
+
+== History ==
+[[Virgin Galactic]] began working on the LauncherOne concept in 2007,<ref>{{cite tweet|user=virgingalactic|author=Virgin Galactic|number=837274024635850753|date=2 March 2017|title=Our #LauncherOne program has come a long way since we began it in earnest in 2012 (even further since we first dreamt up the idea in 2007)!}}</ref> and the technical specifications were first described in some detail in late 2009.<ref name=bbc20090713>{{cite news|last=Amos|first=Jonathan|title=LauncherOne: Virgin Galactic's other project|url=https://www.bbc.co.uk/blogs/thereporters/jonathanamos/2009/11/launcherone-virgins-galactics.shtml|access-date=13 July 2012|publisher=BBC|date=10 November 2009|archive-date=1 July 2021|archive-url=https://web.archive.org/web/20210701045031/https://www.bbc.co.uk/blogs/thereporters/jonathanamos/2009/11/launcherone-virgins-galactics.shtml|url-status=live}}</ref> The LauncherOne configuration was proposed to be an expendable, two-stage, liquid-fueled rocket [[Air launch to orbit|air-launched]] from a [[White Knight Two]] carrier aircraft.<ref name=Space.com-2012-07-11>{{cite news|url=http://www.space.com/16530-virgin-galactic-satellite-launches-launcherone.html|title=Virgin Galactic Unveils LauncherOne Rocket for Private Satellite Launches|author=Rob Coppinger|date=11 July 2012|website=space.com|access-date=4 December 2015|archive-date=8 December 2015|archive-url=https://web.archive.org/web/20151208054626/http://www.space.com/16530-virgin-galactic-satellite-launches-launcherone.html|url-status=live}}</ref> This would make it a similar configuration to that used by [[Orbital Sciences]]' [[Northrop Grumman Pegasus|Pegasus]], or a smaller version of the [[Scaled Composites Stratolaunch|StratoLaunch]] air-launched rocket system.
+
+By 2012, several [[private spaceflight|commercial]] customers had signed early contracts for launches signaling [[demand (economics)|demand-side]] support for new small commercial-oriented [[launch vehicle]]s. These included GeoOptics, [[Skybox Imaging]], [[Spaceflight Industries|Spaceflight Services]], and [[Planetary Resources]]. Both [[Surrey Satellite Technology]] and [[Sierra Nevada Corporation|Sierra Nevada Space Systems]] were at the time reported to be developing [[satellite bus]]es "optimized to the design of LauncherOne".<ref name=nsj20120711>{{cite news|title=Virgin Galactic relaunches its smallsat launch business|url=http://www.newspacejournal.com/2012/07/11/virgin-galactic-relaunches-its-smallsat-launch-business/|access-date=11 July 2012|newspaper=NewSpace Journal|date=12 July 2012|archive-date=15 July 2012|archive-url=https://web.archive.org/web/20120715235055/http://www.newspacejournal.com/2012/07/11/virgin-galactic-relaunches-its-smallsat-launch-business/|url-status=live}}</ref><ref name=bbc20120711>{{cite news|last=Amos|first=Jonathan|title=Richard Branson's Virgin Galactic to launch small satellites|url=https://www.bbc.co.uk/news/science-environment-18801180|access-date=13 July 2012|publisher=BBC News|date=11 July 2012|archive-date=13 July 2012|archive-url=https://web.archive.org/web/20120713034917/http://www.bbc.co.uk/news/science-environment-18801180|url-status=live}}</ref> In October 2012, Virgin announced that LauncherOne would be designed so that it could place {{cvt|200|kg}} in [[Sun-synchronous orbit]] (SSO).<ref name=nsw20121018>{{cite news|url=http://www.newspacewatch.com/articles/ispcs-2012-thurs-afternoon-session.html|title=ISPCS 2012: Thursday Afternoon session|publisher=NewSpace Watch|first=Clark|last=Lindsey|date=18 October 2012|access-date=4 December 2015|archive-date=8 February 2013|archive-url=https://archive.today/20130208135330/http://www.newspacewatch.com/articles/ispcs-2012-thurs-afternoon-session.html|url-status=dead}}</ref> Virgin planned at the time to market the {{cvt|200|kg}} payload delivery to Sun-synchronous orbit for under US$10 million per mission,<ref name=nsj20120711/> while the maximum payload for low Earth orbit (LEO) missions would be somewhat larger at {{cvt|500|kg}}.<ref name="nbc20140123"/>
+
+Under plans announced in 2012, the second stage was to be powered by NewtonOne, a {{cvt|16|kN}} thrust engine, and the first stage by a scaled-up version called NewtonTwo, with {{cvt|211|kN}} of thrust. Design and construction of the first engines was completed by 2014. NewtonOne was tested up to a full-duration burn of five minutes. NewtonTwo made several short-duration firings by early 2014.<ref name="nbc20140123">{{cite news|last=Boyle|first=Alan|title=Hello, Newton: Virgin Galactic unveils<br/> its 'other' rocket engine|url=http://www.nbcnews.com/storyline/virgin-voyage/hello-newton-virgin-galactic-unveils-its-other-rocket-engine-n15051|access-date=10 September 2015|work=NBC News|date=23 January 2014|archive-date=16 April 2018|archive-url=https://web.archive.org/web/20180416073403/https://www.nbcnews.com/storyline/virgin-voyage/hello-newton-virgin-galactic-unveils-its-other-rocket-engine-n15051|url-status=live}}</ref> Ultimately, however, neither NewtonOne nor NewtonTwo would be used on LauncherOne.
+
+In 2015, Virgin Galactic established a {{cvt|14000|m2}} research, development, and manufacturing center for LauncherOne at [[Long Beach Airport]], [[California]].<ref>{{cite news|publisher=Space Daily|date=18 February 2015|url=http://www.spacedaily.com/reports/Virgin_Galactic_Opens_New_Design_and_Manufacturing_Facility_for_LauncherOne_999.html|title=Virgin Galactic Opens New Design and Manufacturing Facility for LauncherOne|access-date=4 December 2015|archive-date=7 February 2021|archive-url=https://web.archive.org/web/20210207205437/https://www.spacedaily.com/reports/Virgin_Galactic_Opens_New_Design_and_Manufacturing_Facility_for_LauncherOne_999.html|url-status=live}}</ref> The company reported in March 2015, that they were on schedule to begin test flights of LauncherOne with its NewtonThree engine by the end of 2016,<ref name=sn20150316>{{cite news|last1=Foust|first1=Jeff|title=Virgin Galactic's LauncherOne on Schedule for 2016 First Launch|url=http://spacenews.com/virgin-galactics-launcherone-on-schedule-for-2016-first-launch/|access-date=24 March 2015|publisher=SpaceNews|date=16 March 2015|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203151/https://spacenews.com/virgin-galactics-launcherone-on-schedule-for-2016-first-launch/|url-status=live}}</ref> but they did not achieve that objective.
+
+On 25 June 2015, the company signed a contract with [[OneWeb|OneWeb Ltd.]] for 39 satellite launches for its [[OneWeb satellite constellation|satellite constellation]] with an option for an additional 100 launches,<ref name="OneWebLaunchContract">{{cite press release|url=http://www.virgingalactic.com/press/virgin-galactic-signs-contract-with-oneweb-to-perform-39-satellite-launches/|title=Virgin Galactic Signs Contract with OneWeb to Perform 39 Satellite Launches|publisher=Virgin Galactic|place=Long Beach, California|date=25 June 2015|access-date=25 June 2015|archive-url=https://web.archive.org/web/20150728110622/http://www.virgingalactic.com/press/virgin-galactic-signs-contract-with-oneweb-to-perform-39-satellite-launches/|archive-date=2015-07-28|url-status=dead}}</ref> but in 2018 OneWeb canceled all but four, prompting a lawsuit from Virgin Orbit.<ref>[https://spacenews.com/onewebs-first-big-deployment-launch-slips-to-january/ OneWeb's first big deployment launch slips to January] {{Webarchive|url=https://web.archive.org/web/20230110203151/https://spacenews.com/onewebs-first-big-deployment-launch-slips-to-january/ |date=10 January 2023 }} ''SpaceNews'' – 8 November 2019</ref> OneWeb filed for bankruptcy protection in 2020.<ref>{{cite web|url=https://spaceflightnow.com/2020/03/30/oneweb-files-for-bankruptcy/|title=OneWeb files for bankruptcy – Spaceflight Now|first=Stephen|last=Clark|access-date=21 May 2020|archive-date=15 May 2020|archive-url=https://web.archive.org/web/20200515144325/https://spaceflightnow.com/2020/03/30/oneweb-files-for-bankruptcy/|url-status=live}}</ref>
+
+News reports in September 2015 indicated that the heavier payload of {{cvt|200|kg}} was to be achieved by longer fuel tanks and use of the recently qualified NewtonThree engine, but this also meant that the Virgin-developed carrier aircraft [[Scaled Composites White Knight Two|White Knight Two]] would no longer be able to lift the rocket to launch altitude, so in December 2015, Virgin announced a change to the carrier plane for LauncherOne to carry the heavier payload. The carrier aircraft subsequently was changed to a used Boeing 747-400,<ref name=wired20151204>{{cite web|url=https://www.wired.co.uk/news/archive/2015-12/04/virgin-galactic-747-satellite-launcher|title=How Virgin Galactic will launch satellites from an old 747|last=Rundle|first=Michael|date=4 December 2015|publisher=Wired UK|access-date=8 December 2015|archive-date=10 May 2016|archive-url=https://web.archive.org/web/20160510015507/http://www.wired.co.uk/news/archive/2015-12/04/virgin-galactic-747-satellite-launcher|url-status=live}}</ref> ''Cosmic Girl'', previously operated by Virgin Galactic's sister company, Virgin Atlantic, and purchased outright by Virgin Group from [[Boeing]] upon the expiration of that airframe's lease. The 747 will allow a larger LauncherOne to carry the heavier payloads. The modification work on the company's 747 was expected to be completed in 2016, to be followed by [[orbital spaceflight|orbital]] test launches of the rocket in 2017.<ref name="sn20151203">{{cite news|last1=Foust|first1=Jeff|title=Virgin Galactic Acquires Boeing 747 for LauncherOne Missions|url=http://spacenews.com/virgin-galactic-acquires-boeing-747-for-launcherone-missions/|date=4 December 2015|access-date=4 December 2015|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203151/https://spacenews.com/virgin-galactic-acquires-boeing-747-for-launcherone-missions/|url-status=live}}</ref><ref>{{cite web|url=http://aviationweek.com/space/virgin-galactic-reveals-boeing-747-launcherone|title=Virgin Galactic Reveals Boeing 747 For LauncherOne|access-date=2015-12-04|archive-url=https://web.archive.org/web/20151208121225/http://aviationweek.com/space/virgin-galactic-reveals-boeing-747-launcherone|archive-date=2015-12-08|url-status=dead}}</ref><ref>{{cite news|title=Virgin boosts rocket capability|url=https://www.bbc.co.uk/news/science-environment-34254873|date=15 September 2015}}</ref>
+
+It was further announced in December 2015 that the revised LauncherOne would utilize the larger NewtonThree rocket engine on the booster stage, with the NewtonFour powering the [[Multistage rocket|second stage]].<ref name="sn20151203"/> NewtonThree was to be a {{cvt|260|–|335|kN}}-thrust engine, and began [[hot-fire testing]] by March 2015.<ref name="sn20150316"/><ref>{{cite web |url=http://www.flightglobal.com/news/articles/analysis-virgin-galactic-thrusting-ahead-with-satellite-launch-414159/|title=Analysis: Virgin Galactic thrusting ahead with satellite launch scheme |publisher=Flightglobal.com|access-date=11 November 2018}}</ref> The NewtonFour engine would power the second stage. NewtonThree generate {{cvt|326.8|kN}} of thrust while NewtonFour deliver {{cvt|26.5|kN}} to the second stage and is capable of multiple restarts.<ref name="nsf20180618"/>
+
+On 2 March 2017, Virgin Galactic announced that its 200-member LauncherOne team was being spun off into a new company called [[Virgin Orbit]].<ref>{{cite news|last=Davenport|first=Christian|date=2 March 2017|title=Richard Branson starting a new venture dedicated to launching small satellites into space|url=https://www.washingtonpost.com/news/the-switch/wp/2017/03/02/richard-branson-starting-a-new-venture-dedicated-to-launching-small-satellites-into-space/|newspaper=The Washington Post|access-date=8 March 2017|archive-date=28 January 2021|archive-url=https://web.archive.org/web/20210128075531/https://www.washingtonpost.com/news/the-switch/wp/2017/03/02/richard-branson-starting-a-new-venture-dedicated-to-launching-small-satellites-into-space/|url-status=live}}</ref> A subsidiary company of Virgin Orbit called [[Vox Space]] was created to carry out business which require strict security requirements.<ref>{{cite news|title=Richard Branson Launches New Company to Compete with Elon Musk|url=https://futurism.com/richard-branson-company-elon-musk/|date=2 November 2017|access-date=10 March 2018|archive-date=11 March 2018|archive-url=https://web.archive.org/web/20180311081122/https://futurism.com/richard-branson-company-elon-musk/|url-status=live}}</ref><ref>{{cite web|title=Vox Space|url=https://voxspace.com/|publisher=Vox Space|access-date=10 March 2018|archive-date=11 March 2018|archive-url=https://web.archive.org/web/20180311140610/https://voxspace.com/|url-status=live}}</ref> {{asof|2017}}, the company planned to fly approximately twice a month by 2020.<ref name=sn-20170912/>
+
+In September 2017, the first test flights of LauncherOne were delayed to 2018.<ref name=sn-20170912>{{cite web|title=Virgin Orbit still expects to fly twice a month in 2020 despite delayed test campaign|url=http://spacenews.com/virgin-orbit-still-expects-to-fly-twice-a-month-in-2020-despite-delayed-test-campaign/|first=Caleb|last=Henry|date=12 September 2017|access-date=13 September 2017|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203152/https://spacenews.com/virgin-orbit-still-expects-to-fly-twice-a-month-in-2020-despite-delayed-test-campaign/|url-status=live}}</ref> By June 2018, the Virgin Orbit captive carry [[flight test]]ing campaign for LauncherOne, including a planned [[drop test]] of an unfueled rocket, was licensed to begin in July 2018, and could run for up to six months.<ref name=nsf20180618>{{cite news|last=Baylor|first=Michael|url=https://www.nasaspaceflight.com/2018/06/virgin-orbit-launcherone-maiden-flight/|title=Virgin Orbit readies LauncherOne rocket for maiden flight|publisher=NASASpaceFlight.com|date=19 June 2018|access-date=26 June 2018|archive-date=26 June 2018|archive-url=https://web.archive.org/web/20180626055517/https://www.nasaspaceflight.com/2018/06/virgin-orbit-launcherone-maiden-flight/|url-status=live}}</ref>
+
+In the event, no LauncherOne test flights occurred in 2018 and were delayed further, to December 2019, with only the carrier aircraft beginning to fly in 2018. The first three test flights of ''Cosmic Girl'', including the pylon but not the rocket, happened on 23, 25 and 27 August 2018.<ref>{{cite news|url=http://aviationweek.com/space/virgin-nears-launcherone-captive-carry-tests|title=Virgin Nears LauncherOne Captive-Carry Tests|date=28 August 2018|author=Guy Norris|publisher=Aviation Week|access-date=3 September 2018|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203153/https://aviationweek.com/defense-space/space/virgin-nears-launcherone-captive-carry-tests|url-status=live}}</ref><ref>{{cite web|url=https://spacenews.com/virgin-orbit-performs-launcherone-aircraft-flight-tests/|title=Virgin Orbit performs LauncherOne aircraft flight tests|publisher=SpaceNews|date=28 August 2018|access-date=11 November 2018|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203152/https://spacenews.com/virgin-orbit-performs-launcherone-aircraft-flight-tests/|url-status=live}}</ref> A high-speed taxi test, with a rocket mounted beneath the aircraft, took place in early November 2018.<ref>{{cite web|url=https://www.forbes.com/sites/jonathanocallaghan/2018/11/13/virgin-orbit-just-completed-a-key-test-of-its-rocket-carrying-plane/|title=Virgin Orbit Just Completed A Key Test of Its Rocket-Carrying Plane|first=Jonathan|last=O'Callaghan|work=Forbes|access-date=14 November 2018|date=13 November 2018|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203153/https://www.forbes.com/sites/jonathanocallaghan/2018/11/13/virgin-orbit-just-completed-a-key-test-of-its-rocket-carrying-plane/|url-status=live}}</ref> The aircraft flew its first test flight with both pylon and rocket attached on 18 November 2018.<ref name=gw20181119>{{cite web|url=https://www.geekwire.com/2018/captive-carry-captured-virgin-orbit-jet-spotted-first-flight-rocket-wing/|title=Virgin Orbit jet aces its first captive-carry flight with LauncherOne rocket attached|first=Alan|last=Boyle|date=18 November 2018|access-date=19 November 2018|website=geekwire.com|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203153/https://www.geekwire.com/2018/captive-carry-captured-virgin-orbit-jet-spotted-first-flight-rocket-wing/|url-status=live}}</ref><ref>{{cite web|url=https://virgin.com/about-virgin/latest|title=All the latest news from Virgin|website=virgin.com|access-date=19 January 2021|archive-date=16 May 2021|archive-url=https://web.archive.org/web/20210516032549/https://www.virgin.com/about-virgin/latest|url-status=live}}</ref>
+
+Virgin Orbit announced many upgrade and expansion plans that were not finished, such as a 3 stages variant.<ref name='3_stage_Oct2019'/> On 17 March 2022 Polish Space Agency and Virgin Orbit signed an agreement to use LauncherOne as means to send satellites into orbit, with its first launch from Poland planned for 2023.<ref>{{cite web|url=https://www.thefirstnews.com/article/first-mission-of-launcherone-rocket-from-poland-planned-for-2023-28844|title=First mission of LauncherOne rocket from Poland planned for 2023|publisher=TheFirstNews|date=17 March 2022|access-date=10 August 2022|author=Polska Agencja Prasowa|url-status=live|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203156/https://www.thefirstnews.com/article/first-mission-of-launcherone-rocket-from-poland-planned-for-2023-28844}}</ref>
+
+Its parent, [[Virgin Orbit]], declared [[Chapter 11 bankruptcy]] on April 4, 2023.<ref>{{Cite web|url=https://www.foxbusiness.com/economy/richard-bransons-virgin-orbit-files-bankruptcy|title=Richard Branson's Virgin Orbit files for bankruptcy|date=April 4, 2023|access-date=April 4, 2023|website=Fox Business|language=en}}</ref>
+
+=== Flights ===
+
+[[File:Cosmic Girl and LauncherOne on the way out to Sea (50846763897) (cropped).jpg|thumb|upright=1.0|right|''Cosmic Girl'' carrying LauncherOne during the first successful flight in January 2021.]]
+
+The maiden flight of LauncherOne took place on 25 May 2020. The flight failed a few seconds after the ignition of the rocket due to a premature shutdown of the first stage engine, caused by a break in a propellant feed line,<ref>{{cite web|url=https://spaceflightnow.com/2020/07/25/virgin-orbit-traces-cause-of-launcherone-test-flight-mishap-to-propellant-line/|title=Virgin Orbit traces cause of LauncherOne engine failure to propellant line|first=Stephen|last=Clark|website=spaceflightnow.com|publisher=Spaceflight Now|access-date=5 October 2020|date=25 July 2020|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203155/https://spaceflightnow.com/2020/07/25/virgin-orbit-traces-cause-of-launcherone-test-flight-mishap-to-propellant-line/|url-status=live}}</ref> and the rocket did not reach space. The launch failure was attributed to a failure of a high-pressure [[liquid oxygen]] [[fuel line]] in the NewtonThree engine. Due to the failure, oxygen was no longer supplied to the engine and the flight was terminated. The issue with the fuel line was addressed by strengthening the broken components.<ref name="Foust20200722"/><ref name="ClarkSFN20200725"/>
+
+The second launch took place on 17 January 2021, and was the first to successfully reach orbit.<ref name="WaPo-Davenport">{{cite news|author=Christian Davenport|newspaper=The Washington Post|url=https://www.washingtonpost.com/technology/2021/01/17/richard-branson-virgin-orbit-launch-success/|title=Virgin Orbit rocket reaches Earth orbit, adding an entrant to the commercial space race|date=2021-01-17|access-date=2021-01-17|archive-date=5 February 2021|archive-url=https://web.archive.org/web/20210205000257/https://www.washingtonpost.com/technology/2021/01/17/richard-branson-virgin-orbit-launch-success/|url-status=live}}</ref> The rocket deployed 10 [[CubeSat]]s for NASA's [[Educational Launch of Nanosatellites]] mission (ELaNa 20).<ref name="Wall">{{cite news|url=https://www.space.com/virgin-orbit-launches-10-satellites-to-orbit|title=Virgin Orbit launches 10 satellites to orbit in landmark test flight|author=Mike Wall|publisher=Space.com|date=2021-01-17|access-date=18 January 2021|archive-date=19 January 2021|archive-url=https://web.archive.org/web/20210119065901/https://www.space.com/virgin-orbit-launches-10-satellites-to-orbit|url-status=live}}</ref> ''Cosmic Girl'' took off from [[Mojave Air and Space Port]] in [[California]] at 18:38 [[Coordinated Universal Time|UTC]]. The aircraft launched the LauncherOne rocket at 19:39 UTC.<ref name="Burghardt"/> The launch occurred at the altitude of {{cvt|10700|m}}.<ref>{{cite news|url=https://www.bbc.com/news/science-environment-55699262|title=Branson's Virgin rocket takes satellites to orbit|author=Jonathan Amos|work=BBC News|date=2021-01-17|access-date=18 January 2021|archive-date=11 May 2021|archive-url=https://web.archive.org/web/20210511210539/https://www.bbc.com/news/science-environment-55699262|url-status=live}}</ref> On 17 January 2021, both NewtonThree and NewtonFour performed as expected.<ref name="Wall"/> During launch, NewtonFour fired twice; once to inject the second stage and the payloads into a transfer orbit, and again to circularize the orbit.<ref name="Wall"/><ref name="Norris">{{cite news|url=https://aviationweek.com/defense-space/space/virgin-orbit-achieves-success-second-launcherone-test|publisher=Aviation Week|title=Virgin Orbit Achieves Success With Second LauncherOne Test|author=Guy Norris|date=2021-01-17|access-date=2021-01-19|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203746/https://login.aviationweek.com/login?state=hKFo2SB1Y191ZkVGSWVGcC1MYnBSZi1yTzZNMVI5SEhjWnNYUaFupWxvZ2luo3RpZNkgaEFMVTdxMkxKcTd3T1dQNWtqWDczYzJWellFS2tUMUmjY2lk2SBQWi1hMTc2dEFibDFTdVRicDl1MjV1WWFDNFdxcFdoaA&client=PZ-a176tAbl1SuTbp9u25uYaC4WqpWhh&protocol=oauth2&nonce=bbac4f6adc13abdf201323fed36eea33&scope=openid%20email%20profile&response_type=code&redirect_uri=https%3A%2F%2Faviationweek.com%2Fauth0%2Fcallback|url-status=live}}</ref> 
+
+On 9 January 2023, the first UK launch and final launch for the rocket took place, but it was unsuccessful.<ref>{{cite news | url=https://www.bbc.com/news/science-environment-64218883 | title=UK space launch: Historic Cornwall rocket launch ends in failure | date=10 January 2023 | publisher=BBC News | access-date=January 10, 2023 | archive-date=10 January 2023 | archive-url=https://web.archive.org/web/20230110203745/https://www.bbc.com/news/science-environment-64218883 | url-status=live }}</ref> A filter within the second stage fuel feedline dislodged resulting in fuel pump inefficiency and lower flow of fuel to the NetwonFour engine. The reduced fuel flow caused the engine to operate at temperatures higher than expected resulting in damage to nearby components and subsequent early shutdown. Vehicle did not have enough velocity to make orbit.<ref>{{Cite web |last=[[Air Accidents Investigation Branch|AAIB]] |first= |title=Statement on an investigation into why launch vehicle LauncherOne did not reach orbit following its launch from Cornwall Spaceport on 9 January 2023 |url=https://assets.publishing.service.gov.uk/media/66feaae73b919067bb482bed/Boeing_747-400__modified__LauncherOne_Spaceflight.pdf |access-date=9 October 2024}}</ref><ref>{{Cite web |last=Foust |first=Jeff |date=2023-02-08 |title=Virgin Orbit narrows down cause of LauncherOne failure |url=https://spacenews.com/virgin-orbit-narrows-down-cause-of-launcherone-failure/ |access-date=2024-10-09 |website=SpaceNews |language=en-US}}</ref>
+
+== Design ==
+{{Update section|date=January 2023}}
+LauncherOne is a two-stage air-launched vehicle. The rocket had a diameter of {{cvt|1.6|m}} for the first stage and {{cvt|1.3|m}} for the second stage and payload fairing.<ref name=specs>{{usurped|1=[https://web.archive.org/web/20180422103804/http://www.spacelaunchreport.com/launcherone.html Virgin Orbit LauncherOne Data Sheet]}} Space Launch Report</ref>
+
+On the 24th of October 2019, the company announced plans to develop a three-stage variant that would be capable of launching {{cvt|100|kg}} to the [[Moon]], {{cvt|70|kg}} to [[Venus]], or {{cvt|50|kg}} to [[Mars]].<ref name="3_stage_Oct2019">[https://spacenews.com/virgin-orbit-to-add-extra-rocket-stage-to-launcherone-for-interplanetary-missions/ Virgin Orbit to add extra rocket stage to LauncherOne for interplanetary missions] {{Webarchive|url=https://web.archive.org/web/20230110203746/https://spacenews.com/virgin-orbit-to-add-extra-rocket-stage-to-launcherone-for-interplanetary-missions/ |date=10 January 2023 }} Caleb Henry, ''SpaceNews'' – 24 October 2019.</ref>
+
+=== Engines ===
+LauncherOne is a two-stage air-launched vehicle using Newton engines, [[RP-1]]/[[Liquid oxygen|LOX]] [[Liquid-propellant rocket|liquid rocket engine]]s. The second stage was to be powered by NewtonOne, a {{cvt|211|kN}} thrust engine. It was originally intended that the first stage will be powered by a scaled-up design of the same basic technology as NewtonOne, called NewtonTwo, with {{cvt|211.5|kN}} of thrust. Both engines had been designed, and {{asof|2014|01|lc=y}} first articles were built. NewtonOne was tested up to a full-duration burn of five minutes. NewtonTwo made several short-duration firings by early 2014.<ref name="nbc20140123"/>
+
+NewtonThree is a {{cvt|260|–|335|kN}}-thrust engine, and began [[hot-fire test]]s {{asof|2015|03|lc=y}}. NewtonThree powered the first stage of LauncherOne.<ref name=sn20150316/><ref>{{cite web|url=https://www.flightglobal.com/news/articles/analysis-virgin-galactic-thrusting-ahead-with-satellite-launch-414159/|title=ANALYSIS: Virgin Galactic thrusting ahead with satellite launch scheme|last=Thisdell|first=Dan|date=2015-06-30|publisher=Flightglobal.com|access-date=2019-09-16|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203748/https://www.flightglobal.com/analysis-virgin-galactic-thrusting-ahead-with-satellite-launch-scheme/117475.article|url-status=live}}</ref>
+
+=== 2015 redesign: new engines, larger payloads, new carrier aircraft ===
+[[File:G-VWOW (11029742813).jpg|thumb|upright=1.0|right|LauncherOne will be launched from this former [[Virgin Atlantic]] Boeing 747, named ''Cosmic Girl''.]]
+
+News reports in September 2015 indicated that the higher payload is to be achieved by longer fuel tanks and the NewtonThree engine but this will mean that White Knight Two would no longer be able to lift it to launch altitude. The rocket was to be carried to launch altitude by a Boeing 747.<ref>{{Cite web |url=http://aviationweek.com/space/virgin-galactic-reveals-boeing-747-launcherone |title="Virgin Galactic Reveals Boeing 747 For LauncherOne". |access-date=4 December 2015 |archive-date=8 December 2015 |archive-url=https://web.archive.org/web/20151208121225/http://aviationweek.com/space/virgin-galactic-reveals-boeing-747-launcherone |url-status=live }}</ref><ref>{{cite news|title=Virgin boosts rocket capability|url=https://www.bbc.co.uk/news/science-environment-34254873|date=2015-09-15|access-date=21 June 2018|archive-date=29 November 2017|archive-url=https://web.archive.org/web/20171129153925/http://www.bbc.co.uk/news/science-environment-34254873|url-status=live}}</ref> The revised LauncherOne utilizes both the [[Newton 3]] and [[Newton 4]] rocket engines.<ref name="sn20151203"/>
+
+In December 2015, Virgin announced a change to the carrier plane for LauncherOne, as well as a substantially-larger design point for the rocket itself. The carrier aircraft will now be a [[Boeing 747]], which will in turn allow a larger LauncherOne to carry heavier payloads than previously planned. The modification work on the particular Boeing 747 that Virgin has purchased is expected to be completed in 2016, to be followed by Orbital test launches of the rocket in 2017.<ref name="sn20151203"/>
+
+== Intended usage ==
+LauncherOne is designed to launch a {{cvt|300|kg}} payload to a {{cvt|500|km}} [[Sun-synchronous orbit]] (SSO), suitable for [[CubeSat]]s and [[small satellite|small payloads]].<ref>{{cite news|url=https://www.businessinsider.com/richard-branson-virgin-orbit-peter-beck-rocket-lab-development-costs-2020-10|publisher=Business Insider|title=Richard Branson's Virgin Orbit has spent US$1 billion trying to reach to space — while a small New Zealand startup got to orbit for a fraction of that|author=Dave Mosher|date=2020-10-27|access-date=2021-01-19|archive-date=27 January 2021|archive-url=https://web.archive.org/web/20210127040043/https://www.businessinsider.com/richard-branson-virgin-orbit-peter-beck-rocket-lab-development-costs-2020-10|url-status=live}}</ref><ref>{{cite news|url=https://spaceflightnow.com/2021/01/16/nasa-takes-a-chance-on-virgin-orbit-with-companys-second-orbital-test-launch/|title=NASA takes a chance on Virgin Orbit with company's second test launch|work=Spaceflight Now|author=Stephen Clark|date=2021-01-16|access-date=2021-01-19|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203746/https://spaceflightnow.com/2021/01/16/nasa-takes-a-chance-on-virgin-orbit-with-companys-second-orbital-test-launch/|url-status=live}}</ref> Virgin Orbit has also announced the ability of LauncherOne to send payloads into [[heliocentric orbit]] for flybys of Mars, Venus or [[asteroid]]s.<ref name="Henry">{{cite news|url=https://spacenews.com/virgin-orbit-to-add-extra-rocket-stage-to-launcherone-for-interplanetary-missions/|work=[[Space.com]]|title=Virgin Orbit to add extra rocket stage to LauncherOne for interplanetary missions|author=Caleb Henry|date=2019-10-24|access-date=2021-01-19|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203746/https://spacenews.com/virgin-orbit-to-add-extra-rocket-stage-to-launcherone-for-interplanetary-missions/|url-status=live}}</ref>
+
+== Launch sites ==
+[[File:Kluft-photo-aerial-Mojave-Spaceport-Sept-2009-Img 0227.jpg|thumb|upright=1.0|right|Mojave Air and Space Port]]
+
+Virgin Orbit integrated payloads at their headquarters in [[Long Beach, California]].<ref name="LauncherOne_guide"/>
+
+LauncherOne launched from the ''Cosmic Girl'' Boeing 747-400 carrier, attached to a pylon on the aircraft's left wing, and released over the ocean at a location depending on the desired orbital inclination. This process avoids typical delays for ground launches due to weather and upper-level winds.<ref name=LauncherOne_guide/> [[William Pomerantz]] of Virgin Orbit  stated that any airport that can support a Boeing 747 could have been used, subject to local legislation.<ref>{{cite web|url=https://www.youtube.com/watch?v=k4Hl_HNY8J8|title=Virgin is getting close to Orbit|publisher=TMRO|date=2019-09-08|access-date=15 September 2019|archive-date=7 March 2020|archive-url=https://web.archive.org/web/20200307212753/https://www.youtube.com/watch?v=k4Hl_HNY8J8&gl=US&hl=en|url-status=live}}</ref>
+
+The carrier plane lifted off from the [[Mojave Air and Space Port]] in [[California]], United States and [[Newquay Airport]] in [[Cornwall]], [[United Kingdom]]. The company also had plans to use other airports such as [[Kennedy Space Center]] in [[Florida]] and [[Alcântara Space Center]] in [[Brazil]] that never materialized. Other proposed launch sites included [[Ellison Onizuka Kona International Airport]] in [[Hawaii]], [[José Aponte de la Torre Airport]] in [[Puerto Rico]],<ref name="sfn-20180831">{{cite news|url=https://spaceflightnow.com/2018/08/31/virgin-orbit-nears-first-test-flights-with-air-launched-rocket/|title=Virgin Orbit nears first test flights with air-launched rocket|publisher=Spaceflight Now|first=Stephen|last=Clark|date=31 August 2018|access-date=1 September 2018|archive-date=28 November 2020|archive-url=https://web.archive.org/web/20201128231557/https://spaceflightnow.com/2018/08/31/virgin-orbit-nears-first-test-flights-with-air-launched-rocket/|url-status=live}}</ref> [[Oita Airport]] in [[Japan]], [[Andersen Air Force Base]] in [[Guam]]<ref>{{cite web|url=https://virginorbit.com/oita-partners-with-virgin-orbit-to-establish-first-horizontal-spaceport-in-asia/|title=Oita Prefecture to Foster Local NewSpace Industry Following Collaboration with Virgin Orbit|publisher=Virgin Orbit|date=2 April 2020|access-date=3 April 2020|archive-date=3 April 2020|archive-url=https://web.archive.org/web/20200403001659/https://virginorbit.com/oita-partners-with-virgin-orbit-to-establish-first-horizontal-spaceport-in-asia/|url-status=live}}</ref> and [[Toowoomba Wellcamp Airport]] in [[Australia]].<ref>{{cite web |url=https://virginorbit.com/the-latest/wagner-corporation-collaborates-with-virgin-orbit-to-bring-national-air-launch-capability-to-australia/ |archive-url=https://web.archive.org/web/20220921081326/https://virginorbit.com/the-latest/wagner-corporation-collaborates-with-virgin-orbit-to-bring-national-air-launch-capability-to-australia/ |url-status=dead |archive-date=21 September 2022 |title=Wagner Corporation collaborates with Virgin Orbit to bring national air-launch capability to Australia |work=[[Virgin Orbit]] |date=20 September 2022 |access-date=21 September 2022 }}</ref>
+
+== Past launches ==
+{| class="wikitable"
+! Flight no.
+! Date and time<br/>([[UTC]])
+! Launch site
+! Payload
+! Orbit
+! Customer
+! Outcome
+|-
+
+! rowspan="2" | 1
+| rowspan="2" | 25 May 2020<br/>19:50<ref name=":0">{{cite news|url=https://spaceflightnow.com/2020/05/25/virgin-orbits-air-launched-rocket-fails-on-first-test-flight/|work=Spaceflight Now|title=Virgin Orbit's air-launched rocket fails on first test flight|author=Stephen Clark|date=2020-05-25|access-date=2021-01-19|archive-date=4 February 2021|archive-url=https://web.archive.org/web/20210204104255/https://spaceflightnow.com/2020/05/25/virgin-orbits-air-launched-rocket-fails-on-first-test-flight/|url-status=live}}</ref>
+| [[Mojave Air and Space Port]]
+| Launch Demo with "inert test payload" ([[STARSHINE (satellite)|Starshine 4]]) and INTERNSAT (intended to remain attached to the upper stage).
+| [[Low Earth orbit|Low Earth]]
+| [[Virgin Orbit]]
+| {{Failure}}
+|-
+| colspan="5" | [[Flight test]], maiden orbital flight. Launch failure after successful release and ignition of the NewtonThree engines on the first stage. A high-pressure propellant line broke causing liquid oxygen to stop flowing into the engine. Issue was addressed through strengthening engine components that broke.<ref name="ClarkSFN20200725">{{cite web|last=Clark|first=Stephen|date=July 25, 2020|title=Virgin Orbit traces cause of LauncherOne engine failure to propellant line|url=https://spaceflightnow.com/2020/07/25/virgin-orbit-traces-cause-of-launcherone-test-flight-mishap-to-propellant-line/|access-date=2020-07-31|publisher=Spaceflight Now|archive-date=28 July 2020|archive-url=https://web.archive.org/web/20200728055340/https://spaceflightnow.com/2020/07/25/virgin-orbit-traces-cause-of-launcherone-test-flight-mishap-to-propellant-line/|url-status=live}}</ref><ref name="Foust20200722">{{cite web|last=Foust|first=Jeff|date=2020-07-22|title=Virgin Orbit identifies cause of engine shutdown on first LauncherOne flight|url=https://spacenews.com/virgin-orbit-identifies-cause-of-engine-shutdown-on-first-launcherone-flight/|access-date=2020-07-31|publisher=SpaceNews|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203746/https://spacenews.com/virgin-orbit-identifies-cause-of-engine-shutdown-on-first-launcherone-flight/|url-status=live}}</ref> Prior to failure aerodynamics including fins acted as expected.<ref name="Foust20200722"/>
+|-
+
+! rowspan=2 | 2
+| rowspan=2 | 17 January 2021<br/>19:38:51<ref name="SFN20210117">{{cite web|url=https://spaceflightnow.com/2021/01/16/nasa-takes-a-chance-on-virgin-orbit-with-companys-second-orbital-test-launch/|title=Virgin's satellite launcher reaches orbit on second try|publisher=Spaceflight Now|date=17 January 2021|access-date=17 January 2021|archive-date=17 January 2021|archive-url=https://web.archive.org/web/20210117164721/https://spaceflightnow.com/2021/01/16/nasa-takes-a-chance-on-virgin-orbit-with-companys-second-orbital-test-launch/|url-status=live}}</ref><ref>{{cite tweet|author-link=Virgin Orbit|user=Virgin_Orbit |number=1351307046977630208|title=19:38:51 UTC|date=18 January 2021|access-date=2 July 2021}}</ref>
+| [[Mojave Air and Space Port]]
+| [[Educational Launch of Nanosatellites|ELaNa 20]] payloads: CACTUS-1, CAPE-3, EXOCUBE-2, MiTEE, PICS 1, PICS 2, PolarCube, [[Q-PACE]], RadFXSat-2, [[TechEdSat|TechEdSat-7]].<ref>{{cite web|url=https://www.nasa.gov/feature/nasa-s-elana-20-mission-first-to-fly-on-virgin-orbit-launch|title=NASA's ELaNa 20 Mission First to Fly on Virgin Orbit Launch|publisher=NASA|date=13 January 2021|access-date=18 January 2021|archive-date=16 January 2021|archive-url=https://web.archive.org/web/20210116012809/https://www.nasa.gov/feature/nasa-s-elana-20-mission-first-to-fly-on-virgin-orbit-launch/|url-status=live}} {{PD-notice}}</ref>
+| nowrap | [[Low Earth orbit|Low Earth]]
+| [[NASA]]
+| {{success}}
+|-
+| colspan=5 | Dedicated launch of 10 [[NASA]] sponsored CubeSats. First successful launch of LauncherOne and the first fully liquid-fueled air-launched rocket to reach orbit.
+|-
+
+! rowspan=2 | 3
+| rowspan=2 | 30 June 2021<br/>14:47<ref>{{cite web|last=Corbett|first=Tobias|url=https://www.nasaspaceflight.com/2021/06/launcherone-first-operational/|title=LauncherOne lofts defense and commercial satellites on first operational flight|publisher=NASASpaceFlight.com|date=30 June 2021|access-date=30 June 2021|archive-date=30 June 2021|archive-url=https://web.archive.org/web/20210630103718/https://www.nasaspaceflight.com/2021/06/launcherone-first-operational/|url-status=live}}</ref>
+| [[Mojave Air and Space Port]]
+| [[Space Test Program|STP]]-27VPA, [[Brik-II (satellite)|BRIK-II]], STORK-4, STORK-5 (MARTA)
+| nowrap | [[Low Earth orbit|Low Earth]]
+| [[Missile Defense Agency|MDA]], [[United States Army Space and Missile Defense Command|USA SMDC]], [[United States Navy|U.S. Navy]], [[Royal Netherlands Air Force|RNLAF]], [[SatRevolution]]
+| {{success}}
+|-
+| colspan=5 | ''Tubular Bells, Part One'' mission.<ref>{{cite web|url=https://virginorbit.com/the-latest/totally-tubular-update-on-our-next-launch/|title=Totally Tubular: Update on Our Next Launch|publisher=Virgin Orbit|date=8 June 2021|access-date=19 June 2021|archive-date=19 June 2021|archive-url=https://web.archive.org/web/20210619082328/https://virginorbit.com/the-latest/totally-tubular-update-on-our-next-launch/|url-status=live}}</ref> STP-27VPA is composed of four military CubeSats: Gunsmoke-J 3, HALO-Net Free Flyer, and two CNCE Blk 1 satellites.<ref>{{cite web|last=Clark|first=Stephen|url=https://spaceflightnow.com/2021/07/01/virgin-orbits-first-operational-mission-deploys-military-cubesats/|title=Virgin Orbit's first operational mission deploys military CubeSats|work=Spaceflight Now|date=1 July 2021|access-date=2 July 2021|archive-date=2 July 2021|archive-url=https://web.archive.org/web/20210702010154/https://spaceflightnow.com/2021/07/01/virgin-orbits-first-operational-mission-deploys-military-cubesats/|url-status=live}}</ref>
+|-
+
+! rowspan=2 | 4
+| rowspan=2 | 13 January 2022<br/>22:51:39<ref>{{cite web|last=Wall|first=Mike|url=https://www.space.com/virgin-orbit-launches-seven-satellites-january-2022|title=Virgin Orbit sends 7 satellites to orbit in fourth mid-air launch|publisher=Space.com|date=14 January 2022|access-date=14 January 2022|archive-date=14 January 2022|archive-url=https://web.archive.org/web/20220114002243/https://www.space.com/virgin-orbit-launches-seven-satellites-january-2022|url-status=live}}</ref>
+| [[Mojave Air and Space Port]]
+| [[Space Test Program|STP]]-27VPB (PAN-A and B, GEARRS-3, [[TechEdSat|TechEdSat-13]]), SteamSat-2, STORK-3, ADLER-1 ([[Lemur-2]] Krywe).
+| nowrap | [[Low Earth Orbit|Low Earth]]
+| [[United States Department of Defense|Department of Defense]], [[NASA]], [[SteamJet Space Systems]], [[SatRevolution]], [[Austrian Space Forum]]
+| {{success}}
+|-
+| colspan=5 | ''Above the Clouds'' mission. [[Space Test Program|STP]]-27VPB mission for the [[Defense Innovation Unit]] is composed of four CubeSats: PAN-A/B ([[Educational Launch of Nanosatellites|ELaNa]] 29 mission), GEARRS-3, and TechEdSat-13.
+|-
+
+! rowspan=2 | 5
+| rowspan=2 | 2 July 2022<br/>06:53<ref name="spacenews02072022">{{cite web |last=Foust |first=Jeff |url=https://spacenews.com/virgin-orbit-launches-space-force-mission/ |title=Virgin Orbit launches Space Force mission |access-date=2 July 2022 |work=[[SpaceNews]] |date=2 July 2022 |archive-date=10 January 2023 |archive-url=https://web.archive.org/web/20230110203747/https://spacenews.com/virgin-orbit-launches-space-force-mission/ |url-status=live }}</ref><ref>{{cite web |last=Burghardt |first=Thomas |url=https://www.nasaspaceflight.com/2022/07/virgin-orbit-straight-up/ |title=Virgin Orbit launches seven satellites for US Space Force and NASA |access-date=2 July 2022 |work=[[NASASpaceFlight]] |date=July 2022 |archive-date=2 July 2022 |archive-url=https://web.archive.org/web/20220702043556/https://www.nasaspaceflight.com/2022/07/virgin-orbit-straight-up/ |url-status=live }}</ref>
+| [[Mojave Air and Space Port]]
+| CTIM-FD, GPX-2, Gunsmoke-L (Lonestar) × 2, MISR-B, NACHOS-2, Recurve, Slingshot-1
+| [[Low Earth orbit|Low Earth]]
+| [[United States Space Force|U.S. Space Force]], [[Department of National Defence (Canada)|DND]], [[CU Boulder]], [[Langley Research Center]]
+| {{success}}
+|-
+| colspan=5 | ''Straight Up'' mission. [[Space Test Program|STP]]-S28A mission for the [[United States Space Force|U.S. Space Force]], consisting of 7 satellites. The [[Educational Launch of Nanosatellites|ELaNa]] 39 mission, consisting of two CubeSats,<ref name="Upcoming-ELaNa">{{cite web |url=https://www.nasa.gov/content/upcoming-elana-cubesat-launches |title=Upcoming ELaNa CubeSat Launches |work=[[NASA]] |date=25 March 2022 |access-date=5 April 2022 |archive-date=13 March 2019 |archive-url=https://archive.today/20190313052728/https://www.nasa.gov/content/upcoming-elana-cubesat-launches |url-status=live }}</ref> was launched on this flight.<ref name="CSLI-ELaNa">{{cite web|last=Higginbotham|first=Scott|url=https://www.nasa.gov/sites/default/files/atoms/files/15.higginbotham_nasa_town_hall_2021_smallsat-csli.pdf|title=CubeSat Launch Initiative – Upcoming Flights|page=3|publisher=NASA|date=9 August 2021|access-date=22 September 2021|archive-date=22 September 2021|archive-url=https://web.archive.org/web/20210922044540/https://www.nasa.gov/sites/default/files/atoms/files/15.higginbotham_nasa_town_hall_2021_smallsat-csli.pdf|url-status=live}} {{PD-notice}}</ref> Virgin Orbit's first nighttime launch.<ref name="spacenews02072022"/>
+|-
+! rowspan="2" |6
+| rowspan="2" |9 January 2023<br />23:08:49<ref>{{cite web |last=McDowell |first=Jonathan |url=https://planet4589.org/space/jsr/back/news.815.txt |title=No. 815 |work=Jonathan's Space Report |date=16 January 2023 |access-date=11 April 2023}}</ref><ref>{{Cite web |last=Graham |first=William |date=2023-01-09 |title=Virgin Orbit fails on first mission from the UK with Start Me Up |url=https://www.nasaspaceflight.com/2023/01/virgin-orbit-start-me-up/ |access-date=2023-01-10 |website=NASASpaceFlight.com |language=en-US |archive-date=10 January 2023 |archive-url=https://web.archive.org/web/20230110003036/https://www.nasaspaceflight.com/2023/01/virgin-orbit-start-me-up/ |url-status=live }}</ref>
+|[[Spaceport Cornwall]]
+|AMAN, CIRCE A & B, DOVER, ForgeStar-0, IOD-3 Amber, Prometheus 2A & 2B, STORK-6
+|[[Low Earth orbit|Low Earth]]
+|ETCO, [[Defence Science and Technology Laboratory|Dstl]] / [[United States Naval Research Laboratory|NRL]], RHEA Group, [[Space Forge]], Satellite Applications Catapult, [[UK Ministry of Defence]] / [[National Reconnaissance Office|NRO]], [[SatRevolution]]
+|{{Failure}}
+|-
+| colspan="5" |''Start Me Up'' mission. First LauncherOne flight from Spaceport Cornwall. The rocket suffered an issue during second stage burn and did not reach orbit.<ref>{{Cite web |last=Grush |first=Lauren |date=2023-01-09 |title=Virgin Orbit Rocket Suffers Failure During First UK Flight - BNN Bloomberg |url=https://www.bnnbloomberg.ca/virgin-orbit-rocket-suffers-failure-during-first-uk-flight-1.1867841 |access-date=2023-01-10 |website=BNN Bloomberg |archive-date=10 January 2023 |archive-url=https://web.archive.org/web/20230110203750/https://www.bnnbloomberg.ca/virgin-orbit-rocket-suffers-failure-during-first-uk-flight-1.1867841 |url-status=live }}</ref>
+|}
+
+== Not materialized launches ==
+{| class="wikitable plainrowheaders" style="width: 100%;"
+|-
+! scope="col" | Flight no.
+! scope="col" | Date and time<br/>([[UTC]])
+! scope="col" | Launch site
+! scope="col" width=40% | Payload
+! scope="col" | Orbit
+! scope="col" | Customer
+! scope="col" | Note
+|-
+
+
+! rowspan=2 | 7
+| rowspan=2 | <!--Q1--> 2023<ref>{{cite press release |url=https://www.businesswire.com/news/home/20220506005101/en/Japanese-Radar-Constellation-iQPS-Selects-Virgin-Orbit-for-2023-Orbital-Launch |title=Japanese Radar Constellation iQPS Selects Virgin Orbit for 2023 Orbital Launch |work=[[Virgin Orbit]] |publisher=[[Business Wire]] |date=6 May 2022 |access-date=6 May 2022 |archive-date=6 May 2022 |archive-url=https://web.archive.org/web/20220506113732/https://www.businesswire.com/news/home/20220506005101/en/Japanese-Radar-Constellation-iQPS-Selects-Virgin-Orbit-for-2023-Orbital-Launch/ |url-status=live }}</ref>
+| [[Mojave Air and Space Port]]
+| QPS-SAR-5
+| [[Low Earth orbit|Low Earth]]
+| [[iQPS]]
+|Launched on Rocket Lab Electron
+|-
+| colspan=4 | Moved to [[Rocket Lab]]'s [[Rocket Lab Electron|Electron]] rocket.
+|-
+
+
+! rowspan=2 | 
+| rowspan=2 | <!--January-->2023<ref>{{cite web |last=Baylor |first=Michael |url=https://nextspaceflight.com/launches/details/4160 |title=LauncherOne - STP-S28C |access-date=11 November 2022 |work=Next Spaceflight |archive-date=11 November 2022 |archive-url=https://web.archive.org/web/20221111100244/https://nextspaceflight.com/launches/details/4160 |url-status=live }}</ref>
+| [[Mojave Air and Space Port]]
+| Athena & [[Space Test Program|STP]]-S28C payloads
+| [[Low Earth orbit|Low Earth]]
+| [[U.S. Air Force]], [[NovaWurks]]
+|
+|-
+| colspan=4 | [[Space Test Program|STP]]-S28C mission.
+|-
+
+! rowspan=2 | 
+| rowspan=2 | <!--February--> 2023<ref>{{cite web |last=Baylor |first=Michael |url=https://nextspaceflight.com/launches/details/4159 |title=LauncherOne - STP-S28B |work=Next Spaceflight |access-date=8 November 2022 |archive-date=20 September 2022 |archive-url=https://web.archive.org/web/20220920173342/https://nextspaceflight.com/launches/details/4159 |url-status=live }}</ref>
+| [[Mojave Air and Space Port]]
+|
+| [[Low Earth orbit|Low Earth]]
+| [[U.S. Air Force]], [[CU Boulder]], [[The Aerospace Corporation]]
+|
+|-
+| colspan=4 | [[Space Test Program|STP]]-S28B mission.<ref name="gunter-l1">{{cite web |last=Krebs |first=Gunter |url=https://space.skyrocket.de/doc_lau/launcherone.htm |title=LauncherOne (L1) |work=Gunter's Space Page |date=29 March 2022 |access-date=5 April 2022 |archive-date=27 April 2019 |archive-url=https://web.archive.org/web/20190427103043/https://space.skyrocket.de/doc_lau/launcherone.htm |url-status=live }}</ref> The ELaNa-46 mission, consisting of three CubeSats, will launch on this flight.<ref name="CSLI-ELaNa"/>
+|-
+
+! rowspan=2 | 
+| rowspan=2 | <!--Q1--> 2023<ref>{{cite web|url=https://www.qinetiq.com/en/news/qinetiq-to-lead-development-of-hypersats-next-generation|title=QinetiQ to lead development of Hypersat's next generation hyperspectral satellites, due for launch by Virgin Orbit in 2023|publisher=Qinetiq|date=21 April 2021|access-date=29 April 2021|archive-date=22 April 2021|archive-url=https://web.archive.org/web/20210422010653/https://www.qinetiq.com/en/news/qinetiq-to-lead-development-of-hypersats-next-generation|url-status=live}}</ref><ref>{{cite press release|url=https://virginorbit.com/the-latest/virgin-orbit-to-launch-hyperspectral-constellation-for-qinetiq-hypersat/|title=Virgin Orbit to Launch Hyperspectral Constellation for QinetiQ, HyperSat|publisher=Virgin Orbit|date=21 April 2021|access-date=29 April 2021|archive-date=27 April 2021|archive-url=https://web.archive.org/web/20210427230853/https://virginorbit.com/the-latest/virgin-orbit-to-launch-hyperspectral-constellation-for-qinetiq-hypersat/|url-status=live}}</ref>
+| [[Mojave Air and Space Port]]
+| HYPERSAT 1
+| [[Low Earth orbit|Low Earth]]
+| HyperSat
+|
+|-
+| colspan=4 | First of six launches contracted to Virgin Orbit for HyperSat's [[Hyperspectral imaging|hyperspectral]] satellite constellation.
+|-
+
+
+! rowspan=2 | 
+| rowspan=2 | <!--Mid--> 2023<ref>{{cite web |last=Foust |first=Jeff |url=https://spacenews.com/first-northstar-ssa-satellites-to-launch-in-2023-by-virgin-orbit/ |title=First NorthStar SSA satellites to launch in 2023 by Virgin Orbit |work=[[SpaceNews]] |date=30 October 2022 |access-date=31 October 2022 |archive-date=10 January 2023 |archive-url=https://web.archive.org/web/20230110203747/https://spacenews.com/first-northstar-ssa-satellites-to-launch-in-2023-by-virgin-orbit/ |url-status=live }}</ref>
+| [[Mojave Air and Space Port]]
+| NorthStar × 3
+| [[Low Earth orbit|Low Earth]]
+| NorthStar
+|
+|-
+| colspan=4 | 
+|-
+
+! rowspan=2 | 
+| rowspan=2 | 2023<ref>{{cite press release |url=https://investors.virginorbit.com/news-events/press-releases/detail/55/virgin-orbit-spire-global-sign-multilaunch-agreement |title=Virgin Orbit, Spire Global Sign Multilaunch Agreement |work=[[Virgin Orbit]] |date=12 October 2022 |access-date=13 October 2022 |archive-date=12 October 2022 |archive-url=https://web.archive.org/web/20221012124715/https://investors.virginorbit.com/news-events/press-releases/detail/55/virgin-orbit-spire-global-sign-multilaunch-agreement |url-status=live }}</ref>
+| [[Mojave Air and Space Port]]
+| Lemur-2 × ?
+| [[Low Earth orbit|Low Earth]]
+| [[Spire Global]]
+|
+|-
+| colspan=4 | First of multiple launches contracted to Virgin Orbit for [[Spire Global]].
+|-
+
+! rowspan=2 | 
+| rowspan=2 | <ref>{{cite web|last=Henry|first=Caleb|url=https://spacenews.com/virgin-orbit-to-add-extra-rocket-stage-to-launcherone-for-interplanetary-missions/|title=Virgin Orbit to add extra rocket stage to LauncherOne for interplanetary missions|publisher=SpaceNews|date=24 October 2019|access-date=29 April 2021|archive-date=10 January 2023|archive-url=https://web.archive.org/web/20230110203746/https://spacenews.com/virgin-orbit-to-add-extra-rocket-stage-to-launcherone-for-interplanetary-missions/|url-status=live}}</ref><ref>{{cite web|url=https://www.forbes.com/sites/jonathanocallaghan/2019/10/09/virgin-orbit-is-planning-an-ambitious-mission-to-mars-in-2022/|title=Virgin Orbit Is Planning An Ambitious Mission To Mars In 2022|last=O'Callaghan|first=Jonathan|work=Forbes|date=9 October 2019|access-date=29 April 2021|archive-date=29 April 2021|archive-url=https://web.archive.org/web/20210429100349/https://www.forbes.com/sites/jonathanocallaghan/2019/10/09/virgin-orbit-is-planning-an-ambitious-mission-to-mars-in-2022/|url-status=live}}</ref><ref>{{Cite web |title=Sultanate of Oman and SatRevolution announce international consortium for country's first satellite launch and first mission to deep space |url=http://spaceref.com/news/viewpr.html?pid=59263 |access-date=2022-03-07 |website=spaceref.com |date=26 January 2022 |archive-date=10 January 2023 |archive-url=https://web.archive.org/web/20230110204256/https://spaceref.com/press-release/sultanate-of-oman-and-satrevolution-announce-international-consortium-for-countrys-first-satellite-launch-and-first-mission-to-deep-space/ |url-status=live }}</ref>
+| [[Mojave Air and Space Port]]
+| SatRevolution Mars mission
+| [[Areocentric orbit|Areocentric]]
+| [[SatRevolution]]
+|
+|-
+| colspan=4 | Commercial [[smallsat]] mission to [[Mars]], using the ''Exploration 3-Stage Variant'' of LauncherOne.
+|-
+|}
+
+== Launch statistics ==
+{{col-start}}
+{{col-break}}
+
+=== Launch outcomes ===
+{{ #invoke:Chart | bar chart
+| float   = left
+| width   = 420
+| height  = 320
+| stack   = 1
+| group 1 = 1:0:0:1 <!-- Failure -->
+| group 2 = 0:2:2:0 <!-- Success -->
+
+<!-- years 20 21 22 23 -->
+
+| colors       = darkRed : ForestGreen 
+| group names  = Failure : Success 
+| units suffix = _launches
+| x legends    = 2020 : 2021 : 2022 : 2023
+| y tick marks = 2
+}}
+{{col-break}}
+
+=== Launch sites ===
+{{ #invoke:Chart | bar chart
+| float   = right
+| width   = 420
+| height  = 320
+| stack   = 1
+| group 1 = 1:2:2:0 <!-- Mojave -->
+| group 2 = 0:0:0:1 <!-- Cornwall -->
+| colors       = MediumPurple : DodgerBlue
+| group names  = [[Mojave Air and Space Port|Mojave]] : [[Spaceport Cornwall|Cornwall]]
+| units suffix = _launches
+| x legends    = 2020 : 2021 : 2022 : 2023
+| y tick marks = 2
+}}
+{{col-end}}
+
+== See also ==
+{{Portal|Spaceflight}}
+{{commons category}}
+* [[NOTS-EV-1 Pilot]]
+* [[Pegasus (rocket)]]
+* [[StratoLaunch]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{cite web|url=https://virginorbit.com/wp-content/uploads/2018/11/Virgin-Orbit-Service-Guide.pdf|title=LauncherOne Service Guide|work=Version 1.1|publisher=Virgin Orbit|date=August 2018|id=18-S-1862|access-date=23 January 2021|archive-date=19 March 2019|archive-url=https://web.archive.org/web/20190319211045/https://virginorbit.com/wp-content/uploads/2018/11/Virgin-Orbit-Service-Guide.pdf|url-status=dead}}
+* {{cite web|url=https://static1.squarespace.com/static/5915eeab9de4bb10e36a9eac/t/598882d003596ea150e8f3aa/1502118612306/service-guide.pdf|title=LauncherOne Service Guide|work=Version 1.0|publisher=Virgin Orbit |date=7 August 2017|id=17-S-2156|access-date=1 November 2017|archive-url=https://web.archive.org/web/20171107005514/https://static1.squarespace.com/static/5915eeab9de4bb10e36a9eac/t/598882d003596ea150e8f3aa/1502118612306/service-guide.pdf|archive-date=7 November 2017|url-status=dead}}
+* [https://twitter.com/Virgin_Orbit/status/1350960438444511232 Release and ignition of LauncherOne on its first orbital flight], video, 17 January 2021.
+
+{{US launch systems}}
+{{Orbital launch systems}}
+{{Virgin Galactic}}
+
+[[Category:Microsatellite launch vehicles]]
+[[Category:Space launch vehicles of the United States]]
+[[Category:Air launch to orbit]]
+[[Category:Scaled Composites White Knight Two]]
+[[Category:Virgin Galactic]]
+[[Category:Virgin Orbit]]
+[[Category:Rocket launches in 2020]]
+[[Category:Rocket launches in 2021]]
+[[Category:Private space launch vehicles]]

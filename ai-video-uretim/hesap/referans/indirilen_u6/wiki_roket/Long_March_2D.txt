@@ -1,0 +1,1183 @@
+{{Short description|Chinese orbital carrier rocket}}
+{{Use British English|date=June 2020}}
+{{Use dmy dates|date=September 2022}}
+{{Infobox rocket
+|name           = Long March 2D
+|image          = CZ-2D rendering (cropped).jpg
+|caption        = Rendering of Long March 2D.
+
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[Shanghai Academy of Spaceflight Technology]]
+| country-origin = [[China]]
+
+|cpl            = US$30 million<ref>{{cite web|url=https://www.gao.gov/assets/690/686613.pdf|title=Surplus Missile Motors: Sale Price Drives Potential Effects on DOD and Commercial Launch Providers |publisher=Government Accountability Office|page=30|date=August 2017|access-date=22 June 2020}} {{PD-notice}}</ref>
+|status         = Active
+|sites          = [[Jiuquan Launch Area 2|LA-2/138]] and [[Jiuquan Launch Area 4|LA-4/SLS-2]], [[Jiuquan Satellite Launch Centre|JSLC]]<br/>[[Taiyuan Launch Area 9|LA-9]], [[Taiyuan Satellite Launch Center|TSLC]]<br/>[[Xichang Launch Area 3|LA-3]], [[Xichang Satellite Launch Center|XSLC]]
+|height         = {{cvt|41.056|m}}<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/cz2d.htm|title=CZ-2D|author=Mark Wade|publisher=Encyclopedia Astronautica|access-date=1 May 2008|url-status=dead|archive-url=https://web.archive.org/web/20080510150614/http://www.astronautix.com/lvs/cz2d.htm|archive-date=10 May 2008}}</ref>
+|diameter       = {{cvt|3.35|m}}
+|mass           = {{cvt|232250|kg}}
+|stages         = 2
+|launches       = 109
+|success        = 108
+|partial        = 1
+|first          = 9 August 1992
+|last           = 26 November 2026 ''(most recent)''
+ 
+|capacities = {{Infobox Rocket/Payload
+  |location     = LEO
+  |kilos        = {{cvt|3500|kg}}<ref name="bryce-2020"/>
+  }}
+{{Infobox Rocket/Payload
+  |location     = SSO
+  |kilos        = {{cvt|1300|kg}}<ref>{{cite web|url=http://www.cgwic.com/LaunchServices/LaunchVehicle/LM2D.html|title=LM-2D|publisher=China Great Wall Industry Corporation|access-date=11 March 2016|archive-date=21 July 2017|archive-url=https://web.archive.org/web/20170721043418/http://www.cgwic.com/LaunchServices/LaunchVehicle/LM2D.html|url-status=dead}}</ref>
+  }}
+|family         = [[Long March (rocket family)|Long March]]
+
+|stagedata = {{Infobox rocket/Stage
+  |type         = stage
+  |stageno      = First
+  |name         = 
+  |length       = 27.91 m
+  |diameter     = 3.35 m
+  |empty        = 
+  |gross        = 
+  |propmass     = {{cvt|182000|kg}}
+  |engines      = 4 [[YF-20|YF-21C]]
+  |thrust       = {{cvt|2961.6|kN}}
+  |alt-thrust   = 
+  |burntime     = 
+  |SI           = {{cvt|2550|m/s}}
+  |fuel         = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+  }}
+  {{Infobox rocket/Stage
+  |type         = stage
+  |stageno      = Second
+  |name         = 
+  |length       = 10.9 m
+  |diameter     = 3.35 m
+  |empty        = 
+  |gross        = 
+  |propmass     = {{cvt|52700|kg}}
+  |engines      = 1 [[YF-20|YF-24C]]<br/>(1 x YF-22C (Main))<br>(4 x YF-23C (Vernier))
+  |thrust       = {{cvt|742.04|kN}} (Main)<br>{{cvt|47.1|kN}} (Vernier)
+  |alt-thrust   =
+  |burntime     =
+  |SI           = {{cvt|2942|m/s|isp}} (Main)<br/>{{cvt|2834|m/s|isp}} (Vernier)
+  |fuel         = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+  }}
+{{Infobox rocket/stage
+| type          = stage
+| stageno       = Third
+| diff          = optional
+| name          = [[Yuanzheng-1|YZ-3]]
+| engines       = 1 × [[YF-50]]D
+| thrust        = {{cvt|6.5|kN}}
+| SI            = {{cvt|315.5|isp}}
+| burntime      = 
+| fuel          = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+}}
+
+The '''Long March 2D''' ({{lang-zh|长征二号丁火箭}}), also known as the '''Chang Zheng 2D''', '''CZ-2D''', and '''LM-2D''', is a Chinese [[Multistage rocket|two-stage]] [[orbit]]al [[Launch vehicle|carrier rocket]] mainly used for launching [[Low Earth orbit|LEO]] and [[Sun-synchronous orbit|SSO]] satellites. It is manufactured by the [[Shanghai Academy of Spaceflight Technology]] (SAST).<ref name="bryce-2020">{{cite web|url=https://docs.google.com/gview?url=https://brycetech.com/reports/report-documents/China_Orbital_Launch_Activity_2020.pdf|title=China's Orbital Launch Activity 2020|work=Bryce Space and Technology|date=27 May 2020|access-date=22 June 2020}}</ref>
+
+Unlike all other members of the [[Long March 2]] rocket family, the Long March 2D is a two-stage version of the [[Long March (rocket family)|Long March 4]] launch vehicle.<ref name="bryce-2020"/><ref>{{cite web|title=Long March 2D launch vehicle (LM-2D)|url=http://cn.cgwic.com/LaunchServices/LaunchVehicle/LM2D.html|publisher=China Great Wall Industry Corporation|access-date=3 February 2018|language=zh}}</ref>
+
+It is mainly launched from areas LA-2B and [[Jiuquan Launch Area 4|LA-4]] at the [[Jiuquan Satellite Launch Center]]. The Long March 2D made its maiden flight on 9 August 1992. It was initially used to launch [[Fanhui Shi Weixing|FSW-2]] and [[Fanhui Shi Weixing|FSW-3]] [[reconnaissance satellite]]s. More recently it has also launched from LA-9 TSLC and LA-3 XSLC.
+
+==Launch statistics==
+
+{{as of|May 2026}} LM 2D has launched 105 times :
+{{ #invoke:Chart | bar chart
+| height = 300
+| width = 600
+| stack = 1
+| y tick marks= 5
+| group 1 =  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0: 0: 0: 0: 0: 0:  0    <!-- failure -->
+| group 2 =  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  1:  0:  0:  0:    0: 0: 0: 0: 0: 0:  0    <!-- Part fail -->
+| group 3 =  1:  0:  1:    0:  1:  0:  0:  0:    0:  0:  0:  1:  1:    2:  0:  1:  2:  1:    3:  1:  3:  2:  2:    4:  5:  3:  8:  1:    7: 6: 15:13: 9: 7:  8    <!-- Success -->
+| group 4 =  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0: 0: 0: 0: 0: 0:  0   <!-- planned -->
+
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 1992 ::: 1995 ::::: 2000 ::::: 2005 ::::: 2010 ::::: 2015 ::::: 2020 ::::: 2025 :
+}}
+
+== List of launches ==
+{{main|List of Long March launches}}
+[[File:Long March 2D launching VRSS-1.jpg|thumb|upright=1.0|right|Long March 2D launch of [[VRSS-1]] in September 2012]]
+[[File:Long March 2D launching off pad with VRSS-1.jpg|thumb|upright=1.0|right|Launch of the first Venezuelan Earth observation satellite, VRSS-1 / Miranda, by the LM-2D launch vehicle.]]
+[[File:Long March 2D launching VRSS-1 afar.jpg|thumb|upright=1.0|right|Launch of the first Venezuelan Earth observation satellite, VRSS-1 / Miranda.]]
+
+The Long March 2D made its maiden flight on 9 August 1992.
+
+{{sticky header}}
+{| class="wikitable sticky-header"
+! Flight number
+! Serial number
+! Date (UTC)
+! Launch site
+! Upper stage
+! Payload
+! Orbit
+! Result
+|-
+
+|1
+|Y1
+|9 August 1992<br/>08:00
+|[[Jiuquan Launch Area 2|LA-2/138]], [[Jiuquan Satellite Launch Center|JSLC]]
+|None
+|[[Fanhui Shi Weixing|FSW-2 No.1]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+|2
+|Y2
+|3 July 1994<br/>08:00
+|LA-2/138, JSLC
+|None
+|[[Fanhui Shi Weixing|FSW-2 No.2]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+|3
+|Y3
+|20 October 1996<br/>07:20
+|LA-2/138, JSLC
+|None
+|[[Fanhui Shi Weixing|FSW-2 No.3]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+|4
+|Y4
+|3 November 2003<br/>07:20
+|[[Jiuquan Launch Area 4|LA-4/SLS-2]], JSLC
+|None
+|[[Fanhui Shi Weixing|FSW-3 No.1]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+|5
+|Y5
+|27 September 2004<br/>08:00
+|LA-4/SLS-2, JSLC
+|None
+|[[Fanhui Shi Weixing|FSW-3 No.2]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+|6
+|Y6
+|5 July 2005<br/>22:40
+|LA-4/SLS-2, JSLC
+|None
+|[[Shijian|Shijian 7]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|7
+|Y7
+|29 August 2005<br/>08:45
+|LA-4/SLS-2, JSLC
+|None
+|[[Fanhui Shi Weixing|FSW-3 No.3]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+|8
+|Y8
+|25 May 2007<br/>07:12
+|LA-4/SLS-2, JSLC
+|None
+|[[Yaogan|Yaogan 2]]<br/>[[ZDPS-1]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|9
+|Y12
+|5 November 2008<br/>00:15
+|LA-4/SLS-2, JSLC
+|None
+|[[Shiyan (satellite)|Shiyan 3]]<br/>[[Chuangxin-1-02]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|10
+|Y9
+|1 December 2008<br/>04:42
+|LA-4/SLS-2, JSLC
+|None
+|[[Yaogan|Yaogan 4]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|11
+|Y10
+|9 December 2009<br/>08:42
+|LA-4/SLS-2, JSLC
+|None
+|[[Yaogan|Yaogan 7]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|12
+|Y15
+|15 June 2010<br/>01:39
+|LA-4/SLS-2, JSLC
+|None
+|[[Shijian|Shijian 12]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|13
+|Y14
+|24 August 2010<br/>07:10
+|LA-4/SLS-2, JSLC
+|None
+|[[Tianhui-1A]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|14
+|Y11
+|22 September 2010<br/>02:42
+|LA-4/SLS-2, JSLC
+|None
+|[[Yaogan|Yaogan 11]]<br/>[[ZDPS-1A]]<br/>[[ZDPS-1B]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|15
+|Y19
+|20 November 2011<br/>00:15
+|LA-4/SLS-2, JSLC
+|None
+|[[Shiyan (satellite)|Shiyan 4]]<br/>[[Chuangxin-1-03]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|16
+|Y17
+|6 May 2012<br/>07:10
+|LA-4/SLS-2, JSLC
+|None
+|[[Tianhui-1B]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|17
+|Y16
+|29 September 2012<br/>04:12
+|LA-4/SLS-2, JSLC
+|None
+|[[VRSS-1]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|18
+|Y22
+|18 December 2012<br/>16:13
+|LA-4/SLS-2, JSLC
+|None
+|[[Göktürk-2]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|19
+|Y18
+|26 April 2013<br/>04:13
+|LA-4/SLS-2, JSLC
+|None
+|[[Gaofen 1]]<br/>[[TurkSat-3USat]]<br/>[[NEE-01 Pegaso]]<br/>[[CubeBug-1]]
+|[[Sun Synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|20
+|Y23
+|25 November 2013<br/>02:12
+|LA-4/SLS-2, JSLC
+|None
+|[[Shiyan (satellite)|Shiyan 5]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|21
+|Y25
+|4 September 2014<br/>00:15
+|LA-4/SLS-2, JSLC
+|None
+|[[Chuangxin-1-04]]<br/>[[Lingqiao]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|22
+|Y24
+|20 November 2014<br/>07:12
+|LA-4/SLS-2, JSLC
+|None
+|[[Yaogan|Yaogan 24]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|23
+|Y21
+|14 September 2015<br/>04:42
+|LA-4/SLS-2, JSLC
+|None
+|[[Gaofen 9]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|24
+|Y37
+|7 October 2015<br/>04:13
+|LA-4/SLS-2, JSLC
+|None
+|[[Jilin-1]]A<br/>[[Jilin-1]]B<br/>[[Jilin-1]]C<br/>[[Jilin-1]]D
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|25
+|Y26
+|26 October 2015<br/>07:10
+|LA-4/SLS-2, JSLC
+|None
+|[[Tianhui-1C]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|26
+|Y31
+|17 December 2015<br/>00:12
+|LA-4/SLS-2, JSLC
+|None
+|[[Dark Matter Particle Explorer|DAMPE]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|27
+|Y36
+|5 April 2016<br/>17:38
+|LA-4/SLS-2, JSLC
+|None
+|[[Shijian|Shijian 10]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+|28
+|Y27
+|15 May 2016<br/>02:43
+|LA-4/SLS-2, JSLC
+|None
+|[[Yaogan|Yaogan 30]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|29
+|Y32
+|15 August 2016<br/>17:40
+|LA-4/SLS-2, JSLC
+|None
+|[[QUESS|QSS]]<br/>[[LiXing-1]]<br/>[[3Cat-2]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|30
+|Y34
+|11 November 2016<br/>23:14
+|LA-4/SLS-2, JSLC
+|None
+|[[Yunhai-1-01]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|31
+|Y33
+|21 December 2016<br/>19:22
+|LA-4/SLS-2, JSLC
+|None
+|[[TanSat]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|32
+|Y39
+|28 December 2016<br/>03:23
+|[[Taiyuan Launch Area 9|LA-9]], [[Taiyuan Satellite Launch Center|TSLC]]
+|None
+|[[SuperView-1 01]]<br/>[[SuperView-1 02]]<br/>[[BY70-1]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Partial failure}}
+|-
+
+|33
+|Y30
+|9 October 2017<br/>04:13
+|LA-4/SLS-2, JSLC
+|None
+|[[VRSS-2]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|34
+|Y47
+|3 December 2017<br/>04:11
+|LA-4/SLS-2, JSLC
+|None
+|[[LKW-1]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|35
+|Y48
+|23 December 2017<br/>04:14
+|LA-4/SLS-2, JSLC
+|None
+|[[LKW-2]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|36
+|Y40
+|9 January 2018<br/>03:24
+|LA-9, TSLC
+|None
+|[[SuperView-1 03]]<br/>[[SuperView-1 04]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|37
+|Y49
+|13 January 2018<br/>07:10
+|LA-4/SLS-2, JSLC
+|None
+|[[LKW-3]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|38
+|Y13
+|2 February 2018<br/>07:51
+|LA-4/SLS-2, JSLC
+|None
+|[[CSES Mission|CSES-01 (Zhangheng 1)]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|39
+|Y50
+|17 March 2018<br/>07:10
+|LA-4/SLS-2, JSLC
+|None
+|[[Land Surveying Satellite-4|LKW-4]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|40
+|Y20
+|2 June 2018<br/>04:13
+|LA-4/SLS-2, JSLC
+|None
+|[[Gaofen 1|Gaofen 6]]<br/>Luojia 1
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|41
+|Y28
+|19 November 2018<br/>23:40
+|LA-4/SLS-2, JSLC
+|None
+|[[Shiyan (satellite)|Shiyan 6-01]]<br/>Jiading 1<br/>Tianzhi-1
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|42
+|Y38
+|7 December 2018<br/>04:12
+|LA-4/SLS-2, JSLC
+|None
+|[[SaudiSat 5A,5B|SaudiSat 5A]]<br/>[[SaudiSat 5A,5B|SaudiSat 5B]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|43
+|Y35
+|29 December 2018<br/>08:00
+|LA-4/SLS-2, JSLC
+|[[Yuanzheng-1|YZ-3]]
+|[[Yunhai-2]] 01-06<br/>[[Hongyan-1]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+|44
+|Y43
+|25 September 2019<br/>00:54
+|LA-4/SLS-2, JSLC
+|None
+|[[Yunhai-1-02]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|45
+|Y58
+|15 January 2020<br/>02:53
+|LA-9, TSLC
+|None
+|[[Jilin-1#Wideband satellites|Jilin-1 Kuanfu-01]]<br/>[[ÑuSat]]-7<br/>[[ÑuSat]]-8
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|46
+|Y61
+|19 February 2020<br/>21:07
+|[[Xichang Launch Area 3|LA-3]], [[Xichang Satellite Launch Center|XSLC]]
+|None
+|[[XJSS]] C/D/E/F
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+|47
+|Y51
+|31 May 2020<br/>08:53
+|LA-4/SLS-2, JSLC
+|None
+|[[Gaofen 9-02]]<br/>HEAD-4
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|48
+|Y52
+|17 June 2020<br/>07:19
+|LA-4/SLS-2, JSLC
+|None
+|[[Gaofen 9-03]]<br/>HEAD-5<br/>ZDPS-3
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|49
+|Y29
+|4 July 2020<br/>23:44
+|LA-4/SLS-2, JSLC
+|None
+|[[Shiyan (satellite)|Shiyan 6-02]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|50
+|Y56
+|6 August 2020<br/>04:01
+|LA-4/SLS-2, JSLC
+|None
+|[[Gaofen 9-04]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|51
+|Y57
+|23 August 2020<br/>02:27
+|LA-4/SLS-2, JSLC
+|None
+|[[Gaofen 9-05]]<br/>Tiantuo 5
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|52
+|Y54
+|11 June 2021<br/>03:03
+|LA-9, TSLC
+|None
+|Beijing-3A<br/>Hisea-2<br/>[[Origin Space|Yang Wang-1]]<br/>Tianjian (TKSY01-TJ)
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|53
+|Y74
+|3 July 2021<br/>02:51
+|LA-9, TSLC
+|None
+|[[Jilin-1#Wideband satellites|Jilin-1 Kuanfu-01B]]<br/>[[Jilin-1]] [[Gaofen]]-03D × 3<br/>Xingshidai-10
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+|54
+|Y62
+|29 July 2021<br/>04:01
+|LA-4/SLS-2, JSLC
+|None
+|Tianhui-1D
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+| 55
+| Y53
+| 14 October 2021<br/>10:51
+| LA-9, TSLC
+| None
+| [[Chinese H-alpha Solar Explorer|CHASE (Chinese Hα Solar Explorer)]]<br/>Golden Bauhinia-2<br/>Guidao Daqi Midu TSW<br/>HEAD-2E<br/>HEAD-2F<br/>MOTS<br/>QX-1<br/>SSS-1<br/>SSS-2A<br/>Tianshu-1<br/>Tianyuan-1
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| 56
+| Y63
+| 6 November 2021<br/>03:00
+| LA-3, XSLC
+| None
+| [[Yaogan]] 35A<br/>[[Yaogan]] 35B<br/>[[Yaogan]] 35C
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+
+| 57
+| Y41
+| 29 December 2021<br/>11:13
+| LA-4/SLS-2, JSLC
+| None
+| [[Tianhui-4]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| 58
+| Y70
+| 17 January 2022<br/>02:35
+| LA-9, TSLC
+| None
+| [[Shiyan (satellite)|Shiyan 13]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| 59
+| Y79
+| 5 May 2022<br/>02:38
+| LA-9, TSLC
+| None
+| [[Jilin-1#Wideband satellites|Jilin-1 Kuanfu-01C]]<br/>[[Jilin-1]] [[Gaofen]]-03D × 7
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| 60
+| Y64
+| 23 June 2022<br/>02:22 
+| LA-3, XSLC
+| None
+| [[Yaogan]] 35-02A<br/>[[Yaogan]] 35-02B<br/>[[Yaogan]] 35-02C 
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+|61
+|Y65
+|29 July 2022<br/>13:28
+|LA-3, XSLC
+|None
+|[[Yaogan]] 35-03A<br/>[[Yaogan]] 35-03B<br/>[[Yaogan]] 35-03C 
+|[[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+|62
+|Y66
+|19 August 2022<br/>17:37
+|LA-3, XSLC
+|None
+|[[Yaogan]] 35-04A<br/>[[Yaogan]] 35-04B<br/>[[Yaogan]] 35-04C 
+|[[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+|63
+|Y75
+|24 August 2022<br/>03:01
+|LA-9, TSLC
+|None
+|Beijing-3B
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|64
+|Y67
+|6 September 2022<br/>04:19
+|LA-3, XSLC
+|None
+|[[Yaogan]] 35-05A<br/>[[Yaogan]] 35-05B<br/>[[Yaogan]] 35-05C
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|65
+|Y76
+|20 September 2022<br/>23:15
+| LA-4/SLS-2, JSLC
+|None
+|[[Yunhai-1]] 03
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|66
+|Y68
+|26 September 2022<br/>13:38
+|LA-3, XSLC
+|None
+|[[Yaogan]] 36-01A<br/>[[Yaogan]] 36-01B<br/>[[Yaogan]] 36-01C
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|67
+|Y55
+|8 October 2022<br/>23:43
+| LA-4/SLS-2, JSLC
+|None
+|[[Advanced Space-based Solar Observatory|ASO-S]] ([[Kuafu project|Kuafu-1]])
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|68
+|Y69
+|14 October 2022<br/>19:12 
+|LA-3, XSLC
+|None
+|[[Yaogan]] 36-02A<br/>[[Yaogan]] 36-02B<br/>[[Yaogan]] 36-02C
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|69
+|Y72
+|29 October 2022<br/>01:01
+|LA-4/SLS-2, JSLC
+|None
+|[[Shiyan (satellite)|Shiyan 20C]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|70
+|Y89
+|27 November 2022<br/>12:23
+|LA-3, XSLC
+|None
+|[[Yaogan]] 36-03A<br/>[[Yaogan]] 36-03B<br/>[[Yaogan]] 36-03C
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|71
+|Y45
+|8 December 2022<br/>18:31
+|LA-9, TSLC
+|None
+|[[Gaofen]] 5-01A
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|72
+|Y80
+|14 December 2022<br/>18:25
+|LA-3, XSLC
+|None
+|[[Yaogan]] 36-04A<br/>[[Yaogan]] 36-04B<br/>[[Yaogan]] 36-04C
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|73
+|Y73
+|13 January 2023<br/>07:00
+|LA-4/SLS-2, JSLC
+|None
+|[[Yaogan]] 37<br/>[[Shiyan (satellite)|Shiyan 22A]]<br/>[[Shiyan (satellite)|Shiyan 22B]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|74
+|Y71
+|15 January 2023<br/>03:14
+|LA-9, TSLC
+|None
+|Beiyou-1<br/>[[Jilin-1]] Gaofen-03D 34<br/>[[Jilin-1]] Hongwai-A 07/08<br/>[[Jilin-1]] MF-02A 03/04/07<br/>Luojia-3-01<br/>Qilu-2/3<br/>Rizhao-3<br/>Golden Bauhinia-3/4/6
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|75
+|Y90
+|30 March 2023<br/>10:50
+|LA-9, TSLC
+|None
+|[[Hongtu-1|PIESAT-1A 01]]<br/>[[Hongtu-1|PIESAT-1B 01]]<br/>[[Hongtu-1|PIESAT-1B 02]]<br/>[[Hongtu-1|PIESAT-1B 03]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|76
+|Y88
+|15 June 2023<br/>05:30
+|LA-9, TSLC
+|None
+|8 × [[Jilin-1#High-resolution satellites|Jilin-1 Gaofen-03D]]<br/>30 x [[Jilin-1#High-resolution satellites|Jilin-1 Gaofen-06A]]<br/>2 x [[Jilin-1#Other satellites|Jilin-1 Pingtai-02A]]<br/>Heergousi-1
+|[[Sun-synchronous orbit|SSO]] 
+|{{Success}}
+|-
+|77
+|Y91
+|23 July 2023<br/>02:50
+|LA-9, TSLC
+|None
+|Lingxi-03<br/>Skysight AS-01<br/>Skysight AS-02<br/>Skysight AS-03
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|78
+|Y81
+|26 July 2023<br/>20:02
+|LA-3, XSLC
+|None
+|[[Yaogan]] 36-05A<br/>[[Yaogan]] 36-05B<br/>[[Yaogan]] 36-05C
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|79
+|Y82
+|31 August 2023<br/>07:36
+|LA-3, XSLC
+|None
+|[[Yaogan]] 39-01A<br/>[[Yaogan]] 39-01B<br/>[[Yaogan]] 39-01C
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|80
+|Y83
+|17 September 2023<br/>04:13
+|LA-3, XSLC
+|None
+|[[Yaogan]] 39-02A<br/>[[Yaogan]] 39-02B<br/>[[Yaogan]] 39-02C
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|81
+|Y84
+|5 October 2023<br/>00:24
+|LA-3, XSLC
+|None
+|[[Yaogan]] 39-03A<br/>[[Yaogan]] 39-03B<br/>[[Yaogan]] 39-03C
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|82
+|Y77
+|15 October 2023<br/>00:54
+|LA-4/SLS-2, JSLC
+|None
+|[[Yunhai-1]] 04
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|83
+|Y85
+|23 October 2023<br/>20:03
+|LA-3, XSLC
+|None
+|[[Yaogan]] 39-04A<br/>[[Yaogan]] 39-04B<br/>[[Yaogan]] 39-04C
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|84
+|Y59
+|23 November 2023<br/>10:00
+|LA-3, XSLC
+|[[Yuanzheng|YZ-3]]
+|[[Guowang|Hulianwang Jishu Shiyan 2A, 2B, 2C]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|85
+|Y86
+|10 December 2023<br/>01:58
+|LA-3, XSLC
+|None
+|[[Yaogan]] 39-05A<br/>[[Yaogan]] 39-05B<br/>[[Yaogan]] 39-05C
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|86
+|Y87
+|21 March 2024<br/>05:27
+|LA-4/SLS-2, JSLC
+|[[Yuanzheng|YZ-3]]
+|[[Yunhai-2]] × 6 (07-12)
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|87
+|Y102
+|2 April 2024<br/>22:56
+|LA-3, XSLC
+|None
+|[[Yaogan]] 42-01
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|88
+|Y97
+|15 April 2024<br/>04:12
+|LA-4/SLS-2, JSLC
+|None
+|SuperView Neo 3-01
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|89
+|Y103
+|20 April 2024<br/>23:45
+|LA-3, XSLC
+|None
+|[[Yaogan]] 42-02
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|90
+|Y98
+|20 May 2024<br/>03:06
+|LA-9, TSLC
+|None
+|[[Beijing-3C]] 01<br/>[[Beijing-3C]] 02<br/>[[Beijing-3C]] 03<br/>[[Beijing-3C]] 04
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|91
+|Y99
+|20 September 2024<br/>04:11
+|LA-9, TSLC
+|None
+|[[Jilin-1]] Kuanfu-02B (01-06) 
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|92
+|Y78
+|27 September 2024<br/>10:30
+|LA-4/SLS-2, JSLC
+|None
+|[[Shijian|Shijian-19]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|93
+|Y60
+|12 December 2024<br/>07:17
+|LA-4/SLS-2, JSLC
+|[[Yuanzheng|YZ-3]]
+|Gaosu Jiguang Zuanshi Xingzuo Shiyan Xitong (High-speed Laser Diamond Constellation Experimental System) × 5
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|94
+|Y99
+|16 December 2024<br/>18:50
+|LA-9, TSLC
+|None
+|[[Hongtu-1|PIESAT-2 09]]<br/>[[Hongtu-1|PIESAT-2 10]]<br/>[[Hongtu-1|PIESAT-2 11]]<br/>[[Hongtu-1|PIESAT-2 12]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|95
+|Y101
+|17 January 2025<br/>04:07
+|LA-4/SLS-2, JSLC
+|None
+|[[PRSC-EO1 satellite|PRSC-EO1]]<br/>Lantan-1<br/>Tianlu-1
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|96
+|Y100
+|15 March 2025<br/>04:11
+|LA-4/SLS-2, JSLC
+|None
+|SuperView Neo 3-02<br/>Tianyan 23
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|97
+|Y78
+|1 April 2025<br/>04:00
+|LA-4/SLS-2, JSLC
+|None
+|4 x SatNet test satellites
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|98
+|Y107
+|14 May 2025<br/>04:12
+|LA-4/SLS-2, JSLC
+|None
+|Xingshidai 27-38
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|99
+|Y42
+|14 June 2025<br/>07:56
+|LA-4/SLS-2, JSLC
+|None
+|[[CSES Mission|CSES-02 (Zhangheng 1-02)]] 
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|100
+|Y94
+|29 September 2025<br/>03:00
+|LA-3, XSLC
+|None
+|[[Shiyan (satellite)|Shiyan 30A<br/>Shiyan 30B]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|101
+|Y92
+|13 October 2025<br/>10:00
+|LA-4/SLS-2, JSLC
+|None
+|[[Shiyan (satellite)|Shiyan 31]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|102
+|Y95
+|12 March 2026<br/>22:33
+|LA-3, XSLC
+|None
+|[[Shiyan (satellite)|Shiyan 30C<br/>Shiyan 30D]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|103
+|Y105
+|25 March 2026<br/>22:51
+|LA-9, TSLC
+|None
+|SuperView Neo 2-05/06
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|104
+|Y109
+|24 April 2026<br/>06:35
+|LA-3, XSLC
+|None
+|SatNet test satellite
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|105
+|Y119
+|30 May 2026<br/>18:07
+|LA-3, XSLC
+|None
+|4 x SatNet test satellites
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|106
+|Y104
+|19 September 2026<br/>10:50
+|LA-9, TSLC
+|None
+|PIESAT-2 13-16
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|107
+|Y108
+|11 November 2026<br/>11:41
+|LA-4/SLS-2, JSLC
+|None
+|CAS Pathfinder-1
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|108
+|Y106
+|18 November 2026<br/>22:51
+|LA-9, TSLC
+|None
+|[[Shijian|Shijian-24]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+|109
+|Y113
+|26 November 2026<br/>09:38
+|LA-3, XSLC
+|None
+|[[Yaogan|Yaogan 49 Group 01]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[List of Long March launches (2025-2029)]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{cite web|url=http://cgwic.com/Launchservice/LM2D.html|title=LM-2D|publisher=China Great Wall Industry Corporation|access-date=9 August 2015|archive-date=21 September 2015|archive-url=https://web.archive.org/web/20150921065849/http://www.cgwic.com/Launchservice/LM2D.html|url-status=dead}}
+* {{cite web|url=http://space.skyrocket.de/doc_lau/cz-2.htm|title=CZ-2 (Chang Zheng-2)|publisher=Gunter's Space Page|access-date=9 August 2015}}
+
+{{Expendable launch systems}}
+{{Chinese space program}}
+{{Long March rockets}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Vehicles introduced in 1992]]

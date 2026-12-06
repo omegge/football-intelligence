@@ -1,0 +1,321 @@
+{{Short description|Launch vehicles developed by Astra}}
+{{Use dmy dates|date=April 2024}}
+{{More citations needed|date=August 2023}}
+{{Infobox rocket
+|name=Rocket 3
+|image=[[File:Astra Rocket 3.0 first mission 10.jpg|300px]]
+|caption=Rocket 3.0 being prepared to launch.
+|function=[[Orbital spaceflight|Orbital]] [[launch vehicle]]
+|manufacturer=Astra
+|country-origin=United States
+|cpl=US$2.5 million<ref>{{cite web |last1=Sheetz |first1=Michael |title=Rocket startup Astra trying for an orbital launch again in July, renewing fundraising efforts | date=16 June 2020 |url=https://www.cnbc.com/2020/06/16/san-francisco-startup-astra-is-going-for-its-first-orbital-rocket-launch-in-july.html|publisher=CNBC|access-date=17 December 2020}}</ref><ref>{{cite web |last1=Heater |first1=Brian |title=Rocket startup Astra emerges from stealth, aims to launch for as little as $1M per flight|date=3 February 2020 |url=https://techcrunch.com/2020/02/03/rocket-startup-astra-emerges-from-stealth-aims-to-launch-for-as-little-as-1m-per-flight/|publisher=TechCrunch|access-date=17 December 2020}}</ref>
+|height={{cvt|43|ft}}<ref name="PressKitLV0006"> </ref>
+|capacities={{Infobox rocket/payload
+  | location     = [[Sun-synchronous orbit|SSO]]
+  | altitude     = {{cvt|500|km}}
+  | kilos        = {{cvt|20-50|kg}}<ref name ="NASA LSP Fact Sheet for Venture Class">{{cite web |url=https://tdglobal.ksc.nasa.gov/servlet/sm.web.Fetch/NASA_LSP_Fact_Sheet_for_Venture_Class__5.21.21.pdf?rhid=1003&did=50162&type=released |title=NASA LSP Fact Sheet for Venture Class |date=May 2021}}</ref>
+  }}
+|comparable={{Unbulleted list
+  |[[Electron (rocket)|Electron]]
+  |[[Northrop Grumman Pegasus|Pegasus]]
+  }}
+|status=Retired
+|sites=[[Pacific Spaceport Complex – Alaska|PSCA]], [[Cape Canaveral Space Launch Complex 46|CCSFS SLC-46]]
+|launches=7 (+1 rocket destroyed before launch)
+|success=2
+|fail=5 (+1 rocket destroyed before launch)
+|stagedata={{Infobox rocket/stage
+  | type         = stage
+  | stageno      = First
+  | engines      = 5 Delphin
+  | fuel         = Kerosene/[[LOX]]
+  | thrust       = c. {{convert|32,500|lbf|kN|abbr=on}}<ref name="PressKitLV0006"/>
+  }}
+|stage2engines=1 Aether
+|stage2thrust={{convert|740|lbf|N|abbr=on}} vacuum<ref name="PressKitLV0006"/>
+|stage2fuel=Kerosene/[[LOX]]}}
+
+The '''Astra Rocket''' was a small-lift space launch vehicle series designed, manufactured, and operated by American company [[Astra (American spaceflight company)|Astra]] (formerly known as Ventions). The rockets were designed to be manufactured at minimal cost, employing very simple materials and techniques. They were also designed to be launched by a very small team, and be transported from the factory to the launch pad in standard shipping containers. 
+
+The Rocket name was shared by several launch vehicles. Rocket 1 was test vehicle made up of a booster equipped with five Delphin electric-pump-fed rocket engines, and a mass simulator meant to occupy the place of a second stage. Rocket 2 was a prototype similar to Rocket 1. Rocket 3 was a launch vehicle which added a pressure-fed second stage to the Delphin-powered booster. Its definitive variant, Rocket 3.3, featured a lengthened booster, and delivered satellites to orbit. Rocket 4 was to have been an all-new design for a larger, more powerful rocket. The rocket family originated in Small Air Launch Vehicle to Orbit (SALVO), a small launch vehicle powered by Astra's electric-pump-fed liquid rocket engine produced for the [[DARPA]] [[Airborne Launch Assist Space Access|ALASA]] program.<ref name="Foust2014SALVO">{{Cite web |last=Foust |first=Jeff |date=2014-06-02 |title=DARPA Developing Operational Pathfinder for ALASA Air Launch System |url=https://spacenews.com/40769darpa-developing-operational-pathfinder-for-alasa-air-launch-system/ |access-date=2023-09-26 |website=SpaceNews }}</ref> Following the end of the ALASA program, development of launch vehicle technology and systems continued, producing the Rocket family.<ref>{{cite web |title=Development and Flight-Testing of a High-Performance Electric-Pump Fed Launch Vehicle |url=https://techport.nasa.gov/view/94198 |website=NASA TechPort |publisher=NASA |access-date=11 June 2024}}</ref>
+
+The Rocket series was designed as a simple, low-cost space launch vehicle. No engine on the rocket made use of turbomachinery and the rocket's construction was of welded sheet aluminium as opposed to lightweight machined panels. It was also physically small, with the longest variant, Rocket 3.3, {{Cvt|43|ft|m|abbr=on}}<ref name="PressKitLV0006">{{cite web |url=https://astra.com/wp-content/uploads/2021/08/Astra_MediaKit_LV0006.pdf |title=Astra Media Kit LV0006 |date=28 August 2021}}</ref> in height.
+
+Astra's Rocket series was developed with experience gained from the company's work on the SALVO air-launched launch vehicle, for which the Delphin rocket engine was designed. Its career was marked by several series of failures; of 10 launch campaigns, only 2 missions were successfully completed.
+
+After the failure of Rocket 3.3 LV0010, production and operation of the Rocket 3 launcher was cancelled in favour of a new rocket, Rocket 4.
+
+== History ==
+Ventions, the predecessor to Astra, had developed an air-launched orbital launch system for the SALVO program. Development of an electric-pump-fed rocket engine, later known as Delphin, took place as part of SALVO in 2012.<ref name="Foust2014SALVO"></ref>
+
+In 2016, Ventions was re-incorporated as Astra, under the ownership of [[Chris Kemp]]. The reorganized company proceeded to begin the development of a new carrier rocket, designed to be as simple and as inexpensive as possible. The rocket was to be both very small and constructed of basic materials, in order to facilitate a goal of launching on a daily basis. Additionally, it was to be transported in standard shipping containers and have a highly automated launch system that required as few personnel as possible. To accelerate the development of this new launch system, Astra made use of designs and hardware from the SALVO rocket.<ref name=":0">{{Cite book |last=Vance |first=Ashlee |title=When the Heavens Went on Sale: The Misfits and Geniuses Racing to Put Space Within Reach |publisher=Ecco |year=2023 |isbn=9780062998873 |pages=204–320}}</ref>
+
+In 2017, Astra, under the name Ventions, received funding from NASA to develop the launch system.<ref>{{Cite web |last=Northon |first=Karen |date=2017-02-22 |title=NASA Establishes New Public-Private Partnerships |url=http://www.nasa.gov/press-release/nasa-establishes-new-public-private-partnerships-to-advance-us-commercial-space |access-date=2023-09-27 |website=NASA}}</ref>
+
+In November 2021, after nine years of development, Rocket 3.3 reach orbit for the first time.<ref name="sn-20210805"/>
+
+In August 2022, citing the poor reliability of Rocket 3, Astra announced that it was ending operations of the vehicle and transitioning into development of Rocket 4, an all-new design.<ref>{{Cite web |last=Foust |first=Jeff |date=2022-08-05 |title=Astra cancels Rocket 3 to focus on larger vehicle |url=https://spacenews.com/astra-cancels-rocket-3-to-focus-on-larger-vehicle/ |access-date=2023-09-26 |website=SpaceNews }}</ref><ref name="astra-2022q2">{{cite press release |url=https://investor.astra.com/news-releases/news-release-details/astra-announces-second-quarter-2022-financial-results |title=Astra announces second quarter 2022 financial results |date=4 August 2022 |access-date=5 August 2022 |publisher=[[Astra (American spaceflight company)|Astra]]}}</ref>
+
+== Variants ==
+
+=== SALVO ===
+
+SALVO (Small Affordable Launch Vehicle to Orbit, later Small Air Launch Vehicle to Orbit) was a two stage rocket with two electric-pump-fed engines on its first stage.<ref>{{Citation | last   = Vaughan | first  = David | contribution = Technology Development of an Electrically Driven Pump Fed Storable Liquid Bi Propellant for a Mars Ascent Vehicle | date = 2017-09-25 | title  = International Astronautical Congress 2017 | publisher = California Institute of Technology | contribution-url = https://dataverse.jpl.nasa.gov/dataset.xhtml?persistentId=hdl:2014/48568
+}}</ref> It was developed as a pathfinder for the much larger ALASA.<ref name="Foust2014SALVO"></ref> Only two people were required to launch the rocket - the pilot and the weapon system officer (WSO) of the F-15 carrier aircraft. ALASA was intended to send 45kg to orbit at a target launch price of $1 million USD.<ref>{{cite web |title=DARPA Awards Contracts for Airborne-launcher Study |url=https://spacenews.com/darpa-awards-contracts-airborne-launcher-study/ |website=SpaceNews |access-date=12 June 2024 |date=2012-06-04}}</ref> ALASA, along with SALVO, were terminated in 2015 due to technical challenges.<ref>{{cite web |last1=Gruss |first1=Mike |title=DARPA Scraps Plan To Launch Small Sats from F-15 Fighter Jet |url=https://spacenews.com/darpa-airborne-launcher-effort-falters/ |website=SpaceNews |access-date=12 June 2024 |date=30 November 2015}}</ref>
+
+=== Rocket 1 ===
+Rocket 1 was a test vehicle developed using unflown hardware and software from SALVO.<ref name=":0" /> This vehicle utilized five [[First stage (rocketry)|first stage]] "Delphin" engines. While second stage engine "Aether" was still being developed, an upper stage (second stage) mass simulator was used in its place.  A number of unsuccessful launch attempts were made between  March 2018 and July 2018, with launch ultimately taking place 20 July 2018; the launch was a failure.<ref name=":0" />
+
+=== Rocket 2 ===
+This launch had no customer and acted as a suborbital test flight using a mass simulator for the second stage, as the Aether second stage engine was still in development. There was no payload on board. The mission planned to fly on an azimuth of 195° from the spaceport, but the license did not disclose the planned altitude or downrange distance for the mission.<ref name=":0" /> The launch happened on 29 November 2018; the launch was a failure.
+
+=== Rocket 3 ===
+[[File:Astra Mission LV0006 Preperation 211014-F-YT028-1163.jpg|thumb|[[60th Air Mobility Wing]] transporting LV0006 on a [[C-17 Globemaster III]]]]
+Rocket 3 was a 11.6&nbsp;m (38&nbsp;ft) [[launch vehicle]] that had a payload capacity of 25&nbsp;kg (55&nbsp;lb) to a 500&nbsp;km (310&nbsp;mi) [[Sun-synchronous orbit]]. The rocket consisted of two stages. The first stage had five electric-pump-fed "Delphin" engines with 6,500&nbsp;lbf (29,kN) of thrust each. The second stage had one pressure-fed "Aether" engine with 740&nbsp;lbf (3.3kN) (vacuum) of thrust.{{fact|date=April 2024}}
+
+The first Rocket 3, "1 of 3" or "Rocket 3.0", completed a static fire test at [[Castle Airport]], [[California]]. It was planned to launch from [[Pacific Spaceport Complex – Alaska]] (PSCA) with attempted launches in late February and early March 2020, with the last launch attempt on 2 March 2020, as part of the [[DARPA Grand Challenge#2018 Launch Challenge|DARPA Launch Challenge]]. Three CubeSats for the [[United States Department of Defense|U.S. Department of Defense]] and the [[University of South Florida]], along with a space-based beacon designed to aid in space traffic management, were slated to ride into orbit on "1 of 3". On 2 March 2020, [[DARPA]] and Astra officials said the Prometheus [[CubeSat]], the [[University of South Florida]]'s two Articulated Reconnaissance and Communications Expedition (ARCE) [[Small satellite|nanosatellites]], and the space-based radio beacon payload were to be removed from the rocket after the end of the Launch Challenge. Astra had failed to launch within the DARPA Launch Challenge's launch window; launch preparations continued regardless for the test flight.<ref>{{Cite web |date=2020-05-11 |title=DARPA Launch Challenge Closes With No Winner |url=https://www.darpa.mil/news-events/2020-03-03 |access-date=2024-05-18 |archive-date=11 May 2020 |archive-url=https://web.archive.org/web/20200511115645/https://www.darpa.mil/news-events/2020-03-03 |url-status=live }}</ref> The rocket suffered a destructive fire at the launch pad on 23 March 2020.
+
+The second Rocket 3, "2 of 3" or "Rocket 3.1", was launched on 12 September 2020. The launch ended in failure.
+
+The third Rocket 3, "3 of 3" or "Rocket 3.2", was launched on 15 December 2020. The launch ended in failure.
+
+==== Rocket 3.3 ====
+
+On 20 November 2021, Astra's Rocket 3.3 vehicle (serial number LV0007) successfully reached orbit after launching from [[Pacific Spaceport Complex – Alaska]] (PSCA) carrying the demonstration payload [[Space Test Program|STP]]-27AD2 (COSPAR 2021-108A, SATCAT 49494) for the [[United States Space Force]].{{fact|date=April 2024}}
+
+On 15 March 2022, Astra Rocket 3.3 vehicle (serial number LV0009) successfully reached orbit with the Astra-1 mission.<ref>{{Cite web |last=Clark |first=Stephen |title=Astra launches first successful mission with operational satellites |url=https://spaceflightnow.com/2022/03/15/astra-launches-first-successful-mission-with-operational-satellites/ |access-date=2024-05-18 |date=2022-03-15|website=Spaceflight Now}}</ref>
+
+Rocket 3.3 failed 3 launches: 28 August 2021, 10 February 2022, 12 June 2022; see launch failures below.
+
+==Proposed variants==
+{{Infobox rocket
+|name=Rocket 4
+|function=[[Orbital spaceflight|Orbital]] [[launch vehicle]]
+|manufacturer=Astra
+|country-origin=United States
+|height={{cvt|18.9|m}}
+|launches=0
+|stagedata={{Infobox rocket/stage
+  | type         = stage
+  | stageno      = First
+  | engines      = 2 Chiron ([[Firefly Aerospace|Firefly]] Reaver engine variant)
+  | fuel         = Kerosene/[[LOX]]
+  | thrust       = c. {{convert|70,000|lbf|kN|abbr=on}} 
+  }}
+|stage2engines=1 [[Ursa Major Technologies#Engines|Hadley ITV]]
+|stage2thrust={{convert|6,500|lbf|N|abbr=on}} vacuum
+|stage2fuel=Kerosene/[[LOX]]|LEO-payload=550 kg}}
+
+===Rocket 4===
+Rocket 4 is to be a new launch vehicle, much larger than the previous Rocket 3.3 and capable of carrying up to {{cvt|600|kg|lb|abbr=on}} to orbit, and {{cvt|350|kg|lb|abbr=on}} to a sun-synchronous orbit.<ref name="foust23">{{Cite web |last=Foust |first=Jeff |date=2023-03-31 |title=Astra says Rocket 4 development on schedule for late 2023 first flight |url=https://spacenews.com/astra-says-rocket-4-development-on-schedule-for-late-2023-first-flight/ |access-date=2024-06-11 |website=SpaceNews |language=en-US}}</ref><ref name="clark-article">{{Cite web |last=Clark |first=Stephen |date=2023-08-15 |title=Astra's new rocket won't launch until 2024—if it ever flies |url=https://arstechnica.com/space/2023/08/fighting-for-survival-astra-taps-the-brakes-on-new-smallsat-launcher/ |access-date=2024-06-11 |website=Ars Technica |language=en-us}}</ref> The vehicle's upper stage is designed to integrate the [[Hadley engine|Ursa Major Hadley]] engine,<ref>{{Cite web |last=Erwin |first=Sandra |date=2023-04-24 |title=Ursa Major to supply upper-stage engine for Astra's new rocket |url=https://spacenews.com/ursa-major-to-supply-upper-stage-engine-for-astras-new-rocket/ |access-date=2024-06-11 |website=SpaceNews |language=en-US}}</ref> while the booster will feature 2 turbopump-fed engines, with a combined thrust of {{cvt|70000|lbf|kN|abbr=on}}.<ref name="foust22">{{Cite web |last=Foust |first=Jeff |date=2022-05-13 |title=Astra reveals details of next, larger rocket |url=https://spacenews.com/astra-reveals-details-of-next-larger-rocket/ |access-date=2024-06-11 |website=SpaceNews |language=en-US}}</ref> The booster engine, referred to as "Chiron", is procured from [[Firefly Aerospace]] under contract, in which Firefly modified [[Firefly_Aerospace#Reaver|Reaver]] engines to have different gimballing, thrust, and mixture control to meet Astra's needs as part of Firefly's rocket engine program.<ref>{{cite web |title=Firefly to Become the Premier Supplier of Rocket Engines and Spaceflight Components for the Emerging New Space Industry |url=https://firefly.com/firefly-to-become-the-premier-supplier-of-rocket-engines-and-spaceflight-components-for-the-emerging-new-space-industry/ |website=Firefly |access-date=17 July 2024 |archive-url=https://web.archive.org/web/20210812233223/https://firefly.com/firefly-to-become-the-premier-supplier-of-rocket-engines-and-spaceflight-components-for-the-emerging-new-space-industry/ |archive-date=12 August 2021}}</ref> Firefly would initially supply up to 50 Chirons to Astra.<ref>{{Cite web |last=Roulette |first=Joey |date=2021-09-21 |title=Launch startups Astra and Firefly ink secret rocket engine IP deal |url=https://www.theverge.com/2021/9/21/22670063/astra-firefly-reaver-rocket-engine-ip-agreement |access-date=2023-06-03 |website=The Verge |language=en-US}}</ref>
+
+=== Rocket 5 ===
+In September 2020, Astra submitted a proposal to the [[United States Air Force|Air Force]]'s [[AFWERX]] program titled "Responsive Launch Enabled by Astra's Rocket 5.0". Rocket 5 was to be a variant of the Rocket 3 dedicated to [[Sub-orbital spaceflight#Sub-orbital transportation|suborbital point-to-point delivery]], featuring a modified second stage between the Rocket 3's first and upper stages.<ref>{{cite web|last=Berger|first=Eric|date=2020-10-01|title=Astra pitches larger rocket, suborbital cargo-delivery plan to Air Force|url=https://arstechnica.com/science/2020/10/astra-pitches-larger-rocket-suborbital-cargo-delivery-plan-to-air-force/|publisher=Ars Technica|archive-date=2 October 2020|archive-url=https://web.archive.org/web/20201002072625/https://arstechnica.com/science/2020/10/astra-pitches-larger-rocket-suborbital-cargo-delivery-plan-to-air-force/|url-status=live|access-date=2020-10-02}}</ref>
+
+== Launch history ==
+{{ #invoke:Chart | bar chart
+| float   = center
+| width   = 450
+| height  = 300
+| stack   = 1
+| group 1 = 2:0:2:1:2
+| group 2 = 0:0:1:0:0
+| group 3 = 0:0:0:0:0
+| group 4 = 0:0:0:1:1
+| group 5 = 0:0:0:0:0
+| colors      = DarkRed : Black : Goldenrod : ForestGreen : LightBlue
+| group names = Failure : Loss before launch : Partial Failure : Success : Planned
+| x legends   = 2018:2019:2020:2021:2022
+| y tick marks= 3
+}}
+
+{| class="wikitable"
+! Flight
+! Date / time ([[Coordinated Universal Time|UTC]])
+! Rocket / Serial Number
+! Launch site
+! Payload
+! Payload mass
+! Orbit
+! Customer
+! Outcome{{refn|group=Note|For consistency, the outcome of the flight is measured by whether the rocket achieves a stable orbit. The company may have particular objectives for test flights that are more or less strenuous than reaching orbit.}}
+|-
+
+! rowspan="2" | 1
+| 20 July 2018<ref name="flight1">{{cite web|url=https://spacenews.com/alaska-launch-shrouded-in-secrecy/|title=Alaska launch shrouded in secrecy|last=Foust|first=Jeff|date=2018-07-27|publisher=SpaceNews |access-date=2020-03-23}}</ref>
+| Rocket 1
+| [[Pacific Spaceport Complex – Alaska|PSCA]], Pad 2<ref name="faa 18-112">{{cite web|url=https://www.faa.gov/about/office_org/headquarters_offices/ast/licenses_permits/media/LLS%2018-112,%20Rocket%201%20(PSCA),%20Signed%20(2018-03-30)|title=Commercial Space Transportation License No LLS 18-112|publisher=FAA|access-date=2018-04-03}} {{PD-notice}}</ref>
+| Mass Simulator
+| {{Unknown}}
+| Suborbital
+| Test Flight
+| {{Failure}}
+|-
+| colspan="8" | P120 mission for a commercial customer.<ref name="launchmanifest">{{cite web|url=https://www.akaerospace.com/sites/default/files/download/launch_0|title=PSCA Mission History|last=|website=Alaska Aerospace}}{{Dead link|date=May 2024 |bot=InternetArchiveBot |fix-attempted=yes }}</ref> The FAA reported an unknown mishap occurred during the launch;<ref name="flight1"/> Astra later noted the launch was successful.<ref name="nasaspaceflight">{{cite web|url=https://www.nasaspaceflight.com/2020/03/astra-darpa-launch-challenge/|title=Astra scrubs DARPA launch challenge attempt|date=2020-03-02|publisher=NASASpaceFlight.com|access-date=2020-03-23|archive-date=27 October 2020|archive-url=https://web.archive.org/web/20201027005725/https://www.nasaspaceflight.com/2020/03/astra-darpa-launch-challenge/|url-status=live}}</ref>
+|-
+
+! rowspan="2" | 2
+| 29 November 2018<ref name="flight2">{{cite web|url=https://spacenews.com/astra-space-suborbital-launch-fails/|title=Astra Space suborbital launch fails|last=Foust|first=Jeff|date=2018-12-06|publisher=SpaceNews|url-status=live|access-date=2020-03-23|archive-date=6 February 2020|archive-url=http://webarchive.loc.gov/all/20200206224908/https://spacenews.com/astra%2Dspace%2Dsuborbital%2Dlaunch%2Dfails/}}</ref>
+| Rocket 2
+| [[Pacific Spaceport Complex – Alaska|PSCA]], Pad 2<ref name="faa-18-144">{{cite web|url=https://www.faa.gov/about/office_org/headquarters_offices/ast/licenses_permits/media/LLS%2018-114%20Rocket%202%20(PSCA)%20Signed%20(2018-10-15)|title=Commercial Space Transportation License; License Number LLS 18-144|publisher=FAA|access-date=2018-10-17}} {{PD-notice}}</ref>
+| Mass Simulator
+| {{Unknown}}
+| Suborbital
+| Test Flight
+| {{Failure}}
+|-
+| colspan="8" | Launch for a commercial customer.<ref>{{cite web|last1=|title=2018 AAC Annual Report|url=https://akaerospace.com/wp-content/uploads/2021/01/2018.pdf|access-date=1 March 2025|website=Alaska Aerospace}}</ref> Flight ended earlier than planned, likely due to engine failure.<ref name="flight2"/><ref name="nasaspaceflight"/> Rather than including an active second stage, this launch carried an "upper stage mass simulator".<ref name="flight2"/>
+|-
+
+! rowspan="2" | N/A
+| 23 March 2020
+| Rocket 3.0
+| [[Pacific Spaceport Complex – Alaska|PSCA]], Pad 3B<ref name="challenge-pads">{{Cite tweet |number=1234229695501090816 |user=MasterActual |title=Correct. |first=Todd |last=Master |archive-url=https://web.archive.org/web/20200301233532/https://twitter.com/MasterActual/status/1234229695501090816 |archive-date=2020-03-01 |url-status=live}}</ref>
+| N/A
+| N/A
+| [[Low Earth Orbit|LEO]]
+| [[DARPA Launch Challenge]]
+| {{Failure|Precluded}}
+|-
+| colspan="8" | "1 of 3". Initially intended to be part of the [[DARPA Grand Challenge#2018 Launch Challenge|DARPA Launch Challenge]], but failed to launch within the challenge's launch window due to an issue with a sensor for the [[guidance, navigation, and control]] systems.<ref name="sfn-20200321">{{cite web|last=Clark|first=Stephen|url=https://spaceflightnow.com/2020/03/21/astra-readies-for-possible-launch-attempt-next-week/|title=Astra readies for possible launch attempt next week|publisher=Spaceflight Now|date=21 March 2020|access-date=22 March 2020|archive-date=22 March 2020|archive-url=https://web.archive.org/web/20200322004616/https://spaceflightnow.com/2020/03/21/astra-readies-for-possible-launch-attempt-next-week/|url-status=live}}</ref><ref name="sn-20200303">{{cite web |url=https://spacenews.com/darpa-launch-challenge-ends-without-winner/|title=DARPA Launch Challenge ends without winner|last=Foust|first=Jeff|date=2 March 2020|publisher=SpaceNews|access-date=3 March 2020 }}</ref> The rocket was reused for the next launch without DARPA involvement, but on 23 March 2020, the rocket exploded during testing, with no personnel injuries.<ref>{{cite web|last=Sheetz|first=Michael |url=https://www.cnbc.com/2020/04/05/rocket-startup-astra-trims-staff-to-survive-pandemic-until-next-year.html|title=Rocket startup Astra trims staff to survive pandemic until next year|publisher=CNBC|date=5 April 2020|access-date=12 June 2020|archive-date=26 May 2020|archive-url=https://web.archive.org/web/20200526194443/https://www.cnbc.com/2020/04/05/rocket-startup-astra-trims-staff-to-survive-pandemic-until-next-year.html|url-status=live}}</ref>
+|-
+
+! rowspan="2" | 3
+| 12 September 2020<br/>03:19<ref name="sfn-20200914"/>
+| Rocket 3.1
+| [[Pacific Spaceport Complex – Alaska|PSCA]], Pad 3B
+| None<ref>{{cite web|url=https://spaceflightnow.com/2020/08/01/astra-readies-small-satellite-launcher-for-test-flight-from-alaska/|title=Astra readies small satellite launcher for test flight from Alaska |last=Clark|first=Stephen|publisher=Spaceflight Now|date=1 August 2020|access-date=2 August 2020|archive-date=3 August 2020|archive-url=https://web.archive.org/web/20200803051835/https://spaceflightnow.com/2020/08/01/astra-readies-small-satellite-launcher-for-test-flight-from-alaska/|url-status=live}}</ref>
+| N/A
+| [[Low Earth Orbit|LEO]]
+| None
+| {{Failure}}
+|-
+| colspan="8" | Formerly "2 of 3". Second attempt to launch a Rocket 3 for the first time. Initially intended to be the second of two launches for the [[DARPA Grand Challenge#2018 Launch Challenge|DARPA Launch Challenge]].<ref name="sheetz-20200616"/> 26.2 seconds after liftoff, engines were shut down by the range safety officer.<ref name="sfn-20200914">{{cite web|last=Clark|first=Stephen|title=Software fix could position Astra for another launch attempt by end of year|url=https://spaceflightnow.com/2020/09/14/software-fix-could-position-astra-for-another-launch-attempt-by-end-of-year/|publisher=Spaceflight Now|date=14 September 2020|access-date=15 September 2020|archive-date=15 September 2020|archive-url=https://web.archive.org/web/20200915213101/https://spaceflightnow.com/2020/09/14/software-fix-could-position-astra-for-another-launch-attempt-by-end-of-year/|url-status=live}}</ref><ref>{{Cite web |title=Stage Survivability After Launch Abort |url=https://www.faa.gov/media/86231 |archive-url=https://web.archive.org/web/20250106174924/https://www.faa.gov/media/86231 |archive-date=2025-01-06 |access-date=2025-01-26 |website=www.faa.gov}}</ref>
+|-
+
+! rowspan="2" | 4
+| 15 December 2020<br/>20:55<ref>{{cite web|last=Lapidus|first=Sarah|title=Astra to try again today after weather delayed rocket launch attempt|url=http://www.newsminer.com/kodiak/astra-to-try-again-today-after-weather-delayed-rocket-launch-attempt/article_5fa91e39-3607-5b28-b972-a7e725cfa1b4.html|url-status=live|archive-url=https://web.archive.org/web/20201215215424/http://www.newsminer.com/kodiak/astra-to-try-again-today-after-weather-delayed-rocket-launch-attempt/article_5fa91e39-3607-5b28-b972-a7e725cfa1b4.html|archive-date=15 December 2020|access-date=2020-12-15|publisher=Fairbanks Daily News-Miner}}</ref>
+| Rocket 3.2<ref name="sheetz-20200616"/>
+| [[Pacific Spaceport Complex – Alaska|PSCA]], Pad 3B
+| None<ref>{{cite web|title=Rocket 3.2 Ready To Launch!|url=https://astra.com/blog/rocket-3-2-ready-to-launch/|access-date=2020-12-15|website=astra.com|date=11 December 2020|archive-date=15 December 2020|archive-url=https://web.archive.org/web/20201215215432/https://astra.com/blog/rocket-3-2-ready-to-launch/|url-status=live}}</ref>
+| N/A
+| [[Low Earth Orbit|LEO]]
+| None
+| {{Failure}}<ref>{{cite tweet |number=1338982770085916678 |user=SciGuySpace |title=Just finished a call with @Astra. Rocket was {{cvt|0.5|m/s}} short of orbit. With a better fuel mixture in the upper stage it would have orbited. Apogee of {{cvt|390|km}}. Rocket 3.3 will carry a payload, and there will be no hardware or software changes. |first1=Eric |last=Berger |access-date=15 December 2020}}</ref>
+|-
+| colspan="8" | Formerly "3 of 3". First Astra rocket to pass the [[Kármán line|Kármán Line]] and reach its target orbital altitude of 390 kilometers. Narrowly failed to reach stable orbit due to issues with the upper stage propellant mixture ratio,<ref name=":1"/><ref name=":2"/> but exceeded the company's expectations with an otherwise-successful climb into near-orbital space from Kodiak Island, Alaska.<ref name="ASTRA20201216">{{cite web|last=Clark|first=Stephen|url=https://spaceflightnow.com/2020/12/16/astras-smallsat-launcher-reaches-space-on-second-test-flight/|title=Astra's smallsat launcher reaches space on second test flight|publisher=Spaceflight Now|date=16 December 2020|access-date=16 December 2020}}</ref>
+|-
+
+! rowspan="2" | 5
+| 28 August 2021<br/>22:35<ref name="astra-20210805">{{cite web|url=https://astra.com/news/stp-27ad1/|title=Astra Announces Multi-Launch Contract And First Launch With Department Of Defense|publisher=Astra |date=5 August 2021|access-date=5 August 2021}}</ref>
+| Rocket 3.3 / LV0006<ref>{{cite web|last=Foust|first=Jeff|url=https://spacenews.com/astras-100-year-plan-qa-with-ceo-chris-kemp/|title=Astra's 100-year plan: Q&A with CEO Chris Kemp|publisher=SpaceNews|date=1 March 2021|access-date=5 August 2021}}</ref><ref>{{cite news|url=https://astra.com/news/on-the-ground-lv0006-static/|title=On The Ground: Launch Vehicle 0006 Static Test|newspaper=Astra|date=20 August 2021 |access-date=27 August 2021}}</ref>
+| [[Pacific Spaceport Complex – Alaska|PSCA]], Pad 3B
+| [[Space Test Program|STP]]-27AD1
+| 
+| [[Low Earth Orbit|LEO]]
+| [[U.S. Space Force]]
+| {{Failure}}
+|-
+| colspan="8" | First commercial Rocket 3 launch, and first of two demonstration launches for the U.S. Space Force.<ref name="sn-20210805">{{cite web|last=Foust|first=Jeff|url=https://spacenews.com/astra-to-make-next-orbital-launch-attempt-in-late-august-for-the-space-force/|title=Astra to make next orbital launch attempt in late August for the Space Force|publisher=SpaceNews|date=5 August 2021|access-date=5 August 2021}}</ref> An engine failure shortly after liftoff caused the rocket to drift sideways off the launch pad before ascending vertically. At approximately T+02:28, range safety ordered engine shutdown, terminating the flight.<ref>{{cite tweet|number=1431748557342601219|user=Astra|title=We suffered technical difficulties, but achieved 2.5 minutes of flight data. Every launch, whether successful or not, is an opportunity for us to learn. Our team will study the data and use this information to iterate on our next launch.|author=Astra}}</ref><ref name=":4"/> A fueling system propellant leak was determined to be the root cause of the problem.<ref name="Ars-10-12-21"/>
+|-
+
+! rowspan="2" | 6
+| 20 November 2021<br/>06:16<ref>{{cite web|last=Burghardt|first=Thomas|url=https://www.nasaspaceflight.com/2021/11/astra-fourth-orbital-attempt/|title=Astra successfully makes orbit on fourth attempt |publisher=NASASpaceFlight.com|date=20 November 2021|access-date=20 November 2021}}</ref>
+| LV0007<ref name="sn-20210813">{{cite web|last=Foust|first=Jeff|url=https://spacenews.com/astra-to-fly-upgraded-rocket-on-next-launch/|title=Astra to fly upgraded rocket on next launch|publisher=SpaceNews |date=13 August 2021|access-date=27 August 2021}}</ref>
+| [[Pacific Spaceport Complex – Alaska|PSCA]], Pad 3B
+| [[Space Test Program|STP]]-27AD2
+| 
+| [[Low Earth Orbit|LEO]]
+| [[U.S. Space Force]]
+| {{Success}}
+|-
+| colspan="8" | Second demonstration launch for the U.S. Space Force. This was Astra's first undisputed success.<ref name="sn-20210805"/>
+|-
+
+! rowspan="2" | 7
+| 10 February 2022<br/>20:00<ref>{{cite web |last=Beil |first=Adrian |url=https://www.nasaspaceflight.com/2022/02/astra-cape-canaveral-elana-41/ |title=Astra suffers failure on ELaNa 41 mission |date=10 February 2022 |access-date=11 February 2022 |work=[[NASASpaceFlight]]}}</ref>
+| LV0008
+| [[CCSFS|CC]], [[SLC-46]]
+| BAMA-1, INCA, QubeSat, R5-S1
+|
+| [[Low Earth Orbit|LEO]]
+| [[NASA]]
+| {{Failure}}
+|-
+| colspan="8" | NASA Venture Class Launch Services 2 (VCLS 2) Mission One, officially known as VCLS Demo-2A.<ref>{{cite web|last=Higginbotham|first=Scott|url=https://www.nasa.gov/sites/default/files/atoms/files/15.higginbotham_nasa_town_hall_2021_smallsat-csli.pdf|title=CubeSat Launch Initiative – Upcoming Flights|page=3|publisher=NASA|date=9 August 2021|access-date=22 September 2021}} {{PD-notice}}</ref> The [[Educational Launch of Nanosatellites|ELaNa 41]] mission, consisting of four CubeSats, was launched on this flight.<ref>{{cite web |url=https://www.nasa.gov/content/upcoming-elana-cubesat-launches |title=Upcoming ELaNa CubeSat Launches |publisher=[[NASA]] |date=16 November 2021 |access-date=24 November 2021}}</ref><ref>{{cite web|last=Foust|first=Jeff|url=https://spacenews.com/three-companies-win-nasa-small-launch-contracts/|title=Three companies win NASA small launch contracts|publisher=SpaceNews|date=12 December 2020|access-date=19 June 2021}}</ref> An issue occurred after stage separation during flight which prevented delivery of the payloads into orbit.<ref name=":5">{{Cite web|author1=Wall|date=2022-02-10|title=Astra rocket suffers catastrophic failure in 1st Florida launch, 4 satellites lost|url=https://www.space.com/astra-first-florida-launch-failure-february-2022|access-date=2022-02-10|website=Space.com|first=Mike}}</ref> The failure was later found to have been caused by a wiring error in the separation mechanism and a software flaw in the thrust vector system.<ref name=":6" />
+|-
+
+! rowspan="2" | 8
+| 15 March 2022<br />16:22<ref name=":7">{{cite web |last=Davenport |first=Justin |title=Astra successfully returns to flight with mission for Spaceflight Inc. |url=https://www.nasaspaceflight.com/2022/03/astra-return-to-flight/ |work=[[NASASpaceFlight]] |date=14 March 2022 |access-date=15 March 2022}}</ref>
+| LV0009
+| [[Pacific Spaceport Complex – Alaska|PSCA]], Pad 3B
+| S4 Crossover (EyeStar-S4), OreSat0, 16 × [[Swarm Technologies#Satellite constellation|SpaceBEE]],<ref>{{cite news|url=https://spacenews.com/swarm-launched-satellites-on-astra-mission/|title=Swarm launched satellites on Astra mission|date=22 March 2022|access-date=23 March 2022|work=SpaceNews}}</ref> 4 × [[Swarm Technologies#Satellite constellation|SpaceBEE NZ]]<ref>{{cite tweet |author-link=Jonathan McDowell |last=McDowell |first=Jonathan |user=planet4589 |number=1513365524889100292 |title=It's now clear that the Astra LV0009 mission launched 20 SpaceBEEs, namely SpaceBEE 112 to 127 and New Zealand flagged SpaceBEE NZ-11 to NZ-14. All but two are now ID'd by 18SPCS; no IDs yet for the SpaceBEEs launched on Transporter-4 |date=11 April 2022 |access-date=29 April 2022}}</ref>
+| 
+| [[Sun-synchronous orbit|SSO]]
+| [[NearSpace Launch]], [[Portland State University]]
+| {{Success}}
+|-
+| colspan="8" | Astra-1 rideshare mission for [[Spaceflight, Inc.]]; all payloads deployed successfully.<ref name=":7" /> S4 Crossover, carrying EyeStar-S4, remained attached to the second stage as intended.<ref>{{cite web |url=https://apps.fcc.gov/els/GetAtt.html?id=287294&x=. |title=S4 CROSSOVER Technical Description |work=NearSpace Launch, Inc. |publisher=[[Federal Communications Commission|FCC]] |date=6 December 2021 |access-date=6 December 2021}}</ref><ref>{{cite web |url=https://news.satnews.com/2022/03/14/nearspace-launch-joins-astras-upcoming-eyestar-s4-mission/ |title=NearSpace Launch Joins Astra's Upcoming EyeStar-S4 Mission |work=SatNews |date=14 March 2022 |access-date=16 March 2022}}</ref>
+|-
+
+! rowspan="2" | 9
+| 12 June 2022<br>17:43<ref name="sn-20220612">{{cite web |last=Foust |first=Jeff |url=https://spacenews.com/astra-launch-of-nasa-tropics-cubesats-fails/ |title=Astra launch of NASA TROPICS cubesats fails |work=[[SpaceNews]] |date=12 June 2022 |access-date=13 June 2022}}</ref>
+| LV0010
+| [[CCSFS|CC]], [[SLC-46]]
+| [[Time-Resolved Observations of Precipitation structure and storm Intensity with a Constellation of Smallsats|TROPICS]] × 2
+| {{cvt|{{#expr:56.04/3 round 0}}|kg}}<!-- derived from dividing total contract mass, 56.04 kg, by 3 --><ref>{{cite web|title=Time-Resolved Observations of Precipitation Structure and Storm Intensity with a Constellation of Smallsats (TROPICS) Mission Launch Services|url=https://sam.gov/opp/6660d1e719fb47f6b1b5013e3ae56fac/view?index=opp|access-date=2021-06-09|website=sam.gov}} {{PD-notice}}</ref>
+| [[Low Earth Orbit|LEO]]
+| [[NASA]]
+| {{Failure}}
+|-
+| colspan="8" | First of three planned launches for the TROPICS constellation.<ref name=":3">{{cite web|last=Potter|first=Sean|title=NASA Awards Launch Service Contract for TROPICS Mission|url=http://www.nasa.gov/press-release/nasa-awards-launch-service-contract-for-tropics-mission-to-study-storm-processes|publisher=NASA|date=26 February 2021|access-date=27 February 2021}} {{PD-notice}}</ref> Both satellites were lost as the rocket failed to reach orbit. The constellation was intended to consist of six satellites in total.<ref name="nasa-20220928">{{cite web |url=https://www.nasa.gov/feature/nasa-maintains-contractual-relationship-with-astra-presses-forward-with-tropics-mission |title=NASA Maintains Contractual Relationship with Astra, Presses Forward with TROPICS Mission |work=[[NASA]] |date=28 September 2022 |access-date=29 September 2022}}</ref> The remaining satellites were launched by [[Rocket Lab]]'s [[Rocket Lab Electron|Electron]] in May 2023.
+|}
+
+== Launch failures ==
+Of nine launches of Astra rockets, seven were failures, with an additional rocket destroyed during preparations for launch.
+
+=== Rocket 1 ===
+At approximately 22:00 [[Coordinated Universal Time|UTC]] on 20 July 2018, Rocket 1 left the [[Pacific Spaceport Complex – Alaska]] (PSCA) Launch Pad 2 for the company's first sub-orbital launch attempt. After approximately 27 seconds of propelled flight, the rocket began to fall, exploding after hitting the launch pad. As the launch took place in heavy fog and was furthermore kept secret, little was known about the launch failure. Confirmation of the failure took place a day later when the Federal Aviation Administration stated that a mishap had occurred.<ref name=":0" />
+
+=== Rocket 2 ===
+Rocket 2 was launched 30 November 2018 at 03:00 UTC from [[Pacific Spaceport Complex – Alaska]], Launch Pad 2, the same used for Rocket 1. After approximately 30 seconds of powered flight, the Delphin engines began to fail, causing the rocket to fall and crash into the ground. The maximum altitude attained by Rocket 2 was stated to be about {{Convert|100|m|ft|abbr=on}} greater than that for Rocket 1.<ref name=":0" />
+
+=== Rocket 3.0 destruction before launch ===
+On 23 March 2020, Rocket 3.0 was destroyed in an explosion during testing in preparation for launch. Partway through the series of tests, the supply of helium gas, used to prime parts of the rocket, was depleted. To complete a first stage test, it was decided to transfer surplus helium from the second stage into the booster. However, the helium had been cooled by the adjacent cryogenic liquid oxygen. A plastic valve used to control the flow of helium thereafter became stuck open due to the cold temperatures encountered, allowing unrestricted flow of helium into the booster. The resulting gas buildup caused a tank to rupture, causing the rocket to explode on the pad, destroying itself and the launch infrastructure.<ref name=":0" />
+
+=== Rocket 3.1 guidance failure ===
+On 12 September 2020, Rocket 3.1 was launched from the PSCA. After ascending for some 15 seconds, the rocket began to exhibit roll oscillation, which caused it to deviate from its intended trajectory. The rocket's flight was therefore terminated about 30 seconds after liftoff, destroying the vehicle.<ref name=":0" /><ref name="sheetz-20200616">{{cite web |last=Sheetz |first=Michael |url=https://www.cnbc.com/2020/06/16/san-francisco-startup-astra-is-going-for-its-first-orbital-rocket-launch-in-july.html |title=Rocket startup Astra trying for an orbital launch again in July 2020, renewing fundraising efforts |publisher=CNBC |date=16 June 2020 |access-date=16 June 2020 |archive-date=17 June 2020 |archive-url=https://web.archive.org/web/20200617033820/https://www.cnbc.com/2020/06/16/san-francisco-startup-astra-is-going-for-its-first-orbital-rocket-launch-in-july.html|url-status=live}}</ref>
+
+=== Rocket 3.2 failure to reach orbit ===
+On 15 December 2020 at roughly 20:55 UTC, Astra launched its third Rocket 3 vehicle, called Rocket 3.2. The rocket successfully passed the [[Kármán line|Kármán Line]] and reached its target orbital altitude of 390 kilometers, a first for Astra. However, due to issues with the upper stage's fuel mixture, the rocket failed to achieve orbit. The company declared the flight a success, arguing that their objective for the test flight was to achieve a successful cut-off of the first stage's main engine, which was achieved.<ref name=":0" /><ref name=":1">{{cite web|last=Sheetz|first=Michael|date=2020-12-15|title=Rocket startup Astra reaches space for the first time with second launch attempt from Alaska |url=https://www.cnbc.com/2020/12/15/astra-rocket-3point2-reaches-space-after-launch-from-alaska.html|publisher=CNBC|access-date=2020-12-16}}</ref><ref name=":2">{{cite web|last=Etherington|first=Darrell |url=https://techcrunch.com/2020/12/15/launch-startup-astras-rocket-reaches-space-for-the-first-time/|title=Launch startup Astra's rocket reaches space|publisher=TechCrunch|date=15 December 2020|access-date=16 December 2020}}</ref>
+
+=== Rocket 3.3 LV0006 engine failure ===
+On 28 August 2021 at 22:35 UTC, Astra launched its fourth Rocket 3 vehicle, Rocket 3.3 (serial number LV0006). The flight carried an instrumentation payload for the [[United States Space Force]] under the [[Space Test Program]], and a separation of payload from the launch vehicle was not planned. Shortly after liftoff, a single engine failure caused the vehicle to begin drifting horizontally for several tens of meters off the launch pad before beginning to ascend vertically.<ref name="Ars-10-12-21">{{cite web|url=https://arstechnica.com/science/2021/10/astra-explains-previous-failure-sets-october-date-for-next-launch-attempt/|title=Astra explains previous failure, sets October date for next launch attempt |author=Berger|publisher=Ars Technica|date=October 12, 2021|access-date=October 12, 2021|first=Eric}}</ref> The rocket then exceeded its allowable trajectory, and was destroyed about 2 minutes and 28 seconds after launch. The rocket reached a peak altitude of 50&nbsp;km (31&nbsp;mi) before crashing into the ocean downrange of the launch site. Astra determined a small propellant leakage from the launcher fueling system caused an explosion that disabled one of the five engines.<ref>{{Cite news |date=2021-08-29 |title=Astra Rocket's Test Launch for Space Force Fails to Reach Orbit |language=en |work=Bloomberg.com |url=https://www.bloomberg.com/news/articles/2021-08-29/astra-rocket-s-test-launch-for-space-force-fails-to-reach-orbit |access-date=2023-09-26}}</ref><ref name=":4">{{cite tweet|number=1431771682767876100 |user=jeff_foust|title=Just got off a brief call with Astra. One of the five first stage engines failed less than one second into flight. Range triggered the engine shutdown at T+2.5 minutes because the launch vehicle was outside its normal flight trajectory.|first=Jeff|last=Foust}}</ref>
+
+=== Rocket 3.3 LV0008 fairing deploy failure ===
+On 10 February 2022, Rocket 3.3 LV0008 successfully launched. However, the [[payload fairing]] failed to separate and ignition of the second-stage occurred with the fairing still attached. The second stage punched through the fairing and spun out of control. Shortly after this anomaly the flight was terminated and the payload lost. The post-launch investigation later found that the failure was caused by an error in the wiring diagram which prevented the fairings from separating completely before second stage ignition, coupled with a software problem that resulted in the upper stage engine being unable to use its thrust vector system to correct the tumbling after stage ignition.<ref>{{Cite web |date=2022-03-06 |title=Post-Launch Investigation: What We Found And Next Steps |url=https://astra.com/news/post-launch-investigation-what-we-found-and-next-steps/ |access-date=2023-09-26 |website=Astra }}</ref><ref name=":6">{{Cite web |date=2022-03-08 |title=Astra blames launch failure on wiring error and software flaw |url=https://spacenews.com/astra-blames-launch-failure-on-wiring-error-and-software-flaw/ |access-date=2022-03-14 |website=SpaceNews |language=en-US}}</ref>
+
+=== Rocket 3.3 LV0010 (TROPICS) fuel mixture failure ===
+On 12 June 2022, Astra Rocket 3.3 vehicle (serial number LV0010) failed to reach orbit after unusually high fuel consumption was observed. The rocket's payload, two TROPICS satellites for [[NASA]]'s TROPICS weather research (rainfall and [[hurricane]]s) constellation, was destroyed. A post-mission failure analysis determined that the high rate of fuel consumption was ultimately caused by fuel boiling within the regenerative cooling channels of the Aether engine. This effect, previously unobserved, was attributed to the warmer weather at the Cape Canaveral Space Force Station heating the fuel more before it was loaded onto the vehicle compared to the weather encountered at Astra's Alaska launch site. This was the final flight of Rocket 3.<ref>{{Cite web |last=Aubert |first=Zac |date=2023-03-01 |title=Astra Concludes Tropics-1 Launch Failure Investigation - TLP News |url=https://tlpnetwork.com/news/2023/03/astra-concludes-tropics-1-launch-failure-investigation |access-date=2023-09-26 |website=The Launch Pad}}</ref>
+
+== Notes ==
+{{Reflist|group=Note}}
+
+== References ==
+<!-- See https://en.wikipedia.org/wiki/Help:Referencing_for_beginners on how to create references. -->
+{{Reflist}}
+== External links ==
+{{commons category|Astra (aerospace) launch vehicles}}
+{{Orbital launch systems}}
+{{US launch systems}}
+
+[[Category:Astra (aerospace)]]
+[[Category:DARPA projects]]
+[[Category:NASA programs]]
+[[Category:Expendable space launch systems]]
+[[Category:Microsatellite launch vehicles]]
+[[Category:Space launch vehicles of the United States]]
+[[Category:Vehicles introduced in 2012]]
+[[Category:Public–private partnership projects in the United States]]
+[[Category:NASA space launch vehicles]]
+[[Category:Private space launch vehicles]]

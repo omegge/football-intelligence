@@ -1,0 +1,244 @@
+{{Short description|American expendable launch vehicle}}
+{{Use American English|date=August 2026}}
+{{Infobox rocket
+|name           = Titan 23G
+|image          = T2 07 G12 NOAA-K.jpg
+|caption        = Titan 23G launches [[NOAA-15]], 13 May 1998
+
+|function       = [[Medium-lift launch vehicle]]
+|manufacturer   = [[Martin Marietta]] / [[Lockheed Martin]]
+|country-origin = United States
+|height         = {{cvt|31.4|m}}
+|diameter       = {{cvt|3.05|m}}
+|mass           = {{cvt|117020|kg}}
+|stages         = 2 or 3
+
+|capacities = 
+  {{Infobox Rocket/Payload
+  |location     = [[Low Earth orbit|LEO]]
+  |kilos        = {{cvt|3600|kg}}
+  }}
+  {{Infobox Rocket/Payload
+  |location     = [[Polar orbit|Polar]] [[Low Earth orbit|LEO]]
+  |kilos        = {{cvt|2177|kg}}
+  }}
+  {{Infobox Rocket/Payload
+  |location     = [[Heliocentric orbit|HCO]]
+  |kilos        = {{cvt|227|kg}}
+  }}
+|status         = Retired
+|family         = [[Titan (rocket family)|Titan]]
+|sites          = [[Vandenberg Air Force Base|Vandenberg]], [[Vandenberg Space Launch Complex 4|SLC-4W]]
+|first          = 5 September 1988
+|last           = 18 October 2003
+|launches       = 13
+|success        = 12
+|fail           = 1
+|payloads       = [[Clementine mission|Clementine]]<br/>[[QuickSCAT]]
+
+|stagedata = 
+  {{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = First
+  |engines      = [[LR-87]] (one engine with two combustion chambers)
+  |thrust       = {{cvt|1900|kN}}
+  |SI           = {{cvt|258|isp}}
+  |burntime     = 156 seconds
+  |fuel         = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Aerozine 50]]
+  }}
+  {{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = Second
+  |engines      = 1 [[LR-91]]
+  |thrust       = {{cvt|445|kN}}
+  |SI           = {{cvt|316|isp}}
+  |burntime     = 180 seconds
+  |fuel         = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Aerozine 50]]
+  }}
+  {{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = Third
+  |diff         = Optional
+  |name         = [[Star_(rocket_stage)#Star_37|Star-37XFP-ISS]]
+  |gross        = {{cvt|955.3|kg}}
+  |empty        = {{cvt|71.7|kg}}
+  |propmass     = {{cvt|883.6|kg}}
+  |engines      = 
+  |thrust       = {{cvt|38.03|kN}}
+  |SI           = {{cvt|290|isp}}
+  |burntime     = 67 seconds
+  |fuel         = [[HTPB]]
+  }}
+  {{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = Third
+  |diff         = Optional
+  |name         = [[Star-37S]]
+  |gross        = {{cvt|711.4|kg}}
+  |empty        = {{cvt|53.4|kg}}
+  |propmass     = {{cvt|658|kg}}
+  |engines      = 
+  |thrust       = 
+  |SI           = {{cvt|287|isp}}
+  |burntime     = 
+  |fuel         = 
+  }}
+}}
+
+The '''Titan 23G''', '''Titan II(23)G''', '''Titan 2(23)G''' or '''Titan II SLV''' was an American [[medium-lift launch vehicle]] derived from the [[LGM-25C Titan II]] [[intercontinental ballistic missile]]. Retired Titan II missiles were converted by [[Martin Marietta]], into which the [[Glenn L. Martin Company]], which built the original Titan II, had merged. It was used to carry payloads for the [[United States Air Force]] (USAF), [[NASA]] and [[National Oceanic and Atmospheric Administration]] (NOAA). Thirteen were launched from [[Vandenberg Space Launch Complex 4|Space Launch Complex 4W]] (SLC-4W) at the [[Vandenberg Air Force Base]] between 1988 and 2003.<ref name="GSP">{{cite web|url=http://space.skyrocket.de/doc_lau/titan-2.htm|title=Titan-2|last=Krebs|first=Gunter|publisher=Gunter's Space Page |access-date=2009-04-29}}</ref>
+
+== Configuration ==
+Titan 23G rockets consisted of two stages burning [[liquid rocket propellant|liquid propellant]]. The first stage was powered by one [[Aerojet]] [[LR87]] engine with two combustion chambers and nozzles, and the second stage was propelled by an [[LR91]]. On some flights, the spacecraft included a kick motor, usually the [[Star (rocket stage)#Star 37|Star-37XFP-ISS]]; however, the Star-37S was also used.<ref name="GSP"/>
+
+A contract to refurbish fourteen Titan II missiles to the Titan 23G configuration was awarded to Martin Marietta in January 1986. The first launch occurred on 5 September 1988, carrying a classified payload for the U.S. [[National Reconnaissance Office]]. Thirteen were launched, with the fourteenth going to the [[Evergreen Aviation Museum]].<ref name="SLR">{{cite web|url=http://www.spacelaunchreport.com/titan2.html |title=Titan 23G Data Sheet|last=Kyle|first=Ed|date=2009-04-14|publisher=Space Launch Report|access-date=2023-05-15|archive-date=2022-03-21|archive-url=https://web.archive.org/web/20220321061509/https://www.spacelaunchreport.com/titan2.html|url-status=dead}}</ref> The final flight occurred on 17 October 2003, carrying a [[Defense Meteorological Satellite Program]] (DMSP) satellite.<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/titan.htm|archive-url=https://web.archive.org/web/20080805095233/http://www.astronautix.com/lvs/titan.htm|url-status=dead|archive-date=August 5, 2008|title=Titan|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=2009-04-29}}</ref>
+
+During refurbishment, the forward structure of the second stage was modified with the addition of a payload attachment fitting to attach the payload to the rocket, and installing a [[payload fairing]] to protect it during launch. The engines were refurbished, and the rockets' guidance and control systems were upgraded by [[Delco Electronics]].
+
+The former [[Titan IIIB]] pad at Vandenberg, SLC-4W, was modified to accommodate the Titan 23G, and was used for all thirteen launches.
+
+
+
+== Launch history ==
+{{main article|List of Titan launches}}
+
+All launches of Titan II(23)G rockets took place from [[Vandenberg Space Launch Complex 4|Space Launch Complex 4W]] (SLC-4W) at [[Vandenberg Air Force Base]].
+{| class="wikitable"
+!rowspan=2|Date/Time (UTC)
+!colspan=2|Serial number
+!rowspan=2|Third Stage
+!rowspan=2|Payload
+!rowspan=2|Outcome
+!rowspan=2|Remarks
+|-
+!Rocket
+!Stages
+|-
+|5 September 1988<br/>09:25
+|G-1
+|B-98/56
+|None
+|[[List of USA satellites|USA-32]] ([[Bernie (satellite)|Bernie]]) FARRAH III
+|{{Success}}
+|[[File:T2 01 G1.jpg|frameless|200x200px]]
+|-
+|6 September 1989<br/>01:48
+|G-2
+|B-75/99
+|None
+|[[List of USA satellites|USA-45]] ([[Bernie (satellite)|Bernie]]) FARRAH IV
+|{{Success}}
+|Spacecraft failed immediately after launch
+|-
+|25 April 1992<br/>08:53
+|G-3
+|B-102
+|None
+|[[List of USA satellites|USA-81]] ([[Bernie (satellite)|Bernie]]) FARRAH V
+|{{Success}}
+|
+|-
+|5 October 1993<br/>17:56
+|G-5
+|B-65
+|Star-37XFP-ISS<ref name="37XFP">{{Cite web |last=Krebs |first=Gunter Dirk |title=Titan-2(23)G Star-37XFP-ISS (Titan-2G Star-37XFP-ISS) |url=https://space.skyrocket.de/doc_lau_det/titan-223g_star-37xfp-iss.htm |access-date=2024-06-11 |website=Gunter's Space Page}}</ref>
+|[[Landsat 6]]
+|{{Failure}}
+|[[File:T2 04 G5 Landsat-6.png|frameless|200x200px]]<br>Star-37 failure, spacecraft failed to achieve orbit<ref>{{cite encyclopedia|url=http://www.astronautix.com/craft/landsat6.htm|archive-url=https://web.archive.org/web/20020621225832/http://www.astronautix.com/craft/landsat6.htm|url-status=dead|archive-date=June 21, 2002|title=Landsat 6|first=Mark|last=Wade|encyclopedia=Encyclopedia Astronautica|access-date=24 January 2014}}</ref>
+|-
+|25 January 1994<br/>16:34
+|G-11
+|B-89/67
+|None
+|[[Clementine (spacecraft)|Clementine]]<br/>[[DSPSE-ISA]]<ref>{{Cite web |last=Krebs |first=Gunter Dirk |title=DSPSE-ISA |url=https://space.skyrocket.de/doc_sdat/isa.htm |access-date=24 May 2021 |website=Gunter's Space Page}}</ref>
+|{{Success}}
+|[[File:Titan 23G launches Clementine.jpg|frameless|200x200px]]<br>
+|-
+|4 April 1997<br/>16:47
+|G-6
+|B-106
+|Star-37S-ISS<ref>{{Cite web |last=Krebs |first=Gunter Dirk |title=Titan-2(23)G Star-37S-ISS (Titan-2G Star-37S-ISS) |url=https://space.skyrocket.de/doc_lau_det/titan-223g_star-37s-iss.htm |access-date=2024-06-11 |website=Gunter's Space Page}}</ref>
+|{{nowrap|[[List of USA satellites|USA-131]] ([[DMSP-5D2]] F-14)}}
+|{{Success}}
+|[[File:T2 06 G6 DMSP F14.jpg|frameless|200x200px]]<br>
+|-
+|13 May 1998<br/>15:52:04
+|G-12
+|B-84/80
+|Star-37XFP-ISS<ref name="37XFP" />
+|[[NOAA-15]] (NOAA-K)
+|{{Success}}
+|[[File:T2 07 G12 NOAA-K.jpg|frameless|200x200px]]<br>Included oxidizer (N<sub>2</sub>O<sub>4</sub>) tank from Titan II B-72
+|-
+|20 June 1999<br/>02:15:00
+|G-7
+|B-99/75
+|None
+|[[QuikSCAT]]
+|{{Success}}
+|[[File:T2 08 G7 QuickSCAT.jpg|frameless|200x200px]]<br>
+|-
+|12 December 1999<br/>17:36:01
+|G-8
+|B-94/44
+|Star-37XFP-ISS<ref name="37XFP" />
+|[[List of USA satellites|USA-147]] ([[DMSP-5D3]] F-15)
+|{{Success}}
+|[[File:T2 09 G8 DMSP F15.jpg|frameless|200x200px]]<br>
+|-
+|{{nowrap|21 September 2000}}<br/>10:22
+|G-13
+|B-96/39
+|Star-37XFP-ISS<ref name="37XFP" />
+|[[NOAA-16]] (NOAA-L)
+|{{Success}}
+|[[File:T2 10 G13 NOAA-L.jpg|frameless|200x200px]]<br>
+|-
+|24 June 2002<br/>18:23:04
+|G-14
+|B-71/72
+|Star-37XFP-ISS<ref name="37XFP" />
+|[[NOAA-17]] (NOAA-M)
+|{{Success}}
+|[[File:T2 11 G14 NOAA-M.jpg|frameless|200x200px]]<br>Included oxidizer ({{N2O4}}) tank from Titan II B-92
+|-
+|6 January 2003<br/>14:19
+|G-4
+|B-105
+|None
+|[[Coriolis (satellite)|Coriolis]]
+|{{Success}}
+|[[File:T2 12 G4 Coriolis.jpg|frameless|200x200px]]<br>
+|-
+|18 October 2003<br/>16:17
+|G-9
+|B-107
+|Star-37XFP-ISS<ref name="37XFP" />
+|[[List of USA satellites|USA-172]] ([[DMSP-5D3]] F-16)
+|{{Success}}
+|[[File:TG9181003d.jpg|frameless|200x200px]]<br>Final Titan II launch
+|-
+|}
+
+== Remaining rockets ==
+[[File:Titan-II B-108 became 23G10.jpg|thumb|Titan-II B-108 in 1988 became Titan-23G10 program spare]]
+[[File:Evergreen Museum 2010 my trip.png|thumb|Titan-23G10 at the [[Evergreen Aviation & Space Museum]]]]
+A fourteenth rocket, G-10, based on Titan II B-108, but incorporating an oxygen tank from B-80, was not launched and is preserved at the [[Evergreen Aviation & Space Museum]] in [[McMinnville, Oregon]]. 
+
+The remaining 42 Titan II missiles were stored at [[Davis-Monthan AFB]] with most being broken up for salvage. Four were transferred to museums.
+
+==See also==
+*[[Atlas E/F]]
+*[[Dnepr (rocket)|Dnepr]]
+*[[Minotaur I]]
+*[[Minotaur IV]]
+
+==References==
+{{Commons category|Titan 23G}}
+{{Reflist}}
+
+{{Titan rockets}}
+{{USAF space vehicles}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Titan (rocket family)]]

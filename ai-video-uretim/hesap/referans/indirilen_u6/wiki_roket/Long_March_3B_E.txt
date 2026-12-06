@@ -1,0 +1,1446 @@
+{{Short description|Chinese orbital carrier rocket}}
+{{Use British English|date=March 2020}}
+{{Use dmy dates|date=March 2020}}
+{{Infobox rocket
+| name           = Long March 3B
+| image          = CZ-3B rendering.jpg
+| caption        = Rendering of Long March 3B
+| function       = [[Launch vehicle]]
+| manufacturer   = [[China Academy of Launch Vehicle Technology]] (CALT)
+| country-origin = [[China]]
+| cpl            = US$50-70 million<ref>{{Cite web|url=https://www.aspistrategist.org.au/cheap-reusable-space-launchers-are-still-years-away-for-chinese-military/|title = Cheap, reusable space launchers are still years away for Chinese military|date = 24 March 2021}}</ref><ref>{{cite web |title=How GSLV compares in the international launch market? |date=29 July 2019|url=https://www.geospatialworld.net/blogs/how-gslv-compares-in-the-international-launch-market/}}</ref><ref>{{cite web |title=Long March 3B |url=https://rocketrundown.com/home/rocket-index/china-academy-of-launch-vehicle-technology-calt/long-march-3b-calt/|archive-url=https://web.archive.org/web/20200918234307/https://rocketrundown.com/home/rocket-index/china-academy-of-launch-vehicle-technology-calt/long-march-3b-calt/|url-status=usurped|archive-date=18 September 2020}}</ref>
+| height         = {{plainlist|
+* '''3B:''' {{cvt|54.8|m}}<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/cz3b.htm|title=CZ-3B|author=Mark Wade|publisher=Encyclopedia Astronautica|access-date=26 April 2008|url-status=dead |archiveurl=https://web.archive.org/web/20080319040124/http://www.astronautix.com/lvs/cz3b.htm|archive-date=19 March 2008}}</ref>
+* '''3B/E:''' {{cvt|56.3|m}}<ref name="cgwic.com">{{cite web|url=http://www.cgwic.com/LaunchServices/LaunchVehicle/LM3B.html|title=LM-3B|publisher=China Great Wall Industry Corporation|access-date=23 May 2012|archive-date=10 June 2012|archive-url=https://web.archive.org/web/20120610043108/http://www.cgwic.com/LaunchServices/LaunchVehicle/LM3B.html|url-status=dead}}</ref>
+}}
+| diameter       = {{cvt|3.35|m}}<ref name="EA"/>
+| mass           = {{plainlist|
+* '''3B:''' {{cvt|425800|kg}}
+* '''3B/E:''' {{cvt|458970|kg}}<ref name="cgwic.com"/>
+}}
+| stages         = 3 / 4
+| capacities     =
+
+{{Infobox rocket/payload
+  | location     = [[Low Earth orbit|LEO]]
+  | kilos        = {{cvt|11500|kg}}<ref name="CGWIC_User_Manual">{{cite web|url=http://www.cgwic.com/LaunchServices/Download/manual/LM-3A%20Series%20Launch%20Vehicles%20User's%20Manual%20Issue%202011.pdf |title=LM-3A Series Launch Vehicle User's Manual - Issue 2011|publisher=China Great Wall Industries Corporation|access-date=2015-08-09|url-status=dead |archiveurl=https://web.archive.org/web/20150717190345/http://www.cgwic.com/LaunchServices/Download/manual/LM-3A%20Series%20Launch%20Vehicles%20User%27s%20Manual%20Issue%202011.pdf|archive-date=2015-07-17}}</ref><ref name="GSP">{{cite web|url=http://space.skyrocket.de/doc_lau_det/cz-3b.htm|title=CZ-3B (Chang Zheng-3B)|author=Gunter Krebs|publisher=Gunter's Space Page|access-date=26 April 2008}}</ref>
+}}
+
+{{Infobox rocket/payload
+  | location     = [[Sun synchronous orbit|SSO]]
+  | kilos        = {{cvt|7100|kg}}<ref name="CGWIC_User_Manual"/><ref name="GSP"/>
+  }}
+  {{Infobox rocket/payload
+  | location     = [[Geosynchronous transfer orbit|GTO]]
+  | kilos        = {{plainlist|
+* '''3B:''' {{cvt|5100|kg}}<ref name="CGWIC_User_Manual"/><ref name="GSP"/>
+* '''3B/E:''' {{cvt|5500|kg}}<ref name="cgwic.com"/>
+}}
+  }}
+  {{Infobox rocket/payload
+  | location     = [[Geosynchronous orbit|GEO]]
+  | kilos        = {{cvt|2000|kg}}<ref name="GSP"/>
+  }}
+  {{Infobox rocket/payload
+  | location     = [[Heliocentric orbit|HCO]]
+  | kilos        = {{cvt|3300|kg}}<ref name="CGWIC_User_Manual"/><ref name="GSP"/>
+  }}
+| family         = [[Long March rocket|Long March]]
+| derivatives    = [[Long March 3C]]
+| comparable     = {{flatlist|
+* [[Atlas V]]
+* [[Delta IV]]
+* [[Falcon 9]] (reusable)
+* [[GSLV Mk III|LVM III]]
+* [[H-IIA]]
+* [[Zenit-3F]]
+}}
+| status         = {{plainlist|
+* '''3B:''' Retired 
+* '''3B/E:''' Active
+}}
+| sites          = [[Xichang Satellite Launch Center|Xichang]] LC-2, LC-3
+| launches       = {{flatlist|
+* 117 <!-- UPDATE after each launch -->
+** '''3B:''' 12
+** '''3B/E:''' 105 <!--UPDATE after each launch -->
+}}
+| success        = {{flatlist|
+* 112 <!-- UPDATE after each launch -->
+** '''3B:''' 10
+** '''3B/E:''' 102 <!-- UPDATE after each launch -->
+}}
+| fail           = {{flatlist|
+* 3
+* '''3B:''' 1 ([[Intelsat 708]])
+* '''3B/E:''' 2 ([[Palapa|Palapa-N1]], [[Shijian|Shijian-32]])
+}}
+| partial        = {{flatlist|
+* 2
+* '''3B:''' 1 ([[Palapa-D]])
+* '''3B/E:''' 1 ([[Chinasat|ChinaSat 9A]])
+}}
+| first          = {{plainlist|
+* '''3B:''' 14 February 1996 ([[Intelsat 708]])
+* '''3B/E:''' 13 May 2007 ([[NigComSat-1]])
+}}
+| last           = {{plainlist|
+* '''3B:''' 18 September 2012 ([[BeiDou|Compass]] M5, M6)
+* '''3B/E:''' 23 July 2026<br/>([[Tianlian II|Tianlian II-06]])
+}}
+|payloads        = {{flatlist|[[Chang'e 3]], [[Chang'e 4]], [[BeiDou]], [[ChinaSat]], [[Tianwen-2]]
+}}
+| stagedata      = {{Infobox rocket/stage
+| type           = booster
+| diff           = 3B
+| number         = 4
+| length         = {{cvt|15.33|m}}
+| diameter       = {{cvt|2.25|m}}
+| empty          = <!--{{cvt|3200|kg}}-->
+| gross          = <!--{{cvt|41000|kg}}-->
+| propmass       = {{cvt|37700|kg}}
+| engines        = 1 × [[YF-20|YF-25]]
+| thrust         = {{cvt|740.4|kN}}
+| SI             = {{cvt|2556.2|m/s|isp}}
+| burntime       = 127 seconds
+| fuel           = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type           = booster
+| diff           = 3B/E
+| number         = 4
+| length         = {{cvt|16.1|m}}
+| diameter       = {{cvt|2.25|m}}
+| empty          = 
+| gross          = 
+| propmass       = {{cvt|41100|kg}}
+| engines        = 1 × [[YF-20|YF-25]]
+| thrust         = {{cvt|740.4|kN}}
+| SI             = {{cvt|2556.2|m/s|isp}}
+| burntime       = 140 seconds
+| fuel           = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type           = stage
+| stageno        = First
+| diff           = 3B
+| length         = {{cvt|23.27|m}}
+| diameter       = {{cvt|3.35|m}}
+| empty          = <!-- {{cvt|9000|kg}} -->
+| gross          = <!-- {{cvt|179000|kg}} -->
+| propmass       = {{cvt|171800|kg}}
+| engines        = 4 × [[YF-20|YF-21C]]
+| thrust         = {{cvt|2961.6|kN}}
+| SI             = {{cvt|2556.5|m/s|isp}}
+| burntime       = 145 seconds
+| fuel           = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type           = stage
+| stageno        = First
+| diff           = 3B/E
+| length         = {{cvt|24.76|m}}
+| diameter       = {{cvt|3.35|m}}
+| empty          = <!-- {{cvt|9000|kg}} -->
+| gross          = <!-- {{cvt|179000|kg}} -->
+| propmass       = {{cvt|186200|kg}}
+| engines        = 4 × [[YF-20|YF-21C]]
+| thrust         = {{cvt|2961.6|kN}}
+| SI             = {{cvt|2556.5|m/s|isp}}
+| burntime       = 158 seconds
+| fuel           = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type           = stage
+| stageno        = Second
+| length         = {{cvt|12.92|m}}
+| diameter       = {{cvt|3.35|m}}
+| empty          = <!-- {{cvt|5000|kg}} -->
+| gross          = <!-- {{cvt|55000|kg}} -->
+| propmass       = {{cvt|49400|kg}}
+| engines        = {{flatlist|
+* 1 × [[YF-20|YF-24E]]
+** [[YF-20|YF-22E]] (Main)
+** [[YF-23 (rocket engine)|YF-23F]] (Vernier)
+}}
+| thrust         = {{plainlist|
+* {{cvt|742|kN}} (Main)
+* {{cvt|47.1|kN}} (Vernier)
+}}
+| SI             = {{plainlist|
+* {{cvt|2922.57|m/s}} (Main)
+* {{cvt|2910.5|m/s}} (Vernier)
+}}
+| burntime       = 185 seconds
+| fuel           = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+{{Infobox rocket/stage
+| type           = stage
+| stageno        = Third
+| length         = {{cvt|12.38|m}}
+| diameter       = {{cvt|3.0|m}}
+| empty          = <!-- {{cvt|2800|kg}} -->
+| gross          = <!-- {{cvt|21000|kg}} -->
+| propmass       = {{cvt|18200|kg}}
+| engines        = 2 × [[YF-75]]
+| thrust         = {{cvt|167.17|kN}}
+| SI             = {{cvt|4295|m/s|isp}}
+| burntime       = 478 seconds
+| fuel           = {{LH2|LH<sub>2</sub>}} / [[LOX]]
+}}
+{{Infobox rocket/stage
+| type           = stage
+| stageno        = Fourth
+| diff           = optional
+| name           = [[YZ-1]]
+| engines        = 1 × [[YF-50]]D
+| thrust         = {{cvt|6.5|kN}}
+| SI             = {{cvt|315.5|isp}}
+| burntime       = 
+| fuel           = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+}}
+}}
+
+The '''Long March 3B''' ({{lang-zh|c=长征三号乙|p=Chángzhēng sānhàoyǐ}}), also known as the '''CZ-3B''' and '''LM-3B''', is a Chinese [[orbit]]al [[launch vehicle]]. Introduced in 1996, it is launched from Launch Area 2 and 3 at the [[Xichang Satellite Launch Center]] in [[Sichuan]]. A three-stage rocket with four strap-on [[liquid rocket booster]]s, it is the heaviest variant of the Long March 3 rocket family, and is mainly used to place [[communications satellites]] and [[navigation satellites]] into [[geosynchronous orbit]]s.
+
+An enhanced version, the '''Long March 3B/E''' or G2, was introduced in 2007 to increase the rocket's [[geostationary transfer orbit]] (GTO) cargo capacity and lift heavier [[geosynchronous orbit]] (GEO) communications satellites. The Long March 3B also served as the basis for the medium-capacity [[Long March 3C]], which was first launched in 2008.
+
+{{As of|2025|12|26}}, the Long March 3B, 3B/E and 3B/G5 have conducted 110 <!-- UPDATE after each launch --> successful launches, plus 2 failures and 2 partial failures, accumulating a success rate of {{percent|110|114|1}}.<!-- UPDATE after each launch --> It is the first [[Long March (rocket family)|Long March]] series rocket to accumulate 100 orbital launches.
+
+== History ==
+The development of the Long March 3B began in 1986 to meet the needs of the international GEO communications satellite market. During its maiden flight, on 14 February 1996 carrying the [[Intelsat 708]] satellite, the rocket suffered a guidance failure two seconds into the flight and destroyed a nearby town, killing at least six people,<ref>{{cite web|url=https://www.congress.gov/committee-report/105th-congress/house-report/851 |title=Satellite Launches in the PRC: Loral|access-date=26 August 2025|author=Select Committee of the United States House of Representatives|date=3 January 1999|publisher=U.S. National Security and Military/Commercial Concerns with the People's Republic of China}} {{PD-notice}}</ref> but outside estimates suggest that anywhere between 200 and 500 people might have been killed.<ref name=ChenLan>{{cite web |last=Lan|first=Chen|title=Mist around the CZ-3B disaster|url=http://www.thespacereview.com/article/2323/1|publisher=The Space Review|access-date=18 January 2014}}</ref> However, the author of the report<ref name="ChenLan"/> later ruled out large casualties, because evidence suggest that the crash site was evacuated before the launch.<ref name=ChenLan2>{{cite web|last=Lan|first=Chen|title=Mist around the CZ-3B disaster (part 2)|url=http://www.thespacereview.com/article/2326/1|publisher=The Space Review|access-date=29 October 2014}}</ref>
+
+The Long March 3B and 3B/E rockets conducted ten successful launches between 1997 and 2008.<ref name="cgwic.com"/>
+
+In 1997, the [[ABS-3|Agila 2]] satellite was forced to use onboard propellant to reach its correct orbit because of poor injection accuracy on the part of its Long March 3B launch vehicle.<ref>''International reference guide to space launch systems''. Fourth edition. p. 243. {{ISBN|1-56347-591-X}}</ref> In 2009, a Long March 3B partially failed during launch due to a third stage anomaly, which resulted in the [[Palapa-D]] satellite reaching a lower orbit than planned.<ref>{{cite web|url=http://news.xinhuanet.com/mil/2009-08/31/content_11973441.htm|archive-url=https://web.archive.org/web/20090904032008/http://news.xinhuanet.com/mil/2009-08/31/content_11973441.htm|url-status=dead|archive-date=4 September 2009|title="帕拉帕－Ｄ"通信卫星未能进入预定轨道|publisher=Xinhuanet|date=31 August 2009|access-date=31 August 2009}}</ref> Nonetheless, the satellite was able to maneuver itself into the planned orbit. The Long March 3B and its variants remain in active use {{as of|2021|01|lc=y}}, having conducted a total of 26 consecutive successful launches, since 19 June 2017 until 9 March 2020.
+
+In December 2013, a Long March 3B/E successfully lifted [[Chang'e 3]], China's first Lunar lander and rover into the projected lunar-transfer orbit.
+
+In April 2020, the third stage of the Long March 3B/E failed during a Palapa-N1 communications satellite mission; this was the first total failure of the Long March 3B/E.<ref>{{cite web |url=https://www.nasaspaceflight.com/2020/04/long-march-3b-launches-indonesian-satellite/|title=Long March 3B fails during Indonesian satellite launch|last=Barbosa|first=Rui C.|date=2020-04-09 |publisher=NASASpaceFlight.com|access-date=2020-04-09}}</ref>
+
+== Design and variants ==
+The Long March 3B is based on the Long March 3A as its core stage, with four [[liquid rocket booster|liquid boosters]] strapped on the first stage. It has a [[low Earth orbit]] (LEO) cargo capacity of {{cvt|11200|kg}} and a GTO capacity is {{cvt|5100|kg}}.
+
+=== Long March 3B/E ===
+The Long March 3B/E, also known as 3B/G2, is an enhanced variant of the Long March 3B, featuring an enlarged (taller) first stage and boosters, increasing its GTO payload capacity to {{cvt|5500|kg}}.<ref>{{cite web|url=http://www.cgwic.com/LaunchServices/LaunchVehicle/LM3B.html|title=LM-3B|publisher=China Great Wall Industry Corporation|access-date=31 August 2009|archive-date=10 June 2012|archive-url=https://web.archive.org/web/20120610043108/http://www.cgwic.com/LaunchServices/LaunchVehicle/LM3B.html|url-status=dead}}</ref> Its maiden flight took place on 13 May 2007, when it successfully launched [[Nigeria]]'s [[NigComSat-1]], the first [[Africa]]n [[Geosynchronous orbit|geosynchronous]] [[communications satellite]]. In 2013, it successfully launched China's first lunar lander [[Chang'e 3]] and lunar rover [[Yutu (rover)|Yutu]].
+
+Since 2015, the Long March 3B and 3C can optionally accommodate a [[Yuanzheng-1|YZ-1]] upper stage, which has been used to carry dual launches or [[BeiDou]] navigation satellites into [[medium Earth orbit]] (MEO).
+
+=== Long March 3C ===
+{{main|Long March 3C}}
+
+A modified version of the Long March 3B, the [[Long March 3C]], was developed in the mid-1990s to bridge the gap in payload capacity between the Long March 3B and [[Long March 3A|3A]]. It is almost identical to the Long March 3B, but has two boosters instead of four, giving it a reduced GTO payload capacity of {{cvt|3800|kg}}. Its maiden launch took place on 25 April 2008.
+
+== Launch statistics ==
+Just for LM-3 and 3B/E (excludes LM-3C).
+{{#invoke:Chart | bar chart
+| height = 300
+| width = 800
+| stack = 1
+| group 1 =  1: 0: 0: 0:    0: 0: 0: 0: 0:    0: 0: 0: 0: 0:    0: 0: 0: 0: 0:    0: 0: 0:  0:  0:    1:  0:  0:  0:  0:  0:  1
+| group 2 =  0: 0: 0: 0:    0: 0: 0: 0: 0:    0: 0: 0: 0: 1:    0: 0: 0: 0: 0:    0: 0: 1:  0:  0:    0:  0:  0:  0:  0:  0:  0
+| group 3 =  0: 2: 2: 0:    0: 0: 0: 0: 0:    1: 1: 2: 2: 0:    1: 5: 5: 3: 0:    8: 3: 4: 11: 11:    7: 11:  4:  6:  8:  13:  2
+| group 4 =  0: 0: 0: 0:    0: 0: 0: 0: 0:    0: 0: 0: 0: 0:    0: 0: 0: 0: 0:    0: 0: 0:  0:  0:    0:  0:  0:  0:  0:  0:  0
+| y tick marks = 5   
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 1996 :::: 2000 ::::: 2005 ::::: 2010 ::::: 2015 ::::: 2020 ::::: 2025 :
+}}
+
+== List of launches ==
+{{main|List of Long March launches}}
+
+{{sticky header}}
+{| class="wikitable sticky-header" 
+! Flight number 
+! Serial number
+! Date (UTC)
+! Launch site
+! Version
+! Payload
+! Orbit
+! Result
+|-
+
+| 1
+| Y1
+| 14 February 1996<br/>19:01
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B
+| [[Intelsat 708]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Failure|[[#Intelsat 708 launch failure|Failure]]}}
+|-
+
+| 2
+| Y2
+| 19 August 1997<br/>17:50
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B
+| [[Agila-2]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+|3
+| Y3
+| 16 October 1997<br/>19:13
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B
+| [[APStar 2R]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+|4
+|Y5
+|30 May 1998<br/>10:00
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B
+|[[Chinastar 1]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|5
+|Y4
+|18 July 1998<br/>09:20
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B
+|[[SinoSat 1]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|6
+|Y6
+|12 April 2005<br/>12:00
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B
+|[[APStar 6]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|7
+|Y7
+|28 October 2006<br/>16:20
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B
+|[[SinoSat 2]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|8
+|Y9
+|13 May 2007<br/>16:01
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[NigComSat-1]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|9
+|Y10
+|5 July 2007<br/>12:08
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B
+|[[ChinaSat 6B]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|10
+|Y11
+|9 June 2008<br/>12:15
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B
+|[[ChinaSat 9]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|11
+|Y12
+|29 October 2008<br/>16:53
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Venesat-1]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|12
+|Y8
+|31 August 2009<br/>09:28
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B
+|[[Palapa-D]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Partial failure|[[#Palapa-D partial launch failure|Partial Failure]]}}
+|-
+|13
+|Y13
+|4 September 2010<br/>16:14
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[SinoSat 6]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|14
+|Y20
+|20 June 2011<br/>16:13
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[ChinaSat 10]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|15
+|Y19
+|11 August 2011<br/>16:15
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Paksat-1R]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|16
+|Y16
+|18 September 2011<br/>16:33
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[ChinaSat 1A]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|17
+|Y18
+|7 October 2011<br/>08:21
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Eutelsat|Eutelsat W3C]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|18
+|Y21
+|19 December 2011<br/>16:41
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[NigComSat-1R]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|19
+|Y22
+|31 March 2012<br/>10:27
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[APStar 7]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|20
+|Y14
+|29 April 2012<br/>20:50
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B
+|[[BeiDou|Compass-M3]]<br/>[[BeiDou|Compass-M4]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|21
+|Y17
+|26 May 2012<br/>15:56
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[ChinaSat 2A]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|22
+|Y15
+|18 September 2012<br/>19:10
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B
+|[[BeiDou|Compass-M5]]<br/>[[BeiDou|Compass-M6]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|23
+|Y24
+|27 November 2012<br/>10:13
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[ChinaSat 12]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|24
+|Y25
+|1 May 2013<br/>16:06
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[ChinaSat 11]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|25
+|Y23
+|1 December 2013<br/>17:30
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Chang'e 3]]
+|[[Trans-lunar injection|TLI]]
+|{{Success}}
+|-
+|26
+|Y27
+|20 December 2013<br/>16:42
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Túpac Katari 1]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|27
+|Y26
+|25 July 2015<br/>12:29
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E + [[Yuanzheng-1|YZ-1]]
+|[[BeiDou|BeiDou M1-S]]<br/>[[BeiDou|BeiDou M2-S]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|28
+|Y32
+|12 September 2015<br/>15:42
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Tongxin Jishu Shiyan|TJS-1]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|29
+|Y33
+|29 September 2015<br/>23:13
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E
+|[[BeiDou|BeiDou I2-S]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|30
+|Y36
+|16 October 2015<br/>16:16
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[APStar 9]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|31
+|Y34
+|3 November 2015<br/>16:25
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E
+|[[ChinaSat 2C]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|32
+|Y38
+|20 November 2015<br/>16:07
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[LaoSat-1]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|33
+|Y31
+|9 December 2015<br/>16:46
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E
+|[[China Satellite Communications|ChinaSat 1C]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|34
+|Y37
+|28 December 2015<br/>16:04
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Gaofen 4]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|35
+|Y29
+|15 January 2016<br/>16:57
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E
+|[[Belintersat-1]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|36
+|Y35
+|5 August 2016<br/>16:22
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E
+|[[Tiantong 1-01]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|37
+|Y42
+|10 December 2016<br/>16:11
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E
+|[[Fengyun-4]]A
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|38
+|Y39
+|5 January 2017<br/>15:18
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Tongxin Jishu Shiyan|TJS-2]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|39
+|Y43
+|12 April 2017<br/>11:04
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Shijian|Shijian 13]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|40
+|Y28
+|19 June 2017<br/>16:11
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Chinasat 9A]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Partial failure|[[#ChinaSat-9A partial launch failure|Partial failure]]}}
+|-
+|41
+|Y46
+|5 November 2017<br/>11:45
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E + [[Yuanzheng-1|YZ-1]]
+|[[BeiDou]]-3 [[List of BeiDou satellites|M1]]<br/>[[BeiDou]]-3 [[List of BeiDou satellites|M2]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|42
+|Y40
+|10 December 2017<br/>16:40
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Alcomsat-1]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|43
+|Y45
+|11 January 2018<br/>23:18
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E + [[Yuanzheng|YZ-1]]
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M7]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M8]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|44
+|Y47
+|12 February 2018<br/>05:03
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E + [[Yuanzheng|YZ-1]]
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M3]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M4]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|45
+|Y48
+|29 March 2018<br/>17:56
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E + [[Yuanzheng|YZ-1]]
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M9]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M10]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|46
+|Y55
+|3 May 2018<br/>16:06
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Apstar 6C]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|47
+|Y49
+|29 July 2018<br/>01:48
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E + [[Yuanzheng|YZ-1]]
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M5]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M6]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|48
+|Y50
+|24 August 2018<br/>23:52
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E + [[Yuanzheng|YZ-1]]
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M11]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M12]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|49
+|Y51
+|19 September 2018<br/>14:07
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E + [[Yuanzheng|YZ-1]]
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M13]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M14]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|50
+|Y52
+|15 October 2018<br/>04:23
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E + [[Yuanzheng|YZ-1]]
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M15]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M16]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|51
+|Y41
+|1 November 2018<br/>15:57
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|G1]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|52
+|Y53
+|18 November 2018<br/>18:07
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E + [[Yuanzheng|YZ-1]]
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M17]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M18]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|53
+|Y30
+|7 December 2018<br/>18:23
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Chang'e 4]]
+|[[Trans-lunar injection|TLI]]
+|{{Success}}
+|-
+|54
+|Y56
+|10 January 2019<br/>17:11
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Chinasat|ChinaSat 2D]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|55
+|Y54
+|9 March 2019<br/>16:28
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E
+|[[Chinasat|ChinaSat 6C]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|56
+|Y44
+|31 March 2019<br/>15:51
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Tianlian II|Tianlian II-01]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|57
+|Y59
+|20 April 2019<br/>14:41
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|I1]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|58
+|Y60
+|24 June 2019<br/>18:09
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|I2]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|59
+|Y58
+|19 August 2019<br/>12:03
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[Chinasat|ChinaSat 18]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|60
+|Y65
+|22 September 2019<br/>21:10
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E + [[Yuanzheng|YZ-1]]
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M23]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M24]] 
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|61
+|Y57
+|17 October 2019<br/>15:21
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E
+|[[Tongxin Jishu Shiyan|TJS-4]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|62
+|Y61
+|4 November 2019<br/>17:43
+|[[Xichang Satellite Launch Center|XSLC]], LA-2
+|3B/E
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|I3]]
+|[[Geosynchronous transfer orbit|GTO]]
+|{{Success}}
+|-
+|63
+|Y66
+|23 November 2019<br/>00:55
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E + [[Yuanzheng|YZ-1]]
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M21]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M22]] 
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|64
+|Y67
+|16 December 2019<br/>07:22
+|[[Xichang Satellite Launch Center|XSLC]], LA-3
+|3B/E + [[Yuanzheng|YZ-1]]
+|[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M19]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M20]] 
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+
+| 65
+| Y62
+| 7 January 2020<br/>15:20
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Tongxin Jishu Shiyan|TJS-5]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 66
+| Y69
+| 9 March 2020<br/>11:55
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[BeiDou|BeiDou-3]] [[List of BeiDou satellites|G2]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 67
+| Y71
+| 9 April 2020<br/>11:46
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3B/E
+| [[Palapa|Palapa-N1 (Nusantara Dua)]] 
+| [[Geostationary transfer orbit|GTO]]
+| {{Failure|[[#Palapa-N1 (Nusantara Dua) launch failure|Failure]]}}<ref>{{cite web|url=http://www.xinhuanet.com/2020-04/09/c_1125834989.htm|title=PALAPA-N1卫星发射失利|last=Jing|first=Zhan|date=9 April 2020|website=xinhuanet.com}}</ref>
+|-
+
+| 68
+| Y68
+| 23 June 2020<br/>01:43 <ref name="SFN20200622">{{cite web|url=https://spaceflightnow.com/launch-schedule/|title=Launch Schedule|publisher=Spaceflight Now|date=22 June 2020|access-date=22 June 2020}}</ref>
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3B/E
+| [[BeiDou|BeiDou-3]] [[List of BeiDou satellites|G3]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 69
+| Y64
+| 9 July 2020<br/>12:11 <ref name="SFN20200709">{{cite web|url=https://spaceflightnow.com/2020/07/09/commercial-high-throughput-communications-satellite-launched-from-china/|title=High-throughput communications satellite launched from China|publisher=Spaceflight Now|date=9 July 2020|access-date=10 July 2020}}</ref>
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3B/E
+| [[APT Satellite Holdings|Apstar 6D]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 70
+| Y63
+| 11 October 2020<br/>16:57 <ref name="SpaceNews20201011">{{cite web|url=https://spacenews.com/china-launches-gaofen-13-observation-satellite-towards-geostationary-orbit/|title=China launches Gaofen-13 observation satellite towards geostationary orbit|publisher=SpaceNews|date=11 October 2020|access-date=12 October 2020}}</ref>
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3B/E
+| [[Gaofen|Gaofen-13]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 71
+| Y73
+| 12 November 2020<br/>15:59 <ref>{{cite web|last=Barbosa|first=Rui C.|date=2020-11-12|title=Long March 3B lofts second Tiantong-1 spacecraft|url=https://www.nasaspaceflight.com/2020/11/long-march-3b-second-tiantong-1/|access-date=2020-11-13|website=nasaspaceflight.com}}</ref>
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3B/E
+| [[Tiantong 1-02]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 72
+| Y70
+| 6 December 2020<br/>03:58 
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 3|LA-3]]
+| 3B/E
+| [[Gaofen|Gaofen-14]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| 73
+| Y74
+| 19 January 2021<br/>16:25
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 2|LA-2]]
+| 3B/E
+| [[Tiantong 1-03]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 74
+| Y77
+| 4 February 2021<br/>15:36
+| [[Xichang Satellite Launch Center|XSLC]], [[Xichang Launch Area 3|LA-3]]
+| 3B/E
+| [[Tongxin Jishu Shiyan|TJS-6]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 75
+| Y72
+| 2 June 2021<br/>16:17
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Fengyun|Fengyun 4B]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 76
+| Y76
+| 5 August 2021<br/>16:30
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Chinasat|ChinaSat 2E]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 77
+| Y78
+| 24 August 2021<br/>15:41
+| [[Xichang Satellite Launch Center|XSLC]], LA-3
+| 3B/E
+| [[Tongxin Jishu Shiyan|TJS-7]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 78
+| Y86
+| 9 September 2021<br/>11:50
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Chinasat|ChinaSat 9B]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 79
+| Y81
+| 27 September 2021<br/>08:20
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Shiyan (satellite)|Shiyan 10]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}<ref>{{cite web|url=https://www.nasaspaceflight.com/2021/10/shiyan-10-fails-in-orbit-after-launch/|title=Chinese Shiyan-10 satellite raises its orbit after initial problems|last=Beil|first=Adrian |publisher=NASASpaceFlight.com|date=17 October 2021|access-date=18 October 2021}}</ref>
+|-
+
+| 80
+| Y83
+| 24 October 2021<br/>01:27:03
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Shijian|Shijian-21]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 81
+| Y79
+| 26 November 2021<br/>16:40:04
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Chinasat|ChinaSat 1D]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 82
+| Y82
+| 13 December 2021<br/>16:09
+| [[Xichang Satellite Launch Center|XSLC]], LA-3
+| 3B/E
+| [[Tianlian II|Tianlian II-02]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 83
+| Y84
+| 29 December 2021<br/>16:43
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Tongxin Jishu Shiyan|TJS-9]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 84
+| Y89
+| 15 April 2022<br/>12:00
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Chinasat|ChinaSat 6D]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 85
+| Y85
+| 12 July 2022<br/>16:30
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Tianlian II|Tianlian II-03]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 86
+| Y91
+| 5 November 2022<br/>11:50
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Chinasat|ChinaSat 19]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 87
+| Y88
+| 29 December 2022<br/>04:43 
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Shiyan (satellite)|Shiyan 10-02]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 88
+| Y93
+| 23 February 2023<br/>11:49
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Chinasat|ChinaSat 26]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 89
+| Y90
+| 17 March 2023<br/>08:33
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Gaofen|Gaofen 13-02]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 90
+| Y87
+| 17 May 2023<br/>02:49
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[BeiDou|BeiDou-3]] [[List of BeiDou satellites|G4]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 91
+| Y92
+| 12 August 2023<br/>17:26
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| Ludi Tance-4 01A
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 92
+| Y94
+| 9 November 2023<br/>11:23
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Chinasat|ChinaSat 6E]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 93
+| Y75
+| 26 December 2023<br/>03:26
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E + [[Yuanzheng|YZ-1]]
+| [[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M26]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M28]] 
+| [[Medium Earth orbit|MEO]]
+| {{Success}}
+|-
+
+| 94
+| Y95
+| 29 February 2024<br />13:03
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Guowang|Weixing Hulianwang Gaogui-01]]
+| [[Geostationary transfer orbit|GTO]] 
+| {{Success}}
+|-
+
+| 95
+| Y96
+| 9 May 2024<br />01:43
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| Zhihui Tianwang 1-01A<br/>Zhihui Tianwang 1-01B
+| [[Medium Earth orbit|MEO]]
+| {{Success}}
+|-
+
+| 96
+| Y98
+| 30 May 2024<br />12:12
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Paksat-MM1R]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 97
+| Y97
+| 1 August 2024<br />13:14
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| Weixing Hulianwang Gaogui-02 
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 98
+| Y80
+| 19 September 2024<br />01:14
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E + [[Yuanzheng|YZ-1]]
+| [[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M25]]<br/>[[BeiDou|BeiDou-3]] [[List of BeiDou satellites|M27]] 
+| [[Medium Earth orbit|MEO]]
+| {{Success}}
+|-
+
+| 99
+| Y100
+| 10 October 2024<br />13:50
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| Weixing Hulianwang Gaogui-03 
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 100
+| Y103
+| 3 December 2024<br />05:56
+| [[Xichang Satellite Launch Center|XSLC]], LA-3
+| 3B/E 
+| [[Tongxin Jishu Shiyan|TJS-13]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 101
+| Y99
+| 20 December 2024<br />15:12
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Tongxin Jishu Shiyan|TJS-12]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 102
+| Y104
+| 6 January 2025<br />20:00
+| [[Xichang Satellite Launch Center|XSLC]], LA-3
+| 3B/E 
+| [[Shijian|Shijian-25]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 103
+| Y105
+| 23 January 2025<br/ >15:32
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Tongxin Jishu Shiyan|TJS-14]] 
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 104
+| Y101
+| 22 February 2025<br />12:11
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Chinasat|ChinaSat 10R]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 105
+| Y102
+| 9 March 2025<br />17:17
+| [[Xichang Satellite Launch Center|XSLC]], LA-3
+| 3B/E 
+| [[Tongxin Jishu Shiyan|TJS-15]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 106
+| Y108
+| 26 March 2025<br/ >15:55
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Tianlian II|Tianlian II-04]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 107
+| Y107
+| 10 April 2025<br/ >16:47
+| [[Xichang Satellite Launch Center|XSLC]], LA-3
+| 3B/E 
+| [[Tongxin Jishu Shiyan|TJS-17]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 108
+| Y109
+| 27 April 2025<br />15:54
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Tianlian II|Tianlian II-05]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 109
+| Y110
+| 28 May 2025<br />17:31
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Tianwen-2]]
+| [[Heliocentric orbit|Heliocentric]]
+| {{Success}}
+|-
+
+| 110
+| Y111
+| 20 June 2025<br/ >12:37
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Chinasat|ChinaSat 9C]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 111
+| Y?
+| 26 October 2025<br/>03:55 
+| [[Xichang Satellite Launch Center|XSLC]], LA-3
+| 3B/E
+| [[Gaofen|Gaofen-14 02]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| 112
+| Y?
+| 21 November 2025<br/>10:55 
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E
+| [[Tongxin Jishu Shiyan|TJS-21]]
+| [[Molniya Orbit|Molniya]]
+| {{Success}}
+|-
+
+| 113
+| Y?
+| 9 December 2025<br/>15:08 
+| [[Xichang Satellite Launch Center|XSLC]], LA-3
+| 3B/E
+| [[Tongxin Jishu Shiyan|TJS-22]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 114
+| Y?
+| 26 December 2025<br />16:07
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Fengyun|Fengyun 4C]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 115
+| Y?
+| 16 January 2026<br />16:55
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Shijian|Shijian-32]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Failure}}
+|-
+
+| 116
+| Y?
+| 16 June 2026<br />09:45
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Shijian|Shijian-31]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 117
+| Y?
+| 23 July 2026<br />12:00
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Tianlian II|Tianlian II-06]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+
+| 
+| Y?
+| 2027<br />
+| [[Xichang Satellite Launch Center|XSLC]], LA-2
+| 3B/E 
+| [[Chinasat|ChinaSat 27]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Planned}}
+|-
+|}
+
+=== Notable payloads ===
+* [[Intelsat 708]]
+* [[Beidou]]
+* [[Chang'e 3]]
+* [[Chang'e 4]]
+* [[Tianwen-2]]
+* Eutelsat W3C
+* [[Tongxin Jishu Shiyan|TJS-5]]
+* [[Apstar 6C]]
+* Chinasat 9A
+* [[Chinasat 6C]]
+* [[Palapa-D]]
+* [[Fengyun 4B]]
+* [[NigComSat-1]]
+* Tiantong 1–03
+* [[Gaofen 14]]
+
+== Flight mishaps and anomalies ==
+=== Intelsat 708 launch failure ===
+{{Main|Intelsat 708}}
+
+On 14 February 1996, the launch of the first Long March 3B with [[Intelsat 708]] failed just after liftoff when the launch vehicle veered off course and exploded when it hit the ground at T+23 seconds.
+
+The [[Xinhua]] news agency reported that six people were killed and 57 injured. However, the Americans on hand for the launch have testified that "dozens, if not hundreds", of people were seen to gather outside the centre's main gate near the crash site the night before launch.<ref name="ChenLan1"/> When reporters were being taken away from the site, they found that most buildings had sustained serious damage or had been flattened completely.<ref name="ChenLan1">{{cite web|last=Lan|first=Chen|title=Mist around the CZ-3B disaster, Part 1|url=http://www.thespacereview.com/article/2323/1|publisher=The Space Review|access-date=18 January 2014}}</ref> Other eyewitnesses were noted as having seen dozens of ambulances and many flatbed trucks, loaded with what could have been human remains, being taken to the local hospital.<ref name="ChenLan1"/>
+
+The cause of the accident was traced to short-circuiting of the vehicle's guidance platform at liftoff.<ref name="cnn1999">{{cite news|url=http://edition.cnn.com/ALLPOLITICS/resources/1999/coxreport/satellite/pg1.html|title=Satellite Launches in the PRC: Loral|publisher=CNN|access-date= 8 August 2018|date=25 May 1999}}</ref>
+
+The participation of [[SSL (company)|Space Systems/Loral]] in the accident investigation caused great political controversy in the [[United States]]. In 1997, the U.S. Defense Technology Security Administration found that China had obtained "significant benefit" from the Review Committee, results of which would improve their "launch vehicles ... ballistic missiles and in particular their guidance systems".
+
+As a result, the [[United States Congress|U.S. Congress]] reclassified satellite technology as a [[Ammunition|munition]] and placed it back under the restrictive [[International Traffic in Arms Regulations]] in 1998.<ref name="zenio2006">{{cite news|title=A short history of export control policy|url=http://www.thespacereview.com/article/528/1 |last1=Zelnio|first1=Ryan|publisher=The Space Review|date=January 9, 2006}}</ref> No license to launch United States spacecraft on Chinese rockets has been approved by the [[United States Department of State|U.S. State Department]] since then, and an official at the [[Bureau of Industry and Security]] emphasized in 2016 that "no U.S.-origin content, regardless of significance, regardless of whether it's incorporated into a foreign-made item, can go to China".<ref name="selding2016">{{cite news|title=U.S. ITAR satellite export regime's effects still strong in Europe|url=http://spacenews.com/u-s-itar-satellite-export-regimes-effects-still-strong-in-europe/|last1=de Selding|first1=Peter B.|publisher=SpaceNews|date=April 14, 2016}}</ref>
+
+=== Palapa-D partial launch failure ===
+On 31 August 2009, during the launch of [[Palapa-D]], the third stage engine under-performed and placed the satellite into a lower than planned orbit. The satellite was able to make up the performance shortfall using its own engine and reach geosynchronous orbit, but with its lifetime shortened to 10.5 years from the originally projected 15–16 years. The investigation found that the failure was due to burn-through of the engine's gas generator, and that "the most likely cause of the burn-through was a foreign matter or humidity-caused icing in the engine's liquid-hydrogen injectors".<ref>{{cite web|last1=de Selding |first1=Peter B.|title=Burn-through Blamed in China Long March Mishap|url=http://spacenews.com/burn-through-blamed-china-long-march-mishap/|publisher=SpaceNews|date=19 November 2009|access-date=10 August 2015}}</ref>
+
+=== ChinaSat-9A partial launch failure ===
+On 19 June 2017, a Long March 3B/E mission carrying [[ChinaSat 9A|ChinaSat-9A]] ended in partial failure. Officials did not release details regarding the status of the mission for at least 4 hours after liftoff.<ref>{{Cite web|url=http://spaceflight101.com/long-march-3b-zhongxing-9a-launch/|title=Zhongxing-9A Comsat lifts off atop Chinese Long March 3B, Launch Outcome Unclear – Spaceflight101|date=18 June 2017 }}</ref> Two weeks later, on 7 July 2017, officials confirmed that the mission had been anomalous, with Space Daily reporting that "an anomaly was found on the carrier rocket's rolling control thruster, part of the attitude control engine, during the third gliding phase". The failure in the rocket's third stage left the payload in a lower than intended orbit, and the payload was forced to spend two weeks reaching its intended orbit under its own power.<ref>{{cite web |url=http://www.spacedaily.com/reports/Chinese_satellite_Zhongxing_9A_enters_preset_orbit_999.html|title=Chinese satellite Zhongxing-9A|publisher=Space Daily}}</ref>
+
+=== Palapa-N1 (Nusantara Dua) launch failure ===
+On 9 April 2020, a Long March 3B launcher failed after lifting off from the [[Xichang Satellite Launch Center]] in the southwestern [[Sichuan]] province at 11:46 UTC during the launch of an Indonesian communications satellite, [[Nusantara Satu|Palapa-N1 (Nusantara Dua)]] of a mass of 5500&nbsp;kg and was expected to enter service in geostationary orbit at 113.0° East, replacing the [[Palapa-D]] satellite. But one of the two [[YF-75]] third stage engines failed to ignite, preventing the Palapa-N1 (Nusantara Dua) satellite from reaching orbit.<ref>{{Cite web|url=https://kumparan.com/kumparantech/satelit-nusantara-dua-gagal-mengorbit-siaran-tv-dan-radio-terancam-bermasalah-1tCCDi3iDLY|title=Satelit Nusantara Dua Gagal Mengorbit, Siaran TV dan Radio Terancam Bermasalah}}</ref> Wreckage from the third stage and the Palapa-N1 spacecraft re-entered the atmosphere, leading to sightings of fiery debris in the skies over Guam. With the Long March 3B failure, Chinese rockets have faltered on two missions in less than a month. A [[Long March 7|Long March 7A]] rocket failed to place a satellite in orbit on 16 March 2020 after taking off from the [[Wenchang Spacecraft Launch Site]] on [[Hainan Island]], located in southern China.<ref>https://spaceflightnow.com/2020/04/09/chinese-rocket-fails-during-launch-of-indonesian-communications-satellite/ - 9 April 2020</ref> After two Chinese launch failures in less than a month, further Chinese launches will be likely delayed until it is sure that the quality control is satisfactory.<ref>{{Cite web|url=https://www.seradata.com/china-loses-another-long-march-3b-launch-fails-and-palapa-n1-falls-into-drink/|title = China loses another: Long March 3B launch fails and Palapa-N1 falls into the drink|date = 9 April 2020}}</ref>
+
+== Rocket debris ==
+Debris from Long March 3B launches have fallen on nearby villages due to the inland location of China's launch sites. Grid fins for guiding boosters down to Earth more accurately have been tested on [[Long March 2C]] and [[Long March 4B|4B]], but not yet on 3B.<ref>{{cite web|last=Li|first=Michael Sheetz, Yun|date=2019-11-26|title='Adjust your location quickly' — How China warns residents before rockets crash down from space |url=https://www.cnbc.com/2019/11/26/chinese-rocket-crushes-houses-after-government-warning-to-residents.html|access-date=2020-08-04|website=cnbc.com}}</ref>
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[List of Long March launches (2025-2029)]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [http://www.globalsecurity.org/space/library/report/1999/3b.htm LM-3B User's Manual] at GlobalSecurity.org
+* [http://www.calt.com/english/ps/index.html Long March-3B (LM-3B)] {{Webarchive|url=https://web.archive.org/web/20110708113140/http://www.calt.com/english/ps/index.html |date=8 July 2011 }} at the China Academy of Launch Vehicle Technology
+
+{{Long March rockets}}
+{{Expendable launch systems}}
+{{CLEP}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Vehicles introduced in 1996]]

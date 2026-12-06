@@ -1,0 +1,264 @@
+{{short description|Four stage, solid fuel launch vehicle}}
+{{redirect|Taurus rocket|Taurus II rocket|Antares rocket|Taurus missiles|Taurus (disambiguation)}}
+{{Use American English|date=June 2020}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox rocket
+|image          = Minotaur C launch (crop zoom).jpg
+|caption        = Minotaur-C launching its return-to-flight in 2017
+|name           = Minotaur-C (Taurus)
+
+|function       = [[Small-lift launch vehicle]]
+|manufacturer   = {{Ubli
+   | [[Orbital Sciences Corporation|Orbital Sciences]] (1994–2015)
+   | [[Orbital ATK]] (2015–2018)
+   | [[Northrop Grumman]] (2018–present)
+   }}
+|country-origin = [[United States]]
+
+|cpl            = {{US$|40-50 million}} (2017)<ref>{{Cite web |date=August 2017 |title=Surplus Missile Motors: Sale Price Drives Potential Effects on DOD and Commercial Launch Providers |url=https://www.gao.gov/products/gao-17-609 |access-date=7 July 2024 |website=[[Government Accountability Office]] |language=en}}</ref>
+
+|height         = {{cvt|27.9|m}}{{Citation needed|reason=height, mass, diameter do not match what is in the references, perhaps these are from an older version? Otherwise these numbers appear to be inaccurate|date=June 2020}}
+|diameter       = {{cvt|2.35|m}}{{Citation needed|reason=height, mass, diameter do not match what is in the references, perhaps these are from an older version? Otherwise these numbers appear to be inaccurate|date=June 2020}}
+|mass           = {{cvt|73000|kg}}{{Citation needed|reason=height, mass, diameter do not match what is in the references, perhaps these are from an older version? Otherwise these numbers appear to be inaccurate|date=June 2020}}
+|stages         = 4
+|capacities     = 
+
+  {{Infobox rocket/payload
+  |location     = [[Low Earth orbit|LEO]]
+  |kilos        = {{cvt|1458|kg}}
+  }}
+  {{Infobox rocket/payload
+  |location     = [[Sun-synchronous orbit|SSO]]
+  |kilos        = {{cvt|1054|kg}}
+  }}
+  
+|family         = [[Minotaur (rocket family)|Minotaur]]
+|derived_from   = [[Northrop Grumman Pegasus|Pegasus]]
+
+|status         = Retired
+|sites          = [[Vandenberg Space Force Base|Vandenberg]], [[SLC-576E]]
+
+|launches       = 10
+|success        = 7
+|fail           = 3
+|first          = 13 March 1994
+|last           = 13 October 2017
+
+|stagedata      = 
+  {{Infobox rocket/stage
+  |stageno    = First
+  |type       = stage
+  |name       = [[Castor (rocket stage)#Castor 120|Castor 120]]
+  |solid      = yes
+  |thrust     = {{cvt|1606.6|kN}}
+  |SI         = {{cvt|286|isp}}
+  |burntime   = 83 seconds
+  |fuel       = [[HTPB]] / [[Aluminum|Al]]
+  }}
+  {{Infobox rocket/stage
+  |stageno    = Second
+  |type       = stage
+  |name       = [[Orion (rocket stage)#Versions|Orion 50ST]]
+  |solid      = yes
+  |thrust     = {{cvt|484.9|kN}}
+  |SI         = {{cvt|285|isp}}
+  |burntime   = 73 seconds
+  |fuel       = [[HTPB]] / [[Aluminum|Al]]
+  }}
+  {{Infobox rocket/stage
+  |stageno    = Third
+  |type       = stage
+  |name       = [[Orion (rocket stage)#Versions|Orion 50T]]
+  |solid      = yes
+  |thrust     = {{cvt|118.2|kN}}
+  |SI         = {{cvt|292|isp}}
+  |burntime   = 73 seconds
+  |fuel       = [[HTPB]] / [[Aluminum|Al]]
+  }}
+  {{Infobox rocket/stage
+  |stageno    = Fourth
+  |type       = stage
+  |name       = [[Orion (rocket stage)#Versions|Orion 38]]
+  |solid      = yes
+  |thrust     = {{cvt|34.57|kN}}
+  |SI         = {{cvt|293|isp}}
+  |burntime   = 65 seconds
+  |fuel       = [[HTPB]] / [[Aluminum|Al]]
+  }}
+}}
+
+'''Minotaur-C''' (''Minotaur Commercial''), formerly known as '''Taurus'''<ref name="SFN-MinotaurC">{{cite web|last=Clark|first=Stephen|title=Taurus rocket on the market with new name, upgrades |url=http://spaceflightnow.com/news/n1402/24minotaurc/|publisher=Spaceflight Now|date=24 February 2014|access-date=26 May 2014}}</ref> or '''Taurus XL''', was a four [[Multistage rocket|stage]] [[solid rocket |solid fueled]] [[launch vehicle]] built in the United States by [[Orbital Sciences Corporation|Orbital Sciences]] (now [[Northrop Grumman]]) and launched from [[SLC-576E]] at California's [[Vandenberg Air Force Base]]. It is based on the air-launched [[Northrop Grumman Pegasus|Pegasus]] rocket from the same manufacturer, utilizing a "zeroth stage" in place of an airplane. The Minotaur-C is able to carry a maximum payload of around {{convert|1458|kg|sp=us}} into a [[low Earth orbit]] (LEO).<ref>{{Cite web|url=https://www.northropgrumman.com/Capabilities/Minotaur/Documents/Minotaur-C_Factsheet.pdf|title=Minotaur-C_Factsheet.pdf|website=northropgrumman.com|access-date=9 November 2019|archive-date=9 November 2019|archive-url=https://web.archive.org/web/20191109113557/https://www.northropgrumman.com/Capabilities/Minotaur/Documents/Minotaur-C_Factsheet.pdf|url-status=dead}}</ref>
+
+First launched in 1994, it has successfully completed seven out of a total of ten military and commercial missions.<ref name="GSP">{{cite web|url=http://space.skyrocket.de/doc_lau/taurus.htm|title=Taurus / Minotaur-C|first=Gunter|last=Krebs|access-date=26 May 2014}}</ref> Three of four launches between 2001 and 2011 ended in failure, including the 24 February 2009 launch of the [[Orbiting Carbon Observatory]] mission<ref name="newscientist_oco"/> and the 4 March 2011 launch of the [[Glory (satellite)|Glory]] mission,<ref>{{cite web|url=http://www.nasa.gov/mission_pages/Glory/main/index.html|title=Glory|publisher=NASA|access-date=24 February 2011|archive-date=11 August 2011|archive-url=https://web.archive.org/web/20110811042140/http://www.nasa.gov/mission_pages/Glory/main/index.html|url-status=dead}} {{PD-notice}}</ref> which resulted in losses totalling US$700 million for NASA (excluding the cost of the rockets themselves).<ref name="cbs_glory">{{cite news |url=https://www.cbsnews.com/news/nasa-launch-mishap-satellite-crashes-into-ocean/|title=NASA launch mishap: Satellite crashes into ocean|publisher=[[CBS]]|date=4 March 2011}}</ref><ref name="sfn_glory">{{cite news|url=http://www.spaceflightnow.com/taurus/glory/failure.html|title=NASA science satellite lost in Taurus launch failure|publisher=Spaceflight Now|date=4 March 2011|archive-date=17 August 2011|access-date=4 March 2011|archive-url=https://web.archive.org/web/20110817043139/http://www.spaceflightnow.com/taurus/glory/failure.html|url-status=dead}}</ref> The Taurus launch vehicle was subsequently rebranded in 2014 as Minotaur-C,<ref>{{cite web|url=https://spaceflightnow.com/news/n1402/24minotaurc/|last1=Clark|first1=Stephen|title=Taurus rocket on the market with new name, upgrades |website=Spaceflight Now|access-date=31 October 2017}}</ref> which incorporates new avionics based on those used by the [[Minotaur (rocket family)|Minotaur]] family of rockets.<ref name="SFN-MinotaurC"/><ref name="GSP"/> After a six years pause, the rocket successfully returned to flight in 2017 as Minotaur-C.
+
+== Stages ==
+The Minotaur-C's first stage, an Orbital ATK [[Castor (rocket stage)|Castor 120]], is based on a [[LGM-118 Peacekeeper|Peacekeeper]] ICBM first stage. Stages 2 and 3 are [[Orion (rocket stage)|Orion-50]]s (like the Pegasus but without wings), and stage 4 is an [[Orion (rocket stage)|Orion 38]], which is also used as a third stage on the Pegasus.<ref>{{cite web|url=http://www.astronautix.com/lvs/taurus.htm|title=Taurus|publisher=[[Encyclopedia Astronautica]]|url-status=dead|archive-url=https://web.archive.org/web/20070202125009/http://astronautix.com/lvs/taurus.htm |archive-date=2 February 2007}}</ref>
+
+=== Numbering system ===
+Different configurations are designated using a four-digit code, similar to the [[Delta (rocket family)#Delta numbering system|numbering system]] used on [[Delta (rocket family)|Delta]] rockets. The first digit denotes the type of first stage being used, and whether the second and third stages use a standard or "XL" configuration.<ref name="T3110">{{cite web|url=http://space.skyrocket.de/doc_lau_det/taurus-3110.htm |title=Taurus-3110|first=Gunter|last=Krebs|publisher=Gunter's Space Page|access-date=8 March 2009}}</ref><ref name="fact">{{cite web|url=http://www.orbitalatk.com/flight-systems/space-launch-vehicles/minotaur/docs/FS003_02_OA_3695%20Minotaur-C.pdf|title=Minotaur-C Fact Sheet|publisher=[[Orbital ATK]]|date=2015|access-date=6 November 2016|url-status=dead |archive-url=https://web.archive.org/web/20150930174408/http://www.orbitalatk.com/flight-systems/space-launch-vehicles/minotaur/docs/FS003_02_OA_3695%20Minotaur-C.pdf|archive-date=30 September 2015}}</ref> The second digit denotes the diameter of the payload fairing.<ref name="T3110"/> The third digit denotes the type of fourth stage.<ref name="T3110"/> The fourth digit denotes an optional fifth stage, so far unused.<ref name="T3110"/>
+
+{| class="wikitable"
+!rowspan=2|Number
+!colspan=3|First digit
+!Second Digit
+!Third Digit
+!Fourth Digit
+|-
+!First stage
+!Second stage
+!Third stage
+!Fairing diameter
+!Fourth stage
+!Fifth stage
+|- align="center"
+!0
+| colspan="3" {{n/a}}
+|{{n/a}}
+|{{n/a}}
+|None
+|- align="center"
+!1
+|[[TU-903]]
+|[[Orion (rocket stage)|Orion 50ST]]
+|[[Orion (rocket stage)|Orion 50T]]
+|{{convert|1.60|m|in|abbr=on}}
+|[[Orion (rocket stage)|Orion 38]]
+|{{n/a}}
+|- align="center"
+!2
+|[[Castor-120]]
+|[[Orion (rocket stage)|Orion 50ST]]
+|[[Orion (rocket stage)|Orion 50T]]
+|{{convert|2.34|m|in|abbr=on}}
+|{{n/a}}
+|{{n/a}}
+|- align="center"
+!3
+|[[Castor-120]]
+|[[Orion (rocket stage)|Orion 50SXLT]]
+|[[Orion (rocket stage)|Orion 50XLT]]
+|{{n/a}}
+|[[Star-37FM]]
+|[[Star-37]]<ref name="fact"/>
+|}
+
+== Launch history ==
+{| class="wikitable"
+! Flight<br>No.
+! Date/Time ([[UTC]])
+! Vehicle type
+! Launch site
+! Payload
+! Result
+|-
+!1
+|13 March 1994<br/>22:32
+|ARPA Taurus
+|[[Vandenberg Space Force Base|Vandenberg]], [[SLC-576E]]
+|[[TAOS|STEP Mission 0]] and [[DARPASAT]]
+|{{Success}}
+|-
+!2
+|10 February 1998<br/>13:20
+|Commercial Taurus, 92" payload fairing and 63" dual payload attach fitting
+|[[Vandenberg Space Force Base|Vandenberg]], [[SLC-576E]]
+|[[Geosat#GFO|GFO]] and [[Orbcomm]] (satellite 11 and 12)
+|{{Success}}
+|-
+!3
+|3 October 1998<br/>10:04
+|Air Force Taurus Configuration, 63" fairing, Peacekeeper Stage 0
+|[[Vandenberg Space Force Base|Vandenberg]], [[SLC-576E]]
+|[[STEX|Space Technology Experiment]] (STEX) for [[National Reconnaissance Office]] (NRO)
+|{{Success}}
+|-
+!4
+|21 December 1999<br/>07:13
+|Model 2110, 63" fairing, Castor 120 Stage 0
+|[[Vandenberg Space Force Base|Vandenberg]], [[SLC-576E]]
+|[[KOMPSAT]] and [[ACRIMSAT]]
+|{{Success}}
+|-
+!5
+|12 March 2000<br/>09:29
+|Air Force Taurus Configuration, 63" fairing, Peacekeeper Stage 0
+|[[Vandenberg Space Force Base|Vandenberg]], [[SLC-576E]]
+|[[Multispectral Thermal Imager]] (MTI)
+|{{Success}}
+|-
+!6
+|21 September 2001<br/>18:49
+|Model 2110, 63" fairing, Castor 120 Stage 0
+|[[Vandenberg Space Force Base|Vandenberg]], [[SLC-576E]]
+|[[Orbview-4]] / [[Total Ozone Mapping Spectrometer|QuikTOMS]]
+|{{Failure|[[#Orbview-4|Failure]]}}
+|-
+!7
+|20 May 2004<br/>17:47
+|Model 3210, 92" fairing, Castor 120 Stage 0
+|[[Vandenberg Space Force Base|Vandenberg]], [[SLC-576E]]
+|[[ROCSAT-2]]
+|{{Success}}
+|-
+!8
+|24 February 2009<br/>09:55
+|Model 3110, 63" fairing, Castor 120 Stage 0
+|[[Vandenberg Space Force Base|Vandenberg]], [[SLC-576E]]
+|[[Orbiting Carbon Observatory]]<ref>{{cite web|url=http://www.orbital.com/SatellitesSpace/ScienceTechnology/OCO/|title=OCO|publisher=[[Orbital Sciences Corporation]]}}</ref>
+|{{Failure|[[#Orbiting Carbon Observatory|Failure]]}}
+|-
+!9
+|4 March 2011<br/>10:09
+|Model 3110, 63" fairing, Castor 120 Stage 0
+|[[Vandenberg Space Force Base|Vandenberg]], [[SLC-576E]]
+|[[Glory (satellite)|Glory]], [[KySat-1]], [[Hermes (satellite)|Hermes]], and [[Explorer-1 Prime|Explorer-1 [PRIME]]]
+|{{Failure|[[#Glory|Failure]]}}<ref name=SFN-TRN>{{cite web|url=http://www.spaceflightnow.com/taurus/glory/110304gloryfail/|title=Taurus rocket nose shroud dooms another NASA satellite|publisher=Spaceflight Now, March 2011}}</ref>
+|-
+!10
+|31 October 2017<br/>21:37
+|Model 3210, 92" fairing, Castor 120 Stage 0
+|[[Vandenberg Space Force Base|Vandenberg]], [[SLC-576E]]
+|[[SkySat]] x 6, [[Flock-3m]] x 4
+|{{Success}}
+|-
+|}
+
+== Launch failures ==
+
+=== Orbview-4 ===
+On 21 September 2001, a Taurus XL rocket failed during launch. When the second stage ignited at T+83 seconds, a nozzle gimbal actuator drive shaft seized for approximately 5 seconds causing loss of control. The vehicle recovered and continued to fly the mission profile, but failed to reach a stable orbit and reentered near Madagascar.<ref>International reference guide to space launch systems, Fourth Edition, p. 486, {{ISBN|1-56347-591-X}}</ref>
+
+=== Orbiting Carbon Observatory ===
+{{Main|Orbiting Carbon Observatory}}
+
+On 24 February 2009, a Taurus XL rocket failed during the launch of the US$270 million [[Orbiting Carbon Observatory]] spacecraft.<ref>[https://news.bbc.co.uk/2/hi/science/nature/7907570.stm Failure hits Nasa's 'CO2 hunter']</ref> Liftoff occurred successfully at 09:55 UTC from Vandenberg Air Force Base, but data received at a later stage of the flight suggested that the fairing failed to separate. The rocket did not reach orbit,<ref name="newscientist_oco">{{cite web|url=https://www.newscientist.com/article/dn16650-satellite-to-pinpoint-sources-and-sinks-of-co2.html|title=Satellite to pinpoint sources and sinks of CO2}}</ref> owing to the extra weight of the fairing.<ref name="cbs_glory"/><ref name=SFN-TRN/> Launch vehicle and services for OCO are estimated at US$54 million.<ref name="nasa_budget_estimates">[http://www.nasa.gov/pdf/210019main_NASA_FY09_Budget_Estimates.pdf NASA FY2009 Budget Estimates] {{Webarchive|url=https://web.archive.org/web/20140311092444/http://www.nasa.gov/pdf/210019main_NASA_FY09_Budget_Estimates.pdf |date=11 March 2014 }} {{PD-notice}}</ref> The replacement satellite, [[Orbiting Carbon Observatory 2]], was launched on 2 July 2014 aboard a [[Delta II]] rocket.<ref>{{cite web|url=http://oco.jpl.nasa.gov/|archive-url=https://web.archive.org/web/20030222014042/http://oco.jpl.nasa.gov/|url-status=dead|archive-date=22 February 2003|title=Homepage: Orbiting Carbon Observatory-2 (OCO-2)|work=NASA|publisher=[[Jet Propulsion Laboratory]]|date=2013|access-date=5 April 2014 }} {{PD-notice}}</ref><ref name='Phys Org April 2014'>{{cite news|url=http://phys.org/news/2014-04-nasa-oco-sharp-focus-global.html|title=NASA's OCO-2 brings sharp focus on global carbon|work=Phys Org|date=3 April 2014|access-date=5 April 2014}}</ref><ref name="whitehouse.gov">{{cite web|url=https://obamawhitehouse.archives.gov/omb/factsheet_department_nasa/|title=National Aeronautics and Space Administration &#124; the White House|access-date=17 February 2015|url-status=live |archive-url=https://web.archive.org/web/20201023100555/https://obamawhitehouse.archives.gov/omb/factsheet_department_nasa|via=[[NARA|National Archives]]|work=[[Office of Management and Budget]]|archive-date=23 October 2020}} {{PD-notice}}</ref>
+
+=== Glory ===
+{{Main|Glory (satellite)}}
+
+On 4 March 2011, a Taurus XL rocket failed again during the launch of NASA's US$424 million [[Glory (satellite)|Glory]] climate change monitoring satellite. In total, the last two failures of the Taurus XL have resulted in payload losses worth $700 million.<ref name="sfn_glory"/> The reason for the failure was the same as with OCO: the payload fairing failed to separate, although the rocket's manufacturer [[Orbital Sciences Corporation]] had spent the last two years trying to fix the problem and had made several design changes to the fairing separation system. Ronald Grabe, manager of Orbital Sciences Corporation, which also built the Glory satellite itself, said the employees of his companies are "pretty devastated" because of the latest failure.<ref name="cbs_glory"/> The fairing was built by the [[Vermont Composites]] company, and the frangible rail pyrotechnic separation system was built by the [[Ensign-Bickford Company]]. A NASA [[Mishap Investigation Board|MIB]] panel concluded that the failure was most likely caused by a section of the frangible rail somewhere near the nose cap failing to separate. While a root cause could not be identified, two likely causes were identified: the rubber charge holder in the frangible rail slumping due to launch acceleration and random vibration, or a failure of the frangible rail system due to it operating outside the environment for which it was tested.<ref>{{cite web|last=NASA|title=Overview of the Glory Mishap Investigation Results for Public Release|url=http://www.nasa.gov/pdf/728836main_T9_MIB_Public_Release_Summary.pdf|publisher=NASA|access-date=20 February 2013}} {{PD-notice}}</ref>
+
+A continued investigation eventually revealed that sub-standard parts provided by [[Sapa Profiles]], Inc. (SPI) with falsified test results were the likely cause of both of the OCO and Glory fairing failures.<ref>[https://www.oregonlive.com/business/2017/08/after_failed_space_flights_nas.html After failed space flights, NASA investigation leads to Portland]</ref>
+
+== Ground-Based Interceptor ==
+The upper stages of the Minotaur-C are used by the boost vehicle of the [[Ground-Based Interceptor]],<ref>{{cite web|url=http://www.nasaspaceflight.com/2013/06/orbital-pegasus-launch-iris-spacecraft/
+|title=Orbital's Pegasus XL successfully lofts IRIS spacecraft|publisher=[[NASASpaceFlight.com]]|author=William Graham|date=27 June 2013|quote=The Orbital Boost Vehicle, developed for the US military's Ground Based Interceptor program, uses the upper stages of the Taurus}}</ref> the [[anti-ballistic missile]] component of the U.S. Missile Defense Agency's [[Ground-Based Midcourse Defense]] system.
+
+== See also ==
+{{Portal|Spaceflight}}
+* [[Comparison of orbital launchers families]]
+* [[Antares (rocket)|Antares]], an Orbital ATK rocket with a liquid first stage and a modified Castor 120 solid rocket as a second stage. Originally named Taurus II.<ref>{{Cite web |url=http://space.skyrocket.de/doc_lau/antares_osc.htm|title=Antares|website=Gunter's Space Page}}</ref>
+* [https://www.northropgrumman.com/Capabilities/Minotaur/Documents/Minotaur-C_Factsheet.pdf Official fact sheet (2019)] {{Webarchive|url=https://web.archive.org/web/20191109113557/https://www.northropgrumman.com/Capabilities/Minotaur/Documents/Minotaur-C_Factsheet.pdf |date=9 November 2019 }}
+
+== External links ==
+* [https://www.youtube.com/watch?v=eWsxNGD3fPE Video of Minotaur-C launch on 31 October, 2017]
+
+==References==
+{{Reflist}}
+
+{{commons category|Taurus (rocket)}}{{Orbital Sciences Corporation|state=collapsed}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Solid-fuel rockets]]
+[[Category:Minotaur (rocket family)]]

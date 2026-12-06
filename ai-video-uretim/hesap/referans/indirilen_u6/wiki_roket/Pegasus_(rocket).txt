@@ -1,0 +1,856 @@
+{{Short description|Air-launched rocket}}
+{{Use American English|date=June 2021}}
+{{Use mdy dates|date=November 2025}}
+{{distinguish|Pegasus (satellite)}}
+{{Infobox Rocket
+| name           = Pegasus
+| image          = Launch of Pegasus F43 from Stargazer (KSC-20161215-PH LAL02 0005).jpg
+| caption        = Pegasus XL launching CYGNSS in 2016
+| function       = [[Small-lift launch vehicle]]
+| manufacturer   = {{Ubli
+   | [[Orbital Sciences Corporation|Orbital Sciences]] (1990–2015)
+   | [[Orbital ATK]] (2015–2018)
+   | [[Northrop Grumman]] (2018–present)
+   }}
+| country-origin = United States
+| cpl            = {{US$|40 million}} (2017)<ref>{{Cite web |date=August 2017 |title=Surplus Missile Motors: Sale Price Drives Potential Effects on DOD and Commercial Launch Providers |url=https://www.gao.gov/products/gao-17-609 |access-date=July 7, 2024 |website=[[Government Accountability Office]] |language=en}}</ref>
+
+| capacities     = {{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |altitude = {{cvt|200|km}}
+  |inclination = 28.5°
+  |mass    = {{cvt|450|kg}}
+  |volume  =  <!--Payload volume in cubic metres, use {{cvt|PAYLOAD|m}}, optional-->
+  }}
+| height         = Standard: {{cvt|16.9|m|ftin}}<br>XL: {{cvt|17.6|m|ftin}}<ref name="Pegasus User's Guide"/>{{rp|3}}
+| diameter       = {{cvt|1.28|m|ftin}}<br>Wing span: {{cvt|6.7|m}}
+| mass           = Standard: {{cvt|18500|kg}}<br>XL: {{cvt|23130|kg}}<ref name="Pegasus User's Guide"/>{{rp|3}}
+| stages         = 3 or 4
+| status         = Retired
+| sites          = [[Air launch to orbit]] from [[Cape Canaveral Space Force Station|Cape&nbsp;Canaveral]], [[Edwards Air Force Base|Edwards]], [[Gando Air Base|Gando]], [[Kennedy Space Center|Kennedy]], [[Bucholz Army Airfield|Kwajalein]], [[Vandenberg Space Force Base|Vandenberg]] or [[Wallops Flight Facility|Wallops]]
+| launches       = 46
+| success        = 41
+| fail           = 3
+| partial        = 2
+| other_outcome  = 
+| first          = April 5, 1990 ([[Pegsat]] / [[NavySat]])
+| last           = July 3, 2026 ([[Swift rescue mission|Swift rescue mission (LINK)]])
+
+| family        = 
+| derivatives   = [[Minotaur-C]]
+| comparable     = [[Electron (rocket)|Electron]], [[Vector-H]], [[Falcon 1]], [[LauncherOne]]
+
+|stagedata={{Infobox Rocket/Stage
+  |stageno    = First
+  |type       = stage
+  |diff       = standard
+  |name       = [[Orion (rocket stage)#Versions|Orion 50S]]
+  |thrust     = {{cvt|500|kN}}
+  |burntime   = 75.3 seconds
+  |fuel       = [[HTPB]] / [[Aluminum|Al]]
+  }}
+  {{Infobox rocket/stage
+  |stageno    = First
+  |type       = stage
+  |diff       = XL
+  |name       = [[Orion (rocket stage)#Versions|Orion 50SXL]]
+  |length     = {{cvt|10.27|m|ftin}}<ref name="Pegasus User's Guide" />
+  |width      = <!--width of stage if not axisymmetric, use {{cvt|WIDTH|m|ftin}}, optional-->
+  |empty      = {{cvt|1369|kg}}<ref name="Pegasus User's Guide" />
+  |gross      = {{cvt|16383|kg}}
+  |propmass   = {{cvt|15014|kg}}<ref name="Pegasus User's Guide" />
+  |thrust     = {{cvt|163247|lb-f|kN|order=flip|0}}<ref name="Pegasus User's Guide" />
+  |SI         = {{cvt|284.6|isp}}<ref name="Pegasus User's Guide" />
+  |burntime   = 68.6 seconds<ref name="Pegasus User's Guide" />
+  |fuel       = [[HTPB]] / [[Aluminum|Al]]
+  }}
+  {{Infobox Rocket/Stage
+  |stageno    = Second
+  |type       = stage
+  |diff       = standard
+  |name       = [[Orion (rocket stage)#Versions|Orion 50]]
+  |engines    = 
+  |thrust     = {{cvt|114.6|kN}}
+  |burntime   = 75.6 seconds
+  |fuel       = [[HTPB]] / [[Aluminum|Al]]
+  }}
+  {{Infobox rocket/stage
+  |stageno    = Second
+  |type       = stage
+  |diff       = XL
+  |name       = [[Orion (rocket stage)#Versions|Orion 50XL]]
+  |length     = {{cvt|3.11|m|ftin}}<ref name="Pegasus User's Guide" />
+  |empty      = {{cvt|416|kg}}<ref name="Pegasus User's Guide" />
+  |gross      = {{cvt|4341|kg}}
+  |propmass   = {{cvt|3925|kg}}<ref name="Pegasus User's Guide" />
+  |thrust     = {{cvt|44171|lb-f|kN|order=flip|0}}<ref name="Pegasus User's Guide" />
+  |SI         = {{cvt|283.8|isp}}<ref name="Pegasus User's Guide" />
+  |burntime   = 69.4 seconds<ref name="Pegasus User's Guide">{{Cite web |date=September 2020 |title=Pegasus User's Guide |url=https://cdn.northropgrumman.com/-/media/Project/Northrop-Grumman/ngc/what-we-do/space/launch-vehicles/pegasus/Pegasus-User-Guide-1.pdf |access-date=June 23, 2026 |website=Northrop Grumman |page=17}}</ref>
+  |fuel       = [[HTPB]] / [[Aluminum|Al]]
+  }}
+  {{Infobox rocket/stage
+  |type       = stage
+  |stageno    = Third
+  |name       = [[Orion (rocket stage)#Versions|Orion 38]]
+  |length     = {{cvt|1.34|m|ftin}}<ref name="Pegasus User's Guide" />
+  |diameter   = {{cvt|0.97|m|ftin}}<ref name="Pegasus User's Guide" />
+  |width      = <!--width of stage if not axisymmetric, use {{cvt|WIDTH|m|ftin}}, optional-->
+  |empty      = {{cvt|126|kg}}<ref name="Pegasus User's Guide" />
+  |gross      = {{cvt|872.3|kg}}
+  |propmass   = {{cvt|770|kg|0}}<ref name="Pegasus User's Guide" />
+  |thrust     = {{cvt|8062|lb-f|kN|order=flip|0}}<ref name="Pegasus User's Guide" />
+  |SI         = {{cvt|281.7|isp}}<ref name="Pegasus User's Guide" />
+  |burntime   = 68.5 seconds<ref name="Pegasus User's Guide" />
+  |fuel       = [[HTPB]] / [[Aluminum|Al]]
+  }}
+  {{Infobox rocket/stage
+  |type       = stage
+  |diff       = optional
+  |stageno    = Fourth
+  |name       = [[Hydrazine Auxiliary Propulsion System|HAPS]] 
+  |length     = {{cvt|0.3|m|ftin}}
+  |diameter   = {{cvt|0.97|m|ftin}}
+  |width      =  <!--width of stage if not axisymmetric, use {{cvt|WIDTH|m|ftin}}, optional-->
+  |empty      = <!--empty mass of stage, use {{cvt|EMPTYMASS|kg}}, optional-->
+  |gross      =  <!--gross (fuelled) mass of a stage, use {{cvt|GROSSMASS|kg}}, optional--> 
+  |propmass   = {{cvt|72|kg}}
+  |engines    = 3 × [[MR-107N]]
+  |thrust     = {{cvt|0.666|kN}}
+  |SI         = {{cvt|230.5|isp}}
+  |burntime   = 131 + 110 seconds (2&nbsp;burns)
+  |fuel       = {{chem2|N2H4|link=hydrazine}}
+  }}
+}}
+
+{{Private spaceflight}}
+
+'''Pegasus''' was an [[Air launch to orbit|air-launched]], [[small-lift launch vehicle]] developed by [[Orbital Sciences Corporation]] and later built and launched by [[Northrop Grumman]]. Pegasus was the world's first privately developed orbital launch vehicle.<ref>{{cite web |title=Pegasus Rocket |url=https://www.northropgrumman.com/space/pegasus-rocket/ |access-date=July 28, 2020 |website=Northrop Grumman}}</ref><ref>{{cite web |title=Pegasus rocket |url=https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100314823 |access-date=March 3, 2023 |website=Oxford Reference}}</ref> Capable of carrying small payloads of up to {{convert|443|kg|sp=us}} into [[low Earth orbit]], Pegasus first flew in 1990 and last flew before its retirement in 2026. It had primarily launched scientific satellites for [[NASA]].
+
+The vehicle consisted of three [[Solid rocket|solid-propellant]] stages and an optional [[Monopropellant rocket|monopropellant]] fourth [[Multistage rocket|stage]]. Pegasus used to be released from a carrier aircraft at about {{Convert|40000|ft}} over open ocean, where it free-falls for five seconds before igniting its first-stage motor. The first stage did not have a [[thrust vectoring]] control system, instead using a [[delta wing]] and [[Flight control surfaces|fins]] for lift and attitude control within the atmosphere.<ref name="Pegasus User's Guide" /> Pegasus initially used the NASA-owned [[Boeing B-52 Stratofortress|B-52 Stratofortress]] named "[[Balls 8]]" as its carrier aircraft. By 1994, launches had transitioned to a modified [[Lockheed L-1011 TriStar|L-1011 TriStar]] named "[[Stargazer (aircraft)|Stargazer]]" purchased by Orbital.
+
+== History ==
+Pegasus was designed by a team led by Antonio Elias (born 1949/1950<ref>{{Cite news |url=https://www.catholicherald.com/article/local/hes-a-real-rocket-man/ |title=He’s a real ‘rocket man’ |author=Dave Borowski |date=24 February 2016 |publisher= The Arlington Catholic Herald }}</ref>).<ref name="Corporation1989">{{citation |last=Brown |first=Stuart |title=Winging it Into Space |date=May 1989 |journal=The Popular Science Monthly |page=128 |url=https://books.google.com/books?id=tDc0dhQPmQsC&pg=PA128 |access-date=June 27, 2013 |publisher=Popular Science |issn=0161-7370}}</ref> The Pegasus's three Orion solid motors were developed by [[Hercules Aerospace]] (later [[Alliant Techsystems]]) specifically for the Pegasus launcher but using advanced carbon fiber, propellant formulation and case insulation technologies originally developed for the terminated USAF Small ICBM program. The wing and fins' structures were designed by [[Burt Rutan]] and his company, [[Scaled Composites]], which manufactured them for Orbital.
+
+Started in the spring of 1987,<ref name="Corporation2007">{{citation |last=Thompson |first=David |title=An Adventure Begins - Orbital's First 25 Years |date=2007 |publisher=Orbital Sciences Corporation}}</ref> the development project was funded by Orbital Sciences Corporation and Hercules Aerospace, and did not receive any government funding. Government funding was received to support operational testing.<ref>{{cite journal |last1=Mosier |first1=Marty |last2=Harris |first2=Gary |last3=Richards |first3=Bob |last4=Rovner |first4=Dan |last5=Carroll |first5=Brent |date=1990 |title=Pegasus First Mission Flight results |url=https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=2777&context=smallsat |journal=Proceedings of the 4th AIAA/USU Conference on Small Satellites |volume=1 |bibcode=1990aiaa....1.....M}}</ref> [[NASA]] did provide the use of the [[Boeing B-52 Stratofortress|B-52]] carrier aircraft on a cost-reimbursable basis during the development (captive carry tests) and the first few flights. Two Orbital internal projects, the [[Orbcomm (satellite)|Orbcomm]] communications constellation and the [[GeoEye|OrbView]] observation satellites, served as anchor customers to help justify the private funding.<ref name="oralhistory">{{cite web |author=Rebecca Hackler |date=June 3, 2013 |title=NASA Johnson Space Center Oral History Project Commercial Crew & Cargo Program Office Edited Oral History Transcript |url=https://historycollection.jsc.nasa.gov/JSCHistoryPortal/history/oral_histories/C3PO/EliasAL/EliasAL_6-3-13.htm |publisher=NASA}} {{PD-notice}}</ref>
+
+There were no Pegasus test launches prior to the first operational launch on April 5, 1990, with NASA test pilot and former [[astronaut]] [[Gordon Fullerton]] in command of the carrier aircraft. Initially, a NASA-owned [[Boeing B-52 Stratofortress|B-52 Stratofortress]] [[Balls 8|NB-008]] served as the carrier aircraft. By 1994, Orbital had transitioned to their "[[Stargazer (aircraft)|Stargazer]]" [[Lockheed L-1011 TriStar|L-1011]], a converted airliner which was formerly owned by [[Air Canada]]. The name "Stargazer" is an homage to the [[television series]] ''[[Star Trek: The Next Generation]]'': the character [[Jean-Luc Picard]] was captain of a ship named ''Stargazer'' prior to the events of the series, and his first officer [[William Riker]] once served aboard a ship named ''[[The Pegasus (Star Trek: The Next Generation)|Pegasus]]''.<ref>{{cite web |title=startrek.com |url=http://www.startrek.com/database_article/pegasus-the |website=startrek.com}}</ref>
+
+During its launch history, the Pegasus program had three mission failures (STEP-1, STEP-2 and HETI/SAC-B), and two partial failures, (USAF Microsat and STEP-2) followed by 30 consecutive successful flights for a total program success rate of 89 percent.<ref>{{Cite news |date=July 5, 1995 |title=NASA reviews space access after second Pegasus failure |url=https://www.flightglobal.com/news/articles/nasa-reviews-space-access-after-second-pegasus-failure-21724/ |archive-url=https://web.archive.org/web/20191017154031/https://www.flightglobal.com/news/articles/nasa-reviews-space-access-after-second-pegasus-failure-21724/ |archive-date=2019-10-17 |access-date=2026-06-23 |work=Flightglobal.com |language=en-GB}}</ref> The first partial failure on July 17, 1991, caused the seven USAF [[Microsatellite (spaceflight)|microsatellites]] to be delivered to a lower than planned orbit, significantly reducing the mission lifetime. The last mission failure on November 4, 1996, resulted in the loss of gamma-burst identifying satellite HETE-1 ([[High Energy Transient Explorer 1|High Energy Transient Explorer]]).<ref>{{Cite news |date=16 November 1996 |title=Pegasus clings to its satellite cargo |url=https://www.newscientist.com/article/mg15220560-900-pegasus-clings-to-its-satellite-cargo/ |access-date=2026-06-23 |work=New Scientist |language=en-US}}</ref>
+
+[[File:Pegasus XL IBEX in clean room 01.jpg|thumb|Preparations for launch of Pegasus XL carrying the NASA [[Interstellar Boundary Explorer]] (IBEX) spacecraft.]]
+[[File:Image-Pegasus XL IBEX in clean room 02.jpg|thumb|The Pegasus XL with fairing removed exposing payload bay and the IBEX satellite.]]
+
+The Pegasus XL, introduced in 1994 has lengthened stages to increase payload performance.<ref>{{cite news |author=John Mintz |date=October 11, 1995 |title=The Launch Pad Lesson: With Rockets Come Risks |url=https://www.washingtonpost.com/archive/business/1995/10/11/the-launch-pad-lesson-with-rockets-come-risks/dae470ca-56d0-40db-a5db-f8a6290b4fab/ |access-date=May 12, 2023 |newspaper=Washington Post}}</ref> In the Pegasus XL, the first and second stages are lengthened into the Orion 50SXL and Orion 50XL, respectively. Higher stages are unchanged; flight operations are similar. The wing is strengthened slightly to handle the higher weight. The standard Pegasus has been discontinued; the Pegasus XL is still active as of 2019. Pegasus has flown 44 missions in both configurations, launching 91 satellites as of October 12, 2019.<ref name="pegasus history">{{cite web |title=Pegasus Mission History |url=http://www.northropgrumman.com/Capabilities/Pegasus/Documents/Pegasus_Mission_History.pdf |url-status=dead |archive-url=https://web.archive.org/web/20191011024914/https://www.northropgrumman.com/Capabilities/Pegasus/Documents/Pegasus_Mission_History.pdf |archive-date=October 11, 2019 |access-date=November 2, 2018 |publisher=Northrop Grumman}}</ref><ref>{{Cite web |title=Pegasus Rocket |url=https://www.northropgrumman.com/Capabilities/Pegasus/Pages/Pegasus-Missions.aspx |url-status=dead |archive-url=https://web.archive.org/web/20191013233200/https://www.northropgrumman.com/Capabilities/Pegasus/Pages/Pegasus-Missions.aspx |archive-date=October 13, 2019 |access-date=October 13, 2019}}</ref>
+
+Dual payloads can be launched, with a canister that encloses the lower spacecraft and mounts the upper spacecraft. The upper spacecraft deploys, the canister opens, then the lower spacecraft separates from the third-stage adapter. Since the fairing is unchanged for cost and aerodynamic reasons, each of the two payloads must be relatively compact.  Other multiple-satellite launches involve "self-stacking" configurations, such as the ORBCOMM spacecraft.
+
+For their work in developing the rocket, the Pegasus team led by Antonio Elias was awarded the 1991 [[National Medal of Technology]] by U.S. President George H. W. Bush.
+
+The initial launch price offered was [[United States dollar|US$]]6 million, without options or a HAPS (Hydrazine Auxiliary Propulsion System) maneuvering stage. With the enlargement to Pegasus XL and the associated improvements to the vehicle, baseline prices increased. In addition, customers usually purchase additional services, such as extra testing, design and analysis, and launch-site support.<ref name="latest pegagus price"/>
+
+As of 2015, the most recent Pegasus XL to be purchased — a planned June 2017 launch of NASA's [[Ionospheric Connection Explorer]] (ICON) mission — had a total cost of US$56.3 million, which NASA notes includes "firm-fixed launch service costs, spacecraft processing, payload integration, tracking, data and telemetry and other launch support requirements".<ref name="latest pegagus price">{{cite web |date=September 26, 2017 |title=NASA Awards Launch Services Contract for Ionospheric Connection Explorer |url=http://www.nasa.gov/press/2014/november/nasa-awards-launch-services-contract-for-ionospheric-connection-explorer/ |publisher=NASA}} {{PD-notice}}</ref> A series of technical problems delayed this launch, which finally took place on October 11, 2019.
+
+In July 2019, it was announced that [[Northrop Grumman]] had lost the launch contract of the [[Imaging X-ray Polarimetry Explorer]] (IXPE) satellite to [[SpaceX]]. IXPE had been planned to be launched by a Pegasus XL rocket, and had been designed so as to fit within the Pegasus XL rocket constraints. With the IXPE launch removed from the Pegasus XL rocket, there are currently (as of October 12, 2019, after the launch of ICON) no space launch missions announced for the Pegasus XL rocket. The future (under construction as of 2019) NASA [[Explorer program]] mission [[Polarimeter to Unify the Corona and Heliosphere]] (PUNCH) was planned to be launched by Pegasus XL; but then NASA decided to merge the launches of PUNCH and another Explorer mission, [[Tandem Reconnection and Cusp Electrodynamics Reconnaissance Satellites]] (TRACERS) (also under construction as of 2019). These two space missions, consisting of 6 satellites in total, are to be launched by one launch vehicle. It is expected that a larger launcher will be chosen for this dual mission launch.<ref name="sfn-20190708">{{cite news |last=Clark |first=Stephen |date=July 8, 2019 |title=SpaceX wins NASA contract to launch X-ray telescope on reused rocket |url=https://spaceflightnow.com/2019/07/08/spacex-wins-nasa-contract-to-launch-x-ray-telescope-on-reused-rocket/ |access-date=July 10, 2019 |publisher=Spaceflight Now}}</ref> In August 2022 NASA announced that the 4 microsatellites of the [[Polarimeter to Unify the Corona and Heliosphere|PUNCH]] constellation will be launched as rideshare payloads together with [[SPHEREx]] in April 2025 on a [[SpaceX]] [[Falcon 9]] rocket.<ref name="nasa-20220803">{{cite web |last=Interrante |first=Abbey |date=August 3, 2022 |title=PUNCH Announces Rideshare with SPHEREx and New Launch Date |url=https://blogs.nasa.gov/punch/2022/08/03/punch-announces-rideshare-with-spherex-and-new-launch-date/ |access-date=August 3, 2022 |work=[[NASA]]}}</ref><ref name="nasa4feb21">{{cite news |last1=Potter |first1=Sean |date=February 4, 2021 |title=NASA Awards Launch Services Contract for SPHEREx Astrophysics Mission |url=https://www.nasa.gov/press-release/nasa-awards-launch-services-contract-for-spherex-astrophysics-mission |access-date=February 4, 2021 |publisher=NASA}} {{PD-notice}}</ref>
+
+Demand for the Pegasus XL declined sharply by the late 2010s and early 2020s, as most small satellites shifted to lower-cost rideshare opportunities on larger launch vehicles. Between 2016 and 2026, Pegasus XL flew only three times: 2019, 2021, and 2026.<ref name=":5">{{Cite web |last=Clark |first=Stephen |date=November 21, 2025 |title=Rocket Report: SpaceX’s next-gen booster fails; Pegasus will fly again |url=https://arstechnica.com/space/2025/11/rocket-report-spacexs-next-gen-booster-fails-pegasus-will-fly-again/ |access-date=November 22, 2025 |website=Ars Technica |language=en}}</ref>
+
+In November 2025, Katalyst Space Technologies selected Pegasus XL to launch a rescue mission for NASA's [[Neil Gehrels Swift Observatory]] to prevent an [[uncontrolled re-entry]]. The mission required insertion into a specific low-inclination orbit not served by common rideshare launches, and smaller dedicated rockets lacked the necessary performance. The flight was the last Pegasus XL in Northrop's inventory, likely sold at a discount.<ref name=":5" /><ref name=":6">{{Cite news |last=Speed |first=Richard |date=November 19, 2025 |title=Pegasus XL rocket dusted off to rescue NASA’s Swift observatory from fiery demise |url=https://www.theregister.com/2025/11/19/pegasus_fly_again_rescue_swift/ |url-status=live |access-date=November 19, 2025 |work=[[The Register]]}}</ref>
+
+== Launch profile ==
+[[File:Lockheed TriStar launches Pegasus with Space Technology 5.jpg|thumb|Orbital's Lockheed  [[Stargazer (aircraft)|L-1011 ''Stargazer'']] launches Pegasus carrying the three [[Space Technology 5]] satellites, 2006]]
+[[File:Pegasus Launch from Dryden.jpg|thumb|upright|Pegasus engine fires following release from its host, a [[Boeing B-52 Stratofortress]], 1991]]
+
+In a Pegasus launch, the carrier aircraft takes off from a runway with support and checkout facilities. Such locations had included [[Kennedy Space Center]] / [[Cape Canaveral Air Force Station]], Florida; [[Vandenberg Space Force Base|Vandenberg Air Force Base]] and [[Armstrong Flight Research Center|Dryden Flight Research Center]], [[California]]; [[Wallops Flight Facility]], [[Virginia]]; [[Kwajalein]] Range in the [[Pacific Ocean]], and the [[Canary Islands]] in the [[Atlantic Ocean]]. Orbital offered launches from [[Centro de Lançamento de Alcântara|Alcantara]], [[Brazil]], but no known customers had performed any.
+
+Upon reaching a predetermined staging time, location, and velocity the aircraft released the Pegasus. After five seconds of free-fall, the first stage ignited and the vehicle pitched up. The 45-degree [[delta wing]] (of carbon composite construction and double-wedge airfoil) aided pitch-up and provided some lift. The tail fins provided steering for first-stage flight, as the Orion 50S motor does not have a [[Thrust vectoring|thrust-vectoring]] nozzle.
+
+Approximately 1 minute and 17 seconds later, the Orion 50S motor burns out. The vehicle would be at over 200,000 feet (61&nbsp;km) in altitude and [[hypersonic speed]]. The first stage falls away, taking the wing and tail surfaces, and the second stage ignites. The Orion 50 burnt for approximately 1 minute and 18 seconds. Attitude control was by thrust vectoring the Orion 50 motor around two [[Flight dynamics|axes]], pitch and yaw; roll control was provided by nitrogen thrusters on the third stage.{{citation needed|date=September 2017}}
+
+Midway through second-stage flight, the launcher has reached a near-vacuum altitude. The fairing splits and falls away, uncovering the payload and third stage. Upon burnout of the second-stage motor, the stack coasts until reaching a suitable point in its trajectory, depending on mission. Then the Orion 50 would be discarded, and the third stage's [[Orion 38]] motor ignites. It too had a thrust-vectoring nozzle, assisted by the nitrogen thrusters for roll. After approximately 64 seconds, the third stage burns out.{{citation needed|date=September 2017}}
+
+A fourth stage was sometimes added for a higher altitude, finer altitude accuracy, or more complex maneuvers. The HAPS (Hydrazine Auxiliary Propulsion System) was powered by three restartable, [[monopropellant]] hydrazine thrusters. As with dual launches, the HAPS cuts into the fixed volume available for payload. In at least [[DART (satellite)|one instance]], the spacecraft was built around the HAPS.
+
+Guidance was via a 32-bit computer and an [[Inertial Measurement Unit|IMU]]. A [[Global Positioning System|GPS]] receiver gave additional information. Due to the air launch and wing lift, the first-stage flight algorithm was custom-designed. The second- and third-stage trajectories were [[Trajectory of a projectile|ballistic]], and their guidance was derived from a [[Space Shuttle]] algorithm.{{citation needed|date=September 2017}}
+
+== Carrier aircraft ==
+{{Main|Stargazer (aircraft)}}
+
+The carrier aircraft (initially a NASA [[B-52]], now an [[L-1011]] owned by Northrop Grumman) served as a booster to increase payloads at reduced cost. {{cvt|12000|m}} is only about 4% of a low Earth orbital altitude, and the subsonic aircraft reached only about 3% of orbital velocity, yet by delivering the launch vehicle to this speed and altitude, the reusable aircraft replaced a costly first-stage booster. Notably, the atmosphere at 39,000 feet is roughly one quarter as dense as the atmosphere at sea level, eliminating much of the drag a ground-launched rocket would experience climbing through thick air. 
+
+In October 2016, [[Northrop Grumman Innovation Systems|Orbital ATK]] announced a partnership with [[Stratolaunch Systems]] to launch Pegasus-XL rockets from the giant [[Scaled Composites Stratolaunch]], which could launch up to three Pegasus-XL rockets on a single flight.<ref>{{cite web |last1=Foust |first1=Jeff |date=October 6, 2016 |title=Stratolaunch to launch Pegasus rockets |url=http://spacenews.com/stratolaunch-to-launch-pegasus-rockets/ |access-date=June 7, 2018 |publisher=SpaceNews}}</ref>
+
+== Related projects ==
+[[File:Pegasus_Udvar-Hazy.jpg|thumb|Pegasus XL at the [[Steven F. Udvar-Hazy Center]]]]
+
+Pegasus components had also been the basis of other Orbital Sciences Corporation launchers.<ref>{{cite web |author=Barron Beneski |date=December 6, 2011 |title=Letter: "Qualified Success" Sells Pegasus Short |url=https://spacenews.com/letter-qualified-success-sells-pegasus-short/ |publisher=SpaceNews}}</ref> The ground-launched [[Taurus rocket]] places the Pegasus stages and a larger fairing atop a [[Castor (rocket stage)|Castor 120]] first stage, derived from the first stage of the [[LG-118A Peacekeeper|MX ''Peacekeeper'']] missile. Initial launches used refurbished MX first stages.
+
+The [[Minotaur rocket|Minotaur I]], also ground-launched, is a combination of stages from Taurus launchers and Minuteman missiles, hence the name. The first two stages are from a [[Minuteman missile|Minuteman II]]; the upper stages are Orion 50XL and 38. Due to the use of surplus military rocket motors, it is only used for U.S. Government and government-sponsored payloads. This is because U.S. law forbids selling government property (like ICBM parts) for non institutional purpose.
+
+A third vehicle is dubbed [[Minotaur IV]] despite containing no Minuteman stages. It consists of a refurbished MX with an Orion 38 added as a fourth stage.
+
+The NASA [[X-43A]] hypersonic test vehicles were boosted by Pegasus first stages. The upper stages were replaced by exposed models of a [[scramjet]]-powered vehicle. The Orion stages boosted the X-43 to its ignition speed and altitude, and were discarded. After firing the scramjet and gathering flight data, the test vehicles also fell into the Pacific.
+
+The most numerous derivative of Pegasus is the booster for the [[Ground-based Midcourse Defense]] (GBMD) interceptor, basically a vertical (silo) launched Pegasus minus wing and fins, and with the first stage modified by addition of a Thrust Vector Control (TVC) system.
+
+== Launch statistics ==
+{{columns-start}}
+{{column}}
+
+=== Rocket configurations ===
+{{ #invoke:Chart | bar chart
+| float = center
+| width = 420
+| height = 320
+| stack = 1
+| group 1 = 1:1:0:2:2: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0
+| group 2 = 0:0:0:0:1: 1:4:5:5:3: 1:0:1:4:0: 1:1:1:2:0: 0:0:1:1:0: 0:1:0:0:1: 0:1:0:0:0: 0:1
+| group 3 = 0:0:0:0:0: 1:1:0:1:0: 1:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0
+| colors = CornflowerBlue: LightBlue: MediumBlue
+| group names = Standard : XL : Hybrid
+| x legends = [[1990 in spaceflight|1990]] ::::: [[1995 in spaceflight|1995]] ::::: [[2000 in spaceflight|2000]] ::::: [[2005 in spaceflight|2005]] ::::: [[2010 in spaceflight|2010]] ::::: [[2015 in spaceflight|2015]] ::::: [[2020 in spaceflight|2020]] ::::: [[2025 in spaceflight|2025]] :
+}}
+
+{{column}}
+
+=== Launch sites ===
+{{ #invoke:Chart | bar chart
+| float = center
+| width = 420
+| height = 320
+| stack = 1
+| group 1 = 1:1:0:1:2: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0<!-- Edwards -->
+| group 2 = 0:0:0:1:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0<!-- Kennedy -->
+| group 3 = 0:0:0:0:0: 0:0:0:1:0: 0:0:1:2:0: 0:0:0:0:0: 0:0:0:0:0: 0:1:0:0:1: 0:0:0:0:0: 0:0<!-- Cape Canaveral -->
+| group 4 = 0:0:0:0:1: 2:4:2:3:2: 1:0:0:2:0: 1:1:1:0:0: 0:0:0:1:0: 0:0:0:0:0: 0:1:0:0:0: 0:0<!-- Vandenberg  -->
+| group 5 = 0:0:0:0:0: 0:0:1:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0<!-- Gando  -->
+| group 6 = 0:0:0:0:0: 0:1:2:2:1: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0<!-- Wallops  -->
+| group 7 = 0:0:0:0:0: 0:0:0:0:0: 1:0:0:0:0: 0:0:0:2:0: 0:0:1:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:1<!-- Kwajalein -->
+| colors = Tan: LightBlue: Goldenrod: MediumPurple: HotPink: Green: Turquoise
+| group names = Edwards : Kennedy : Cape Canaveral : Vandenberg : Gando : Wallops : Kwajalein
+| x legends = 1990 ::::: 1995 ::::: 2000 ::::: 2005 ::::: 2010 ::::: 2015 ::::: 2020 ::::: 2025 :
+}}
+{{columns-end}}{{columns-start}}
+{{column}}
+
+=== Launch outcomes ===
+{{#invoke:Chart | bar chart
+| float = center
+| width = 420
+| height = 320
+| stack = 1
+| group 1 = 0:0:0:0:1: 1:1:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0
+| group 2 = 0:1:0:0:1: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0
+| group 3 = 1:0:0:2:1: 1:4:5:6:3: 2:0:1:4:0: 1:1:1:2:0: 0:0:1:1:0: 0:1:0:0:1: 0:1:0:0:0: 0:1
+| group 4 = 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0
+| colors =  FireBrick : Orange : ForestGreen: LightBlue
+| group names =  Failure : Partial failure : Success: Planned
+| x legends = 1990 ::::: 1995 ::::: 2000 ::::: 2005 ::::: 2010 ::::: 2015 ::::: 2020 ::::: 2025 :
+}}
+
+{{column}}
+
+=== Carrier airplane ===
+{{#invoke:Chart | bar chart
+| float = center
+| width = 420
+| height = 320
+| stack = 1
+| group 1 = 1:1:0:2:2: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0:0:0:0: 0:0
+| group 2 = 0:0:0:0:1: 2:5:5:6:3: 2:0:1:4:0: 1:1:1:2:0: 0:0:1:1:0: 0:1:0:0:1: 0:1:0:0:0: 0:1
+| colors =  SaddleBrown: Gold
+| group names =  B-52 : L-1011
+| x legends = 1990 ::::: 1995 ::::: 2000 ::::: 2005 ::::: 2010 ::::: 2015 ::::: 2020 ::::: 2025 :
+}}
+
+{{columns-end}}
+
+== Launch history ==
+Pegasus has flown 46 missions between 1990 and 2026.<ref name="pegasus history" />
+
+{| class="wikitable plainrowheaders" style="width: 100%;"
+|-
+! scope="col" | Flight No.
+! scope="col" | Date / time ([[Coordinated Universal Time|UTC]])
+! scope="col" | Rocket, <br /> Configuration
+! scope="col" | Launch site
+! scope="col" | Payload
+! scope="col" | Payload mass
+! scope="col" | Target Orbit<ref name=":3">{{cite web |date=September 2020 |title=Pegasus Payload User's Guide |url=https://www.northropgrumman.com/wp-content/uploads/Pegasus-User-Guide-1.pdf |website=Northrop Grumman |pages=111–113}}</ref>
+! Actual Orbit<ref name=":3" />
+! scope="col" | Customer
+! scope="col" | Launch <br /> outcome
+|-
+
+! scope="row" style="text-align:center;" | 1
+| April 5, 1990<br />19:10:17
+| Standard (B{{nbhyph}}52)
+| [[Edwards Air Force Base|Edwards]]
+| [[Pegsat]], [[NavySat]]
+|
+| 320 x 360&nbsp;km @ 94°
+| 273 x 370&nbsp;km @ 94.15°
+|
+| {{Success}}
+|-
+
+! scope="row" rowspan = 2 style="text-align:center;| 2
+| July 17, 1991<br />17:33:53
+| Standard w/&nbsp;HAPS (B{{nbhyph}}52)
+| [[Edwards Air Force Base|Edwards]]
+| Microsats (7 satellites)
+|
+| 389 x 389&nbsp;km @ 82°
+| 192.4 x 245.5&nbsp;km @ 82.04°
+|
+| {{Partial failure}}
+|-
+| colspan="9" | A faulty pyrotechnic system caused the rocket to veer off course during 1st-stage separation, resulting erratic maneuvers that prevented the rocket reaching the correct orbit, and the mission life, planned for 3 years, was reduced to 6 months.<ref>{{Cite book |last=Isakowitz |first=Steven J. |url=https://archive.org/details/isbn_9781563475917 |title=International reference guide to space launch systems |publisher=American Institute of Aeronautics and Astronautics |isbn=1-56347-591-X |edition=4 |location=Reston, VA |publication-date=2004 |page=[https://archive.org/details/isbn_9781563475917/page/290 290] |url-access=registration}}</ref>
+|-
+
+! scope="row" rowspan = 2 style="text-align:center;| 3
+| February 9, 1993<br />14:30:34
+| Standard (B{{nbhyph}}52)
+| [[Kennedy Space Center|Kennedy]]
+| [[Satélite de Coleta de Dados|SCD-1]]
+|
+| 405 x 405&nbsp;km @ 25°
+| 393 x 427&nbsp;km @ 24.97°
+|
+| {{Success}}
+|-
+| colspan="9" | In the final minute of the launch sequence an abort was called by NASA's [[Range safety officer|Range Safety Officer]] (RSO). Despite the abort call, the launch was reinitiated by then operator [[Orbital Sciences Corporation]]'s test conductor without coordination with other launch participants.<ref>{{Cite web |date=March 5, 1993 |title=Pegasus/SCD 1 Launch Anomaly Review Committee Final Report of March 1993 |url=https://llis.nasa.gov/lesson/1090 |access-date=August 5, 2023 |website=llis.nasa.gov |publisher=[[Goddard Space Flight Center]]}}</ref><ref name=":4">{{Cite web |last=NTSB |date=July 26, 1993 |title=Special Investigation Report – Commercial Space Launch Incident Launch Procedure Anomaly Orbital Sciences Corporation Pegasus/SCD-1 80 Nautical Miles East of Cape Canaveral, Florida February 9, 1993 |url=https://www.ntsb.gov/safety/safety-studies/Documents/SIR9302.pdf |access-date=August 5, 2023}}</ref> Launch was completed without further issue. In an investigation led by the [[National Transportation Safety Board]] (NTSB) found that: fatigue; lack of clear command, control, and communication roles were factors that led to the incident.<ref name=":4" />
+|-
+
+! scope="row" style="text-align:center;" | 4
+| April 25, 1993<br />13:56:00
+| Standard (B{{nbhyph}}52)
+| [[Edwards Air Force Base|Edwards]]
+| [[Array of Low Energy X-ray Imaging Sensors|ALEXIS – Array of Low Energy X-ray Imaging Sensors]]
+|
+| 400 x 400&nbsp;km @ 70°
+| 404 x 450.5&nbsp;km @ 69.92°
+|
+| {{Success}}
+|-
+
+! scope="row" rowspan = 2 style="text-align:center;| 5
+| May 19, 1994<br />17:03
+| Standard w/&nbsp;HAPS (B{{nbhyph}}52)
+| [[Edwards Air Force Base|Edwards]]
+| STEP-2 (Space Test Experiments Platform/Mission 2/SIDEX)
+|
+| 450 x 450&nbsp;km @ 82°
+| 325 x 443&nbsp;km @ 81.95°
+|
+| {{Partial failure}}
+|-
+| colspan="9" | A software navigation error caused the HAPS upper stage to shut down early, resulting in a lower than planned, but still usable orbit.
+|-
+
+! scope="row" rowspan = 2 style="text-align:center;| 6
+| June 27, 1994<br />21:15
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| STEP-1 (Space Test Experiments Platform/Mission 1)
+|
+| -
+| -
+|
+| {{Failure}}
+|-
+| colspan="9" | The vehicle lost control 35 seconds into flight, telemetry downlink lost 38 seconds into flight, [[range safety]] commanded flight termination 39 seconds into flight. The likely reason for loss of control was improper aerodynamic modelling of the longer (XL) version of which this was the first flight.
+|-
+
+! scope="row" style="text-align:center;" | 7
+| August 3, 1994<br />14:38
+| Standard (B{{nbhyph}}52)
+| [[Edwards Air Force Base|Edwards]]
+| [[Advanced Photovoltaic Experiment|APEX]]
+|
+| 195 x >1000&nbsp;km @ 70.02°
+| 195.5 x 1372&nbsp;km @ 69.97°
+|
+| {{Success}}
+|-
+
+! scope="row" style="text-align:center;" | 8
+| April 3, 1995<br />13:48
+| Hybrid (L{{nbhyph}}1011){{efn|name=hybrid|The "Hybrid" Pegasus, sometimes called Pegasus H, is a Standard Pegasus that has been modified with canted fins similar to those on the Pegasus XL in order to be launched by the Stargazer carrier aircraft<ref>{{cite web |last1=Graham |first1=William |date=June 13, 2021 |title=Pegasus XL rocket to carry out Tactically Responsive Launch demo for Space Force |url=https://www.nasaspaceflight.com/2021/06/pegasus-responsive-launch-demo/ |publisher=NASASpaceFlight.com}}</ref>}}
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[Orbcomm]] (2 satellites), [[GeoEye|OrbView 1]]
+|
+| 398 x 404&nbsp;km @ 70°
+| 395 x 411&nbsp;km @ 70.03°
+|
+| {{Success}}
+|-
+
+! scope="row" rowspan = 2 style="text-align:center;| 9
+| June 22, 1995<br />19:58
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| STEP-3 (Space Test Experiments Platform/Mission 3)
+|
+| -
+| -
+|
+| {{Failure}}
+|-
+| colspan="9" | The [[interstage]] ring between the 1st and 2nd stages did not separate, constraining movement of the 2nd-stage nozzle. As a result, the rocket deviated from its intended trajectory and was ultimately destroyed by range safety.
+|-
+
+! scope="row" style="text-align:center;" | 10
+| March 9, 1996<br />01:33
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[REX II]]
+|
+| 450 x 443&nbsp;km @ 90°
+| 450.9 x 434.3&nbsp;km @ 89.96°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" | 11
+| May 17, 1996<br />02:44
+| Hybrid (L{{nbhyph}}1011){{efn|name=hybrid}}
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[MSTI-3]]
+|
+| 298 x 394&nbsp;km @ 97.13°
+| 293 x 363&nbsp;km @ 97.09°
+|
+| {{Success}}
+|-
+
+! scope="row" style="text-align:center;" | 12
+| July 2, 1996<br />07:48
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[TOMS-EP]]
+|
+| 340 x 955&nbsp;km @ 97.40°
+| 341.2 x 942.9&nbsp;km @ 97.37°
+|
+| {{Success}}
+|-
+
+! scope="row" style="text-align:center;" | 13
+| August 21, 1996<br />09:47:26
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[FAST (Fast Auroral Snapshot Explorer)]]
+|
+| 350 x 4200&nbsp;km @ 83°
+| 350.4 x 4169.6&nbsp;km @ 82.98°
+|
+| {{Success}}
+|-
+
+! scope="row" rowspan = 2 style="text-align:center;| 14
+| November 4, 1996<br />17:08:56
+| XL (L{{nbhyph}}1011)
+| [[Wallops Flight Facility|Wallops]]
+| [[High Energy Transient Explorer 1|HETE-1]], [[SAC-B]]
+|
+| 510 x 550&nbsp;km @ 38°
+| 488.1 x 555.4&nbsp;km @ 37.98°
+|
+| {{Failure}}
+|-
+| colspan="9" | Failed to separate payloads because of a discharged battery intended to start separation pyros. Battery damage during launch was the likely reason. The lost payloads were the [[High Energy Transient Explorer 1|High Energy Transient Explorer]] (HETE) and [[Argentina]]'s SAC-B satellite.
+|-
+
+! scope="row" style="text-align:center;" | 15
+| April 21, 1997<br />11:59:06
+| XL (L{{nbhyph}}1011)
+| [[Gando Air Base]]
+| [[Minisat 01]], [[Celestis]] space burial
+|
+| 587 x 587&nbsp;km @ 151.01°
+|562.6 x 581.7&nbsp;km @ 150.97°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |16
+| August 1, 1997<br />20:20:00
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[OrbView-2]]
+|
+| 310 x 400&nbsp;km @ 98.21°
+|300 x 302&nbsp;km @ 98.28°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |17
+| August 29, 1997<br />15:02:00
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[FORTE (satellite)|FORTE]]
+|
+| 800 x 800&nbsp;km @ 70°
+|799.9 x 833.4&nbsp;km @ 69.97°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |18
+| October 22, 1997<br />13:13:00
+| XL (L{{nbhyph}}1011)
+| Wallops Flight Facility |[[Wallops Flight Facility|Wallops]]
+| STEP-4 (Space Test Experiments Platform/Mission 4)
+|
+| 430 x 510&nbsp;km @ 45°
+|430 x 511&nbsp;km @ 44.98°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |19
+| December 23, 1997<br />19:11:00
+| XL w/&nbsp;HAPS (L{{nbhyph}}1011)
+| Wallops Flight Facility |[[Wallops Flight Facility|Wallops]]
+| [[Orbcomm]] (8 satellites)
+|
+| 825 x 825&nbsp;km @ 45°
+|822 x 824&nbsp;km @ 45.02°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |20
+| February 26, 1998<br />07:07:00
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[SNOE]], [[BATSAT]]
+|
+| 580 x 580&nbsp;km @ 97.75°
+|582 x 542&nbsp;km @ 97.76°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |21
+| April 2, 1998<br />02:42:00
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[TRACE]]
+|
+| 600 x 650&nbsp;km @ 97.88°
+|599.9 x 649.2&nbsp;km @ 97.81°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |22
+| August 2, 1998<br />16:24:00
+| XL w/&nbsp;HAPS (L{{nbhyph}}1011)
+| Wallops Flight Facility |[[Wallops Flight Facility|Wallops]]
+| [[Orbcomm]] (8 satellites)
+|
+| 818.5 x 818.5&nbsp;km @ 45.02°
+|819.5 x 826&nbsp;km @ 45.01°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |23
+| September 23, 1998<br />05:06:00
+| XL w/&nbsp;HAPS (L{{nbhyph}}1011)
+| Wallops Flight Facility |[[Wallops Flight Facility|Wallops]]
+| [[Orbcomm]] (8 satellites)
+|
+| 818.5 x 818.5&nbsp;km @ 45.02°
+|811 x 826&nbsp;km @ 45.02°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |24
+| October 22, 1998<br />00:02:00
+| Hybrid (L{{nbhyph}}1011){{efn|name=hybrid}}
+| [[Cape Canaveral Space Force Station|Cape Canaveral]]
+| [[Satélite de Coleta de Dados|SCD-2]]
+|
+| 750 x 750&nbsp;km @ 25°
+|750.4 x 767&nbsp;km @ 24.91°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |25
+| December 6, 1998<br />00:57:00
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[Submillimeter Wave Astronomy Satellite|SWAS]]
+|
+| 635 x 700&nbsp;km @ 70 °
+|637.7 x 663.4&nbsp;km @ 69.91°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |26
+| March 5, 1999<br />02:56:00
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[Wide Field Infrared Explorer|WIRE – Wide Field Infrared Explorer]]
+|
+| 540 x 540&nbsp;km @ 97.56°
+|539 x 598&nbsp;km @ 97.53°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |27
+| May 18, 1999<br />05:09:00
+| XL w/&nbsp;HAPS (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| Terriers, [[MUBLCOM]]
+|
+| 550 x 550&nbsp;km @ 97.75°,
+
+775 x 775&nbsp;km @ 97.75°
+|551 x 557&nbsp;km @ 97.72°,
+
+774 x 788&nbsp;km @ 97.72°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |28
+| December 4, 1999<br />18:53:00
+| XL w/&nbsp;HAPS (L{{nbhyph}}1011)
+| Wallops Flight Facility |[[Wallops Flight Facility|Wallops]]
+| [[Orbcomm]] (7 satellites)
+|
+| 825 x 825&nbsp;km @ 45.02°
+|826.5 x 829&nbsp;km @ 45.02°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |29
+| June 7, 2000<br />13:19:00
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[TSX-5]] (Tri-Service-Experiments mission 5)
+|
+| 405 x 1.750&nbsp;km @ 69°
+|409.9 x 1,711.7&nbsp;km @ 68.95°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |30
+| October 9, 2000<br />05:38:00
+| Hybrid (L{{nbhyph}}1011){{efn|name=hybrid}}
+| [[Ronald Reagan Ballistic Missile Defense Test Site|Kwajalein Atoll]]
+| [[High Energy Transient Explorer 2|HETE-2]]
+|
+| 600 x 650&nbsp;km @ 2°
+|591.9 x 651.9&nbsp;km @ 1.95°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |31
+| February 5, 2002<br />20:58:00
+| XL (L{{nbhyph}}1011)
+| [[Cape Canaveral Space Force Station|Cape Canaveral]]
+| [[RHESSI]]
+|
+| 600 x 600&nbsp;km @ 38°
+|586.4 x 602&nbsp;km @ 38.02°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |32
+| January 25, 2003<br />20:13:00
+| XL (L{{nbhyph}}1011)
+| [[Cape Canaveral Space Force Station|Cape Canaveral]]
+| [[SORCE]]
+|
+| 645 x 645&nbsp;km @ 40°
+|622.3 x 647.3&nbsp;km @ 39.999°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |33
+| April 28, 2003<br />11:59:00
+| XL (L{{nbhyph}}1011)
+| [[Cape Canaveral Space Force Station|Cape Canaveral]]
+| [[GALEX]] – Galaxy Evolution Explorer
+|
+| 690 x 690&nbsp;km @ 29°
+|689.8 x 711.3&nbsp;km @ 28.99°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |34
+| June 26, 2003<br />18:53:00
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[OrbView-3]]
+|
+| 369 x 470&nbsp;km @ 97.29°
+|367.1 x 440.5&nbsp;km @ 97.27°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |35
+| August 13, 2003<br />02:09:00
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[SCISAT-1]]
+|
+| 650 x 650&nbsp;km @ 73.92°
+|647.9 x 659.7&nbsp;km @ 73.95°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |36
+| April 15, 2005<br />17:26:00
+| XL w/&nbsp;HAPS (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[DART (satellite)|DART]]
+|
+| 538.7 x 566.7&nbsp;km @ 97.73°
+|541.2 x 548.8&nbsp;km @ 97.73°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |37
+| March 22, 2006<br />14:03:00
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[Space Technology 5|ST-5 – Space Technology 5]] (3 satellites)
+|
+| 300 x 4500&nbsp;km @ 105.6°
+|301.1 x 4571&nbsp;km @ 105.62°
+|
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |38
+| April 25, 2007<br />20:26:00
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[Aeronomy of Ice in the Mesosphere|AIM – Aeronomy of Ice in the Mesosphere]]
+|{{Cvt|197|kg|lb|abbr=}}<ref name=":2">{{cite web |last1=ESA |title=AIM (Aeronomy of Ice in the Mesosphere) |url=https://directory.eoportal.org/web/eoportal/satellite-missions/content/-/article/aim |url-status=dead |archive-url=https://web.archive.org/web/20200805170230/https://directory.eoportal.org/web/eoportal/satellite-missions/content/-/article/aim |archive-date=August 5, 2020 |access-date=March 31, 2020}}</ref>
+|600 x600&nbsp;km @ 97.77°
+|601.3 x 596.2&nbsp;km @ 97.79°
+|[[NASA]]<ref name=":2" />
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |39
+| April 16, 2008<br />17:02:00
+| XL (L{{nbhyph}}1011)
+| [[Ronald Reagan Ballistic Missile Defense Test Site|Kwajalein Atoll]]
+| [[C/NOFS]]
+|{{Cvt|384|kg|lb|abbr=}}<ref name=":1">{{cite web |last1=ESA |title=C/NOFS (Communication/Navigation Outage Forecast System) |url=https://earth.esa.int/web/eoportal/satellite-missions/c-missions/cnofs |access-date=March 31, 2020}}</ref>
+|400 x 850&nbsp;km @ 13°
+|401 x 868&nbsp;km @ 12.99°
+|[[Space Test Program|STP]] / [[Air Force Research Laboratory|AFRL]] / DMSG<ref name=":1" />
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |40
+| October 19, 2008<br />17:47:23
+| XL (L{{nbhyph}}1011)
+| [[Ronald Reagan Ballistic Missile Defense Test Site|Kwajalein Atoll]]
+| [[Interstellar Boundary Explorer|IBEX – Interstellar Boundary Explorer]]
+|{{Cvt|107|kg|lb|abbr=}}<ref>{{Cite web |title=IBEX – eoPortal Directory – Satellite Missions |url=https://directory.eoportal.org/web/eoportal/satellite-missions/i/ibex |access-date=March 31, 2020 |website=directory.eoportal.org |language=en-US}}</ref>
+| 207 x 412&nbsp;km @11°
+|206.4 x 445&nbsp;km @ 10.99°
+|[[NASA]]
+| {{Success}}
+|-
+! scope="row" style="text-align:center;" |41
+| June 13, 2012<br />16:00:00
+| XL (L{{nbhyph}}1011)
+| [[Ronald Reagan Ballistic Missile Defense Test Site|Kwajalein Atoll]]
+| [[Nuclear Spectroscopic Telescope Array|NuSTAR – Nuclear Spectroscopic Telescope Array]]
+|{{Cvt|350|kg|lb|abbr=}}<ref name="NuSTARPressKit">{{cite web |date=June 2012 |title=Nuclear Spectroscopic Telescope Array, or NuSTAR |url=http://www.jpl.nasa.gov/news/press_kits/NuSTARpresskit.pdf |access-date=June 16, 2012 |website=[[Jet Propulsion Laboratory]]}}</ref>
+|≥530 x ≤660&nbsp;km @ 5 – 7°
+|621.2 x 638.5&nbsp;km @ 6.024°
+|[[NASA]] / [[Jet Propulsion Laboratory|JPL]]
+| {{Success}}<ref name="nustar pdf">{{cite web |date=December 2010 |title=NuSTA |url=http://www.nustar.caltech.edu/uploads/updates/NuSTAR_2010dec_update.pdf |url-status=dead |archive-url=https://web.archive.org/web/20110717133200/http://www.nustar.caltech.edu/uploads/updates/NuSTAR_2010dec_update.pdf |archive-date=July 17, 2011}}</ref>
+|-
+! scope="row" style="text-align:center;" |42
+| June 28, 2013<br />02:27:46<ref>{{cite web |date=May 14, 2013 |title=NASA's Consolidated Launch Schedule |url=http://www.nasa.gov/missions/highlights/schedule.html |publisher=NASA}}</ref>
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| [[Interface Region Imaging Spectrograph|IRIS – Interface Region Imaging Spectrograph SMEX]]
+|{{Cvt|183|kg|lb|abbr=}}<ref name="IRIS" />
+| ≥620 x ≤670&nbsp;km @97.89°
+|622.9 x 669.3&nbsp;km @ 97.894°
+|[[NASA]]
+| {{Success}}<ref name="IRIS">{{cite web |date=June 27, 2013 |title=IRIS Launch Coverage |url=http://www.nasa.gov/mission_pages/iris/launch/launch_blog.html |url-status=dead |archive-url=https://web.archive.org/web/20130628203610/http://www.nasa.gov/mission_pages/iris/launch/launch_blog.html |archive-date=June 28, 2013 |access-date=June 28, 2013 |publisher=NASA}}</ref>
+|-
+! scope="row" style="text-align:center;" |43
+| December 15, 2016<br />13:37:00
+| XL (L{{nbhyph}}1011)
+| [[Cape Canaveral Space Force Station|Cape Canaveral]]
+| [[Cyclone Global Navigation Satellite System]] (CYGNSS)<ref name="CYGNSS">{{cite web |date=April 1, 2014 |title=NASA Awards Launch for Orbital's Pegasus Rocket |url=http://www.parabolicarc.com/2014/04/02/nasa-awards-launch-orbitals-pegasus-rocket/ |url-status=dead |archive-url=https://web.archive.org/web/20161227201948/http://www.parabolicarc.com/2014/04/02/nasa-awards-launch-orbitals-pegasus-rocket/ |archive-date=December 27, 2016 |access-date=April 6, 2015 |publisher=Orbital press release}}</ref>
+|{{Cvt|345.6|kg|lb|abbr=}}<ref>{{Cite web |date=December 15, 2016 |title=Pegasus launches CYGNSS constellation following Stargazer release |url=https://www.nasaspaceflight.com/2016/12/pegasus-cygnss-constellation-deployment/ |access-date=March 29, 2020 |website=[[NASASpaceFlight.com]] |language=en-US}}</ref>
+|510 x 6888&nbsp;km @ 35°
+|511.5 x 6908.1&nbsp;km @ 34.97°
+|[[NASA]]
+| {{Success}}<ref name="nsf20161215">{{cite web |last1=Graham |first1=William |date=December 15, 2016 |title=Pegasus launches CYGNSS constellation following Stargazer release |url=https://www.nasaspaceflight.com/2016/12/pegasus-cygnss-constellation-deployment/ |access-date=December 16, 2016 |website=NASASpaceFlight}}</ref>
+|-
+! scope="row" style="text-align:center;" | 44
+| October 11, 2019<br />01:59:05
+| XL (L{{nbhyph}}1011)
+| [[Cape Canaveral Space Force Station|Cape Canaveral]]
+| [[Ionospheric Connection Explorer]] (ICON)
+| {{cvt|281|kg}}<ref>{{cite web |last=Clark |first=Stephen |date=November 10, 2017 |title=Launch of NASA ionospheric probe delayed to examine rocket issue |url=https://spaceflightnow.com/2017/11/10/launch-of-nasa-ionospheric-probe-delayed-to-examine-rocket-issue/ |access-date=March 29, 2020 |publisher=Spaceflight Now}}</ref><ref name=":0">{{cite web |title=ICON Fast acts |url=https://icon.ssl.berkeley.edu/facts |access-date=March 29, 2020 |website=icon.ssl.berkeley.edu}}</ref>
+| {{Convert|590xx607|km|abbr=on}}<ref name=":0" />
+| {{Convert|608.4xx571.6|km|abbr=on}} @ 26.98°
+| [[University of California, Berkeley|UC Berkeley]] [[Space Sciences Laboratory|SSL]] / [[NASA]]
+| {{Success}}<ref name="nsf20191011">{{cite web |last1=Gebhardt |first1=Chris |date=October 11, 2019 |title=NASA's ICON mission launches on Northrop Grumman Pegasus XL rocket |url=https://www.nasaspaceflight.com/2019/10/nasas-icon-launch-ngis-pegasus-xl-rocket/ |access-date=October 11, 2019 |publisher=NASASpaceFlight.com}}</ref>
+|-
+
+! scope="row" style="text-align:center;" | 45
+| June 13, 2021<br />08:11<ref>{{cite web |last=Erwin |first=Sandra |date=June 10, 2021 |title=U.S. Space Force to launch "space domain awareness" satellite on Pegasus rocket |url=https://spacenews.com/u-s-space-force-to-launch-space-domain-awareness-satellite-on-pegasus-rocket/ |access-date=June 10, 2021 |publisher=SpaceNews}}</ref><ref>{{cite web |last=Clark |first=Stephen |date=March 17, 2021 |title=Northrop Grumman's Pegasus rocket selected for responsive launch demo |url=https://spaceflightnow.com/2021/03/17/northrop-grummans-pegasus-rocket-selected-for-responsive-launch-demo/ |access-date=April 29, 2021 |publisher=Spaceflight Now}}</ref>
+| XL (L{{nbhyph}}1011)
+| [[Vandenberg Space Force Base|Vandenberg]]
+| TacRL-2 (Odyssey)
+| {{cvt|325|kg}}
+|
+|
+| [[U.S. Space Force]]
+| {{Success}}<ref>{{Cite web |last=Tingley |first=Brett |date=June 14, 2021 |title=Space Force Got A Satellite Into Orbit In Just Four Months |url=https://www.thedrive.com/the-war-zone/41076/the-space-force-designed-and-launched-a-satellite-into-orbit-in-just-four-weeks |url-status=live |archive-url=https://web.archive.org/web/20220703214755/https://www.thedrive.com/the-war-zone/41076/the-space-force-designed-and-launched-a-satellite-into-orbit-in-just-four-weeks |archive-date=July 3, 2022 |access-date=October 26, 2022 |website=The Drive |language=en}}</ref>
+|-
+! rowspan="2" scope="row" style="text-align:center;" | 46
+| July 3, 2026
+08:36<ref>{{Cite web |title=Weather Delays Launch of Mission to Boost NASA’s Swift |url=https://science.nasa.gov/blogs/swift/2026/07/01/weather-delays-launch-of-mission-to-boost-nasas-swift/}}</ref><ref>{{Cite web |date=2026-07-03 |title=Mission To Boost NASA's Swift Launches From Marshall Islands - NASA Science |url=https://science.nasa.gov/blogs/swift/2026/07/03/mission-to-boost-nasas-swift-launches-from-marshall-islands/ |access-date=2026-07-03 |language=en-US}}</ref>
+| XL (L{{nbhyph}}1011)
+| [[Ronald Reagan Ballistic Missile Defense Test Site|Kwajalein Atoll]]
+| [[Swift rescue mission|Swift rescue mission (LINK)]]
+| {{cvt|400|kg}}
+| ~{{Convert|400xx400|km|abbr=on}} @ 20.6°<ref name="Katalyst" /><ref>{{cite web |title=Katalyst Selects Northrop Grumman Pegasus Rocket for Robotic Rescue Mission |url=https://www.katalystspace.com/post/katalyst-selects-northrop-grumman-pegasus-rocket-for-robotic-rescue-mission |access-date=November 19, 2025 |website=Katalyst Space}}</ref>
+|
+| Katalyst Space Technologies
+|{{Success}}
+|-
+| colspan="9" | Katalyst Link spacecraft would be used for a rescue mission for NASA's [[Neil Gehrels Swift Observatory]] to prevent an [[uncontrolled re-entry]].<ref name=":5" /><ref name=":6" /> Last Pegasus rocket launch.<ref name="Katalyst">{{cite news |last1=Wall |first1=Mike |date=November 19, 2025 |title=Private mission to save NASA space telescope will launch in 2026 on a rocket dropped from a plane |url=https://www.space.com/space-exploration/missions/katalyst-space-technologies-swift-observatory-rescue-mission-pegasus-rocket |access-date=November 19, 2025 |work=Space.com}}</ref>
+|}
+
+{{notelist}}
+
+== See also ==
+{{Portal|Spaceflight}}
+
+* [[Air launch to orbit]]
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+* [[Pegasus II (rocket)]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Commons and category|Pegasus (rocket)|Pegasus (rocket)}}
+
+* [http://www.northropgrumman.com/Capabilities/Pegasus/Pages/Pegasus-Missions.aspx Pegasus/ICON website at Northrop Grumman] {{Webarchive|url=https://web.archive.org/web/20181024193916/http://www.northropgrumman.com/Capabilities/Pegasus/Pages/Pegasus-Missions.aspx |date=October 24, 2018 }}
+* [https://web.archive.org/web/20080905015100/http://astronautix.com/lvs/pegasus.htm Pegasus] at ''[[Encyclopedia Astronautica]]''
+* [http://www.nasa.gov/mission_pages/launch/L-1011-pegasus.html The Pegasus XL Rocket] {{Webarchive|url=https://web.archive.org/web/20120721001958/http://www.nasa.gov/mission_pages/launch/L-1011-pegasus.html |date=July 21, 2012 }}
+{{Orbital Sciences Corporation|state=collapsed}}
+{{Air-launched launchers}}
+{{USAF space vehicles}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Air launch to orbit]]
+[[Category:Solid-fuel rockets]]
+[[Category:Northrop Grumman space launch vehicles]]
+[[Category:Orbital Sciences Corporation space launch vehicles]]
+[[Category:Vehicles introduced in 1990]]
+[[Category:Expendable space launch systems]]
+[[Category:Public–private partnership projects in the United States]]
+[[Category:Northrop Grumman Pegasus| ]]

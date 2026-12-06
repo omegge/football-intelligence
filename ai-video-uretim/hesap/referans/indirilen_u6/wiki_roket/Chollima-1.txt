@@ -1,0 +1,117 @@
+{{Short description|North Korean launch vehicle}}
+{{use dmy dates|date=March 2025}}
+{{Infobox rocket
+|manufacturer=[[National Aerospace Technology Administration]]
+|country-origin=[[North Korea]]
+|stages=3
+|height= {{cvt|36.2-40|m|abbr=on}}<ref name="chollima_spacevoyaging">{{Cite web |last=Airoldi |first=Federico |date=2023-11-24 |title=North Korea: Successful Launch of the Malligyong-1 Reconnaissance Satellite|url=https://www.spacevoyaging.com/news/2023/11/24/north-korea-successful-launch-of-the-malligyong-1-reconnaissance-satellite|website=Space Voyaging|access-date=2025-04-08 |language=en-US}}</ref><ref name="yonhap">{{Cite web |author1=Kim Min-ji|author2=Won Hyeong-min |date=2023-11-22 |title=[그래픽] 남북 우주발사체 누리호－천리마-1 비교|trans-title=(Graphic) Comparison of North and South Korean space launch vehicles: Nuri and Chollima-1|url=https://www.yna.co.kr/view/GYH20231122000800044|website=[[Yonhap News Agency]]|access-date=2025-06-05 |language=ko}} For details, see [https://img4.yna.co.kr/etc/graphic/YH/2023/11/22/GYH2023112200080004400_P4.jpg this Korean-language image].</ref>
+|diameter= {{cvt|2.4-2.6|m|abbr=on}}<ref name="chollima_spacevoyaging"/><ref name="38northjune23">{{cite web |title=First Flight of North Korea's "Chollima-1" SLV Fails, but More Launches and More New SLVs Are Likely |publisher=[[38 North]]|author=Vann H. Van Diepen |date=June 7, 2023 |url=https://www.38north.org/2023/06/first-flight-of-north-koreas-chollima-1-slv-fails-but-more-launches-and-more-new-slvs-are-likely/|access-date=2025-03-22}}</ref>
+|comparable={{flatlist|
+* [[Tsyklon|R-36-O]]
+* [[Tsyklon-2]] 
+* [[Tsyklon-3]]
+* [[Unha|Unha-2]] 
+* [[Unha|Unha-3]] 
+}}
+|status=Active
+|launches=3
+|sites=[[Sohae Satellite Launching Station]], [[Sohae Satellite Launching Station#Facilities|Coastal launch pad]]
+|success=1
+|fail=2
+|first=30 May 2023
+|last=21 November 2023
+|function=Expendable [[launch vehicle|carrier rocket]]
+|stagedata = 
+  {{Infobox rocket/Stage
+  |type       =  stage
+  |stageno    =  First
+  |engines = [[Hwasong-17]]-based engine<ref name="38northjune23" />
+  |thrust = {{cvt|1600|kN|tf|abbr=on}}<ref name="yonhap" />
+  |diameter = {{cvt|2.6|m|abbr=on}} (assumed)<ref name="38northjune23" />
+  |fuel = [[Unsymmetrical dimethylhydrazine|UDMH]]/[[Dinitrogen tetroxide|{{chem|N|2|O|4}}]] and [[Red fuming nitric acid|RFNA]]<ref name="yonhap" />
+}}
+ {{Infobox rocket/Stage
+  |type       =  stage
+  |stageno    =  Second
+  |engines = 1 × Unnamed engine with single combustion chamber<ref name="yonhap" />
+  |thrust = {{cvt|390|kN|tf|abbr=on}}<ref name="yonhap" /> (guesswork)
+  |diameter = {{cvt|2.5|m|abbr=on}}<ref>{{Cite web |author=Shin Hyeong-cheol |date=2023-06-16 |title=잔해물에 ‘천마’ 글자…한-미, 북 발사체 공동조사|trans-title=The word "Chollima" appears on debris... South Korea and the US jointly investigate North Korean missile launch|url=https://www.hani.co.kr/arti/politics/politics_general/1096312.html|website=[[The Hankyoreh]]|access-date=2025-08-31 |language=ko}}</ref>
+  |fuel = Liquid fuel
+}}
+ {{Infobox rocket/Stage
+  |type       =  stage
+  |stageno    =  Third
+  |engines = 2 × Unnamed small engine<ref name="yonhap" />
+  |thrust = {{cvt|29|kN|tf|abbr=on}}<ref name="yonhap" />
+  |diameter = {{cvt|2.1|m|abbr=on}} (estimated)<ref name="38northjune23" />
+  |fuel = Liquid fuel
+}}
+|name=Chollima-1|payloads=[[Malligyong-1|Malligyong]]|family=Chŏllima|image=Chollima-1.png|caption=Artist rendition|upright=yes}}
+
+'''Chollima-1'''{{efn|Also transcribed '''Cheonlima-1'''.<ref name="gsp">{{cite web |lang=en |author=Gunter Dirk Krebs |title=Chollima-1 |url=https://space.skyrocket.de/doc_lau/chollima-1.htm |date= |website=Gunter's Space Page |access-date=24 August 2023}}</ref>}}{{efn|Chollima-1 is named after [[Chollima]], a Korean mythological horse and [[Chollima Movement]], a North Korean [[Stakhanovite movement]].}} ({{Korean|hangul=《천리마-1》형|context=north}}) is a North Korean [[launch vehicle]]. It has been used by [[North Korea]] to launch a satellite into orbit.<ref>{{Cite web |last=Diepen |first=Vann H. Van |date=2023-11-28 |title=Modest Beginnings: North Korea Launches Its First Reconnaissance Satellite - 38 North: Informed Analysis of North Korea |url=https://www.38north.org/2023/11/modest-beginnings-north-korea-launches-its-first-reconnaissance-satellite/ |access-date=2026-07-05 |website=38 North |language=en}}</ref> The rocket is launched from a coastal launch platform in the [[Sohae Satellite Launching Station]]. The rocket has been developed to compete with the [[South Korea]]n [[Nuri (rocket)|Nuri]] rocket.
+
+==Description==
+Chollima-1 is a three-stage rocket. This new rocket, based on images released by North Korea, appears to be a different launcher from those of the previous [[Unha]] family. It appears to be abandoning the Scud heritage and take a design based on the [[Hwasong-15]]<ref>{{Cite web |last=Smith |first=Josh |title=New North Korean space rocket features engines from ICBMs, analysts say |url=https://www.reuters.com/world/asia-pacific/new-north-korean-space-rocket-features-engine-icbms-analysts-say-2023-06-01/ |access-date=2026-04-17 |website=[[Reuters]]}}</ref> and [[Hwasong-17|17]]<ref>{{Cite web |last=Clark |first=Stephen |date=2023-11-22 |title=North Korea launched a satellite, then apparently blew up its booster |url=https://arstechnica.com/space/2023/11/north-korea-launched-a-satellite-then-apparently-blew-up-its-booster/ |access-date=2026-04-17 |website=Ars Technica |language=en}}</ref> [[intercontinental ballistic missile|ICBM]]s with advanced rocket engines based on the suspiciously acquired Soviet [[RD-250]].<ref>{{Cite web |lang=en |author=Colin Zwirko |title=Photos show new North Korean space rocket likely used ballistic missile engine |url=https://www.nknews.org/2023/06/north-korea-releases-first-space-launch-photos-revealing-use-of-new-launchpad/ |date=June 1, 2023 |website=[[NK News]] |access-date=June 1, 2023}}</ref><ref>{{Cite web |author=Vũ Anh |title=Tên lửa phóng vệ tinh Triều Tiên có thể rơi vì động cơ mới |trans-title=North Korean satellite launch rocket may crash due to new engine|url=https://vnexpress.net/ten-lua-phong-ve-tinh-trieu-tien-co-the-roi-vi-dong-co-moi-4612353.html |date=June 2, 2023 |website=[[VnExpress]] |access-date=2025-08-10|language=vi}}</ref> According to [[38 North]], the Chollima-1's first stage is based on the Hwasong-17.<ref name="38northjune23" /> Although the capabilities of the launch vehicle are not public, Chollima-1 appears to be a [[medium-lift launch vehicle]] for launching [[small satellite]]s into [[low Earth orbit]], and the payload mass for its maiden flight was estimated to be around {{Convert|200|kg|lb}} to {{Convert|300|kg|lb}}.<ref name="reuters">{{cite web|access-date=June 1, 2023|author=Josh Smith|date=June 1, 2023|language=en|title=New North Korean space rocket features engine from ICBMs, analysts say|url=https://www.reuters.com/world/asia-pacific/new-north-korean-space-rocket-features-engine-icbms-analysts-say-2023-06-01/|website=[[Reuters]]}}</ref>
+
+Similarly, analysts believe that if North Korea still manages to supply itself with foreign components despite the sanctions, it manages to increasingly master local construction, becoming autonomous.<ref name="reuters"/>
+
+== History ==
+===First orbital flight ===
+On 30 May 2023, Chollima-1 made its first orbital launch attempt, from [[Sohae Satellite Launching Station]], carrying the military reconnaissance satellite [[Malligyong-1]].<ref>{{cite web|url=https://indianexpress.com/article/world/north-korea-first-spy-satellite-launch-fails-8637856/|title=North Korea spy satellite launch fails as rocket falls into the sea|date=May 31, 2023|author=[[Associated Press|AP]]|website=[[The Indian Express]]|access-date=31 May 2023|archive-date=31 May 2023|archive-url=https://web.archive.org/web/20230531020047/https://indianexpress.com/article/world/north-korea-first-spy-satellite-launch-fails-8637856/|url-status=live}}</ref> However, the launch failed to achieve orbit when the second stage ignited too early in the mission,<ref>{{Cite web |date=2023-05-31 |title=Why does North Korea want a spy satellite so badly, and what went wrong with its attempt to launch one? |url=https://www.cbsnews.com/news/north-korea-spy-satellite-malligyong-1-chollima-1/ |access-date=2023-06-01 |website=[[CBS News]] |language=en-US |archive-date=2023-05-31 |archive-url=https://web.archive.org/web/20230531214626/https://www.cbsnews.com/news/north-korea-spy-satellite-malligyong-1-chollima-1/ |url-status=live }}</ref> due to engine unreliability and fuel instability according to officials.<ref>{{cite web |lang=en |author=Park Si-soo |title=North Korea's spy satellite launch fails with second-stage malfunction |url=https://spacenews.com/north-koreas-spy-satellite-launch-fails-with-second-stage-malfunction/ |date=May 31, 2023 |website=[[SpaceNews]] |access-date=June 1, 2023}}.</ref> The launch vehicle crashed into the [[Yellow Sea]].<ref name="CNN">{{cite web|url=https://edition.cnn.com/2023/05/30/asia/north-korea-south-korea-projectile-alert-intl-hnk/index.html|title=North Korea says satellite launch fails, plans to try again|date=May 31, 2023|author1=Yoonjung Seo|author2=Junko Ogura|author3=Brad Lendon|website=CNN|access-date=31 May 2023|archive-date=31 May 2023|archive-url=https://web.archive.org/web/20230531001458/https://edition.cnn.com/2023/05/30/asia/north-korea-south-korea-projectile-alert-intl-hnk/index.html|url-status=live}}</ref>
+
+The [[Ministry of National Defense (South Korea)|South Korean Ministry of National Defense]] identified and recovered an object that appears to be a rocket stage or an [[Adapter (rocketry)|interstage]] in the sea about {{Convert|200|km|mi}} west of Eocheong Island.<ref name="CNN"/> This debris, identified as being the second stage of the launcher, nevertheless sank, complicating its recovery.<ref>{{cite web |lang=en |author=Jeongmin Kim |title=South Korea recovers rocket debris from North Korea's botched satellite launch |url=https://www.nknews.org/2023/06/south-korea-recovers-rocket-debris-from-north-koreas-botched-satellite-launch/ |date=June 16, 2023 |website=[[NK News]] |access-date=July 11, 2023}}</ref><ref>{{Cite web |lang=fr |author=Yonhap |title=Des débris de la fusée nord-coréenne ont été repêchés durant la nuit |url=https://fr.yna.co.kr/view/MYH20230616007900884 |date=June 16, 2023 |website=[[Yonhap]] |access-date=July 11, 2023}}</ref><ref>Photo of the rocket stage available on: {{Cite web |lang=en |author=Yonhap |title=Retrieval of sunken N. Korean space rocket wreckage |url=https://en.yna.co.kr/view/PYH20230616102900315 |date=June 16, 2023 |website=[[Yonhap]] |access-date=July 11, 2023}}</ref><ref>Photo of the rocket stage available on: {{Cite web |lang=en |author=[[Associated Press]] |title=North Korea calls failed spy satellite launch 'the most serious' shortcoming |url=https://www.nbcnews.com/news/world/north-korea-spy-satellite-launch-serious-shortcoming-rcna89993 |date=June 19, 2023 |website=[[NBC News]] |access-date=July 11, 2023}}</ref> Other recovery operations followed for 36 days and made it possible to find the third stage of the launcher as well as the [[Malligyong-1]] satellite, which were thus analyzed jointly with the United States, both to verify the origin of its components (and identify supply subsidiaries and foreign suppliers) and to assess the performance of the satellite, which was considered to be very low for military use.<ref>{{Cite web |lang=en |author=Song Sang-ho |title=(2nd LD) S. Korea retrieves N. Korean spy satellite wreckage, ends salvage operation: military |url=https://en.yna.co.kr/view/AEN20230705001753325 |date=July 5, 2023 |website=[[Yonhap]] |access-date=July 11, 2023}}</ref><ref>{{Cite web |lang=en |author1=Timothy W. Martin |author2= Dasl Yoon |title=North Korea's Failed Spy Satellite Wasn't Ready for Military Use, Seoul Analysis Shows |url=https://www.wsj.com/articles/north-koreas-failed-spy-satellite-wasnt-ready-for-military-use-seoul-analysis-shows-703b0b83 |date=July 5, 2023 |website=[[The Wall Street Journal]] |access-date=July 11, 2023}}</ref><ref>{{Cite web |lang=en |author=Shweta Sharma |title=South Korea reveals damning findings after first-ever capture of North Korean satellite |url=https://www.independent.co.uk/asia/east-asia/south-north-korea-satellite-rocket-b2369572.html |date=July 5, 2023 |website=[[The Independent]] |access-date=July 11, 2023}}</ref>
+
+Although [[North Korea]] hardly ever communicates in advance about its missile tests, it does when it wants to launch satellites, to present itself as respectful space power.<ref>{{Cite web |lang=fr|author=Thomas Guien |title=Panique à Séoul, débris en mer... ce que l'on sait du lancement d'un satellite espion par la Corée du Nord |url=https://www.tf1info.fr/international/coree-du-nord-debris-en-mer-panique-a-seoul-ce-que-l-on-sait-du-lancement-rate-d-un-satellite-espion-2258861.html |date=May 31, 2023 |website=[[TF1 INFO]] |access-date=June 1, 2023}}</ref> The country had therefore warned Japan but not [[South Korea]] that it would carry out a space launch between 31 May and 11 June after having mentioned the finalization of the satellite a few weeks earlier.<ref>{{Cite web |lang=fr|author=[[Agence France-Presse|AFP]] |title=La Corée du Nord confirme le lancement d'un satellite militaire espion |url=https://www.lemonde.fr/international/article/2023/05/30/la-coree-du-nord-confirme-le-lancement-d-un-satellite-militaire-espion_6175359_3210.html |date=May 30, 2023 |website=[[Le Monde]] |access-date=June 1, 2023}}</ref><ref>{{Cite web |lang=fr|author=Thomas Romanacce |title=Corée du Nord : quelles sont les capacités du satellite espion que Kim Jong-un s'apprête à lancer ? |trans-title=North Korea: What are the capabilities of the spy satellite that Kim Jong Un is preparing to launch? |url=https://www.capital.fr/economie-politique/coree-du-nord-quelles-sont-les-capacites-du-satellite-espion-que-kim-jong-un-sapprete-a-lancer-1468822 |date=May 17, 2023 |website=[[Capital (magazine)|Capital]] |access-date=June 1, 2023}}</ref>
+
+However, despite the fears publicly expressed by these two countries of a possible disguised missile launch, South Korean maritime patrols were quickly set up in the fallout zones of the rocket stages, which allowed them to quickly recover debris.
+
+Missile alerts (sirens and SMS) were mistakenly triggered in [[Seoul]] and [[Okinawa Prefecture]].<ref>{{Cite web|author=[[Agence France-Presse|AFP]] |title=La Corée du Nord annonce l'échec du lancement d'un satellite espion |trans-title=North Korea announces failed spy satellite launch|url=https://www.lemonde.fr/international/article/2023/05/31/un-lancement-nord-coreen-met-brievement-le-japon-et-la-coree-du-sud-en-alerte_6175489_3210.html |date=May 31, 2023 |website=[[Le Monde]] |access-date=June 1, 2023|language=fr}}</ref>
+=== Second orbital flight ===
+On 22 August 2023, North Korea announced to Japan about the second attempt to launch a new copy of Malligyong-1, which was scheduled between 24 and 31 August.<ref>{{cite web|author=Nguyễn Tiến|url=https://vnexpress.net/trieu-tien-phong-ve-tinh-quan-su-that-bai-4645298.html|title=Triều Tiên phóng vệ tinh quân sự thất bại|trans-title=North Korea failed to launch spy satellite|website=[[VnExpress]]|date=2023-08-24|access-date=2026-01-01|language=vi}}</ref> The second launch attempt took place on 23 August 2023. The launch resulted again in a failure with the loss of the satellite, this time caused by an  error in the emergency blasting system during the third-stage flight.<ref>{{cite web |date=24 August 2023 |title=KCNA Report on Accident in Second Launch of Military Reconnaissance Satellite |url=http://kcna.co.jp/item/2023/202308/news24/20230824-02ee.html|website=[[Korean Central News Agency]] |access-date=2025-07-13}}</ref>
+
+=== Third orbital flight ===
+North Korea announced a new attempt for October 2023. However, due to undisclosed technical delays the launch was later rescheduled for late November.<ref>{{cite web |url=https://en.yna.co.kr/view/AEN20231103006300315?section=national/defense |title=Defense chief says N. Korea could launch spy satellite in late Nov. with Russian aid |date=3 November 2023 |access-date=4 November 2023 |work=[[Yonhap News Agency]]}}</ref> The third launch attempt took place on 21 November 2023 and resulted in the first successful launch of Chollima-1.<ref name="yna-20231121">{{cite web |url=https://www.yna.co.kr/view/AKR20231122005351504?section=north-korea/ |title=[2보] 북한 "정찰위성 성공적 발사…궤도에 정확히 진입" |trans-title=[2nd step] North Korea “Successfully launched a reconnaissance satellite… entered the orbit accurately” |date=21 November 2023 |access-date=21 November 2023 |work=[[Yonhap News Agency]] |language=korean}}</ref>
+
+== Launch history ==
+{| class="wikitable sortable" style="margin: 1em auto 1em auto; font-size:95%;"
+! style="text-align:center; background:#BBB" |'''Satellite'''
+! style="text-align:center; background:#BBB" |'''Launch Date''' 
+'''(UTC)'''
+! style="text-align:center; background:#BBB" |'''Launch Site'''
+! style="text-align:center; background:#BBB" | '''Status'''
+! style="text-align:center; background:#BBB" |'''Purpose'''
+|-
+|[[Malligyong-1#First attempt|Malligyong-1 #1]]
+|30 May 2023
+|[[Sohae Satellite Launching Station]]
+| {{eliminated|Launch failure}}
+|Military reconnaissance satellite
+|-
+|[[Malligyong-1#Second attempt|Malligyong-1 #2]]
+|23 August 2023
+|[[Sohae Satellite Launching Station]]
+|{{eliminated|Launch failure}}
+|Military reconnaissance satellite
+|-
+|[[Malligyong-1#Third attempt|Malligyong-1 #3]]
+|21 November 2023
+| [[Sohae Satellite Launching Station]]
+|{{Success}}
+|Military reconnaissance satellite
+|-
+| colspan="5" style="text-align:center;" |Source:<ref name="gsp" />
+|}
+==Notes==
+{{notelist|group=efn}}
+== References ==
+{{reflist}}
+
+{{North Korean Space Program}}
+{{Orbital launch systems}}
+
+{{DEFAULTSORT:Chollima-1}}
+[[Category:2023 in North Korea]]
+[[Category:May 2023 in Asia]]
+[[Category:Spacecraft launched in 2023]]
+[[Category:Satellite launch failures]]
+[[Category:Space program of North Korea]]

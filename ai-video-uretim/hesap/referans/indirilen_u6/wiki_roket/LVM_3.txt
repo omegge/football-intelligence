@@ -1,0 +1,429 @@
+{{Short description|Indian expendable medium-lift launch vehicle, developed by ISRO}}
+{{Use dmy dates|date=October 2019}}
+{{Use Indian English|date=November 2025}}
+{{Infobox rocket
+| image          = LVM3-M6 – BlueBird Block-2 Mission – Post Launch Image 06.jpg
+| caption        = LVM3 M6 during liftoff from [[Satish Dhawan Space Centre#Second Launch Pad|SDSC SLP]], carrying BlueBird Block 2 satellite for [[AST SpaceMobile]]
+| name           = Launch Vehicle Mark-3
+| function       = [[Medium-lift launch vehicle]]<ref name="isro-gslv-mk3" /> 
+| manufacturer   = [[ISRO]]
+| country-origin = India
+| pcost          = <!--project cost, optional-->
+| cpl            = {{INRConvert|402|c|lk=on}}<ref>{{cite news |title=Unit cost of LVM3(Lead) |url=https://www.isro.gov.in/media_isro/pdf/Publications/Technical_Papers_Vol-I.pdf |agency=ISRO |archive-url=https://web.archive.org/web/20240425104827/https://www.isro.gov.in/media_isro/pdf/Publications/Technical_Papers_Vol-I.pdf |archive-date=25 April 2024}}</ref>
+| alt-cpl        = 
+| cpl-year       = 
+| height         = {{Convert|43.43|m|ft|abbr=on}}<!-- Two ISRO sources differ by 0.068 m from each other. --><ref name="isro_gslv_mkiii_D1">{{Cite web|url=https://www.isro.gov.in/first-developmental-flight-of-gslv-mk-iii|title=The first developmental flight of GSLV-Mk-III|website=[[Indian Space Research Organisation]]|language=en|access-date=30 May 2018|archive-date=14 July 2019|archive-url=https://web.archive.org/web/20190714213811/https://www.isro.gov.in/first-developmental-flight-of-gslv-mk-iii|url-status=dead}}</ref><ref name="isro-gslv-mk3">{{Cite web|url=https://www.isro.gov.in/GSLVmk3_CON.html|title=LVM3|website=[[ISRO]]|language=en|access-date=20 September 2018}}</ref>
+| diameter       = {{Convert|4|m|ft|abbr=on}}<ref name="isro_gslv_mkiii_D1" />
+| mass           = {{Convert|640000|kg|lb|abbr=on}}<ref name=isro-gslv-mk3 />
+| stages         = 3<ref name="isro-gslv-mk3" />
+| capacities     =
+{{Infobox rocket/payload
+  | location = [[Low Earth orbit|LEO]]
+  | kilos    = {{Convert|10,000|kg|lb|abbr=on}}<ref>{{cite web |title=GSLV MkIII-M1 Successfully Launches Chandrayaan-2 spacecraft - ISRO |url=https://www.isro.gov.in/update/22-jul-2019/gslv-mkiii-m1-successfully-launches-chandrayaan-2-spacecraft |website=www.isro.gov.in |publisher=[[ISRO]] |access-date=23 July 2019 |archive-date=12 December 2019 |archive-url=https://web.archive.org/web/20191212123035/https://www.isro.gov.in/update/22-jul-2019/gslv-mkiii-m1-successfully-launches-chandrayaan-2-spacecraft |url-status=dead }}</ref><ref name="SSLV_PSLV_LVM3_PayCap" />
+  }}
+{{Infobox rocket/payload
+  | location = [[Geostationary transfer orbit|GTO]]
+  | kilos    = {{Convert|4,200|kg|lb|abbr=on}}<ref name="isro-gslv-mk3" /><ref name="VSSC_LVM3">{{cite web |title=GSLV MKIII |url=https://www.vssc.gov.in/GSLVmk3.html |access-date=14 March 2024}}</ref><ref name="SSLV_PSLV_LVM3_PayCap">{{Cite web |date=13 November 2025 |title=Launch Service Requisition : Understanding Launch Demand |url=https://www.nsilindia.co.in/sites/default/files/NSIL%20Launch%20Requistion%20opportunity.pdf |archive-url=https://web.archive.org/web/20251113162900/https://www.nsilindia.co.in/sites/default/files/NSIL%20Launch%20Requistion%20opportunity.pdf |archive-date=13 November 2025}}</ref>
+  }}
+{{Infobox rocket/payload
+  | location = [[trans-lunar injection|TLI]]
+  | kilos    = {{Convert|3,000|kg|lb|abbr=on}}<ref>{{cite web |title= Direct Trans-Lunar injection(TLI) payloads capacity of GSLV Mk-3 is around 3000 kg.|url=https://twitter.com/SolidBoosters/status/1760551812216787202 }}</ref><ref name="SSLV_PSLV_LVM3_PayCap" />
+  }}
+{{infobox rocket/Payload
+|location       = [[Venus]]
+|mass           = {{cvt|542|kg}} to {{cvt|2890|kg}}<br /> (direct transfer)
+<ref name="auto">{{Cite web | url=https://www.prl.res.in/~rajiv/planexnews/oldarticles/Volume%20-2,%20Issue-4.8-12.pdf | title=Access to space through ISRO launch vehicles | website=www.prl.res.in}}</ref>}}
+
+{{infobox rocket/Payload
+|location       = [[Mars]]
+|mass           = {{cvt|650|kg}} to {{cvt|2700|kg}}<br /> (direct transfer)
+<ref name="auto"/>}}
+
+| family         = [[Geosynchronous Satellite Launch Vehicle]]
+| comparable     = {{flatlist|
+* [[Angara (rocket family)|Angara]]
+* [[Ariane 6]]
+* [[Atlas V]]
+* [[Falcon 9]]
+* [[H3 (rocket)|H3]]
+* [[Long March 3B]]
+* [[Long March 7]]
+* [[Zenit (rocket family)|Zenit]]
+}}
+| status         = Active
+| sites          = [[Satish Dhawan Space Centre#Second Launch Pad|Satish Dhawan SLP]]
+| launches       = [[List of LVM3 launches|9]]
+| success        = 9
+| fail           = 0
+| partial        = 0
+| first          = {{Plainlist|
+* 18 December 2014 (suborbital)
+* 5 June 2017 (orbital)
+}}
+| last           = 24 December 2025
+| stage data     = 
+| payloads       = {{ubl
+|[[Crew Module Atmospheric Re-entry Experiment|CARE]]
+|[[GSAT]]
+|[[Chandrayaan-2]]/[[Chandrayaan-3|3]]
+|[[Eutelsat OneWeb#OneWeb satellite constellation|OneWeb]]
+|[[Gaganyaan]]}}
+<!--Boosters -->
+{{Infobox rocket/stage
+  |type     = stage
+  |diff     = 
+  |stageno  = First
+  |name     = S200 Boosters
+  |number   = 2
+  |length   = {{convert|25|m|ft|abbr=on}}<ref name=isro-gslv-mk3 />
+  |diameter = {{convert|3.2|m|ft|abbr=on}}<ref name=isro-gslv-mk3 />
+  |empty    = {{convert|31000|kg|lb|abbr=on}} each<ref name=isrolvm3>{{cite web | url=http://isro.gov.in/launchers/lvm3 | title=LVM3 | access-date=21 December 2014 | archive-url=https://web.archive.org/web/20141225031155/http://www.isro.gov.in/launchers/lvm3 | archive-date=25 December 2014 | url-status=dead }}</ref>
+  |gross    = {{convert|236000|kg|lb|abbr=on}} each<ref name=isrolvm3/>
+  |propmass = {{convert|205000|kg|lb|abbr=on}} each<ref name=isrolvm3/>
+  |engines  = 1 S200
+  |solid    = yes
+  |thrust   = {{convert|5150|kN|tonne-force|abbr=on}}<ref name=isros200/><ref name=dnai3sb/><ref>{{cite web|url=http://www.thehindu.com/sci-tech/article61220.ece|archive-url=https://web.archive.org/web/20120313024917/http://www.thehindu.com/sci-tech/article61220.ece|url-status=dead|archive-date=13 March 2012|title=India to test world's third largest solid rocket booster|date=7 December 2009|publisher=The Hindu News Paper|work=Science and Technology Section|access-date=7 December 2009}}</ref>
+  |total    = {{convert|10300|kN|tonne-force|abbr=on}}
+  |SI       = {{convert|274.5|isp}} (vacuum)<ref name=isrolvm3/>
+  |burntime = 128 s<ref name=isrolvm3/>
+  |fuel     = [[Hydroxyl-terminated polybutadiene|HTPB]] / [[Ammonium perchlorate|AP]]<ref name=isrolvm3/>
+  }}
+<!--Core -->
+{{Infobox rocket/stage
+  |type     = stage
+  |diff     = 
+  |stageno  = Second
+  |name     = L110
+  |length   = {{convert|21.39|m|ft|abbr=on}}<ref name=GSLV_Mk3_D1_brochure>{{cite web|url=http://isro.gov.in/gslv-mk-iii-d1-gsat-19-mission/gslv-mark-iii-d1-gsat-19-brochure|title=GSLV Mark III-D1 / GSAT-19 Brochure|publisher=IRSO|access-date=3 June 2017|archive-url=https://web.archive.org/web/20181118205847/https://www.isro.gov.in/gslv-mk-iii-d1-gsat-19-mission/gslv-mark-iii-d1-gsat-19-brochure|archive-date=18 November 2018|url-status=dead}}</ref>
+  |diameter = {{convert|4.0|m|ft|abbr=on}}<ref name=isrolvm3/>
+  |empty    = {{convert|9000|kg|lb|abbr=on}}<ref name=GSLV_Mk3_D1_brochure/>
+  |gross    = {{convert|125000|kg|lb|abbr=on}}<ref name=GSLV_Mk3_D1_brochure/>
+  |propmass = {{convert|116000|kg|lb|abbr=on}}<ref name=GSLV_Mk3_D1_brochure/>
+  |engines  = 2 [[Vikas (rocket engine)|Vikas-X]]
+  |thrust   = {{convert|1692|kN|tonne-force|abbr=on}}<ref name=isrolvm3/><ref name=SLRG3>{{cite web |title=Space Launch Report: LVM3 (GSLV Mk 3) |url=http://www.spacelaunchreport.com/gslvmk3.html |archive-url=https://web.archive.org/web/20220406013735/http://www.spacelaunchreport.com/gslvmk3.html |archive-date=6 April 2022 |date=22 Jul 2019 |url-status=usurped}}</ref><ref name=l110t/>
+  |SI       = {{convert|293|isp}}<ref name=isrolvm3/>
+  |burntime = 203 s<ref name=GSLV_Mk3_D1_brochure/>
+  |fuel     = [[UH 25|UH{{nbsp}}25]] / [[N2O4|{{Chem2|N2O4}}]]
+  }}
+<!--Upper stage-->
+{{Infobox rocket/stage
+  |type     = stage
+  |diff     = 
+  |stageno  = Third
+  |name     = C25
+  |length   = {{convert|13.545|m|ft|abbr=on}}<ref name=isrolvm3/>
+  |diameter = {{convert|4.0|m|ft|abbr=on}}<ref name=isrolvm3/>
+  |empty    = {{convert|5000|kg|lb|abbr=on}}<ref name=GSLV_Mk3_D1_brochure/>
+  |gross    = {{convert|33000|kg|lb|abbr=on}}<ref name=GSLV_Mk3_D1_brochure/>
+  |propmass = {{convert|28000|kg|lb|abbr=on}}<ref name=isrolvm3/>
+  |engines  = 1 [[CE-20]]
+  |thrust   = {{convert|186.36|kN|tonne-force|abbr=on}}<ref name=isrolvm3/>
+  |SI       = {{convert|442|isp}}
+  |burntime = 643 s<ref name=isrolvm3/>
+  |fuel     = [[Liquid oxygen|LOX]] / {{LH2}}
+  }}
+}}
+
+The '''Launch Vehicle Mark-3''' or '''LVM3'''<ref name="isro-gslv-mk3" /><ref>{{Cite web |date=2022-10-24 |title=ISRO GSLV Mark-III renamed as LVM-3 |url=https://tech.hindustantimes.com/tech/news/isro-gslv-mark-iii-renamed-as-lvm3-71666600684014.html |access-date=2023-05-08 |website=HT Tech |language=en}}</ref><ref name ="name change" /> (previously referred as the '''GSLV Mk III'''){{efn|ISRO changed the name of GSLV Mk III to LVM3 after the successful launch of LVM3-M2 mission. The rename was done to remove any ambiguity on the ability of the vehicle to put payloads in a particular orbit.<ref name="Hindu LVM3">{{Cite news|url=https://www.thehindu.com/sci-tech/science/countdown-begins-for-gslv-mark-iii-launch/article10948939.ece|archive-url=https://web.archive.org/web/20220117080219/https://www.thehindu.com/sci-tech/science/countdown-begins-for-gslv-mark-iii-launch/article10948939.ece|url-status=live|archive-date=17 January 2022|title=As it happened: ISRO successfully launches GSLV Mark-III|date=17 December 2014|work=[[The Hindu]]|access-date=30 May 2018|language=en-IN|url-access=limited|issn=0971-751X}}</ref><ref name ="name change">{{cite web|url=https://www.thehindu.com/sci-tech/isro-renames-gslv-mark-iii-as-lvm-3/article66049577.ece|archive-url=https://web.archive.org/web/20221023134537/https://www.thehindu.com/sci-tech/isro-renames-gslv-mark-iii-as-lvm-3/article66049577.ece|url-status=live|archive-date=23 October 2022|title=ISRO renames GSLV Mark-III as LVM-3|work=The Hindu|url-access=limited|date=2022-10-23}}</ref>}} is a three-stage [[medium-lift launch vehicle]] developed by [[ISRO]].<ref name="isro-gslv-mk3" /> Primarily designed to launch communication satellites into [[geostationary orbit]],<ref>{{cite web|url=https://www.hindustantimes.com/india-news/india-masters-rocket-science-with-isro-sucessfully-launching-gsat-29-satellite/story-m72QQBzx7fxEYLyyoMRgPI.html|title='India masters rocket science': Here's why the new ISRO launch is special|work=Hindustan Times |date=15 November 2018 }}</ref> it is also due to launch crewed missions under the [[Indian Human Spaceflight Programme]].<ref>{{cite web|url=https://indianexpress.com/article/explained/two-international-astronauts-survive-space-scare-how-well-is-india-prepared-5406677/|title=Two international astronauts survive space scare. How well is India prepared?|date=18 October 2018 }}</ref> LVM3 has a higher payload capacity than its predecessor, [[Geosynchronous Satellite Launch Vehicle|GSLV]].<ref>{{Cite news|url=http://www.thehindu.com/todays-paper/tp-national/Indian-Space-Research-Organisation-preparing-for-three-more-PSLV-launches/article14742422.ece|archive-url=https://web.archive.org/web/20200808030000/https://www.thehindu.com/todays-paper/tp-national/Indian-Space-Research-Organisation-preparing-for-three-more-PSLV-launches/article14742422.ece|url-status=live|archive-date=8 August 2020|title=Indian Space Research Organisation preparing for three more PSLV launches|date=29 April 2011|work=[[The Hindu]]|access-date=30 May 2018|language=en-IN|url-access=subscription|issn=0971-751X}}</ref><ref>{{Cite news|url=http://www.frontline.in/cover-story/gslv-mkiii-the-next-milestone/article5596588.ece|title=GSLV MkIII, the next milestone|last=Ramachandran|first=R.|date=22 January 2014|work=[[Frontline (magazine)|Frontline]]|access-date=30 May 2018|language=en}}</ref><ref>{{Cite news|url=https://www.livemint.com/Science/EYKySpXXTRGuwUBXTlzSPP/Cryogenic-rocket-engine-has-been-developed-from-scratch-Isr.html|title=Cryogenic rocket engine has been developed from scratch: Isro chief|last=Sengupta|first=Rudraneil|date=5 June 2017|work=LiveMint|access-date=30 May 2018}}</ref><ref>{{Cite news|url=https://www.bbc.com/news/world-asia-india-40158889|title=India launches 'monster' rocket|date=5 June 2017|work=[[BBC News]]|access-date=30 May 2018}}</ref>
+
+After several delays and a sub-orbital test flight on 18 December 2014, ISRO successfully conducted the first orbital test launch of LVM3 on 5 June 2017 from the [[Satish Dhawan Space Centre]].<ref>{{Cite web|url=http://economictimes.indiatimes.com/news/science/indias-bahubali-gslv-mk-iii-lifts-less-luggage-than-lighter-rockets/articleshow/59178611.cms|title=India's 'Bahubali' GSLV Mk III lifts less luggage than lighter rockets|date=16 June 2017|work=[[The Economic Times]]|url-status=dead|archive-url=https://web.archive.org/web/20170618224933/http://economictimes.indiatimes.com/news/science/indias-bahubali-gslv-mk-iii-lifts-less-luggage-than-lighter-rockets/articleshow/59178611.cms|archive-date=18 June 2017}}</ref>
+
+The total development cost of the project was {{INRConvert|2962.78|c|year=2015}}.<ref>{{Cite web |date=12 August 2015 |title=Government of India, Department of Space; Lok Sabha Unstarred Question no.3713; GSLV MK-III |url=https://www.isro.gov.in/sites/default/files/lu_3713.pdf |url-status=dead |archive-url=https://web.archive.org/web/20200129131043/https://www.isro.gov.in/sites/default/files/lu_3713.pdf |archive-date=29 January 2020}}</ref> In June 2018, the Union Cabinet approved {{INRConvert|4338|c|year=2018}} to build 10 LVM3 rockets over a five-year period.<ref>{{cite web |title=Government approves Rs 10,000-crore continuation programmes for PSLV, GSLV |url=https://economictimes.indiatimes.com/news/science/government-approves-rs-10000-crore-continuation-programmes-for-pslv-gslv/articleshow/64483323.cms |website=The Economic Times |access-date=8 June 2018 |date=7 June 2018}}</ref>
+
+The LVM3 has launched [[Crew Module Atmospheric Re-entry Experiment|CARE]], India's space capsule recovery experiment module, [[Chandrayaan-2]] and [[Chandrayaan-3]], India's second and third lunar missions, and will be used to carry [[Gaganyaan]], the first crewed mission under Indian Human Spaceflight Programme. In March 2022, UK-based global communication satellite provider [[Eutelsat OneWeb|OneWeb]] entered into an agreement with ISRO to launch OneWeb satellites aboard the LVM3 along with the [[Polar Satellite Launch Vehicle|PSLV]], due to the launch services from Roscosmos being cut off, caused by the [[Russian invasion of Ukraine]].<ref>{{Cite web |title=OneWeb Suspends Launches from Baikonur as Repercussions from Russia's Invasion of Ukraine Grow |url=https://spacepolicyonline.com/news/oneweb-suspends-launches-from-baikonur-as-repercussions-from-russias-invasion-of-ukraine-grow/ |access-date=2022-10-15 |language=en-US}}</ref><ref>{{cite news |title=OneWeb partners with Isro to launch satellites using GSLV-MKIII, PSLV |url=https://economictimes.indiatimes.com/tech/tech-bytes/oneweb-partners-with-isro-to-launch-satellites-using-gslv-mkiii-pslv/articleshow/86930945.cms |website=The Economic Times |date=11 October 2021 |access-date=26 December 2021}}</ref><ref>{{cite web |title=NSIL/ISRO and OneWeb to collaborate for taking Digital Connectivity to every Corner of the World |url=https://oneweb.net/media-center/nsil-isro-and-oneweb-to-collaborate-for-taking-digital-connectivity-to-every-corner-of-the-world |website=OneWeb |access-date=26 December 2021}}</ref>  The first launch took place on 22 October 2022, injecting 36 satellites into [[low Earth orbit]].
+
+== History ==
+ISRO initially planned two launcher families, the [[Polar Satellite Launch Vehicle]] for [[low Earth orbit]] and [[Polar orbit|polar]] launches and the larger [[Geosynchronous Satellite Launch Vehicle]] for payloads to [[geostationary transfer orbit]] (GTO). The vehicle was reconceptualized as a more powerful launcher as the ISRO mandate changed. This increase in size allowed the launch of heavier communication and multipurpose satellites, [[Human-rating certification|human-rating]] to launch crewed missions, and future interplanetary exploration.<ref>[https://www.ndtv.com/india-news/isro-not-to-fly-living-being-before-actual-manned-space-mission-official-1916654 ISRO Not To Fly Living Being Before Actual Manned Space Mission: Official]. ''NDTV'' Indo-Asian News Service.  14 September 2018.</ref> Development of the LVM3 began in the early 2000s, with the first launch planned for 2009–2010.<ref>{{Cite web |title=Lok Sabha Unstarred Question No.3713 |url=https://www.isro.gov.in/sites/default/files/lu_3713.pdf |archive-url=https://web.archive.org/web/20200129131043/https://www.isro.gov.in/sites/default/files/lu_3713.pdf |archive-date=29 January 2020 |quote=The GSLV MkIII programme was initiated in 2002 as a heavy-lift launch vehicle to launch communications satellites weighing up to 4 tons into Geosynchronous Transfer Orbit (GTO) within a time frame of 7 years.}}</ref><ref>{{Cite news |date=2002-08-17 |title=Development of GSLV-Mk III approved |url=https://economictimes.indiatimes.com/news/economy/policy/development-of-gslv-mk-iii-approved/articleshow/19366947.cms |access-date=2024-03-22 |work=The Economic Times |issn=0013-0389}}</ref><ref name="sawf20130405">{{Cite web|url = http://www.sawfnews.com/Health/70695.aspx|title = India's GSLV Mk-3 First Flight Pushed Back to April 2014|date = 4 April 2013|access-date = 19 December 2014|website = Sawfnews|url-status = usurped|archive-url = https://web.archive.org/web/20130410172341/http://www.sawfnews.com/Health/70695.aspx|archive-date = 10 April 2013}}</ref> The unsuccessful launch of [[GSAT-4|GSLV D3]], due to failure in the cryogenic upper stage,<ref name="sawf20130405"/> delayed the LVM3 development program.<ref>{{Cite news |last=Pulakkat |first=Hari |title=GSLV Mark III launch: Why ISRO's biggest challenge will be at the end of this month |work=The Economic Times |url=https://economictimes.indiatimes.com/news/science/gslv-mark-iii-launch-why-isros-biggest-challenge-will-be-at-the-end-of-this-month/articleshow/58466879.cms |access-date=2022-08-23 |quote=Isro had gone through a difficult period a few years ago, when a launch of its GSLV Mark II failed. This failure had its impact on GSLV Mark III as well. “Because we had problems with Mark II,” says Isro chairman Kiran Kumar, “we had to rework some facilities of Mark III for Mark II. So Mark III got slightly delayed.”}}</ref><ref>{{Cite web |title=GSLV Mk-III to put India on top |url=https://www.newindianexpress.com/states/tamil-nadu/2017/feb/26/gslv-mk-iii-to-put-india-on-top-1574839.html |access-date=2022-08-23 |website=The New Indian Express |date=26 February 2017 |quote=The failure of GSLV-D3 in 2010, where the first indigenous Cryogenic Upper Stage (CUS) was flight-tested, impacted the C25 stage programme due to the priority assigned for the additional investigation tests and added qualification tests demanded on CUS engine systems.}}</ref> The LVM3, although named "GSLV Mark III" during development, features different systems and components from the GSLV Mark II.
+
+To manufacture the LVM3 in [[Public–private partnerships in India|public–private partnership]] (PPP) mode, ISRO and [[NewSpace India Limited]] (NSIL) have started working on the project. To investigate possible PPP partnership opportunities for LVM3 production through the Indian private sector, NSIL has hired IIFCL Projects Limited (IPL).<ref>{{Cite web |date=19 January 2024 |title=NewSpace India Limited (NSIL) and ISRO convene Stakeholders' Conference for manufacturing the Heaviest Launcher LVM-3 of ISRO, under a PPP partnership with Indian Industry to meet the emerging Global Launch Service market needs |url=https://www.nsilindia.co.in/sites/default/files/Final%20Release%20Version%20Press%20Release_Stakeholders%20conference.pdf}}</ref> On Friday 10 May 2024, NSIL released a [[Request for qualifications|request for qualification]] (RFQ), inviting responses from private partners for the large-scale production of LVM-3.<ref>{{Cite web |last1=Pillai |first1=Soumya |last2=ThePrint |date=2024-05-11 |title=ISRO commercial arm invites private players to build LVM3 rocket that delivered Chandrayaan mission |url=https://theprint.in/science/isro-commercial-arm-invites-private-players-to-build-lvm3-rocket-that-delivered-chandrayaan-mission/2079535/ |access-date=2024-05-11 |website=ThePrint |language=en-US}}</ref><ref>{{Cite web |last=Simhan |first=T. E. Raja |date=2024-05-10 |title=NSIL releases RFQ document inviting industry players to productionalise ISRO's heavy lift launcher LVM3 |url=https://www.thehindubusinessline.com/news/nsil-releases-rfq-document-inviting-industry-players-to-productionalise-isros-heavy-lift-launcher-lvm3/article68161469.ece |access-date=2024-05-11 |website=www.thehindubusinessline.com |language=en}}</ref><ref>{{Cite web |date=2024-05-10 |title=India's NSIL partners with private sector to boost LVM3 production |url=https://www.indiatoday.in/science/story/indias-nsil-partners-with-private-sector-to-boost-lvm3-production-2537611-2024-05-10 |access-date=2024-05-11 |website=India Today |language=en}}</ref> Plans call for a 14-year partnership between ISRO and the chosen commercial entity. The private partner is expected to be able to produce four to six LVM3 rockets annually over the following twelve years, with the first two years serving as the "development phase" for the transfer of technology and know-how.<ref>{{Cite web |last=Dutt |first=Anonna |date=2024-05-27 |title=LVM3 commercialisation is a big step forward, at right time for India, say experts |url=https://indianexpress.com/article/technology/science/lvm3-commercialisation-is-a-big-step-forward-at-right-time-for-india-say-experts-9353776/ |access-date=2024-05-27 |website=The Indian Express |language=en}}</ref>
+
+== Vehicle Description ==
+[[File:LVM3-X Vehicle Configuration.jpg|right|200px|thumb|LVM3-X Configuration]]
+=== Specifications ===
+{| class="wikitable"
+|-
+! Specification
+! First stage- 2 x S200 Strap-on
+! Second stage- L110
+! Third stage- C25 CUS
+|-
+! Length
+| 25.75 m
+| 21.39 m
+| 13.545 m
+|-
+! Diameter
+| 3.20 m
+| 4.0 m
+| 4.0 m
+|-
+! Nozzle Diameter
+| 3.27 m
+| ~1.80 m
+| 
+|-
+! Propellant
+| Solid [[Hydroxyl-terminated polybutadiene|HTPB]]-based [[composite propellant]]
+| [[UH 25]] (75% [[UDMH]], 25% [[hydrazine]]) / [[Nitrogen Tetroxide]]
+| [[Liquid hydrogen|Liquid Hydrogen]] / [[Liquid oxygen|Liquid Oxygen]]
+|-
+! Inert Mass
+| 31,000&nbsp;kg
+| 9,000&nbsp;kg
+| 5,000&nbsp;kg
+|-
+! Propellant Mass 
+| 205,000&nbsp;kg
+| 116,000&nbsp;kg
+| 28,000&nbsp;kg
+|-
+! Launch Mass
+| 236,000&nbsp;kg
+| 125,000&nbsp;kg
+| 33,000&nbsp;kg
+|-
+! Case / Tank Material
+| M250 [[Maraging steel|Maraging Steel]]
+| colspan="2" | Aluminium Alloy
+|-
+! Segments
+| 3
+| colspan="2" | NA
+|-
+! Engine(s)
+| S200 LSB
+| 2 x [[VIKAS engine|Vikas Engine]]
+| 1 x [[CE-20]]
+|-
+! Engine Type
+| Solid
+| colspan="2" | [[Gas-generator cycle|Gas Generator]]
+|-
+! Maximum Thrust (SL)
+| 5,150&nbsp;kN
+| 1,588&nbsp;kN
+| 186.36&nbsp;kN
+|-
+! Avg. Thrust (SL)
+| 3,578.2&nbsp;kN
+| 
+| 
+|-
+! Thrust (Vac.)
+| NA
+| 756.5&nbsp;kN
+| 200&nbsp;kN
+|-
+! Specific Impulse (SL)
+| 227&nbsp;s
+| 293&nbsp;s
+| NA
+|-
+! Specific Impulse (Vac.)
+| 274.5&nbsp;s
+| 
+| 443&nbsp;s
+|-
+! Maximum Pressure
+| 56.92 bar
+| 58.5 bar
+| 60 bar
+|-
+! Average Pressure
+| 39.90 bar
+| colspan="2" | NA
+|-
+! Engine Dry Weight
+| NA
+| 900&nbsp;kg
+| 588&nbsp;kg
+|-
+! Altitude(?) Control
+| Flex Nozzle Gimbaling
+| Engine Gimbaling
+| 2 Vernier Engines
+|-
+! Area Ratio
+| 12.1
+| 13.99
+| 100
+|-
+! Flex Nozzle Length
+| 3.474 m
+| colspan="2" | NA
+|-
+! Throat Diameter
+| 0.886 m
+| colspan="2" | NA
+|-
+! Thrust Vector Control
+| Hydro-Pneumatic Pistons
+| colspan="2" | NA
+|-
+! Vector Capability
+| +/- 8°
+| colspan="2" | NA
+|-
+! Slew Rate
+| 10°/s
+| colspan="2" | NA
+|-
+! Actuator Load
+| 294&nbsp;kN
+| colspan="2" | NA
+|-
+! Engine Diameter
+| 
+| 0.99 m
+| 
+|-
+! Mixture Ratio
+|  NA
+| 1.7 (Ox/Fuel)
+| 5.05 (Ox/Fuel)
+|-
+! Turbopump Speed
+| NA
+| 10,000 rmp
+| 
+|-
+! Flow Rate
+| NA
+| 275&nbsp;kg/s
+|
+|-
+! Guidance
+| 
+| 
+| [[Inertial platform|Inertial Platform]], Closed Loop
+|-
+! Restart Capability
+| NA
+| No
+| RCS for Coast Phase
+|-
+! Burn Time
+| 130&nbsp;s
+| 200&nbsp;s
+| 643&nbsp;s
+|-
+! Ignition
+| T+0&nbsp;s
+| T+110&nbsp;s
+| 
+|-
+! Stage Separation
+| [[Pyrotechnic fastener]]s, Jettison Motors
+| Active/Passive Collets
+| NA
+|-
+! Separation Time
+| T+149&nbsp;s
+| 
+| 
+|}
+
+=== S200 solid boosters ===
+[[File:LVM3 M4 - S200 Strap-on thrusting and seperation, onboard camera footage.webm|250px|thumb|S200 Strap-on: Onboard Camera Footage]]
+[[File:LVM3 M3, OneWeb India-2 campaign 04.webp|thumb|S200 boosters being integrated prior to LVM3-M4 mission]]
+The first stage consists of two S200 solid motors, also known as Large Solid Boosters (LSB) attached to the core stage. Each booster is {{convert|3.2|m|ft}} wide, {{convert|25|m|ft}} long, and carries {{convert|207|t|lb}} of [[hydroxyl-terminated polybutadiene]] (HTPB)<ref>{{Cite web |title=Indian Space Research Organisation |url=https://www.isro.gov.in/ISRO_EN/GSLVmk3_CON.html |access-date=2026-04-02 |website=www.isro.gov.in}}</ref>based propellant in three segments with casings made out of [[Maraging steel#Grades of maraging steel|M250 maraging steel]]. The head-end segment contains 27,100&nbsp;kg of propellant, the middle segment contains 97,380&nbsp;kg and the nozzle-end segment is loaded with 82,210&nbsp;kg of propellants. It is the largest solid-fuel booster after the [[Space Shuttle Solid Rocket Booster#Space Launch System (SLS)|SLS SRBs]], the [[Space Shuttle Solid Rocket Booster|Space Shuttle SRBs]] and the [[Ariane 5#Solid boosters|Ariane 5 SRBs]]. 
+
+The flex nozzles can be vectored up to ±8° by [[electro-hydraulic actuator]]s with a capacity of {{convert|294|kN|}} using hydro-pneumatic pistons operating in blow-down mode by high pressure oil and nitrogen. They are used for vehicle control during the initial ascent phase.<ref>{{cite web |title=S200 solid booster development |url=http://iafastro.directory/iac/archive/browse/IAC-10/C4/2/8908/ |access-date=11 May 2021}}</ref><ref name="Space101"/><ref name="thehindu.com6660089">{{cite news|url=http://www.thehindu.com/todays-paper/tp-features/tp-sci-tech-and-agri/gslv-mark-iii-faces-its-first-experimental-flight/article6660089.ece|archive-url=https://web.archive.org/web/20200223155249/http://www.thehindu.com/todays-paper/tp-features/tp-sci-tech-and-agri/gslv-mark-iii-faces-its-first-experimental-flight/article6660089.ece|url-status=live|archive-date=23 February 2020|title=GSLV Mark III faces its first experimental flight|author=N. Gopal Raj|work=The Hindu|url-access=subscription|date=3 December 2014 }}</ref> The hydraulic fluid for operating these actuators is stored in an externally mounted cylindrical tank at the base of each booster.<ref name="LVM3_CARE_Brochure">{{cite web |title=LVM3-CARE mission brochure |url=https://www.isro.gov.in/sites/default/files/flipping_book/LVM-3/CARE/files/assets/common/downloads/LVM3-brochure.pdf |access-date=11 May 2021 |archive-date=11 October 2021 |archive-url=https://web.archive.org/web/20211011095054/https://www.isro.gov.in/sites/default/files/flipping_book/LVM-3/CARE/files/assets/common/downloads/LVM3-brochure.pdf |url-status=dead }}</ref> These boosters burn for 130 seconds and produce an average thrust of {{convert|3578.2|kN|}} and a peak thrust of {{convert|5150|kN|}} each. The simultaneous separation from core stage occurs at T+149 seconds in a normal flight and is initiated using [[Pyrotechnics|pyrotechnic]] separation devices and six small solid-fueled [[Jettison (aviation)|jettison]] motors located in the nose and aft segments of the boosters.<ref name="Space101">{{cite web|title=GSLV Mk. III Launch Vehicle Overview|url=http://www.spaceflight101.net/gslv-mk-iii.html|website=Spaceflight 101|access-date=11 February 2018|archive-url=https://web.archive.org/web/20180211032829/http://www.spaceflight101.net/gslv-mk-iii.html|archive-date=11 February 2018|location=Wayback Machine}}</ref><ref name=isros200>{{cite web|url=http://www.isro.org/pressrelease/contents/2010/pdf/S200_STATIC_TEST-01.pdf|title=ISRO Press Release: S200 First Static Test (S-200-ST-01)|access-date=17 June 2017|url-status=dead|archive-url=https://web.archive.org/web/20130311191452/http://isro.org/pressrelease/contents/2010/pdf/S200_STATIC_TEST-01.pdf|archive-date=11 March 2013}}</ref>
+ 
+The first [[static fire test]] of the S200 [[solid rocket booster]], ST-01, was conducted on 24 January 2010.<ref name="isros200" /> The booster fired for 130 seconds and had nominal performance throughout the burn. It generated a peak thrust of about {{cvt|500|tf|kN lbf|order=out}}.<ref>{{Cite web|url=https://www.isro.gov.in/update/24-jan-2010/successful-static-testing-of-solid-propellant-booster-rocket-stage-s200-gslv-mk|title=Successful static testing of Solid Propellant Booster Rocket Stage S200 for GSLV Mk III Launch Vehicle|website=www.isro.gov.in|language=en|access-date=12 February 2018|archive-date=11 October 2021|archive-url=https://web.archive.org/web/20211011094949/https://www.isro.gov.in/update/24-jan-2010/successful-static-testing-of-solid-propellant-booster-rocket-stage-s200-gslv-mk|url-status=dead}}</ref><ref name="dnai3sb">{{cite web|url=http://www.dnaindia.com/scitech/report_isro-successfully-tests-world-s-3rd-largest-solid-booster_1338945|title=Isro successfully tests world's 3rd largest solid booster|work=dna|access-date=4 October 2014}}</ref> A second static fire test, ST-02, was conducted on 4 September 2011. The booster fired for 140 seconds and again had nominal performance through the test.<ref>{{Cite web|url=http://www.vssc.gov.in/VSSC_V4/images/NewsLetter/apr2011-dec2011/article4.htm|title=Second Static Testing of Solid Propellant Booster Rocket Stage S200 for GSLV-Mk III Successfully Conducted|website=VSSC.gov.in|archive-url=https://web.archive.org/web/20180212155855/http://www.vssc.gov.in/VSSC_V4/images/NewsLetter/apr2011-dec2011/article4.htm|archive-date=12 February 2018|access-date=12 February 2018}}</ref> A third test, ST-03, was conducted on 14 June 2015 to validate the changes from the sub-orbital test flight data.<ref>{{Cite news|url=https://www.sakshi.com/news/andhra-pradesh/successfully-testing-a-geostationary-248632|title=విజయవంతంగా భూస్థిర పరీక్ష|date=15 June 2015|work=Sakshi|access-date=12 February 2018|language=en}}</ref><ref>{{Cite news|url=http://www.thehindu.com/todays-paper/tp-national/tp-andhrapradesh/static-test-of-s200-motor-successful/article7316301.ece|archive-url=https://web.archive.org/web/20200808034029/https://www.thehindu.com/todays-paper/tp-national/tp-andhrapradesh/static-test-of-s200-motor-successful/article7316301.ece|url-status=live|archive-date=8 August 2020|title=Static test of S200 motor successful|author=Staff Reporter|date=15 June 2015|work=The Hindu|access-date=12 February 2018|language=en-IN|url-access=subscription|issn=0971-751X}}</ref>
+
+=== L110 liquid core stage ===
+[[File:L110 Liquid Stage at Stage Preparation Facility.jpg|250px|thumb|L110 Stage at Stage Preparation Facility]]
+The second stage, designated [[Vikas (rocket engine)|L110]], is a liquid-fueled stage that is {{convert|21|m|ft}} tall and {{convert|4|m}} wide, and contains {{convert|110|MT|lb}} of [[UDMH|unsymmetrical dimethylhydrazine]] (UDMH) and [[nitrogen tetroxide]] ({{chem2|N2O4}}). It is powered by two [[Vikas (rocket engine)|Vikas 2 engines]], each generating {{convert|766|kN}} thrust, giving a total thrust of {{convert|1532|kN}}.<ref name=SLRG3/><ref name=l110t>{{cite web|title=L110 test to follow S200|url=http://indianspaceweb.blogspot.com/2010/01/l110-test-to-follow-s200.html|website=IndianSpaceWeb|date=4 January 2010|access-date=15 October 2014}}</ref> The L110 is the first clustered [[Liquid-propellant rocket|liquid-fueled engine]] designed in India. The Vikas engines uses [[Regenerative cooling (rocket)|regenerative cooling]], providing improved weight and [[specific impulse]] compared to earlier Indian rockets.<ref name="Space101"/><ref name="Space Transportation">[http://www.isro.org/launchers/lvm3 LVM3] {{webarchive|url=https://web.archive.org/web/20141225090957/http://www.isro.org/launchers/lvm3 |date=25 December 2014 }} ISRO 23 December 2014</ref> Each Vikas engine can be individually gimbaled to control vehicle pitch, yaw and roll. The L110 core stage ignites 114 seconds after liftoff and burns for 203 seconds.<ref name="Space101"/><ref name=l110t/> Since the L110 stage is air-lit, its engines need shielding during flight from the exhaust of the operating S200 boosters and reverse flow of gases by a 'nozzle closure system' which is jettisoned prior to L110 ignition.<ref>{{cite web |title=Nozzle closure system for gsLVM3 launch vehicle |url=https://archive.org/details/AbstractsOfTechnicalPapersARMS2008/page/n29/mode/1up |publisher=ARMS 2008 |access-date=11 May 2021}}</ref>
+
+ISRO conducted the first static test of the L110 core stage at its Liquid Propulsion Systems Centre (LPSC) test facility at [[Mahendragiri, Tamil Nadu|Mahendragiri]], [[Tamil Nadu]] on 5 March 2010. The test was planned to last 200 seconds, but was terminated at 150 seconds after a leakage in a control system was detected.<ref>{{cite web|url=http://www.thehindu.com/sci-tech/article621253.ece|archive-url=https://web.archive.org/web/20100911083332/http://www.thehindu.com/sci-tech/article621253.ece|url-status=dead|archive-date=11 September 2010|title=ISRO successfully conducts static testing of new age rocket|work=The Hindu|date=8 September 2010 |access-date=4 October 2014}}</ref> A second static fire test for the full duration was conducted on 8 September 2010.<ref name="isro_press_release">{{cite web|url=http://www.isro.org/pressrelease/scripts/pressreleasein.aspx?Sep08_2010|title=ISRO Press Release:Successful Static Testing of L 110 Liquid Core Stage of GSLV - Mk III|access-date=17 June 2017|url-status=dead|archive-url=https://web.archive.org/web/20140202232751/http://www.isro.org/pressrelease/scripts/pressreleasein.aspx?Sep08_2010|archive-date=2 February 2014}}</ref>
+
+=== C25 cryogenic upper stage ===
+[[File:C25 Cryogenic Stage at Stage Preparation Facility.jpg|250px|thumb|C25 Stage at Stage Preparation Facility]]
+The cryogenic [[upper stage]], designated [[CE-20|C25]], is {{convert|4|m}} in diameter and {{convert|13.5|m}} long, and contains {{convert|28|MT|lb}} of propellant [[Liquid oxygen|LOX]] and [[Liquid hydrogen|LH<sub>2</sub>]], pressurized by helium stored in submerged bottles.<ref name="Space Transportation"/><ref>{{cite web |title=Cryogenic Gas Bottle Development & Realization - Role of non-destructive evaluation |url=https://www.ndt.net/article/nde-india2016/papers/A206.pdf |access-date=11 May 2021 |archive-url=https://web.archive.org/web/20210511172507/https://www.ndt.net/article/nde-india2016/papers/A206.pdf |archive-date=11 May 2021}}</ref> It is powered by a single [[CE-20]] engine, producing {{convert|200|kN|abbr=on}} of thrust. CE-20 is the first cryogenic engine developed by India which uses a [[Gas-generator cycle|gas generator]], as compared to the [[Staged combustion cycle|staged combustion]] engines used in GSLV.<ref>{{cite web|title=Why ISRO's New Engine and Mk III Rocket Are Reasons to Forget 1990 Cryogenic Scandal|url=https://thewire.in/138915/cryogenic-ce-20-isro-gslv-mk-iii/|website=TheWire|access-date=11 February 2018|archive-url=https://web.archive.org/web/20180211192523/https://thewire.in/138915/cryogenic-ce-20-isro-gslv-mk-iii/|archive-date=11 February 2018|location=Wayback Machine}}</ref> In LVM3-M3 mission, a new white coloured C25 stage was introduced which has more environmental-friendly manufacturing processes, better insulation properties and the use of lightweight materials.<ref name=":1">{{cite web|title=ISRO's C25 cryogenic stage now sports white, ditches black; What's the science behind it?|url=https://www.wionews.com/india-news/isros-c25-cryogenic-stage-now-sports-white-ditches-black-whats-the-science-behind-it-575318/amp|website=wionews|access-date=27 March 2023}}</ref> The stage also houses the [[flight computer]]s and Redundant Strap Down [[Inertial navigation system|Inertial Navigation System]] of the launch vehicle in its equipment bay. The digital control system of the launcher uses closed-loop guidance throughout the flight to ensure accurate injections of satellites into the target orbit. Communications system of the launch vehicle consists of an [[S band|S-Band]] system for telemetry downlink and a [[C band (IEEE)|C-Band]] transponder that allows for radar tracking and preliminary orbit determination are also mounted on the C25. The communications link is also used for [[range safety]] and flight termination that uses a dedicated system that is located on all stages of the vehicle and features separate avionics.<ref name="Space101" />
+
+The first static fire test of the [[CE-20|C25]] cryogenic stage was conducted on 25 January 2017 at the [[ISRO Propulsion Complex]] (IPRC) facility at Mahendragiri, Tamil Nadu. The stage fired for a duration of 50 seconds and performed nominally.<ref>{{Cite web|url=https://www.isro.gov.in/update/26-jan-2017/isro-successfully-tests-c25-cryogenic-upper-stage-of-gslv-mkiii|title=ISRO Successfully Tests C25 Cryogenic Upper Stage of GSLV MkIII|website=[[Indian Space Research Organisation]]|language=en|access-date=30 May 2018|archive-date=27 March 2018|archive-url=https://web.archive.org/web/20180327213208/https://www.isro.gov.in/update/26-jan-2017/isro-successfully-tests-c25-cryogenic-upper-stage-of-gslv-mkiii|url-status=dead}}</ref> A second static fire test for the full in-flight duration of 640 seconds was completed on 17 February 2017.<ref name="isro.gov.in">{{cite web|url=http://isro.gov.in/update/18-feb-2017/isro-successfully-tests-its-cryogenic-stage-c25-gslv-mkiii-flight-duration|title=ISRO Successfully Tests its Cryogenic Stage (C25) for GSLV MkIII for the Flight Duration|website=[[Indian Space Research Organisation]]|access-date=17 June 2017|archive-url=https://web.archive.org/web/20170609075332/http://isro.gov.in/update/18-feb-2017/isro-successfully-tests-its-cryogenic-stage-c25-gslv-mkiii-flight-duration|archive-date=9 June 2017|url-status=dead}}</ref> This test demonstrated consistency in engine performance along with its sub-systems, including the thrust chamber, gas generator, turbopumps and control components for the full duration.<ref name="isro.gov.in"/>
+
+=== Payload fairing ===
+[[File:LVM3 M2, OneWeb India-1 campaign 27.jpg|250px|thumb|Encapsulation of 36 [[Eutelsat OneWeb|OneWeb]] satellites]]
+The CFRP composite [[payload fairing]] has a diameter of {{convert|5|m}}, a height of {{convert|10.75|m}} and a payload volume of {{convert|110|m3}}.<ref name="isrolvm3" /> It is manufactured by Coimbatore-based [[Lakshmi Machine Works|LMW Advanced Technology Centre]].<ref>{{Cite news |author=<!--none-->|date=2024-04-02 |title=LMW ATC hands over payload to ISRO for GSLV MK - III |url=https://www.thehindu.com/news/cities/Coimbatore/lmw-atc-hands-over-payload-to-isro-for-gslv-mk-iii/article68020688.ece |archive-url=https://web.archive.org/web/20240403022251/https://www.thehindu.com/news/cities/Coimbatore/lmw-atc-hands-over-payload-to-isro-for-gslv-mk-iii/article68020688.ece |url-status=live |archive-date=3 April 2024 |access-date=2024-04-03 |work=The Hindu |language=en-IN |url-access=limited|issn=0971-751X}}</ref> After the first flight of the rocket with [[Crew Module Atmospheric Re-entry Experiment|CARE]] module, the payload fairing was modified to an [[ogive]] shape, and the S200 booster [[nose cone]]s and inter-tank structure were redesigned to have better aerodynamic performance.<ref name=":0">{{cite web|author1=Department of Space, Government of India|title=Outcome Budget 2016-17|url=http://isro.gov.in/sites/default/files/article-files/budget-accounts/outcomebudget2016-2017.pdf|website=isro.gov.in|publisher=Department of Space, Government of India|access-date=1 June 2017|archive-url=https://web.archive.org/web/20161126142718/http://isro.gov.in/sites/default/files/article-files/budget-accounts/outcomebudget2016-2017.pdf|archive-date=26 November 2016}}</ref> The vehicle features a large fairing with a five-meter diameter to provide sufficient space even to large satellites and spacecraft. Separation of fairing in a nominal flight scenario occurs at approximately T+253 seconds and is accomplished by a linear piston cylinder separation and [[Jettison (aviation)|jettisoning]] mechanism (zip cord) spanning the full length of PLF which is [[Pyrotechnics|pyrotechnically]] initiated. The gas pressure generated by the [[Zip-cord|zip cord]] expands a rubber below that pushes the piston and cylinder apart, pushing the payload fairing halves laterally away from the launcher. The fairing is made of aluminum alloy featuring [[Acoustics|acoustic]] absorption blankets.<ref name="Space101" />
+
+== Variants and upgrades ==
+=== Human-rating certification ===
+{{Main|Gaganyaan|CE-20}}
+
+{{Multiple image|perrow = 2|total_width=270|align=right
+|image1  = 9th Bengaluru Space Expo 2026, Bangalore International Exhibition Centre 109.jpg
+|width1  = 125px
+|caption1= Human Rated LVM3 (HLMV3) at 9th [[Bengaluru Space Expo]] 2026, [[Bangalore International Exhibition Centre|BIEC]]
+|image2  = HLVM3.svg
+|width2  = 125px
+|caption2= Representation of Human Rated LVM3
+}}
+
+The Human rated LVM3 would have the following configuration with Two HS200 strapon boosters, evolved from the S200 boosters with additional safety changes, an uprated L110 Stage with a newly developed C32 stage which is an streched variant of the C25 stage along with modifications to support a Crew Escape System.<ref name=":2">{{Cite web|url=https://www.isro.gov.in/media_isro/pdf/AnnualReport/Annual_Report_2025_26_Eng_29042026_Rev.pdf|title=Annual_Report_2025_26_Eng_29042026_Rev.pdf}}</ref>
+
+While the LVM3 is being human rated for [[Gaganyaan]] project, the rocket was always designed with potential human spaceflight applications in consideration. The maximum acceleration during ascent phase of flight was limited to [[G-force|4 Gs]] for crew comfort and a {{convert|5|m|adj=on}} diameter payload fairing was used to be able to accommodate large modules like space station segments.<ref name="HLVM3_FFH2RP">{{cite book |title=From Fishing Hamlet to Red Planet: India's Space Journey |isbn=9789351776895 |chapter=2.8 2.8 The Next-Generation Launcher: GSLV-Mk III by S. Ramakrishnan |date=15 December 2015 |publisher=HarperCollins Publishers India |quote=Taking into account the LEO payload capability of up to 10 tonnes feasible with this vehicle, the payload fairing diameter was fixed as 5 metres to accommodate large modules like a space station segment or crewed capsule. Incidentally, considering the possibility of future human space flight missions by India, the boost phase acceleration was capped at 4g, the standard human tolerance level accepted by spacefaring agencies.}}</ref>
+
+Furthermore, a number of changes to make safety-critical subsystems reliable are planned for lower operating margins, redundancy, stringent qualification requirements, revaluation, and strengthening of components.<ref name="Somanath-20210811">{{cite AV media|url=https://www.youtube.com/watch?v=L9vVVLpeVos |archive-url=https://ghostarchive.org/varchive/youtube/20211221/L9vVVLpeVos |archive-date=2021-12-21 |url-status=live|title=PRL Ka Amrut Vyakhyaan-02, 'Reaching the sky: Indian Launch Vehicles'|date=11 August 2021|people=S. Somanath|time=53:10–53:40|access-date=6 October 2021|medium=video|via=YouTube}}{{cbignore}}</ref> Avionics improvement will incorporate a Quad-redundant [[Guidance system|Navigation and Guidance Computer]] (NGC), Dual chain Telemetry & Telecommand Processor (TTCP) and an Integrated Health Monitoring System (LVHM). The launch vehicle will have the [[Vikas (rocket engine)|High Thrust Vikas]] engines (HTVE)  of L110 core stage operating at a chamber pressure of 58.5 bar instead of 62 bar. Human rated S200 (HS200) boosters will operate at chamber pressure of 55.5 bar instead of 58.8 bar and its segment joints will have three [[O-rings]] each. Electro mechanical actuators and digital stage controllers will be employed in HS200, L110 and C25 stages.<ref>{{Cite web|title=CSIR NAL Annual Report 2020-21|url=https://nal.res.in/sites/default/files/inline-files/Director%20Report%202020-21%20for%20web.pdf|url-status=live|archive-url=https://web.archive.org/web/20210804115645/https://nal.res.in/sites/default/files/inline-files/Director%20Report%202020-21%20for%20web.pdf|archive-date=4 August 2021|quote=In addition, ATF also successfully completed the acoustic qualification of the Strap on Electro Mechanical Actuator Structure for the GSLV MKIII launcher. This would help in improving reliability and also provide advantages in payload capability in comparison with the Electro Hydraulic actuators used earlier.}}</ref>
+
+=== Mating with semi-cryogenic stage ===
+{{Main|SE-2000}}
+
+[[File:Power Head Test Article (PHTA) for SCE-200.jpg|120px|left|thumb|SE-2000 Power Head Test Article]]
+The L110 core stage in the LVM3 is planned to be replaced by the SC120, a [[Liquid rocket propellant#Kerosene|kerolox]] stage powered by the [[SE-2000]] engine<ref name="New Indian Express">{{cite web|url=http://www.newindianexpress.com/cities/thiruvananthapuram/Semi-cryogenic-Engine-ISRO-Charting-a-Revised-Plan/2015/03/02/article2693939.ece|archive-url=https://web.archive.org/web/20150306173135/http://www.newindianexpress.com/cities/thiruvananthapuram/Semi-cryogenic-Engine-ISRO-Charting-a-Revised-Plan/2015/03/02/article2693939.ece|url-status=dead|archive-date=6 March 2015|title=Semi-cryogenic Engine: ISRO Charting a Revised Plan|last=Rajwi|first=Tiki|date=2 March 2015|website=New Indian Express|access-date=20 May 2018}}</ref> to increase its payload capacity to {{convert|7.5|MT|lb}} to [[geostationary transfer orbit]] (GTO).<ref name="Hindu">{{cite web|url=https://www.thehindu.com/news/cities/Thiruvananthapuram/isro-developing-heavy-lift-launch-vehicles/article7262881.ece|archive-url=https://web.archive.org/web/20180212084847/http://www.thehindu.com/news/cities/Thiruvananthapuram/isro-developing-heavy-lift-launch-vehicles/article7262881.ece|url-status=live|archive-date=12 February 2018|title=ISRO developing heavy lift launch vehicles|date=30 May 2015|website=The Hindu|url-access=limited|access-date=20 May 2018}}</ref> The SCE-200 uses kerosene instead of [[unsymmetrical dimethylhydrazine]] (UDMH) as fuel and has a thrust of around 200 tonnes. Four such engines can be clustered in a rocket without strap-on boosters to deliver up to {{convert|10|t|lb}} to GTO.<ref name="RSW SCE-200">{{Cite web|title = Ukraine to test components of a powerful Indian rocket engine|url = http://www.russianspaceweb.com/rd810.html|access-date = 20 September 2019|website = russianspaceweb.com}}</ref> The first propellant tank for the SC120 was delivered in October 2021 by [[Hindustan Aeronautics Limited|HAL]].<ref name="ET07102021">{{Cite news |date=2021-10-07 |title=HAL delivers 'heaviest' Semi-Cryogenic propellant tank to ISRO |newspaper=The Economic Times |url=https://economictimes.indiatimes.com/news/science/hal-delivers-heaviest-semi-cryogenic-propellant-tank-to-isro/articleshow/86838143.cms |access-date=2021-10-08}}</ref> By 2025, Most hardware had been developed and realised for the stage, with flight qualification trails to be held later.<ref name=":2" />
+
+The SC120 powered version of LVM3 will not be used for the crewed mission of the Gaganyaan spacecraft.<ref>{{cite news |title=The ISRO Tender Notice With Fascinating New Details of Gaganyaan |url=https://thewire.in/space/the-isro-tender-notice-with-fascinating-technical-details-of-gaganyaan |access-date=29 January 2019}}</ref><ref>{{Cite web |last=Singh |first=Surendra |date=28 January 2019 |title=GSLV Mk III: Isro eyes kerosene to boost GSLV Mk III's lifting power to 6 trillion |url=https://timesofindia.indiatimes.com/india/isro-eyes-kerosene-to-boost-gslv-mk-iiis-lifting-power-to-6-trillion/articleshow/67716433.cms |access-date=31 July 2019 |website=The Times of India |language=en}}</ref> In September 2019, in an interview by AstrotalkUK, [[S. Somanath]], director of [[Vikram Sarabhai Space Centre]] claimed that the SE-2000 engine was ready to begin testing. As per an agreement between India and Ukraine signed in 2005, Ukraine was expected to test components of the SE-2000 engine, so an upgraded version of the LVM3 was not expected before 2022.<ref name="AstrotalkUK">{{Cite web |date=October 24, 2019 |title=Episode 90 – An update on ISRO's activities with S Somanath and R Umamaheshwaran |url=https://astrotalkuk.org/episode-90-an-update-on-isros-activities-with-s-somanath-and-r-umamaheshwaran/ |archive-url=https://web.archive.org/web/20191029030030/https://astrotalkuk.org/episode-90-an-update-on-isros-activities-with-s-somanath-and-r-umamaheshwaran/ |archive-date=2019-10-29 |access-date=October 30, 2019 |publisher=AstrotalkUK}}</ref> The SE-2000 engine is reported to be based on the Ukrainian [[RD-810]], which is itself proposed for use on the [[Mayak (rocket family)|Mayak]] family of launch vehicles.<ref>{{Cite news|title = ISRO moves on, gears up to test semi-cryogenic engine in Ukraine|url = https://www.thehindubusinessline.com/news/science/isro-moves-on-gears-up-to-test-semi-cryogenic-engine-in-ukraine/article29451601.ece|date = 19 September 2019|access-date = 20 September 2019|newspaper = [[The Hindu]]}}</ref>
+
+In 2025, Russia has also offered to integrate the [[RD-191|RD-191M]] engine on future variants of the LVM3.<ref>{{Cite web |title=MSN |url=https://www.msn.com/en-in/news/india/7-ton-upgrade-why-the-rd-191m-deal-set-for-putin-s-india-trip-will-revolutionise-chandrayaan-missions/ar-AA1RFWZT?ocid=msedgntp&pc=U531&cvid=1c460413de414b80a33ba8b6df0bd976&ei=89 |access-date=2025-12-04 |website=www.msn.com}}</ref> This procurement is expected to replace the L110 stage on the LVM3 rocket prior to the induction of the SCE-200 in the future iterations.<ref>{{Cite web |last=MP |first=Sidharth |date=1 May 2026 |title=Indian officials held talks in Russia for rocket engine purchase |url=https://www.wionews.com/india-news/indian-officials-held-talks-in-russia-for-rocket-engine-purchase-1777615750003 |access-date=2026-05-02 |website=Wion |language=en}}</ref>
+
+=== Induction of upgraded cryogenic stage ===
+The C25 stage with nearly {{cvt|25|t|lb}} propellant load will be replaced by the C32, with a higher propellant load of {{cvt|32|t|lb}}. The C32 stage will be re-startable and with uprated CE-20 engine.<ref name="RS_Rprt_362">{{cite web |title=Report No. 362, Demands for Grants (2022-2023) of the Department of Space (Demand No. 95) |url=https://rajyasabha.nic.in/rsnew/Committee_site/Committee_File/ReportFile/19/165/362_2022_3_14.pdf |access-date=10 November 2022 |archive-url=https://web.archive.org/web/20220324113426/https://rajyasabha.nic.in/rsnew/Committee_site/Committee_File/ReportFile/19/165/362_2022_3_14.pdf |archive-date=24 March 2022 |page=14}}</ref> Total mass of avionics will be brought down by using miniaturised components.<ref name="TH210917">{{Cite news|date=2021-09-17|title=ISRO working on reusable GSLV Mk-III launch vehicle|url=https://www.thehindu.com/news/national/tamil-nadu/isro-working-on-reusable-gslv-mk-iii-launch-vehicle/article36507027.ece|archive-url=https://web.archive.org/web/20210916201614/https://www.thehindu.com/news/national/tamil-nadu/isro-working-on-reusable-gslv-mk-iii-launch-vehicle/article36507027.ece|url-status=live|archive-date=16 September 2021|newspaper=The Hindu|location=Chennai|url-access=limited|access-date=2021-09-18}}</ref> On 30 November 2020, [[Hindustan Aeronautics Limited]] delivered an aluminium alloy-based cryogenic tank to ISRO. The tank has a capacity of {{cvt|5755|kg}} of fuel, and a volume of {{cvt|89|m³}}.<ref>{{Cite news|title=HAL delivers biggest ever cryogenic propellant tank to ISRO|url=https://www.financialexpress.com/lifestyle/science/hal-delivers-biggest-ever-cryogenic-propellant-tank-to-isro/2140086/|newspaper=[[The Financial Express (India)|The Financial Express]]|date=2020-11-30|access-date=2020-12-01}}</ref><ref>{{cite web |title=HAL Delivers Biggest Ever Cryogenic Propellant Tank to ISRO |url=https://hal-india.co.in/HAL%20Delivers%20Bi/ND__324 |access-date=5 October 2021}}</ref>
+
+On 9 November 2022, [[CE-20]] cryogenic engine of upper stage was tested with an uprated thrust regime of 21.8 tonnes in November 2022. Along a suitable stage with additional propellant loading this could increase payload capacity of LVM3 to GTO by up to {{cvt|450|kg}}.<ref name=":6">{{Cite web |date=2022-11-09 |title=Successful CE20 uprated Engine Hot Test with 21.8 T vacuum thrust |url=https://www.isro.gov.in/LVM3_CE20_uprated_Engine_Hot_Test.html |archive-url=https://web.archive.org/web/20221110133035/https://www.isro.gov.in/LVM3_CE20_uprated_Engine_Hot_Test.html |archive-date=2022-11-10 |access-date=2022-11-10 |work=Indian Space Research Organisation}}</ref> On 23 December 2022, CE-20 engine E9 was hot tested for a duration of 650 seconds. For the first 40 seconds of the test, the engine was operated at 20.2 tonne thrust level, after this engine was operated at 20 tonne off-nominal zones and then for 435 seconds it was operated at 22.2 tonne thrust level. With this test, the 'E9' engine has been qualified for induction in flight.<ref>{{Cite web |title=Successful CE-20 Engine Hot Test with 20t off-nominal & 22.2t vacuum thrust |url=https://www.isro.gov.in/suceessful-ce-engine-hot-test.html |access-date=2022-12-24 |website=www.isro.gov.in |archive-date=24 December 2022 |archive-url=https://web.archive.org/web/20221224091931/https://www.isro.gov.in/suceessful-ce-engine-hot-test.html |url-status=dead }}</ref> It is hoped that after introduction of this stage, GTO payload capacity can be raised to 6 tonnes.<ref>{{Cite news |last=Mohandas |first=Pradeep |date=2024-07-13 |title=ISRO has a problem: too many rockets, too few satellites to launch {{!}} Analysis |url=https://www.thehindu.com/sci-tech/science/isro-has-a-problem-too-many-rockets-too-few-satellites-to-launch-analysis/article68399333.ece |archive-url=https://web.archive.org/web/20240713061705/https://www.thehindu.com/sci-tech/science/isro-has-a-problem-too-many-rockets-too-few-satellites-to-launch-analysis/article68399333.ece |url-status=live |archive-date=13 July 2024 |access-date=2024-07-20 |work=The Hindu |language=en-IN |url-access=limited |issn=0971-751X}}</ref>
+
+On 10 March 2026, ISRO tested a sea level hot test of the CE-20 engine at 22 tonnes using nozzle protection system and multi-element igniter. Test was successful and lasted 165 seconds. Previous tests were conducted at 19 tonnes. This engine in particular has undergone record number of hot tests (20) successfully. It has also demonstrated several key technologies at 20 & 22 tonne thrust, including the [[Gaganyaan]] mission.<ref>{{Cite web |title=ISRO conducts sea level test of cryogenic engine at 22 tonne thrust level with full area nozzle |url=https://www.isro.gov.in/ISRO_conducts_sea_level.html |access-date=2026-04-02 |website=www.isro.gov.in}}</ref> Another CE-20 test was also done on engine E18 for use in the upgraded C32 stage in July 2026.<ref>{{Cite web |title=ISRO conducts Flight Acceptance Test of Cryogenic Engine successfully for next LVM3 mission |url=https://www.isro.gov.in/ISRO_conducts_Flight_Acceptance_Test_of_Cryogenic_Engine.html |access-date=2026-07-08 |website=www.isro.gov.in}}</ref>
+
+On 9 September 2026, ISRO conducted flight acceptance hot test of cryogenic engine for the seventh launch M7. The CE20 engine was tested at 22 tonne thrust level.<ref>{{Cite web |title=Successful Hot Test of CE20 Cryogenic Engine for LVM3 M7 Mission |url=https://www.isro.gov.in/Successful_Hot_Test_of_CE20_Cryogenic.html |access-date=2026-09-10 |website=www.isro.gov.in}}</ref>  
+
+== Launch statistics ==
+{{Transcluded section|source=List of LVM3 launches|part=Statistics}}
+{{#lst:List of LVM3 launches|Statistics}}
+
+== Gallery ==
+{{Transcluded section|source=List of LVM3 launches|part=Gallery }}
+{{#lst:List of LVM3 launches|Gallery}}
+
+== See also ==
+{{Portal|India|Rocketry|Spaceflight}}
+*{{annotated link|Polar Satellite Launch Vehicle|PSLV}}
+*{{annotated link|Geosynchronous Satellite Launch Vehicle|GSLV}}
+*{{annotated link|Small Satellite Launch Vehicle|SSLV}}
+*{{annotated link|Next Generation Launch Vehicle|NGLV}}
+*{{annotated link|Gaganyaan}}
+*[[Launch vehicles of ISRO]]
+*[[List of Indian satellites]]
+*[[List of LVM3 launches]]
+*[[Comparison of orbital launch systems]]
+*[[Comparison of orbital launchers families]]
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category|Launch Vehicle Mark III}}
+*[https://web.archive.org/web/20081218080432/http://www.bharat-rakshak.com/SPACE/space-launchers-gslv.html#gslvmk3 Bharat-Rakshak GSLV-III information]
+*[https://web.archive.org/web/20080917045256/http://www.newscientist.com/special/india/mg18524871.000 New Scientist article including GSLV-III diagram]
+
+{{Expendable launch systems}}
+{{Indian space programme}}
+
+{{DEFAULTSORT:GSLV Mk III}}
+[[Category:Launch Vehicle Mark-3| ]]
+[[Category:Satish Dhawan Space Centre]]
+[[Category:ISRO space launch vehicles]]
+[[Category:Expendable space launch systems]]
+[[Category:Vehicles introduced in 2014]]

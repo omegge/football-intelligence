@@ -1,0 +1,693 @@
+{{Short description|Chinese heavy lift rocket}}
+{{Use British English|date=May 2020}}
+{{Use dmy dates|date=February 2021}}
+{{Infobox rocket
+|name           = Long March 5
+|image          = Launching_Tianhe_Core_Module.jpg
+|caption        =A Long March 5B launches the [[Tianhe core module|''Tianhe'' core module]] of [[Tiangong space station|''Tiangong'' space station]], [[Wenchang Space Launch Site]], 2021
+|function       = [[Heavy-lift launch vehicle]]
+|manufacturer   = [[China Academy of Launch Vehicle Technology|CALT]]
+|country-origin = [[China]]
+| cpl            = ~US$160 million<ref>{{Cite web|url = https://arstechnica.com/space/2023/12/a-top-secret-chinese-spy-satellite-just-launched-on-a-super-sized-rocket/|title = A top-secret Chinese spy satellite just launched on a supersized rocket|date = 16 December 2023|access-date = 16 December 2023|archive-date = 16 December 2023|archive-url = https://web.archive.org/web/20231216105414/https://arstechnica.com/space/2023/12/a-top-secret-chinese-spy-satellite-just-launched-on-a-super-sized-rocket/|url-status = live}}</ref><ref>{{ cite web |title= weibo|url=https://weibo.com/7566726783/4923001013276133}}</ref>
+|height         = {{idp|
+*{{cvt|56.97|m}} (standard)
+*{{cvt|63.2|m}} (extended fairing)
+}}
+|diameter       = {{cvt|5|m}}
+|mass           = {{cvt|851800|kg}}
+|stages         = 2
+
+{{Infobox rocket/payload
+  |location     = [[Low Earth orbit|LEO]]
+  |altitude     = {{cvt|200|x|400|km}}
+  |Inclination  = 42°
+  |kilos        = {{cvt|25000|kg}}<ref name=":1">{{cite web|last1=Mu|first1=Xuequan|title=China's largest carrier rocket Long March-5 makes new flight|url=http://www.xinhuanet.com/english/2019-12/27/c_138662139.htm|website=Xinhua|access-date=7 May 2020|archive-date=9 August 2020|archive-url=https://web.archive.org/web/20200809052829/http://www.xinhuanet.com/english/2019-12/27/c_138662139.htm|url-status=dead}}</ref><ref name=":2">{{cite web|last1=Lifang|title=China to launch Long March-5B rocket in 2019|url=http://www.xinhuanet.com/english/2018-03/05/c_137017712.htm|website=Xinhua|access-date=7 May 2020|archive-date=22 May 2020|archive-url=https://web.archive.org/web/20200522023522/http://www.xinhuanet.com/english/2018-03/05/c_137017712.htm|url-status=live}}</ref>
+  }}
+
+{{Infobox rocket/payload
+  |location     = [[Geostationary transfer orbit|GTO]]
+  |kilos        = {{cvt|14000|kg}}<ref name=":1" /><ref name=":2" />
+  }}
+
+{{Infobox rocket/payload
+  |location     = [[Trans-lunar injection|TLI]]
+  |kilos        = {{cvt|8800|-|9400|kg}}
+  }}
+
+{{Infobox rocket/payload
+  |location     = [[Geostationary orbit|GEO]]
+  |kilos        = {{cvt|5100|kg}}
+  }}
+
+{{Infobox rocket/payload
+  |location     = [[Sun-synchronous orbit|SSO]]
+  |altitude     = {{cvt|700|km}}
+  |kilos        = {{cvt|15000|kg}}
+  }}
+
+{{Infobox rocket/payload
+  |location     = [[Sun-synchronous orbit|SSO]]
+  |altitude     = {{cvt|2000|km}}
+  |kilos        = {{cvt|6700|kg}}
+  }}
+
+{{Infobox rocket/payload
+  |location     = [[Medium Earth orbit|MEO]]
+  |kilos        = {{cvt|13000|kg}}
+  }}
+
+{{Infobox rocket/payload
+  |location     = [[trans-Mars injection|TMI]]
+  |kilos        = {{cvt|6000|kg}}
+  }}
+
+|family         = [[Long March (rocket family)|Long March]]
+|comparable     = {{flatlist|
+* [[Delta IV]]
+* [[Falcon 9]]
+* [[Proton-M]]
+* [[Angara A5]]
+* [[Ariane 64]]
+  }}
+
+|status         = Active
+|sites          = [[Wenchang Space Launch Site|Wenchang]], LC-1
+|launches       = {{flatlist|18
+* CZ-5: 11
+* CZ-5B: 7
+}}
+
+|success        = {{flatlist|17
+* CZ-5: 10
+* CZ-5B: 7
+}}
+
+|fail           = {{flatlist|1 (CZ-5)
+}}
+
+|partial        = <!--total number of launches resulting in partial failure (e.g. incorrect orbit but still usable), optional-->
+|other_outcome  = <!--number of launches with unknown outcomes (or in progress), optional-->
+|landings       = <!--total number of landings, optional-->
+|first          = {{plainlist|
+* CZ-5: 3 November 2016<ref name=nsf-20161103>{{cite web|url=https://www.nasaspaceflight.com/2016/11/china-long-march-5-maiden-launch/|title=China conducts Long March 5 maiden launch|website=NASASpaceflight|date=3 November 2016|access-date=12 February 2021|first=Rui C.|last=Barbosa|archive-date=4 November 2016|archive-url=https://web.archive.org/web/20161104164515/https://www.nasaspaceflight.com/2016/11/china-long-march-5-maiden-launch/|url-status=live}}</ref>
+* CZ-5B: 5 May 2020<ref name="LM5rtf"/>
+}}
+|last           = {{plainlist|
+* CZ-5: 11 June 2026 (''most recent'')
+* CZ-5B: 13 August 2025 (''most recent'')
+}}
+|only           = <!--launch date if only one was launched, optional-->
+|payloads       = {{flatlist|
+* [[Mengzhou (spacecraft)|Mengzhou]]
+* [[Chinese Lunar Exploration Program|Chang'e&nbsp;Project]]
+* [[Tiangong space station|''Tiangong'']]&nbsp;modules
+* [[Guowang|Hulianwang]]
+}}
+{{Infobox rocket/stage
+  |type         = booster
+  |diff         = 
+  |name         = CZ-5-300<ref name=Raketen>{{cite book|last=Reich|first=Eugen|title=Raketen: Die Internationale Enzyklopädie|url=https://www.amazon.com/s?k=9783613042605|year=2020|publisher=Motorbuch Verlag|isbn=978-3-613-04260-5|page=37|access-date=}}</ref>
+  |number       = 4
+  |length       = {{cvt|27.6|m}}
+  |diameter     = {{cvt|3.35|m}}
+  |empty        = {{cvt|13800|kg}}
+  |gross        = {{cvt|156600|kg}}
+  |propmass     = 
+  |engines      = 2 × [[YF-100]]
+  |thrust       = '''Sea level:''' {{cvt|2400|kN}}<br />'''Vacuum:''' {{cvt|2680|kN}}
+  |total        = {{cvt|9600|kN}}
+  |SI           = '''Sea level:''' {{cvt|300|isp}}<br />'''Vacuum:''' {{cvt|335.1|isp}}
+  |burntime     = 173 seconds
+  |fuel         = [[LOX]] / [[RP-1]]
+  }}
+
+{{Infobox rocket/stage
+  |type        = stage
+  |diff        = 
+  |stageno     = First
+  |name        = CZ-5-500<ref name=Raketen/>
+  |length      = {{cvt|33.16|m}}
+  |diameter    = {{cvt|5|m}}
+  |empty       = 
+  |gross       = {{cvt|186900|kg}}
+  |propmass    = {{cvt|165300|kg}}
+  |engines     = 2 × [[YF-77]]
+  |thrust      = '''Sea level:''' {{cvt|1036|kN}}<br />'''Vacuum:''' {{cvt|1400|kN}}
+  |total       = 
+  |SI          = '''Sea level:''' {{cvt|316.7|isp}}<br />'''Vacuum:''' {{cvt|428|isp}}
+  |burntime    = 492 seconds
+  |fuel        = [[LOX]] / [[Liquid hydrogen|LH<sub>2</sub>]]
+  }}
+
+{{Infobox rocket/stage
+  |type        = stage
+  |diff        = CZ-5
+  |stageno     = Second
+  |name        = CZ-5-HO<ref name=Raketen/>
+  |length      = {{cvt|11.54|m}}
+  |diameter    = {{cvt|5|m}}
+  |empty       = {{cvt|5100|kg}}
+  |gross       = {{cvt|36000|kg}}
+  |propmass    = {{cvt|29100|kg}}
+  |engines     = 2 × [[YF-75D]]
+  |thrust      = {{cvt|176.72|kN}}
+  |total       = 
+  |SI          = {{cvt|442.6|isp}}
+  |burntime    = 700 seconds
+  |fuel        = [[LOX]] / [[Liquid hydrogen|LH<sub>2</sub>]]
+  }}
+
+{{Infobox rocket/stage
+  |type        = stage
+  |stageno     = Third
+  |name        = [[Yuanzheng|YZ-2]] (Optional)
+  |length      = 
+  |diameter    = {{cvt|3.8|m}}
+  |empty       = 
+  |gross       = 
+  |propmass    = <!-- propellant mass carried by a single stage in kilograms, use {{cvt|PROPMASS|kg}}, optional -->
+  |engines     = 2 × [[YF-50D]]
+  |thrust      = {{cvt|13|kN}}
+  |total       = {{cvt|13|kN}}
+  |SI          = {{cvt|316|isp}}
+  |burntime    = 1,105 seconds
+  |fuel        = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Unsymmetrical dimethylhydrazine|UDMH]]
+  }}
+}}
+
+'''Long March 5''' ('''LM-5'''; {{lang-zh|s=长征五号 |p=Chángzhēng wǔ hào}}) or '''Changzheng 5''' ('''CZ-5'''), also known by its nickname "'''''Pang-Wu'''''" (胖五, "''Fat-Five''"),<ref>{{Cite web|last=澎湃新闻记者|first=张静-王心馨|date=2019-12-27|title="胖五"到底有多牛？一图了解|url=https://news.sina.cn/2019-12-27/detail-iihnzahk0430570.d.html|access-date=2021-07-29|website=news.sina.cn|quote=时隔两年，“胖五”再出征，剑指苍穹！冲破云霄后，这枚采用超过200项核心关键新技术、新技术比例几乎达100%的火箭，未来将承担载人空间站、嫦娥五号月球探测器、火星探测器等一系列我国重大航天发射任务。|archive-date=29 July 2021|archive-url=https://web.archive.org/web/20210729091701/https://news.sina.cn/2019-12-27/detail-iihnzahk0430570.d.html|url-status=live}}</ref> is a Chinese [[heavy-lift launch vehicle]] developed by the [[China Academy of Launch Vehicle Technology]] (CALT). The most powerful Chinese rocket and [[Long March (rocket family)|Long March rocket]] ever built,<ref name="Article-2022-09-01">{{Cite web |title=In-Space Eavesdropping? – China’s Shijian-17 completes High-Altitude Link-Up – Long March 5 – Maiden Launch {{!}} Spaceflight101 |url=https://spaceflight101.com/cz-5-maiden-flight/shijian-17-rendezvous-with-chinasat-5a/ |archive-url=https://web.archive.org/web/20220901025659/https://spaceflight101.com/cz-5-maiden-flight/shijian-17-rendezvous-with-chinasat-5a/ |archive-date=2022-09-01 |access-date=2026-04-09 |website=spaceflight101.com |language=en-US}}</ref> it is also the [[Comparison of orbital launch systems|most powerful orbital launch vehicle]] operating outside of the United States. First launched in 2016, CZ-5 has carried cornerstones of the [[Chinese space program]]: all three modules of the [[Tiangong space station|''Tiangong'' space station]], [[Chinese Lunar Exploration Program#Phase III (robotic): Sample-return|two Moon sample returns]], and [[Tianwen-1|one Mars mission]]. 
+
+There are two CZ-5 variants: '''CZ-5''' and '''CZ-5B'''. The maximum payload capacities are approximately {{cvt|25000|kg}} to [[low Earth orbit]]<ref name="sd20090304">{{cite news|title=Long March 5 Will Have World's Second Largest Carrying Capacity|url=https://www.spacedaily.com/reports/Long_March_5_Will_Have_World_Second_Largest_Carrying_Capacity_999.html|work=Space Daily|date=4 March 2009|agency=Xinhua|access-date=12 February 2021|archive-date=18 January 2021|archive-url=https://web.archive.org/web/20210118072607/https://www.spacedaily.com/reports/Long_March_5_Will_Have_World_Second_Largest_Carrying_Capacity_999.html|url-status=live}}</ref> (for CZ-5B) and approximately {{cvt|14000|kg}} to [[geostationary transfer orbit]] (for CZ-5).<ref name=sdc20120730/><ref name="national_report_16-18" /> This makes the CZ-5B the world's [[Comparison of orbital launch systems|fifth most powerful orbital launch vehicle]] by payload to LEO and the CZ-5 the second most powerful by payload to GTO,<ref>{{cite web|last1=Mosher|first1=Dave|title=China's wildly ambitious future in space just got a big boost with the successful launch of its new heavy-lift rocket|url=https://www.businessinsider.com/china-long-march-5-test-launch-success-moon-mars-missions-2019-12|website=Business Insider|access-date=7 May 2020|date=27 December 2019|url-access=subscription|archive-date=11 February 2020|archive-url=https://web.archive.org/web/20200211023725/https://www.businessinsider.com/china-long-march-5-test-launch-success-moon-mars-missions-2019-12|url-status=live}}</ref> comparable to the US [[Vulcan Centaur]], [[European Space Agency|ESA]] [[Ariane 6]], and Russian [[Angara A5]]. The [[hydrolox]] core stage uses two [[YF-77]] engines, while its four [[kerolox]] [[Booster (rocketry)|boosters]] each use two [[YF-100]] engines, ultimately derived from the Soviet [[RD-120]]. The hydrolox second stage uses two [[YF-75D]] engines. The [[Yuanzheng#Versions|''Yuanzheng''-2]] third stage, only used on the CZ-5 variant, is powered by two hypergolic [[YF-50D]] engines. 
+
+{{As of|2026|April}}, Long March 5 variants have launched 17 times, with 16 successes, all from the southernmost [[Wenchang Space Launch Site]]. Ten have been on the CZ-5 and seven on the CZ-5B. The first CZ-5 launched on in November 2016. Following a core stage failure on its second launch in June 2017, it underwent a 28-month launch hiatus, before resuming successful flights. The CZ-5B first launched in 2020.<ref name="LM5rtf" />
+
+The CZ-5 has launched large [[Space probe|space probes]]: the [[Tianwen-1|''Tianwen''-1]], China's first [[Mars orbiter]], [[Mars landing|lander]], and [[Mars rover|rover]], as well as [[Chang'e 5|''Chang'e'' 5]] and [[Chang'e 6|''Chang'e'' 6]], China's first Moon [[Sample-return mission|sample return]] missions. CZ-5 has also launched [[military satellites]] of the geostationary ''[[Shijian]]'' and ''[[Tongxin Jishu Shiyan]]'' programs, and low Earth ''[[Yaogan]]'' program. The CZ-5B variant, lacking the ''Yuanzheng''-2 upper stage, has launched larger [[low Earth orbit]] payloads: all modules of ''Tiangong'': [[Tianhe core module|''Tianhe'']], [[Wentian module|''Wentian'']], and [[Mengtian module|''Mengtian'']], in 2021 and 2022, an uncrewed prototype of the [[Mengzhou (spacecraft)|''Mengzhou'']] lunar crew module, in 2020, and 10-satellite [[polar orbit]] clusters of the ''[[Guowang]]'' [[satellite internet constellation]], since 2024.<ref>{{cite web|last1=Foust|first1=Jeff|title=Long March 5 launch fails|url=https://spacenews.com/long-march-5-launch-fails/|work=SpaceNews|access-date=12 February 2021|date=2 July 2017|archive-date=7 September 2023|archive-url=https://web.archive.org/web/20230907231311/https://spacenews.com/long-march-5-launch-fails/|url-status=live}}</ref><ref name=":1" />
+
+The CZ-5 is planned to launch the 2026 [[Chang'e 7|''Chang'e'' 7]] and 2029 [[Chang'e 8|''Chang'e'' 8]] Moon missions carrying orbiters, landers, and rovers, the 2028 dual-launch [[Tianwen-3|''Tianwen''-3]] [[Mars sample-return mission|Mars sample return]] and 2029 [[Tianwen-4|''Tianwen''-4]] [[Exploration of Jupiter|Jupiter orbiter]] and [[Exploration of Uranus#Proposed missions|Uranus flyby]] mission, and potentially the [[Shensuo (spacecraft)|''Shensuo'']] [[Interstellar probe|heliosphere probes]]. The CZ-5B is expected to launch the ''[[Xuntian]]'' [[space telescope]] to co-orbit with ''Tiangong'' in late 2026.
+
+==History==
+[[File:CZ-5 vs CZ-5B rendering.jpg|thumb|left|alt=Rendering of Long March 5 and 5B|Rendering of Long March 5 and 5B]]
+=== Proposal and development ===
+Since 2010, Long March launches (all versions) have made up 15–25% of the global launch totals. Growing domestic demand for launch services has also allowed China's state launch provider to maintain a healthy manifest. Additionally, China had been able to secure some international launch contracts by offering package deals that [[Product bundling|bundle]] launch vehicles with Chinese satellites, thereby circumventing the effects of U.S. embargo.<ref>{{cite news|last1=Henry|first1=Caleb|title=Back-to-back commercial satellite wins leave China Great Wall hungry for more|url=https://spacenews.com/back-to-back-commercial-satellite-wins-leave-china-great-wall-hungry-for-more/|publisher=SpaceNews|date=August 22, 2017}}</ref>
+
+China's main objective for initiating the new CZ-5 program in 2007 was in anticipation of its future requirement for larger [[Low Earth orbit|LEO]] and [[Geostationary transfer orbit|GTO]] payload capacities during the next 20–30 years period. Formal approval of the Long March 5 program occurred in 2007 following two decades of feasibility studies when funding was finally granted by the Chinese government. At the time, the new rocket was expected to be manufactured at a facility in [[Tianjin]], a coastal city near [[Beijing]],<ref name=sd20090304/> while launch was expected to occur at the new [[Wenchang Space Launch Site]] in the southernmost island province of [[Hainan]].<ref name=sd20090304/>
+
+In July 2012, a new {{nowrap|1200 kN}} thrust [[Liquid oxygen|LOX]]/[[kerosene]] engine to be used on the Long March 5 boosters was test-fired by China.<ref name="sdc20120730">{{cite web|url=http://www.space.com/16814-china-engine-test-long-march-5-rocket.html|title=China Tests Powerful Rocket Engine for New Booster|publisher=Space.com|date=30 July 2012|access-date=6 May 2021|archive-date=6 November 2016|archive-url=https://web.archive.org/web/20161106214553/http://www.space.com/16814-china-engine-test-long-march-5-rocket.html|url-status=live}}</ref><ref name="sdc20130715">Additional engine test-firings took place in July 2013.{{cite web|url=https://www.space.com/21957-china-rocket-engine-test-space-station.html|title=China Long March 5 Rocket Engine Test|publisher=Space.com|first1=Leonard|last1=David|date=15 July 2013|quote=''Chinese Rocket Engine Test a Big Step for Space Station Project''|access-date=6 May 2021|archive-date=25 November 2020|archive-url=https://web.archive.org/web/20201125202542/https://www.space.com/21957-china-rocket-engine-test-space-station.html|url-status=live}}</ref>
+
+The first photos of a CZ-5, undergoing tests, were released in March 2015.<ref>{{cite web|url=http://errymath.blogspot.com/2015/03/first-released-picture-of-long-march-5.html|title=First released picture of Long March 5 (CZ-5) Heavy Rocket|author=Errymath|access-date=8 February 2016|archive-date=4 March 2016|archive-url=https://web.archive.org/web/20160304223856/http://errymath.blogspot.com/2015/03/first-released-picture-of-long-march-5.html|url-status=live}}</ref>
+
+The first production CZ-5 was shipped from the port of [[Tianjin]] in North China to [[Wenchang Space Launch Site]] on [[Hainan]] Island on 20 September 2015 for launch rehearsals.<ref>{{cite news|url=http://news.xinhuanet.com/english/2015-09/20/c_134642723.htm|archive-url=https://web.archive.org/web/20151203165712/http://news.xinhuanet.com/english/2015-09/20/c_134642723.htm|title=China to rehearse new carrier rocket for lunar mission|url-status=dead|date=2015-09-20|archive-date=2015-12-03|work=[[Xinhua News Agency]]}}</ref>
+
+The maiden flight of the CZ-5 was initially scheduled for 2014, but this subsequently slipped to 2016.<ref name="sfn160930">[http://spaceflightnow.com/launch-schedule/ spaceflightnow] {{webarchive |url=https://web.archive.org/web/20161224185459/http://spaceflightnow.com/launch-schedule/|date=24 December 2016}}, accessed 30 September 2016</ref>
+
+The final production and testing of the first CZ-5 rocket to be launched into orbit were completed at its Tianjin manufacturing facility on or about 16 August 2016 and the various segments of the rocket were shipped to the launch center on Hainan island shortly thereafter.<ref>{{cite web|url=http://www.airforceworld.com/a/20160819/3187.html|title=Chinese Long March 5 rocket ready to launch |publisher=AirForceWorld.com|date=17 August 2015|access-date=24 August 2016|archive-url=https://web.archive.org/web/20161010063115/http://www.airforceworld.com/a/20160819/3187.html|archive-date=10 October 2016 |url-status=dead}}</ref>
+
+=== Early flights ===
+The launch was planned to take place at around 10:00 [[UTC]] on 3 November 2016, but several issues, involving an oxygen vent and chilling of the engines, were detected during the preparation, causing a delay of nearly three hours. The final countdown was interrupted three times due to problems with the flight control computer and the tracking software.<ref>{{cite web|author=罪恶大天使|url=https://www.weibo.com/ttarticle/p/show?id=2309404038022592094692|title=长征五号首飞纪实|trans-title=The first flight of the Long March 5|website=weibo.com|date=4 November 2016|access-date=8 February 2019|language=zh|archive-date=30 March 2019|archive-url=https://web.archive.org/web/20190330010930/https://www.weibo.com/ttarticle/p/show%3Fid%3D2309404038022592094692|url-status=live}}</ref> The rocket finally launched at 12:43 [[UTC]].<ref>{{cite web|url=https://spaceflightnow.com/2016/11/03/china-launches-long-march-5-one-of-the-worlds-most-powerful-rockets/|title=China launches Long March 5, one of the world's most powerful rockets|publisher=Spaceflight Now|date=3 November 2016|access-date=6 May 2021|archive-date=30 April 2021|archive-url=https://web.archive.org/web/20210430005235/https://spaceflightnow.com/2016/11/03/china-launches-long-march-5-one-of-the-worlds-most-powerful-rockets/|url-status=live}}</ref>
+
+The second launch on 2 July 2017 experienced an anomaly shortly after launch and was switched to an alternate, gentler trajectory. However, it was declared a failure 45 minutes into the flight.<ref>{{cite web|url=https://edition.cnn.com/2017/07/02/asia/china-rocket-launch/index.html|title=Chinese rocket launch fails after liftoff|date=3 July 2017|publisher=CNN|access-date=6 May 2021|archive-date=27 April 2021|archive-url=https://web.archive.org/web/20210427163034/https://edition.cnn.com/2017/07/02/asia/china-rocket-launch/index.html|url-status=live}}</ref><ref>{{cite news|url=https://www.nasaspaceflight.com/2017/07/long-march-5-lofts-shijian-18/|title=Long March 5 suffers failure with Shijian-18 launch|date=2 July 2017|publisher=NASASpaceFlight|first=Rui C.|last=Barbosa|access-date=4 September 2018|archive-date=11 November 2017|archive-url=https://web.archive.org/web/20171111161126/https://www.nasaspaceflight.com/2017/07/long-march-5-lofts-shijian-18/|url-status=live}}</ref> Investigations revealed the source of the second flight's failure to be located in one of the core stage's [[YF-77]] engines (specifically, in the oxidizer's turbo-pump).<ref name="LM5rtf" />
+
+The Y3 mission of the Long March 5 program was launched on 27 December 2019, at about 12:45 UTC from the [[Wenchang Space Launch Site]] in [[Hainan]], [[China]]. CASC declared the mission a success within an hour of launch, after the [[Shijian|Shijian-20]] communications satellite was placed in [[geostationary transfer orbit]], thus marking the Long March 5 program's return to flight.<ref name=LM5rtf>{{Cite news|url=https://spacenews.com/successful-long-march-5-launch-opens-way-for-chinas-major-space-plans/|title=Successful Long March 5 launch opens way for China's major space plans|website=spacenews.com|first=Andrew|last=Jones|access-date=2019-12-27|archive-date=6 May 2021|archive-url=https://web.archive.org/web/20210506222255/https://spacenews.com/successful-long-march-5-launch-opens-way-for-chinas-major-space-plans/|url-status=live}}</ref>
+
+=== Introduction of Long March 5B ===
+The fourth flight of the Long March 5 program also marked the debut of the CZ-5B variant. This variant retains the base Long March 5's core stage and its four strap-on boosters; however, the CZ-5's second stage (with 2 YF-75D engines) has been removed from the CZ-5B. This variant is used to launch heavy [[low Earth orbit]] payloads such as components of the [[Tiangong space station]]. The 5B variant may also be considered for launching satellite constellations in the future using the [[Yuanzheng]] upper stage.<ref>{{cite tweet|title=Deputy designer of Long March 5B says CZ5B is not only for launches of Tiangong modules, but also launches of constellation sats in future with Yuanzheng upper stage. That would be a lot and I'm curious how the core stage will be dealt with, hopefully they won't enter orbit. |url=https://twitter.com/CNSpaceflight/status/1584959475265703937|number=1584959475265703937|user=CNSpaceflight|access-date=November 20, 2022}}</ref>
+
+The first flight of the 5B variant ("Y1 mission", [[:zh:长征五号B首飞]]) carried an uncrewed prototype of [[Chinese next-generation crewed spacecraft|China's future deep space crewed spacecraft]], and, as a [[secondary payload]], the ''Flexible Inflatable Cargo Re-entry Vehicle''. The Y1 mission was launched on 5 May 2020, at 10:00 UTC from the [[Wenchang Space Launch Site]] in [[Hainan|Hainan Island]]. CASC declared the launch a success after the payloads were placed in low Earth orbit.<ref name="LM5B1">{{cite web|url=https://spaceflightnow.com/2020/05/05/chinas-first-long-march-5b-rocket-launches-on-crew-capsule-test-flight/|title=China's first Long March 5B rocket launches on crew capsule test flight|work=Spaceflight Now|date=5 May 2020|access-date=12 February 2021|first=Stephen|last=Clark|archive-date=15 January 2021|archive-url=https://web.archive.org/web/20210115184708/https://spaceflightnow.com/2020/05/05/chinas-first-long-march-5b-rocket-launches-on-crew-capsule-test-flight/|url-status=live}}</ref><ref name=LM5BY1>{{cite web|last=Clark|first=Stephen|url=https://spaceflightnow.com/2020/01/24/prototypes-for-new-chinese-crew-capsule-and-space-station-arrive-at-launch-site//|title=Prototypes for new Chinese crew capsule and space station arrive at launch site|work=Spaceflight Now|date=24 January 2020|access-date=25 January 2020|archive-date=25 January 2020|archive-url=https://web.archive.org/web/20200125065841/https://spaceflightnow.com/2020/01/24/prototypes-for-new-chinese-crew-capsule-and-space-station-arrive-at-launch-site/|url-status=live}}</ref>
+
+The flight's secondary payload, the experimental cargo return craft, malfunctioned during its return to Earth on 6 May 2020.<ref>{{cite news|url=https://spaceflightnow.com/2020/05/06/experimental-chinese-cargo-return-capsule-malfunctions-during-re-entry/|title=Experimental Chinese cargo return capsule malfunctions during re-entry|date=6 May 2020|first=Stephen|last=Clark|work=Spaceflight Now|access-date=12 February 2021|archive-date=28 January 2021|archive-url=https://web.archive.org/web/20210128084150/https://spaceflightnow.com/2020/05/06/experimental-chinese-cargo-return-capsule-malfunctions-during-re-entry/|url-status=live}}</ref> Nevertheless, the return capsule of the prototype next-generation crewed spacecraft, the flight's primary payload, successfully landed in north China's [[Inner Mongolia]] Autonomous Region at 05:49 UTC, on 8 May 2020. The prototype spacecraft flew in orbit for two days and 19 hours and carried out a series of successful experiments and technological verifications.<ref>{{cite news|url=http://www.xinhuanet.com/english/2020-05/08/c_139041254.htm|title=China Focus: Return capsule of China's experimental manned spaceship comes back successfully|date=8 May 2020|access-date=12 February 2021|work=Xinhua|archive-date=10 May 2020|archive-url=https://web.archive.org/web/20200510130051/http://www.xinhuanet.com/english/2020-05/08/c_139041254.htm|url-status=dead}}</ref> The Y1 mission's core stage may have been the most massive object to make an uncontrolled re-entry since the [[Soviet Union]]'s [[Salyut 7]] space station in 1991 and the United States' [[Skylab]] in 1979, excluding the failed controlled reentry of [[STS-107|Space Shuttle ''Columbia'']] over populated areas of the Continental United States in 2003.<ref name="SFN20200509">{{cite web|url=https://spaceflightnow.com/2020/05/09/u-s-military-tracking-large-chinese-rocket-reentry/|title=U.S. military tracking unguided re-entry of large Chinese rocket|date=9 May 2020|website=Spaceflight Now|access-date=12 February 2021|first=Stephen|last=Clark|archive-date=25 February 2021|archive-url=https://web.archive.org/web/20210225184630/https://spaceflightnow.com/2020/05/09/u-s-military-tracking-large-chinese-rocket-reentry/|url-status=live}}</ref>{{efn|<small>A piece of debris up to 12-meters long, possibly originating from the reentry of the CZ-5B core stage from this launch, was found in the Ivory Coast's village of Mahounou on about 11 or 12 May 2020</small>.<ref>{{Cite web|url=https://www.theverge.com/2020/5/13/21256484/china-rocket-debris-africa-uncontrolled-reentry-long-march-5b|title=An out-of-control Chinese rocket may have dumped debris in Africa after falling from space|date=13 May 2020|access-date=7 May 2021|archive-date=8 May 2021|archive-url=https://web.archive.org/web/20210508044940/https://www.theverge.com/2020/5/13/21256484/china-rocket-debris-africa-uncontrolled-reentry-long-march-5b|url-status=live}}</ref>}}{{efn|T<small>he core stage of the CZ-5B Y2 mission also attained enough velocity to remain in low but declining Earth orbit for over a week, as did the core stage for the CZ-5B Y1 mission; the CZ-5B Y2 mission's core stage eventually reentered Earth's atmosphere many kilometers above the Arabian Peninsula during the early morning hours of 9 May 2021 (UTC) with a possible debris impact location off the [[Maldives]] in the Indian Ocean.</small><ref>{{Cite news|url=https://spacenews.com/long-march-5b-falls-into-indian-ocean-after-world-follows-rocket-reentry/|title=Successful Long March 5B falls into Indian Ocean after world follows rocket reentry|website=spacenews.com|first=Andrew|last=Jones|access-date=2021-05-09}}</ref>}}
+
+===Space station construction===
+Long March 5B was the workhorse during the [[Tiangong space station]] construction. The second Long March 5B mission was the launch of [[Tianhe core module]], the first component of the Chinese space station.<ref>{{cite web|url=https://spacenews.com/china-assembling-rocket-to-launch-first-space-station-module/ |title=China assembling rocket to launch first space station module |website=SpaceNews |date=18 February 2021 |first=Andrew |last=Jones }}</ref>
+
+== Design and specifications ==
+{{multiple image
+ | align = left
+ | total_width = 250
+ | image1 = YF-100 01 - NMC.jpg
+ | image2 = YF-77 - NMC.jpg
+ | footer = The [[YF-100]] and [[YF-77]] engines used by Long March 5.
+}}
+The chief designer of CZ-5 is Li Dong ({{zh|c=李东}}) of the China Academy of Launch Vehicle Technology (CALT). The CZ-5 family includes three primary modular core stages of 5.2-m diameter (maximum). The vehicle's total length is 60.5 meters and its weight at launch is 643 tons, with a thrust of 833.8 tons. Boosters of various capabilities and diameters ranging from 2.25 meters to 3.35 meters would be assembled from three modular core stages and strap-on stages. The first stage and boosters would have a choice of engines that use different [[liquid rocket propellants]]: 1200&nbsp;kN thrust [[Liquid oxygen|LOX]] / [[kerosene]] engines or 1550&nbsp;kN thrust LOX / [[LH2]]. The upper stage would use improved versions of the [[YF-75]] engine.
+
+Engine development began in 2000–2001, with testing directed by the [[China National Space Administration]] (CNSA) commencing in 2005. Versions of both new engines, the [[YF-100]] and the [[YF-77]], had been successfully tested by mid-2007.{{citation needed|date=May 2020}}
+
+The CZ-5 series can deliver ~23 tonnes of payload to LEO or ~14 tonnes of payload to GTO (geosynchronous transfer orbit).<ref name=":0"/> The CZ-5 launch vehicle would consist of a 5.0-m diameter core stage and four 3.35-m diameter strap-on boosters, which would be able to send a ~22 tonne payload to [[low Earth orbit]] (LEO).
+
+Six CZ-5 variants were originally planned,<ref>{{cite book|last=Harvey|first=Brian|title=China in Space: The Great Leap Forward|url=https://books.google.com/books?id=hZBAAAAAQBAJ&pg=PA364|year=2013|publisher=Springer Science & Business Media|isbn=978-1-4614-5043-6|page=364|access-date=6 May 2021|archive-date=5 August 2020|archive-url=https://web.archive.org/web/20200805161835/https://books.google.com/books?id=hZBAAAAAQBAJ&pg=PA364|url-status=live}}</ref><ref>{{cite web|last1=Zhao|first1=Lei|url=http://usa.chinadaily.com.cn/china/2016-04/21/content_24714283.htm|title=6 versions of Long March 5 rocket inworks|website=usa.chinadaily.com.cn|date=21 April 2016|access-date=23 April 2016|archive-date=7 May 2016|archive-url=https://web.archive.org/web/20160507213633/http://usa.chinadaily.com.cn/china/2016-04/21/content_24714283.htm|url-status=live}}</ref> but the light variants were cancelled in favor of CZ-6 and CZ-7 family launch vehicles.{{citation needed|date=May 2016}}
+
+{| class="wikitable" style="text-align: center;"
+|+ Active<ref name=":0">{{cite web|url=http://www.iafastro.net/download/congress/IAC-14/DVD/full/IAC-14/D2/1/manuscripts/IAC-14,D2,1,11,x20929.pdf|title=The New Generation Launch Vehicles In China|first1=Meng|last1=Xiang|first2=Li|last2=Tongyu|publisher=International Astronautical Federation (FIA)|access-date=21 April 2016}} {{Dead link|date=May 2021 |bot=InternetArchiveBot |fix-attempted=yes }}</ref><ref name="national_report_16-18">{{cite web |url=http://english.cssar.cas.cn/ns/NU/201809/W020180906583001107643.pdf |title=Development of China's New Generation Launch Vehicles |publisher=Space Science Activities in China – National report 2016-2018 |last1=Qin |first1=Tong |last2=Xu |first2=Lijie |last3=Li |first3=Pingqi |last4=Liu |first4=Jiajia |access-date=May 5, 2021 |archive-date=23 January 2021 |archive-url=https://web.archive.org/web/20210123110405/http://english.cssar.cas.cn/ns/NU/201809/W020180906583001107643.pdf |url-status=live }}</ref>
+! scope="row" | Version
+! scope="col" | CZ-5
+! scope="col" | CZ-5B
+|-
+! scope="row" | Boosters
+| 4 × (CZ-5-300, 2 × YF-100)
+| 4 × (CZ-5-300, 2 × YF-100)
+|-
+! scope="row" | First stage
+| CZ-5-500, 2 × YF-77
+| CZ-5-500, 2 × YF-77
+|-
+! scope="row" | Second stage
+| CZ-5-HO, 2 × YF-75D
+| {{sdash}}
+|-
+! scope="row" | Third stage (optional)
+| [[Yuanzheng|Yuanzheng-2]]
+| [[Yuanzheng|Yuanzheng-2]]
+|-
+! scope="row" | Thrust (at ground)
+| 10.62 MN
+| 10.62 MN
+|-
+! scope="row" | Launch weight
+| 851,800&nbsp;kg
+| 837,500&nbsp;kg<ref>{{cite web |title=La Chine lance une fusée porteuse Longue Marche-5B |url=http://french.peopledaily.com.cn/n3/2020/0506/c31357-9687050.html |website=french.peopledaily.com.cn |language=fr |access-date=8 May 2020 |archive-date=6 May 2020 |archive-url=https://web.archive.org/web/20200506220051/http://french.peopledaily.com.cn/n3/2020/0506/c31357-9687050.html |url-status=live }}</ref>
+|-
+! scope="row" | Height
+| 56.97 m
+| 53.66 m
+|-
+! scope="row" | Payload ([[low Earth orbit|LEO]] 200&nbsp;km)
+| {{sdash}}
+| ~25,000&nbsp;kg<ref name="auto">{{cite web|url=http://www.spacelaunchreport.com/cz5.html|title=CZ-5 Data Sheet|first=Ed|last=Kyle|access-date=6 May 2021|archive-date=3 August 2020|archive-url=https://web.archive.org/web/20200803151515/http://www.spacelaunchreport.com/cz5.html|url-status=usurped}}</ref>
+|-
+! scope="row" | Payload ([[Geostationary transfer orbit|GTO]])
+| 14,000&nbsp;kg<ref name="auto"/>
+| {{sdash}}
+|}
+
+{| class="wikitable" style="text-align: center;"
+|+ Proposed<ref name="auto"/><ref name="sd20090304"/>
+! scope="row" | Version
+! scope="row" | CZ-5-200
+! scope="row" | CZ-5-320
+! scope="row" | CZ-5-522
+! scope="row" | CZ-5-540
+|-
+! scope="row" | Boosters
+| {{sdash}}
+| 2 × CZ-5-200, [[YF-100]]
+| 2 × CZ-5-200, YF-100; 2 × CZ-5-300, 2 × YF-100
+| 4 × CZ-5-200, YF-100
+|-
+! scope="row" | First stage
+| CZ-5-200, YF-100
+| CZ-5-300, 2 × YF-100
+| CZ-5-500, 2 × [[YF-77]]
+| CZ-5-500, 2 × YF-77
+|-
+! scope="row" | Second stage
+| CZ-YF-73, [[YF-73]]
+| CZ-5-KO,
+| CZ-5-HO, 2 × YF-75D
+| CZ-5-HO, 2 × YF-75D
+|-
+! scope="row" | Third stage (not used for [[low Earth orbit|LEO]])
+| {{sdash}}
+| CZ-5-HO, [[YF-75]]
+| {{sdash}}
+| {{sdash}}
+|-
+! scope="row" | Thrust (at ground)
+| 1.34 [[meganewton|MN]]
+| 7.2 MN
+| 8.24 MN
+| 5.84 MN
+|-
+! scope="row" | Launch weight
+| 82,000&nbsp;kg
+| 420,000&nbsp;kg
+| 630,000&nbsp;kg
+| 470,000&nbsp;kg
+|-
+! scope="row" | Height (maximal)
+| 33 m
+| 55 m
+| 58 m
+| 53 m
+|-
+! scope="row" | Payload ([[low Earth orbit|LEO]] 200&nbsp;km)
+| 1500&nbsp;kg
+| 10,000&nbsp;kg
+| 20,000&nbsp;kg
+| 10,000&nbsp;kg
+|-
+! scope="row" | Payload ([[geostationary transfer orbit|GTO]])
+| {{sdash}}
+| 6000&nbsp;kg
+| 11,000&nbsp;kg
+| 6000&nbsp;kg
+|}
+
+==Space debris concerns==
+[[File:长征五号遥二火箭转场.jpg|thumb|Long March 5 Y2 being transported from assembly building to 101 launch site at [[Wenchang Space Launch Site]].]]
+{{Further|List of space debris fall incidents}}
+The first stage of the Long March 5B variant, which can reach orbital velocity and weighs 21.6 tonnes, currently lacks the capability for controlled atmospheric re-entry, meaning that debris could cause damage on the ground upon re-entry.<ref name="wp">{{cite news |url=https://www.washingtonpost.com/world/2022/07/25/china-launches-rocket-space-station-tiangong/ |title=Debris from China rocket launch to crash-land — and no one knows where |date=2022-07-25 |first=Christian |last=Shepherd |newspaper=[[The Washington Post]] |place=Washington, D.C. |issn=0190-8286 |oclc=1330888409 |access-date=26 July 2022 |archive-date=26 July 2022 |archive-url=https://web.archive.org/web/20220726021130/https://www.washingtonpost.com/world/2022/07/25/china-launches-rocket-space-station-tiangong/ |url-status=live }}</ref> Without modification, it is expected all LEO launches of the Long March 5B will result in uncontrolled re-entries.<ref>{{cite web |url=https://spaceflightnow.com/2021/05/10/nasa-chief-criticizes-china-for-uncontrolled-rocket-re-entry/ |title=NASA chief criticizes China for uncontrolled rocket re-entry |website=Spaceflight Now |date=10 May 2021 |first=Stephen |last=Clark |access-date=29 October 2022 |archive-date=9 December 2022 |archive-url=https://web.archive.org/web/20221209054251/https://spaceflightnow.com/2021/05/10/nasa-chief-criticizes-china-for-uncontrolled-rocket-re-entry/ |url-status=live }}</ref><ref>{{cite web |url=https://gizmodo.com/problematic-rocket-launch-expected-china-space-station-1849705767 |title=Another Problematic Launch Expected as China Seeks to Complete Its Space Station |website=Gizmodo |date=26 October 2022 |first=Passant |last=Rabie |access-date=29 October 2022 |archive-date=29 October 2022 |archive-url=https://web.archive.org/web/20221029223046/https://gizmodo.com/problematic-rocket-launch-expected-china-space-station-1849705767 |url-status=live }}</ref>
+
+The 5B is the specific variant in concern due to its unique LEO configuration. The core rocket stage (first stage) is launched directly into orbit,<ref>{{cite web|url=https://spacenews.com/huge-rocket-looks-set-for-uncontrolled-reentry-following-chinese-space-station-launch/ |title=Huge rocket looks set for uncontrolled re-entry following Chinese space station launch |website=Space News |date=30 April 2021 |first=Andrew |last=Jones }}</ref> which also unusually serves as the upper stage to perform payload insertion.<ref name="lm5b_y4">{{cite web|url=https://spacenews.com/massive-long-march-5b-booster-predicted-to-reenter-on-july-31/ |title=Massive Long March 5B booster predicted to re-enter on July 31 |website=Space News |date=26 July 2022 |first=Andrew |last=Jones }}</ref> Typically, the rocket's first stage never reaches orbital velocity, while the smaller upper stage will usually burn up in the atmosphere during re-entry. However, Long March 5B's first and upper stage is combined into one, making the mitigation effort more difficult.<ref name="lm5b_y4" />
+
+Potential solutions include restarting engines during re-entry to reduce speed and collision probability, as the case for [[Long March 2D]]. China has also developed [[grid fin]]s on other Long March variants to steer stages during re-entry.<ref name="2022_5b">{{cite web |url=https://www.nasaspaceflight.com/2022/10/china-launch-mengtian/ |title=China to launch Mengtian science module to Tiangong space station |website=NASA Spaceflight |date=30 October 2022 |first=Adrian |last=Beil |access-date=31 October 2022 |archive-date=31 October 2022 |archive-url=https://web.archive.org/web/20221031200306/https://www.nasaspaceflight.com/2022/10/china-launch-mengtian/ |url-status=live }}</ref> However, Long March 5B has yet to demonstrate these capabilities.<ref name="lm5b_y4" />
+
+The debris found at Ivory Coast in May 2022 was reportedly the remains of the first Long March 5B launch (5B-Y1).<ref>{{cite web |last=Tingley |first=Brett |date=4 November 2022 |title=Whew! 23-ton Chinese rocket debris falls to Earth over Pacific Ocean |url=https://www.space.com/china-long-march-5b-rocket-falls-into-pacific-ocean |website=Space.com |access-date=14 March 2023 |archive-date=5 November 2022 |archive-url=https://web.archive.org/web/20221105110754/https://www.space.com/china-long-march-5b-rocket-falls-into-pacific-ocean |url-status=live }}</ref><ref name="bbc_5by3" /> Although the probability of rocket debris hitting populated areas is mathematically minuscule, some scientists fear the lax attitude of many countries could eventually result in casualties.<ref>{{cite web |url=https://gizmodo.com/falling-rocket-parts-more-likely-to-cause-deaths-1849165671 |title=Deaths From Falling Rocket Debris Are Highly Unlikely—but That's Changing |website=Gizmodo |date=11 July 2022 |first=Kyle |last=Barr |access-date=29 October 2022 |archive-date=26 October 2022 |archive-url=https://web.archive.org/web/20221026215452/https://gizmodo.com/falling-rocket-parts-more-likely-to-cause-deaths-1849165671 |url-status=live }}</ref>
+
+Responding to the criticism, CNSA claimed they had conducted measures to ensure safe re-entries. Xu Yansong, former director for international cooperation at the China National Space Administration (CNSA), told the audience on the CNSA live stream for 5B-Y3 that the re-entry process was improved with the "[[Passivation (spacecraft)|passivation process]]" ({{zh|钝化处理}}<ref>{{cite web |url=https://www.dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%95%BF%E5%BE%81%E4%BA%94%E5%8F%B7%E7%A2%8E%E7%89%87%E9%80%A0%E6%88%90%E5%8D%B1%E5%AE%B3%E7%9A%84%E6%A6%82%E7%8E%87%E6%9E%81%E4%BD%8E/a-57464784 |title=中国："长征五号"碎片造成危害的概率极低 |work=Deutsche Welle |language=zh |date=5 July 2021 |access-date=14 March 2023 |archive-date=14 March 2023 |archive-url=https://web.archive.org/web/20230314073743/https://www.dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%95%BF%E5%BE%81%E4%BA%94%E5%8F%B7%E7%A2%8E%E7%89%87%E9%80%A0%E6%88%90%E5%8D%B1%E5%AE%B3%E7%9A%84%E6%A6%82%E7%8E%87%E6%9E%81%E4%BD%8E/a-57464784 |url-status=live }}</ref>), and the core stage was specially designed with lighter materials so the vast majority of components will be ablated during the re-entry.<ref>{{cite web |url=https://www.theverge.com/2022/7/28/23280497/china-long-march-5b-uncontrolled-rocket-reentry |title=It's time for another round of anxiety over a Chinese rocket booster falling back to Earth |website=The Verge |date=28 July 2022 |first=Loren |last=Grush |access-date=14 March 2023 |archive-date=14 March 2023 |archive-url=https://web.archive.org/web/20230314073746/https://www.theverge.com/2022/7/28/23280497/china-long-march-5b-uncontrolled-rocket-reentry |url-status=live }}</ref><ref>{{cite web |url=https://www.dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%A9%B3%E5%9B%9E%E5%AF%B9%E5%85%B6%E8%BF%90%E8%BD%BD%E7%81%AB%E7%AE%AD%E6%AE%8B%E9%AA%B8%E7%9A%84%E5%AE%89%E5%85%A8%E8%AD%A6%E5%91%8A/a-57450895 |title=中国驳回对其运载火箭残骸的安全警告 |work=Deutsche Welle |language=zh |date=6 May 2021 |access-date=14 March 2023 |archive-date=14 March 2023 |archive-url=https://web.archive.org/web/20230314073744/https://www.dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%A9%B3%E5%9B%9E%E5%AF%B9%E5%85%B6%E8%BF%90%E8%BD%BD%E7%81%AB%E7%AE%AD%E6%AE%8B%E9%AA%B8%E7%9A%84%E5%AE%89%E5%85%A8%E8%AD%A6%E5%91%8A/a-57450895 |url-status=live }}</ref> Before the launch of 5B-Y4, Liu Bing, deputy director-designer of the Long March 5B, told journalists that "an elaborative evaluation" was performed on the 5B to enable safe re-entry, though no details regarding the improved re-entry procedure were revealed.<ref>{{cite web |url=https://www.space.com/china-long-march-rocket-fall-mengtian-launch |title=Chinese launch next week will set the stage for another big space-junk crash |website=Space.com |date=28 October 2022 |first=Leonard |last=David |access-date=31 October 2022 |archive-date=31 October 2022 |archive-url=https://web.archive.org/web/20221031224657/https://www.space.com/china-long-march-rocket-fall-mengtian-launch |url-status=live }}</ref> 
+
+The core stage of the Long March 5B-Y3 re-entered Earth's atmosphere on 30 July 2022 over the Indian and Pacific oceans.<ref name="bbc_5by3">{{cite news|url=https://www.bbc.com/news/science-environment-62333546|title=Long March 5B: Debris from Chinese rocket falls back to Earth|work=BBC News|date=29 July 2022|access-date=31 July 2022|archive-date=30 July 2022|archive-url=https://web.archive.org/web/20220730235901/https://www.bbc.com/news/science-environment-62333546|url-status=live}}</ref> The debris of 5B-Y4 fell down in south-central Pacific Ocean on 4 November 2022.<ref>{{cite web |url=https://edition.cnn.com/2022/11/04/world/china-rocket-booster-long-march-reentry-scn/index.html |title=China's rocket booster falls from space, crash lands in the Pacific Ocean |website=CNN |date=4 November 2022 |first=Jackie |last=Wattles |access-date=14 March 2023 |archive-date=14 March 2023 |archive-url=https://web.archive.org/web/20230314073743/https://edition.cnn.com/2022/11/04/world/china-rocket-booster-long-march-reentry-scn/index.html |url-status=live }}</ref> 
+
+On 16 December 2024, the Long March 5B Y6 was launched with [[Yuanzheng|Yuanzheng-2]] upper stage, meaning the core stage would not enter the orbit and return uncontrolled.<ref>{{cite web|url=https://spacenews.com/china-kicks-off-guowang-megaconstellation-with-long-march-5b-launch/ |title=China kicks off Guowang megaconstellation with Long March 5B launch |website=Space News |date=16 December 2024 |first=Andrew |last=Jones }}</ref>  The next two 5B launches (5B-Y7 and Y8) also included a Yuanzheng-2 upper stage.  But the planned 5B-Y5 may not.
+
+== Launch statistics ==
+Rockets in the Long March 5 family currently have accumulated a total of 18 launches {{as of|2026|06|11|lc=on}}. Of these, 17 were successful with a single failed launch. The cumulative success rate is {{percent|17|18|1}}.
+
+=== Launch outcomes ===
+
+{{ #invoke:Chart | bar chart
+| height = 300
+| width = 600
+| stack = 1
+| group 1 =  0:  1:  0:  0:    0:  0:  0:  0:   0: 0: 0: 0:   0: 0
+| group 2 =  0:  0:  0:  0:    0:  0:  0:  0:   0: 0: 0: 0:   0: 0
+| group 3 =  1:  0:  0:  1:    3:  1:  2:  1:   3: 4: 1: 0:   0: 0 <!-- Success -->
+| group 4 =  0:  0:  0:  0:    0:  0:  0:  0:   0: 0: 2: 0:   2: 1 <!-- Planned -->
+
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 2016 :::: 2020 ::2022:: 2024 ::2026:: 2028 :
+| y tick marks = 4  <!-- adjust to avoid long decimal fractions on y axis -->
+}}
+
+
+=== Rocket configurations ===
+{{ #invoke:Chart | bar chart
+| float    = center
+| height = 200
+| width = 450
+| y tick marks = 4
+| stack = 1
+<!--        2016     2020       2025 -->
+| group 1 = 1:1:0:1: 2:0:0:1:2: 2:1 <!-- CZ-5 -->
+| group 2 = 0:0:0:0: 1:1:2:0:1: 2:0 <!-- CZ-5B -->
+
+| colors = LightGreen: Green
+| group names = CZ-5 : CZ-5B 
+| x legends = 2016::2018:: 2020 :: '22 : '23 : '24 : '25 : '26
+}}
+
+== List of launches ==
+The “TBD” in the bottom of the list means “To Be Determined”.
+{{Main list|List of Long March launches
+}}
+{{sticky header}}
+{| class="wikitable sticky-header"
+! Flight No.
+! Date (UTC)
+! Variant
+! Launch site
+! Upper stage
+! Photo
+! Payload
+! Orbit
+! Result
+|-
+| Y1
+| 3 November 2016<br />12:43
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| [[Yuanzheng|YZ-2]]
+|[[File:Long March 5 rolling out at WSLS.jpg|frameless|157x157px]]
+| [[Shijian|Shijian 17]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+| Y2
+| 2 July 2017<br />11:23
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|[[File:长征五号遥二火箭转场.jpg|frameless|213x213px]]
+| [[Shijian 18]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Failure}} <br/>(Core stage)
+|-
+| Y3
+| 27 December 2019<br />12:45
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|[[File:Shijian-20 launch.jpg|frameless|213x213px]]
+| [[Shijian|Shijian 20]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+| 5B-Y1
+| 5 May 2020<br />10:00<ref name=LM5BY1/><ref name=china>{{cite web|title=Chinese Launch Manifest|url=http://www.sworld.com.au/steven/space/china-man.txt|first=Steven|last=Pietrobon|date=30 January 2019|access-date=8 February 2019|archive-date=30 March 2019|archive-url=https://web.archive.org/web/20190330044015/http://www.sworld.com.au/steven/space/china-man.txt|url-status=live}}</ref>
+| 5B
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|[[File:2020年5月5日_长征五号B火箭首飞成功_拉开中国空间站在轨建造任务序幕.webm|frameless|120x120px]]
+| [[Mengzhou (spacecraft)|Mengzhou]] crewed spacecraft prototype
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| Y4
+| 23 July 2020<br />04:41<ref name="AJ23July2020">{{cite news|last1=Jones|first1=Andrew|title=Tianwen-1 launches for Mars, marking dawn of Chinese interplanetary exploration|url=https://spacenews.com/tianwen-1-launches-for-mars-marking-dawn-of-chinese-interplanetary-exploration/|publisher=SpaceNews|date=23 July 2020|access-date=November 30, 2022|archive-date=10 November 2022|archive-url=https://web.archive.org/web/20221110125542/https://spacenews.com/tianwen-1-launches-for-mars-marking-dawn-of-chinese-interplanetary-exploration/|url-status=live}}</ref>
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|[[File:Tianwen-1 launch 04 (cropped).jpg|frameless|120x120px]]
+| [[Tianwen-1]], Mars orbiter, lander and rover
+| [[Trans-Mars injection|TMI]]
+| {{Success}}
+|-
+| Y5
+| 23 November 2020<br />20:30<ref name="SFN20201123">{{cite web|url=https://spaceflightnow.com/2020/11/23/chang-e-5-launch-mission-status-center/|title=Live coverage: Chinese sample return spacecraft completes docking in lunar orbit|publisher=Spaceflight Now|date=23 November 2020|access-date=12 February 2021|first=Stephen|last=Clark|archive-date=16 January 2021|archive-url=https://web.archive.org/web/20210116210246/https://spaceflightnow.com/2020/11/23/chang-e-5-launch-mission-status-center/|url-status=live}}</ref>
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|[[File:Launch of Chang'e 5.png|frameless|129x129px]]
+| [[Chang'e 5]], lunar sample-return
+| [[Trans-lunar injection|TLI]]
+| {{Success}}
+|-
+| 5B-Y2
+| 29 April 2021<br />03:23:15<ref>{{cite web|last=Jones|first=Andrew|url=https://spacenews.com/china-launches-tianhe-space-station-core-module-into-orbit/|title=China launches Tianhe space station core module into orbit|publisher=SpaceNews|date=29 April 2021|access-date=29 April 2021|archive-date=6 May 2021|archive-url=https://web.archive.org/web/20210506222241/https://spacenews.com/china-launches-tianhe-space-station-core-module-into-orbit/|url-status=live}}</ref>
+| 5B
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|[[File:Launch of Tianhe Core Module 2 (Cropped).jpg|frameless|120x120px]]
+| [[Tianhe core module|''Tianhe'']], [[Tiangong space station|''Tiangong'' space station]] core module
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 5B-Y3
+| 24 July 2022<br />06:22:32<ref>{{cite tweet |number=1515851790499008513 |author=China Spaceflight |user=CNSpaceflight |title=key takeaways from the press conference: 7 launches in total from Wenchang [...] 07/24 CZ5B Wentian [...] |date=18 April 2022}}</ref><ref name="TSS-schedule">{{cite web |url=http://www.shaoxing.com.cn/p/2930037.html |title=飞行任务时间表出炉！ |trans-title=The mission schedule is out! |language=zh |date=17 April 2022 |access-date=17 April 2022 |work=Shaoxing |archive-date=4 August 2022 |archive-url=https://web.archive.org/web/20220804164801/http://www.shaoxing.com.cn/p/2930037.html |url-status=live }}</ref>
+| 5B
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|[[File:Wentian launched from Wenchang.jpg|frameless|174x174px]]
+| [[Wentian experiment module|''Wentian'']], ''Tiangong'' space station [[experiment module]] I
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 5B-Y4
+| 31 October 2022<br />07:37:23<ref>{{cite tweet |number=1586989605986844673 |author=China Spaceflight |user=CNSpaceflight |title=Wenchang Spacecraft Launch Site has announced the success of launch. [...] |date=31 October 2022}}</ref>
+| 5B
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|[[File:Mengtian_launch.jpg|frameless|174x174px]]
+| [[Mengtian experiment module|''Mengtian'']], ''Tiangong'' space station experiment module II
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| Y6
+| 15 December 2023<br />13:41<ref>{{Cite web |date=15 December 2023 |title=China launches large classified optical satellite towards geostationary orbit |url=https://spacenews.com/china-launches-large-classified-optical-satellite-towards-geostationary-orbit/ |access-date=15 December 2023 |website=SpaceNews |language=en}}</ref>
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|[[File:Yaogan-41_launch.jpg|frameless|213x213px]]
+| [[Yaogan|Yaogan 41]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+| Y7
+| 23 February 2024<br />11:30<ref>{{cite web |url=https://english.news.cn/20240223/0e24992433e44f2788396f509f54e30b/c.html |title=China launches new communication technology experiment satellite |date=23 February 2024 |access-date=23 February 2024 |work=Xinhua |archive-date=23 February 2024 |archive-url=https://web.archive.org/web/20240223133850/https://english.news.cn/20240223/0e24992433e44f2788396f509f54e30b/c.html |url-status=live }}</ref>
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None 
+|
+| [[Tongxin Jishu Shiyan|TJS-11]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+| Y8
+| 3 May 2024<br />09:27<ref>{{Cite web |date=3 May 2024 |title=China launches Chang'e-6 mission to collect first samples from the moon's far side |url=https://spacenews.com/china-launches-change-6-mission-to-collect-first-samples-from-the-moons-far-side/ |access-date=3 May 2024 |website=SpaceNews |language=en}}</ref>
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|
+| [[Chang'e 6]], lunar far-side sample-return
+| [[Trans-lunar injection|TLI]]
+| {{Success}} 
+|-
+| 5B-Y6
+| 16 December 2024<br/>10:00
+| 5B
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| [[Yuanzheng|YZ-2]]
+|
+| [[Guowang|Hulianwang]] × 10 (SatNet LEO Group 01)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 5B-Y7
+| 28 April 2025<br/>20:10
+| 5B
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| [[Yuanzheng|YZ-2]]
+|
+| [[Guowang|Hulianwang]] × 10 (SatNet LEO Group 03)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 5B-Y8
+| 13 August 2025<br/>06:43
+| 5B
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| [[Yuanzheng|YZ-2]]
+|
+| [[Guowang|Hulianwang]] × 10 (SatNet LEO Group 08)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| Y9
+| 23 October 2025<br/>14:30
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|
+| [[Tongxin Jishu Shiyan|TJS-20]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+| Y10
+| 20 December 2025<br/>12:30
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|
+| [[Tongxin Jishu Shiyan|TJS-23]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+| Y11
+| 11 June 2026<br/>07:30
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|
+| [[Tongxin Jishu Shiyan|TJS-25]]
+| [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+| Y14
+| 2027<ref name="Berger 2026-08-23">{{Cite news |last=Berger |first=Eric |date=August 23, 2026 |title=Due to need for 'absolute success,' China delays critical Moon launch to 2027 |url=https://arstechnica.com/space/2026/08/due-to-need-for-absolute-success-china-delays-critical-moon-launch-to-2027/ |access-date=2026-08-24 |website=Ars Technica |language=en}}</ref>
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|
+| [[Chang'e 7]], Lunar Antarctic Comprehensive Exploration Mission
+| [[Trans-lunar injection|TLI]]
+| {{Planned}}
+|-
+| 5B-Y5
+| 2027<ref>{{cite web |last=Ling |first=Xin |url=https://www.scmp.com/news/china/science/article/3262886/chinas-giant-xuntian-space-telescope-faces-further-delay-until-late-2026 |title=China's giant Xuntian space telescope faces further delay until late 2026 |website=[[South China Morning Post]] |date=16 May 2024 |access-date=26 June 2024}}</ref>
+| 5B
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|
+| [[Xuntian]]
+| [[Low Earth orbit|LEO]]
+| {{Planned}}
+|-
+| 
+| 2029<ref name="lunar-schedule">{{cite tweet |author=China N' Asia Spaceflight |user=CNSpaceflight |number=1595758500977971201 |title=Update:<br />2024 Queqiao-2 data relay<br />2025 Chang'e-6 lunar sample return from far side<br />2026 Chang'e-7 lunar landing in south pole<br />2028 Chang'e-8 basic model of lunar research station |date=24 November 2022}}</ref>
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|
+| [[Chang'e 8]], Scientific exploration test, lunar surface test
+| [[Trans-lunar injection|TLI]]
+| {{Planned}}
+|-
+|
+|2028<ref>{{Cite web |last=Jones |first=Andrew |date=2022-06-20 |title=China aims to bring Mars samples to Earth 2 years before NASA, ESA mission |url=https://spacenews.com/china-aims-to-bring-mars-samples-to-earth-2-years-before-nasa-esa-mission/ |access-date=2023-03-07 |website=SpaceNews |language=en-US}}</ref>
+|5
+|[[Wenchang Space Launch Site|Wenchang]], LC-1
+|None
+|
+|[[Tianwen-3]] part 1, [[Mars sample-return mission]]
+| [[Trans-Mars injection|TMI]]
+| {{Planned}}
+|-
+|
+|2028
+|5
+|[[Wenchang Space Launch Site|Wenchang]], LC-1
+|None
+|
+|[[Tianwen-3]] part 2, Mars sample-return mission
+| [[Trans-Mars injection|TMI]]
+| {{Planned}}
+|-
+| 
+| September 2029<ref>{{cite tweet |author=CNSA Watcher |user=CNSAWatcher |number=1738469749179171088 |title=Tianwen-4, launching Sept 2029, will journey to Jupiter using Venus & Earth gravity assists. Targeting Jupiter capture by Dec 2035 & a Uranus flyby in March 2045, the mission includes 2 probes, one exploring Jupiter's system and another flying by Uranus. |date=23 December 2023}}</ref>
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|
+| [[Tianwen-4]], Jupiter orbiter and Uranus flyby probe
+| [[Heliocentric orbit|HCO]]
+| {{Planned}}
+|-
+|
+| TBD
+| 5
+| [[Wenchang Space Launch Site|Wenchang]], LC-1
+| None
+|
+| [[Shensuo (spacecraft)|Shensuo]] (IHP-1<br/>IHP-2)
+| [[Heliocentric orbit|HCO]]
+| {{Planned}}
+|-
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[List of Long March launches (2025-2029)]]
+* [[Comparison of orbital launcher families]]
+* [[Comparison of orbital launch systems]]
+* [[Expendable launch system]]
+* [[Lists of rockets]]
+
+==Notes==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Commons category-inline|Long March 5}}
+
+{{-}}
+{{Long March rockets}}
+{{CNSA space program}}
+{{China space station}}
+{{Orbital launch systems}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Vehicles introduced in 2016]]
+[[Category:2016 in technology]]
+[[Category:2016 in China]]
