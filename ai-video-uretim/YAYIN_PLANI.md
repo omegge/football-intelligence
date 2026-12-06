@@ -1,7 +1,7 @@
 # Computed Science — yayın planı (taslak, 6 Aralık 2026)
 
 Kural: hepsi private yüklenir; yayına alma ve zamanlama kullanıcının kararı (Studio). Pilotlar yayımlanmaz.
-Ritim: haftada 1 uzun video (Çarşamba) + 3 Short (Cuma, Pazar, Salı). Saat önerisi 17:00 UTC (TR 20:00, ABD Doğu 12:00);
+Ritim: haftada 1 uzun video (Çarşamba) + her gün 1 Short (Çarşamba hariç, haftada 6). Saat önerisi 17:00 UTC (TR 20:00, ABD Doğu 12:00);
 kanal verisi yokken başlangıç varsayımıdır, ilk 4–6 haftadan sonra Analytics'teki "izleyicilerin YouTube'da olduğu saatler"e göre değişir.
 Dil: EN video + TR ek ses izi + EN/TR altyazı. TR Shorts şimdilik yok.
 
