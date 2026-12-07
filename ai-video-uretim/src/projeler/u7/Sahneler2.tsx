@@ -36,11 +36,12 @@ export const KurallarSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
       {satir.map(([s, en, tr], i) => (
-        <div key={s} style={{ position: "absolute", left: 300, top: 250 + i * 150, opacity: ac(f, k[i]), display: "flex", alignItems: "center", gap: 40 }}>
+        <div key={s} style={{ position: "absolute", left: 300, top: 250 + i * 150, opacity: 0.25 + 0.75 * ac(f, k[i]), display: "flex", alignItems: "center", gap: 40 }}>
           <div style={{ transform: "scale(1.8)", transformOrigin: "left center", width: 400 }}><SinifRozeti sinif={s} dil={dil} tema={tema} /></div>
           <div style={{ fontFamily: BASLIK, fontSize: 36, color: tema.metin }}>{t(dil, en, tr)}</div>
         </div>
       ))}
+      <Yazi x={300} y={130} boy={44} renk={tema.metin}>{t(dil, "How to read every number", "Her sayı nasıl okunur")}</Yazi>
       <Yazi x={300} y={760} boy={36} renk={KIRMIZI} o={ac(f, kHayir)}>{t(dil, "✕ No casualty estimates. We have no model for that.", "✕ Can kaybı tahmini yok. Bunun için modelimiz yok.")}</Yazi>
     </AbsoluteFill>
   );
@@ -143,7 +144,7 @@ export const SinirSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const sayac = Math.round(interpolate(ekle, [0, 1], [D.serit_radyal.deger, D.serit.deger]));
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
-      <svg width={1920} height={1080} style={{ position: "absolute" }} opacity={ac(f, kMan - 30, 20)}>
+      <svg width={1920} height={1080} style={{ position: "absolute" }} opacity={ac(f, 6, 30)}>
         <path d={D.iskelet} transform={`translate(${cx - mx * s} ${cy + my * s}) scale(${s} ${-s})`} fill="none" stroke={tema.metin} strokeOpacity={0.3} strokeWidth={1.3} vectorEffect="non-scaling-stroke" />
         {D.sinir.map((h, i) => <path key={i} d={"M" + h.map((q) => `${X(q[0]).toFixed(1)},${Y(q[1]).toFixed(1)}`).join("L") + "Z"} fill="rgba(95,212,255,0.06)" stroke={MAVI} strokeWidth={2} />)}
         {D.cikislar.map((c, i) => {
