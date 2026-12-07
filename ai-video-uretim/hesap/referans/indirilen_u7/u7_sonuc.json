@@ -4,7 +4,7 @@
    2600000,
    2600000
   ],
-  "kaynak": "TfL, Travel in London 2024 — car ownership trends (content.tfl.gov.uk/travel-in-london-2024-car-ownership-trends-acc.pdf): 'In 2023, 2.6 million cars were registered in Greater London'",
+  "kaynak": "TfL, Travel in London 2024 — car ownership trends (content.tfl.gov.uk/travel-in-london-2024-car-ownership-trends-acc.pdf): 'In 2023, 2.6 million cars were registered in Greater London' — birincil PDF okundu (resmi/tfl.txt, satır 58).",
   "senaryo": {
    "en_iyi_ani": {
     "serit": 116,
@@ -286,6 +286,291 @@
     "t_son_sa": [
      26.1,
      26.1
+    ]
+   }
+  }
+ },
+ "istanbul": {
+  "arac": [
+   3793152,
+   4125000
+  ],
+  "kaynak": "TÜİK Motorlu Kara Taşıtları: Kasım 2024 bülteni 3.793.152 (Webtekno aktarımı); Nisan 2026: 4.125.000 (Halk TV aktarımı)",
+  "senaryo": {
+   "en_iyi_ani": {
+    "serit": 27,
+    "kapasite_arac_sa": 16200.0,
+    "t90_sa": [
+     210.7,
+     229.2
+    ],
+    "t_son_sa": [
+     234.1,
+     254.6
+    ]
+   },
+   "planli_12sa": {
+    "serit": 27,
+    "kapasite_arac_sa": 16200.0,
+    "t90_sa": [
+     210.8,
+     229.2
+    ],
+    "t_son_sa": [
+     234.0,
+     254.4
+    ]
+   },
+   "ters_yon": {
+    "serit": 37,
+    "kapasite_arac_sa": 26200.0,
+    "t90_sa": [
+     130.4,
+     141.8
+    ],
+    "t_son_sa": [
+     144.8,
+     157.4
+    ]
+   },
+   "tum_yollar": {
+    "serit": 61,
+    "kapasite_arac_sa": 36600.0,
+    "t90_sa": [
+     93.4,
+     101.6
+    ],
+    "t_son_sa": [
+     103.7,
+     112.7
+    ]
+   }
+  }
+ },
+ "moskova": {
+  "arac": [
+   3940000,
+   4191065
+  ],
+  "kaynak": "Üst: Rusya İçişleri Bakanlığı verisi, statbase.ru 'rus-number-of-passenger-cars-by-region' sayfası: 'Москва 4 191 065 (−3,25% за год)' — sayfa okundu (resmi/statbase_binek.html). Alt: Autostat-Info 2025 başı 3,94 milyon (arama özeti).",
+  "senaryo": {
+   "en_iyi_ani": {
+    "serit": 113,
+    "kapasite_arac_sa": 67800.0,
+    "t90_sa": [
+     52.3,
+     55.6
+    ],
+    "t_son_sa": [
+     58.1,
+     61.8
+    ]
+   },
+   "planli_12sa": {
+    "serit": 113,
+    "kapasite_arac_sa": 67800.0,
+    "t90_sa": [
+     52.6,
+     55.9
+    ],
+    "t_son_sa": [
+     58.3,
+     62.0
+    ]
+   },
+   "ters_yon": {
+    "serit": 124,
+    "kapasite_arac_sa": 78800.0,
+    "t90_sa": [
+     45.3,
+     48.2
+    ],
+    "t_son_sa": [
+     50.3,
+     53.4
+    ]
+   },
+   "tum_yollar": {
+    "serit": 295,
+    "kapasite_arac_sa": 177000.0,
+    "t90_sa": [
+     20.8,
+     22.0
+    ],
+    "t_son_sa": [
+     23.0,
+     24.3
+    ]
+   }
+  }
+ },
+ "mexico": {
+  "arac": [
+   6471738,
+   6471738
+  ],
+  "kaynak": "INEGI Vehículos de motor registrados en circulación 2023 (IIEG Jalisco bilgi notu aktarımı): Ciudad de México 6.471.738. Not: tescil yerine göre sayılır; şehirde fiilen bulunan araç sayısından farklı olabilir.",
+  "senaryo": {
+   "en_iyi_ani": {
+    "serit": 81,
+    "kapasite_arac_sa": 48600.0,
+    "t90_sa": [
+     119.8,
+     119.8
+    ],
+    "t_son_sa": [
+     133.2,
+     133.2
+    ]
+   },
+   "planli_12sa": {
+    "serit": 81,
+    "kapasite_arac_sa": 48600.0,
+    "t90_sa": [
+     120.0,
+     120.0
+    ],
+    "t_son_sa": [
+     133.2,
+     133.2
+    ]
+   },
+   "ters_yon": {
+    "serit": 112,
+    "kapasite_arac_sa": 79600.0,
+    "t90_sa": [
+     73.4,
+     73.4
+    ],
+    "t_son_sa": [
+     81.4,
+     81.4
+    ]
+   },
+   "tum_yollar": {
+    "serit": 263,
+    "kapasite_arac_sa": 157800.0,
+    "t90_sa": [
+     37.3,
+     37.3
+    ],
+    "t_son_sa": [
+     41.4,
+     41.4
+    ]
+   }
+  }
+ },
+ "tokyo": {
+  "arac": [
+   1590556,
+   1590556
+  ],
+  "kaynak": "Kanto Ulaştırma Bölge Müdürlüğü, 市町村別車両数統計（Ｇ表）令和6年度, '東京都２３区計' satırı, 乗用計 = 1.590.556 — PDF okundu (resmi/mlit_g.txt, satır 97).",
+  "senaryo": {
+   "en_iyi_ani": {
+    "serit": 96,
+    "kapasite_arac_sa": 57600.0,
+    "t90_sa": [
+     24.9,
+     24.9
+    ],
+    "t_son_sa": [
+     27.6,
+     27.6
+    ]
+   },
+   "planli_12sa": {
+    "serit": 96,
+    "kapasite_arac_sa": 57600.0,
+    "t90_sa": [
+     25.4,
+     25.4
+    ],
+    "t_son_sa": [
+     28.2,
+     28.2
+    ]
+   },
+   "ters_yon": {
+    "serit": 132,
+    "kapasite_arac_sa": 93600.0,
+    "t90_sa": [
+     16.2,
+     16.2
+    ],
+    "t_son_sa": [
+     20.8,
+     20.8
+    ]
+   },
+   "tum_yollar": {
+    "serit": 175,
+    "kapasite_arac_sa": 105000.0,
+    "t90_sa": [
+     14.7,
+     14.7
+    ],
+    "t_son_sa": [
+     20.8,
+     20.8
+    ]
+   }
+  }
+ },
+ "la": {
+  "arac": [
+   1113889,
+   1113889
+  ],
+  "kaynak": "Hane: 1.419.663 (Census QuickFacts / LA City Planning, 2019–2023 ACS). Araçsız hane: '280,000 out of about 1.3 million' (LAist; yaklaşık 1/5). 1.419.663 × (1 − 280.000/1.300.000) = 1.113.889 araçlı hane; her biri en az 1 araç → ≥ 1.113.889 araç. Birincil tablo (ACS DP04) okunamadı.",
+  "senaryo": {
+   "en_iyi_ani": {
+    "serit": 278,
+    "kapasite_arac_sa": 166800.0,
+    "t90_sa": [
+     6.0,
+     6.0
+    ],
+    "t_son_sa": [
+     6.7,
+     6.7
+    ]
+   },
+   "planli_12sa": {
+    "serit": 278,
+    "kapasite_arac_sa": 166800.0,
+    "t90_sa": [
+     12.0,
+     12.0
+    ],
+    "t_son_sa": [
+     20.8,
+     20.8
+    ]
+   },
+   "ters_yon": {
+    "serit": 361,
+    "kapasite_arac_sa": 249800.0,
+    "t90_sa": [
+     12.0,
+     12.0
+    ],
+    "t_son_sa": [
+     20.8,
+     20.8
+    ]
+   },
+   "tum_yollar": {
+    "serit": 676,
+    "kapasite_arac_sa": 405600.0,
+    "t90_sa": [
+     12.0,
+     12.0
+    ],
+    "t_son_sa": [
+     20.8,
+     20.8
     ]
    }
   }

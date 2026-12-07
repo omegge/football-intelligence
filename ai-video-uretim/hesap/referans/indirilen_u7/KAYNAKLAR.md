@@ -47,3 +47,16 @@ Manhattan'a giriş yönlü olduğu için doğru olarak dışarıda. Radyal sonu�
 - New York City: hanelerin %54'ü araçsız (2021 American Community Survey, Transportation_in_New_York_City). Manhattan: ~%75 araçsız (aynı sayfa).
 - Berlin: 2013'te 1000 kişiye 377 otomobil; 1,344 milyon motorlu taşıt kayıtlı (Amt für Statistik Berlin-Brandenburg, 2013 — eski veri).
 - Londra, Paris, Seul: Wikipedia sayfalarında araç sahipliği sayısı bulunamadı → şimdilik "veri yok".
+
+## Beş şehir daha: BBBike bölge PBF dosyaları (2026-12-07)
+download.bbbike.org/osm/planet/sub-planet-daily/ dosyaları akışla okundu (hesap/u7_pbf.py; diske yazılmadı). Dosya başlığı zamanı: 2026-12-07T00:00:00Z.
+- europe-southeast (5,0 GB) → İstanbul ili (rel 223474), europe-east (11,6 GB) → Moskova şehri (102269),
+  north-america (20,3 GB) → Los Angeles şehri (207359) + Ciudad de México (1376330), asia (19,7 GB) → Tokyo'nun 23 özel bölgesi (23 ilişkinin birleşimi).
+- Doğrulama: aynı okuyucu Berlin-Brandenburg dosyasıyla çalıştırıldı; Berlin sonucu GeoPackage yoluyla birebir aynı (alan 887,6 km², bütün sınıflarda geçiş/şerit sayıları, ray geçişleri).
+- Kapsama: İstanbul ve Tokyo'da sınırın deniz kısmı kutu kenarına 0,05°'den yakın olduğu için otomatik bayrak "False"; ama bütün sınır üyelerinin bütün düğümleri kutu içinde
+  ve bütün kara geçişleri kutu kenarından ≥ 0,07° içeride (elle kontrol edildi).
+- İstanbul'un OSM il sınırı denizi içerir (11.269 km²; kara alanı ~5.343 km²). Karadan çıkış: batıda O-3, D100, D110, D567, D020; doğuda O-4, O-7, D100, Şile/Gebze yolları.
+
+## Yorum uyarısı (videoya girmeli)
+"Sınırdan çıkmak" idari bölgeden çıkmak demektir, güvenli bölgeye varmak değil. Paris şehri ve LA şehri gibi komşu belediyelerle iç içe sınırlarda
+çok sayıda cadde sınırı keser (LA: 278 ana şerit) — bu, gerçek bir bölgesel tahliyenin kapasitesini abartır.
