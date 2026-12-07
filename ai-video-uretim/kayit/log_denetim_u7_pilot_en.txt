@@ -32,8 +32,5 @@
 [GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %100.0 (214 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u7_pilot_en/u7_pilot_en.srt
 [GEÇTİ ] goruntu — Video-ses süre uyumu: video 89.83 sn / ses 89.83 sn
-[UYARI ] goruntu — Siyah kare (>0,5 sn): [('0', '0.566667'), ('56.4333', '56.9333'), ('68.9', '76'), ('77.4', '79.0667')]
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('0', '0.566667'), ('56.4333', '56.9333'), ('68.9', '69.4667')]
 [GEÇTİ ] goruntu — Donmuş görüntü (>2,5 sn): []
-[GEÇTİ ] goruntu — Kare paftası: out/u7_pilot_en/pafta.jpg (gözle incelenmeli)
-[GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
-ÖZET {'GEÇTİ': 35, 'UYARI': 3, 'KALDI': 0}
