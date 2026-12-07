@@ -1,9 +1,9 @@
 {
  "kimlik": "u7_tam_tr",
  "ozet": {
-  "GEÇTİ": 104,
-  "UYARI": 21,
-  "KALDI": 6
+  "GEÇTİ": 103,
+  "UYARI": 24,
+  "KALDI": 4
  },
  "kontroller": [
   {
@@ -418,7 +418,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kanca",
    "durum": "GEÇTİ",
-   "detay": "0.015; düşük güvenli: ['onda', 'onu', 'gerçek']"
+   "detay": "0.030; düşük güvenli: ['il.']"
   },
   {
    "alan": "ses",
@@ -430,13 +430,13 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kurallar",
    "durum": "GEÇTİ",
-   "detay": "0.032; düşük güvenli: ['kaç']"
+   "detay": "0.032; düşük güvenli: []"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) mississauga",
    "durum": "UYARI",
-   "detay": "0.086; düşük güvenli: ['Klor', 'savga']"
+   "detay": "0.114; düşük güvenli: ['Klor']"
   },
   {
    "alan": "ses",
@@ -447,8 +447,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) rita",
-   "durum": "KALDI",
-   "detay": "0.188; düşük güvenli: ['daha', 'nin']"
+   "durum": "GEÇTİ",
+   "detay": "0.062; düşük güvenli: ['Şimdi', 'Ritaka', 'Houston']"
   },
   {
    "alan": "ses",
@@ -460,19 +460,19 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) serit",
    "durum": "GEÇTİ",
-   "detay": "0.072; düşük güvenli: ['800', 'Jasper']"
+   "detay": "0.058; düşük güvenli: ['gerçek', 'bir', 'Jasper']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar serit",
-   "durum": "UYARI",
-   "detay": "altyazı ['600', '800', '1000', '2024', '800'] / duyulan ['600', '800', '2024', '800']"
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['600', '800', '1000', '2024', '800'] / duyulan ['600', '800', '1000', '2024', '800']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sinir",
    "durum": "UYARI",
-   "detay": "0.145; düşük güvenli: ['Mapton', 'Kurad']"
+   "detay": "0.145; düşük güvenli: ['Mapton']"
   },
   {
    "alan": "ses",
@@ -495,8 +495,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kuyruk",
-   "durum": "UYARI",
-   "detay": "0.095; düşük güvenli: ['İkisini', 'de', '1']"
+   "durum": "GEÇTİ",
+   "detay": "0.048; düşük güvenli: ['ve', '1']"
   },
   {
    "alan": "ses",
@@ -508,7 +508,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sehir_la",
    "durum": "GEÇTİ",
-   "detay": "0.032; düşük güvenli: ['Los']"
+   "detay": "0.048; düşük güvenli: ['Ana', 'onu']"
   },
   {
    "alan": "ses",
@@ -520,7 +520,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sehir_paris",
    "durum": "GEÇTİ",
-   "detay": "0.023; düşük güvenli: []"
+   "detay": "0.068; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -543,32 +543,32 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sehir_seul",
-   "durum": "GEÇTİ",
-   "detay": "0.048; düşük güvenli: ['Seul.', 'Los', '3']"
+   "durum": "UYARI",
+   "detay": "0.095; düşük güvenli: ['Seul.', 'Füldür', 'Los']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar sehir_seul",
    "durum": "UYARI",
-   "detay": "altyazı ['2024', '32', '143', '34'] / duyulan ['2024', '3', '143', '3', '34']"
+   "detay": "altyazı ['2024', '32', '143', '34'] / duyulan ['2024', '3', '2', '143', '34']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sehir_londra",
    "durum": "KALDI",
-   "detay": "0.265; düşük güvenli: ['em', \"'e\", 'sılına', 'Seul']"
+   "detay": "0.162; düşük güvenli: ['seyül']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar sehir_londra",
    "durum": "UYARI",
-   "detay": "altyazı ['2023', '26', '116', '1', '4', '25', '34'] / duyulan ['2023', '2', '6', '116', '34']"
+   "detay": "altyazı ['2023', '26', '116', '1', '4', '25', '34'] / duyulan ['2023', '2', '6', '116', '1', '4', '25', '34']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sehir_newyork",
    "durum": "GEÇTİ",
-   "detay": "0.000; düşük güvenli: ['New']"
+   "detay": "0.000; düşük güvenli: []"
   },
   {
    "alan": "ses",
@@ -579,32 +579,32 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sehir_berlin",
-   "durum": "KALDI",
-   "detay": "0.188; düşük güvenli: ['bir']"
+   "durum": "UYARI",
+   "detay": "0.125; düşük güvenli: ['ana', '1']"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar sehir_berlin",
    "durum": "UYARI",
-   "detay": "altyazı ['123', '39', '7', '2'] / duyulan ['2', '3', '39', '7', '2']"
+   "detay": "altyazı ['123', '39', '7', '2'] / duyulan ['1', '23', '39', '7', '1', '2']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sehir_moskova",
    "durum": "KALDI",
-   "detay": "0.261; düşük güvenli: ['Auto']"
+   "detay": "0.217; düşük güvenli: []"
   },
   {
    "alan": "ses",
    "kontrol": "Sayılar sehir_moskova",
    "durum": "GEÇTİ",
-   "detay": "altyazı ['2012', '4', '113'] / duyulan ['2012', '4', '113', '2']"
+   "detay": "altyazı ['2012', '4', '113'] / duyulan ['2012', '4', '113']"
   },
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sehir_mexico",
-   "durum": "GEÇTİ",
-   "detay": "0.037; düşük güvenli: ['Mexico']"
+   "durum": "UYARI",
+   "detay": "0.111; düşük güvenli: ['Mexico', 'ana']"
   },
   {
    "alan": "ses",
@@ -615,8 +615,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sehir_istanbul",
-   "durum": "GEÇTİ",
-   "detay": "0.075; düşük güvenli: ['ya', 'birinci']"
+   "durum": "KALDI",
+   "detay": "0.225; düşük güvenli: ['yoll']"
   },
   {
    "alan": "ses",
@@ -652,7 +652,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) kapi_basina",
    "durum": "GEÇTİ",
-   "detay": "0.047; düşük güvenli: ['4', 'Mexico', '9', '600']"
+   "detay": "0.047; düşük güvenli: ['4', 'Mexico', '9', 'az']"
   },
   {
    "alan": "ses",
@@ -663,8 +663,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) ayni_anda",
-   "durum": "GEÇTİ",
-   "detay": "0.069; düşük güvenli: ['Ya']"
+   "durum": "UYARI",
+   "detay": "0.086; düşük güvenli: ['Ya', 'Los']"
   },
   {
    "alan": "ses",
@@ -675,8 +675,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) hizlandirma",
-   "durum": "GEÇTİ",
-   "detay": "0.076; düşük güvenli: ['ne', 'Mexico', '5', 'Bliste']"
+   "durum": "UYARI",
+   "detay": "0.106; düşük güvenli: ['Mexico', '5', 'Bliste']"
   },
   {
    "alan": "ses",
@@ -688,7 +688,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) sinirlar",
    "durum": "GEÇTİ",
-   "detay": "0.021; düşük güvenli: ['Şimdi', 'an']"
+   "detay": "0.021; düşük güvenli: ['an']"
   },
   {
    "alan": "ses",
@@ -718,7 +718,7 @@
    "alan": "ses",
    "kontrol": "WER toplam (sayılar hariç)",
    "durum": "UYARI",
-   "detay": "0.078"
+   "detay": "0.079"
   },
   {
    "alan": "ses",
@@ -735,8 +735,8 @@
   {
    "alan": "sure",
    "kontrol": "Hedef süre",
-   "durum": "KALDI",
-   "detay": "812.5 sn (hedef 840–1080 sn)"
+   "durum": "GEÇTİ",
+   "detay": "840.3 sn (hedef 840–1080 sn)"
   },
   {
    "alan": "altyazi",
@@ -748,7 +748,7 @@
    "alan": "altyazi",
    "kontrol": "Süre sınırları",
    "durum": "GEÇTİ",
-   "detay": "toplam 812.539 sn"
+   "detay": "toplam 840.256 sn"
   },
   {
    "alan": "altyazi",
@@ -766,19 +766,19 @@
    "alan": "goruntu",
    "kontrol": "Video-ses süre uyumu",
    "durum": "GEÇTİ",
-   "detay": "video 812.54 sn / ses 812.54 sn"
+   "detay": "video 840.26 sn / ses 840.26 sn"
   },
   {
    "alan": "goruntu",
    "kontrol": "Siyah kare (>0,5 sn)",
    "durum": "UYARI",
-   "detay": "[('0', '0.6'), ('35.5667', '37.2667'), ('37.8667', '40.4333'), ('138.067', '139.767'), ('221.5', '226.767')]"
+   "detay": "[('0', '0.6'), ('36.8333', '38.5333'), ('39.1333', '41.8667'), ('143.267', '144.967'), ('229.567', '235')]"
   },
   {
    "alan": "goruntu",
    "kontrol": "Donmuş görüntü (>2,5 sn)",
    "durum": "UYARI",
-   "detay": "['110.967', '205.733', '636.367', '783.333']"
+   "detay": "['39.2667', '213.3', '658.433', '696.367', '816.667']"
   },
   {
    "alan": "goruntu",
