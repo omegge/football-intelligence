@@ -233,9 +233,9 @@ export const UyariSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
       {maddeler.map((m, i) => (
         <Yazi key={i} x={100} y={240 + i * 66} boy={32} renk={tema.ikincil} o={ac(f, 10 + i * 18)}>✕ {m}</Yazi>
       ))}
-      <Yazi x={100} y={500} boy={24} renk={AMBER} o={ac(f, 70)} gen={760}>{t(dil, "Real evacuations are slower. Hurricane Rita, 2005: traffic jams over 100 miles long.", "Gerçek tahliyeler daha yavaş. Rita Kasırgası, 2005: 160 km'yi aşan trafik kuyrukları.")}</Yazi>
+      <Yazi x={100} y={500} boy={30} renk={AMBER} o={ac(f, 70)} gen={760}>{t(dil, "Real evacuations are slower. Hurricane Rita, 2005: traffic jams over 100 miles long.", "Gerçek tahliyeler daha yavaş. Rita Kasırgası, 2005: 160 km'yi aşan trafik kuyrukları.")}</Yazi>
       <Yazi x={100} y={700} boy={32} renk={tema.metin} o={ac(f, kSinir)} gen={760}>{t(dil, "Crossing the city line ≠ being safe", "Şehir sınırını geçmek ≠ güvende olmak")}</Yazi>
-      <Harita k="paris" cx={1380} cy={480} kutu={[760, 520]} p={ac(f, kParis, 30)} cikisO={ac(f, kParis + 10, 20)} dil={dil} tema={tema} />
+      <Harita k="paris" cx={1380} cy={480} kutu={[760, 520]} p={0.45 + 0.55 * ac(f, kParis, 30)} akis={0.6} cikisO={0.3 + 0.7 * ac(f, kParis + 10, 20)} dil={dil} tema={tema} />
       <Yazi x={1380} y={800} hiza="center" gen={800} boy={28} renk={tema.metin} o={ac(f, kParis + 10)}>{t(dil, `City of Paris: ${sayi(SEH.paris.alan_km2.deger, dil)} km², ${SEH.paris.serit.deger} lanes out`, `Paris şehri: ${sayi(SEH.paris.alan_km2.deger, dil)} km², ${SEH.paris.serit.deger} çıkış şeridi`)}</Yazi>
       <Yazi x={1380} y={845} hiza="center" gen={800} boy={21} renk={tema.ikincil} o={ac(f, kParis + 10)}>{t(dil, "Beyond the ring road the suburbs begin at once", "Çevre yolunun hemen ardında banliyöler başlıyor")}</Yazi>
       <OsmNot dil={dil} tema={tema} ek={t(dil, "Rita: Wikipedia, 'Hurricane Rita evacuation'", "Rita: Wikipedia, 'Hurricane Rita evacuation'")} />

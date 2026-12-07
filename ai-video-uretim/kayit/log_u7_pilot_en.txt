@@ -1,0 +1,20 @@
+▶ tts
+  ✓ tts: 37.0 sn (CPU 114.6 sn)
+▶ tts_kalite_kapisi
+   kötü kalan cümle: 0 / 6
+  ✓ tts_kalite_kapisi: 25.3 sn (CPU 51.0 sn)
+▶ zamanlama_ve_birlestirme
+  ✓ zamanlama_ve_birlestirme: 0.9 sn (CPU 0.8 sn)
+▶ whisper_hizalama
+  ✓ whisper_hizalama: 23.5 sn (CPU 49.5 sn)
+▶ altyazi_esleme
+  ✓ altyazi_esleme: 0.0 sn (CPU 0.0 sn)
+▶ muzik_sfx
+  ✓ muzik_sfx: 7.7 sn (CPU 7.7 sn)
+▶ miks_loudness
+  ✓ miks_loudness: 7.4 sn (CPU 7.5 sn)
+▶ render
+  ✓ render: 190.6 sn (CPU 116.2 sn)
+▶ mux
+  ✓ mux: 3.6 sn (CPU 3.7 sn)
+{"kimlik": "u7_pilot_en", "dil": "en", "motor": "kokoro", "ses": "bm_lewis", "basla": "2026-12-07T15:39:26", "tts_kalite": {"kanca": [{"cumle": "Imagine everyone in Istanbul had to leav", "denemeler": [{"tohum": 0, "wer": 0.0, "duyulan": "Imagine everyone in Istanbul had to leave by car. That is about four million cars, and every one of them has to cross the city line. On the main roads, there are only 27 lanes heading out. Even if everything goes right, getting nine in ten cars out would take about nine days."}]}], "yontem": [{"cumle": "How do we know? During real hurricane ev", "denemeler": [{"tohum": 0, "wer": 0.071, "duyulan": "How do we know? During real hurricane evacuations, engineers counted the cars. A jammed motorway lane carries about 600 cars an hour. So we took each city's official car count, found every main road crossing its border on open street map, and let the cars out."}]}], "siralama": [{"cumle": "Here are ten cities, if most people leav", "denemeler": [{"tohum": 0, "wer": 0.0, "duyulan": "Here are 10 cities if most people leave within 12 hours. Los Angeles and Paris, about half a day. Tokyo, about one day. Seoul and London, about a day and a half. New York, Berlin and Moscow, around two days. Mexico City, five. And Istanbul, about nine."}]}], "darbogaz": [{"cumle": "Why Istanbul? It has more cars than Lond", "denemeler": [{"tohum": 0, "wer": 0.0, "duyulan": "Why Istanbul? It has more cars than London, but less than a quarter of London's exit lanes. 27 against 116. The cars are not the problem. The door is."}]}], "uyari": [{"cumle": "These are best-case numbers: no crashes,", "denemeler": [{"tohum": 0, "wer": 0.0, "duyulan": "These are best case numbers. No crashes, no fuel stops, every lane full all the time. And crossing the city line is not the same as being safe. Paris and Lowe's angels look fast partly because their borders are drawn tight around the centre."}]}], "kapanis": [{"cumle": "A city is only as big as its way out.", "denemeler": [{"tohum": 0, "wer": 0.0, "duyulan": "A city is only as big as its way out."}]}]}, "tempo": 1.0, "ses_olcum": {"lufs": -14.0, "tepe_dbfs": -1.5, "lra": 3.4}, "cikti": "out/u7_pilot_en/u7_pilot_en_gercekci.mp4", "toplam_duvar_sn": 296.1, "video_sn": 89.83}

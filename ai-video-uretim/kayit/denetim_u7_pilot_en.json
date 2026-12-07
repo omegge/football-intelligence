@@ -1,0 +1,238 @@
+{
+ "kimlik": "u7_pilot_en",
+ "ozet": {
+  "GEÇTİ": 35,
+  "UYARI": 3,
+  "KALDI": 0
+ },
+ "kontroller": [
+  {
+   "alan": "bilim",
+   "kontrol": "kanca:sehirler.istanbul.arac",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer [3793152, 4125000] (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "kanca:sehirler.istanbul.serit",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 27 / model 27 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "kanca:sehirler.istanbul.t90_planli_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [8.8, 9.5] / model [8.8, 9.5] (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "yontem:akis_arac_sa_serit",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 600 / model 600 (fark %0.00, sınıf LITERATUR)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "siralama:sehirler.la.t90_planli_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [0.5, 0.5] / model [0.5, 0.5] (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "siralama:sehirler.paris.t90_planli_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [0.5, 0.5] / model [0.5, 0.5] (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "siralama:sehirler.tokyo.t90_planli_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [1.1, 1.1] / model [1.1, 1.1] (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "siralama:sehirler.seul.t90_planli_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [1.4, 1.4] / model [1.4, 1.4] (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "siralama:sehirler.londra.t90_planli_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [1.4, 1.4] / model [1.4, 1.4] (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "siralama:sehirler.newyork.t90_planli_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [1.7, 2.0] / model [1.7, 2.0] (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "siralama:sehirler.berlin.t90_planli_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [2.0, 2.0] / model [2.0, 2.0] (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "siralama:sehirler.moskova.t90_planli_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [2.2, 2.3] / model [2.2, 2.3] (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "siralama:sehirler.mexico.t90_planli_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo [5.0, 5.0] / model [5.0, 5.0] (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "darbogaz:sehirler.londra.serit",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 116 / model 116 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "darbogaz:sehirler.londra.arac",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer [2600000, 2600000] (NASA)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kanca",
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar kanca",
+   "durum": "UYARI",
+   "detay": "altyazı ['4', '27', '9', '10', '9'] / duyulan ['27']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) yontem",
+   "durum": "GEÇTİ",
+   "detay": "0.071; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar yontem",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['600'] / duyulan ['600']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) siralama",
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: ['10', 'Los']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar siralama",
+   "durum": "UYARI",
+   "detay": "altyazı ['10', '12', '1', '2', '5', '9'] / duyulan ['10', '12']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) darbogaz",
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar darbogaz",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['27', '116'] / duyulan ['27', '116']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) uyari",
+   "durum": "GEÇTİ",
+   "detay": "0.048; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kapanis",
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER toplam (sayılar hariç)",
+   "durum": "GEÇTİ",
+   "detay": "0.025"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Ses yüksekliği",
+   "durum": "GEÇTİ",
+   "detay": "-14.0 LUFS (hedef -14 ±1)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Gerçek tepe",
+   "durum": "GEÇTİ",
+   "detay": "-1.5 dBFS (≤ -1,0)"
+  },
+  {
+   "alan": "sure",
+   "kontrol": "Hedef süre",
+   "durum": "GEÇTİ",
+   "detay": "89.8 sn (hedef 60–90 sn)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Zaman sırası",
+   "durum": "GEÇTİ",
+   "detay": "226 sözcük"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Süre sınırları",
+   "durum": "GEÇTİ",
+   "detay": "toplam 89.825 sn"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Sözcük-ses uyumu (±250 ms)",
+   "durum": "GEÇTİ",
+   "detay": "%100.0 (214 eşleşen sözcük)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "SRT dosyası",
+   "durum": "GEÇTİ",
+   "detay": "out/u7_pilot_en/u7_pilot_en.srt"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Video-ses süre uyumu",
+   "durum": "GEÇTİ",
+   "detay": "video 89.83 sn / ses 89.83 sn"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Siyah kare (>0,5 sn)",
+   "durum": "UYARI",
+   "detay": "[('0', '0.566667'), ('56.4333', '56.9333'), ('68.9', '76'), ('77.4', '79.0667')]"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Donmuş görüntü (>2,5 sn)",
+   "durum": "GEÇTİ",
+   "detay": "[]"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Kare paftası",
+   "durum": "GEÇTİ",
+   "detay": "out/u7_pilot_en/pafta.jpg (gözle incelenmeli)"
+  },
+  {
+   "alan": "lisans",
+   "kontrol": "Varlık lisans manifesti",
+   "durum": "GEÇTİ",
+   "detay": "eksik: []"
+  }
+ ]
+}

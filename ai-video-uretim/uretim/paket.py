@@ -138,11 +138,38 @@ METIN_U5 = {
     },
 }
 
+METIN_U7 = {
+    "en": {
+        "basliklar": ["How Long Would It Take to Evacuate a City? We Did the Math for 10 Cities", "Evacuating Istanbul by Car Would Take 9 Days. Here's the Math",
+                      "We Counted Every Road Out of 10 Megacities"],
+        "giris": "If everyone in a city had to leave by car, how long would it take? We took official car counts, counted every main road crossing the city boundary in OpenStreetMap, and used the traffic flow measured during real hurricane evacuations. Los Angeles and Paris: about half a day. London and Seoul: a day and a half. Mexico City: 5 days. Istanbul: about 9 days. Every number is labelled with how it was obtained.",
+        "bolumler": "Chapters",
+        "siniflar": "How to read the labels: MEASURED = official count or field study · CALCULATED = our point-queue (bottleneck) model, code public · FROM LITERATURE = published traffic measurements · ILLUSTRATION = visual only, no numerical claim.",
+        "varsayim": "Assumptions & limits: best case only (no crashes, breakdowns or fuel stops; every exit lane full at 600 cars/h, contraflow 800 on motorways only). Time = when 90% of cars have crossed the administrative boundary; 90% of households leave within 12 h (our assumption). Crossing the city line is NOT the same as reaching safety; Paris and Los Angeles boundaries are tightly drawn. Only private cars are counted: trains, ferries, buses and walking were NOT calculated. Car counts use different definitions (cars, all vehicles, derived lower bounds) and are shown as ranges. Manhattan and Paris with its inner suburbs were not calculated (no car count found). No casualty estimates.",
+        "kaynak": "Sources: road network © OpenStreetMap contributors (ODbL), BBBike extracts of 6–7 Dec 2026. Flow: Dixit, Wolshon & Montz 2011, TRB Annual Meeting (OpenAlex W277532857); Borody et al. 2026, Transportation Research Interdisciplinary Perspectives 36:101861 (Jasper 2024). Cars: Transport for London (Travel in London 2024); DRIEAT Île-de-France; Amt für Statistik Berlin-Brandenburg; NYC DOT and NYS DMV (2023); Seoul Metropolitan Government (2024); TÜİK (Nov 2024, Apr 2026, as reported); Russian Interior Ministry via statbase.ru; INEGI (2023); Kanto District Transport Bureau / MLIT (31 Mar 2025); US Census ACS 2019–2023 (Los Angeles, derived lower bound). Wikipedia (accessed 2026-12-06): Hurricane Rita evacuation, Hurricane Rita, 1979 Mississauga train derailment, Transportation in New York City.",
+        "yz": "Production note: narration is synthetic (open-source Kokoro TTS); all visuals are computer-generated maps, charts and animation; music and sound effects were synthesised procedurally.",
+        "etiket": ["evacuation", "city evacuation", "traffic", "istanbul", "urban planning", "what if", "openstreetmap", "data visualization", "science explained", "megacities"],
+        "shorts": {"kanca": "Evacuating Istanbul: 9 days #shorts", "kuyruk": "A 3.8 million car queue #shorts", "darbogaz": "London vs Istanbul: count the exits #shorts", "sinir": "The bridge our code forgot #shorts"},
+    },
+    "tr": {
+        "basliklar": ["Bir Şehri Boşaltmak Ne Kadar Sürer? 10 Şehir İçin Hesapladık", "İstanbul'u Arabayla Boşaltmak 9 Gün Sürer. İşte Hesabı", "10 Mega Şehrin Bütün Çıkış Yollarını Saydık"],
+        "giris": "Bir şehirde herkes arabayla ayrılmak zorunda kalsa ne kadar sürer? Resmi araç sayılarını aldık, OpenStreetMap'te şehir sınırını geçen her ana yolu saydık ve gerçek kasırga tahliyelerinde ölçülen trafik akışını kullandık. Los Angeles ve Paris: yaklaşık yarım gün. Londra ve Seul: bir buçuk gün. Mexico City: 5 gün. İstanbul: yaklaşık 9 gün. Her sayının nasıl elde edildiği etiketli.",
+        "bolumler": "Bölümler",
+        "siniflar": "Etiketler: ÖLÇÜLDÜ = resmi sayım ya da saha çalışması · HESAPLANDI = nokta kuyruk (darboğaz) modelimiz, kod açık · LİTERATÜR = yayımlanmış trafik ölçümleri · CANLANDIRMA = yalnızca görsel, sayısal iddia yok.",
+        "varsayim": "Varsayımlar ve sınırlar: yalnızca en iyi durum (kaza, arıza, yakıt molası yok; her çıkış şeridi saatte 600 araçla dolu, ters yönde yalnız otoyollarda 800). Süre = araçların %90'ının idari sınırı geçtiği an; hanelerin %90'ı 12 saat içinde çıkar (varsayımımız). Şehir sınırını geçmek güvende olmak DEĞİLDİR; Paris ve Los Angeles sınırları sıkı çizilidir. Yalnızca özel otomobiller sayıldı: tren, vapur, otobüs ve yürüyüş HESAPLANMADI. Araç sayıları farklı tanımlara dayanır (otomobil, bütün taşıtlar, türetilmiş alt sınır) ve aralık olarak gösterilir. Manhattan ile Paris + iç banliyöler hesaplanmadı (araç sayısı bulunamadı). Can kaybı tahmini yapılmadı.",
+        "kaynak": "Kaynaklar: yol ağı © OpenStreetMap katkıcıları (ODbL), BBBike kesitleri 6–7 Ara 2026. Akış: Dixit, Wolshon ve Montz 2011, TRB Yıllık Toplantısı (OpenAlex W277532857); Borody vd. 2026, Transportation Research Interdisciplinary Perspectives 36:101861 (Jasper 2024). Araçlar: Londra Ulaşım İdaresi (Travel in London 2024); DRIEAT Île-de-France; Amt für Statistik Berlin-Brandenburg; NYC DOT ve NYS DMV (2023); Seul Büyükşehir Belediyesi (2024); TÜİK (Kas 2024, Nis 2026, basında aktarılan); Rusya İçişleri Bakanlığı (statbase.ru); INEGI (2023); Kanto Bölge Ulaştırma Müdürlüğü / MLIT (31 Mart 2025); ABD Nüfus Bürosu ACS 2019–2023 (Los Angeles, türetilmiş alt sınır). Wikipedia (erişim 2026-12-06): Hurricane Rita evacuation, Hurricane Rita, 1979 Mississauga train derailment, Transportation in New York City.",
+        "yz": "Üretim notu: seslendirme yapaydır (açık kaynak TTS, Chatterbox); tüm görseller bilgisayarla üretilmiş harita, grafik ve animasyondur; müzik ve ses efektleri yordamsal olarak sentezlendi.",
+        "etiket": ["tahliye", "şehir tahliyesi", "trafik", "istanbul", "acil durum", "şehircilik", "openstreetmap", "veri görselleştirme", "bilim", "mega şehirler"],
+        "shorts": {"kanca": "İstanbul'u boşaltmak: 9 gün #shorts", "kuyruk": "3,8 milyon araçlık kuyruk #shorts", "darbogaz": "Londra ve İstanbul: çıkışları sayın #shorts", "sinir": "Kodumuzun unuttuğu köprü #shorts"},
+    },
+}
+
 PROJE = {"u1_tam": {"metin": METIN_U1, "kr": "U1KucukResim", "dikey": "U1Dikey"},
          "u2_tam": {"metin": METIN_U2, "kr": "U2KucukResim", "dikey": None},
          "u3_tam": {"metin": METIN_U3, "kr": "U3KucukResim", "dikey": None},
          "u4_tam": {"metin": METIN_U4, "kr": "U4KucukResim", "dikey": None},
-         "u5_tam": {"metin": METIN_U5, "kr": "U5KucukResim", "dikey": None}}
+         "u5_tam": {"metin": METIN_U5, "kr": "U5KucukResim", "dikey": None},
+         "u7_tam": {"metin": METIN_U7, "kr": "U7KucukResim", "dikey": None}}
 
 
 def zd(sn):
