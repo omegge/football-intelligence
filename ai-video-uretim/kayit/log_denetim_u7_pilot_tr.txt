@@ -33,3 +33,7 @@
 [GEÇTİ ] altyazi — SRT dosyası: out/u7_pilot_tr/u7_pilot_tr.srt
 [GEÇTİ ] goruntu — Video-ses süre uyumu: video 90.33 sn / ses 90.33 sn
 [UYARI ] goruntu — Siyah kare (>0,5 sn): [('0', '0.6'), ('60.1', '60.6333'), ('73', '73.6')]
+[GEÇTİ ] goruntu — Donmuş görüntü (>2,5 sn): []
+[GEÇTİ ] goruntu — Kare paftası: out/u7_pilot_tr/pafta.jpg (gözle incelenmeli)
+[GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
+ÖZET {'GEÇTİ': 32, 'UYARI': 4, 'KALDI': 2}
