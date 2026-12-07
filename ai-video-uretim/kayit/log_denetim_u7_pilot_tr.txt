@@ -15,25 +15,21 @@
 [GEÇTİ ] bilim — darbogaz:sehirler.londra.arac: ölçülen değer [2600000, 2600000] (NASA)
 [UYARI ] ses — WER (sayılar hariç) kanca: 0.086; düşük güvenli: []
 [GEÇTİ ] ses — Sayılar kanca: altyazı ['4', '27', '9'] / duyulan ['4', '27', '10', '9', '9']
-[KALDI ] ses — WER (sayılar hariç) yontem: 0.200; düşük güvenli: ['kasuga']
+[GEÇTİ ] ses — WER (sayılar hariç) yontem: 0.027; düşük güvenli: ['kasuga', 'mapte']
 [GEÇTİ ] ses — Sayılar yontem: altyazı ['600'] / duyulan ['600']
 [GEÇTİ ] ses — WER (sayılar hariç) siralama: 0.029; düşük güvenli: ['1']
 [GEÇTİ ] ses — Sayılar siralama: altyazı ['10', '12', '1', '2', '5', '9'] / duyulan ['10', '12', '1', '1', '5', '2', '5', '9']
 [GEÇTİ ] ses — WER (sayılar hariç) darbogaz: 0.000; düşük güvenli: []
 [GEÇTİ ] ses — Sayılar darbogaz: altyazı ['116', '27'] / duyulan ['4', '116', '27']
-[UYARI ] ses — WER (sayılar hariç) uyari: 0.083; düşük güvenli: []
+[UYARI ] ses — WER (sayılar hariç) uyari: 0.143; düşük güvenli: ['de']
 [GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.000; düşük güvenli: []
-[UYARI ] ses — WER toplam (sayılar hariç): 0.084
-[GEÇTİ ] ses — Ses yüksekliği: -14.5 LUFS (hedef -14 ±1)
+[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.060
+[GEÇTİ ] ses — Ses yüksekliği: -14.6 LUFS (hedef -14 ±1)
 [GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
-[KALDI ] sure — Hedef süre: 90.3 sn (hedef 60–90 sn)
-[GEÇTİ ] altyazi — Zaman sırası: 186 sözcük
-[GEÇTİ ] altyazi — Süre sınırları: toplam 90.332 sn
+[GEÇTİ ] sure — Hedef süre: 89.8 sn (hedef 60–90 sn)
+[GEÇTİ ] altyazi — Zaman sırası: 185 sözcük
+[GEÇTİ ] altyazi — Süre sınırları: toplam 89.776 sn
 [GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %100.0 (167 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u7_pilot_tr/u7_pilot_tr.srt
-[GEÇTİ ] goruntu — Video-ses süre uyumu: video 90.33 sn / ses 90.33 sn
-[UYARI ] goruntu — Siyah kare (>0,5 sn): [('0', '0.6'), ('60.1', '60.6333'), ('73', '73.6')]
-[GEÇTİ ] goruntu — Donmuş görüntü (>2,5 sn): []
-[GEÇTİ ] goruntu — Kare paftası: out/u7_pilot_tr/pafta.jpg (gözle incelenmeli)
-[GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
-ÖZET {'GEÇTİ': 32, 'UYARI': 4, 'KALDI': 2}
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 89.78 sn / ses 89.78 sn
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('0', '0.6'), ('60.2', '60.7333'), ('73.1', '73.7')]

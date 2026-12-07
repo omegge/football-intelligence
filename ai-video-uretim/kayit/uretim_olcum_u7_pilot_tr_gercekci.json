@@ -2,26 +2,26 @@
  "asamalar": [
   {
    "asama": "tts",
-   "duvar_sn": 808.4,
-   "cpu_sn": 2242.1,
-   "tepe_rss_mb_cocuk": 5458
+   "duvar_sn": 592.2,
+   "cpu_sn": 2267.0,
+   "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "tts_kalite_kapisi",
-   "duvar_sn": 657.7,
-   "cpu_sn": 2233.1,
+   "duvar_sn": 584.0,
+   "cpu_sn": 1980.6,
    "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "zamanlama_ve_birlestirme",
-   "duvar_sn": 0.8,
+   "duvar_sn": 0.7,
    "cpu_sn": 0.8,
    "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "whisper_hizalama",
-   "duvar_sn": 31.0,
-   "cpu_sn": 65.2,
+   "duvar_sn": 28.9,
+   "cpu_sn": 60.5,
    "tepe_rss_mb_cocuk": 6739
   },
   {
@@ -32,26 +32,26 @@
   },
   {
    "asama": "muzik_sfx",
-   "duvar_sn": 7.8,
-   "cpu_sn": 7.7,
+   "duvar_sn": 7.5,
+   "cpu_sn": 7.4,
    "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "miks_loudness",
-   "duvar_sn": 9.0,
-   "cpu_sn": 9.0,
+   "duvar_sn": 8.1,
+   "cpu_sn": 8.2,
    "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "render",
-   "duvar_sn": 190.9,
-   "cpu_sn": 130.5,
+   "duvar_sn": 172.6,
+   "cpu_sn": 119.1,
    "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "mux",
-   "duvar_sn": 4.5,
-   "cpu_sn": 4.7,
+   "duvar_sn": 4.3,
+   "cpu_sn": 4.4,
    "tepe_rss_mb_cocuk": 6739
   }
  ],
@@ -59,7 +59,7 @@
  "dil": "tr",
  "motor": "chatterbox",
  "ses": "klon_lewis",
- "basla": "2026-12-07T15:44:36",
+ "basla": "2026-12-07T20:09:45",
  "tts_kalite": {
   "kanca": [
    {
@@ -180,7 +180,7 @@
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Biz de her şehrin resmi araç sayısını aldık. Open Street Map test sınırı geçen her ana yolu bulduk ve araçları yola çıkardık."
+      "duyulan": "Biz de her şehrin resmi araç sayısını aldık, Open Street makte sınırı geçen her ana yolu bulduk ve araçları yola çıkardık."
      }
     ]
    }
@@ -356,12 +356,12 @@
     ]
    },
    {
-    "cumle": "Ayrıca şehir sınırını geçmek güvende olm",
+    "cumle": "Şehir sınırını geçmek de güvende olmak d",
     "denemeler": [
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Ayrıca şehif sınırını geçmek güvende olmakla aynı şey değil."
+      "duyulan": "Şehir sınırını geçmek de güvende olmak demek değil."
      }
     ]
    },
@@ -391,11 +391,11 @@
  },
  "tempo": 1.15,
  "ses_olcum": {
-  "lufs": -14.5,
+  "lufs": -14.6,
   "tepe_dbfs": -1.5,
   "lra": 3.7
  },
  "cikti": "out/u7_pilot_tr/u7_pilot_tr_gercekci.mp4",
- "toplam_duvar_sn": 1710.1,
- "video_sn": 90.33
+ "toplam_duvar_sn": 1398.2,
+ "video_sn": 89.78
 }
