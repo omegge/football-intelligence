@@ -2,64 +2,73 @@
  "asamalar": [
   {
    "asama": "tts",
-   "duvar_sn": 4733.8,
-   "cpu_sn": 18425.4,
-   "tepe_rss_mb_cocuk": 6943
+   "duvar_sn": 375.1,
+   "cpu_sn": 1229.0,
+   "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "tts_kalite_kapisi",
-   "duvar_sn": 4576.6,
-   "cpu_sn": 16539.5,
-   "tepe_rss_mb_cocuk": 6943
+   "duvar_sn": 459.2,
+   "cpu_sn": 1493.8,
+   "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "zamanlama_ve_birlestirme",
-   "duvar_sn": 5.1,
-   "cpu_sn": 5.4,
-   "tepe_rss_mb_cocuk": 6943
+   "duvar_sn": 5.6,
+   "cpu_sn": 5.8,
+   "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "whisper_hizalama",
-   "duvar_sn": 211.2,
-   "cpu_sn": 435.4,
-   "tepe_rss_mb_cocuk": 6943
+   "duvar_sn": 215.1,
+   "cpu_sn": 443.4,
+   "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "altyazi_esleme",
    "duvar_sn": 0.0,
    "cpu_sn": 0.0,
-   "tepe_rss_mb_cocuk": 6943
+   "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "muzik_sfx",
-   "duvar_sn": 66.0,
-   "cpu_sn": 65.4,
-   "tepe_rss_mb_cocuk": 6943
+   "duvar_sn": 65.6,
+   "cpu_sn": 65.1,
+   "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "miks_loudness",
-   "duvar_sn": 68.2,
-   "cpu_sn": 68.7,
-   "tepe_rss_mb_cocuk": 6943
+   "duvar_sn": 69.0,
+   "cpu_sn": 69.3,
+   "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "render",
-   "duvar_sn": 1483.7,
-   "cpu_sn": 984.2,
-   "tepe_rss_mb_cocuk": 6943
+   "duvar_sn": 1505.2,
+   "cpu_sn": 1009.1,
+   "tepe_rss_mb_cocuk": 6739
   },
   {
    "asama": "mux",
-   "duvar_sn": 38.2,
-   "cpu_sn": 39.0,
-   "tepe_rss_mb_cocuk": 6943
+   "duvar_sn": 35.9,
+   "cpu_sn": 36.7,
+   "tepe_rss_mb_cocuk": 6739
   }
  ],
  "kimlik": "u7_tam_tr",
  "dil": "tr",
  "motor": "chatterbox",
  "ses": "klon_lewis",
- "basla": "2026-12-07T16:57:00",
+ "basla": "2026-12-07T21:13:17",
+ "tts_yeniden_uretilen": [
+  "rita_02.wav",
+  "sehir_tokyo_01.wav",
+  "sehir_tokyo_03.wav",
+  "sehir_londra_02.wav",
+  "sehir_londra_03.wav",
+  "sehir_berlin_00.wav",
+  "sinirlar_03.wav"
+ ],
  "tts_kalite": {
   "kanca": [
    {
@@ -2369,13 +2378,141 @@
    }
   ]
  },
- "tempo": 1.06,
+ "tts_yeniden_kullanildi": true,
+ "tts_kalite_yeniden": {
+  "rita": [
+   {
+    "cumle": "İki buçuk ile üç virgül yedi milyon aras",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.067,
+      "duyulan": "2 ,5 ile 3 ,7 milyon arası insan yola çıktı. Çoğu Houston bölgesinden çoğu arabayla ve çoğu aynı anda."
+     }
+    ]
+   }
+  ],
+  "sehir_tokyo": [
+   {
+    "cumle": "Japonya Ulaştırma Bakanlığı burada küçük",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.333,
+      "duyulan": "Japonya Ulaştıma Bakanlığı, burada küçük keye araçlar hariç yaklaşık 1 bilgül 6 milyon otomobil sayıyor, yani bu bir altsınır."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.267,
+      "duyulan": "Japonya Ulaştırma Bakanlığı, burada küçük key araçlar, hariç yaklaşık 1 ,6 milyon otomobili sayıyor. Yani bu bir altsımız."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.267,
+      "duyulan": "Japonya Ulaştırma Bakanlığı burada küçük key araçlar haric yaklaşık 1 ,6 milyon otomobili sayıyor, yani bu 1 ,6 sınır."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.267,
+      "duyulan": "Japonya 'ya ulaştırma bakanlığı. Burada küçük key araçlar, hariç yaklaşık 1 ,6 milyon otomobil sayıyor. Yani bu bir altsınır."
+     }
+    ]
+   },
+   {
+    "cumle": "Sonuç: bir günden biraz fazla.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Sonuç, bir günden biraz fazla."
+     }
+    ]
+   }
+  ],
+  "sehir_londra": [
+   {
+    "cumle": "Dışarı yüz on altı şerit çıkıyor; M1 ve ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.2,
+      "duyulan": "Dışarı 116 şerit çıkıyor, M1 ve M4 otoyollarından onlarca eskiya yoluna kadar."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.2,
+      "duyulan": "Dışarı 116 şerit çıkıyor. M1 ve M4 otoyollarından onlarca eski ayoluna kadar."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.167,
+      "duyulan": "Dışarı 116 şerit çıkıyor. M, 1 ve M, 4 otoyollarından onlarca eski ayoluna kadar."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.25,
+      "duyulan": "Dışarı 116 şerit çıkıyor. M, 1 ve M4 otoyollarından onlarca eskiya yoluna kadar."
+     }
+    ]
+   },
+   {
+    "cumle": "Bazı çıkışlar, M25 çevre otoyolunun sını",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Bazı çıkışlar, M25 çevre otoyolunun sınıra girip çıktığı yerler."
+     }
+    ]
+   }
+  ],
+  "sehir_berlin": [
+   {
+    "cumle": "Berlin'de bir virgül iki üç milyon otomo",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.333,
+      "duyulan": "Berlin'de 1 ,23 milyon otomobili var. Jondranın yarısı kadar."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.333,
+      "duyulan": "Berlin'de bir virgül 2 -3 milyon otomobil var, Londra 'nın yarısı kadar."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.333,
+      "duyulan": "Berlin'de 1 ,23 milyon otomobil var, Londra 'nın yarısı kadar."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.333,
+      "duyulan": "Berlin'de bir virgül 2 -3 milyon otomobil var, Londra 'nın yarısı kadar."
+     }
+    ]
+   }
+  ],
+  "sinirlar": [
+   {
+    "cumle": "Gerçek tahliyeler daha yavaş; Houston bu",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Gerçek tahliyeler daha yavaş Houston bunu gösterdi."
+     }
+    ]
+   }
+  ]
+ },
+ "tempo": 1.02,
  "ses_olcum": {
   "lufs": -14.3,
   "tepe_dbfs": -1.5,
-  "lra": 5.5
+  "lra": 5.6
  },
  "cikti": "out/u7_tam_tr/u7_tam_tr_gercekci.mp4",
- "toplam_duvar_sn": 11182.6,
- "video_sn": 812.54
+ "toplam_duvar_sn": 2730.7,
+ "video_sn": 840.26
 }
