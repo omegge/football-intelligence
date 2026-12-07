@@ -1,0 +1,1057 @@
+{
+ "id": "u7_tam",
+ "baslik": "How Long Would It Take to Evacuate a City? We Did the Math for 10 Cities",
+ "model_dosyasi": "src/veri/u7_modeller.json",
+ "kompozisyon": {
+  "en": "U7TamEN",
+  "tr": "U7TamTR"
+ },
+ "zamanlama_dosyasi": "src/projeler/u7/zamanlama_tam_{dil}.json",
+ "bolumler": [
+  {
+   "id": "kanca",
+   "sahne": "kanca",
+   "muzik_yogunluk": 0.35,
+   "sfx": [
+    {
+     "tur": "riser",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Imagine that everyone in Istanbul had to leave, by car. Not a few neighbourhoods. The whole province. That is about four million cars, and every one of them has to cross the same line on the map. On the main roads, there are only twenty-seven lanes heading out. Even if nothing goes wrong, it would take about nine days to get nine in ten cars across that line. In this video, we run the same calculation for ten of the world's biggest cities, with real road data and official car counts, and we show you every step.",
+    "altyazi": "Imagine that everyone in Istanbul had to leave, by car. Not a few neighbourhoods. The whole province. That is about 4 million cars, and every one of them has to cross the same line on the map. On the main roads, there are only 27 lanes heading out. Even if nothing goes wrong, it would take about 9 days to get 9 in 10 cars across that line. In this video, we run the same calculation for 10 of the world's biggest cities, with real road data and official car counts, and we show you every step."
+   },
+   "tr": {
+    "ses": "Herkesin İstanbul'u arabayla terk etmesi gerektiğini düşünün. Birkaç mahalle değil. Bütün il. Bu yaklaşık dört milyon araç demek ve her biri haritadaki aynı çizgiyi geçmek zorunda. Ana yollarda dışarı giden yalnızca yirmi yedi şerit var. Hiçbir şey ters gitmese bile, araçların onda dokuzunu o çizginin öbür yanına geçirmek yaklaşık dokuz gün sürer. Bu videoda aynı hesabı dünyanın en büyük şehirlerinden onu için, gerçek yol verisi ve resmi araç sayılarıyla yapıyoruz ve her adımı gösteriyoruz.",
+    "altyazi": "Herkesin İstanbul'u arabayla terk etmesi gerektiğini düşünün. Birkaç mahalle değil. Bütün il. Bu yaklaşık 4 milyon araç demek ve her biri haritadaki aynı çizgiyi geçmek zorunda. Ana yollarda dışarı giden yalnızca 27 şerit var. Hiçbir şey ters gitmese bile, araçların onda dokuzunu o çizginin öbür yanına geçirmek yaklaşık 9 gün sürer. Bu videoda aynı hesabı dünyanın en büyük şehirlerinden 10'u için, gerçek yol verisi ve resmi araç sayılarıyla yapıyoruz ve her adımı gösteriyoruz."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.istanbul.arac",
+     "deger": [
+      3793152,
+      4125000
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.istanbul.serit",
+     "deger": 27,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.istanbul.t90_planli_gun",
+     "deger": [
+      8.8,
+      9.5
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "kurallar",
+   "sahne": "kurallar",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "First, the rules. Every number on screen carries a label. Measured means it comes from an official count or a field study. Calculated means we worked it out, and the code is public. Illustration means the picture is there to help you see the idea, not to show real traffic. And there is one thing we will not do. We will not guess how many people would be hurt in any of these cities. We do not have a model for that, so we will not pretend to.",
+    "altyazi": "First, the rules. Every number on screen carries a label. Measured means it comes from an official count or a field study. Calculated means we worked it out, and the code is public. Illustration means the picture is there to help you see the idea, not to show real traffic. And there is one thing we will not do. We will not guess how many people would be hurt in any of these cities. We do not have a model for that, so we will not pretend to."
+   },
+   "tr": {
+    "ses": "Önce kurallar. Ekrandaki her sayının bir etiketi var. Ölçüldü, resmi bir sayımdan ya da saha çalışmasından geldiği anlamına geliyor. Hesaplandı, onu bizim çıkardığımız ve kodun açık olduğu anlamına geliyor. Canlandırma ise görüntünün fikri görmenize yardım etmek için orada olduğunu, gerçek trafiği göstermediğini söylüyor. Ve yapmayacağımız bir şey var. Bu şehirlerin hiçbirinde kaç kişinin zarar göreceğini tahmin etmeyeceğiz. Bunun için bir modelimiz yok, o yüzden varmış gibi davranmayacağız.",
+    "altyazi": "Önce kurallar. Ekrandaki her sayının bir etiketi var. Ölçüldü, resmi bir sayımdan ya da saha çalışmasından geldiği anlamına geliyor. Hesaplandı, onu bizim çıkardığımız ve kodun açık olduğu anlamına geliyor. Canlandırma ise görüntünün fikri görmenize yardım etmek için orada olduğunu, gerçek trafiği göstermediğini söylüyor. Ve yapmayacağımız bir şey var. Bu şehirlerin hiçbirinde kaç kişinin zarar göreceğini tahmin etmeyeceğiz. Bunun için bir modelimiz yok, o yüzden varmış gibi davranmayacağız."
+   },
+   "iddialar": [],
+   "bolum_basligi": {
+    "en": "The rules",
+    "tr": "Kurallar"
+   }
+  },
+  {
+   "id": "mississauga",
+   "sahne": "mississauga",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Cities have been emptied before. In November nineteen seventy-nine, a freight train carrying chlorine derailed in Mississauga, next to Toronto. About two hundred and eighteen thousand people, out of a population of two hundred and eighty-four thousand, were moved out in under twenty hours. It worked. But two hundred and eighteen thousand people is a small fraction of any city in this video.",
+    "altyazi": "Cities have been emptied before. In November 1979, a freight train carrying chlorine derailed in Mississauga, next to Toronto. About 218,000 people, out of a population of 284,000, were moved out in under 20 hours. It worked. But 218,000 people is a small fraction of any city in this video."
+   },
+   "tr": {
+    "ses": "Şehirler daha önce de boşaltıldı. Kasım bin dokuz yüz yetmiş dokuzda, klor taşıyan bir yük treni Toronto'nun hemen yanındaki Mississauga'da raydan çıktı. İki yüz seksen dört bin kişilik nüfustan yaklaşık iki yüz on sekiz bin kişi yirmi saatten kısa sürede dışarı çıkarıldı. İşe yaradı. Ama iki yüz on sekiz bin kişi, bu videodaki her şehrin küçük bir parçası.",
+    "altyazi": "Şehirler daha önce de boşaltıldı. Kasım 1979'da, klor taşıyan bir yük treni Toronto'nun hemen yanındaki Mississauga'da raydan çıktı. 284.000 kişilik nüfustan yaklaşık 218.000 kişi 20 saatten kısa sürede dışarı çıkarıldı. İşe yaradı. Ama 218.000 kişi, bu videodaki her şehrin küçük bir parçası."
+   },
+   "iddialar": [
+    {
+     "anahtar": "mississauga.kisi",
+     "deger": 218000,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "mississauga.nufus",
+     "deger": 284000,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "mississauga.saat",
+     "deger": 20,
+     "sinif": "OLCUM"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "It has happened before",
+    "tr": "Daha önce oldu"
+   }
+  },
+  {
+   "id": "rita",
+   "sahne": "rita",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Now a harder case. In September two thousand five, Hurricane Rita was heading for the Texas coast, weeks after Katrina. Somewhere between two and a half and three point seven million people left, most of them from the Houston area, most of them by car, and most of them at the same time. The motorways locked up. Traffic jams stretched for more than a hundred miles. About one hundred and seven deaths were linked to the evacuation itself, in heat and in traffic. That is more than the storm killed directly.",
+    "altyazi": "Now a harder case. In September 2005, Hurricane Rita was heading for the Texas coast, weeks after Katrina. Somewhere between 2.5 and 3.7 million people left, most of them from the Houston area, most of them by car, and most of them at the same time. The motorways locked up. Traffic jams stretched for more than 100 miles. About 107 deaths were linked to the evacuation itself, in heat and in traffic. That is more than the storm killed directly."
+   },
+   "tr": {
+    "ses": "Şimdi daha zor bir örnek. Eylül iki bin beşte, Katrina'dan birkaç hafta sonra, Rita Kasırgası Teksas kıyısına ilerliyordu. İki buçuk ile üç virgül yedi milyon arası insan yola çıktı; çoğu Houston bölgesinden, çoğu arabayla ve çoğu aynı anda. Otoyollar kilitlendi. Trafik kuyrukları yüz altmış kilometreyi aştı. Yaklaşık yüz yedi ölüm doğrudan tahliyenin kendisiyle, sıcakta ve trafikte yaşananlarla ilişkilendirildi. Bu, fırtınanın doğrudan öldürdüğünden fazla.",
+    "altyazi": "Şimdi daha zor bir örnek. Eylül 2005'te, Katrina'dan birkaç hafta sonra, Rita Kasırgası Teksas kıyısına ilerliyordu. 2,5 ile 3,7 milyon arası insan yola çıktı; çoğu Houston bölgesinden, çoğu arabayla ve çoğu aynı anda. Otoyollar kilitlendi. Trafik kuyrukları 160 km'yi aştı. Yaklaşık 107 ölüm doğrudan tahliyenin kendisiyle, sıcakta ve trafikte yaşananlarla ilişkilendirildi. Bu, fırtınanın doğrudan öldürdüğünden fazla."
+   },
+   "iddialar": [
+    {
+     "anahtar": "rita.kisi_milyon",
+     "deger": [
+      2.5,
+      3.7
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "rita.kuyruk_mil",
+     "deger": 100,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "rita.olum",
+     "deger": 107,
+     "sinif": "OLCUM"
+    }
+   ]
+  },
+  {
+   "id": "serit",
+   "sahne": "serit",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Why does it lock up? Because a lane can only carry so many cars. Traffic engineers counted vehicles during real hurricane evacuations: Ivan, Katrina and Gustav. When a motorway is packed with people fleeing, one lane carries about six hundred cars an hour, and it holds that rate for hours. That is lower than the peak on an ordinary busy morning. If you reverse the other carriageway so that every lane points out of town, each lane does a bit better: eight hundred to a thousand. A wildfire evacuation in Jasper, Canada, in twenty twenty-four, saw about eight hundred an hour on a single lane.",
+    "altyazi": "Why does it lock up? Because a lane can only carry so many cars. Traffic engineers counted vehicles during real hurricane evacuations: Ivan, Katrina and Gustav. When a motorway is packed with people fleeing, one lane carries about 600 cars an hour, and it holds that rate for hours. That is lower than the peak on an ordinary busy morning. If you reverse the other carriageway so that every lane points out of town, each lane does a bit better: 800 to 1,000. A wildfire evacuation in Jasper, Canada, in 2024, saw about 800 an hour on a single lane."
+   },
+   "tr": {
+    "ses": "Peki neden kilitleniyor? Çünkü bir şerit ancak belli sayıda araç taşıyabilir. Trafik mühendisleri gerçek kasırga tahliyelerinde, Ivan, Katrina ve Gustav'da araçları saydı. Kaçan insanlarla dolu bir otoyolda bir şerit saatte yaklaşık altı yüz araç taşıyor ve bu hızı saatlerce koruyor. Bu, sıradan yoğun bir sabahın zirvesinden düşük. Karşı yönü de çevirip bütün şeritleri şehirden dışarı yöneltirseniz, şerit başına biraz daha iyi oluyor: sekiz yüz ile bin arası. Kanada'nın Jasper kentindeki iki bin yirmi dört orman yangını tahliyesinde tek şeritte saatte yaklaşık sekiz yüz araç görüldü.",
+    "altyazi": "Peki neden kilitleniyor? Çünkü bir şerit ancak belli sayıda araç taşıyabilir. Trafik mühendisleri gerçek kasırga tahliyelerinde, Ivan, Katrina ve Gustav'da araçları saydı. Kaçan insanlarla dolu bir otoyolda bir şerit saatte yaklaşık 600 araç taşıyor ve bu hızı saatlerce koruyor. Bu, sıradan yoğun bir sabahın zirvesinden düşük. Karşı yönü de çevirip bütün şeritleri şehirden dışarı yöneltirseniz, şerit başına biraz daha iyi oluyor: 800 ile 1.000 arası. Kanada'nın Jasper kentindeki 2024 orman yangını tahliyesinde tek şeritte saatte yaklaşık 800 araç görüldü."
+   },
+   "iddialar": [
+    {
+     "anahtar": "akis_arac_sa_serit",
+     "deger": 600,
+     "sinif": "LITERATUR"
+    },
+    {
+     "anahtar": "akis_ters_yon",
+     "deger": 800,
+     "sinif": "LITERATUR"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "One lane",
+    "tr": "Tek şerit"
+   }
+  },
+  {
+   "id": "sinir",
+   "sahne": "sinir",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "So the question becomes: how many lanes lead out of each city? We took the official city boundary from OpenStreetMap and found every motorway, trunk road and main road that crosses it going outward, with its number of lanes. That is harder than it sounds. Some roads touch the border and come straight back in, so they are not real exits, and our program throws them out. Our first attempt was too strict. On Manhattan, it threw away the George Washington Bridge. We checked against the full list of bridges and tunnels, fixed the rule, and Manhattan went from thirty-three outbound lanes to fifty-four.",
+    "altyazi": "So the question becomes: how many lanes lead out of each city? We took the official city boundary from OpenStreetMap and found every motorway, trunk road and main road that crosses it going outward, with its number of lanes. That is harder than it sounds. Some roads touch the border and come straight back in, so they are not real exits, and our program throws them out. Our first attempt was too strict. On Manhattan, it threw away the George Washington Bridge. We checked against the full list of bridges and tunnels, fixed the rule, and Manhattan went from 33 outbound lanes to 54."
+   },
+   "tr": {
+    "ses": "Böylece soru şuna dönüşüyor: her şehirden dışarı kaç şerit çıkıyor? OpenStreetMap'ten resmi şehir sınırını aldık ve onu dışarı doğru geçen her otoyolu, ana arteri ve birincil yolu, şerit sayısıyla birlikte bulduk. Bu, göründüğünden zor. Bazı yollar sınıra değip hemen geri giriyor; bunlar gerçek çıkış değil ve programımız onları ayıklıyor. İlk denememiz fazla katıydı. Manhattan'da George Washington Köprüsü'nü atmıştı. Bütün köprü ve tünel listesiyle karşılaştırdık, kuralı düzelttik ve Manhattan'ın dışarı giden şeritleri otuz üçten elli dörde çıktı.",
+    "altyazi": "Böylece soru şuna dönüşüyor: her şehirden dışarı kaç şerit çıkıyor? OpenStreetMap'ten resmi şehir sınırını aldık ve onu dışarı doğru geçen her otoyolu, ana arteri ve birincil yolu, şerit sayısıyla birlikte bulduk. Bu, göründüğünden zor. Bazı yollar sınıra değip hemen geri giriyor; bunlar gerçek çıkış değil ve programımız onları ayıklıyor. İlk denememiz fazla katıydı. Manhattan'da George Washington Köprüsü'nü atmıştı. Bütün köprü ve tünel listesiyle karşılaştırdık, kuralı düzelttik ve Manhattan'ın dışarı giden şeritleri 33'ten 54'e çıktı."
+   },
+   "iddialar": [
+    {
+     "anahtar": "manhattan.serit_radyal",
+     "deger": 33,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "manhattan.serit",
+     "deger": 54,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Counting the doors",
+    "tr": "Kapıları saymak"
+   }
+  },
+  {
+   "id": "kalkis",
+   "sahne": "kalkis",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Next, people do not all leave at the same second. Some go at once, most need a few hours to pack and collect family, and a few wait until the very end. We use a smooth curve where nine in ten households are on the road within twelve hours. That is our assumption, not a measurement, so we will also show what happens if everyone leaves at once. And we count only private cars. One car is one trip out.",
+    "altyazi": "Next, people do not all leave at the same second. Some go at once, most need a few hours to pack and collect family, and a few wait until the very end. We use a smooth curve where 9 in 10 households are on the road within 12 hours. That is our assumption, not a measurement, so we will also show what happens if everyone leaves at once. And we count only private cars. One car is one trip out."
+   },
+   "tr": {
+    "ses": "Sonra, insanlar aynı saniyede çıkmaz. Bazıları hemen yola çıkar, çoğunun eşyalarını toplayıp aileyi bir araya getirmesi birkaç saat sürer, birkaçı da sonuna kadar bekler. Hanelerin onda dokuzunun on iki saat içinde yola çıktığı düzgün bir eğri kullanıyoruz. Bu bir ölçüm değil, bizim varsayımımız; o yüzden herkesin aynı anda çıktığı durumu da göstereceğiz. Ve yalnızca özel otomobilleri sayıyoruz. Bir araba, dışarı bir yolculuk.",
+    "altyazi": "Sonra, insanlar aynı saniyede çıkmaz. Bazıları hemen yola çıkar, çoğunun eşyalarını toplayıp aileyi bir araya getirmesi birkaç saat sürer, birkaçı da sonuna kadar bekler. Hanelerin onda dokuzunun 12 saat içinde yola çıktığı düzgün bir eğri kullanıyoruz. Bu bir ölçüm değil, bizim varsayımımız; o yüzden herkesin aynı anda çıktığı durumu da göstereceğiz. Ve yalnızca özel otomobilleri sayıyoruz. Bir araba, dışarı bir yolculuk."
+   },
+   "iddialar": [
+    {
+     "anahtar": "planli_kalkis_sa",
+     "deger": 12,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Leaving home",
+    "tr": "Evden çıkmak"
+   }
+  },
+  {
+   "id": "kuyruk",
+   "sahne": "kuyruk",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Put the two together and you get a queue. Here is Istanbul, using the higher car count. Twenty-seven lanes at six hundred cars an hour is sixteen thousand two hundred cars an hour across the border. After twelve hours, three point seven million cars have left home, but only about one hundred and ninety thousand have crossed the line. The rest are waiting. The queue peaks after about eighteen hours at three point eight million cars, and then it shrinks, at sixteen thousand two hundred an hour, for more than a week.",
+    "altyazi": "Put the two together and you get a queue. Here is Istanbul, using the higher car count. 27 lanes at 600 cars an hour is 16,200 cars an hour across the border. After 12 hours, 3.7 million cars have left home, but only about 190,000 have crossed the line. The rest are waiting. The queue peaks after about 18 hours at 3.8 million cars, and then it shrinks, at 16,200 an hour, for more than a week."
+   },
+   "tr": {
+    "ses": "İkisini birleştirince bir kuyruk çıkıyor. İşte İstanbul, yüksek araç sayısıyla. Saatte altı yüz araçtan yirmi yedi şerit, sınırdan saatte on altı bin iki yüz araç demek. On iki saat sonra üç virgül yedi milyon araç evden çıkmış oluyor ama çizgiyi geçen yalnızca yaklaşık yüz doksan bin. Gerisi bekliyor. Kuyruk yaklaşık on sekizinci saatte üç virgül sekiz milyon araçla zirve yapıyor, sonra saatte on altı bin iki yüz araç hızla, bir haftadan uzun süre kısalıyor.",
+    "altyazi": "İkisini birleştirince bir kuyruk çıkıyor. İşte İstanbul, yüksek araç sayısıyla. Saatte 600 araçtan 27 şerit, sınırdan saatte 16.200 araç demek. 12 saat sonra 3,7 milyon araç evden çıkmış oluyor ama çizgiyi geçen yalnızca yaklaşık 190.000. Gerisi bekliyor. Kuyruk yaklaşık 18. saatte 3,8 milyon araçla zirve yapıyor, sonra saatte 16.200 araç hızla, bir haftadan uzun süre kısalıyor."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.istanbul.kapasite_arac_sa",
+     "deger": 16200,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "egri_istanbul.yola_cikan_12sa",
+     "deger": 3712500,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "egri_istanbul.sinirdan_cikan_12sa",
+     "deger": 193408,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "egri_istanbul.kuyruk_max",
+     "deger": 3811195,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "egri_istanbul.kuyruk_max_saat",
+     "deger": 18,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "The queue",
+    "tr": "Kuyruk"
+   }
+  },
+  {
+   "id": "sehir_la",
+   "sahne": "sehir_la",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Los Angeles, the city itself, not the whole county. The official count does not give cars for the city alone, so we built a lower bound from households and the share of households without a car: at least one point one million cars. Two hundred and seventy-eight lanes cross the city line on main roads, because the boundary is long and twisted, and freeways cut through it everywhere. Result: about twelve hours. That is simply how long it takes people to leave home. The roads are not the limit here.",
+    "altyazi": "Los Angeles, the city itself, not the whole county. The official count does not give cars for the city alone, so we built a lower bound from households and the share of households without a car: at least 1.1 million cars. 278 lanes cross the city line on main roads, because the boundary is long and twisted, and freeways cut through it everywhere. Result: about 12 hours. That is simply how long it takes people to leave home. The roads are not the limit here."
+   },
+   "tr": {
+    "ses": "Los Angeles; bütün ilçe değil, yalnızca şehrin kendisi. Resmi sayım şehir için ayrı bir araç sayısı vermiyor; biz de haneler ve arabası olmayan hanelerin payından bir alt sınır kurduk: en az bir virgül bir milyon araç. Ana yollarda şehir sınırını iki yüz yetmiş sekiz şerit geçiyor; çünkü sınır uzun ve kıvrımlı, otoyollar da onu her yerden kesiyor. Sonuç: yaklaşık on iki saat. Bu, insanların evden çıkması için geçen sürenin ta kendisi. Burada sınır yollar değil.",
+    "altyazi": "Los Angeles; bütün ilçe değil, yalnızca şehrin kendisi. Resmi sayım şehir için ayrı bir araç sayısı vermiyor; biz de haneler ve arabası olmayan hanelerin payından bir alt sınır kurduk: en az 1,1 milyon araç. Ana yollarda şehir sınırını 278 şerit geçiyor; çünkü sınır uzun ve kıvrımlı, otoyollar da onu her yerden kesiyor. Sonuç: yaklaşık 12 saat. Bu, insanların evden çıkması için geçen sürenin ta kendisi. Burada sınır yollar değil."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.la.arac",
+     "deger": [
+      1113889,
+      1113889
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.la.serit",
+     "deger": 278,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.la.t90_planli",
+     "deger": [
+      12.0,
+      12.0
+     ],
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Ten cities",
+    "tr": "On şehir"
+   }
+  },
+  {
+   "id": "sehir_paris",
+   "sahne": "sehir_paris",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Paris, the city inside its old limits: just one hundred and five square kilometres. Fewer than six hundred thousand private cars are registered here. Eighty lanes lead out. Result: about twelve hours, again set by how fast people leave home. But careful. Paris is tiny, and the suburbs start immediately outside it. Crossing this line means you are now in another dense city.",
+    "altyazi": "Paris, the city inside its old limits: just 105 square kilometres. Fewer than 600,000 private cars are registered here. 80 lanes lead out. Result: about 12 hours, again set by how fast people leave home. But careful. Paris is tiny, and the suburbs start immediately outside it. Crossing this line means you are now in another dense city."
+   },
+   "tr": {
+    "ses": "Paris, eski sınırlarının içindeki şehir: yalnızca yüz beş kilometre kare. Burada kayıtlı özel otomobil sayısı altı yüz binin altında. Dışarı seksen şerit çıkıyor. Sonuç: yaklaşık on iki saat; yine insanların evden çıkma hızı belirliyor. Ama dikkat. Paris çok küçük ve banliyöler hemen dışında başlıyor. Bu çizgiyi geçmek, artık başka bir yoğun şehirde olmak demek.",
+    "altyazi": "Paris, eski sınırlarının içindeki şehir: yalnızca 105 km². Burada kayıtlı özel otomobil sayısı 600.000'in altında. Dışarı 80 şerit çıkıyor. Sonuç: yaklaşık 12 saat; yine insanların evden çıkma hızı belirliyor. Ama dikkat. Paris çok küçük ve banliyöler hemen dışında başlıyor. Bu çizgiyi geçmek, artık başka bir yoğun şehirde olmak demek."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.paris.alan_km2",
+     "deger": 105.1,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.paris.serit",
+     "deger": 80,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.paris.t90_planli",
+     "deger": [
+      12.0,
+      12.6
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "sehir_tokyo",
+   "sahne": "sehir_tokyo",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Tokyo's twenty-three special wards. Japan's transport ministry counts about one point six million cars here, not including the small kei cars, so this is a lower bound. Ninety-six lanes leave the wards on main roads, including elevated expressways. Result: just over a day.",
+    "altyazi": "Tokyo's 23 special wards. Japan's transport ministry counts about 1.6 million cars here, not including the small kei cars, so this is a lower bound. 96 lanes leave the wards on main roads, including elevated expressways. Result: just over a day."
+   },
+   "tr": {
+    "ses": "Tokyo'nun yirmi üç özel ilçesi. Japonya Ulaştırma Bakanlığı burada küçük kei araçlar hariç yaklaşık bir virgül altı milyon otomobil sayıyor; yani bu bir alt sınır. Ana yollarda ilçelerden dışarı doksan altı şerit çıkıyor; aralarında yükseltilmiş ekspres yollar da var. Sonuç: bir günden biraz fazla.",
+    "altyazi": "Tokyo'nun 23 özel ilçesi. Japonya Ulaştırma Bakanlığı burada küçük kei araçlar hariç yaklaşık 1,6 milyon otomobil sayıyor; yani bu bir alt sınır. Ana yollarda ilçelerden dışarı 96 şerit çıkıyor; aralarında yükseltilmiş ekspres yollar da var. Sonuç: bir günden biraz fazla."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.tokyo.arac",
+     "deger": [
+      1590556,
+      1590556
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.tokyo.serit",
+     "deger": 96,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.tokyo.t90_planli_gun",
+     "deger": [
+      1.1,
+      1.1
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "sehir_seul",
+   "sahne": "sehir_seul",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Seoul. The city government counted three point two million registered vehicles in twenty twenty-four. One hundred and forty-three lanes cross the city line, more than any city here except Los Angeles. Result: about thirty-four hours.",
+    "altyazi": "Seoul. The city government counted 3.2 million registered vehicles in 2024. 143 lanes cross the city line, more than any city here except Los Angeles. Result: about 34 hours."
+   },
+   "tr": {
+    "ses": "Seul. Şehir yönetimi iki bin yirmi dörtte üç virgül iki milyon kayıtlı taşıt saydı. Şehir sınırını yüz kırk üç şerit geçiyor; buradaki şehirler içinde Los Angeles'tan sonra en fazla. Sonuç: yaklaşık otuz dört saat.",
+    "altyazi": "Seul. Şehir yönetimi 2024'te 3,2 milyon kayıtlı taşıt saydı. Şehir sınırını 143 şerit geçiyor; buradaki şehirler içinde Los Angeles'tan sonra en fazla. Sonuç: yaklaşık 34 saat."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.seul.arac",
+     "deger": [
+      3176933,
+      3176933
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.seul.serit",
+     "deger": 143,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.seul.t90_planli",
+     "deger": [
+      33.8,
+      33.8
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "sehir_londra",
+   "sahne": "sehir_londra",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Greater London. Transport for London reports two point six million cars registered in twenty twenty-three. One hundred and sixteen lanes lead out, from the M1 and the M4 to dozens of old A roads. Some exits are where the M25 ring motorway dips in and out of the boundary. Result: about thirty-four hours, almost the same as Seoul.",
+    "altyazi": "Greater London. Transport for London reports 2.6 million cars registered in 2023. 116 lanes lead out, from the M1 and the M4 to dozens of old A roads. Some exits are where the M25 ring motorway dips in and out of the boundary. Result: about 34 hours, almost the same as Seoul."
+   },
+   "tr": {
+    "ses": "Büyük Londra. Londra Ulaşım İdaresi iki bin yirmi üçte iki virgül altı milyon kayıtlı otomobil bildiriyor. Dışarı yüz on altı şerit çıkıyor; M1 ve M4 otoyollarından onlarca eski A yoluna kadar. Bazı çıkışlar, M25 çevre otoyolunun sınıra girip çıktığı yerler. Sonuç: yaklaşık otuz dört saat, neredeyse Seul ile aynı.",
+    "altyazi": "Büyük Londra. Londra Ulaşım İdaresi 2023'te 2,6 milyon kayıtlı otomobil bildiriyor. Dışarı 116 şerit çıkıyor; M1 ve M4 otoyollarından onlarca eski A yoluna kadar. Bazı çıkışlar, M25 çevre otoyolunun sınıra girip çıktığı yerler. Sonuç: yaklaşık 34 saat, neredeyse Seul ile aynı."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.londra.arac",
+     "deger": [
+      2600000,
+      2600000
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.londra.serit",
+     "deger": 116,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.londra.t90_planli",
+     "deger": [
+      34.0,
+      34.0
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "sehir_newyork",
+   "sahne": "sehir_newyork",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "New York City, all five boroughs. More than half of households here do not own a car. Even so, there are between one point nine and two point two million registered vehicles, depending on which agency you ask. Most of the city sits on islands, so many of the exits are bridges or tunnels: sixty-nine lanes in total. Result: between forty-two and forty-nine hours.",
+    "altyazi": "New York City, all five boroughs. More than half of households here do not own a car. Even so, there are between 1.9 and 2.2 million registered vehicles, depending on which agency you ask. Most of the city sits on islands, so many of the exits are bridges or tunnels: 69 lanes in total. Result: between 42 and 49 hours."
+   },
+   "tr": {
+    "ses": "New York, beş ilçenin tamamı. Buradaki hanelerin yarısından fazlasının arabası yok. Yine de hangi kuruma sorduğunuza göre bir virgül dokuz ile iki virgül iki milyon arası kayıtlı taşıt var. Şehrin çoğu adalarda; bu yüzden çıkışların çoğu köprü ya da tünel: toplam altmış dokuz şerit. Sonuç: kırk iki ile kırk dokuz saat arası.",
+    "altyazi": "New York, beş ilçenin tamamı. Buradaki hanelerin yarısından fazlasının arabası yok. Yine de hangi kuruma sorduğunuza göre 1,9 ile 2,2 milyon arası kayıtlı taşıt var. Şehrin çoğu adalarda; bu yüzden çıkışların çoğu köprü ya da tünel: toplam 69 şerit. Sonuç: 42 ile 49 saat arası."
+   },
+   "iddialar": [
+    {
+     "anahtar": "ny_aracsiz_hane",
+     "deger": 54,
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.newyork.arac",
+     "deger": [
+      1900000,
+      2240000
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.newyork.serit",
+     "deger": 69,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.newyork.t90_planli",
+     "deger": [
+      41.6,
+      49.0
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "sehir_berlin",
+   "sahne": "sehir_berlin",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Berlin has one point two three million cars, half as many as London. But it has only thirty-nine outbound lanes on main roads: seven motorway exits and a handful of main roads. Everything else that crosses the border is a smaller street. Result: about two days.",
+    "altyazi": "Berlin has 1.23 million cars, half as many as London. But it has only 39 outbound lanes on main roads: 7 motorway exits and a handful of main roads. Everything else that crosses the border is a smaller street. Result: about 2 days."
+   },
+   "tr": {
+    "ses": "Berlin'de bir virgül iki üç milyon otomobil var, Londra'nın yarısı kadar. Ama ana yollarda dışarı giden yalnızca otuz dokuz şerit var: yedi otoyol çıkışı ve bir avuç ana yol. Sınırı geçen geri kalan her şey daha küçük sokaklar. Sonuç: yaklaşık iki gün.",
+    "altyazi": "Berlin'de 1,23 milyon otomobil var, Londra'nın yarısı kadar. Ama ana yollarda dışarı giden yalnızca 39 şerit var: 7 otoyol çıkışı ve bir avuç ana yol. Sınırı geçen geri kalan her şey daha küçük sokaklar. Sonuç: yaklaşık 2 gün."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.berlin.arac",
+     "deger": [
+      1230000,
+      1230000
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.berlin.serit",
+     "deger": 39,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.berlin.t90_planli_gun",
+     "deger": [
+      2.0,
+      2.0
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "sehir_moskova",
+   "sahne": "sehir_moskova",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Moscow, including the large new territory added to the south-west in twenty twelve. About four million cars. One hundred and thirteen main-road lanes leave the city, many of them on the big radial highways. Result: a little over two days.",
+    "altyazi": "Moscow, including the large new territory added to the south-west in 2012. About 4 million cars. 113 main-road lanes leave the city, many of them on the big radial highways. Result: a little over 2 days."
+   },
+   "tr": {
+    "ses": "Moskova, iki bin on ikide güneybatıya eklenen büyük yeni bölge de dahil. Yaklaşık dört milyon otomobil. Şehirden ana yollarda yüz on üç şerit çıkıyor; pek çoğu büyük ışınsal otoyollarda. Sonuç: iki günden biraz fazla.",
+    "altyazi": "Moskova, 2012'de güneybatıya eklenen büyük yeni bölge de dahil. Yaklaşık 4 milyon otomobil. Şehirden ana yollarda 113 şerit çıkıyor; pek çoğu büyük ışınsal otoyollarda. Sonuç: iki günden biraz fazla."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.moskova.arac",
+     "deger": [
+      3940000,
+      4191065
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.moskova.serit",
+     "deger": 113,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.moskova.t90_planli_gun",
+     "deger": [
+      2.2,
+      2.3
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "sehir_mexico",
+   "sahne": "sehir_mexico",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Mexico City. Here we only have a count of all motor vehicles, including trucks and motorbikes: six point five million. The city sits in a mountain basin, and only eighty-one main-road lanes cross its border. Result: five days.",
+    "altyazi": "Mexico City. Here we only have a count of all motor vehicles, including trucks and motorbikes: 6.5 million. The city sits in a mountain basin, and only 81 main-road lanes cross its border. Result: 5 days."
+   },
+   "tr": {
+    "ses": "Mexico City. Burada elimizde yalnızca kamyonlar ve motosikletler dahil bütün motorlu taşıtların sayısı var: altı virgül beş milyon. Şehir dağlarla çevrili bir havzada ve sınırını ana yollarda yalnızca seksen bir şerit geçiyor. Sonuç: beş gün.",
+    "altyazi": "Mexico City. Burada elimizde yalnızca kamyonlar ve motosikletler dahil bütün motorlu taşıtların sayısı var: 6,5 milyon. Şehir dağlarla çevrili bir havzada ve sınırını ana yollarda yalnızca 81 şerit geçiyor. Sonuç: 5 gün."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.mexico.arac",
+     "deger": [
+      6471738,
+      6471738
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.mexico.serit",
+     "deger": 81,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.mexico.t90_planli_gun",
+     "deger": [
+      5.0,
+      5.0
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "sehir_istanbul",
+   "sahne": "sehir_istanbul",
+   "muzik_yogunluk": 0.28,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "And Istanbul. Between three point eight and four point one million cars, depending on the date of the official count. The province is squeezed between the Black Sea and the Sea of Marmara, so every car must leave either west, towards Thrace, or east, towards Kocaeli. Three motorway exits, eight trunk road exits and two main roads: twenty-seven lanes. Result: nine days.",
+    "altyazi": "And Istanbul. Between 3.8 and 4.1 million cars, depending on the date of the official count. The province is squeezed between the Black Sea and the Sea of Marmara, so every car must leave either west, towards Thrace, or east, towards Kocaeli. 3 motorway exits, 8 trunk road exits and 2 main roads: 27 lanes. Result: 9 days."
+   },
+   "tr": {
+    "ses": "Ve İstanbul. Resmi sayımın tarihine göre üç virgül sekiz ile dört virgül bir milyon arası otomobil. İl, Karadeniz ile Marmara Denizi arasına sıkışmış; bu yüzden her araç ya batıya, Trakya'ya, ya da doğuya, Kocaeli'ye doğru çıkmak zorunda. Üç otoyol çıkışı, sekiz ana arter çıkışı ve iki birincil yol: yirmi yedi şerit. Sonuç: dokuz gün.",
+    "altyazi": "Ve İstanbul. Resmi sayımın tarihine göre 3,8 ile 4,1 milyon arası otomobil. İl, Karadeniz ile Marmara Denizi arasına sıkışmış; bu yüzden her araç ya batıya, Trakya'ya, ya da doğuya, Kocaeli'ye doğru çıkmak zorunda. 3 otoyol çıkışı, 8 ana arter çıkışı ve 2 birincil yol: 27 şerit. Sonuç: 9 gün."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.istanbul.arac",
+     "deger": [
+      3793152,
+      4125000
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.istanbul.serit",
+     "deger": 27,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.istanbul.t90_planli_gun",
+     "deger": [
+      8.8,
+      9.5
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "siralama",
+   "sahne": "siralama",
+   "muzik_yogunluk": 0.32,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Here they are side by side. Los Angeles and Paris: half a day. Tokyo: about a day. Seoul and London: a day and a half. New York, Berlin and Moscow: around two days. Mexico City: five. Istanbul: nine. Remember, these are the best possible times for this road network. Real traffic would be slower.",
+    "altyazi": "Here they are side by side. Los Angeles and Paris: half a day. Tokyo: about a day. Seoul and London: a day and a half. New York, Berlin and Moscow: around 2 days. Mexico City: 5. Istanbul: 9. Remember, these are the best possible times for this road network. Real traffic would be slower."
+   },
+   "tr": {
+    "ses": "İşte hepsi yan yana. Los Angeles ve Paris: yarım gün. Tokyo: bir gün kadar. Seul ve Londra: bir buçuk gün. New York, Berlin ve Moskova: iki gün kadar. Mexico City: beş. İstanbul: dokuz. Unutmayın, bunlar bu yol ağı için mümkün olan en iyi süreler. Gerçek trafik daha yavaş olurdu.",
+    "altyazi": "İşte hepsi yan yana. Los Angeles ve Paris: yarım gün. Tokyo: bir gün kadar. Seul ve Londra: bir buçuk gün. New York, Berlin ve Moskova: 2 gün kadar. Mexico City: 5. İstanbul: 9. Unutmayın, bunlar bu yol ağı için mümkün olan en iyi süreler. Gerçek trafik daha yavaş olurdu."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.mexico.t90_planli_gun",
+     "deger": [
+      5.0,
+      5.0
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.istanbul.t90_planli_gun",
+     "deger": [
+      8.8,
+      9.5
+     ],
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Side by side",
+    "tr": "Yan yana"
+   }
+  },
+  {
+   "id": "darbogaz",
+   "sahne": "darbogaz",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Why such a spread? Look at London and Istanbul at the same scale. Istanbul has more cars than London, but less than a quarter of London's exit lanes: twenty-seven against one hundred and sixteen. How long it takes depends far less on how many people live in a city than on how many doors it has.",
+    "altyazi": "Why such a spread? Look at London and Istanbul at the same scale. Istanbul has more cars than London, but less than a quarter of London's exit lanes: 27 against 116. How long it takes depends far less on how many people live in a city than on how many doors it has."
+   },
+   "tr": {
+    "ses": "Neden bu kadar fark var? Londra ile İstanbul'a aynı ölçekte bakın. İstanbul'un Londra'dan daha fazla aracı var ama Londra'nın çıkış şeritlerinin dörtte birinden azı var: yüz on altıya karşı yirmi yedi. Sürenin ne kadar olacağı, bir şehirde kaç kişinin yaşadığına çok daha az, kaç kapısı olduğuna çok daha fazla bağlı.",
+    "altyazi": "Neden bu kadar fark var? Londra ile İstanbul'a aynı ölçekte bakın. İstanbul'un Londra'dan daha fazla aracı var ama Londra'nın çıkış şeritlerinin dörtte birinden azı var: 116'ya karşı 27. Sürenin ne kadar olacağı, bir şehirde kaç kişinin yaşadığına çok daha az, kaç kapısı olduğuna çok daha fazla bağlı."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.londra.serit",
+     "deger": 116,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.istanbul.serit",
+     "deger": 27,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "It's the door",
+    "tr": "Sorun kapı"
+   }
+  },
+  {
+   "id": "kapi_basina",
+   "sahne": "kapi_basina",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "In fact, one number explains almost the whole ranking: cars per outbound lane. Los Angeles has about four thousand. London and Seoul, about twenty-two thousand. Berlin, thirty-one thousand five hundred. Mexico City, eighty thousand. Istanbul, between one hundred and forty and one hundred and fifty-three thousand cars for every lane out. Take nine in ten of those cars, divide by six hundred an hour, and you get the times you just saw.",
+    "altyazi": "In fact, one number explains almost the whole ranking: cars per outbound lane. Los Angeles has about 4,000. London and Seoul, about 22,000. Berlin, 31,500. Mexico City, 80,000. Istanbul, between 140,000 and 153,000 cars for every lane out. Take 9 in 10 of those cars, divide by 600 an hour, and you get the times you just saw."
+   },
+   "tr": {
+    "ses": "Aslında sıralamanın neredeyse tamamını tek bir sayı açıklıyor: dışarı giden şerit başına araç. Los Angeles'ta yaklaşık dört bin. Londra ve Seul'de yaklaşık yirmi iki bin. Berlin'de otuz bir bin beş yüz. Mexico City'de seksen bin. İstanbul'da ise dışarı giden her şerit başına yüz kırk ile yüz elli üç bin arası araç. Bu araçların onda dokuzunu alın, saatte altı yüze bölün; az önce gördüğünüz süreleri bulursunuz.",
+    "altyazi": "Aslında sıralamanın neredeyse tamamını tek bir sayı açıklıyor: dışarı giden şerit başına araç. Los Angeles'ta yaklaşık 4.000. Londra ve Seul'de yaklaşık 22.000. Berlin'de 31.500. Mexico City'de 80.000. İstanbul'da ise dışarı giden her şerit başına 140.000 ile 153.000 arası araç. Bu araçların onda dokuzunu alın, saatte 600'e bölün; az önce gördüğünüz süreleri bulursunuz."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.la.arac_per_serit",
+     "deger": [
+      4000,
+      4000
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.londra.arac_per_serit",
+     "deger": [
+      22400,
+      22400
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.seul.arac_per_serit",
+     "deger": [
+      22200,
+      22200
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.berlin.arac_per_serit",
+     "deger": [
+      31500,
+      31500
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.mexico.arac_per_serit",
+     "deger": [
+      79900,
+      79900
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.istanbul.arac_per_serit",
+     "deger": [
+      140500,
+      152800
+     ],
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Cars per door",
+    "tr": "Kapı başına araç"
+   }
+  },
+  {
+   "id": "ayni_anda",
+   "sahne": "ayni_anda",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "What if everyone left at the same moment? You might expect that to be much worse. For most of these cities it barely changes the answer. Istanbul stays at nine days. London stays at thirty-four hours. When the door is the problem, it does not matter when you reach it. Timing only matters where the roads are plentiful. In Los Angeles, if every car left at once, the roads could clear ninety percent of them in about six hours: half the time it takes people to get out of the house.",
+    "altyazi": "What if everyone left at the same moment? You might expect that to be much worse. For most of these cities it barely changes the answer. Istanbul stays at 9 days. London stays at 34 hours. When the door is the problem, it does not matter when you reach it. Timing only matters where the roads are plentiful. In Los Angeles, if every car left at once, the roads could clear 90% of them in about 6 hours: half the time it takes people to get out of the house."
+   },
+   "tr": {
+    "ses": "Ya herkes aynı anda yola çıksaydı? Bunun çok daha kötü olacağını düşünebilirsiniz. Bu şehirlerin çoğunda cevap neredeyse hiç değişmiyor. İstanbul dokuz günde kalıyor. Londra otuz dört saatte kalıyor. Sorun kapıysa, kapıya ne zaman vardığınızın önemi yok. Zamanlama yalnızca yolların bol olduğu yerde önemli. Los Angeles'ta bütün araçlar aynı anda çıksa, yollar yüzde doksanını yaklaşık altı saatte boşaltabilirdi: insanların evden çıkması için gereken sürenin yarısı.",
+    "altyazi": "Ya herkes aynı anda yola çıksaydı? Bunun çok daha kötü olacağını düşünebilirsiniz. Bu şehirlerin çoğunda cevap neredeyse hiç değişmiyor. İstanbul 9 günde kalıyor. Londra 34 saatte kalıyor. Sorun kapıysa, kapıya ne zaman vardığınızın önemi yok. Zamanlama yalnızca yolların bol olduğu yerde önemli. Los Angeles'ta bütün araçlar aynı anda çıksa, yollar %90'ını yaklaşık 6 saatte boşaltabilirdi: insanların evden çıkması için gereken sürenin yarısı."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.istanbul.t90_ani",
+     "deger": [
+      210.7,
+      229.2
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.londra.t90_ani",
+     "deger": [
+      33.6,
+      33.6
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.la.t90_ani",
+     "deger": [
+      6.0,
+      6.0
+     ],
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "All at once",
+    "tr": "Hep birlikte"
+   }
+  },
+  {
+   "id": "hizlandirma",
+   "sahne": "hizlandirma",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "So what helps? First, reverse the inbound motorways, so that every motorway lane points out at eight hundred cars an hour. Istanbul drops from nine days to under six. Second, open the smaller roads as well. Istanbul then drops to about four days. Moscow changes the most: with all its smaller roads, it falls from over two days to under one, because so many smaller roads cross its border. Mexico City falls from five days to under two. Even then, Istanbul stays the slowest city on this list.",
+    "altyazi": "So what helps? First, reverse the inbound motorways, so that every motorway lane points out at 800 cars an hour. Istanbul drops from 9 days to under 6. Second, open the smaller roads as well. Istanbul then drops to about 4 days. Moscow changes the most: with all its smaller roads, it falls from over 2 days to under 1, because so many smaller roads cross its border. Mexico City falls from 5 days to under 2. Even then, Istanbul stays the slowest city on this list."
+   },
+   "tr": {
+    "ses": "Peki ne işe yarar? Birincisi, şehre giren otoyolları ters çevirmek; böylece her otoyol şeridi saatte sekiz yüz araçla dışarı akar. İstanbul dokuz günden altı günün altına iner. İkincisi, küçük yolları da açmak. O zaman İstanbul yaklaşık dört güne iner. En çok Moskova değişiyor: bütün küçük yollarıyla iki günün üstünden bir günün altına düşüyor, çünkü sınırını çok sayıda tali yol geçiyor. Mexico City beş günden iki günün altına iniyor. Yine de İstanbul bu listenin en yavaş şehri olarak kalıyor.",
+    "altyazi": "Peki ne işe yarar? Birincisi, şehre giren otoyolları ters çevirmek; böylece her otoyol şeridi saatte 800 araçla dışarı akar. İstanbul 9 günden 6 günün altına iner. İkincisi, küçük yolları da açmak. O zaman İstanbul yaklaşık 4 güne iner. En çok Moskova değişiyor: bütün küçük yollarıyla 2 günün üstünden 1 günün altına düşüyor, çünkü sınırını çok sayıda tali yol geçiyor. Mexico City 5 günden 2 günün altına iniyor. Yine de İstanbul bu listenin en yavaş şehri olarak kalıyor."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.istanbul.t90_ters_gun",
+     "deger": [
+      5.4,
+      5.9
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.istanbul.t90_tum_gun",
+     "deger": [
+      3.9,
+      4.2
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.moskova.t90_tum_gun",
+     "deger": [
+      0.9,
+      0.9
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.mexico.t90_tum_gun",
+     "deger": [
+      1.6,
+      1.6
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.moskova.serit_tum",
+     "deger": 295,
+     "sinif": "ANALITIK"
+    }
+   ],
+   "bolum_basligi": {
+    "en": "Opening more doors",
+    "tr": "Daha çok kapı açmak"
+   }
+  },
+  {
+   "id": "sinirlar",
+   "sahne": "sinirlar",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Now the limits, because they matter. One: these are best-case numbers. No crashes, no breakdowns, no fuel stops, and every lane full all the time. Real evacuations are slower, as Houston showed. Two: crossing the city line is not the same as being safe. Paris and Los Angeles look fast partly because their borders are drawn tight, with more city on the other side. Three: we counted only cars. Trains, ferries, buses and walking would move many people, especially in Istanbul, Tokyo and New York, but we have no tested model for them, so we did not calculate them. Four: car counts use different definitions in each country. That is why some numbers are shown as ranges.",
+    "altyazi": "Now the limits, because they matter. One: these are best-case numbers. No crashes, no breakdowns, no fuel stops, and every lane full all the time. Real evacuations are slower, as Houston showed. Two: crossing the city line is not the same as being safe. Paris and Los Angeles look fast partly because their borders are drawn tight, with more city on the other side. Three: we counted only cars. Trains, ferries, buses and walking would move many people, especially in Istanbul, Tokyo and New York, but we have no tested model for them, so we did not calculate them. Four: car counts use different definitions in each country. That is why some numbers are shown as ranges."
+   },
+   "tr": {
+    "ses": "Şimdi sınırlar, çünkü önemliler. Bir: bunlar en iyi durum sayıları. Kaza yok, arıza yok, yakıt molası yok ve her şerit her an dolu. Gerçek tahliyeler daha yavaş; Houston bunu gösterdi. İki: şehir sınırını geçmek güvende olmakla aynı şey değil. Paris ve Los Angeles kısmen sınırları sıkı çizildiği, öbür yanda da yine şehir olduğu için hızlı görünüyor. Üç: yalnızca otomobilleri saydık. Trenler, vapurlar, otobüsler ve yürüyüş pek çok insanı taşırdı; özellikle İstanbul'da, Tokyo'da ve New York'ta. Ama onlar için sınanmış bir modelimiz yok, bu yüzden hesaplamadık. Dört: araç sayıları her ülkede farklı tanımlara dayanıyor. Bazı sayıların aralık olarak gösterilmesinin nedeni bu.",
+    "altyazi": "Şimdi sınırlar, çünkü önemliler. Bir: bunlar en iyi durum sayıları. Kaza yok, arıza yok, yakıt molası yok ve her şerit her an dolu. Gerçek tahliyeler daha yavaş; Houston bunu gösterdi. İki: şehir sınırını geçmek güvende olmakla aynı şey değil. Paris ve Los Angeles kısmen sınırları sıkı çizildiği, öbür yanda da yine şehir olduğu için hızlı görünüyor. Üç: yalnızca otomobilleri saydık. Trenler, vapurlar, otobüsler ve yürüyüş pek çok insanı taşırdı; özellikle İstanbul'da, Tokyo'da ve New York'ta. Ama onlar için sınanmış bir modelimiz yok, bu yüzden hesaplamadık. Dört: araç sayıları her ülkede farklı tanımlara dayanıyor. Bazı sayıların aralık olarak gösterilmesinin nedeni bu."
+   },
+   "iddialar": [],
+   "bolum_basligi": {
+    "en": "What this does not tell you",
+    "tr": "Bunun söylemedikleri"
+   }
+  },
+  {
+   "id": "nasil",
+   "sahne": "nasil",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "How do we know the calculation itself is right? We tested the model against cases with known answers: if everyone leaves at once, the time must equal cars divided by capacity. If the roads are unlimited, the time must equal the time people take to leave home. More lanes must always mean less time. All six tests pass. We read Berlin's roads from two different data files and got exactly the same lanes. And every map in this video is drawn from the same exits that went into the calculation. The data, the code and every source are linked below.",
+    "altyazi": "How do we know the calculation itself is right? We tested the model against cases with known answers: if everyone leaves at once, the time must equal cars divided by capacity. If the roads are unlimited, the time must equal the time people take to leave home. More lanes must always mean less time. All 6 tests pass. We read Berlin's roads from 2 different data files and got exactly the same lanes. And every map in this video is drawn from the same exits that went into the calculation. The data, the code and every source are linked below."
+   },
+   "tr": {
+    "ses": "Hesabın kendisinin doğru olduğunu nereden biliyoruz? Modeli cevabı bilinen durumlarla sınadık: herkes aynı anda çıkarsa süre, araç sayısının kapasiteye bölümüne eşit olmalı. Yollar sınırsızsa süre, insanların evden çıkma süresine eşit olmalı. Daha çok şerit her zaman daha kısa süre demek olmalı. Altı testin altısı da geçiyor. Berlin'in yollarını iki ayrı veri dosyasından okuduk ve birebir aynı şeritleri bulduk. Bu videodaki her harita da hesaba giren aynı çıkışlardan çiziliyor. Veri, kod ve bütün kaynaklar aşağıda.",
+    "altyazi": "Hesabın kendisinin doğru olduğunu nereden biliyoruz? Modeli cevabı bilinen durumlarla sınadık: herkes aynı anda çıkarsa süre, araç sayısının kapasiteye bölümüne eşit olmalı. Yollar sınırsızsa süre, insanların evden çıkma süresine eşit olmalı. Daha çok şerit her zaman daha kısa süre demek olmalı. 6 testin 6'sı da geçiyor. Berlin'in yollarını 2 ayrı veri dosyasından okuduk ve birebir aynı şeritleri bulduk. Bu videodaki her harita da hesaba giren aynı çıkışlardan çiziliyor. Veri, kod ve bütün kaynaklar aşağıda."
+   },
+   "iddialar": [],
+   "bolum_basligi": {
+    "en": "How we checked",
+    "tr": "Nasıl sınadık"
+   }
+  },
+  {
+   "id": "kapanis",
+   "sahne": "kapanis",
+   "muzik_yogunluk": 0.4,
+   "sfx": [],
+   "en": {
+    "ses": "We usually measure a city by how many people live in it, or how far it sprawls. In an emergency, a different number matters: how many lanes lead out. Istanbul has four million cars and twenty-seven of them. A city is only as big as its way out.",
+    "altyazi": "We usually measure a city by how many people live in it, or how far it sprawls. In an emergency, a different number matters: how many lanes lead out. Istanbul has 4 million cars and 27 of them. A city is only as big as its way out."
+   },
+   "tr": {
+    "ses": "Bir şehri genellikle kaç kişinin yaşadığıyla ya da ne kadar yayıldığıyla ölçeriz. Acil bir durumda başka bir sayı önem kazanır: dışarı kaç şerit çıktığı. İstanbul'un dört milyon aracı ve yirmi yedi şeridi var. Bir şehir, çıkış yolu kadar büyüktür.",
+    "altyazi": "Bir şehri genellikle kaç kişinin yaşadığıyla ya da ne kadar yayıldığıyla ölçeriz. Acil bir durumda başka bir sayı önem kazanır: dışarı kaç şerit çıktığı. İstanbul'un 4 milyon aracı ve 27 şeridi var. Bir şehir, çıkış yolu kadar büyüktür."
+   },
+   "iddialar": []
+  }
+ ],
+ "not": "U7 tam video. Çıkış şeritleri OSM (BBBike kesitleri, 2026-12-06/07), araç sayıları resmi istatistik (u7_talep.json), akış 600 araç/sa/şerit (Dixit, Wolshon, Montz 2011), ters yön 800 (yalnız otoyol). Süre = araçların %90'ının idari sınırı geçtiği an; kalkışların %90'ı 12 saatte (varsayım). En iyi durum alt sınırı; idari sınır ≠ güvenli bölge; toplu taşıma/raylı/deniz hesaplanmadı; can kaybı tahmini yapılmaz."
+}

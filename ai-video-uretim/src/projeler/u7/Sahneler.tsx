@@ -58,7 +58,7 @@ export const Harita: React.FC<{
         strokeOpacity={0.32 * p} strokeWidth={1.3} vectorEffect="non-scaling-stroke" strokeLinejoin="round" />
       {S.sinir.map((h, i) => (
         <path key={i} d={"M" + h.map((q) => `${X(q[0]).toFixed(1)},${Y(q[1]).toFixed(1)}`).join("L") + "Z"}
-          fill="rgba(95,212,255,0.06)" stroke={MAVI} strokeWidth={2} strokeDasharray={yolUz} strokeDashoffset={yolUz * (1 - p)} />
+          fill={`rgba(95,212,255,${0.06 * p})`} stroke={MAVI} strokeWidth={2} strokeDasharray={yolUz} strokeDashoffset={yolUz * (1 - p)} />
       ))}
       {parcalar}
       {S.cikislar.map((c, i) => {
@@ -117,7 +117,7 @@ export const YontemSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   const f = useCurrentFrame(); const o = useSolma(sure, 6, 8);
   const k600 = useSoz(["six", "alti"], sure, sure * 0.35);
   const kAdim = useSoz(["official", "resmi"], sure, sure * 0.6);
-  const kOsm = useSoz(["openstreetmap", "border", "sinir"], sure, sure * 0.75);
+  const kOsm = useSoz(["open", "border", "sinir"], sure, sure * 0.75);
   const kCik = useSoz(["let", "yola"], sure, sure * 0.9);
   // Tek şerit: araçlar sabit aralıkla soldan sağa; 600 araç/sa = 6 sn'de bir araç (canlandırmada 10× hızlı).
   const yY = 300, x0 = 120, x1 = 1800;
@@ -177,7 +177,7 @@ export const SiralamaSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
           const g = SEH[k].t90_planli_gun.deger, a = ac(f, ZAMAN[i], 16), y = y0 + i * h;
           const renk = k === "istanbul" ? KIRMIZI : k === "mexico" ? AMBER : MAVI;
           return (
-            <g key={k} opacity={ac(f, ZAMAN[i] - 4, 8)}>
+            <g key={k} opacity={0.3 + 0.7 * ac(f, ZAMAN[i] - 4, 8)}>
               <text x={x0 - 24} y={y + 38} fill={tema.metin} fontFamily={BASLIK} fontSize={28} textAnchor="end">{ad(k, dil)}</text>
               <rect x={x0} y={y + 14} width={px(g[0]) * a} height={38} fill={renk} opacity={0.9} />
               {g[1] > g[0] && <rect x={x0 + px(g[0]) * a} y={y + 14} width={(px(g[1]) - px(g[0])) * a} height={38} fill={renk} opacity={0.4} />}
@@ -249,9 +249,9 @@ export const KapanisSahnesi: React.FC<SahneProps> = ({ sure, dil, tema }) => {
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: tema.zemin }}>
       <div style={{ position: "absolute", inset: 0, opacity: 0.55 }}>
-        <Harita k="istanbul" cx={960} cy={470} kutu={[1500, 760]} akis={1} dil={dil} tema={tema} />
+        <Harita k="istanbul" cx={960} cy={560} kutu={[1500, 700]} akis={1} dil={dil} tema={tema} />
       </div>
-      <Yazi x={960} y={880} hiza="center" gen={1600} boy={52} renk={KREM} o={ac(f, 6, 20)}>{t(dil, "A city is only as big as its way out.", "Bir şehir, çıkış yolu kadar büyüktür.")}</Yazi>
+      <Yazi x={960} y={90} hiza="center" gen={1600} boy={52} renk={KREM} o={ac(f, 6, 20)}>{t(dil, "A city is only as big as its way out.", "Bir şehir, çıkış yolu kadar büyüktür.")}</Yazi>
     </AbsoluteFill>
   );
 };

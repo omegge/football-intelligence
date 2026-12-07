@@ -31,7 +31,9 @@ import z5En from "./projeler/u5/zamanlama_en.json";
 import z5Tr from "./projeler/u5/zamanlama_tr.json";
 import z5TamEn from "./projeler/u5/zamanlama_tam_en.json";
 import z5TamTr from "./projeler/u5/zamanlama_tam_tr.json";
-import { U7Pilot, u7Metadata, U7Props } from "./projeler/u7/Pilot";
+import { U7Pilot, U7Tam, u7Metadata, U7Props } from "./projeler/u7/Pilot";
+import z7TamEn from "./projeler/u7/zamanlama_tam_en.json";
+import z7TamTr from "./projeler/u7/zamanlama_tam_tr.json";
 import z7En from "./projeler/u7/zamanlama_en.json";
 import z7Tr from "./projeler/u7/zamanlama_tr.json";
 import { U5Pilot, U5Tam, u5Metadata, U5Props } from "./projeler/u5/Pilot";
@@ -99,6 +101,10 @@ export const RemotionRoot: React.FC = () => {
       defaultProps={{ zamanlama: z7En as Zamanlama, altyazi: true } satisfies U7Props} />
     <Composition id="U7PilotTR" component={U7Pilot} calculateMetadata={u7Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
       defaultProps={{ zamanlama: z7Tr as Zamanlama, altyazi: true } satisfies U7Props} />
+    <Composition id="U7TamEN" component={U7Tam} calculateMetadata={u7Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: z7TamEn as Zamanlama, altyazi: true } satisfies U7Props} />
+    <Composition id="U7TamTR" component={U7Tam} calculateMetadata={u7Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
+      defaultProps={{ zamanlama: z7TamTr as Zamanlama, altyazi: true } satisfies U7Props} />
     <Composition id="U4TamEN" component={U4Tam} calculateMetadata={u4Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}
       defaultProps={{ zamanlama: z4TamEn as Zamanlama, altyazi: true } satisfies U4Props} />
     <Composition id="U4TamTR" component={U4Tam} calculateMetadata={u4Metadata} durationInFrames={300} fps={FPS} width={GENISLIK} height={YUKSEKLIK}

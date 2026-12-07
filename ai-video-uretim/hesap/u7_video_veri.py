@@ -60,9 +60,12 @@ def main():
             "serit_tum": {"deger": sc["tum_yollar"]["serit"]},
             "kapasite_arac_sa": {"deger": sc["planli_12sa"]["kapasite_arac_sa"]},
             "t90_ani": {"deger": sc["en_iyi_ani"]["t90_sa"]},
+            "arac_per_serit": {"deger": [round(x / sc["planli_12sa"]["serit"], -2) for x in s["arac"]]},
             "t90_planli": {"deger": sc["planli_12sa"]["t90_sa"]},
             "t90_planli_gun": {"deger": [round(x / 24, 1) for x in sc["planli_12sa"]["t90_sa"]]},
             "t90_ters": {"deger": sc["ters_yon"]["t90_sa"]},
+            "t90_ters_gun": {"deger": [round(x / 24, 1) for x in sc["ters_yon"]["t90_sa"]]},
+            "t90_tum_gun": {"deger": [round(x / 24, 1) for x in sc["tum_yollar"]["t90_sa"]]},
             "t90_tum": {"deger": sc["tum_yollar"]["t90_sa"]},
             "alan_km2": {"deger": c["sinir"]["alan_km2"]},
             "osm": {"relation": c["sinir"]["osm_relation"], "kesit": c["kesit"], "kesit_tarihi": c["kesit_tarihi"]},
@@ -70,6 +73,33 @@ def main():
             "sinir": [[izdusum(x, y, lon0, lat0) for x, y in h] for h in c["sinir_cizgi"]],
             "cikislar": cikis,
         }
+    # Manhattan: yalnızca harita + şerit (araç sayısı yok → süre HESAPLANMADI)
+    c = json.load(open(os.path.join(D, "cikis_manhattan.json"))); lon0, lat0 = c["merkez"]
+    out["manhattan"] = {
+        "serit": {"deger": sum(c["ozet"][s]["serit"] for s in ANA)},
+        "serit_radyal": {"deger": sum(c["ozet"][s]["radyal_serit"] for s in ANA)},
+        "sinir": [[izdusum(x, y, lon0, lat0) for x, y in h] for h in c["sinir_cizgi"]],
+        "iskelet": iskelet_yolu("manhattan", lon0, lat0),
+        "cikislar": [dict(xy=izdusum(g["lon"], g["lat"], lon0, lat0), serit=g["serit"], sinif=g["sinif"], ad=g["ad"] or g["ref"], radyal=g["radyal"])
+                     for g in c["gecisler"] if g["sinif"] in ANA and not g["siyirma"]],
+        "arac": {"deger": None, "durum": "veri yok"},
+    }
+    # Kuyruk eğrisi (İstanbul, üst araç sayısı, planlı 12 sa): u7_model.tahliye ile aynı özyineleme; t90 modelle eşlenir.
+    sys_yol = os.path.join(KOK, "hesap")
+    import sys; sys.path.insert(0, sys_yol); import numpy as np; from u7_model import kalkis_rayleigh, tahliye
+    I = out["sehirler"]["istanbul"]; N = I["arac"]["deger"][1]; C = I["kapasite_arac_sa"]["deger"]
+    dt = 1 / 60; t = np.arange(0, 300, dt); Dk = N * kalkis_rayleigh(t, 12); A = np.empty_like(Dk); A[0] = 0
+    for i in range(1, len(t)): A[i] = min(Dk[i], A[i - 1] + C * dt)
+    t90 = float(t[int(np.searchsorted(A, 0.9 * N))])
+    assert abs(t90 - tahliye(N, C, 12)[0]) < 1e-9 and abs(t90 - I["t90_planli"]["deger"][1]) < 0.06, t90
+    adim = np.arange(0, 260, 2.0)
+    out["egri_istanbul"] = {"saat": adim.tolist(), "yola_cikan": [round(float(np.interp(x, t, Dk))) for x in adim],
+                            "sinirdan_cikan": [round(float(np.interp(x, t, A))) for x in adim], "N": N, "C": C, "t90": round(t90, 1)}
+    e = out["egri_istanbul"]; q = [a - b for a, b in zip(e["yola_cikan"], e["sinirdan_cikan"])]; j = e["saat"].index(12.0)
+    e.update(kuyruk_max={"deger": max(q)}, kuyruk_max_saat={"deger": e["saat"][q.index(max(q))]},
+             yola_cikan_12sa={"deger": e["yola_cikan"][j]}, sinirdan_cikan_12sa={"deger": e["sinirdan_cikan"][j]})
+    out["kalkis_egrisi"] = {"saat": list(range(0, 25)), "pay": [round(float(kalkis_rayleigh(np.array(float(x)), 12)), 4) for x in range(0, 25)]}
+    out["ny_aracsiz_hane"] = {"deger": 54, "kaynak": "2021 American Community Survey (en.wikipedia.org Transportation_in_New_York_City)"}
     sira = sorted(out["sehirler"], key=lambda k: out["sehirler"][k]["t90_planli"]["deger"][1])
     out["sira"] = sira
     json.dump(out, open(os.path.join(KOK, "src", "veri", "u7_modeller.json"), "w"), ensure_ascii=False, separators=(",", ":"))

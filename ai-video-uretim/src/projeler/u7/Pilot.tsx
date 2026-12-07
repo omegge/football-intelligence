@@ -6,6 +6,7 @@ import { Kunye } from "../../kit/hud";
 import { Zamanlama } from "../u1/ortak";
 import { ZamanBaglam } from "../u2/Sahneler";
 import { SAHNE_U7 } from "./Sahneler";
+import { SAHNE_U7_TAM } from "./Sahneler2";
 
 /** Bölüm künyesinin arkasında, künyeyle aynı zamanlamada sönen koyu zemin: sahnenin sol üst yazılarıyla çakışmayı önler. */
 const KunyeZemin: React.FC<{ zemin: string; giris: number; cikis: number }> = ({ zemin, giris, cikis }) => {
@@ -27,7 +28,7 @@ export const U7Pilot: React.FC<U7Props & { tam?: boolean }> = ({ zamanlama, alty
   return (
     <AbsoluteFill style={{ backgroundColor: tema.zemin }}>
       {zamanlama.bolumler.map((b) => {
-        const S = SAHNE_U7[b.sahne ?? b.id] ?? (() => null);
+        const S = (tam ? SAHNE_U7_TAM[b.sahne ?? b.id] : undefined) ?? SAHNE_U7[b.sahne ?? b.id] ?? (() => null);
         return (
           <Sequence key={b.id} from={Math.round(b.bas_sn * fps)} durationInFrames={Math.round(b.sure_sn * fps)} name={b.id}>
             <ZamanBaglam.Provider value={{ kelimeler: zamanlama.kelimeler, bas_sn: b.bas_sn, fps }}>
