@@ -1,9 +1,9 @@
 {
  "kimlik": "u7_pilot_tr",
  "ozet": {
-  "GEÇTİ": 32,
-  "UYARI": 4,
-  "KALDI": 2
+  "GEÇTİ": 35,
+  "UYARI": 3,
+  "KALDI": 0
  },
  "kontroller": [
   {
@@ -111,8 +111,8 @@
   {
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) yontem",
-   "durum": "KALDI",
-   "detay": "0.200; düşük güvenli: ['kasuga']"
+   "durum": "GEÇTİ",
+   "detay": "0.027; düşük güvenli: ['kasuga', 'mapte']"
   },
   {
    "alan": "ses",
@@ -148,7 +148,7 @@
    "alan": "ses",
    "kontrol": "WER (sayılar hariç) uyari",
    "durum": "UYARI",
-   "detay": "0.083; düşük güvenli: []"
+   "detay": "0.143; düşük güvenli: ['de']"
   },
   {
    "alan": "ses",
@@ -159,14 +159,14 @@
   {
    "alan": "ses",
    "kontrol": "WER toplam (sayılar hariç)",
-   "durum": "UYARI",
-   "detay": "0.084"
+   "durum": "GEÇTİ",
+   "detay": "0.060"
   },
   {
    "alan": "ses",
    "kontrol": "Ses yüksekliği",
    "durum": "GEÇTİ",
-   "detay": "-14.5 LUFS (hedef -14 ±1)"
+   "detay": "-14.6 LUFS (hedef -14 ±1)"
   },
   {
    "alan": "ses",
@@ -177,20 +177,20 @@
   {
    "alan": "sure",
    "kontrol": "Hedef süre",
-   "durum": "KALDI",
-   "detay": "90.3 sn (hedef 60–90 sn)"
+   "durum": "GEÇTİ",
+   "detay": "89.8 sn (hedef 60–90 sn)"
   },
   {
    "alan": "altyazi",
    "kontrol": "Zaman sırası",
    "durum": "GEÇTİ",
-   "detay": "186 sözcük"
+   "detay": "185 sözcük"
   },
   {
    "alan": "altyazi",
    "kontrol": "Süre sınırları",
    "durum": "GEÇTİ",
-   "detay": "toplam 90.332 sn"
+   "detay": "toplam 89.776 sn"
   },
   {
    "alan": "altyazi",
@@ -208,13 +208,13 @@
    "alan": "goruntu",
    "kontrol": "Video-ses süre uyumu",
    "durum": "GEÇTİ",
-   "detay": "video 90.33 sn / ses 90.33 sn"
+   "detay": "video 89.78 sn / ses 89.78 sn"
   },
   {
    "alan": "goruntu",
    "kontrol": "Siyah kare (>0,5 sn)",
    "durum": "UYARI",
-   "detay": "[('0', '0.6'), ('60.1', '60.6333'), ('73', '73.6')]"
+   "detay": "[('0', '0.6'), ('60.2', '60.7333'), ('73.1', '73.7')]"
   },
   {
    "alan": "goruntu",

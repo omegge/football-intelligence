@@ -1,6 +1,6 @@
 # Denetim: u7_pilot_tr
 
-Özet: {'GEÇTİ': 32, 'UYARI': 4, 'KALDI': 2}
+Özet: {'GEÇTİ': 35, 'UYARI': 3, 'KALDI': 0}
 
 | Alan | Kontrol | Durum | Ayrıntı |
 |---|---|---|---|
@@ -21,24 +21,24 @@
 | bilim | darbogaz:sehirler.londra.arac | GEÇTİ | ölçülen değer [2600000, 2600000] (NASA) |
 | ses | WER (sayılar hariç) kanca | UYARI | 0.086; düşük güvenli: [] |
 | ses | Sayılar kanca | GEÇTİ | altyazı ['4', '27', '9'] / duyulan ['4', '27', '10', '9', '9'] |
-| ses | WER (sayılar hariç) yontem | KALDI | 0.200; düşük güvenli: ['kasuga'] |
+| ses | WER (sayılar hariç) yontem | GEÇTİ | 0.027; düşük güvenli: ['kasuga', 'mapte'] |
 | ses | Sayılar yontem | GEÇTİ | altyazı ['600'] / duyulan ['600'] |
 | ses | WER (sayılar hariç) siralama | GEÇTİ | 0.029; düşük güvenli: ['1'] |
 | ses | Sayılar siralama | GEÇTİ | altyazı ['10', '12', '1', '2', '5', '9'] / duyulan ['10', '12', '1', '1', '5', '2', '5', '9'] |
 | ses | WER (sayılar hariç) darbogaz | GEÇTİ | 0.000; düşük güvenli: [] |
 | ses | Sayılar darbogaz | GEÇTİ | altyazı ['116', '27'] / duyulan ['4', '116', '27'] |
-| ses | WER (sayılar hariç) uyari | UYARI | 0.083; düşük güvenli: [] |
+| ses | WER (sayılar hariç) uyari | UYARI | 0.143; düşük güvenli: ['de'] |
 | ses | WER (sayılar hariç) kapanis | GEÇTİ | 0.000; düşük güvenli: [] |
-| ses | WER toplam (sayılar hariç) | UYARI | 0.084 |
-| ses | Ses yüksekliği | GEÇTİ | -14.5 LUFS (hedef -14 ±1) |
+| ses | WER toplam (sayılar hariç) | GEÇTİ | 0.060 |
+| ses | Ses yüksekliği | GEÇTİ | -14.6 LUFS (hedef -14 ±1) |
 | ses | Gerçek tepe | GEÇTİ | -1.5 dBFS (≤ -1,0) |
-| sure | Hedef süre | KALDI | 90.3 sn (hedef 60–90 sn) |
-| altyazi | Zaman sırası | GEÇTİ | 186 sözcük |
-| altyazi | Süre sınırları | GEÇTİ | toplam 90.332 sn |
+| sure | Hedef süre | GEÇTİ | 89.8 sn (hedef 60–90 sn) |
+| altyazi | Zaman sırası | GEÇTİ | 185 sözcük |
+| altyazi | Süre sınırları | GEÇTİ | toplam 89.776 sn |
 | altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %100.0 (167 eşleşen sözcük) |
 | altyazi | SRT dosyası | GEÇTİ | out/u7_pilot_tr/u7_pilot_tr.srt |
-| goruntu | Video-ses süre uyumu | GEÇTİ | video 90.33 sn / ses 90.33 sn |
-| goruntu | Siyah kare (>0,5 sn) | UYARI | [('0', '0.6'), ('60.1', '60.6333'), ('73', '73.6')] |
+| goruntu | Video-ses süre uyumu | GEÇTİ | video 89.78 sn / ses 89.78 sn |
+| goruntu | Siyah kare (>0,5 sn) | UYARI | [('0', '0.6'), ('60.2', '60.7333'), ('73.1', '73.7')] |
 | goruntu | Donmuş görüntü (>2,5 sn) | GEÇTİ | [] |
 | goruntu | Kare paftası | GEÇTİ | out/u7_pilot_tr/pafta.jpg (gözle incelenmeli) |
 | lisans | Varlık lisans manifesti | GEÇTİ | eksik: [] |
