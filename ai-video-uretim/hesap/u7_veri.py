@@ -127,7 +127,17 @@ def main(bbbike, rel, kisa):
     kx0, ky0, kx1, ky1 = kesit[:, 0].min(), kesit[:, 1].min(), kesit[:, 0].max(), kesit[:, 1].max()
     bx0, by0, bx1, by1 = P.kutu
     kapsiyor = bx0 >= kx0 and by0 >= ky0 and bx1 <= kx1 and by1 <= ky1
+    satir = c.execute("select osm_id,name,highway,railway,other_tags,geom from lines where highway in (?,?,?,?,?) or railway in (?,?,?)", SINIF + RAY).fetchall()
+    satirlar = []
+    for osm_id, isim, hw, rw, ot, geom in satir:
+        tur, g = wkb(geom); satirlar.append((osm_id, isim, hw, rw, etiketler(ot), [g] if tur == "LineString" else g))
+    tarih = open(os.path.join(OSM, f"{bbbike}-geopackage", "README.txt")).read().split("created on: ")[1].split("\n")[0].strip()
+    analiz(kisa, rel, ad, seviye, halkalar, polys, satirlar, kapsiyor, bbbike, tarih, "© OpenStreetMap katkıcıları (ODbL), BBBike GeoPackage kesiti", t0)
 
+
+def analiz(kisa, rel, ad, seviye, halkalar, polys, satirlar, kapsiyor, kesit, kesit_tarihi, kaynak, t0):
+    """Ortak çıkış analizi. satirlar: (osm_id, ad, highway, railway, etiket_sözlüğü, [koordinat dizileri])."""
+    P = Cokgen(halkalar)
     # merkez: tüm dış halkaların alan ağırlıklı ağırlık merkezi (yerel düzlem yaklaşımı)
     A = C = 0.0; C = np.zeros(2)
     for p in polys:
@@ -137,12 +147,10 @@ def main(bbbike, rel, kisa):
         cx = ((x[:-1] + x[1:]) * cr).sum() / (6 * a) / kx; cy = ((y[:-1] + y[1:]) * cr).sum() / (6 * a)
         A += abs(a); C += abs(a) * np.array([cx, cy])
     merkez = C / A
-    satir = c.execute("select osm_id,name,highway,railway,other_tags,geom from lines where highway in (?,?,?,?,?) or railway in (?,?,?)", SINIF + RAY).fetchall()
     gecis = []; giris = []; ray = defaultdict(int)
-    for osm_id, isim, hw, rw, ot, geom in satir:
-        tur, g = wkb(geom); cizgiler = [g] if tur == "LineString" else g
-        tg = etiketler(ot)
+    for osm_id, isim, hw, rw, tg, cizgiler in satirlar:
         for L in cizgiler:
+            if len(L) < 2: continue
             ic = P.icinde(L)
             d = np.nonzero(ic[:-1] != ic[1:])[0]
             if not len(d): continue
@@ -200,13 +208,89 @@ def main(bbbike, rel, kisa):
         ozet[s] = dict(gecis=len(r), serit=sum(x["serit"] for x in r), varsayilan_serit=sum(x["serit"] for x in r if x["varsayilan"]),
                        ham_gecis=len(g), ham_serit=sum(x["serit"] for x in g),
                        radyal_gecis=sum(x["radyal"] for x in g), radyal_serit=sum(x["serit"] for x in g if x["radyal"]))
-    out = dict(sehir=kisa, kesit=bbbike, sinir=dict(osm_relation=rel, ad=ad, admin_level=seviye, alan_km2=round(alan_km2(polys), 1),
+    out = dict(sehir=kisa, kesit=kesit, sinir=dict(osm_relation=rel, ad=ad, admin_level=seviye, alan_km2=round(alan_km2(polys), 1),
                kesit_sinirlari_kapsiyor=bool(kapsiyor)),
-               kaynak="© OpenStreetMap katkıcıları (ODbL), BBBike GeoPackage kesiti", kesit_tarihi=open(os.path.join(OSM, f"{bbbike}-geopackage", "README.txt")).read().split("created on: ")[1].split("\n")[0].strip(),
+               kaynak=kaynak, kesit_tarihi=kesit_tarihi,
                merkez=[round(float(merkez[0]), 4), round(float(merkez[1]), 4)], ozet=ozet, ray_gecis=dict(ray), gecisler=gecis, sure_sn=round(time.time() - t0, 1))
     json.dump(out, open(os.path.join(KOK, "hesap", "referans", "indirilen_u7", f"cikis_{kisa}.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps({k: v for k, v in out.items() if k != "gecisler"}, ensure_ascii=False))
 
 
+# ---------- PBF akışından (hesap/u7_pbf.py) çıkarılan veriyle ----------
+def halka_kur(parcalar):
+    """Düğüm kimliği dizilerini uç noktalarından birleştirip kapalı halkalar yapar. Dönüş: (halkalar, açık_kalan_sayısı)."""
+    kalan = [list(p) for p in parcalar if len(p) >= 2]; halkalar = []; acik = 0
+    while kalan:
+        h = kalan.pop()
+        while h[0] != h[-1]:
+            for i, q in enumerate(kalan):
+                if q[0] == h[-1]: h += q[1:]
+                elif q[-1] == h[-1]: h += q[::-1][1:]
+                elif q[-1] == h[0]: h = q + h[1:]
+                elif q[0] == h[0]: h = q[::-1] + h[1:]
+                else: continue
+                kalan.pop(i); break
+            else:
+                acik += 1; break
+        if h[0] == h[-1] and len(h) >= 4: halkalar.append(h)
+    return halkalar, acik
+
+
+def pbf_main(pkl, rel, kisa):
+    import pickle
+    t0 = time.time(); D = pickle.load(open(pkl, "rb"))
+    ids, lon, lat = D["dugum"]
+
+    def koord(refs):
+        i = np.searchsorted(ids, refs); i[i >= len(ids)] = 0; var = ids[i] == refs
+        return np.column_stack([lon[i], lat[i]]), var
+
+    iliski = {r[0]: r for r in D["iliskiler"]}
+    adlar, seviyeler, polys, eksik_uye, acik_top = [], [], [], 0, 0
+    for rid in str(rel).split(","):
+        if int(rid) not in iliski: raise SystemExit(f"ilişki {rid} akışta yok")
+        _, tg, uyeler = iliski[int(rid)]; adlar.append(tg.get("name")); seviyeler.append(tg.get("admin_level"))
+        for rol in ("outer", "inner"):
+            parca = []
+            for m, r in uyeler:
+                if (r or "outer") != rol and not (rol == "outer" and r == ""): continue
+                if m not in D["yollar"]: eksik_uye += 1; continue
+                parca.append([int(x) for x in D["yollar"][m][0]])
+            hk, acik = halka_kur(parca); acik_top += acik
+            for h in hk:
+                xy, var = koord(np.array(h, np.int64))
+                if not var.all(): eksik_uye += 1; continue
+                if rol == "outer": polys.append([xy])
+                else:   # iç halkayı içeren dış halkaya ekle
+                    for p in polys:
+                        if Cokgen([p[0]]).icinde(xy[:1])[0]: p.append(xy); break
+    if not polys: raise SystemExit("sınır halkası kurulamadı")
+    halkalar = [h for p in polys for h in p]
+    satirlar = []
+    for wid, (refs, tg) in D["yollar"].items():
+        if tg is None: continue
+        xy, var = koord(refs)
+        # kutu içinde kesintisiz düğüm dizileri (kutu dışındaki düğümler bilinmiyor)
+        cizgiler = [xy[a:b] for a, b in _diziler(var)]
+        satirlar.append((wid, tg.get("name"), tg.get("highway"), tg.get("railway"), tg, cizgiler))
+    # kapsama: sınır bütün üyeleriyle kuruldu mu, kutu sınırın en az 0,05° dışına taşıyor mu
+    bx = np.vstack([p[0] for p in polys]); kutu = D["kutular"][kisa.split("_")[0]] if kisa.split("_")[0] in D["kutular"] else list(D["kutular"].values())[0]
+    kapsiyor = eksik_uye == 0 and acik_top == 0 and bx[:, 0].min() - 0.05 >= kutu[0] and bx[:, 1].min() - 0.05 >= kutu[1] and bx[:, 0].max() + 0.05 <= kutu[2] and bx[:, 1].max() + 0.05 <= kutu[3]
+    print(f"sınır: {len(polys)} dış halka, eksik üye {eksik_uye}, açık parça {acik_top}, kapsıyor {kapsiyor}", file=sys.stderr)
+    analiz(kisa, rel, " + ".join(str(a) for a in adlar), ",".join(sorted({str(x) for x in seviyeler})), halkalar, polys, satirlar, kapsiyor,
+           D["url"].rsplit("/", 1)[-1], D.get("tarih", "bkz. akış başlığı"), "© OpenStreetMap katkıcıları (ODbL), BBBike bölge PBF dosyası (akışla okundu)", t0)
+
+
+def _diziler(var):
+    i = 0; n = len(var)
+    while i < n:
+        if not var[i]: i += 1; continue
+        j = i
+        while j < n and var[j]: j += 1
+        if j - i >= 2: yield i, j
+        i = j
+
+
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], sys.argv[3])
+    if sys.argv[1] == "pbf": pbf_main(sys.argv[2], sys.argv[3], sys.argv[4])
+    else: main(sys.argv[1], sys.argv[2], sys.argv[3])
