@@ -135,6 +135,20 @@ def main(bbbike, rel, kisa):
     analiz(kisa, rel, ad, seviye, halkalar, polys, satirlar, kapsiyor, bbbike, tarih, "© OpenStreetMap katkıcıları (ODbL), BBBike GeoPackage kesiti", t0)
 
 
+def sadelestir(h, tol=0.004):
+    """Douglas-Peucker (derece cinsinden tolerans): yalnızca harita çizimi için; hesapta kullanılmaz."""
+    h = np.asarray(h); tut = np.zeros(len(h), bool); tut[0] = tut[-1] = True; yigin = [(0, len(h) - 1)]
+    while yigin:
+        a, b = yigin.pop()
+        if b <= a + 1: continue
+        p, q = h[a], h[b]; d = q - p; L = np.hypot(*d)
+        seg = h[a + 1:b] - p
+        u = np.abs(seg[:, 0] * d[1] - seg[:, 1] * d[0]) / L if L > 0 else np.hypot(seg[:, 0], seg[:, 1])
+        i = int(np.argmax(u))
+        if u[i] > tol: tut[a + 1 + i] = True; yigin += [(a, a + 1 + i), (a + 1 + i, b)]
+    return h[tut]
+
+
 def analiz(kisa, rel, ad, seviye, halkalar, polys, satirlar, kapsiyor, kesit, kesit_tarihi, kaynak, t0):
     """Ortak çıkış analizi. satirlar: (osm_id, ad, highway, railway, etiket_sözlüğü, [koordinat dizileri])."""
     P = Cokgen(halkalar)
@@ -208,11 +222,25 @@ def analiz(kisa, rel, ad, seviye, halkalar, polys, satirlar, kapsiyor, kesit, ke
         ozet[s] = dict(gecis=len(r), serit=sum(x["serit"] for x in r), varsayilan_serit=sum(x["serit"] for x in r if x["varsayilan"]),
                        ham_gecis=len(g), ham_serit=sum(x["serit"] for x in g),
                        radyal_gecis=sum(x["radyal"] for x in g), radyal_serit=sum(x["serit"] for x in g if x["radyal"]))
+    # Harita için iskelet: sınırın içindeki motorway/trunk çizgileri (sadeleştirilmiş; hesapta kullanılmaz)
+    iskelet = []
+    for _, _, hw, _, _, parcalar in satirlar:
+        if hw not in ("motorway", "trunk"): continue
+        for g in parcalar:
+            g = np.asarray(g)[:, :2]; ic = P.icinde(g)
+            for a, b in _diziler(ic):
+                q = sadelestir(g[a:b], 0.003)
+                if len(q) >= 2: iskelet.append([[round(float(x), 3), round(float(y), 3)] for x, y in q])
     out = dict(sehir=kisa, kesit=kesit, sinir=dict(osm_relation=rel, ad=ad, admin_level=seviye, alan_km2=round(alan_km2(polys), 1),
                kesit_sinirlari_kapsiyor=bool(kapsiyor)),
                kaynak=kaynak, kesit_tarihi=kesit_tarihi,
-               merkez=[round(float(merkez[0]), 4), round(float(merkez[1]), 4)], ozet=ozet, ray_gecis=dict(ray), gecisler=gecis, sure_sn=round(time.time() - t0, 1))
+               merkez=[round(float(merkez[0]), 4), round(float(merkez[1]), 4)], ozet=ozet, ray_gecis=dict(ray), gecisler=gecis,
+               sinir_cizgi=[[[round(float(x), 4), round(float(y), 4)] for x, y in sadelestir(p[0])] for p in polys
+                            if np.ptp(p[0][:, 0]) + np.ptp(p[0][:, 1]) > 0.03], sure_sn=round(time.time() - t0, 1))
     json.dump(out, open(os.path.join(KOK, "hesap", "referans", "indirilen_u7", f"cikis_{kisa}.json"), "w"), ensure_ascii=False, indent=1)
+    # harita iskeleti ayrı ve git dışı (büyük); video verisine km cinsinden sadeleştirilmiş yol dizgesi olarak girer
+    os.makedirs(os.path.join(KOK, "hesap", "referans", "indirilen_u7", "iskelet"), exist_ok=True)
+    json.dump(iskelet, open(os.path.join(KOK, "hesap", "referans", "indirilen_u7", "iskelet", f"{kisa}.json"), "w"), separators=(",", ":"))
     print(json.dumps({k: v for k, v in out.items() if k != "gecisler"}, ensure_ascii=False))
 
 

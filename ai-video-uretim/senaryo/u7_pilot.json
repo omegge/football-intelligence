@@ -1,0 +1,238 @@
+{
+ "id": "u7_pilot",
+ "baslik": "How Long Would It Take to Evacuate a City?",
+ "model_dosyasi": "src/veri/u7_modeller.json",
+ "kompozisyon": {
+  "en": "U7PilotEN",
+  "tr": "U7PilotTR"
+ },
+ "zamanlama_dosyasi": "src/projeler/u7/zamanlama_{dil}.json",
+ "bolumler": [
+  {
+   "id": "kanca",
+   "sahne": "kanca",
+   "muzik_yogunluk": 0.35,
+   "sfx": [
+    {
+     "tur": "riser",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Imagine everyone in Istanbul had to leave, by car. That is about four million cars, and every one of them has to cross the city line. On the main roads, there are only twenty-seven lanes heading out. Even if everything goes right, getting nine in ten cars out would take about nine days.",
+    "altyazi": "Imagine everyone in Istanbul had to leave, by car. That is about 4 million cars, and every one of them has to cross the city line. On the main roads, there are only 27 lanes heading out. Even if everything goes right, getting 9 in 10 cars out would take about 9 days."
+   },
+   "tr": {
+    "ses": "Herkesin İstanbul'u arabayla terk etmesi gerektiğini düşünün. Bu yaklaşık dört milyon araç demek ve her biri il sınırını geçmek zorunda. Ana yollarda dışarı giden yalnızca yirmi yedi şerit var. Her şey yolunda gitse bile, araçların onda dokuzunu çıkarmak yaklaşık dokuz gün sürer.",
+    "altyazi": "Herkesin İstanbul'u arabayla terk etmesi gerektiğini düşünün. Bu yaklaşık 4 milyon araç demek ve her biri il sınırını geçmek zorunda. Ana yollarda dışarı giden yalnızca 27 şerit var. Her şey yolunda gitse bile, araçların onda dokuzunu çıkarmak yaklaşık 9 gün sürer."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.istanbul.arac",
+     "deger": [
+      3793152,
+      4125000
+     ],
+     "sinif": "OLCUM"
+    },
+    {
+     "anahtar": "sehirler.istanbul.serit",
+     "deger": 27,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.istanbul.t90_planli_gun",
+     "deger": [
+      8.8,
+      9.5
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "yontem",
+   "sahne": "yontem",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "How do we know? During real hurricane evacuations, engineers counted the cars. A jammed motorway lane carries about six hundred cars an hour, and no more. So we took each city's official car count, found every main road crossing its border on OpenStreetMap, and let the cars out.",
+    "altyazi": "How do we know? During real hurricane evacuations, engineers counted the cars. A jammed motorway lane carries about 600 cars an hour, and no more. So we took each city's official car count, found every main road crossing its border on OpenStreetMap, and let the cars out."
+   },
+   "tr": {
+    "ses": "Bunu nereden biliyoruz? Gerçek kasırga tahliyelerinde mühendisler araçları saydı. Sıkışmış bir otoyol şeridi saatte yaklaşık altı yüz araç taşıyor, daha fazla değil. Biz de her şehrin resmi araç sayısını aldık, OpenStreetMap'te sınırı geçen her ana yolu bulduk ve araçları yola çıkardık.",
+    "altyazi": "Bunu nereden biliyoruz? Gerçek kasırga tahliyelerinde mühendisler araçları saydı. Sıkışmış bir otoyol şeridi saatte yaklaşık 600 araç taşıyor, daha fazla değil. Biz de her şehrin resmi araç sayısını aldık, OpenStreetMap'te sınırı geçen her ana yolu bulduk ve araçları yola çıkardık."
+   },
+   "iddialar": [
+    {
+     "anahtar": "akis_arac_sa_serit",
+     "deger": 600,
+     "sinif": "LITERATUR"
+    }
+   ]
+  },
+  {
+   "id": "siralama",
+   "sahne": "siralama",
+   "muzik_yogunluk": 0.32,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Here are ten cities, if most people leave within twelve hours. Los Angeles and Paris: about half a day. Tokyo: about one day. Seoul and London: about a day and a half. New York, Berlin and Moscow: around two days. Mexico City: five. And Istanbul: about nine.",
+    "altyazi": "Here are 10 cities, if most people leave within 12 hours. Los Angeles and Paris: about half a day. Tokyo: about 1 day. Seoul and London: about a day and a half. New York, Berlin and Moscow: around 2 days. Mexico City: 5. And Istanbul: about 9."
+   },
+   "tr": {
+    "ses": "İşte on şehir, insanların çoğu on iki saat içinde yola çıkarsa. Los Angeles ve Paris: yaklaşık yarım gün. Tokyo: bir gün kadar. Seul ve Londra: bir buçuk gün kadar. New York, Berlin ve Moskova: iki gün kadar. Mexico City: beş. Ve İstanbul: yaklaşık dokuz.",
+    "altyazi": "İşte 10 şehir, insanların çoğu 12 saat içinde yola çıkarsa. Los Angeles ve Paris: yaklaşık yarım gün. Tokyo: 1 gün kadar. Seul ve Londra: bir buçuk gün kadar. New York, Berlin ve Moskova: 2 gün kadar. Mexico City: 5. Ve İstanbul: yaklaşık 9."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.la.t90_planli_gun",
+     "deger": [
+      0.5,
+      0.5
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.paris.t90_planli_gun",
+     "deger": [
+      0.5,
+      0.5
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.tokyo.t90_planli_gun",
+     "deger": [
+      1.1,
+      1.1
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.seul.t90_planli_gun",
+     "deger": [
+      1.4,
+      1.4
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.londra.t90_planli_gun",
+     "deger": [
+      1.4,
+      1.4
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.newyork.t90_planli_gun",
+     "deger": [
+      1.7,
+      2.0
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.berlin.t90_planli_gun",
+     "deger": [
+      2.0,
+      2.0
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.moskova.t90_planli_gun",
+     "deger": [
+      2.2,
+      2.3
+     ],
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.mexico.t90_planli_gun",
+     "deger": [
+      5.0,
+      5.0
+     ],
+     "sinif": "ANALITIK"
+    }
+   ]
+  },
+  {
+   "id": "darbogaz",
+   "sahne": "darbogaz",
+   "muzik_yogunluk": 0.3,
+   "sfx": [
+    {
+     "tur": "whoosh",
+     "zaman": 0.0
+    }
+   ],
+   "en": {
+    "ses": "Why Istanbul? It has more cars than London, but less than a quarter of London's exit lanes: twenty-seven against one hundred and sixteen. The cars are not the problem. The door is.",
+    "altyazi": "Why Istanbul? It has more cars than London, but less than a quarter of London's exit lanes: 27 against 116. The cars are not the problem. The door is."
+   },
+   "tr": {
+    "ses": "Neden İstanbul? Londra'dan daha fazla aracı var ama Londra'nın çıkış şeritlerinin dörtte birinden azına sahip: yüz on altıya karşı yirmi yedi. Sorun araçlar değil. Sorun kapı.",
+    "altyazi": "Neden İstanbul? Londra'dan daha fazla aracı var ama Londra'nın çıkış şeritlerinin dörtte birinden azına sahip: 116'ya karşı 27. Sorun araçlar değil. Sorun kapı."
+   },
+   "iddialar": [
+    {
+     "anahtar": "sehirler.londra.serit",
+     "deger": 116,
+     "sinif": "ANALITIK"
+    },
+    {
+     "anahtar": "sehirler.londra.arac",
+     "deger": [
+      2600000,
+      2600000
+     ],
+     "sinif": "OLCUM"
+    }
+   ]
+  },
+  {
+   "id": "uyari",
+   "sahne": "uyari",
+   "muzik_yogunluk": 0.3,
+   "sfx": [],
+   "en": {
+    "ses": "These are best-case numbers: no crashes, no fuel stops, every lane full, all the time. And crossing the city line is not the same as being safe. Paris and Los Angeles look fast partly because their borders are drawn tight around the centre.",
+    "altyazi": "These are best-case numbers: no crashes, no fuel stops, every lane full, all the time. And crossing the city line is not the same as being safe. Paris and Los Angeles look fast partly because their borders are drawn tight around the centre."
+   },
+   "tr": {
+    "ses": "Bunlar en iyi durum sayıları: kaza yok, yakıt molası yok, her şerit her an dolu. Ayrıca şehir sınırını geçmek güvende olmakla aynı şey değil. Paris ve Los Angeles kısmen sınırları merkeze sıkı çizildiği için hızlı görünüyor.",
+    "altyazi": "Bunlar en iyi durum sayıları: kaza yok, yakıt molası yok, her şerit her an dolu. Ayrıca şehir sınırını geçmek güvende olmakla aynı şey değil. Paris ve Los Angeles kısmen sınırları merkeze sıkı çizildiği için hızlı görünüyor."
+   },
+   "iddialar": []
+  },
+  {
+   "id": "kapanis",
+   "sahne": "kapanis",
+   "muzik_yogunluk": 0.4,
+   "sfx": [],
+   "en": {
+    "ses": "A city is only as big as its way out.",
+    "altyazi": "A city is only as big as its way out."
+   },
+   "tr": {
+    "ses": "Bir şehir, çıkış yolu kadar büyüktür.",
+    "altyazi": "Bir şehir, çıkış yolu kadar büyüktür."
+   },
+   "iddialar": []
+  }
+ ],
+ "not": "U7 pilotu. Çıkış şeritleri OSM (BBBike kesitleri, 2026-12-06/07), araç sayıları resmi istatistik (u7_talep.json), akış 600 araç/sa/şerit (Dixit, Wolshon, Montz 2011). Süre = araçların %90'ının idari sınırı geçtiği an; kalkışların %90'ı 12 saatte. En iyi durum alt sınırıdır; idari sınır ≠ güvenli bölge."
+}
