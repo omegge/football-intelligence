@@ -1,0 +1,401 @@
+{
+ "asamalar": [
+  {
+   "asama": "tts",
+   "duvar_sn": 808.4,
+   "cpu_sn": 2242.1,
+   "tepe_rss_mb_cocuk": 5458
+  },
+  {
+   "asama": "tts_kalite_kapisi",
+   "duvar_sn": 657.7,
+   "cpu_sn": 2233.1,
+   "tepe_rss_mb_cocuk": 6739
+  },
+  {
+   "asama": "zamanlama_ve_birlestirme",
+   "duvar_sn": 0.8,
+   "cpu_sn": 0.8,
+   "tepe_rss_mb_cocuk": 6739
+  },
+  {
+   "asama": "whisper_hizalama",
+   "duvar_sn": 31.0,
+   "cpu_sn": 65.2,
+   "tepe_rss_mb_cocuk": 6739
+  },
+  {
+   "asama": "altyazi_esleme",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 6739
+  },
+  {
+   "asama": "muzik_sfx",
+   "duvar_sn": 7.8,
+   "cpu_sn": 7.7,
+   "tepe_rss_mb_cocuk": 6739
+  },
+  {
+   "asama": "miks_loudness",
+   "duvar_sn": 9.0,
+   "cpu_sn": 9.0,
+   "tepe_rss_mb_cocuk": 6739
+  },
+  {
+   "asama": "render",
+   "duvar_sn": 190.9,
+   "cpu_sn": 130.5,
+   "tepe_rss_mb_cocuk": 6739
+  },
+  {
+   "asama": "mux",
+   "duvar_sn": 4.5,
+   "cpu_sn": 4.7,
+   "tepe_rss_mb_cocuk": 6739
+  }
+ ],
+ "kimlik": "u7_pilot_tr",
+ "dil": "tr",
+ "motor": "chatterbox",
+ "ses": "klon_lewis",
+ "basla": "2026-12-07T15:44:36",
+ "tts_kalite": {
+  "kanca": [
+   {
+    "cumle": "Herkesin İstanbul'u arabayla terk etmesi",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Herkesin İstanbul 'u arabayla terk etmesi gerektiğini düşünün."
+     }
+    ]
+   },
+   {
+    "cumle": "Bu yaklaşık dört milyon araç demek ve he",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.091,
+      "duyulan": "Bu yaklaşık 4 milyon araç demek ve her biri ilk sınırını geçmek zorunda."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0,
+      "duyulan": "Bu yaklaşık 4 milyon araç demek ve her biri il sınırını geçmek zorunda."
+     }
+    ]
+   },
+   {
+    "cumle": "Ana yollarda dışarı giden yalnızca yirmi",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.143,
+      "duyulan": "Ama yollarda dışarı giden yalnızca 27 şerit var."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.286,
+      "duyulan": "Anayollarda dışarı giden yalnızca 27 şerit var."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.286,
+      "duyulan": "Anayollarda dışarı giden yalnızca 27 şerit var."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.143,
+      "duyulan": "Ana yollarda dışarı giden yalnızca 27 şelit var."
+     }
+    ]
+   },
+   {
+    "cumle": "Her şey yolunda gitse bile, araçların on",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Her şey yolunda gitse bile araçların onda dokuzumu çıkarmak yaklaşıp dokuz gün sürer."
+     }
+    ]
+   }
+  ],
+  "yontem": [
+   {
+    "cumle": "Bunu nereden biliyoruz?",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Bunu nereden biliyoruz?"
+     }
+    ]
+   },
+   {
+    "cumle": "Gerçek kasırga tahliyelerinde mühendisle",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.5,
+      "duyulan": "Gerçek kasuga tahliye elinde, mühendisler araçları saydı."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.167,
+      "duyulan": "gerçek kasuga tahliyelerinde mühendisler araçları saydı."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.167,
+      "duyulan": "Gerçek kasıgı tahliyelerinde mühendisler araçları saydı."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.167,
+      "duyulan": "Gerçek Kasuga tahliyelerinde mühendisler araçları saydı."
+     }
+    ]
+   },
+   {
+    "cumle": "Sıkışmış bir otoyol şeridi saatte yaklaş",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.143,
+      "duyulan": "Sıkışmış bir otoyol seridi, saatte yaklaşık 600 araç taşıyor."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0,
+      "duyulan": "Sıkışmış bir otoyol şeridi, saatte yaklaşık 600 araç taşıyor."
+     }
+    ]
+   },
+   {
+    "cumle": "Biz de her şehrin resmi araç sayısını al",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Biz de her şehrin resmi araç sayısını aldık. Open Street Map test sınırı geçen her ana yolu bulduk ve araçları yola çıkardık."
+     }
+    ]
+   }
+  ],
+  "siralama": [
+   {
+    "cumle": "İşte on şehir, insanların çoğu on iki sa",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "İşte 10 şehir insanların çoğu 12 saat içinde yola çıkarsa."
+     }
+    ]
+   },
+   {
+    "cumle": "Los Angeles ve Paris: yaklaşık yarım gün",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Los Angeles ve Paris yaklaşık yarım gün."
+     }
+    ]
+   },
+   {
+    "cumle": "Tokyo: bir gün kadar.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.667,
+      "duyulan": "Tokio, bir gün kadar. Tokio"
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0,
+      "duyulan": "Tokyo bir gün kadar."
+     }
+    ]
+   },
+   {
+    "cumle": "Seul ve Londra: bir buçuk gün kadar.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Seul ve Londra bir buçuk gün kadar."
+     }
+    ]
+   },
+   {
+    "cumle": "New York, Berlin ve Moskova: iki gün kad",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "New York, Berlin ve Moskova iki gün kadar."
+     }
+    ]
+   },
+   {
+    "cumle": "Mexico City: beş.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Mexico City, Beş."
+     }
+    ]
+   },
+   {
+    "cumle": "Ve İstanbul: yaklaşık dokuz.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "ve İstanbul yaklaşık 9."
+     }
+    ]
+   }
+  ],
+  "darbogaz": [
+   {
+    "cumle": "Neden İstanbul?",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 1.5,
+      "duyulan": "Ne deneystam bu?"
+     },
+     {
+      "tohum": 1,
+      "wer": 0.0,
+      "duyulan": "Neden İstanbul?"
+     }
+    ]
+   },
+   {
+    "cumle": "Londra'dan daha fazla aracı var ama Lond",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.267,
+      "duyulan": "Londra'dan daha fazla aracı var ama Londra 'nın çıkış şeritlerinin dörte birinden azına sahip 116 'ye karşı 27."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.2,
+      "duyulan": "Londra'dan daha fazla aracı var ama Londra 'nın çıkış şeritlerinin dörtte birinden azına sahip 116 'ya karşı 27."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.2,
+      "duyulan": "Londra'dan daha fazla aracı var ama Londra 'nın çıkış şeritlerinin dörtte birinden azına sahip 116 'ya karşı 27."
+     },
+     {
+      "tohum": 3,
+      "wer": 0.2,
+      "duyulan": "Londra'dan daha fazla aracı var ama Londra 'nın çıkış şeritlerinin dörtte birinden azına sahip, 116 'ya karşı 27."
+     }
+    ]
+   },
+   {
+    "cumle": "Sorun araçlar değil.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.333,
+      "duyulan": "Sorum araçlar değil."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.333,
+      "duyulan": "Sorum araçlar değil."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.0,
+      "duyulan": "Sorun araçlar değil."
+     }
+    ]
+   },
+   {
+    "cumle": "Sorun kapı.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.5,
+      "duyulan": "Sorum kapı."
+     },
+     {
+      "tohum": 1,
+      "wer": 0.5,
+      "duyulan": "Sorun kapa."
+     },
+     {
+      "tohum": 2,
+      "wer": 0.0,
+      "duyulan": "Sorun kapı."
+     }
+    ]
+   }
+  ],
+  "uyari": [
+   {
+    "cumle": "Bunlar en iyi durum sayıları: kaza yok, ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.067,
+      "duyulan": "Bunlar en iyi durum sayıları kaza yok, yakıt molosu yok, her şerit her an dolu."
+     }
+    ]
+   },
+   {
+    "cumle": "Ayrıca şehir sınırını geçmek güvende olm",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Ayrıca şehif sınırını geçmek güvende olmakla aynı şey değil."
+     }
+    ]
+   },
+   {
+    "cumle": "Paris ve Los Angeles kısmen sınırları me",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Paris ve Los Angeles kısmen sınırları merkeze sıkı çizildiği için hızlı görünüyor."
+     }
+    ]
+   }
+  ],
+  "kapanis": [
+   {
+    "cumle": "Bir şehir, çıkış yolu kadar büyüktür.",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Bir şehir çıkış yolu kadar büyüktür."
+     }
+    ]
+   }
+  ]
+ },
+ "tempo": 1.15,
+ "ses_olcum": {
+  "lufs": -14.5,
+  "tepe_dbfs": -1.5,
+  "lra": 3.7
+ },
+ "cikti": "out/u7_pilot_tr/u7_pilot_tr_gercekci.mp4",
+ "toplam_duvar_sn": 1710.1,
+ "video_sn": 90.33
+}
