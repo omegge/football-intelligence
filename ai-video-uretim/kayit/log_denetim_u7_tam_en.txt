@@ -125,3 +125,8 @@
 [GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.9 (1702 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u7_tam_en/u7_tam_en.srt
 [GEÇTİ ] goruntu — Video-ses süre uyumu: video 845.08 sn / ses 845.08 sn
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('0', '0.566667'), ('39.9333', '41.6333'), ('42.2', '44.3667'), ('142.4', '144.1'), ('233.8', '236.733')]
+[UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['262.933']
+[GEÇTİ ] goruntu — Kare paftası: out/u7_tam_en/pafta.jpg (gözle incelenmeli)
+[GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
+ÖZET {'GEÇTİ': 110, 'UYARI': 21, 'KALDI': 0}
