@@ -66,67 +66,62 @@
 [GEÇTİ ] bilim — hizlandirma:sehirler.moskova.t90_tum_gun: senaryo [0.9, 0.9] / model [0.9, 0.9] (fark %0.00, sınıf ANALITIK)
 [GEÇTİ ] bilim — hizlandirma:sehirler.mexico.t90_tum_gun: senaryo [1.6, 1.6] / model [1.6, 1.6] (fark %0.00, sınıf ANALITIK)
 [GEÇTİ ] bilim — hizlandirma:sehirler.moskova.serit_tum: senaryo 295 / model 295 (fark %0.00, sınıf ANALITIK)
-[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.012; düşük güvenli: ['neighborhoods,']
+[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.000; düşük güvenli: []
 [UYARI ] ses — Sayılar kanca: altyazı ['4', '27', '9', '9', '10', '10'] / duyulan ['27']
 [GEÇTİ ] ses — WER (sayılar hariç) kurallar: 0.000; düşük güvenli: []
-[GEÇTİ ] ses — WER (sayılar hariç) mississauga: 0.000; düşük güvenli: ['a']
+[GEÇTİ ] ses — WER (sayılar hariç) mississauga: 0.000; düşük güvenli: []
 [GEÇTİ ] ses — Sayılar mississauga: altyazı ['1979', '218000', '284000', '20', '218000'] / duyulan ['1979', '218', '000', '284', '000', '20', '218', '000']
-[GEÇTİ ] ses — WER (sayılar hariç) rita: 0.000; düşük güvenli: ['in']
+[GEÇTİ ] ses — WER (sayılar hariç) rita: 0.000; düşük güvenli: []
 [UYARI ] ses — Sayılar rita: altyazı ['2005', '25', '37', '100', '107'] / duyulan ['2005', '3', '7', '107']
-[GEÇTİ ] ses — WER (sayılar hariç) serit: 0.011; düşük güvenli: ['a', '1', 'in']
-[UYARI ] ses — Sayılar serit: altyazı ['600', '800', '1000', '2024', '800'] / duyulan ['600', '800', '1', '000', '2024', '800']
-[GEÇTİ ] ses — WER (sayılar hariç) sinir: 0.031; düşük güvenli: ['road', 'On', 'and']
+[GEÇTİ ] ses — WER (sayılar hariç) serit: 0.000; düşük güvenli: ['reverse', 'a', 'in', 'saw']
+[UYARI ] ses — Sayılar serit: altyazı ['600', '800', '1000', '2024', '800'] / duyulan ['600', '800', '2024', '800']
+[GEÇTİ ] ses — WER (sayılar hariç) sinir: 0.031; düşük güvenli: ['On', 'it', 'and']
 [GEÇTİ ] ses — Sayılar sinir: altyazı ['33', '54'] / duyulan ['33', '54']
-[GEÇTİ ] ses — WER (sayılar hariç) kalkis: 0.000; düşük güvenli: ['9', 'cars.']
-[GEÇTİ ] ses — Sayılar kalkis: altyazı ['9', '10', '12'] / duyulan ['9', '10', '12']
-[GEÇTİ ] ses — WER (sayılar hariç) kuyruk: 0.000; düşük güvenli: ['Put', 'using']
+[GEÇTİ ] ses — WER (sayılar hariç) kalkis: 0.000; düşük güvenli: []
+[UYARI ] ses — Sayılar kalkis: altyazı ['9', '10', '12'] / duyulan []
+[GEÇTİ ] ses — WER (sayılar hariç) kuyruk: 0.000; düşük güvenli: ['Put']
 [UYARI ] ses — Sayılar kuyruk: altyazı ['27', '600', '16200', '12', '37', '190000', '18', '38', '16200'] / duyulan ['27', '600', '16', '200', '12', '3', '7', '190', '000', '18', '3', '8', '16', '200']
 [GEÇTİ ] ses — WER (sayılar hariç) sehir_la: 0.026; düşük güvenli: []
 [UYARI ] ses — Sayılar sehir_la: altyazı ['11', '278', '12'] / duyulan ['1', '1', '278', '12']
-[GEÇTİ ] ses — WER (sayılar hariç) sehir_paris: 0.000; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) sehir_paris: 0.000; düşük güvenli: ['outside']
 [GEÇTİ ] ses — Sayılar sehir_paris: altyazı ['105', '600000', '80', '12'] / duyulan ['105', '600', '000', '80', '12']
 [GEÇTİ ] ses — WER (sayılar hariç) sehir_tokyo: 0.027; düşük güvenli: []
 [UYARI ] ses — Sayılar sehir_tokyo: altyazı ['23', '16', '96'] / duyulan ['23', '1', '6', '96']
 [UYARI ] ses — WER (sayılar hariç) sehir_seul: 0.083; düşük güvenli: []
 [UYARI ] ses — Sayılar sehir_seul: altyazı ['32', '2024', '143', '34'] / duyulan ['3', '2', '2024', '143', '34']
-[GEÇTİ ] ses — WER (sayılar hariç) sehir_londra: 0.048; düşük güvenli: []
+[GEÇTİ ] ses — WER (sayılar hariç) sehir_londra: 0.048; düşük güvenli: ['Transport', 'About', 'Seoul.']
 [UYARI ] ses — Sayılar sehir_londra: altyazı ['26', '2023', '116', '1', '4', '25', '34'] / duyulan ['2', '6', '2023', '116', '1', '4', '25', '34']
 [GEÇTİ ] ses — WER (sayılar hariç) sehir_newyork: 0.000; düşük güvenli: []
 [UYARI ] ses — Sayılar sehir_newyork: altyazı ['19', '22', '69', '42', '49'] / duyulan ['1', '9', '2', '2', '69', '42', '49']
-[GEÇTİ ] ses — WER (sayılar hariç) sehir_berlin: 0.000; düşük güvenli: ['seven']
+[GEÇTİ ] ses — WER (sayılar hariç) sehir_berlin: 0.000; düşük güvenli: []
 [UYARI ] ses — Sayılar sehir_berlin: altyazı ['123', '39', '7', '2'] / duyulan ['1', '23', '39']
-[GEÇTİ ] ses — WER (sayılar hariç) sehir_moskova: 0.061; düşük güvenli: ['southwest', 'a']
+[GEÇTİ ] ses — WER (sayılar hariç) sehir_moskova: 0.000; düşük güvenli: ['south', 'a']
 [UYARI ] ses — Sayılar sehir_moskova: altyazı ['2012', '4', '113', '2'] / duyulan ['2012', '113']
-[GEÇTİ ] ses — WER (sayılar hariç) sehir_mexico: 0.000; düşük güvenli: ['–', '5']
-[UYARI ] ses — Sayılar sehir_mexico: altyazı ['65', '81', '5'] / duyulan ['6', '5', '81', '5']
-[GEÇTİ ] ses — WER (sayılar hariç) sehir_istanbul: 0.022; düşük güvenli: ['and']
+[GEÇTİ ] ses — WER (sayılar hariç) sehir_mexico: 0.000; düşük güvenli: []
+[UYARI ] ses — Sayılar sehir_mexico: altyazı ['65', '81', '5'] / duyulan ['6', '5', '81']
+[GEÇTİ ] ses — WER (sayılar hariç) sehir_istanbul: 0.022; düşük güvenli: ['and', 'Cochili.']
 [UYARI ] ses — Sayılar sehir_istanbul: altyazı ['38', '41', '3', '8', '2', '27', '9'] / duyulan ['3', '8', '4', '1']
-[GEÇTİ ] ses — WER (sayılar hariç) siralama: 0.021; düşük güvenli: ['Los', 'Angels', 'half']
+[GEÇTİ ] ses — WER (sayılar hariç) siralama: 0.021; düşük güvenli: ['Angels']
 [UYARI ] ses — Sayılar siralama: altyazı ['2', '5', '9'] / duyulan []
 [GEÇTİ ] ses — WER (sayılar hariç) darbogaz: 0.000; düşük güvenli: ['27']
 [GEÇTİ ] ses — Sayılar darbogaz: altyazı ['27', '116'] / duyulan ['27', '116']
-[GEÇTİ ] ses — WER (sayılar hariç) kapi_basina: 0.044; düşük güvenli: ['four', 'and']
-[UYARI ] ses — Sayılar kapi_basina: altyazı ['4000', '22000', '31500', '80000', '140000', '153000', '9', '10', '600'] / duyulan []
-[GEÇTİ ] ses — WER (sayılar hariç) ayni_anda: 0.023; düşük güvenli: ['Half']
-[UYARI ] ses — Sayılar ayni_anda: altyazı ['9', '34', '90', '6'] / duyulan []
-[GEÇTİ ] ses — WER (sayılar hariç) hizlandirma: 0.000; düşük güvenli: ['so', '5']
-[GEÇTİ ] ses — Sayılar hizlandirma: altyazı ['800', '9', '6', '4', '2', '1', '5', '2'] / duyulan ['800', '9', '6', '4', '2', '1', '5', '2']
-[GEÇTİ ] ses — WER (sayılar hariç) sinirlar: 0.027; düşük güvenli: ['side.']
+[GEÇTİ ] ses — WER (sayılar hariç) kapi_basina: 0.044; düşük güvenli: ['9', 'and']
+[UYARI ] ses — Sayılar kapi_basina: altyazı ['4000', '22000', '31500', '80000', '140000', '153000', '9', '10', '600'] / duyulan ['4', '000', '22', '000', '31', '500', '80', '000', '140', '153', '000', '9', '10', '600']
+[GEÇTİ ] ses — WER (sayılar hariç) ayni_anda: 0.034; düşük güvenli: ['9', 'Half']
+[GEÇTİ ] ses — Sayılar ayni_anda: altyazı ['9', '34', '90', '6'] / duyulan ['9', '34', '90', '6']
+[GEÇTİ ] ses — WER (sayılar hariç) hizlandirma: 0.000; düşük güvenli: ['so']
+[UYARI ] ses — Sayılar hizlandirma: altyazı ['800', '9', '6', '4', '2', '1', '5', '2'] / duyulan ['800']
+[GEÇTİ ] ses — WER (sayılar hariç) sinirlar: 0.018; düşük güvenli: ['with']
 [GEÇTİ ] ses — WER (sayılar hariç) nasil: 0.000; düşük güvenli: ['We']
 [UYARI ] ses — Sayılar nasil: altyazı ['6', '2'] / duyulan []
-[GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.000; düşük güvenli: []
-[UYARI ] ses — Sayılar kapanis: altyazı ['4', '27'] / duyulan []
-[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.014
+[GEÇTİ ] ses — WER (sayılar hariç) kapanis: 0.000; düşük güvenli: ['4']
+[GEÇTİ ] ses — Sayılar kapanis: altyazı ['4', '27'] / duyulan ['4', '27']
+[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.012
 [GEÇTİ ] ses — Ses yüksekliği: -14.0 LUFS (hedef -14 ±1)
 [GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
-[KALDI ] sure — Hedef süre: 824.6 sn (hedef 840–1080 sn)
+[GEÇTİ ] sure — Hedef süre: 845.1 sn (hedef 840–1080 sn)
 [GEÇTİ ] altyazi — Zaman sırası: 1781 sözcük
-[GEÇTİ ] altyazi — Süre sınırları: toplam 824.6 sn
-[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.8 (1702 eşleşen sözcük)
+[GEÇTİ ] altyazi — Süre sınırları: toplam 845.075 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.9 (1702 eşleşen sözcük)
 [GEÇTİ ] altyazi — SRT dosyası: out/u7_tam_en/u7_tam_en.srt
-[GEÇTİ ] goruntu — Video-ses süre uyumu: video 824.60 sn / ses 824.60 sn
-[UYARI ] goruntu — Siyah kare (>0,5 sn): [('0', '0.566667'), ('38.3', '55'), ('59.2667', '60.8333'), ('138.8', '140.5'), ('183.267', '212.133')]
-[UYARI ] goruntu — Donmuş görüntü (>2,5 sn): ['256.133']
-[GEÇTİ ] goruntu — Kare paftası: out/u7_tam_en/pafta.jpg (gözle incelenmeli)
-[GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
-ÖZET {'GEÇTİ': 109, 'UYARI': 21, 'KALDI': 1}
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 845.08 sn / ses 845.08 sn

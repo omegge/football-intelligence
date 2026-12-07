@@ -2,64 +2,64 @@
  "asamalar": [
   {
    "asama": "tts",
-   "duvar_sn": 295.9,
-   "cpu_sn": 1022.3,
-   "tepe_rss_mb_cocuk": 2351
+   "duvar_sn": 270.3,
+   "cpu_sn": 944.7,
+   "tepe_rss_mb_cocuk": 2380
   },
   {
    "asama": "tts_kalite_kapisi",
-   "duvar_sn": 181.8,
-   "cpu_sn": 374.5,
-   "tepe_rss_mb_cocuk": 2351
+   "duvar_sn": 164.3,
+   "cpu_sn": 348.6,
+   "tepe_rss_mb_cocuk": 2380
   },
   {
    "asama": "zamanlama_ve_birlestirme",
-   "duvar_sn": 5.6,
-   "cpu_sn": 5.9,
-   "tepe_rss_mb_cocuk": 2351
+   "duvar_sn": 4.8,
+   "cpu_sn": 5.0,
+   "tepe_rss_mb_cocuk": 2380
   },
   {
    "asama": "whisper_hizalama",
-   "duvar_sn": 176.1,
-   "cpu_sn": 370.2,
-   "tepe_rss_mb_cocuk": 2358
+   "duvar_sn": 150.5,
+   "cpu_sn": 318.4,
+   "tepe_rss_mb_cocuk": 2416
   },
   {
    "asama": "altyazi_esleme",
    "duvar_sn": 0.0,
    "cpu_sn": 0.0,
-   "tepe_rss_mb_cocuk": 2358
+   "tepe_rss_mb_cocuk": 2416
   },
   {
    "asama": "muzik_sfx",
-   "duvar_sn": 68.9,
-   "cpu_sn": 68.4,
-   "tepe_rss_mb_cocuk": 2358
+   "duvar_sn": 64.0,
+   "cpu_sn": 63.5,
+   "tepe_rss_mb_cocuk": 2416
   },
   {
    "asama": "miks_loudness",
-   "duvar_sn": 71.4,
-   "cpu_sn": 71.4,
-   "tepe_rss_mb_cocuk": 3960
+   "duvar_sn": 65.5,
+   "cpu_sn": 65.7,
+   "tepe_rss_mb_cocuk": 4007
   },
   {
    "asama": "render",
-   "duvar_sn": 1653.0,
-   "cpu_sn": 1119.0,
-   "tepe_rss_mb_cocuk": 3960
+   "duvar_sn": 1463.1,
+   "cpu_sn": 984.7,
+   "tepe_rss_mb_cocuk": 4007
   },
   {
    "asama": "mux",
-   "duvar_sn": 34.1,
-   "cpu_sn": 34.8,
-   "tepe_rss_mb_cocuk": 3960
+   "duvar_sn": 30.0,
+   "cpu_sn": 30.5,
+   "tepe_rss_mb_cocuk": 4007
   }
  ],
  "kimlik": "u7_tam_en",
  "dil": "en",
  "motor": "kokoro",
  "ses": "bm_lewis",
- "basla": "2026-12-07T16:13:27",
+ "basla": "2026-12-07T20:33:40",
  "tts_kalite": {
   "kanca": [
    {
@@ -92,7 +92,7 @@
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Cities have been emptied before. In November 1979 a freight train carrying chlorine derailed in Mississauga next to Toronto. About 218 ,000 people out of a population of 284 ,000 were moved out in under 20 hours. It worked. But 218 ,000 people is a small fraction of any city in this video."
+      "duyulan": "Cities have been emptied before. In November 1979, a freight train carrying chlorine derailed in Mississauga next to Toronto. About 218 ,000 people out of a population of 284 ,000 were moved out in under 20 hours. It worked. But 218 ,000 people is a small fraction of any city in this video."
      }
     ]
    }
@@ -115,8 +115,8 @@
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.011,
-      "duyulan": "Why does it lock up? Because a lane can only carry so many cars. Traffic engineers counted vehicles during real hurricane evacuations. Ivan, Katrina and Gustav. When a motorway is packed with people fleeing, one lane carries about 600 cars an hour, and it holds that rate for hours. That is lower than the peak on an ordinary busy morning. If you reverse the other carriageway so that every lane points out of town, each lane does a bit better, 800 to 1 ,000. A wildfire evacuation in Jasper, Canada in 2024 saw about 800 an hour on a single lane."
+      "wer": 0.0,
+      "duyulan": "Why does it lock up? Because a lane can only carry so many cars. Traffic engineers counted vehicles during real hurricane evacuations. Ivan, Katrina and Gustav. When a motorway is packed with people fleeing, one lane carries about 600 cars an hour, and it holds that rate for hours. That is lower than the peak on an ordinary busy morning. If you reverse the other carriageway so that every lane points out of town, each lane does a bit better, 800 to a thousand. A wildfire evacuation in Jasper, Canada in 2024 saw about 800 an hour on a single lane."
      }
     ]
    }
@@ -140,7 +140,7 @@
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Next, people do not all leave at the same second. Some go at once, most need a few hours to pack and collect family, and a few wait until the very end. We use a smooth curve where 9 in 10 households are on the road within 12 hours. That is our assumption, not a measurement, so we will also show what happens if everyone leaves at once. And we count only private cars. One car is one trip out."
+      "duyulan": "Next, people do not all leave at the same second. Some go at once, most need a few hours to pack and collect family, and a few wait until the very end. We use a smooth curve where nine in ten households are on the road within twelve hours. That is our assumption, not a measurement, so we will also show what happens if everyone leaves at once. And we count only private cars. One car is one trip out."
      }
     ]
    }
@@ -152,7 +152,7 @@
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Put the two together and you get a queue. Here is Istanbul, using the higher car count. Twenty -seven lanes at 600 cars an hour is 16 ,200 cars an hour across the border. After 12 hours, 3 .7 million cars have left home, but only about 190 ,000 have crossed the line. The rest are waiting. The queue peaks after about 18 hours at 3 .8 million cars, and then it shrinks at 16 ,200 an hour for more than a week."
+      "duyulan": "Put the two together and you get a queue. Here is Istanbul, using the higher car count. 27 lanes at 600 cars an hour is 16 ,200 cars an hour across the border. After 12 hours, 3 .7 million cars have left home, but only about 190 ,000 have crossed the line. The rest are waiting. The queue peaks after about 18 hours at 3 .8 million cars, and then it shrinks at 16 ,200 an hour for more than a week."
      }
     ]
    }
@@ -176,7 +176,7 @@
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Paris, the city inside its old limits, just 105 square kilometres. Fewer than 600 ,000 private cars are registered here. 80 lanes lead out. Result, about 12 hours, again set by how fast people leave home. But careful, Paris is tiny and the suburbs start immediately outside it. Crossing this line means you are now in another dense city."
+      "duyulan": "Paris, the city inside its old limits, just 105 square kilometres, fewer than 600 ,000 private cars are registered here. 80 lanes lead out. Result, about 12 hours, again set by how fast people leave home. But careful, Paris is tiny and the suburbs start immediately outside it. Crossing this line means you are now in another dense city."
      }
     ]
    }
@@ -200,7 +200,7 @@
      {
       "tohum": 0,
       "wer": 0.083,
-      "duyulan": "Seoul, the city government, counted 3 .2 million registered vehicles in 2024. 143 lanes cross the city line, more than any city here except Lowe's Angels. Result, about 34 hours."
+      "duyulan": "Seoul, the city government counted 3 .2 million registered vehicles in 2024. 143 lanes cross the city line, more than any city here except Lowe's Angels. Result, about 34 hours."
      }
     ]
    }
@@ -212,7 +212,7 @@
      {
       "tohum": 0,
       "wer": 0.048,
-      "duyulan": "Greater London. Transport for London reports 2 .6 million cars registered in 2023. 116 lanes lead out, from the M1 and the M4 to dozens of older roads. Some exits are where the M25 -ring motorway dips in and out of the boundary. Result? About 34 hours, almost the same as Seoul."
+      "duyulan": "Greater London Transport for London reports 2 .6 million cars registered in 2023. 116 lanes lead out, from the M1 and the M4 to dozens of older roads. Some exits are where the M25 -ring motorway dips in and out of the boundary. Result? About 34 hours, almost the same as Seoul."
      }
     ]
    }
@@ -247,8 +247,8 @@
     "denemeler": [
      {
       "tohum": 0,
-      "wer": 0.061,
-      "duyulan": "Moscow, including the large new territory added to the southwest in 2012, about 4 million cars, 113 main road lanes leave the city, many of them on the big radial highways, result a little over two days."
+      "wer": 0.0,
+      "duyulan": "Moscow, including the large new territory, added to the south -west in 2012. About four million cars. 113 main road lanes leave the city, many of them on the big radial highways. Result a little over two days."
      }
     ]
    }
@@ -260,7 +260,7 @@
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Mexico City. Here we only have a count of all motor vehicles, including trucks and motorbikes, 6 .5 million. The city sits in a mountain basin, and only 81 main road lanes cross its border. Result, five days."
+      "duyulan": "Mexico City. Here we only have a count of all motor vehicles, including trucks and motorbikes – 6 .5 million. The city sits in a mountain basin, and only 81 main road lanes cross its border. Result – 5 days."
      }
     ]
    }
@@ -272,7 +272,7 @@
      {
       "tohum": 0,
       "wer": 0.022,
-      "duyulan": "and Istanbul, between 3 .8 and 4 .1 million cars depending on the date of the official count. The province is squeezed between the Black Sea and the Sea of Marmara, so every car must leave either west, towards Thrace or east, towards Coquilly. Three motorway exits, eight trunk road exits and two main roads, twenty -seven lanes. Result, nine days."
+      "duyulan": "and Istanbul, between 3 .8 and 4 .1 million cars, depending on the date of the official count. The province is squeezed between the Black Sea and the Sea of Marmara, so every car must leave either west, towards Thrace, or east, towards Coquilly. Three motorway exits, eight trunk road exits, and two main roads, twenty -seven lanes. Result, nine days."
      }
     ]
    }
@@ -284,7 +284,7 @@
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "Here they are side by side. Los Angeles and Paris half a day. Tokyo about a day. Seoul and London a day and a half. New York, Berlin and Moscow around two days. Mexico City five. Istanbul nine. Remember these are the best possible times for this road network. Real traffic would be slower."
+      "duyulan": "Here they are side by side. Los Angels and Paris, half a day. Tokyo, about a day. Seoul and London, a day and a half. New York, Berlin and Moscow, around two days. Mexico City, five. Istanbul, nine. Remember, these are the best possible times for this road network. Real traffic would be slower."
      }
     ]
    }
@@ -308,7 +308,7 @@
      {
       "tohum": 0,
       "wer": 0.044,
-      "duyulan": "In fact, one number explains almost the whole ranking, cars per outbound lane. Lowe's Angels has about 4 ,000, London and Seoul about 22 ,000, Berlin 31 ,500, Mexico City 80 ,000, Istanbul between 140 and 153 ,000 cars for every lane out. Take nine in ten of those cars, divide by 600 an hour and you get the times you just saw."
+      "duyulan": "In fact, one number explains almost the whole ranking, cars per outbound lane. Lowe's Angels has about 4 ,000, London and Seoul about 22 ,000, Berlin 31 ,500, Mexico City 80 ,000, Istanbul between 140 and 153 ,000 cars for every lane out. Take 9 in 10 of those cars, divide by 600 an hour and you get the times you just saw."
      }
     ]
    }
@@ -368,7 +368,7 @@
      {
       "tohum": 0,
       "wer": 0.0,
-      "duyulan": "We usually measure a city by how many people live in it, or how far it sprawls. In an emergency, a different number matters, how many lanes lead out. Istanbul has four million cars and twenty -seven of them. A city is only as big as its way out."
+      "duyulan": "We usually measure a city by how many people live in it, or how far it sprawls. In an emergency, a different number matters, how many lanes lead out. Istanbul has 4 million cars and 27 of them. A city is only as big as its way out."
      }
     ]
    }
@@ -381,6 +381,6 @@
   "lra": 4.3
  },
  "cikti": "out/u7_tam_en/u7_tam_en_gercekci.mp4",
- "toplam_duvar_sn": 2486.8,
- "video_sn": 824.6
+ "toplam_duvar_sn": 2212.5,
+ "video_sn": 845.08
 }
