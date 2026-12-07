@@ -170,21 +170,27 @@ def main():
     hepsi = [x for v in parcalar.values() for x in v]
     onceki = f"kayit/uretim_olcum_{kimlik}_{a.stil}.json"
     if a.mevcut_tts:
-        eksik = [x["cikti"] for x in hepsi if not os.path.exists(x["cikti"])]
-        assert not eksik, f"mevcut TTS eksik: {eksik[:3]}"
+        # Eksik cümle wav'ları (ör. telaffuz düzeltmesi için bilerek silinenler) yeniden üretilir ve kalite kapısından geçer.
+        eksik = [x for x in hepsi if not os.path.exists(x["cikti"])]
+        OLCUM["tts_yeniden_uretilen"] = [os.path.basename(x["cikti"]) for x in eksik]
+        print("   yeniden üretilecek cümle:", len(eksik), flush=True)
         OLCUM["tts_kalite"] = json.load(open(onceki)).get("tts_kalite") if os.path.exists(onceki) else None
         OLCUM["tts_yeniden_kullanildi"] = True
+    uretilecek = eksik if a.mevcut_tts else hepsi
     with Asama("tts"):
-        if not a.mevcut_tts: toplu_uret([{"metin": x["metin"], "cikti": x["cikti"], "tohum": 0} for x in hepsi])
+        if uretilecek: toplu_uret([{"metin": x["metin"], "cikti": x["cikti"], "tohum": 0} for x in uretilecek])
     with Asama("tts_kalite_kapisi"):
         esik = 0.08; kalite = {}
-        duy = [""] * len(hepsi) if a.mevcut_tts else dinle([x["cikti"] for x in hepsi])
+        _duy = dict(zip([x["cikti"] for x in uretilecek], dinle([x["cikti"] for x in uretilecek]) if uretilecek else []))
+        duy = [_duy.get(x["cikti"], "") for x in hepsi]
         def puan(x, h):
             w = min(wer(x["ref"], h, a.dil), wer(x["metin"], h, a.dil))
             return 0.0 if cer(x["metin"], h, a.dil) <= 0.03 else w
-        for x, h in zip(hepsi, duy): x["wer"] = puan(x, h); x["denemeler"] = [{"tohum": 0, "wer": round(x["wer"], 3), "duyulan": h}]
-        for tur in (() if a.mevcut_tts else (1, 2, 3)):
-            kotu = [x for x in hepsi if x["wer"] > esik] if a.motor == "chatterbox" else []
+        for x, h in zip(hepsi, duy):
+            yeni = x["cikti"] in _duy
+            x["wer"] = puan(x, h) if yeni else 0.0; x["denemeler"] = [{"tohum": 0, "wer": round(x["wer"], 3), "duyulan": h}] if yeni else []
+        for tur in (1, 2, 3):
+            kotu = [x for x in hepsi if x["wer"] > esik and x["cikti"] in _duy] if a.motor == "chatterbox" else []
             if not kotu: break
             adaylar = [{"metin": x["metin"], "cikti": x["cikti"].replace(".wav", f"_t{tur}.wav"), "tohum": tur} for x in kotu]
             toplu_uret(adaylar)
@@ -207,6 +213,9 @@ def main():
             wav_yaz(os.path.join(d, f"{bid}.wav"), _np.concatenate(parca[:-1]), 48000)
         if not a.mevcut_tts:
             OLCUM["tts_kalite"] = kalite
+        elif uretilecek:
+            OLCUM["tts_kalite_yeniden"] = {k: [c for c in v if c["denemeler"]] for k, v in kalite.items() if any(c["denemeler"] for c in v)}
+            print("   yeniden üretilen içinde kötü kalan:", sum(1 for x in uretilecek if x["wer"] > esik), "/", len(uretilecek), flush=True)
             print("   kötü kalan cümle:", sum(1 for x in hepsi if x["wer"] > esik), "/", len(hepsi), flush=True)
         OLCUM["tempo"] = a.tempo
 
