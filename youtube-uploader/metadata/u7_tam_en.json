@@ -1,0 +1,26 @@
+{
+ "_not": "TASLAK. Yükleme için kullanıcının açık onayı gerekir. Gizlilik her zaman private. Yollar depo köküne göredir; out/ git dışıdır. TR ses izi Studio'dan ayrıca eklenir (ses_izi.py).",
+ "video": "ai-video-uretim/out/u7_tam_en/u7_tam_en_gercekci.mp4",
+ "title": "How Long Would It Take to Evacuate a City? We Did the Math for 10 Cities",
+ "description": "If everyone in a city had to leave by car, how long would it take? We took official car counts, counted every main road crossing the city boundary in OpenStreetMap, and used the traffic flow measured during real hurricane evacuations. Los Angeles and Paris: about half a day. London and Seoul: a day and a half. Mexico City: 5 days. Istanbul: about 9 days. Every number is labelled with how it was obtained.\n\nChapters\n0:00 Intro\n0:39 The rules\n1:13 It has happened before\n2:21 One lane\n3:08 Counting the doors\n3:53 Leaving home\n4:25 The queue\n5:06 Ten cities\n9:19 Side by side\n9:48 It's the door\n10:13 Cars per door\n10:48 All at once\n11:24 Opening more doors\n12:05 What this does not tell you\n12:59 How we checked\n\nHow to read the labels: MEASURED = official count or field study · CALCULATED = our point-queue (bottleneck) model, code public · FROM LITERATURE = published traffic measurements · ILLUSTRATION = visual only, no numerical claim.\n\nAssumptions & limits: best case only (no crashes, breakdowns or fuel stops; every exit lane full at 600 cars/h, contraflow 800 on motorways only). Time = when 90% of cars have crossed the administrative boundary; 90% of households leave within 12 h (our assumption). Crossing the city line is NOT the same as reaching safety; Paris and Los Angeles boundaries are tightly drawn. Only private cars are counted: trains, ferries, buses and walking were NOT calculated. Car counts use different definitions (cars, all vehicles, derived lower bounds) and are shown as ranges. Manhattan and Paris with its inner suburbs were not calculated (no car count found). No casualty estimates.\n\nSources: road network © OpenStreetMap contributors (ODbL), BBBike extracts of 6–7 Dec 2026. Flow: Dixit, Wolshon & Montz 2011, TRB Annual Meeting (OpenAlex W277532857); Borody et al. 2026, Transportation Research Interdisciplinary Perspectives 36:101861 (Jasper 2024). Cars: Transport for London (Travel in London 2024); DRIEAT Île-de-France; Amt für Statistik Berlin-Brandenburg; NYC DOT and NYS DMV (2023); Seoul Metropolitan Government (2024); TÜİK (Nov 2024, Apr 2026, as reported); Russian Interior Ministry via statbase.ru; INEGI (2023); Kanto District Transport Bureau / MLIT (31 Mar 2025); US Census ACS 2019–2023 (Los Angeles, derived lower bound). Wikipedia (accessed 2026-12-06): Hurricane Rita evacuation, Hurricane Rita, 1979 Mississauga train derailment, Transportation in New York City.\n\nProduction note: narration is synthetic (open-source Kokoro TTS); all visuals are computer-generated maps, charts and animation; music and sound effects were synthesised procedurally.",
+ "tags": [
+  "evacuation",
+  "city evacuation",
+  "traffic",
+  "istanbul",
+  "urban planning",
+  "what if",
+  "openstreetmap",
+  "data visualization",
+  "science explained",
+  "megacities"
+ ],
+ "synthetic": false,
+ "_synthetic_gerekce": "Yalnızca harita, grafik ve diyagram; fotogerçekçi 3D sahne yok (kural 3) → no.",
+ "privacy": "private",
+ "language": "en",
+ "category_id": "28",
+ "audio_language": "en",
+ "thumbnail": "ai-video-uretim/out/u7_tam_paket/kucuk_resim_en.png",
+ "_altyazi": "ai-video-uretim/out/u7_tam_paket/altyazi_en.srt (Studio'dan eklenir)"
+}
