@@ -1,0 +1,293 @@
+{
+ "londra": {
+  "arac": [
+   2600000,
+   2600000
+  ],
+  "kaynak": "TfL, Travel in London 2024 — car ownership trends (content.tfl.gov.uk/travel-in-london-2024-car-ownership-trends-acc.pdf): 'In 2023, 2.6 million cars were registered in Greater London'",
+  "senaryo": {
+   "en_iyi_ani": {
+    "serit": 116,
+    "kapasite_arac_sa": 69600.0,
+    "t90_sa": [
+     33.6,
+     33.6
+    ],
+    "t_son_sa": [
+     37.4,
+     37.4
+    ]
+   },
+   "planli_12sa": {
+    "serit": 116,
+    "kapasite_arac_sa": 69600.0,
+    "t90_sa": [
+     34.0,
+     34.0
+    ],
+    "t_son_sa": [
+     37.8,
+     37.8
+    ]
+   },
+   "ters_yon": {
+    "serit": 149,
+    "kapasite_arac_sa": 102600.0,
+    "t90_sa": [
+     23.4,
+     23.4
+    ],
+    "t_son_sa": [
+     25.9,
+     25.9
+    ]
+   },
+   "tum_yollar": {
+    "serit": 187,
+    "kapasite_arac_sa": 112200.0,
+    "t90_sa": [
+     21.6,
+     21.6
+    ],
+    "t_son_sa": [
+     23.9,
+     23.9
+    ]
+   }
+  }
+ },
+ "paris": {
+  "arac": [
+   550000,
+   600000
+  ],
+  "kaynak": "DRIEAT Île-de-France, fiche véhicules: 'à Paris, on compte désormais moins de 600 000 VP immatriculées en circulation'. Alt değer 550.000 YALNIZCA duyarlılık için (kaynakta alt sınır yok).",
+  "senaryo": {
+   "en_iyi_ani": {
+    "serit": 80,
+    "kapasite_arac_sa": 48000.0,
+    "t90_sa": [
+     10.3,
+     11.2
+    ],
+    "t_son_sa": [
+     11.5,
+     12.5
+    ]
+   },
+   "planli_12sa": {
+    "serit": 80,
+    "kapasite_arac_sa": 48000.0,
+    "t90_sa": [
+     12.0,
+     12.6
+    ],
+    "t_son_sa": [
+     20.8,
+     20.8
+    ]
+   },
+   "ters_yon": {
+    "serit": 100,
+    "kapasite_arac_sa": 68000.0,
+    "t90_sa": [
+     12.0,
+     12.0
+    ],
+    "t_son_sa": [
+     20.8,
+     20.8
+    ]
+   },
+   "tum_yollar": {
+    "serit": 147,
+    "kapasite_arac_sa": 88200.0,
+    "t90_sa": [
+     12.0,
+     12.0
+    ],
+    "t_son_sa": [
+     20.8,
+     20.8
+    ]
+   }
+  }
+ },
+ "paris_ic_halka": {
+  "durum": "veri yok"
+ },
+ "berlin": {
+  "arac": [
+   1230000,
+   1230000
+  ],
+  "kaynak": "Amt für Statistik Berlin-Brandenburg basın bülteni: 1,23 milyon Pkw, 1000 kişiye 319,4",
+  "senaryo": {
+   "en_iyi_ani": {
+    "serit": 39,
+    "kapasite_arac_sa": 23400.0,
+    "t90_sa": [
+     47.3,
+     47.3
+    ],
+    "t_son_sa": [
+     52.6,
+     52.6
+    ]
+   },
+   "planli_12sa": {
+    "serit": 39,
+    "kapasite_arac_sa": 23400.0,
+    "t90_sa": [
+     47.6,
+     47.6
+    ],
+    "t_son_sa": [
+     52.8,
+     52.8
+    ]
+   },
+   "ters_yon": {
+    "serit": 58,
+    "kapasite_arac_sa": 42400.0,
+    "t90_sa": [
+     26.7,
+     26.7
+    ],
+    "t_son_sa": [
+     29.5,
+     29.5
+    ]
+   },
+   "tum_yollar": {
+    "serit": 96,
+    "kapasite_arac_sa": 57600.0,
+    "t90_sa": [
+     20.0,
+     20.0
+    ],
+    "t_son_sa": [
+     22.1,
+     22.1
+    ]
+   }
+  }
+ },
+ "newyork": {
+  "arac": [
+   1900000,
+   2240000
+  ],
+  "kaynak": "Alt: NYC DOT ('1.9 million registered vehicles', City Limits 29 Haz 2023); üst: NYS DMV ('more than 2.24 million', Gothamist 2023)",
+  "senaryo": {
+   "en_iyi_ani": {
+    "serit": 69,
+    "kapasite_arac_sa": 41400.0,
+    "t90_sa": [
+     41.3,
+     48.7
+    ],
+    "t_son_sa": [
+     45.9,
+     54.1
+    ]
+   },
+   "planli_12sa": {
+    "serit": 69,
+    "kapasite_arac_sa": 41400.0,
+    "t90_sa": [
+     41.6,
+     49.0
+    ],
+    "t_son_sa": [
+     46.2,
+     54.4
+    ]
+   },
+   "ters_yon": {
+    "serit": 110,
+    "kapasite_arac_sa": 82400.0,
+    "t90_sa": [
+     21.4,
+     25.1
+    ],
+    "t_son_sa": [
+     23.7,
+     27.8
+    ]
+   },
+   "tum_yollar": {
+    "serit": 107,
+    "kapasite_arac_sa": 64200.0,
+    "t90_sa": [
+     27.2,
+     31.9
+    ],
+    "t_son_sa": [
+     30.1,
+     35.3
+    ]
+   }
+  }
+ },
+ "manhattan": {
+  "durum": "veri yok"
+ },
+ "seul": {
+  "arac": [
+   3176933,
+   3176933
+  ],
+  "kaynak": "Seul Büyükşehir Belediyesi ulaşım sitesi tablosu (news.seoul.go.kr/traffic/archives/516115): 2024 = 3.176.933",
+  "senaryo": {
+   "en_iyi_ani": {
+    "serit": 143,
+    "kapasite_arac_sa": 85800.0,
+    "t90_sa": [
+     33.3,
+     33.3
+    ],
+    "t_son_sa": [
+     37.0,
+     37.0
+    ]
+   },
+   "planli_12sa": {
+    "serit": 143,
+    "kapasite_arac_sa": 85800.0,
+    "t90_sa": [
+     33.8,
+     33.8
+    ],
+    "t_son_sa": [
+     37.4,
+     37.4
+    ]
+   },
+   "ters_yon": {
+    "serit": 191,
+    "kapasite_arac_sa": 133800.0,
+    "t90_sa": [
+     22.1,
+     22.1
+    ],
+    "t_son_sa": [
+     24.4,
+     24.4
+    ]
+   },
+   "tum_yollar": {
+    "serit": 208,
+    "kapasite_arac_sa": 124800.0,
+    "t90_sa": [
+     23.5,
+     23.5
+    ],
+    "t_son_sa": [
+     26.1,
+     26.1
+    ]
+   }
+  }
+ }
+}

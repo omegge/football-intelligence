@@ -1,0 +1,13 @@
+{
+ "tanim": "Talep = şehirde kayıtlı otomobil (ya da taşıt) sayısı; senaryo varsayımı: her kayıtlı araç şehirden BİR kez çıkar. Araçsız nüfus ayrıca ele alınır.",
+ "dogrulama": "Rakamlar web arama özetlerinden alındı (2026-12-07); birincil tablolar bu oturumun ağ izni dışında olduğu için açılamadı. Her satır 'birincil_okunmadi' olarak işaretli.",
+ "sehirler": {
+  "londra": {"arac": [2600000, 2600000], "tur": "kayıtlı otomobil", "veri_tarihi": "2023", "kaynak": "TfL, Travel in London 2024 — car ownership trends (content.tfl.gov.uk/travel-in-london-2024-car-ownership-trends-acc.pdf): 'In 2023, 2.6 million cars were registered in Greater London'", "birincil_okunmadi": true},
+  "paris": {"arac": [550000, 600000], "tur": "kayıtlı otomobil (VP), üst sınır", "veri_tarihi": "1 Ocak 2021", "kaynak": "DRIEAT Île-de-France, fiche véhicules: 'à Paris, on compte désormais moins de 600 000 VP immatriculées en circulation'. Alt değer 550.000 YALNIZCA duyarlılık için (kaynakta alt sınır yok).", "birincil_okunmadi": true},
+  "paris_ic_halka": {"arac": null, "kaynak": "veri yok (bölge toplamı bulunamadı)"},
+  "berlin": {"arac": [1230000, 1230000], "tur": "kayıtlı otomobil (Pkw)", "veri_tarihi": "2022", "kaynak": "Amt für Statistik Berlin-Brandenburg basın bülteni: 1,23 milyon Pkw, 1000 kişiye 319,4", "birincil_okunmadi": true},
+  "newyork": {"arac": [1900000, 2240000], "tur": "kayıtlı taşıt", "veri_tarihi": "2023", "kaynak": "Alt: NYC DOT ('1.9 million registered vehicles', City Limits 29 Haz 2023); üst: NYS DMV ('more than 2.24 million', Gothamist 2023)", "birincil_okunmadi": true},
+  "manhattan": {"arac": null, "kaynak": "veri yok (yalnız araçsız hane payı ~%78,8, eski ACS; araç sayısı bulunamadı)"},
+  "seul": {"arac": [3176933, 3176933], "tur": "kayıtlı taşıt (bütün türler)", "veri_tarihi": "2024", "kaynak": "Seul Büyükşehir Belediyesi ulaşım sitesi tablosu (news.seoul.go.kr/traffic/archives/516115): 2024 = 3.176.933", "birincil_okunmadi": true}
+ }
+}
