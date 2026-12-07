@@ -9,11 +9,13 @@ Yöntem (yalnızca standart kütüphane + numpy):
      - çift yönlü: her geçiş bir çıkıştır; dışarı giden şerit = lanes/2 (yuvarlama aşağı, en az 1).
      - lanes etiketi yoksa varsayılan: tek yönlü taşıt yolunda 2 (motorway/trunk) ya da 1 (primary); çift yönlüde yön başına 1.
        Varsayılan kullanılan şerit oranı ayrıca raporlanır.
-  4. Çevre yolu ayıklama: geçiş noktasında taşıtın gidiş yönü, şehir merkezinden dışarı vektörle ≤ 60° (cos ≥ 0,5) ise "radyal çıkış"
-     sayılır; teğet geçen çevre yolları (ör. M25) ayrılır. Ham sayılar da raporlanır.
+  4. Sıyırma testi (ana filtre): çıkıştan sonra aynı yol (ref ya da ad) gidiş yönünde 10 km içinde bölgeye geri giriyorsa çıkış sayılmaz
+     (sınırı sıyıran çevre yolları, ör. M25). Karşı yöndeki şerit geri giriş sayılmaz. İlk sürümdeki "radyal" açı testi (merkezden dışarı
+     vektörle ≤ 60°) yalnızca karşılaştırma için raporlanır: Manhattan testinde George Washington ve Williamsburg köprülerini yanlışlıkla eliyordu.
+     Ham sayılar da raporlanır. secondary/tertiary yollar ayrı sınıf olarak (duyarlılık) raporlanır.
   5. Raylı geçişler bilgi amaçlı sayılır (railway=rail, subway, light_rail).
 Çıktı: hesap/referans/indirilen_u7/cikis_<sehir>.json
-Çalıştır: python3 hesap/u7_veri.py <BBBikeAdı> <osm_relation_id> <kisa_ad>
+Çalıştır: python3 hesap/u7_veri.py <BBBikeAdı> <osm_relation_id[,id2,...]> <kisa_ad>
 """
 import json, os, re, sqlite3, struct, sys, time
 from collections import defaultdict
@@ -21,7 +23,9 @@ import numpy as np
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OSM = os.path.join(KOK, "hesap", "referans", "indirilen_u7", "osm")
-SINIF = ("motorway", "trunk", "primary")
+SINIF = ("motorway", "trunk", "primary", "secondary", "tertiary")
+ANA = ("motorway", "trunk", "primary")   # ana senaryo; secondary/tertiary duyarlılık için ayrı raporlanır
+SIYIRMA_KM = 10.0
 RAY = ("rail", "subway", "light_rail")
 
 
@@ -89,11 +93,15 @@ class Cokgen:
 
 
 def sinir(c, rel):
-    r = c.execute("select geom,name,admin_level from multipolygons where osm_id=?", (str(rel),)).fetchone()
-    if not r: raise SystemExit(f"sınır {rel} kesitte yok")
-    tur, g = wkb(r[0]); polys = g if tur == "MultiPolygon" else [g]
+    """rel: tek kimlik ya da virgülle ayrılmış komşu birimler (birleşim; tek-çift kuralı komşu, örtüşmeyen birimlerde doğru çalışır)."""
+    adlar, seviyeler, polys = [], [], []
+    for rid in str(rel).split(","):
+        r = c.execute("select geom,name,admin_level from multipolygons where osm_id=?", (rid,)).fetchone()
+        if not r: raise SystemExit(f"sınır {rid} kesitte yok")
+        tur, g = wkb(r[0]); polys += g if tur == "MultiPolygon" else [g]
+        adlar.append(r[1]); seviyeler.append(r[2])
     halkalar = [h for p in polys for h in p]
-    return r[1], r[2], halkalar, polys
+    return " + ".join(adlar), ",".join(sorted(set(seviyeler))), halkalar, polys
 
 
 def alan_km2(polys):
@@ -120,9 +128,17 @@ def main(bbbike, rel, kisa):
     bx0, by0, bx1, by1 = P.kutu
     kapsiyor = bx0 >= kx0 and by0 >= ky0 and bx1 <= kx1 and by1 <= ky1
 
-    dis = max(polys, key=lambda p: len(p[0]))[0]; merkez = dis[:-1].mean(0)   # en büyük dış halkanın köşe ortalaması
-    satir = c.execute("select osm_id,name,highway,railway,other_tags,geom from lines where highway in (?,?,?) or railway in (?,?,?)", SINIF + RAY).fetchall()
-    gecis = []; ray = defaultdict(int)
+    # merkez: tüm dış halkaların alan ağırlıklı ağırlık merkezi (yerel düzlem yaklaşımı)
+    A = C = 0.0; C = np.zeros(2)
+    for p in polys:
+        h = p[0]; kx = np.cos(np.radians(h[:, 1].mean())); x, y = h[:, 0] * kx, h[:, 1]
+        cr = x[:-1] * y[1:] - x[1:] * y[:-1]; a = cr.sum() / 2
+        if abs(a) < 1e-15: continue
+        cx = ((x[:-1] + x[1:]) * cr).sum() / (6 * a) / kx; cy = ((y[:-1] + y[1:]) * cr).sum() / (6 * a)
+        A += abs(a); C += abs(a) * np.array([cx, cy])
+    merkez = C / A
+    satir = c.execute("select osm_id,name,highway,railway,other_tags,geom from lines where highway in (?,?,?,?,?) or railway in (?,?,?)", SINIF + RAY).fetchall()
+    gecis = []; giris = []; ray = defaultdict(int)
     for osm_id, isim, hw, rw, ot, geom in satir:
         tur, g = wkb(geom); cizgiler = [g] if tur == "LineString" else g
         tg = etiketler(ot)
@@ -141,8 +157,11 @@ def main(bbbike, rel, kisa):
             except Exception: lanes = None
             for i in d:
                 cikis = ic[i] and not ic[i + 1]       # çizgi yönünde içeriden dışarı
+                if tek and cikis == ters:            # içeri akan tek yönlü taşıt yolu: yalnızca sıyırma testi için kaydedilir
+                    a, b = (L[i], L[i + 1]) if not ters else (L[i + 1], L[i]); kx = np.cos(np.radians(b[1]))
+                    giris.append(dict(grup=tg.get("ref") or isim or osm_id, lon=float(b[0]), lat=float(b[1]), v=((b[0] - a[0]) * kx, b[1] - a[1])))
+                    continue
                 if tek:
-                    if cikis == ters: continue       # yalnızca dışarı akan taşıt yolu
                     if lanes is None: n = 2 if hw in ("motorway", "trunk") else 1; varsayilan = True
                     else: n = lanes
                 else:
@@ -154,22 +173,40 @@ def main(bbbike, rel, kisa):
                 kx = np.cos(np.radians(b[1]))
                 v = np.array([(b[0] - a[0]) * kx, b[1] - a[1]]); r = np.array([(b[0] - merkez[0]) * kx, b[1] - merkez[1]])
                 cos = float(v @ r / (np.linalg.norm(v) * np.linalg.norm(r) + 1e-12))
-                gecis.append(dict(radyal=cos >= 0.5, cos=round(cos, 2), osm_id=osm_id, ad=isim, ref=tg.get("ref"), sinif=hw, tek_yon=tek, serit=n, varsayilan=varsayilan,
+                if not tek:   # çift yönlü yol: her geçiş aynı zamanda bir giriş noktasıdır (ters yönde)
+                    giris.append(dict(grup=tg.get("ref") or isim or osm_id, lon=float(L[i + 1, 0]), lat=float(L[i + 1, 1]), v=(-v[0], -v[1]), cift=True))
+                gecis.append(dict(grup=tg.get("ref") or isim or osm_id, v=(float(v[0]), float(v[1])), radyal=cos >= 0.5, cos=round(cos, 2), osm_id=osm_id, ad=isim, ref=tg.get("ref"), sinif=hw, tek_yon=tek, serit=n, varsayilan=varsayilan,
                                   kopru=tg.get("bridge") not in (None, "no"), tunel=tg.get("tunnel") not in (None, "no"),
                                   lon=round(float(L[i + 1, 0]), 5), lat=round(float(L[i + 1, 1]), 5)))
+    # Sıyırma testi: çıkıştan sonra AYNI yol (ref/ad) gidiş yönünde SIYIRMA_KM içinde bölgeye geri giriyorsa bu çıkış kapasite katmaz.
+    # Karşı yöndeki şerit (köprünün dönüş yolu) yönü ters olduğu için (cos<0) geri giriş sayılmaz.
+    def km(a, b):
+        kx = np.cos(np.radians((a["lat"] + b["lat"]) / 2)); return 111.2 * np.hypot((a["lon"] - b["lon"]) * kx, a["lat"] - b["lat"])
+    for x in gecis:
+        vx = np.array(x["v"]); x["siyirma"] = False
+        for n in giris:
+            if n["grup"] != x["grup"]: continue
+            d = km(x, n)
+            if d < 0.05 or d > SIYIRMA_KM: continue
+            kx = np.cos(np.radians(x["lat"])); w = np.array([(n["lon"] - x["lon"]) * kx, n["lat"] - x["lat"]])
+            ayni_yon = float(vx @ np.array(n["v"])) / (np.linalg.norm(vx) * np.linalg.norm(n["v"]) + 1e-12)
+            asagi = float(vx @ w) > 0
+            if ayni_yon > -0.5 and asagi: x["siyirma"] = True; break
+    for x in gecis: x.pop("v"); x.pop("grup")
     ozet = {}
     for s in SINIF:
         g = [x for x in gecis if x["sinif"] == s]
-        r = [x for x in g if x["radyal"]]
+        r = [x for x in g if not x["siyirma"]]
         ozet[s] = dict(gecis=len(r), serit=sum(x["serit"] for x in r), varsayilan_serit=sum(x["serit"] for x in r if x["varsayilan"]),
-                       ham_gecis=len(g), ham_serit=sum(x["serit"] for x in g))
+                       ham_gecis=len(g), ham_serit=sum(x["serit"] for x in g),
+                       radyal_gecis=sum(x["radyal"] for x in g), radyal_serit=sum(x["serit"] for x in g if x["radyal"]))
     out = dict(sehir=kisa, kesit=bbbike, sinir=dict(osm_relation=rel, ad=ad, admin_level=seviye, alan_km2=round(alan_km2(polys), 1),
                kesit_sinirlari_kapsiyor=bool(kapsiyor)),
                kaynak="© OpenStreetMap katkıcıları (ODbL), BBBike GeoPackage kesiti", kesit_tarihi=open(os.path.join(OSM, f"{bbbike}-geopackage", "README.txt")).read().split("created on: ")[1].split("\n")[0].strip(),
-               ozet=ozet, ray_gecis=dict(ray), gecisler=gecis, sure_sn=round(time.time() - t0, 1))
+               merkez=[round(float(merkez[0]), 4), round(float(merkez[1]), 4)], ozet=ozet, ray_gecis=dict(ray), gecisler=gecis, sure_sn=round(time.time() - t0, 1))
     json.dump(out, open(os.path.join(KOK, "hesap", "referans", "indirilen_u7", f"cikis_{kisa}.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps({k: v for k, v in out.items() if k != "gecisler"}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], int(sys.argv[2]), sys.argv[3])
+    main(sys.argv[1], sys.argv[2], sys.argv[3])
