@@ -1,0 +1,220 @@
+{{short description|Russian heavy-lift rocket}}
+{{Expand Russian|topic=scitech}}
+{{Infobox rocket
+| name           = Soyuz-5
+| image          = Союз - 5.jpg
+| upright        = 
+| caption        = First Irtysh rocket at [[Baikonur Cosmodrome|Baikonur]] [[Baikonur Cosmodrome Site 45|Site 45/1]] before launch 
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[Progress State Research and Production Rocket Space Center|RKTs Progress]]{{,}}[[Energia (corporation)|Energia]]
+| country-origin = Russia
+| pcost          = {{RUB|61.2 billion|link=yes}}
+| cpl            = <!--cost per launch, optional-->
+| alt-cpl        = <!--cost in alternative currency, optional-->
+| height         = {{Unbulleted indent list
+  | Uncrewed: {{cvt|61.9|m|ftin}}
+  | Crewed: {{cvt|65.9|m|ftin}}
+  }}
+| diameter       = {{cvt|4.1|m|ftin}}
+| width          = 
+| mass           = {{cvt|530000|kg}}
+| stages         = Three
+| capacities     = {{Infobox rocket/payload
+  | location = [[Low Earth orbit|LEO]]
+  | mass     = {{Unbulleted indent list
+  | Uncrewed: {{cvt|18000|kg}}
+  | Crewed: {{cvt|15500|kg}}
+  }}
+  }}
+{{Infobox rocket/payload
+  | location = [[Geostationary transfer orbit|GTO]]
+  | mass     = {{cvt|5000|kg}}
+  }}
+| family         = <!--rocket family, optional-->
+| derivatives    = <!--derived rockets, optional-->
+| comparable     = {{flatlist|
+* [[Ariane 6]]
+* [[Falcon 9]]
+* [[H3 (rocket)|H3]]
+* [[Long March 5]]
+* [[Proton-M]]
+* [[Vulcan Centaur]]
+}}
+| status         = Active
+| sites          = [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 45|Site 45/1]]
+| launches       = 1<!--total launches to date, optional-->
+| success        = 1<!--total successful launches, optional-->
+| fail           = <!--total failed launches, optional-->
+| partial        = <!--total number of launches resulting in partial failure (e.g. incorrect orbit but still usable), optional-->
+| other_outcome  = <!--number of launches with unknown outcomes (or in progress), optional-->
+| first          =  30 April 2026, 18:00&nbsp;[[UTC]]
+| last           = <!--date of latest or final flight, optional-->
+| payloads       = <!--notable payloads, optional-->
+| stagedata      = {{Infobox rocket/stage
+  | stageno  = First
+  | type     = stage
+  | length   = {{cvt|37.14|m|ftin}}
+  | diameter = {{cvt|4.1|m|ftin}}
+  | width    = <!--width of a single booster/stage if not axisymmetric, use {{cvt|WIDTH|m}}, optional-->
+  | empty    = {{cvt|27700|kg}}
+  | gross    = <!--gross (fuelled) mass of a single booster/stage, use {{cvt|GROSSMASS|kg}}, optional-->
+  | propmass = {{cvt|363000|kg}}
+  | engines  = 1 × [[RD-170|RD-171MV]]
+  | thrust   = {{cvt|7257|kN}}
+  | SI       = {{cvt|309|isp}}
+  | burntime = 179 seconds
+  | fuel     = [[LOX]] / [[RP-1]]
+  }}
+{{Infobox rocket/stage
+  | stageno  = Second
+  | type     = stage
+  | length   = {{cvt|7.77|m|ftin}}
+  | diameter = {{cvt|4.1|m|ftin}}
+  | width    = <!--width of a single booster/stage if not axisymmetric, use {{cvt|WIDTH|m}}, optional-->
+  | empty    = {{cvt|5900|kg}}
+  | gross    = <!--gross (fuelled) mass of a single booster/stage, use {{cvt|GROSSMASS|kg}}, optional-->
+  | propmass = {{cvt|59000|kg}}
+  | engines  = 1 x [[RD-0124|RD-0124MS]]
+  | thrust   = {{cvt|588.6|kN}}
+  | SI       = {{cvt|359|isp}}<!--specific impulse of an individual booster/stage, in secs, use {{convert|ISP_IN_SECONDS|isp}}, optional-->
+  | burntime = 393 seconds
+  | fuel     = [[LOX]] / [[RP-1]]
+  }}
+{{Infobox rocket/stage
+ | stageno       = Third 
+ | type          = stage
+ | diff          = optional
+ | name          = [[Fregat|Fregat-SBU]]
+ | length        = {{cvt|1.945|m|ftin}}
+ | diameter      = {{cvt|3.8|m|ftin}}
+ | empty         = 
+ | gross         = 
+ | propmass      = 
+ | engines       = 1{{nnbsp}}×{{nnbsp}}[[S5.92]]
+ | thrust        = {{cvt|13.93-19.85|kN}}
+ | SI            = {{cvt|320-333.2|isp|2}}
+ | burntime      = 
+ | fuel          = {{chem2|N2O4|link=dinitrogen tetroxide}} / [[UDMH]]
+ }}
+{{Infobox rocket/stage
+  | stageno  = Third
+  | type     = stage
+  | name     = [[Blok DM-03|Blok DM-SLB]] (optional)
+  | length   = {{cvt|6.28|m|ftin}}
+  | diameter = {{cvt|3.7|m|ftin}}
+  | width    = <!--width of a single booster/stage if not axisymmetric, use {{cvt|WIDTH|m}}, optional-->
+  | empty    = {{cvt|2140|kg}}<!--empty mass of a single booster/stage in kilograms, use {{cvt|EMPTYMASS|kg}}, optional-->
+  | gross    = {{cvt|17360|kg}}<!--gross (fuelled) mass of a single booster/stage, use {{cvt|GROSSMASS|kg}}, optional-->
+  | propmass = {{cvt|18700|kg}}
+  | engines  = 1 × [[RD-58MF]]
+  | thrust   = {{cvt|49.03|kN}}
+  | SI       = {{cvt|353|isp}}
+  | fuel     = [[LOX]] / [[RP-1]]
+  }}
+}}
+
+'''Soyuz-5''' ({{Langx|ru|Союз-5}}),{{efn|Also named '''Irtysh''' ({{Langx|ru|Иртыш}}),<ref>{{cite news |title=В Роскосмосе подтвердили информацию о новом названии ракеты "Союз-5" |url=https://ria.ru/20181204/1541904679.html |work=РИА Новости |date=4 December 2018 |language=ru}}</ref> formerly codenamed '''Fenix''' ({{Langx|ru|Феникс|lit=[[Phoenix (mythology)|phoenix]]}}) in Russian and '''Sunkar''' ({{Langx|kk|Сұңқар|lit=[[falcon]]}}) in Kazakh}} is a Russian [[medium-lift launch vehicle]] developed by [[Progress State Research and Production Rocket Space Center|RKTs Progress]]. Designed to replace the [[Zenit (rocket family)|Zenit]], it will also serve as the base of the [[Yenisei (rocket)|Yenisei]], a [[super heavy-lift launch vehicle]]. Soyuz-5 first launched in April 2026, and flies from [[Baikonur Cosmodrome Site 45|Site 45]], the former Zenit launch site, at the [[Baikonur Cosmodrome]] under a partnership with the government of [[Kazakhstan]].<ref name=tass-20210207 /><ref name="Berger 2025-08-25">{{Cite news |last=Berger |first=Eric |author-link=Eric Berger (journalist) |date=2025-08-25 |title=With a new Soyuz rocket, Russia seeks to break its Ukrainian dependency |url=https://arstechnica.com/space/2025/08/with-a-new-soyuz-rocket-russia-seeks-to-break-its-ukrainian-dependency/ |access-date=2025-08-25 |work=[[Ars Technica]] |language=en}}</ref>
+
+The rocket uses a [[Kerolox]] propellant mixture. The first stage is powered by the four-chambered [[RD-170#RD-171MV|RD-171MV]], the [[Comparison of orbital rocket engines|most powerful liquid fuel engine]] in the world, based on the [[Soviet Union]]'s RD-170 originally constructed for the [[Energia (rocket)|Energia]] super heavy-lifter. The [[RD-0124|RD-0124MS]] powers the second stage, and rocket has the option to use the [[Blok DM-03]] third stage, also used on the [[Angara A5]].
+
+Development of Soyuz‑5 was driven by the end of launches of the Ukrainian-built Zenit following the start of the [[Russo-Ukrainian war]] in 2014.
+
+== Project organization ==
+The current proposal is led by [[Progress State Research and Production Rocket Space Center|RKTs Progress]], with support from [[Khrunichev State Research and Production Space Center|Khrunichev]] and [[Makeyev Rocket Design Bureau|Makeyev]], additionally, [[Energia (corporation)|Energia]] would handle the launch site, and supply the optional [[Blok DM-03]] third stage, while [[Roscosmos]] would finance the development through the Project Feniks under the 2016–2025 Russian space master plan. [[KazCosmos]] would also be a partner since the initial launch pad would be at [[Baikonur Cosmodrome Site 45]] in Kazakhstan, within the framework of the Baiterek bi-national joint venture, and [[International Launch Services]] (ILS) would commercialize its services for the international market.<ref name=izvestia-628767 /><ref name=rsw-sunkar />
+
+The initial application of the launch vehicle would be to cover the under {{Convert|5|t|lb}} to [[geosynchronous transfer orbit|GTO]] commercial launch segment. With the loss of the [[Zenit-3SLB]] due to Russian conflicts with Ukraine, both the decision not to develop [[Angara A3]] and launch [[Angara A5]] from [[Vostochny Cosmodrome|Vostochny]], the Baiterek project was without a launch vehicle. The 2016 announcement of the [[Proton-M|Proton Medium and Light]] meant that ILS could enter the medium GTO launch market, but since the Kazakhstani government desired to deprecate the use of highly toxic [[hypergolic]] propellants used by Proton, they would need a replacement.<ref name=izvestia-628767 /><ref name=rsw-sunkar />
+
+For this commercial application, RKTs Progress proposed the Soyuz-5 in early 2016. It would start with this commercial application with the prospect of also enabling a super heavy launcher with an {{Convert|80|t|lb}} payload capability to [[low Earth orbit]].<ref name=izvestia-628767 /><ref name=rsw-sunkar /> The Kazakhstani side agreed on the general terms, but the investment share was left to decide. As part of the 2016 arrangements, the Kazakhstani government would get ownership of one of the Proton launch pads, and participate in the operations of Proton-Medium and Proton-Light.<ref name=izvestia-632286 /> Then, they would get to participate in the Irtysh launchers since its expected debut in 2024.<ref name=tass-20210207 /> As of August 2023 further delays in the construction of the launch site and in the development of the rocket pushed the date of the maiden flight to December 2025.<ref name="tass-20230817">{{cite web |url=https://tass.com/science/1661733 |title=First launch of Soyuz-5 rocket due Dec 24, 2025 |date=17 August 2023 |access-date=18 August 2023 |work=TASS}}</ref>
+
+Four test launches are planned before the development is considered complete.<ref name=tass-20190307 />
+
+Development of the Irtysh is expected to face delays, as the necessary modification of the launch pad at Site 45 for launching the Irtysh was delayed, starting only in late 2021.<ref name="rsw">{{cite web |url=https://www.russianspaceweb.com/baikonur_zenit.html |title=Zenit launch facility in Baikonur |author=Anatoly Zak |website=russianspaceweb.com |access-date=5 April 2023}}</ref> [[International sanctions during the Russian invasion of Ukraine|International sanctions]] following the [[Russian Invasion of Ukraine]] further slowed operations. In July 2022, [[Dmitry Rogozin]], then CEO of [[Roscosmos]], admitted that construction would be postponed by six months to one year.<ref name="rsw"/>
+
+In March 2023, it became public that the Baiterek [[Kazakhstan|Kazakhstani]]-[[Russia]]n joint venture in charge of the site had seized the facility after filing a claim of about 2 billion [[ruble]]s ([equivalent to [[US$]]30.3 million) to TsENKI, a [[Roscosmos]] subsidiary in charge of handling ground-based infrastructure, as Roscosmos had failed its obligation to conduct an environmental impact assessment of Site 45, causing additional delays.<ref name="universetoday">{{cite web |website=universetoday.com |url=https://www.universetoday.com/160720/kazakhstan-seizes-russias-launch-facility-at-baikonur/ |title=Kazakhstan Seizes Russia's Launch Facility at Baikonur |author=Williams, Matt |date=27 March 2023}}</ref>
+
+== Vehicle ==
+'''Soyuz-5''', as proposed in 2016, leverages existing propulsion and tooling, while enabling a platform that would replace the lost capabilities of the [[Zenit (rocket family)|Zenit family]], replace the [[Proton-M|Proton Light/Medium]], and could serve as the boosters of a new super heavy rocket. It will initially be a two-stage rocket, but could be enhanced with an optional [[Blok DM-03]] for [[geostationary transfer orbit|geostationary]] missions. It would be compatible with most of the Zenit's ground infrastructure, and even use the [[Baikonur Cosmodrome Site 45|Site 45]] at [[Baikonur Cosmodrome|Baikonur]].<ref name=rsw-sunkar />
+
+Its tanks would be {{cvt|4.1|m|abbr=on}} in diameter, which would enable the re use of Proton tooling. Since they would be wider than Zenit, ({{cvt|3.9|m|abbr=on}}) it would enable a higher propellant load for the same height. While this diameter enables a heavier rocket and is already compatible with train transport to Baikonur, it would prevent that method of transport for [[Vostochny Cosmodrome]]. It would use the relatively environmental friendly [[RP-1]]/[[LOX]] propellant, which would be an improvement over the highly toxic [[hypergolic]]s of Proton. This has been a requirement from the Kazakh government for new projects.<ref name=izvestia-628767 /><ref name=rsw-sunkar />
+
+The first stage will be powered by an [[RD-170#RD-171MV|RD-171MV]], very similar to the RD-171M used in Zenit 2 and 3. With a height of {{cvt|37.14|m|abbr=on}} it would be higher than Zenit's first stage ({{cvt|32.94|m|abbr=on}}) and wider, and thus it could carry {{cvt|363|tonne|abbr=on}} of propellant versus {{cvt|290|tonne|abbr=on}}. Its base would still feature a {{cvt|3.68|m|abbr=on}} aft section for compatibility with Zenit's pad and support infrastructure.<ref name=izvestia-628767 /><ref name=rsw-sunkar /><ref name=rsw-lv-ptk />
+
+Its second stage measures {{cvt|7.77|m|abbr=on}} by {{cvt|4.1|m|abbr=on}} in diameter, with a dry mass of {{cvt|5.9|tonne|abbr=on}} and an RG-1/LOX load of {{cvt|59|tonne|abbr=on}}. It is powered by a [[RD-0124|RD-0124MS]] engine.<ref name=izvestia-628767 /><ref name=rsw-sunkar /><ref name=rsw-lv-ptk /><ref>{{cite web |url=https://www.roscosmos.ru/24908/ |title=РОСКОСМОС. КОМИССИЯ ПРИНЯЛА ЭСКИЗНЫЙ ПРОЕКТ РН «СОЮЗ-5» |language=ru |trans-title=Roscosmos commission has approved preliminary design of Soyuz-5 |date=11 April 2018 |access-date=17 March 2019}}</ref> 
+
+With a gross mass of {{cvt|484|tonne|abbr=on}} against Zenit {{cvt|430|tonne|abbr=on}}, and the improved efficiency of its second stage, it can launch {{cvt|16|tonne|abbr=on}} to a 200&nbsp;km circular orbit with an inclination of 51.6° to the Equator from Baikonur. This is a significant improvement over Zenit, which could only place roughly {{cvt|12|tonne|abbr=on}} to the same orbit.<ref name=izvestia-628767 /><ref name=rsw-sunkar /><ref name=rsw-lv-ptk /><ref name=rsw-lv-2017 />
+
+For [[geostationary transfer orbit|geostationary]] launch missions, it can optionally be equipped with a [[Blok DM-03]] third stage. Since it would use the same propellant and is already used on the [[Zenit-3SL]] and [[Angara A5]], it would be a low risk option.<ref name=izvestia-628767 /><ref name=rsw-sunkar /> The expected performance of {{cvt|4.5|tonne|abbr=on}} to [[geosynchronous transfer orbit|GTO]] and {{cvt|2.3|tonne|abbr=on}} to [[geosynchronous orbit|GSO]], it would improve over Zenit-3SLB {{cvt|3.6|tonne|abbr=on}} and {{cvt|1.59|tonne|abbr=on}}.<ref name=rsw-sunkar /><ref name=landlaunch-zenituserguide20141001b /><ref name=rsw-lv-ptk />
+
+== Soyuz-5 super-heavy lift launch vehicle (Yenisei) ==
+{{main|Yenisei (rocket)}}
+The Irtysh first stage will be used as the boosters (and even core) of the [[super-heavy lift launch vehicle]] Yenisei capable of launching {{Convert|73|t|lb}} to [[low Earth orbit]] from Baikonur or Vostochny. Improving the performance to {{Convert|120|t|lb}} and even {{Convert|160|t|lb}} was considered possible with this architecture. While the current 2016-2025 plan for [[Orel (spacecraft)|deep space exploration]] calls for the use of the heavy [[Angara (rocket)#Angara A5V|Angara A5V]], it would just enable {{Convert|36|t|lb}}, requiring up to four launches for a single Moon mission, and would also require the use of expensive hydrogen as fuel. The Yenisei would simplify the mission while using readily available Irtysh first stages.<ref name=izvestia-628028 /><ref name=rsw-sunkar /><ref name=rsw-lv-ptk /><ref name=rsw-lv-2017 />
+
+== Launches ==
+{|class="wikitable"
+! Launch
+! Launch Configuration 
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Outcome 
+! Remarks
+|- 
+!1
+|Soyuz-5
+|30 April 2026, 18:00<ref>{{cite web |title=Roscosmos Demo Flight |url=https://www.nextspaceflight.com/launches/details/3945/ |website=Next Spaceflight |access-date=24 April 2026}}</ref>
+|[[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 45|Site 45/1]]
+|[[Boilerplate (spaceflight)|Mass simulator]]
+|[[Suborbital]]
+|{{Success}}
+|First test flight of Soyuz 5
+|- 
+!2
+|Soyuz-5/Fregat-SBU
+|Second half of 2027<ref name="auto">{{cite web|url=https://tass.ru/kosmos/27486555|title=Второй запуск ракеты "Союз 5" запланировали на 2027 год |website=Tass.ru|access-date=3 October 2026}}</ref>
+|[[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 45|Site 45/1]]
+|TBA
+|[[Low Earth orbit|Low Earth]]
+|{{Planned}}
+|Second test flight of Soyuz 5
+|- 
+!3
+|Soyuz-5/Blok DM-SLB
+|2028<ref name="auto"/>
+|[[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 45|Site 45/1]]
+|TBA
+|[[Low Earth orbit|Low Earth]]
+|{{Planned}}
+|Third test flight of Soyuz 5
+|}
+
+==See also==
+*{{annotated link|Proton-M}}
+*{{annotated link|Zenit (rocket family)|Zenit rocket family}}
+*{{annotated link|Soyuz-7_(rocket)|Soyuz-7 rocket family}}
+*{{annotated link|Angara (rocket family)|Angara}}
+*{{annotated link|Rus-M}}
+==Note==
+{{notelist}}
+==References==
+{{Reflist|30em|refs=
+<ref name=izvestia-628028>{{cite web |url=http://izvestia.ru/news/628028 |title="Роскосмос" создаст новую сверхтяжелую ракету |trans-title=Roscosmos to create a new super-heavy launcher |publisher=[[Izvestia]] |date=2016-08-22 |access-date=2016-09-16}}</ref>
+<ref name=izvestia-628767>{{cite web |url=http://izvestia.ru/news/628767 |title=Российско-казахстанскую ракету «Сункар» построят в Самаре к 2024 году |trans-title=Russian-Kazakhstani launcher "Sunkar" will be built in Samara in 2024 |publisher=[[Izvestia]] |date=2016-08-25 |archive-url=https://web.archive.org/web/20160915233639/http://izvestia.ru/news/628767 |archive-date=2016-09-15 |access-date=2016-09-16}}</ref>
+<ref name=izvestia-632286>{{cite web |url=http://izvestia.ru/news/632286 |title=Россия передаст Казахстану пусковой комплекс для ракет "Протон" |trans-title=Russia will give Kazakhstan launch facility for the "Proton" rocket |publisher=[[Izvestia]] |date=2016-08-22 |archive-url=https://web.archive.org/web/20160915233646/http://izvestia.ru/news/632286 |archive-date=2016-09-15 |access-date=2016-09-16}}</ref>
+<ref name=landlaunch-zenituserguide20141001b>{{cite book |url=http://www.landlaunch.ru/download/llug_eng.pdf |title=Land Launch User's Guide |date=2014-10-01 |publisher=Space International Services |page=43 |archive-url=https://web.archive.org/web/20160625025453/http://www.landlaunch.ru/download/llug_eng.pdf |archive-date=2016-06-25 |access-date=2016-09-16}}</ref>
+<ref name=rsw-sunkar>{{cite web |url=http://www.russianspaceweb.com/sunkar.html |title=Russia charts new path to super rocket |last=Zak |first=Anatoly |publisher=RussianSpaceWeb |date=2017-11-13 |access-date=2018-02-26}}</ref>
+<ref name=rsw-lv-ptk>{{cite web |url=http://www.russianspaceweb.com/soyuz5-lv-ptk.html |title=Russia's "new" next manned rocket detailed |last=Zak |first=Anatoly |publisher=RussianSpaceWeb |date=2018-02-16 |access-date=2018-02-26}}</ref>
+<ref name=rsw-lv-2017>{{cite web |url=http://www.russianspaceweb.com/soyuz5-lv-2017.html |title=Preliminary design for Soyuz-5 races to completion |last=Zak |first=Anatoly |publisher=RussianSpaceWeb |date=2018-02-16 |access-date=2018-02-26}}</ref>
+<ref name=tass-20190307>{{cite news |url=https://tass.ru/kosmos/6198658 |title=Роскосмос запустит четыре ракеты "Иртыш" в рамках летных испытаний |language=ru |trans-title=Roscosmos to perform four test launches of Irtysh rockets |agency=[[TASS]] |date=7 March 2019 |access-date=17 March 2019}}</ref>
+<ref name=tass-20210207>{{cite web |url=https://tass.ru/kosmos/10642849 |title=Рогозин сообщил, что работы по реконструкции стартового стола под "Союз-5" начнутся летом |trans-title=Rogozin states that reconstruction work on the launch pad for Soyuz-5 will begin in the summer |work=[[TASS]] |date=7 February 2021 |access-date=9 February 2021 |language=ru}}</ref>
+}}
+
+==External links==
+{{commonscat|Soyuz-5 (rocket)}}
+*[http://www.russianspaceweb.com/sunkar.html Anatoly Zak's page on the Sunkar]
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+
+{{DEFAULTSORT:Sunkar}}
+[[Category:Space launch vehicles of Russia]]

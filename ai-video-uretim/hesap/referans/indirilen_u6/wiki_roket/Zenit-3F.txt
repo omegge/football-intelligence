@@ -1,0 +1,127 @@
+{{Short description|Expendable carrier rocket}}
+{{Infobox Rocket
+|image          = Zenit-3F.png
+|function       = [[Carrier rocket]]
+|manufacturer   = [[Yuzhmash]]
+|country-origin = Ukraine
+|height         = {{cvt|59.6|m}}
+|diameter       = {{cvt|3.9|m}}
+|mass           = {{cvt|471000|kg}}
+|stages         = 3
+|capacities =
+  {{Infobox Rocket/Payload
+  |location = [[Geostationary transfer orbit|GTO]]
+  |kilos    = {{cvt|4000|kg}}<ref>{{cite web|title=Zenit-3SLBF|publisher=Yuzhnoye|url=https://yuzhnoye.com.ua/pervyy-pusk-zenita|access-date=2019-11-24|archive-date=2020-04-25|archive-url=https://web.archive.org/web/20200425014246/https://yuzhnoye.com.ua/pervyy-pusk-zenita|url-status=dead}}</ref>
+  }}
+|family   = [[Zenit (rocket family)|Zenit]]
+|status   = Retired
+|first    = 20 January 2011 {{nowrap|([[Elektro-L No.1]])}}
+|last     = 26 December 2017 {{nowrap|([[AngoSat 1]])}}
+|sites    = [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 45|Site 45/1]]
+|stagedata    =  <!--insert one of the following templates for each stage:-->
+  {{Infobox rocket/stage
+  |type       = stage
+  |stageno    = First
+  |name       = Zenit-2SB first stage<ref name="Roscosmos-Zenit-2SB">{{cite web|title=Zenit-2SB|url=http://www.federalspace.ru/475/|website=Roscosmos|access-date=7 April 2016|language=ru|archive-date=14 April 2016|archive-url=https://web.archive.org/web/20160414074753/http://www.federalspace.ru/475/|url-status=dead}}</ref>
+  |number     = <!--number of boosters, required if type = booster-->
+  |length     = {{cvt|32.9|m}}
+  |diameter   = {{cvt|3.9|m}}
+  |width      = <!--width of a single booster/stage if not axisymmetric, use {{convert|WIDTH|m|abbr=on}}, optional-->
+  |empty      = {{cvt|27564|kg}}
+  |gross      = {{cvt|354350|kg}}
+  |propmass   = '''RG-1:''' {{cvt|90219|kg}}<br/>'''LOX: '''{{cvt|236567|kg}}
+  |engines    = 1 × [[RD-171]]<!--number and type of engines used on each individual booster/stage, required-->
+  |solid      = <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+  |thrust     = {{abbr|SL|at sea level}}: {{cvt|7257|kN|}}<br />{{abbr|vac|in vacuum}}: {{cvt|7908|kN}}
+  |total      = <!--total thrust for all boosters in kN, use {{convert|THRUST|kN|abbr=on}}, optional-->
+  |SI         = {{abbr|SL|at sea level}}: {{cvt|309.5|isp}}<br />{{abbr|vac|in vacuum}}: {{cvt|337.2|isp}}
+  |burntime   = 140–150 seconds
+  |fuel       = [[LOX]]/[[RG-1 (propellant)|RG-1]]
+  }}
+  {{Infobox rocket/stage
+  |type       = stage
+  |diff       = <!--variant of rocket this is used on, optional-->
+  |stageno    = Second
+  |name       = Zenit-2SB second stage<ref name="Roscosmos-Zenit-2SB" />
+  |number     = <!--number of boosters, required if type = booster-->
+  |length     = {{cvt|10.4|m}}
+  |diameter   = {{cvt|3.9|m}}
+  |width      = <!--width of a single booster/stage if not axisymmetric, use {{convert|WIDTH|m|abbr=on}}, optional-->
+  |empty      = {{cvt|8307|kg}}
+  |gross      = {{cvt|90794|kg}}
+  |propmass   = '''RG-1:''' {{cvt|23056|kg}}<br/>'''LOX: '''{{cvt|59431|kg}}
+  |engines    = 1 × [[RD-120]]<br/>1 × [[RD-8]]<!--number and type of engines used on each individual booster/stage, required-->
+  |solid      = <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+  |thrust     = '''RD-120:''' {{cvt|912|kN}}<br/>'''RD-8:''' {{cvt|79.4|kN}}
+  |total      = <!--total thrust for all boosters in kN, use {{convert|THRUST|kN|abbr=on}}, optional-->
+  |SI         = '''RD-120:''' {{cvt|350|isp}}<br/>'''RD-8:''' {{cvt|342.8|isp}}
+  |burntime   = 360–370 seconds
+  |fuel       = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+  }}
+  {{Infobox rocket/stage
+  |type       = stage
+  |stageno    = Third
+  |name       = [[Fregat|Fregat-SB]]
+  |engines    = 1 × [[S5.92]]
+  |thrust     = {{cvt|19.6|kN}}
+  |SI         = {{cvt|327|isp}}
+  |burntime   = 877 seconds
+  |fuel       = {{chem2|N2O4|link=dinitrogen tetroxide}} / [[UDMH]]
+  }}
+}}
+
+The '''Zenit-3F''', '''Zenit-3SLBF''' or '''Zenit-2SB/Fregat''' was an [[expendable launch system|expendable]] [[carrier rocket]]. It was a member of the [[Zenit (rocket family)|Zenit]] family of rockets, which were designed by [[Yuzhnoye Design Bureau]] of [[Ukraine]].
+
+==History==
+Launches of Zenit-3SLBF rockets were conducted from [[Baikonur Cosmodrome Site 45|Baikonur Cosmodrome Site 45/1]]. The rocket consisted of a Zenit-2SB (Zenit-2M) core vehicle, with a [[Fregat|Fregat-SB]] upper stage, developed by NPO [[Lavochkin]] of Russia, in place of the [[Blok D|Block-DM]] used on the [[Zenit-3SL]] and [[Zenit-3SLB|3SLB]].
+
+The first launch of a Zenit-3F took place on 20 January 2011. The payload was an [[Elektro-L]] new generation weather satellite.<ref name="itartass_launch">{{cite web|url=http://www.itar-tass.com/eng/level2.html?NewsID=15877644|title=Russia meteo satellite Electro-L successfully orbited|publisher=ITAR-TASS|date=2011-01-21|url-status=dead|archive-url=https://archive.today/20131120050437/http://www.webcitation.org/1295728206222753|archive-date=2013-11-20}}</ref> A Zenit-3F was also used to successfully launch the [[Spektr-R]] radio astronomy satellite on 18 July 2011.
+
+==Launches==
+{{Main|List of Zenit launches}}
+{| class="wikitable sortable" border="1"
+|-
+! Flight No.
+! Date and time ([[UTC]])
+! Payload
+! Orbit
+! Outcome
+|-
+! 1
+| 20 January 2011<br/>12:29
+| [[Elektro-L No.1]]
+| [[Geosynchronous orbit|GEO]]
+| {{Success}}
+|-
+! 2
+| 18 July 2011<br/>02:31
+| [[Spektr-R]]
+| [[High Earth orbit|HEO]]
+| {{Success}}
+|-
+! 3
+| 11 December 2015<br/>13:45
+| [[Elektro-L No.2]]
+| GEO
+| {{Success}}
+|-
+! 4
+| 26 December 2017<br/>19:00
+| [[AngoSat 1]]
+| GEO
+| {{Success}}
+|-
+| colspan="5" style="text-align: left;"|'''References:'''<ref>{{cite web|url=http://space.skyrocket.de/doc_lau_fam/zenit.htm|title=Zenit family|first=Gunter|last=Krebs|publisher=Gunter's Space Page|access-date=2009-04-15}}</ref>
+|}
+
+==References==
+{{reflist}}
+
+{{Ukrainian launch vehicles|state=expanded}}
+{{expendable launch systems}}
+
+
+{{rocket-stub}}
+
+[[Category:Zenit (rocket family)]]
+[[Category:Vehicles introduced in 2011]]

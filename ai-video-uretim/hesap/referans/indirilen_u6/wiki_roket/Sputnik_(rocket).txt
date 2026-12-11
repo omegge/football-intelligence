@@ -1,0 +1,141 @@
+{{Short description|Small carrier rocket}}
+{{for multi|the Sputnik 11A59 rocket|Polyot (rocket)|other uses|Sputnik (disambiguation)}}
+{{distinguish|Sputnik 1|List of spacecraft called Sputnik{{!}}Sputnik spacecraft}}
+{{Infobox Rocket
+|image   =  Sputnik 8K71PS grey.svg
+|caption =  Sputnik rocket
+|name           =  
+|function       = Early (first) [[carrier rocket]]
+|manufacturer   = [[OKB-1]]
+|country-origin = USSR
+|height       = 8K71PS: {{cvt|30|m|lk=on}}<br>8A91: {{cvt|31.1|m}}
+|diameter     = {{cvt|2.99|m}}
+|mass         = 8K71PS: {{convert|267000|kg|lb|abbr=on}}<br>8A91: {{convert|269300|kg|lb|abbr=on}}
+|stages       =  2
+|capacities =
+  {{Infobox Rocket/Payload
+  |location=[[Low Earth orbit|LEO]]
+  |kilos    = 8K71PS: {{convert|500|kg|lb|abbr=on}}<br>8A91: {{convert|1327|kg|lb|abbr=on}}
+  }}
+|family      = [[R-7 family|R-7]]
+|comparable  = [[Vanguard rocket|Vanguard]]<br>[[Juno I]]
+|status   =  Retired 
+|sites    =  [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+|launches =  4 (8K71PS: 2, 8A91: 2)
+|success  =  3
+|fail     =  1 (8A91)
+|first    =  8K71PS: 4 October 1957<br>8A91: 27 April 1958
+|last     =  8K71PS: 3 November 1957<br>8A91: 15 May 1958
+|payloads =  [[Sputnik 1]]<br>[[Sputnik 2]]<br>[[Sputnik 3]]
+|stagedata = {{Infobox Rocket/Stage
+  | type          = booster
+  | diff          = First stage
+  | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.}}
+  | number        = 4
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-107]]
+  | thrust        = {{cvt|970|kN|lk=on}}
+  | SI            = {{cvt|306|isp}}
+  | burntime      = 120 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[Kerosene]]
+  }}{{Infobox Rocket/Stage
+  | stageno       = Second
+  | type          = stage
+  | diff          = core
+  | name          = Block A
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-108]]
+  | thrust        = {{cvt|912|kN}}
+  | SI            = {{cvt|308|isp}}
+  | burntime      = 330 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[Kerosene]]
+  }} |width={{cvt|10.303|m}}}}
+
+The '''Sputnik''' rocket was an uncrewed [[orbit]]al [[carrier rocket]] designed by [[Sergei Korolev]] in the [[Soviet Union]], derived from the [[R-7 Semyorka]] [[ICBM]]. On 4 October 1957, it was used to perform the world's first [[satellite]] launch, placing ''[[Sputnik 1]]'' into a [[low Earth orbit]].
+
+Two versions of the Sputnik were built, the Sputnik-PS ([[GRAU]] index 8K71PS), which was used to launch ''Sputnik 1'' and later ''[[Sputnik 2]]'', and the Sputnik (8A91), which failed to launch a satellite in April 1958, and subsequently launched ''[[Sputnik 3]]'' on 15 May 1958.<ref>{{in lang|ru}} [http://www.tsenki.com/Roket1Show.asp?RoketID=8 Sputnik Rocket] {{Webarchive|url=https://web.archive.org/web/20050103170537/http://www.tsenki.com/Roket1Show.asp?RoketID=8 |date=2005-01-03 }}</ref>
+
+A later member of the [[R-7 family]], the [[Polyot (rocket)|Polyot]], used the same configuration as the Sputnik rocket, but was constructed from [[Voskhod rocket|Voskhod]] components. Because of the similarity, the Polyot was sometimes known as the Sputnik 11A59.
+
+==Specifications==
+
+*First Stage: Block B, V, G, D (four strap-on boosters)
+**Gross mass: {{Convert|43|t|lb}}
+**Empty mass: {{Convert|3.4|t|lb}}
+**Thrust ({{Abbr|vac.|in vacuum}}): 4{{nnbsp}}×{{nnbsp}}{{Convert|389|kN}}
+**[[Specific impulse|Isp]] ({{Abbr|SL|at sea level}}): {{Convert|250|isp}}
+**Isp ({{Abbr|vac.|in vacuum}}): {{Convert|306|isp}}
+**Burn time: 120 seconds
+**Diameter: {{convert|2.68|m}}
+**Width: {{convert|2.68|m}}
+**Length without nozzles: {{convert|1.92|m}}
+**Propellants: [[LOX]]{{nnbsp}}/{{nnbsp}}[[Kerosene]]
+**Engines: 1{{nnbsp}}×{{nnbsp}}[[RD-107]]-8D74PS per booster = 4
+*Second Stage: Block A (core stage)
+**Gross mass: {{Convert|94|t|lb}}
+**Empty mass: {{Convert|7.495|t|lb}}
+**Thrust ({{Abbr|vac.|in vacuum}}): {{Convert|970|kN}}
+**Isp ({{Abbr|SL|at sea level}}): {{Convert|241|isp}}
+**Isp ({{Abbr|vac.|in vacuum}}): {{Convert|308|isp}}
+**Burn time: 310 seconds (5&nbsp;minutes, 10&nbsp;seconds)
+**Diameter: {{convert|2.95|m}}
+**Width: {{convert|2.95|m}}
+**Length: {{convert|2.8|m}}
+**Propellants: [[LOX]]{{nnbsp}}/{{nnbsp}}[[Kerosene]]
+**Engine: 1{{nnbsp}}×{{nnbsp}}[[RD-108]]-8D75PS
+*Total mass: {{Convert|267|t|lb}}
+*Total width: {{convert|10.303|m}}
+*[[Low Earth orbit|LEO]] payload: {{convert|500|kg}}
+*Total liftoff thrust: {{Convert|3890|kN}}
+
+== Sputnik 8A91 ==
+The '''Sputnik 8A91''' had more powerful 8D76 and 8D77 engines installed,<ref name="lpre">{{cite web|url=http://www.lpre.de/energomash/RD-107/index.htm |title=РД-107 и РД-108 &#124; RD-107 and RD-108 |publisher=lpre.de|access-date=2015-12-24}}</ref> increasing its payload capacity, and allowing it to launch much heavier satellites than ''Sputnik 1'' and ''Sputnik 2''. It was launched two times, in 1958.<ref name="planet4589">{{cite web|url=http://planet4589.org/space/log/launchlog.txt |title=Jonathan McDowell's launch log |publisher=planet4589.org|access-date=2015-12-24}}</ref> The first launch, on 27 April, failed due to vibrations that unexpectedly occurred during the flight along the [[Flight control surfaces#Longitudinal_axis|longitudinal axis]] of the rocket. On 15 May, it successfully launched ''Sputnik 3''.<ref>{{in lang|ru}} [http://www.lidorenko.ru/ns3.htm Soviet Solar Cells on Orbit]</ref><ref name="astronautix">{{cite web|url=http://www.astronautix.com/craft/sputnik3.htm|title=Sputnik 3|publisher=astronautix.com|access-date=2015-12-24|url-status=dead|archive-url=https://web.archive.org/web/20131108103951/http://www.astronautix.com/craft/sputnik3.htm|archive-date=2013-11-08}}</ref>
+
+===Sputnik specifications===
+*First Stage: Block B, V, G, D (four strap-on boosters), 4{{nnbsp}}×{{nnbsp}}Sputnik 8A91-0
+**Gross mass: {{Convert|43|t|lb}}
+**Empty mass: {{Convert|3.4|t|lb}}
+**Thrust ({{Abbr|vac.|in vacuum}}): 4{{nnbsp}}×{{nnbsp}}{{Convert|389|kN}}
+**Isp ({{Abbr|SL|at sea level}}): {{Convert|252|isp}}
+**Isp ({{Abbr|vac.|in vacuum}}): {{Convert|310|isp}}
+**Burn time: 130 seconds (2&nbsp;minutes, 10&nbsp;second)
+**Diameter: {{convert|2.68|m}}
+**Width: {{convert|2.68|m}}
+**Length without nozzles: {{convert|1.92|m}}
+**Propellants: [[LOX]]{{nnbsp}}/{{nnbsp}}[[Kerosene]]
+**Engines: 1{{nnbsp}}×{{nnbsp}}[[RD-107]]-8D76 per booster = 4
+*Second Stage: Block A (core stage), Sputnik 8A91-1
+**Gross mass: {{Convert|95|t|lb}}
+**Empty mass: {{Convert|7.1|t|lb}}
+**Thrust ({{Abbr|vac.|in vacuum}}): {{Convert|804|kN}}
+**Isp ({{Abbr|SL|at sea level}}): {{Convert|246|isp}}
+**Isp ({{Abbr|vac.|in vacuum}}): {{Convert|315|isp}}
+**Burn time: 360 seconds (6&nbsp;minutes)
+**Diameter: {{convert|2.95|m}}
+**Width: {{convert|2.95|m}}
+**Length: {{convert|2.8|m}}
+**Propellants: [[LOX]]{{nnbsp}}/{{nnbsp}}[[Kerosene]]
+**Engine: 1{{nnbsp}}×{{nnbsp}}[[RD-108]]-8D77
+*Total mass: {{Convert|269.3|t|lb}}<ref>{{cite web|title=Sputnik 8A91|url=http://www.astronautix.com/s/sputnik8a91.html|website=astronautix.com|access-date=13 May 2023}}</ref>
+*Total width: {{convert|10.303|m}}
+*[[Low Earth orbit|LEO]] payload: {{convert|1,327|kg}}
+*Total liftoff thrust: {{Convert|3784|kN}}
+
+==See also==
+[[SATCAT]] (No. 1. The satellite has SATCAT No. 2.<ref>{{Cite web|title=SL-1 R/B|url=https://www.n2yo.com/satellite/?s=1|website=n2yo.com}}</ref>)
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{reflist}}
+
+{{Expendable launch systems}}
+{{Russian launch vehicles}}
+{{R-7 rockets}}
+
+{{Use British English|date=January 2014}}
+
+[[Category:R-7 (rocket family)]]
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:Sputnik]]
+[[Category:Vehicles introduced in 1957]]
+[[Category:1950s neologisms]]

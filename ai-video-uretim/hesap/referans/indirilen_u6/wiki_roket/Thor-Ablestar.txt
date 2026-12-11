@@ -1,0 +1,87 @@
+{{short description|American expendable launch system}}
+{{Use American English|date=August 2026}}
+{{Use dmy dates|date=March 2020}}
+{{Infobox rocket
+|image   = Thor Able Star with Transit VBN-2 Dec 5 1963.jpg
+|caption = The launch of a Thor-Ablestar 2 with a [[Transit (satellite)|Transit]] satellite.
+
+|function       = Orbital [[carrier rocket]]
+|country-origin = United States
+|manufacturer   = [[Douglas Aircraft Corporation|Douglas]] / [[Aerojet]]
+|family         = [[Thor (rocket family)|Thor]]
+|comparable     = [[Delta (rocket family)|Delta]]
+|sites          = [[Cape Canaveral Air Force Station Launch Complex 17|LC-17]], [[Cape Canaveral Air Force Station|Canaveral]]<br/>[[Vandenberg AFB Space Launch Complex 2|LC-75-1]], [[Point Arguello|Arguello]]
+
+|launches   = 19
+|fail       = 5
+|partial    = 2
+|success    = 12
+|first      = 13 April 1960
+|last       = 13 August 1965
+
+|height     = {{convert|29|m}}
+|diameter   = {{convert|2.44|m}}
+|mass       = {{convert|53000|kg}}
+|stages     = 2
+|capacities =
+
+{{Infobox Rocket/Payload
+|location   =  1100km [[Low Earth orbit|LEO]]
+|kilos      =  {{convert|150|kg}}
+}}
+|stagedata  =
+{{Infobox Rocket/Stage
+|type       = stage
+|stageno    = First
+|name       = [[PGM-17 Thor|Thor]]
+|engines    = 1 [[MB-3-1]]
+|thrust     = {{convert|760.64|kN|lbf}}
+|SI         = 285 sec
+|burntime   = 164 seconds
+|fuel       = [[RP-1]]/[[LOX]]
+}}
+{{Infobox Rocket/Stage
+|type       = stage
+|stageno    = Second
+|name       = [[Ablestar]]
+|engines    = 1 [[AJ-10|AJ10-104, AJ10-104D]]
+|thrust     = {{convert|36.02|kN|lbf}}
+|SI         = 280 sec
+|burntime   = 296 seconds
+|fuel       = [[Nitric acid|HNO<sub>3</sub>]]/[[UDMH]]
+}}
+}}
+The '''Thor-Ablestar''', or '''Thor-Able-Star''', also known as '''Thor-Epsilon'''<ref name="GSP">{{Cite web|url=http://space.skyrocket.de/doc_lau/thor_ablestar.htm|title=Thor Able-Star|last=Krebs |first=Gunter|publisher=Gunter's Space Page|access-date=30 November 2008}}</ref> was an early American [[expendable launch system]] consisting of a [[PGM-17 Thor]] missile, with an [[Ablestar]] [[upper stage]]. It was a member of the [[Thor (rocket family)|Thor]] family of rockets, and was derived from the [[Thor-Able]].
+
+The improved Able-Star version was used as the upper stage of the [[Thor-Ablestar]] two stage launcher. The Able-Star second stage was an enlarged version of the Able rocket stage using [[AJ10|AJ10-104]] or AJ10-104D engines, which gave the Thor-Ablestar a greater [[payload]] capacity compared to the earlier [[Thor-Able]].<ref name=":0">{{Cite web |title=Able-Star |url=http://www.astronautix.com/a/able-star.html |access-date=2025-07-27 |website=www.astronautix.com}}</ref> It also incorporated restart capabilities, allowing a multiple-burn [[trajectory]] to be flown, further increasing payload, or allowing the rocket to reach different [[Orbit|orbits]]. It was the first rocket to be developed with such a capability and development of the stage took a mere eight months.<ref name="EA2">{{Cite web |last=Wade |first=Mark |title=Delta |url=http://www.astronautix.com/lvs/delta.htm |url-status=dead |archive-url=https://web.archive.org/web/20080724064027/http://www.astronautix.com/lvs/delta.htm |archive-date=24 July 2008 |access-date=30 November 2008 |publisher=Encyclopedia Astronautica}}</ref>
+
+Two versions were built; the '''Thor-Ablestar 1''', with a DM-21 Thor and an AJ-10-104 second stage engine, and the '''Thor-Ablestar 2''', which had a DSV-2A Thor first stage, and an uprated AJ-10-104D engine on the second stage.<ref name="GSP" /> Thor-Ablestar 1 launches occurred from [[Cape Canaveral Air Force Station Launch Complex 17|LC-17]] at [[Cape Canaveral Air Force Station|Cape Canaveral]], and Thor-Ablestar 2 rockets were launched from LC-75-1 at [[Vandenberg Space Force Base]] (now designated [[Vandenberg SFB Space Launch Complex 2|SLC-2]]).
+
+== Launches ==
+Nineteen Thor-Ablestar were launched between 1960 and 1965, of which four failed, and a fifth resulted in a partial failure, as only one of two payloads separated from the upper stage.<ref name="EA">{{Cite encyclopedia |title=Delta |encyclopedia=Encyclopedia Astronautica |url=http://www.astronautix.com/lvs/delta.htm |access-date=30 November 2008 |last=Wade |first=Mark |url-status=dead |archive-url=https://web.archive.org/web/20130817180906/http://astronautix.com/lvs/delta.htm |archive-date=17 August 2013}}</ref>
+
+The first failure was the launch of [[Courier 1A]], an experimental communications satellite, on 19 August 1960 when the first stage shut down 30 seconds earlier than planned and was destroyed by the [[Range safety officer|Range Safety Officer]]. 
+
+On 30 November, another launch involving a [[Transit 3A|Transit]] satellite failed in practically identical fashion. This episode nearly created an international incident as parts of the Thor landed in [[Cuba]]. War was threatened. Cuban leader [[Fidel Castro]] subsequently sold off the Thor's engine to the Soviets and the Chinese received its thrust vectors, which ended up proving valuable to the latter's development of a ballistic missile capability. To prevent this from happening again, future Thor Ablestar launches had their flight paths modified to avoid passing over Cuba.
+
+The launch of a [[Transit (satellite)|Transit]] satellite on 22 February 1961 was successful, but its companion [[LOFTI-1|Lofti satellite]] failed to separate from the second stage.
+
+On 29 June 1961, a Thor-Ablestar successfully inserted a [[Transit 4A|Transit-4A]] into orbit, but two hours later the Ablestar exploded for unknown reasons into hundreds of pieces, which remained in orbit. This is the first known artificial object to break up unintentionally in space.<ref name="chronology">{{cite book |url=http://ston.jsc.nasa.gov/collections/TRS/_techrep/TP-1999-208856.pdf |title=Orbital Debris: A Chronology |date=January 1999 |publisher=[[Lyndon B. Johnson Space Center|NASA JSC]] |page=18 |quote=Two hours after separating from the U.S. Transit 4-A satellite, its Able Star upper stage becomes the first known artificial object to break up unintentionally in space. The cause of the explosion is unknown. The event produces at least 294 trackable pieces, more than tripling the number of known satellites of Earth. |access-date=13 February 2016 |archive-url=https://web.archive.org/web/20000901071135/http://ston.jsc.nasa.gov/collections/TRS/_techrep/TP-1999-208856.pdf |archive-date=1 September 2000 |url-status=dead}}</ref>
+
+The third launch failure occurred on 24 January 1962 when the second stage produced insufficient thrust to achieve orbital velocity for several piggybacked satellites.<ref>{{cite news |date=25 January 1962 |title=A-Okay So Far: Glenn, Atlas Ready |page=1 |work=[[Montreal Gazette|The Gazette]] |agency=[[Associated Press|Associated Press (AP)]] |location=Montreal, QC |url=https://news.google.com/newspapers?id=5Y4jAAAAIBAJ&sjid=z50FAAAAIBAJ&pg=2294%2C3815135 |access-date=29 December 2015}}</ref> The fourth and final failure was the launch of an Anna geodetic satellite on 10 May 1962 when the second stage completely failed to ignite.
+
+{{transcluded section|source=List of Thor-Ablestar launches}}
+{{#section-h:List of Thor-Ablestar launches|Launch history}}
+
+==See also==
+*[[List of Thor and Delta launches (1960–1969)]]
+
+==References==
+{{Reflist}}
+
+{{Expendable launch systems}}
+{{US launch systems}}
+{{Thor and Delta rockets}}
+
+[[Category:Thor (rocket family)]]
+[[Category:Spacecraft that broke apart in space]]

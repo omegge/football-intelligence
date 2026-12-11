@@ -1,0 +1,80 @@
+{{about|the rocket|the satellite|Zenit (satellite)#Zenit 2}}{{Short description|Ukrainian-Russian rocket}}
+{{for|the football team|FC Zenit-2 Saint Petersburg}}
+{{Infobox Rocket
+|image   =  Zenit-2 rocket ready for launch.jpg
+|caption =  Zenit-2 at [[Baikonur Cosmodrome Site 45|Site 45/1]]
+|function       = [[Carrier rocket]]
+|manufacturer   = [[Yuzhmash]]
+|country-origin = [[Soviet Union]]<br />
+([[Ukraine]])
+|height       =  {{convert|57|m}}<ref name="roscosmos-zenit-2">{{cite web|title=Zenit-2|url=http://www.federalspace.ru/456/|website=Roscosmos|access-date=7 April 2016|language=ru|archive-date=12 April 2016|archive-url=https://web.archive.org/web/20160412070039/http://www.federalspace.ru/456/|url-status=dead}}</ref>
+|diameter     =  {{convert|3.9|m}}<ref name="roscosmos-zenit-2"/>
+|mass         =  {{convert|460000|kg}}<ref name="roscosmos-zenit-2"/>
+|stages       =  Two
+|capacities =
+  {{Infobox Rocket/Payload
+  |location = [[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|13740|kg}}<br>{{convert|11420|kg}} (ISS orbit)<ref name="roscosmos-zenit-2"/>
+  }}
+  {{Infobox Rocket/Payload
+  |location = [[Sun-synchronous orbit|SSO]]
+  |kilos    =  {{convert|5000|kg}}
+  }}
+|family      = [[Zenit (rocket family)|Zenit]]
+|derivatives = [[Zenit-2M]]<br/>[[Zenit-3SL]]
+|status   =  Retired
+|sites    = [[Baikonur Cosmodrome|Baikonur]] [[Baikonur Cosmodrome Site 45|Site 45]]
+|launches =  36<ref>{{cite web |url=http://space.skyrocket.de/doc_lau_det/zenit-2.htm |title=Zenit-2 |work=Gunter's Space Page |first=Gunter |last=Krebs |access-date=2016-05-16}}</ref>
+|success  =  28
+|fail     =  7
+|partial  =  1
+|first    =  13 April 1985
+|last     =  10 June 2004
+|stagedata    =
+  {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  First
+  |engines    =  1 [[RD-171]]
+  |thrust     =  {{convert|8180|kN}}
+  |SI         =  337 [[second|s]]
+  |burntime   =  150 seconds
+  |fuel       = [[RP-1]]/[[LOX]]
+  }} {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  Second
+  |engines    =  1 [[RD-120]]<br/>1 [[RD-8]]
+  |thrust     =  {{convert|912|kN}}<br/>{{convert|79.5|kN}}
+  |SI         =  349 [[second|s]]
+  |burntime   =  315 seconds
+  |fuel       = [[RP-1]]/[[LOX]]
+  }}
+}}
+
+The '''Zenit-2''' was a [[Ukraine|Ukrainian]], previously [[Soviet Union|Soviet]], [[expendable launch system|expendable]] [[carrier rocket]]. First flown in 1985, it has been launched 37 times, with 6 failures. It is a member of the [[Zenit (rocket family)|Zenit]] family of rockets designed by [[Yuzhmash]].
+
+==History==
+With a 13–15 ton payload in [[Low Earth orbit|LEO]], it was intended as up-middle-class launcher greater than 7-ton-payload middle [[Soyuz (rocket)|Soyuz]] and smaller than 20-ton-payload heavy [[Proton (rocket family)|Proton]]. Zenit-2 would be certified for crewed launches and placed in a specially built [[launch pad]] at [[Baykonur]] spaceport, carrying the new crewed partially reusable [[Zarya (spacecraft)|Zarya]] spacecraft that was developed in the late 1980s but then cancelled. Also in the 1980s, [[Vladimir Chelomey]]'s firm proposed the never-realised 15-ton Uragan [[spaceplane]], which would have been launched by the Zenit-2.
+
+A modified version, the Zenit-2S, is used as the first two stages of the [[Sea Launch]] [[Zenit-3SL]] rocket.<ref name="SL">{{Cite web|url=http://www.sea-launch.com/sllaunch_vehicle.htm|title=The Rocket – Zenit-3SL|publisher=Sea Launch|access-date=2009-04-14|url-status=dead|archive-url=https://web.archive.org/web/20090404002737/http://www.sea-launch.com/sllaunch_vehicle.htm|archive-date=2009-04-04}}</ref> Launches of Zenit-2 rockets are conducted from [[Baikonur Cosmodrome]] [[Baikonur Cosmodrome Site 45|Site 45/1]]. A second pad, 45/2, was also constructed, but was used for only two launches before being destroyed in an explosion.<ref name="EA Zenit">{{Cite web|url=http://www.astronautix.com/lvs/zenit.htm|archive-url=https://web.archive.org/web/20030828154920/http://astronautix.com/lvs/zenit.htm|url-status=dead|archive-date=August 28, 2003|title=Zenit|last=Wade|first=Mark|publisher=[[Encyclopedia Astronautica]]|access-date=2009-04-14}}</ref> A third pad, [[Plesetsk Cosmodrome Site 35|Site 35]] at the [[Plesetsk Cosmodrome]], was never completed, and work was abandoned after the [[dissolution of the Soviet Union]].<ref name="EA Plesetsk">{{Cite web|url=http://www.astronautix.com/sites/plesetsk.htm|title=Plesetsk|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=2009-04-14|url-status=dead|archive-url=https://web.archive.org/web/20071229175958/http://www.astronautix.com/sites/plesetsk.htm|archive-date=2007-12-29}}</ref>
+
+The Zenit-2 had its last flight in 2004; it has been superseded by the [[Zenit-2M]], which incorporates enhancements made during the development of the Zenit-3SL. The Zenit-2 has a fairly low flight rate, as the Russian government usually avoids flying national-security payloads on Ukrainian rockets. Zenit-2M itself flew only twice: in 2007 and 2011.
+
+During the late 1990s, the Zenit-2 was marketed for commercial launches. Only one such launch was conducted, with a group of [[Globalstar]] satellites, which ended in failure after a computer error resulted in premature cutoff of the second stage.
+
+The second stage, called the SL-16 by western governments, along with the second stages of the [[Vostok (rocket family)|Vostok]] and [[Kosmos (rocket family)|Kosmos]] launch vehicles, makes up about 20% of the total mass of launch debris in Low Earth Orbit (LEO).<ref>{{cite journal |last1=Liou |first1=J-C |title=An Update on LEO Environment Remediation with Active Debris Removal |journal=Orbital Debris Quarterly News |date=April 2011 |volume=15 |issue=2 |page=5 |url=https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv15i2.pdf |access-date=12 December 2022}}</ref> An analysis determined that of the 50 “statistically most concerning” debris objects in low Earth orbit, the top 20 were all SL-16 upper stages.<ref>{{cite web |last1=Foust |first1=Jeff |title=Upper stages top list of most dangerous space debris |url=https://spacenews.com/upper-stages-top-list-of-most-dangerous-space-debris/ |website=Space News |date=13 October 2020 |access-date=12 December 2022}}</ref>
+
+== Launch history ==
+{{Main|List of Zenit launches}}
+
+== References ==
+{{Reflist}}
+
+<!--{{translate|ru|Зенит-2 (ракета-носитель)}}-->
+
+{{Ukrainian launch vehicles|state=expanded}}
+{{expendable launch systems}}
+
+[[Category:Vehicles introduced in 1985]]
+[[Category:Zenit (rocket family)]]
+[[Category:Two-stage-to-orbit]]
+[[Category:Space launch vehicles of the Soviet Union]]

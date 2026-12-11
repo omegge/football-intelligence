@@ -1,0 +1,21 @@
+▶ tts
+  ✓ tts: 0.0 sn (CPU 0.0 sn)
+▶ tts_kalite_kapisi
+  ✓ tts_kalite_kapisi: 0.6 sn (CPU 0.5 sn)
+▶ zamanlama_ve_birlestirme
+  ✓ zamanlama_ve_birlestirme: 1.0 sn (CPU 0.9 sn)
+▶ whisper_hizalama
+  ✓ whisper_hizalama: 40.1 sn (CPU 53.0 sn)
+▶ altyazi_esleme
+  ✓ altyazi_esleme: 0.0 sn (CPU 0.0 sn)
+▶ muzik_sfx
+  ✓ muzik_sfx: 8.6 sn (CPU 8.5 sn)
+▶ miks_loudness
+  ✓ miks_loudness: 7.5 sn (CPU 7.7 sn)
+▶ render
+   ⏳ render: ağır iş kilidi bekleniyor
+   ⏳ render: kilit alındı (408 sn beklendi)
+  ✓ render: 945.5 sn (CPU 189.7 sn)
+▶ mux
+  ✓ mux: 4.4 sn (CPU 4.3 sn)
+{"kimlik": "u2_pilot_en", "dil": "en", "motor": "kokoro", "ses": "bm_lewis", "basla": "2026-12-02T19:41:38", "tts_kalite": {"kanca": [{"cumle": "On a summer night in Istanbul, look sout", "denemeler": [{"tohum": 0, "wer": 0.0, "duyulan": "On a summer night in Istanbul, look south. A bright arch climbs more than a quarter of the way up the sky. It never rises and it never sets. This is Earth with rings like satins."}]}], "kurallar": [{"cumle": "We took Saturn's main rings and scaled t", "denemeler": [{"tohum": 0, "wer": 0.0, "duyulan": "We took Saturn's main rings and scaled them down to Earth's size. Same proportions, same ice. Then we calculated what you would see."}]}], "halka": [{"cumle": "The ring would begin about fifteen hundr", "denemeler": [{"tohum": 0, "wer": 0.053, "duyulan": "The ring would begin about 1500 kilometers above the ground and end about 8 ,000 kilometers up. The space station would fly beneath it, and the ice could never gather into a moon. It sits too close where Earth's tides pull it apart."}]}], "sehirler": [{"cumle": "Where you stand changes everything. In Q", "denemeler": [{"tohum": 0, "wer": 0.0, "duyulan": "Where you stand changes everything. In Quito on the equator the ring is a thin line rising straight overhead. In Istanbul it is an arch across the southern sky. In London a low band near the horizon. And in Reykjavik it sits just below the horizon. You would barely see it at all."}]}], "golge": [{"cumle": "But in winter, the ring turns its shadow", "denemeler": [{"tohum": 0, "wer": 0.0, "duyulan": "But in winter the ring turns its shadow on you. At noon on the winter solstice it falls on a band between 6 and 41 degrees of latitude. That day Istanbul would lose between 60 and 90 percent of its direct sunlight."}]}], "kapanis": [{"cumle": "One ring. A line, an arch, or almost not", "denemeler": [{"tohum": 0, "wer": 0.0, "duyulan": "One ring, a line and arch or almost nothing depending on where you live. We don't guess, we compute."}]}]}, "tts_yeniden_kullanildi": true, "tempo": 1.0, "ses_olcum": {"lufs": -14.0, "tepe_dbfs": -1.5, "lra": 3.2}, "cikti": "out/u2_pilot_en/u2_pilot_en_gercekci.mp4", "toplam_duvar_sn": 1007.7, "video_sn": 84.72}

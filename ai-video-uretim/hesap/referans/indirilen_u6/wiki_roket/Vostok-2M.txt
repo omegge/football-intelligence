@@ -1,0 +1,88 @@
+{{Short description|Soviet Union space launch vehicle, 1964–1991}}
+{{Infobox Rocket
+|name = Vostok-2M (8A92M)
+|image = Vostok 8A92M.svg
+|caption = Vostok-2M rocket
+|upright = 0.4
+|function = [[Small-lift launch vehicle]]
+|manufacturer = [[OKB-1]]
+|country-origin = [[Soviet Union]]
+|height = <!-- {{cvt|30.84|m}} -->
+|diameter = <!-- {{cvt|2.99|m}} -->
+|mass = <!-- {{cvt|298400|kg}} -->
+|stages = 3
+|capacities = {{Infobox rocket/payload
+  |location = [[Sun synchronous orbit|SSO]]
+  |kilos    = {{cvt|3800|kg}}
+  }}
+|family = [[R-7 (rocket family)|R-7]]
+|status = Retired
+  
+|sites = {{Indented plainlist|
+* [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+* [[Plesetsk Cosmodrome|Plesetsk]], Sites [[Plesetsk Cosmodrome Site 41|41/1]], [[Plesetsk Cosmodrome Site 16|16/2]], [[Plesetsk Cosmodrome Site 43|43/3]] & [[Plesetsk Cosmodrome Site 43|43/4]]
+}}
+|launches =  93
+|success  =  92
+|fail     =  1
+|first    =  28 August 1964
+|last     =  29 August 1991
+|payloads =  [[Meteor (satellite)|Meteor]]{{,}}[[Resurs]]{{,}}[[Tselina-D]]
+|stagedata = {{Infobox rocket/stage
+  | type          = booster
+  | diff          = First stage
+  | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.}}
+  | number        = 4
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-107]]-8D74K
+  | thrust        = {{cvt|995.3|kN}}
+  | total         = {{cvt|{{#expr:995.3*4}}|kN}}
+  | SI            = <!-- {{cvt|257|isp}} -->
+  | burntime      = 120 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Second
+  | type          = stage
+  | diff          = core
+  | name          = Block A
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-108]]-8D75K
+  | thrust        = {{cvt|940.4|kN}}
+  | SI            = <!-- {{cvt|248|isp}} -->
+  | burntime      = 305 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Third
+  | type          = stage
+  | name          = 
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-0109]]
+  | thrust        = {{cvt|54.52|kN}}
+  | SI            = <!-- {{cvt|330|isp}} -->
+  | burntime      = 400 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+}}
+[[File:Vostok-2M_(8A292M)_in_Korolyov,_Moscow_Oblast.jpg|thumb|Vostok-2M in [[Korolyov, Moscow Oblast]]]]
+
+'''Vostok-2M''' ({{langx|ru|Восток-2M||East-2M}}, [[GRAU index]]: '''8A92M''') was an [[expendable launch system|expendable]] [[launch vehicle|carrier rocket]] used by the [[Soviet Union]] between 1964 and 1991. Ninety-three were launched, of which one failed.<ref name=":0">{{Cite web |title=Vostok-2M (8A92M) |url=https://space.skyrocket.de/doc_lau_det/vostok-2m.htm |access-date=2023-10-23 |website=Gunter's Space Page |language=en}}</ref> Another was destroyed before launch.<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/vos8a92m.htm|title=Vostok 8A92M|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=2009-04-15|url-status=dead|archive-url=https://web.archive.org/web/20090306003155/http://astronautix.com/lvs/vos8a92m.htm|archive-date=2009-03-06}}</ref> It was originally built as a specialised version of the earlier [[Vostok-2 (rocket)|Vostok-2]], for injecting lighter payloads into higher [[Sun-synchronous orbit]]s. It was a member of the [[R-7 (rocket family)|R-7]] family of rockets, and the last [[Vostok (rocket)|Vostok]].
+
+The Vostok-2M was similar to the Vostok-2 booster but the adapter portion of the Blok E stage remained attached to the payload and the guidance system was modified specially to assist in putting payloads in sun-synchronous orbits. Vehicles flown in 1967 and later used the 8D74M engines or the 11D511 in 1973 and later.
+
+The Vostok-2M made its maiden flight on 28 August 1964 from [[Baikonur Cosmodrome Site 31|Site 31/6]] at the [[Baikonur Cosmodrome]], successfully placing [[Kosmos 44]], a [[Meteor (satellite)|Meteor]] [[weather satellite]] into orbit. A total of 93 were launched from 1964 to '91. Its only launch failure occurred on 1 February 1969, when the launch of a Meteor failed due to an [[Multistage rocket|upper stage]] problem.
+
+At 16:01 GMT on 18 March 1980, [[1980 Plesetsk launch pad disaster|a Vostok-2M exploded during fueling]] at [[Plesetsk Cosmodrome|Plesetsk]] [[Plesetsk Cosmodrome Site 43|Site 43/4]], ahead of the launch of a [[Tselina-D]] satellite, [[Space accidents and incidents|killing]] 48 people who were working on the rocket at the time. A filter in a hydrogen peroxide tank of the third stage had accidentally been soldered with lead instead of tin, with the catalytically active lead solder on the filter causing the explosion upon contact [[hydrogen peroxide]].<ref>{{Cite book |author=Boris Yevseyevich Chertok |title=Rockets and People: Creating a rocket industry |publisher=Government Printing Office|date=2006-06-01 |pages=636–640|isbn=9780160766725 |url=http://www.nasa.gov/pdf/635963main_RocketsPeopleVolume2-ebook.pdf }}</ref> As a consequence, the H<sub>2</sub>O<sub>2</sub> broke down, overheated, and melted the solder, causing pieces to fall into the H<sub>2</sub>O<sub>2</sub> storage tank and cause a runaway chemical reaction. This led to a fire inside the third stage and eventual explosion which resulted in the complete destruction of the launch vehicle and severe pad damage (LC-43 did not host another launch for three years).
+
+Vostok-2M launches occurred from Site 31/6 at Baikonur, and [[Plesetsk Cosmodrome Site 41|Sites 41/1]], 16/2, 43/3 and 43/4 at Plesetsk.<ref name=":0" /> The Vostok-2M was retired in 1991 in favour of standardization on the [[Soyuz-U]] and [[Soyuz-U2|U2]] rockets. The final flight was conducted on 29 August and carried the [[IRS-1B]] satellite for the [[Indian Space Research Organization]].
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+{{R-7 rockets}}
+
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:R-7 (rocket family)]]

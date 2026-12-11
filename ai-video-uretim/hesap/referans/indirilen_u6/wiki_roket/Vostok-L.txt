@@ -1,0 +1,114 @@
+{{Short description|1960s Soviet rocket}}
+{{refimprove|date=December 2009}}
+{{Use dmy dates|date=December 2025}}
+{{Infobox Rocket
+|name = Vostok-L (8K72)
+|image = Vostok 8K72.svg
+|caption = Vostok-L rocket
+|upright = 0.4
+|function = [[Small-lift launch vehicle]]
+|manufacturer = [[OKB-1]]
+|country-origin = [[Soviet Union]]
+|height = {{cvt|30.84|m}}<ref name="astroautica">{{Cite web |title=Vostok-L 8K72 |url=http://www.astronautix.com/v/vostok-l8k72.html#:~:text=Height:%2030.84%20m%20(101.18%20ft,400,000%20km%20(240,000%20mi). |access-date=10 May 2025 |website=www.astronautix.com}}</ref>
+|diameter = {{cvt|2.6|m}}<ref name="astroautica"/>
+|mass = <!-- {{cvt|298400|kg}} -->
+|stages = 3
+|capacities = {{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |kilos    = {{cvt|4550|kg}}
+  }}
+|family = [[R-7 (rocket family)|R-7]]
+|derivatives = [[Vostok-K]]
+|status = Retired
+|sites = [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+
+|launches = 4
+|success = 3
+|fail = 1
+|first = 15 May 1960
+|last = 1 December 1960
+|payloads = [[Korabl-Sputnik 1|Korabl-Sputnik]]
+|stagedata    = {{Infobox rocket/stage
+  | type          = booster
+  | diff          = First stage
+  | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.}}
+  | number        = 4
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-107]]-8D74
+  | thrust        = {{cvt|970|kN}}
+  | total         = {{cvt|{{#expr:970*4}}|kN}}
+  | SI            = <!-- {{cvt|257|isp}} -->
+  | burntime      = 120 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Second
+  | type          = stage
+  | diff          = core
+  | name          = Block A
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-108]]-8D75
+  | thrust        = {{cvt|912|kN}}
+  | SI            = <!-- {{cvt|248|isp}} -->
+  | burntime      = 310 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Third
+  | type          = stage
+  | name          = 
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-0105]]
+  | thrust        = {{cvt|49.42|kN}}
+  | SI            = <!-- {{cvt|330|isp}} -->
+  | burntime      = 390 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+}}
+
+'''Vostok{{nbhyph}}L''' ({{langx|ru|Восток|lit=East}}, [[GRAU index]]: '''8K72''') was a rocket used by the [[Soviet Union]] to conduct several early tests of the [[Vostok spacecraft]].
+
+It was derived from the [[Luna (rocket)|Luna]] rocket, with a slightly enlarged third stage to accommodate the larger payload.<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/soyuz.htm|title=Soyuz|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=15 April 2009|url-status=dead|archive-url=https://web.archive.org/web/20100107163113/http://astronautix.com/lvs/soyuz.htm|archive-date=7 January 2010}}</ref> and was a member of the [[Vostok (rocket family)|Vostok]] family of rockets.
+
+== Launches ==
+Four launches were conducted between 15 May and 1 December 1960, from [[Gagarin's Start|Baikonur LC-1/5]], three of which successfully reached orbit.<ref>{{Cite web |title=Vostok |url=https://space.skyrocket.de/doc_lau/vostok.htm |access-date=22 October 2023 |website=Gunter's Space Page |language=en}}</ref>
+
+The first flight, on 15 May 1960, carried the [[Korabl-Sputnik 1]] spacecraft. The second launched on 28 July, however one of the booster engines exploded during launch, causing the booster to separate prematurely, 19 seconds after launch. The rocket broke up 30 seconds after liftoff, killing the two dogs that were aboard the spacecraft.<ref name="EA" /> The third flight successfully placed [[Korabl-Sputnik 2]] into orbit on 19 August, whilst the fourth and final flight orbited [[Korabl-Sputnik 3]] on 1 December.
+{| class="wikitable"
+!Serial No.
+!Date
+!Payload
+!Result
+|-
+|L1-11
+|15 May 1960
+|[[Korabl-Sputnik 1]]
+|{{Success}}
+|-
+|L1-10
+|28 July 1960
+|Korabl-Sputnik (2)
+|{{Failure}}
+|-
+|L1-12
+|19 August 1960
+|[[Korabl-Sputnik 2]]
+|{{Success}}
+|-
+|L1-13
+|1 December 1960
+|[[Korabl-Sputnik 3]]
+|{{Success}}
+|}
+The Vostok-L was replaced by an uprated version, the [[Vostok-K]], which offered a greater payload capacity.
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{reflist}}
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+{{R-7 rockets}}
+
+[[Category:Vostok programme]]
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:R-7 (rocket family)]]

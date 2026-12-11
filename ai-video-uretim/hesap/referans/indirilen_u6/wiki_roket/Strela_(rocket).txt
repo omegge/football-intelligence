@@ -1,0 +1,112 @@
+{{Short description|Soviet/Russian carrier rocket}}
+{{Infobox rocket 
+|name =Strela
+|image = [[File:Strela.svg|100px]]
+|caption = The Strela carrier rocket
+|function =[[Orbit]]al [[carrier rocket]]
+|manufacturer =[[NPO Mashinostroyeniya]], [[Khartron|JSC "Khartron"]], [[Ukraine]] (control system)<ref name=kharkov-sumbr />
+|country-origin =Russia
+|height ={{convert|28.3|m|ft}}<ref name=rsw-strela />
+|diameter ={{convert|2.5|m|ft}}<ref name=rsw-strela />
+|mass = {{convert|105000|kg|lb}}<ref name=ea-strela />
+|stages = 3
+|capacities=  {{Infobox Rocket/Payload
+  |location=[[Low Earth orbit|LEO]]
+  |kilos    = {{convert|1400|kg|lb}}<ref name=ea-strela />
+  }}
+|status = Inactive
+|sites = [[Baikonur Cosmodrome]]
+|first=5 December 2003
+|launches =3
+|success =3
+|family=[[Universal Rocket]]
+|stagedata = 
+{{Infobox Rocket/Stage
+|type = stage
+|stageno = First
+|height        = {{convert|17.2|m}}<ref name=rsw-ur100n />
+|diameter      = {{convert|2.5|m|abbr=on|ft}}<ref name=rsw-ur100n />
+|engines = 3 [[RD-0233]] (15D95)<br/>1 [[RD-0234]] (15D96)<ref name=kbkha-rd0233 /><ref name=khrun-rockot />
+|thrust = {{convert|2080|kN|abbr=on|lbf}}<ref name=ea-rd0233 /><ref name=ea-rd0234 />
+|SI = 310 s<ref name=ea-rd0233 />
+|burntime = 120 seconds
+|fuel = {{N2O4}} / [[UDMH]]
+}}{{Infobox Rocket/Stage
+|type = stage
+|stageno = Second
+|height        = {{convert|2.8|m}}<ref name=rsw-ur100n />
+|diameter      = {{convert|2.5|m|abbr=on|ft}}<ref name=rsw-ur100n />
+|engines = 1 [[RD-0235]] (15D113)<br/>1 [[RD-0236]] (15D114)<ref name=kbkha-rd0233 /><ref name=khrun-rockot />
+|thrust = {{convert|255.76|kN|abbr=on|lbf}}<ref name=ea-rd0235 /><ref name=ea-rd0236 />
+|SI = 310 s<ref name=ea-rd0235 />
+|burntime = 180 seconds
+|fuel = {{N2O4}} / [[UDMH]]
+}} {{Infobox Rocket/Stage
+|type = stage
+|stageno = Third 
+|name =  '''APB''' (Agregatno-Priborny Otsek)<ref name=rsw-strela />
+|engines = 1 [[RD-0237]] (15D114)<ref name=ea-rd0237 />
+|thrust = {{convert|4.90|kN}}<ref name=ea-rd0237 />
+|SI = 200 s<ref name=ea-rd0237 />
+|burntime =
+|fuel = {{N2O4}} / [[UDMH]]
+}}
+}}{{external media
+| float     = 100px
+| image1    = [http://www.russianspaceweb.com/images/spacecraft/military/imint/kondor/kondor_e/launch_vertical_1.jpg Strela launch vehicle launch 19.12.2014]
+| image2    = [http://www.russianspaceweb.com/images/spacecraft/military/imint/kondor/kondor_e/flight_1.jpg Strela launch vehicle launch 19.12.2014]
+| image3    = [http://www.russianspaceweb.com/images/spacecraft/military/imint/kondor/kondor_e/flight_far_1.jpg Strela launch vehicle launch 19.12.2014]
+}}
+
+'''Strela''' ({{langx|ru|Стрела}}, ''arrow'') is a Russian [[orbit]]al [[launch vehicle|carrier rocket]], derived from the [[Soviet Union|Soviet]]/Russian [[UR-100|UR-100NU]] missile. It conducted its maiden test launch on 5 December [[2003 in spaceflight|2003]], carried its first functional payload on 27 June 2013,<ref>{{Cite web |last=Graham |first=William |date=27 June 2013 |title=Russian Strela rocket launches Kondor satellite |url=http://www.nasaspaceflight.com/2013/06/strela-rocket-launch-kondor-e/ |access-date=27 June 2013 |publisher=NasaSpaceFlight.com}}</ref> and a second one on 19 December 2014.<ref>{{Cite web |last=Graham |first=William |date=19 December 2014 |title=Russian Strela rocket launches Kondor-E |url=http://www.nasaspaceflight.com/2014/12/russian-strela-launch-kondor-e/ |access-date=19 December 2014 |publisher=NasaSpaceFlight.com}}</ref><ref name="Strela">{{Cite web|title=Strela launcher|url=http://www.russianspaceweb.com/strela.html|access-date=2020-09-04|website=www.russianspaceweb.com}}</ref>
+
+Strela was originally planned to be launched from the [[Svobodny Cosmodrome]], with test launches being conducted from existing UR-100 silos at the [[Baikonur Cosmodrome]]. Svobodny was closed in 2007, without seeing any Strela launches. It is unclear whether a Strela launch complex will be incorporated into the [[Vostochny Cosmodrome]].
+
+Strela differs from the [[Rockot]], which is also derived from the UR-100, in that it has undergone fewer modifications, such as the absence of an additional [[Briz-KM]] upper stage, as used on the Rockot. However it is equipped with a repurposed APB as upper stage, which was originally a maneuvrable warhead "bus" from [[MIRV]] system of UR-100 missile. It is also launched from [[Missile silo|silos]], whereas the Rockot is launched from flat pads.<ref name="Strela" />
+
+==Launch history==
+<!-- first row expanded from de:Vorlage:wikitable -->
+{| class="wikitable"
+|----- 
+!Date ([[UTC]])!! Type !! Launch site !! Payload !! Payload type !! Outcome
+|-
+|{{nowrap |5 December 2003, 06:00}} || Strela || [[Baikonur Cosmodrome|Ba LC175]] ||[[Kondor (satellite)|Gruzomaket]]|| test launch || {{Success}}
+|-
+|{{nowrap|27 June 2013, 16:53}} || Strela || [[Baikonur Cosmodrome|Ba LC175]] || [[Kondor (satellite)|Kondor]] || research satellite|| {{Success}}
+|-
+|{{nowrap|19 December 2014, 04:43}} || Strela || [[Baikonur Cosmodrome|Ba LC175]] || [[Kondor (satellite)|Kondor-E]] || research satellite || {{Success}}
+|}
+[[File:Strela Konder-E1 Launch.jpg|thumb|Launch of Kondor-E1 on Strela rocket, 19 December 2014|alt=Carrier rocket flies up in the blue sky, above a large cloud of brownish smoke|none]]
+==See also==
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+*[[Dnepr (rocket)|Dnepr rocket]]
+* [[9K32 Strela-2]], a soviet shoulder-launched [[Surface-to-air missile]], developed in the 1970s
+
+==References==
+{{Reflist|30em|refs=
+<ref name=kbkha-rd0233>{{cite web |url=http://www.kbkha.ru/?p=8&cat=10&prod=47 |title= RD-0233, RD-0234, RD-0235, RD-0236, RD-0237. Intercontinental ballistic missiles RS-18 |publisher=KBKhA |access-date=2015-06-19}}</ref>
+<ref name=kharkov-sumbr>{{cite web |url=http://arkos.kharkov.ua/sumbr_e.php |title=Control systems for intercontinental ballistic missiles and launch vehicles |publisher=[[Khartron|JSC "Khartron"]] |url-status=dead |archive-url=https://web.archive.org/web/20100205080645/http://www.arkos.kharkov.ua/sumbr_e.php |archive-date=2010-02-05 }}</ref>
+<ref name=khrun-rockot>{{cite web |url=http://www.khrunichev.ru/main.php?id=43 |title=Rockot Launch Vehicle |publisher=[[Khrunichev|Khrunichev State Research and Production Space Center]] |access-date=2015-06-19}}</ref>
+<ref name=ea-rd0233>{{cite web |url=http://www.astronautix.com/engines/rd0233.htm |title=RD-0233 |website=Encyclopedia Astronautica |last=Wade |first=Mark |access-date=2015-06-19 |url-status=dead |archive-url=https://web.archive.org/web/20150824113748/http://www.astronautix.com/engines/rd0233.htm |archive-date=2015-08-24 }}</ref>
+<ref name=ea-rd0234>{{cite web |url=http://www.astronautix.com/engines/rd0234.htm |title=RD-0234 |website=Encyclopedia Astronautica |last=Wade |first=Mark |access-date=2015-06-19 |url-status=dead |archive-url=https://web.archive.org/web/20150824113600/http://www.astronautix.com/engines/rd0234.htm |archive-date=2015-08-24 }}</ref>
+<ref name=ea-rd0235>{{cite web |url=http://www.astronautix.com/engines/rd0235.htm |title=RD-0235 |website=Encyclopedia Astronautica |last=Wade |first=Mark |access-date=2015-06-19 |url-status=dead |archive-url=https://web.archive.org/web/20150824113758/http://www.astronautix.com/engines/rd0235.htm |archive-date=2015-08-24 }}</ref>
+<ref name=ea-rd0236>{{cite web |url=http://www.astronautix.com/engines/rd0236.htm |title=RD-0236 |website=Encyclopedia Astronautica |last=Wade |first=Mark |access-date=2015-06-19 |url-status=dead |archive-url=https://web.archive.org/web/20150824113708/http://www.astronautix.com/engines/rd0236.htm |archive-date=2015-08-24 }}</ref>
+<ref name=ea-rd0237>{{cite web |url=http://www.astronautix.com/engines/rd0237.htm |title=RD-0237 |website=Encyclopedia Astronautica |last=Wade |first=Mark |access-date=2015-06-19 |url-status=dead |archive-url=https://web.archive.org/web/20150824113726/http://www.astronautix.com/engines/rd0237.htm |archive-date=2015-08-24 }}</ref>
+<ref name=ea-strela>{{cite web |url=http://www.astronautix.com/lvs/strela.htm |archive-url=https://web.archive.org/web/20020829021554/http://astronautix.com/lvs/strela.htm |url-status=dead |archive-date=August 29, 2002 |title=Strela |publisher=Encyclopedia Astronautica |last=Wade |first=Mark |access-date=2015-09-03}}</ref>
+<ref name=rsw-ur100n>{{cite web |url=http://www.russianspaceweb.com/ur100n.html |title=UR-100N Family |last=Zak |first=Anatoly |website=RussianSpaceWeb.com |access-date=2015-06-19}}</ref>
+<ref name=rsw-strela>{{cite web |url=http://www.russianspaceweb.com/strela.html |title=Strela launcher |last=Zak |first=Anatoly |website=RussianSpaceWeb.com |access-date=2015-06-19}}</ref>
+}}
+*{{Cite book |last1=Isakowitz |first1=Steven J. |url=https://archive.org/details/isbn_9781563475917 |title=International reference guide to space launch systems |last2=Hopkins |first2=Joseph P. |last3=Hopkins |first3=Joshua B. |date=2004 |publisher=American Institute of Aeronautics and Astronautics |isbn=978-1-56347-591-7 |edition=4th |location=Reston, VA |pages=469–479 |chapter=Strela |chapter-url=https://archive.org/details/isbn_9781563475917/page/469 |url-access=registration |via=the Internet Archive}}
+
+{{Universal Rocket}}
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+
+[[Category:Space launch vehicles of Russia]]
+[[Category:Universal Rocket (rocket family)]]
+[[Category:Vehicles introduced in 2003]]
+
+
+{{rocket-stub}}
+{{Russia-stub}}

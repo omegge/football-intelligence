@@ -1,0 +1,386 @@
+{
+ "asamalar": [
+  {
+   "asama": "tts",
+   "duvar_sn": 270.3,
+   "cpu_sn": 944.7,
+   "tepe_rss_mb_cocuk": 2380
+  },
+  {
+   "asama": "tts_kalite_kapisi",
+   "duvar_sn": 164.3,
+   "cpu_sn": 348.6,
+   "tepe_rss_mb_cocuk": 2380
+  },
+  {
+   "asama": "zamanlama_ve_birlestirme",
+   "duvar_sn": 4.8,
+   "cpu_sn": 5.0,
+   "tepe_rss_mb_cocuk": 2380
+  },
+  {
+   "asama": "whisper_hizalama",
+   "duvar_sn": 150.5,
+   "cpu_sn": 318.4,
+   "tepe_rss_mb_cocuk": 2416
+  },
+  {
+   "asama": "altyazi_esleme",
+   "duvar_sn": 0.0,
+   "cpu_sn": 0.0,
+   "tepe_rss_mb_cocuk": 2416
+  },
+  {
+   "asama": "muzik_sfx",
+   "duvar_sn": 64.0,
+   "cpu_sn": 63.5,
+   "tepe_rss_mb_cocuk": 2416
+  },
+  {
+   "asama": "miks_loudness",
+   "duvar_sn": 65.5,
+   "cpu_sn": 65.7,
+   "tepe_rss_mb_cocuk": 4007
+  },
+  {
+   "asama": "render",
+   "duvar_sn": 1463.1,
+   "cpu_sn": 984.7,
+   "tepe_rss_mb_cocuk": 4007
+  },
+  {
+   "asama": "mux",
+   "duvar_sn": 30.0,
+   "cpu_sn": 30.5,
+   "tepe_rss_mb_cocuk": 4007
+  }
+ ],
+ "kimlik": "u7_tam_en",
+ "dil": "en",
+ "motor": "kokoro",
+ "ses": "bm_lewis",
+ "basla": "2026-12-07T20:33:40",
+ "tts_kalite": {
+  "kanca": [
+   {
+    "cumle": "Imagine that everyone in Istanbul had to",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Imagine that everyone in Istanbul had to leave by car, not a few neighbourhoods, the whole province. That is about four million cars, and every one of them has to cross the same line on the map. On the main roads, there are only 27 lanes heading out. Even if nothing goes wrong, it would take about nine days to get nine in ten cars across that line. In this video, we run the same calculation for ten of the world's biggest cities, with real road data and official car counts, and we show you every step."
+     }
+    ]
+   }
+  ],
+  "kurallar": [
+   {
+    "cumle": "First, the rules. Every number on screen",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "First, the rules. Every number on screen carries a label. Measured means it comes from an official count or a field study. Calculated means we worked it out, and the code is public. Illustration means the picture is there to help you see the idea, not to show real traffic. And there is one thing we will not do. We will not guess how many people would be hurt in any of these cities. We do not have a model for that, so we will not pretend to."
+     }
+    ]
+   }
+  ],
+  "mississauga": [
+   {
+    "cumle": "Cities have been emptied before. In Nove",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Cities have been emptied before. In November 1979, a freight train carrying chlorine derailed in Mississauga next to Toronto. About 218 ,000 people out of a population of 284 ,000 were moved out in under 20 hours. It worked. But 218 ,000 people is a small fraction of any city in this video."
+     }
+    ]
+   }
+  ],
+  "rita": [
+   {
+    "cumle": "Now a harder case. In September two thou",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Now a harder case. In September 2005, Hurricane Rita was heading for the Texas coast, weeks after Katrina. Somewhere between two and a half and 3 .7 million people left, most of them from the Houston area, most of them by car, and most of them at the same time. The motorways locked up. Traffic jams stretched for more than a hundred miles. About 107 deaths were linked to the evacuation itself in heat and in traffic. That is more than the storm killed directly."
+     }
+    ]
+   }
+  ],
+  "serit": [
+   {
+    "cumle": "Why does it lock up? Because a lane can ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Why does it lock up? Because a lane can only carry so many cars. Traffic engineers counted vehicles during real hurricane evacuations. Ivan, Katrina and Gustav. When a motorway is packed with people fleeing, one lane carries about 600 cars an hour, and it holds that rate for hours. That is lower than the peak on an ordinary busy morning. If you reverse the other carriageway so that every lane points out of town, each lane does a bit better, 800 to a thousand. A wildfire evacuation in Jasper, Canada in 2024 saw about 800 an hour on a single lane."
+     }
+    ]
+   }
+  ],
+  "sinir": [
+   {
+    "cumle": "So the question becomes: how many lanes ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.031,
+      "duyulan": "So the question becomes, how many lanes lead out of each city? We took the official city boundary from open street map and found every motorway, trunk road and main road that crosses it going outward with its number of lanes. That is harder than it sounds. Some roads touch the border and come straight back in so they are not real exits and our program throws them out. Our first attempt was too strict. On Manhattan it threw away the George Washington Bridge. We checked against the full list of bridges and tunnels, fixed the rule and Manhattan went from 33 outbound lanes to 54."
+     }
+    ]
+   }
+  ],
+  "kalkis": [
+   {
+    "cumle": "Next, people do not all leave at the sam",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Next, people do not all leave at the same second. Some go at once, most need a few hours to pack and collect family, and a few wait until the very end. We use a smooth curve where nine in ten households are on the road within twelve hours. That is our assumption, not a measurement, so we will also show what happens if everyone leaves at once. And we count only private cars. One car is one trip out."
+     }
+    ]
+   }
+  ],
+  "kuyruk": [
+   {
+    "cumle": "Put the two together and you get a queue",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Put the two together and you get a queue. Here is Istanbul, using the higher car count. 27 lanes at 600 cars an hour is 16 ,200 cars an hour across the border. After 12 hours, 3 .7 million cars have left home, but only about 190 ,000 have crossed the line. The rest are waiting. The queue peaks after about 18 hours at 3 .8 million cars, and then it shrinks at 16 ,200 an hour for more than a week."
+     }
+    ]
+   }
+  ],
+  "sehir_la": [
+   {
+    "cumle": "Los Angeles, the city itself, not the wh",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.026,
+      "duyulan": "Lowes Angels, the city itself, not the whole county. The official count does not give cars for the city alone, so we built a lower bound from households and the share of households without a car, at least 1 .1 million cars. 278 lanes cross the city line on main roads because the boundary is long and twisted and freeways cut through it everywhere. Result, about 12 hours. That is simply how long it takes people to leave home. The roads are not the limit here."
+     }
+    ]
+   }
+  ],
+  "sehir_paris": [
+   {
+    "cumle": "Paris, the city inside its old limits: j",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Paris, the city inside its old limits, just 105 square kilometres, fewer than 600 ,000 private cars are registered here. 80 lanes lead out. Result, about 12 hours, again set by how fast people leave home. But careful, Paris is tiny and the suburbs start immediately outside it. Crossing this line means you are now in another dense city."
+     }
+    ]
+   }
+  ],
+  "sehir_tokyo": [
+   {
+    "cumle": "Tokyo's twenty-three special wards. Japa",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.027,
+      "duyulan": "Tokyo's 23 special wards. Japan's Transport Ministry counts about 1 .6 million cars here, not including the small K cars, so this is a lower bound. 96 lanes leave the wards on main roads, including elevated expressways. Result, just over a day."
+     }
+    ]
+   }
+  ],
+  "sehir_seul": [
+   {
+    "cumle": "Seoul. The city government counted three",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.083,
+      "duyulan": "Seoul, the city government counted 3 .2 million registered vehicles in 2024. 143 lanes cross the city line, more than any city here except Lowe's Angels. Result, about 34 hours."
+     }
+    ]
+   }
+  ],
+  "sehir_londra": [
+   {
+    "cumle": "Greater London. Transport for London rep",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.048,
+      "duyulan": "Greater London Transport for London reports 2 .6 million cars registered in 2023. 116 lanes lead out, from the M1 and the M4 to dozens of older roads. Some exits are where the M25 -ring motorway dips in and out of the boundary. Result? About 34 hours, almost the same as Seoul."
+     }
+    ]
+   }
+  ],
+  "sehir_newyork": [
+   {
+    "cumle": "New York City, all five boroughs. More t",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "New York City, all five boroughs. More than half of households here do not own a car. Even so, there are between 1 .9 and 2 .2 million registered vehicles, depending on which agency you ask. Most of the city sits on islands, so many of the exits are bridges or tunnels, 69 lanes in total. Result, between 42 and 49 hours."
+     }
+    ]
+   }
+  ],
+  "sehir_berlin": [
+   {
+    "cumle": "Berlin has one point two three million c",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Berlin has 1 .23 million cars, half as many as London, but it has only 39 outbound lanes on main roads, seven motorway exits and a handful of main roads. Everything else that crosses the border is a smaller street. Result, about two days."
+     }
+    ]
+   }
+  ],
+  "sehir_moskova": [
+   {
+    "cumle": "Moscow, including the large new territor",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Moscow, including the large new territory, added to the south -west in 2012. About four million cars. 113 main road lanes leave the city, many of them on the big radial highways. Result a little over two days."
+     }
+    ]
+   }
+  ],
+  "sehir_mexico": [
+   {
+    "cumle": "Mexico City. Here we only have a count o",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Mexico City. Here we only have a count of all motor vehicles, including trucks and motorbikes – 6 .5 million. The city sits in a mountain basin, and only 81 main road lanes cross its border. Result – 5 days."
+     }
+    ]
+   }
+  ],
+  "sehir_istanbul": [
+   {
+    "cumle": "And Istanbul. Between three point eight ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.022,
+      "duyulan": "and Istanbul, between 3 .8 and 4 .1 million cars, depending on the date of the official count. The province is squeezed between the Black Sea and the Sea of Marmara, so every car must leave either west, towards Thrace, or east, towards Coquilly. Three motorway exits, eight trunk road exits, and two main roads, twenty -seven lanes. Result, nine days."
+     }
+    ]
+   }
+  ],
+  "siralama": [
+   {
+    "cumle": "Here they are side by side. Los Angeles ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Here they are side by side. Los Angels and Paris, half a day. Tokyo, about a day. Seoul and London, a day and a half. New York, Berlin and Moscow, around two days. Mexico City, five. Istanbul, nine. Remember, these are the best possible times for this road network. Real traffic would be slower."
+     }
+    ]
+   }
+  ],
+  "darbogaz": [
+   {
+    "cumle": "Why such a spread? Look at London and Is",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Why such a spread? Look at London and Istanbul at the same scale. Istanbul has more cars than London, but less than a quarter of London's exit lanes. 27 against 116. How long it takes depends far less on how many people live in a city than on how many doors it has."
+     }
+    ]
+   }
+  ],
+  "kapi_basina": [
+   {
+    "cumle": "In fact, one number explains almost the ",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.044,
+      "duyulan": "In fact, one number explains almost the whole ranking, cars per outbound lane. Lowe's Angels has about 4 ,000, London and Seoul about 22 ,000, Berlin 31 ,500, Mexico City 80 ,000, Istanbul between 140 and 153 ,000 cars for every lane out. Take 9 in 10 of those cars, divide by 600 an hour and you get the times you just saw."
+     }
+    ]
+   }
+  ],
+  "ayni_anda": [
+   {
+    "cumle": "What if everyone left at the same moment",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "What if everyone left at the same moment? You might expect that to be much worse. For most of these cities it barely changes the answer. Istanbul stays at nine days. London stays at thirty -four hours. When the door is the problem, it does not matter when you reach it. Timing only matters where the roads are plentiful. In Lowe's Angels, if every car left at once, the roads could clear ninety percent of them in about six hours. Half the time it takes people to get out of the house."
+     }
+    ]
+   }
+  ],
+  "hizlandirma": [
+   {
+    "cumle": "So what helps? First, reverse the inboun",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "So what helps? First, reverse the inbound motorways so that every motorway lane points out at 800 cars an hour. Istanbul drops from 9 days to under 6. Second, open the smaller roads as well. Istanbul then drops to about 4 days. Moscow changes the most. With all its smaller roads, it falls from over 2 days to under 1 because so many smaller roads cross its border. Mexico City falls from 5 days to under 2. Even then, Istanbul stays the slowest city on this list."
+     }
+    ]
+   }
+  ],
+  "sinirlar": [
+   {
+    "cumle": "Now the limits, because they matter. One",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "Now the limits, because they matter. One, these are best case numbers. No crashes, no breakdowns, no fuel stops, and every lane full all the time. Real evacuations are slower, as Houston showed. Two, crossing the city line is not the same as being safe. Paris and Lowe's angels look fast partly because their borders are drawn tight, with more city on the other side. Three, we counted only cars. Trains, ferries, buses and walking would move many people, especially in Istanbul, Tokyo and New York, but we have no tested model for them, so we did not calculate them. Four, car counts use different definitions in each country. That is why some numbers are shown as ranges."
+     }
+    ]
+   }
+  ],
+  "nasil": [
+   {
+    "cumle": "How do we know the calculation itself is",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "How do we know the calculation itself is right? We tested the model against cases with known answers. If everyone leaves at once, the time must equal cars divided by capacity. If the roads are unlimited, the time must equal the time people take to leave home. More lanes must always mean less time. All six tests pass. We read Berlin's roads from two different data files and got exactly the same lanes. And every map in this video is drawn from the same exits that went into the calculation. The data, the code and every source are linked below."
+     }
+    ]
+   }
+  ],
+  "kapanis": [
+   {
+    "cumle": "We usually measure a city by how many pe",
+    "denemeler": [
+     {
+      "tohum": 0,
+      "wer": 0.0,
+      "duyulan": "We usually measure a city by how many people live in it, or how far it sprawls. In an emergency, a different number matters, how many lanes lead out. Istanbul has 4 million cars and 27 of them. A city is only as big as its way out."
+     }
+    ]
+   }
+  ]
+ },
+ "tempo": 1.0,
+ "ses_olcum": {
+  "lufs": -14.0,
+  "tepe_dbfs": -1.5,
+  "lra": 4.3
+ },
+ "cikti": "out/u7_tam_en/u7_tam_en_gercekci.mp4",
+ "toplam_duvar_sn": 2212.5,
+ "video_sn": 845.08
+}

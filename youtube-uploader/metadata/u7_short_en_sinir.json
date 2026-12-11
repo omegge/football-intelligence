@@ -1,0 +1,20 @@
+{
+ "_not": "TASLAK. Yükleme için kullanıcının açık onayı gerekir. Gizlilik her zaman private.",
+ "video": "ai-video-uretim/out/u7_tam_paket/short_en_sinir.mp4",
+ "title": "The bridge our code forgot #shorts",
+ "description": "To count the lanes leading out of a city, our program drops roads that touch the border and come straight back in. Our first rule was too strict: on Manhattan it threw away the George Washington Bridge. We checked against the full list of bridges and tunnels, fixed the rule, and Manhattan went from 33 outbound lanes to 54.\n\nFull video on this channel: How Long Would It Take to Evacuate a City?\n\nSources: road network © OpenStreetMap contributors (ODbL), BBBike extracts of 6–7 Dec 2026; flow rate 600 cars per lane per hour from Dixit, Wolshon & Montz 2011 (TRB); Best case only: no crashes, breakdowns or fuel stops; private cars only. Narration is synthetic (open-source Kokoro TTS); visuals are computer-generated.\n\n#shorts",
+ "tags": [
+  "evacuation",
+  "city evacuation",
+  "traffic",
+  "shorts",
+  "manhattan",
+  "openstreetmap"
+ ],
+ "synthetic": false,
+ "_synthetic_gerekce": "Yalnızca harita, grafik ve diyagram; fotogerçekçi 3D sahne yok (kural 3) → no.",
+ "privacy": "private",
+ "language": "en",
+ "category_id": "28",
+ "audio_language": "en"
+}

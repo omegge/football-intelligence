@@ -1,0 +1,3915 @@
+{
+ "sehir": "tokyo",
+ "kesit": "asia.osm.pbf",
+ "sinir": {
+  "osm_relation": "1543055,1543056,1758858,1758878,1758888,1758891,1758897,1758936,1758947,1759474,1759477,1759506,1760038,1760040,1760078,1760119,1760124,1761717,1761718,1761742,1761743,3554015,3554304",
+  "ad": "杉並区 + 中野区 + 新宿区 + 文京区 + 台東区 + 墨田区 + 中央区 + 目黒区 + 大田区 + 世田谷区 + 渋谷区 + 豊島区 + 北区 + 荒川区 + 板橋区 + 練馬区 + 足立区 + 港区 + 葛飾区 + 千代田区 + 江戸川区 + 江東区 + 品川区",
+  "admin_level": "7",
+  "alan_km2": 724.0,
+  "kesit_sinirlari_kapsiyor": false
+ },
+ "kaynak": "© OpenStreetMap katkıcıları (ODbL), BBBike bölge PBF dosyası (akışla okundu)",
+ "kesit_tarihi": "2026-12-07T00:00:00Z",
+ "merkez": [
+  139.7472,
+  35.6753
+ ],
+ "ozet": {
+  "motorway": {
+   "gecis": 14,
+   "serit": 36,
+   "varsayilan_serit": 0,
+   "ham_gecis": 18,
+   "ham_serit": 44,
+   "radyal_gecis": 12,
+   "radyal_serit": 31
+  },
+  "trunk": {
+   "gecis": 16,
+   "serit": 33,
+   "varsayilan_serit": 4,
+   "ham_gecis": 16,
+   "ham_serit": 33,
+   "radyal_gecis": 13,
+   "radyal_serit": 27
+  },
+  "primary": {
+   "gecis": 20,
+   "serit": 27,
+   "varsayilan_serit": 5,
+   "ham_gecis": 25,
+   "ham_serit": 36,
+   "radyal_gecis": 21,
+   "radyal_serit": 30
+  },
+  "secondary": {
+   "gecis": 18,
+   "serit": 22,
+   "varsayilan_serit": 4,
+   "ham_gecis": 22,
+   "ham_serit": 26,
+   "radyal_gecis": 16,
+   "radyal_serit": 18
+  },
+  "tertiary": {
+   "gecis": 57,
+   "serit": 57,
+   "varsayilan_serit": 27,
+   "ham_gecis": 59,
+   "ham_serit": 59,
+   "radyal_gecis": 28,
+   "radyal_serit": 28
+  }
+ },
+ "ray_gecis": {
+  "rail": 69,
+  "subway": 8
+ },
+ "gecisler": [
+  {
+   "radyal": true,
+   "cos": 0.9,
+   "osm_id": 5204788,
+   "ad": "首都高速湾岸線",
+   "ref": "B",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": true,
+   "lon": 139.79244,
+   "lat": 35.52082,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 20543753,
+   "ad": null,
+   "ref": "6",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.74142,
+   "lat": 35.54064,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.63,
+   "osm_id": 22694126,
+   "ad": "首都高速5号池袋線",
+   "ref": "5",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.64778,
+   "lat": 35.80199,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.98,
+   "osm_id": 26196132,
+   "ad": "第三京浜道路",
+   "ref": "E83;466",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.63451,
+   "lat": 35.60096,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 26968067,
+   "ad": "中央自動車道",
+   "ref": "E20",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.58703,
+   "lat": 35.67434,
+   "siyirma": true
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 26968067,
+   "ad": "中央自動車道",
+   "ref": "E20",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.58256,
+   "lat": 35.67409,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.9,
+   "osm_id": 27865060,
+   "ad": "ガス橋",
+   "ref": "111",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.68099,
+   "lat": 35.56476,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 28017419,
+   "ad": "第一京浜",
+   "ref": "15",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.70831,
+   "lat": 35.53613,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.97,
+   "osm_id": 28211342,
+   "ad": "下本宿通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59389,
+   "lat": 35.68231,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.63,
+   "osm_id": 31853959,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58903,
+   "lat": 35.6927,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.02,
+   "osm_id": 36961812,
+   "ad": "給田喜多見線",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59216,
+   "lat": 35.65133,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.96,
+   "osm_id": 37813563,
+   "ad": "旧甲州街道",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58755,
+   "lat": 35.66448,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.96,
+   "osm_id": 38093215,
+   "ad": "首都高速神奈川1号横羽線",
+   "ref": "K1",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.74312,
+   "lat": 35.54434,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.91,
+   "osm_id": 38608453,
+   "ad": "人見街道",
+   "ref": "14",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59177,
+   "lat": 35.68601,
+   "siyirma": true
+  },
+  {
+   "radyal": false,
+   "cos": 0.43,
+   "osm_id": 44425623,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.7497,
+   "lat": 35.78595,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.63,
+   "osm_id": 44879719,
+   "ad": "新大宮バイパス",
+   "ref": "17",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.64755,
+   "lat": 35.80178,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.96,
+   "osm_id": 45242870,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.5899,
+   "lat": 35.62324,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.82,
+   "osm_id": 45242877,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59188,
+   "lat": 35.62383,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 45664074,
+   "ad": "葛西橋通り",
+   "ref": "10",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.88725,
+   "lat": 35.6656,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.47,
+   "osm_id": 45664137,
+   "ad": "新大橋通り",
+   "ref": "50",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.89039,
+   "lat": 35.68106,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 46876342,
+   "ad": "首都高速湾岸線",
+   "ref": "B",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.87837,
+   "lat": 35.63895,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.14,
+   "osm_id": 47423032,
+   "ad": "東京朝霞線",
+   "ref": "108",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58839,
+   "lat": 35.77802,
+   "siyirma": true
+  },
+  {
+   "radyal": false,
+   "cos": -0.34,
+   "osm_id": 47682032,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.62495,
+   "lat": 35.7728,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.33,
+   "osm_id": 47682032,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.62474,
+   "lat": 35.77244,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.23,
+   "osm_id": 47682032,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.62386,
+   "lat": 35.77122,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.7,
+   "osm_id": 47973161,
+   "ad": "栄三条通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.5878,
+   "lat": 35.77642,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.88,
+   "osm_id": 48045953,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.60366,
+   "lat": 35.77546,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.44,
+   "osm_id": 48045955,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59682,
+   "lat": 35.77666,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.77,
+   "osm_id": 48390571,
+   "ad": "平方東京線",
+   "ref": "102",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.82802,
+   "lat": 35.79407,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.88,
+   "osm_id": 48396608,
+   "ad": "産業道路",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.57034,
+   "lat": 35.76457,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.96,
+   "osm_id": 50282536,
+   "ad": "中央学園通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59211,
+   "lat": 35.64954,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.68,
+   "osm_id": 57019177,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.64041,
+   "lat": 35.79667,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.97,
+   "osm_id": 57699117,
+   "ad": "新座和光線 (NiizaWako line)",
+   "ref": "109",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.6246,
+   "lat": 35.77981,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.51,
+   "osm_id": 57699124,
+   "ad": "新座バイパス",
+   "ref": "254",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.62452,
+   "lat": 35.77956,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.81,
+   "osm_id": 101187696,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.74858,
+   "lat": 35.78613,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 101971032,
+   "ad": "平方東京線",
+   "ref": "102",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.82305,
+   "lat": 35.79522,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.16,
+   "osm_id": 102647308,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75509,
+   "lat": 35.8111,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.52,
+   "osm_id": 102647408,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75269,
+   "lat": 35.80502,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.53,
+   "osm_id": 102647408,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75164,
+   "lat": 35.80559,
+   "siyirma": true
+  },
+  {
+   "radyal": false,
+   "cos": -0.85,
+   "osm_id": 102647408,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75154,
+   "lat": 35.80573,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.51,
+   "osm_id": 102647408,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75109,
+   "lat": 35.80601,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.8,
+   "osm_id": 102647408,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75071,
+   "lat": 35.80627,
+   "siyirma": true
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 114032569,
+   "ad": "第一京浜",
+   "ref": "15",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.70839,
+   "lat": 35.53612,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.75,
+   "osm_id": 116437147,
+   "ad": "大田調布線",
+   "ref": "11",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59171,
+   "lat": 35.63282,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 120878528,
+   "ad": "足立川口線",
+   "ref": "239",
+   "sinif": "secondary",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75909,
+   "lat": 35.81258,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.24,
+   "osm_id": 136039808,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56659,
+   "lat": 35.74769,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.77,
+   "osm_id": 141774841,
+   "ad": "富士街道",
+   "ref": "8",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56948,
+   "lat": 35.73402,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.97,
+   "osm_id": 141780855,
+   "ad": "前沢保谷線",
+   "ref": "234",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56939,
+   "lat": 35.73408,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.23,
+   "osm_id": 141952382,
+   "ad": "かえで通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56655,
+   "lat": 35.74754,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.96,
+   "osm_id": 145237162,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58156,
+   "lat": 35.71409,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.93,
+   "osm_id": 146708643,
+   "ad": "五日市街道",
+   "ref": "7",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59277,
+   "lat": 35.70089,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 148820763,
+   "ad": "葛飾吉川松伏線",
+   "ref": "67",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.85981,
+   "lat": 35.79528,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.53,
+   "osm_id": 152819873,
+   "ad": "桑袋大橋通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.82402,
+   "lat": 35.81329,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.71,
+   "osm_id": 153315871,
+   "ad": "水戸街道",
+   "ref": "6",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": true,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.88297,
+   "lat": 35.76812,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 157035004,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.62808,
+   "lat": 35.78447,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.03,
+   "osm_id": 164157154,
+   "ad": "吉祥寺通り",
+   "ref": "116",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58258,
+   "lat": 35.71358,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.95,
+   "osm_id": 165049691,
+   "ad": "井ノ頭通り",
+   "ref": "7",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59144,
+   "lat": 35.69784,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.3,
+   "osm_id": 166675181,
+   "ad": "東京外環自動車道",
+   "ref": "C3",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.60194,
+   "lat": 35.77082,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.9,
+   "osm_id": 168980161,
+   "ad": "女子大通り",
+   "ref": "113",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59083,
+   "lat": 35.70913,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.55,
+   "osm_id": 184737234,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75619,
+   "lat": 35.79113,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.65,
+   "osm_id": 188161883,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.87749,
+   "lat": 35.79498,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 199088824,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.63567,
+   "lat": 35.7906,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.7,
+   "osm_id": 200808937,
+   "ad": "笹目通り",
+   "ref": "68",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.63821,
+   "lat": 35.79265,
+   "siyirma": true
+  },
+  {
+   "radyal": false,
+   "cos": -0.64,
+   "osm_id": 205725094,
+   "ad": "南平交通公園通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.75035,
+   "lat": 35.80637,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.3,
+   "osm_id": 217819010,
+   "ad": "南平工業団地通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75983,
+   "lat": 35.79644,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.89,
+   "osm_id": 229629233,
+   "ad": "越後山通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.60022,
+   "lat": 35.77342,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.98,
+   "osm_id": 233815172,
+   "ad": "水神橋",
+   "ref": "49",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.80166,
+   "lat": 35.80832,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.15,
+   "osm_id": 239703421,
+   "ad": "東京外環自動車道",
+   "ref": "C3",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.88961,
+   "lat": 35.77526,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.88,
+   "osm_id": 249108961,
+   "ad": "調布経堂停車場線",
+   "ref": "118",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58981,
+   "lat": 35.65868,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.81,
+   "osm_id": 252722108,
+   "ad": "水道道路",
+   "ref": "11",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59313,
+   "lat": 35.62554,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.57,
+   "osm_id": 252722121,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59116,
+   "lat": 35.62371,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.92,
+   "osm_id": 254103872,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.81766,
+   "lat": 35.81036,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.7,
+   "osm_id": 254125378,
+   "ad": "東京鳩ヶ谷線",
+   "ref": "106",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75402,
+   "lat": 35.81103,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 263927510,
+   "ad": "世田谷通り",
+   "ref": "3;11",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59105,
+   "lat": 35.63355,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 271934579,
+   "ad": "東京湾岸道路",
+   "ref": "357",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.87798,
+   "lat": 35.63933,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.87,
+   "osm_id": 307856071,
+   "ad": "吉祥寺通り",
+   "ref": "117",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58871,
+   "lat": 35.6706,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.92,
+   "osm_id": 311918997,
+   "ad": "綾瀬川西通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.823,
+   "lat": 35.81507,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.17,
+   "osm_id": 319649600,
+   "ad": "北野中央通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58246,
+   "lat": 35.67363,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.05,
+   "osm_id": 319649600,
+   "ad": "北野中央通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58397,
+   "lat": 35.67449,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.2,
+   "osm_id": 319679367,
+   "ad": "成城富士見橋通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59217,
+   "lat": 35.64781,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.17,
+   "osm_id": 319679367,
+   "ad": "成城富士見橋通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59218,
+   "lat": 35.64757,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 331022151,
+   "ad": "関越自動車道",
+   "ref": "E17",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.57398,
+   "lat": 35.76728,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.95,
+   "osm_id": 355258480,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.81079,
+   "lat": 35.80834,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -1.0,
+   "osm_id": 378356042,
+   "ad": "中央自動車道",
+   "ref": "E20",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.58486,
+   "lat": 35.6743,
+   "siyirma": true
+  },
+  {
+   "radyal": true,
+   "cos": 0.85,
+   "osm_id": 435970568,
+   "ad": "練馬所沢線",
+   "ref": "24",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56655,
+   "lat": 35.75621,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 438367202,
+   "ad": "首都高速川口線",
+   "ref": "S1",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.75914,
+   "lat": 35.81253,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.8,
+   "osm_id": 438367463,
+   "ad": "首都高速川口線",
+   "ref": "S1",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.75484,
+   "lat": 35.78958,
+   "siyirma": true
+  },
+  {
+   "radyal": false,
+   "cos": 0.43,
+   "osm_id": 438481480,
+   "ad": "首都高速川口線",
+   "ref": "S1",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.75021,
+   "lat": 35.78618,
+   "siyirma": true
+  },
+  {
+   "radyal": true,
+   "cos": 0.57,
+   "osm_id": 501125231,
+   "ad": "笹目通り",
+   "ref": "68",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.61969,
+   "lat": 35.7668,
+   "siyirma": true
+  },
+  {
+   "radyal": true,
+   "cos": 0.71,
+   "osm_id": 564007160,
+   "ad": "大泉学園通り",
+   "ref": "108",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58589,
+   "lat": 35.77547,
+   "siyirma": true
+  },
+  {
+   "radyal": true,
+   "cos": 0.7,
+   "osm_id": 570393447,
+   "ad": "飯田橋石神井新座線",
+   "ref": "25",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56789,
+   "lat": 35.75025,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.24,
+   "osm_id": 593046492,
+   "ad": "東京外環自動車道",
+   "ref": "C3",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.8836,
+   "lat": 35.78276,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.94,
+   "osm_id": 613586863,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.83978,
+   "lat": 35.8005,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.86,
+   "osm_id": 617895493,
+   "ad": "記念体育館通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.82002,
+   "lat": 35.81219,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 635547754,
+   "ad": "第二京浜",
+   "ref": "1",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.69533,
+   "lat": 35.55333,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.91,
+   "osm_id": 648700094,
+   "ad": "中原街道",
+   "ref": "2",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.66642,
+   "lat": 35.58414,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.92,
+   "osm_id": 650069647,
+   "ad": "玉川通り",
+   "ref": "246",
+   "sinif": "trunk",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.62352,
+   "lat": 35.60834,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 650069652,
+   "ad": "厚木街道",
+   "ref": "246",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.61957,
+   "lat": 35.61044,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.87,
+   "osm_id": 657604472,
+   "ad": "岩槻街道",
+   "ref": "122",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.72383,
+   "lat": 35.78942,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 689339204,
+   "ad": "東京朝霞線",
+   "ref": "108",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.60011,
+   "lat": 35.76951,
+   "siyirma": true
+  },
+  {
+   "radyal": false,
+   "cos": -1.0,
+   "osm_id": 689339204,
+   "ad": "東京朝霞線",
+   "ref": "108",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59728,
+   "lat": 35.77134,
+   "siyirma": true
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 690195795,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.76307,
+   "lat": 35.81408,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.23,
+   "osm_id": 693999379,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": true,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.8832,
+   "lat": 35.78292,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.93,
+   "osm_id": 696000891,
+   "ad": "東八道路",
+   "ref": "14",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58638,
+   "lat": 35.68302,
+   "siyirma": true
+  },
+  {
+   "radyal": true,
+   "cos": 0.97,
+   "osm_id": 696000892,
+   "ad": "東八道路",
+   "ref": "14",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58551,
+   "lat": 35.6827,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 696004393,
+   "ad": "東八道路",
+   "ref": "14",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.59143,
+   "lat": 35.68556,
+   "siyirma": true
+  },
+  {
+   "radyal": false,
+   "cos": 0.35,
+   "osm_id": 738808200,
+   "ad": "烏山通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58752,
+   "lat": 35.68197,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.3,
+   "osm_id": 738808200,
+   "ad": "烏山通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58742,
+   "lat": 35.68229,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.28,
+   "osm_id": 738808200,
+   "ad": "烏山通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58728,
+   "lat": 35.68288,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.25,
+   "osm_id": 749955510,
+   "ad": "国道298号",
+   "ref": "298",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.88318,
+   "lat": 35.78322,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.13,
+   "osm_id": 760703199,
+   "ad": "中央通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.56851,
+   "lat": 35.72079,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.98,
+   "osm_id": 770959148,
+   "ad": "中山道",
+   "ref": "17",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.68438,
+   "lat": 35.8001,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.85,
+   "osm_id": 775163541,
+   "ad": "東名高速道路",
+   "ref": "E1",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.59579,
+   "lat": 35.61799,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.86,
+   "osm_id": 819656082,
+   "ad": "多摩川スカイブリッジ",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.76035,
+   "lat": 35.53948,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.84,
+   "osm_id": 863141286,
+   "ad": "保谷街道",
+   "ref": "233",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56657,
+   "lat": 35.74761,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.96,
+   "osm_id": 863349467,
+   "ad": "青梅街道",
+   "ref": "4;5",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56564,
+   "lat": 35.72301,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.84,
+   "osm_id": 865008035,
+   "ad": "甲州街道",
+   "ref": "20",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58837,
+   "lat": 35.66536,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.93,
+   "osm_id": 876569445,
+   "ad": "京葉道路",
+   "ref": "E14;14",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 4,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.91606,
+   "lat": 35.70938,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.41,
+   "osm_id": 890908816,
+   "ad": "草加バイパス",
+   "ref": "4",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.80007,
+   "lat": 35.80664,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.91,
+   "osm_id": 914040655,
+   "ad": "吉場安行東京線",
+   "ref": "103",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.79092,
+   "lat": 35.80591,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 943251254,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.84651,
+   "lat": 35.79706,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.81,
+   "osm_id": 961188426,
+   "ad": "足立川口線",
+   "ref": "239",
+   "sinif": "secondary",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75518,
+   "lat": 35.78973,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.57,
+   "osm_id": 973399171,
+   "ad": "川口草加線",
+   "ref": "104",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75585,
+   "lat": 35.80196,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.77,
+   "osm_id": 997814886,
+   "ad": "仁志町領家町線",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75764,
+   "lat": 35.79223,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 1019676838,
+   "ad": "東京川口線",
+   "ref": "107;239",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.75194,
+   "lat": 35.78617,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.88,
+   "osm_id": 1051741269,
+   "ad": "毛長橋通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.78294,
+   "lat": 35.80714,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.14,
+   "osm_id": 1097146056,
+   "ad": "国道298号",
+   "ref": "298",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": true,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.88977,
+   "lat": 35.77531,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.49,
+   "osm_id": 1114828353,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.88967,
+   "lat": 35.78363,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.34,
+   "osm_id": 1182707457,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.87756,
+   "lat": 35.79484,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.44,
+   "osm_id": 1182718283,
+   "ad": "松戸草加線",
+   "ref": "54",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.88113,
+   "lat": 35.78201,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 1308474793,
+   "ad": "第二産業道路",
+   "ref": "58",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.77093,
+   "lat": 35.81736,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.14,
+   "osm_id": 1308474798,
+   "ad": "松戸草加線",
+   "ref": "54",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.89008,
+   "lat": 35.77654,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.67,
+   "osm_id": 1308474799,
+   "ad": "千葉街道",
+   "ref": "14",
+   "sinif": "trunk",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.90062,
+   "lat": 35.73389,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.31,
+   "osm_id": 1315444912,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": true,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.6015,
+   "lat": 35.77033,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.33,
+   "osm_id": 1348453358,
+   "ad": "東京朝霞線",
+   "ref": "108",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.58888,
+   "lat": 35.77903,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.76,
+   "osm_id": 1424513520,
+   "ad": "首都高速6号三郷線",
+   "ref": "6",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 139.82782,
+   "lat": 35.79401,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.96,
+   "osm_id": 1444118333,
+   "ad": "新青梅街道",
+   "ref": "245",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56804,
+   "lat": 35.73158,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.65,
+   "osm_id": 1444267315,
+   "ad": "練馬所沢線",
+   "ref": "24",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56376,
+   "lat": 35.76027,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 1445665701,
+   "ad": "したみち通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56708,
+   "lat": 35.75552,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.6,
+   "osm_id": 1562750333,
+   "ad": "福泉寺通り",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 139.56671,
+   "lat": 35.75577,
+   "siyirma": false
+  }
+ ],
+ "sinir_cizgi": [
+  [
+   [
+    139.5955,
+    35.7057
+   ],
+   [
+    139.5867,
+    35.6941
+   ],
+   [
+    139.6092,
+    35.6702
+   ],
+   [
+    139.6165,
+    35.6699
+   ],
+   [
+    139.6107,
+    35.6765
+   ],
+   [
+    139.6393,
+    35.6659
+   ],
+   [
+    139.6648,
+    35.678
+   ],
+   [
+    139.6592,
+    35.6867
+   ],
+   [
+    139.6674,
+    35.6936
+   ],
+   [
+    139.661,
+    35.6948
+   ],
+   [
+    139.6579,
+    35.7092
+   ],
+   [
+    139.632,
+    35.7171
+   ],
+   [
+    139.6245,
+    35.7301
+   ],
+   [
+    139.5864,
+    35.7193
+   ],
+   [
+    139.5955,
+    35.7057
+   ]
+  ],
+  [
+   [
+    139.6866,
+    35.6964
+   ],
+   [
+    139.664,
+    35.6766
+   ],
+   [
+    139.6592,
+    35.6867
+   ],
+   [
+    139.6678,
+    35.6914
+   ],
+   [
+    139.661,
+    35.6948
+   ],
+   [
+    139.661,
+    35.7048
+   ],
+   [
+    139.632,
+    35.7171
+   ],
+   [
+    139.6243,
+    35.7295
+   ],
+   [
+    139.6272,
+    35.735
+   ],
+   [
+    139.6438,
+    35.7252
+   ],
+   [
+    139.6749,
+    35.733
+   ],
+   [
+    139.6734,
+    35.7185
+   ],
+   [
+    139.6828,
+    35.71
+   ],
+   [
+    139.6943,
+    35.711
+   ],
+   [
+    139.6866,
+    35.6964
+   ]
+  ],
+  [
+   [
+    139.7372,
+    35.709
+   ],
+   [
+    139.7061,
+    35.7135
+   ],
+   [
+    139.7047,
+    35.7228
+   ],
+   [
+    139.6844,
+    35.7227
+   ],
+   [
+    139.6768,
+    35.7299
+   ],
+   [
+    139.6733,
+    35.7197
+   ],
+   [
+    139.68,
+    35.7111
+   ],
+   [
+    139.6943,
+    35.711
+   ],
+   [
+    139.6835,
+    35.6926
+   ],
+   [
+    139.6874,
+    35.6817
+   ],
+   [
+    139.7022,
+    35.6893
+   ],
+   [
+    139.7163,
+    35.6732
+   ],
+   [
+    139.7318,
+    35.6814
+   ],
+   [
+    139.7313,
+    35.6888
+   ],
+   [
+    139.7451,
+    35.7025
+   ],
+   [
+    139.7372,
+    35.709
+   ]
+  ],
+  [
+   [
+    139.7618,
+    35.7015
+   ],
+   [
+    139.7237,
+    35.71
+   ],
+   [
+    139.7177,
+    35.7174
+   ],
+   [
+    139.7453,
+    35.7359
+   ],
+   [
+    139.7614,
+    35.7324
+   ],
+   [
+    139.7666,
+    35.7086
+   ],
+   [
+    139.7725,
+    35.7081
+   ],
+   [
+    139.7683,
+    35.6995
+   ],
+   [
+    139.7618,
+    35.7015
+   ]
+  ],
+  [
+   [
+    139.7649,
+    35.7175
+   ],
+   [
+    139.7734,
+    35.7018
+   ],
+   [
+    139.7889,
+    35.6948
+   ],
+   [
+    139.8098,
+    35.728
+   ],
+   [
+    139.7915,
+    35.7313
+   ],
+   [
+    139.7795,
+    35.7248
+   ],
+   [
+    139.7623,
+    35.7316
+   ],
+   [
+    139.7649,
+    35.7175
+   ]
+  ],
+  [
+   [
+    139.7993,
+    35.6898
+   ],
+   [
+    139.7905,
+    35.6892
+   ],
+   [
+    139.7889,
+    35.6948
+   ],
+   [
+    139.8203,
+    35.7435
+   ],
+   [
+    139.8428,
+    35.719
+   ],
+   [
+    139.8332,
+    35.7158
+   ],
+   [
+    139.8398,
+    35.7099
+   ],
+   [
+    139.8349,
+    35.7029
+   ],
+   [
+    139.8186,
+    35.7081
+   ],
+   [
+    139.8196,
+    35.6933
+   ],
+   [
+    139.8096,
+    35.6869
+   ],
+   [
+    139.7993,
+    35.6898
+   ]
+  ],
+  [
+   [
+    139.7888,
+    35.6634
+   ],
+   [
+    139.7898,
+    35.6542
+   ],
+   [
+    139.7682,
+    35.6402
+   ],
+   [
+    139.766,
+    35.6555
+   ],
+   [
+    139.7595,
+    35.659
+   ],
+   [
+    139.7633,
+    35.6648
+   ],
+   [
+    139.7588,
+    35.6691
+   ],
+   [
+    139.7712,
+    35.6843
+   ],
+   [
+    139.7679,
+    35.6886
+   ],
+   [
+    139.7827,
+    35.6966
+   ],
+   [
+    139.793,
+    35.686
+   ],
+   [
+    139.7888,
+    35.6634
+   ]
+  ],
+  [
+   [
+    139.7145,
+    35.6339
+   ],
+   [
+    139.7177,
+    35.6416
+   ],
+   [
+    139.675,
+    35.6641
+   ],
+   [
+    139.6866,
+    35.6394
+   ],
+   [
+    139.6794,
+    35.6251
+   ],
+   [
+    139.6616,
+    35.6319
+   ],
+   [
+    139.6664,
+    35.6209
+   ],
+   [
+    139.6633,
+    35.6085
+   ],
+   [
+    139.677,
+    35.6082
+   ],
+   [
+    139.6811,
+    35.6007
+   ],
+   [
+    139.6842,
+    35.6131
+   ],
+   [
+    139.6956,
+    35.6082
+   ],
+   [
+    139.704,
+    35.622
+   ],
+   [
+    139.6962,
+    35.625
+   ],
+   [
+    139.7119,
+    35.6278
+   ],
+   [
+    139.7145,
+    35.6339
+   ]
+  ],
+  [
+   [
+    139.6935,
+    35.6096
+   ],
+   [
+    139.7009,
+    35.6016
+   ],
+   [
+    139.7149,
+    35.5999
+   ],
+   [
+    139.7192,
+    35.592
+   ],
+   [
+    139.7281,
+    35.5945
+   ],
+   [
+    139.7299,
+    35.5873
+   ],
+   [
+    139.748,
+    35.5906
+   ],
+   [
+    139.7554,
+    35.5845
+   ],
+   [
+    139.7629,
+    35.5847
+   ],
+   [
+    139.7623,
+    35.5949
+   ],
+   [
+    139.7799,
+    35.599
+   ],
+   [
+    139.7886,
+    35.5889
+   ],
+   [
+    139.8044,
+    35.5977
+   ],
+   [
+    139.8117,
+    35.5886
+   ],
+   [
+    139.7974,
+    35.581
+   ],
+   [
+    139.8578,
+    35.5308
+   ],
+   [
+    139.8578,
+    35.4817
+   ],
+   [
+    139.7568,
+    35.5446
+   ],
+   [
+    139.7004,
+    35.5381
+   ],
+   [
+    139.7037,
+    35.5526
+   ],
+   [
+    139.6788,
+    35.563
+   ],
+   [
+    139.6687,
+    35.5856
+   ],
+   [
+    139.6528,
+    35.596
+   ],
+   [
+    139.6698,
+    35.5992
+   ],
+   [
+    139.676,
+    35.5917
+   ],
+   [
+    139.6842,
+    35.6131
+   ],
+   [
+    139.6935,
+    35.6096
+   ]
+  ],
+  [
+   [
+    139.6536,
+    35.5973
+   ],
+   [
+    139.6808,
+    35.5948
+   ],
+   [
+    139.6772,
+    35.608
+   ],
+   [
+    139.6673,
+    35.6066
+   ],
+   [
+    139.6627,
+    35.6125
+   ],
+   [
+    139.6664,
+    35.6209
+   ],
+   [
+    139.6616,
+    35.6319
+   ],
+   [
+    139.6794,
+    35.6251
+   ],
+   [
+    139.6866,
+    35.6394
+   ],
+   [
+    139.6728,
+    35.6722
+   ],
+   [
+    139.6377,
+    35.666
+   ],
+   [
+    139.6107,
+    35.6765
+   ],
+   [
+    139.6165,
+    35.6699
+   ],
+   [
+    139.6092,
+    35.6702
+   ],
+   [
+    139.603,
+    35.6807
+   ],
+   [
+    139.5851,
+    35.6828
+   ],
+   [
+    139.592,
+    35.6818
+   ],
+   [
+    139.5851,
+    35.6825
+   ],
+   [
+    139.5879,
+    35.6744
+   ],
+   [
+    139.5824,
+    35.6733
+   ],
+   [
+    139.5887,
+    35.6706
+   ],
+   [
+    139.5932,
+    35.6523
+   ],
+   [
+    139.5843,
+    35.6412
+   ],
+   [
+    139.5942,
+    35.6271
+   ],
+   [
+    139.5903,
+    35.6184
+   ],
+   [
+    139.6183,
+    35.6137
+   ],
+   [
+    139.6555,
+    35.59
+   ],
+   [
+    139.6536,
+    35.5973
+   ]
+  ],
+  [
+   [
+    139.7223,
+    35.6507
+   ],
+   [
+    139.7193,
+    35.6415
+   ],
+   [
+    139.7103,
+    35.6415
+   ],
+   [
+    139.6873,
+    35.6617
+   ],
+   [
+    139.6747,
+    35.6642
+   ],
+   [
+    139.6728,
+    35.6722
+   ],
+   [
+    139.6614,
+    35.6746
+   ],
+   [
+    139.6835,
+    35.6921
+   ],
+   [
+    139.6874,
+    35.6817
+   ],
+   [
+    139.7022,
+    35.6893
+   ],
+   [
+    139.7145,
+    35.6807
+   ],
+   [
+    139.7167,
+    35.6724
+   ],
+   [
+    139.7087,
+    35.6642
+   ],
+   [
+    139.723,
+    35.6564
+   ],
+   [
+    139.7223,
+    35.6507
+   ]
+  ],
+  [
+   [
+    139.7364,
+    35.7305
+   ],
+   [
+    139.7526,
+    35.7352
+   ],
+   [
+    139.7468,
+    35.7399
+   ],
+   [
+    139.7279,
+    35.7451
+   ],
+   [
+    139.724,
+    35.7396
+   ],
+   [
+    139.7105,
+    35.746
+   ],
+   [
+    139.7036,
+    35.7358
+   ],
+   [
+    139.6927,
+    35.7435
+   ],
+   [
+    139.6811,
+    35.7388
+   ],
+   [
+    139.6775,
+    35.7296
+   ],
+   [
+    139.6844,
+    35.7227
+   ],
+   [
+    139.7047,
+    35.7228
+   ],
+   [
+    139.7058,
+    35.7136
+   ],
+   [
+    139.7201,
+    35.7123
+   ],
+   [
+    139.7227,
+    35.725
+   ],
+   [
+    139.7356,
+    35.7249
+   ],
+   [
+    139.7364,
+    35.7305
+   ]
+  ],
+  [
+   [
+    139.7328,
+    35.745
+   ],
+   [
+    139.7602,
+    35.7317
+   ],
+   [
+    139.7707,
+    35.7379
+   ],
+   [
+    139.7496,
+    35.7503
+   ],
+   [
+    139.7578,
+    35.7548
+   ],
+   [
+    139.7482,
+    35.7592
+   ],
+   [
+    139.7597,
+    35.7675
+   ],
+   [
+    139.7363,
+    35.7705
+   ],
+   [
+    139.736,
+    35.7891
+   ],
+   [
+    139.7247,
+    35.7871
+   ],
+   [
+    139.6973,
+    35.7986
+   ],
+   [
+    139.6901,
+    35.7859
+   ],
+   [
+    139.7029,
+    35.7837
+   ],
+   [
+    139.7066,
+    35.7671
+   ],
+   [
+    139.7224,
+    35.7535
+   ],
+   [
+    139.7201,
+    35.742
+   ],
+   [
+    139.7328,
+    35.745
+   ]
+  ],
+  [
+   [
+    139.8054,
+    35.7286
+   ],
+   [
+    139.8141,
+    35.7403
+   ],
+   [
+    139.7927,
+    35.7406
+   ],
+   [
+    139.7888,
+    35.7527
+   ],
+   [
+    139.7496,
+    35.7514
+   ],
+   [
+    139.7706,
+    35.7384
+   ],
+   [
+    139.7615,
+    35.7338
+   ],
+   [
+    139.7658,
+    35.7277
+   ],
+   [
+    139.8054,
+    35.7286
+   ]
+  ],
+  [
+   [
+    139.7062,
+    35.7696
+   ],
+   [
+    139.7222,
+    35.7475
+   ],
+   [
+    139.7102,
+    35.7459
+   ],
+   [
+    139.7036,
+    35.7358
+   ],
+   [
+    139.6927,
+    35.7435
+   ],
+   [
+    139.6803,
+    35.7386
+   ],
+   [
+    139.681,
+    35.7439
+   ],
+   [
+    139.6723,
+    35.7445
+   ],
+   [
+    139.6689,
+    35.7673
+   ],
+   [
+    139.6348,
+    35.7687
+   ],
+   [
+    139.6245,
+    35.7799
+   ],
+   [
+    139.6403,
+    35.798
+   ],
+   [
+    139.6914,
+    35.8008
+   ],
+   [
+    139.6953,
+    35.7977
+   ],
+   [
+    139.6895,
+    35.7868
+   ],
+   [
+    139.7024,
+    35.7843
+   ],
+   [
+    139.7062,
+    35.7696
+   ]
+  ],
+  [
+   [
+    139.6803,
+    35.7386
+   ],
+   [
+    139.678,
+    35.7306
+   ],
+   [
+    139.6713,
+    35.7337
+   ],
+   [
+    139.6597,
+    35.7257
+   ],
+   [
+    139.6396,
+    35.7262
+   ],
+   [
+    139.6272,
+    35.735
+   ],
+   [
+    139.5868,
+    35.7196
+   ],
+   [
+    139.5867,
+    35.7117
+   ],
+   [
+    139.5654,
+    35.7215
+   ],
+   [
+    139.5694,
+    35.7512
+   ],
+   [
+    139.5629,
+    35.7615
+   ],
+   [
+    139.5888,
+    35.7788
+   ],
+   [
+    139.6028,
+    35.7756
+   ],
+   [
+    139.5987,
+    35.769
+   ],
+   [
+    139.6232,
+    35.7667
+   ],
+   [
+    139.6245,
+    35.7799
+   ],
+   [
+    139.6348,
+    35.7687
+   ],
+   [
+    139.6689,
+    35.7673
+   ],
+   [
+    139.6723,
+    35.7445
+   ],
+   [
+    139.681,
+    35.7439
+   ],
+   [
+    139.6803,
+    35.7386
+   ]
+  ],
+  [
+   [
+    139.8134,
+    35.7594
+   ],
+   [
+    139.8203,
+    35.7435
+   ],
+   [
+    139.8023,
+    35.7387
+   ],
+   [
+    139.7911,
+    35.7417
+   ],
+   [
+    139.7888,
+    35.7527
+   ],
+   [
+    139.7487,
+    35.7574
+   ],
+   [
+    139.7585,
+    35.7691
+   ],
+   [
+    139.7357,
+    35.7724
+   ],
+   [
+    139.738,
+    35.7802
+   ],
+   [
+    139.76,
+    35.7948
+   ],
+   [
+    139.7508,
+    35.8104
+   ],
+   [
+    139.7698,
+    35.8174
+   ],
+   [
+    139.7808,
+    35.8072
+   ],
+   [
+    139.7946,
+    35.8052
+   ],
+   [
+    139.8213,
+    35.815
+   ],
+   [
+    139.8222,
+    35.7959
+   ],
+   [
+    139.8439,
+    35.7995
+   ],
+   [
+    139.8582,
+    35.7661
+   ],
+   [
+    139.8454,
+    35.7693
+   ],
+   [
+    139.8295,
+    35.7576
+   ],
+   [
+    139.8242,
+    35.7619
+   ],
+   [
+    139.8229,
+    35.7556
+   ],
+   [
+    139.8134,
+    35.7594
+   ]
+  ],
+  [
+   [
+    139.7231,
+    35.6474
+   ],
+   [
+    139.7174,
+    35.6351
+   ],
+   [
+    139.7262,
+    35.6349
+   ],
+   [
+    139.7353,
+    35.623
+   ],
+   [
+    139.7594,
+    35.6278
+   ],
+   [
+    139.7712,
+    35.6235
+   ],
+   [
+    139.7829,
+    35.6305
+   ],
+   [
+    139.7682,
+    35.6402
+   ],
+   [
+    139.766,
+    35.6555
+   ],
+   [
+    139.7595,
+    35.659
+   ],
+   [
+    139.7624,
+    35.6668
+   ],
+   [
+    139.7431,
+    35.6714
+   ],
+   [
+    139.73,
+    35.6825
+   ],
+   [
+    139.7198,
+    35.6792
+   ],
+   [
+    139.7087,
+    35.6642
+   ],
+   [
+    139.723,
+    35.6564
+   ],
+   [
+    139.7231,
+    35.6474
+   ]
+  ],
+  [
+   [
+    139.8155,
+    35.751
+   ],
+   [
+    139.8135,
+    35.7595
+   ],
+   [
+    139.8229,
+    35.7556
+   ],
+   [
+    139.8242,
+    35.7619
+   ],
+   [
+    139.8295,
+    35.7576
+   ],
+   [
+    139.8454,
+    35.7693
+   ],
+   [
+    139.8582,
+    35.7661
+   ],
+   [
+    139.8453,
+    35.7878
+   ],
+   [
+    139.8466,
+    35.7962
+   ],
+   [
+    139.8561,
+    35.7908
+   ],
+   [
+    139.8739,
+    35.7971
+   ],
+   [
+    139.8727,
+    35.7822
+   ],
+   [
+    139.8943,
+    35.7816
+   ],
+   [
+    139.8798,
+    35.7697
+   ],
+   [
+    139.8897,
+    35.7512
+   ],
+   [
+    139.8807,
+    35.7497
+   ],
+   [
+    139.8849,
+    35.7455
+   ],
+   [
+    139.8728,
+    35.7374
+   ],
+   [
+    139.8678,
+    35.7121
+   ],
+   [
+    139.851,
+    35.7109
+   ],
+   [
+    139.8155,
+    35.751
+   ]
+  ],
+  [
+   [
+    139.7681,
+    35.7029
+   ],
+   [
+    139.7733,
+    35.705
+   ],
+   [
+    139.7828,
+    35.6947
+   ],
+   [
+    139.7679,
+    35.6886
+   ],
+   [
+    139.7709,
+    35.6838
+   ],
+   [
+    139.7586,
+    35.6686
+   ],
+   [
+    139.7431,
+    35.6714
+   ],
+   [
+    139.7318,
+    35.6814
+   ],
+   [
+    139.7313,
+    35.6888
+   ],
+   [
+    139.7444,
+    35.7025
+   ],
+   [
+    139.7681,
+    35.7029
+   ]
+  ],
+  [
+   [
+    139.8428,
+    35.719
+   ],
+   [
+    139.851,
+    35.7109
+   ],
+   [
+    139.8678,
+    35.7121
+   ],
+   [
+    139.8728,
+    35.7374
+   ],
+   [
+    139.8849,
+    35.7455
+   ],
+   [
+    139.8807,
+    35.7497
+   ],
+   [
+    139.8897,
+    35.7512
+   ],
+   [
+    139.9007,
+    35.7414
+   ],
+   [
+    139.898,
+    35.7243
+   ],
+   [
+    139.9189,
+    35.6989
+   ],
+   [
+    139.9072,
+    35.6844
+   ],
+   [
+    139.8864,
+    35.6786
+   ],
+   [
+    139.8869,
+    35.6537
+   ],
+   [
+    139.8697,
+    35.633
+   ],
+   [
+    139.8578,
+    35.6018
+   ],
+   [
+    139.8578,
+    35.5308
+   ],
+   [
+    139.7974,
+    35.581
+   ],
+   [
+    139.8348,
+    35.6011
+   ],
+   [
+    139.8425,
+    35.5915
+   ],
+   [
+    139.848,
+    35.6937
+   ],
+   [
+    139.8345,
+    35.7042
+   ],
+   [
+    139.8398,
+    35.7101
+   ],
+   [
+    139.8331,
+    35.7156
+   ],
+   [
+    139.8428,
+    35.719
+   ]
+  ],
+  [
+   [
+    139.7888,
+    35.6634
+   ],
+   [
+    139.7898,
+    35.6542
+   ],
+   [
+    139.7682,
+    35.6402
+   ],
+   [
+    139.7829,
+    35.6305
+   ],
+   [
+    139.7667,
+    35.6166
+   ],
+   [
+    139.7845,
+    35.5913
+   ],
+   [
+    139.8044,
+    35.5977
+   ],
+   [
+    139.8117,
+    35.5886
+   ],
+   [
+    139.8348,
+    35.6011
+   ],
+   [
+    139.8425,
+    35.5915
+   ],
+   [
+    139.8465,
+    35.697
+   ],
+   [
+    139.8186,
+    35.7081
+   ],
+   [
+    139.8196,
+    35.6933
+   ],
+   [
+    139.8096,
+    35.6869
+   ],
+   [
+    139.7905,
+    35.6892
+   ],
+   [
+    139.7888,
+    35.6634
+   ]
+  ],
+  [
+   [
+    139.7145,
+    35.6339
+   ],
+   [
+    139.719,
+    35.6416
+   ],
+   [
+    139.7174,
+    35.6351
+   ],
+   [
+    139.7262,
+    35.6349
+   ],
+   [
+    139.7353,
+    35.623
+   ],
+   [
+    139.7688,
+    35.6265
+   ],
+   [
+    139.7736,
+    35.6204
+   ],
+   [
+    139.7667,
+    35.6166
+   ],
+   [
+    139.7799,
+    35.599
+   ],
+   [
+    139.7623,
+    35.5949
+   ],
+   [
+    139.7629,
+    35.5847
+   ],
+   [
+    139.7554,
+    35.5845
+   ],
+   [
+    139.748,
+    35.5906
+   ],
+   [
+    139.7299,
+    35.5873
+   ],
+   [
+    139.7281,
+    35.5945
+   ],
+   [
+    139.7192,
+    35.592
+   ],
+   [
+    139.7149,
+    35.5999
+   ],
+   [
+    139.7009,
+    35.6016
+   ],
+   [
+    139.6957,
+    35.6133
+   ],
+   [
+    139.704,
+    35.622
+   ],
+   [
+    139.6962,
+    35.625
+   ],
+   [
+    139.7119,
+    35.6278
+   ],
+   [
+    139.7145,
+    35.6339
+   ]
+  ]
+ ],
+ "sure_sn": 7.3
+}

@@ -1,0 +1,157 @@
+{{Short description|1960s Soviet rocket}}
+{{Use dmy dates|date=December 2025}}
+{{Infobox Rocket
+|name = Vostok-K (8K72K)
+|image = Vostok 8K72K.svg
+|caption = Vostok-K rocket
+|upright = 0.4
+|function = [[Small-lift launch vehicle]]
+|manufacturer = [[OKB-1]]
+|country-origin = [[Soviet Union]]
+|height = {{cvt|30.84|m}}
+|diameter = {{cvt|2.99|m}}
+|mass = {{cvt|281375|kg}}
+|stages = 3
+|capacities = {{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |kilos    = {{cvt|4730|kg}}
+  }}
+|family = [[R-7 (rocket family)|R-7]]
+|derivatives = [[Vostok-2 (rocket)|Vostok-2]]
+|status = Retired
+|sites = [[Baikonur Cosmodrome|Baikonur]], [[Gagarin's Start|Site 1/5]]
+|launches = 13
+|success = 11
+|fail = 2
+|first = 22 December 1960
+|last = 10 July 1964
+|payloads = [[Vostok spacecraft|Vostok]]
+|stagedata = {{Infobox rocket/stage
+  | type          = booster
+  | diff          = First stage
+  | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.}}
+  | number        = 4
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-107]]-8D74-1959
+  | thrust        = {{cvt|970.86|kN}}
+  | total         = {{cvt|{{#expr:970.86*4}}|kN}}
+  | SI            = <!-- {{cvt|257|isp}} -->
+  | burntime      = 118 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Second
+  | type          = stage
+  | diff          = core
+  | name          = Block A
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-108]]-8D75-1959
+  | thrust        = {{cvt|912|kN}}
+  | SI            = <!-- {{cvt|248|isp}} -->
+  | burntime      = 301 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+  {{Infobox Rocket/Stage
+  | stageno       = Third
+  | type          = stage
+  | name          = 
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-0109]]
+  | thrust        = {{cvt|54.5|kN}}
+  | SI            = <!-- {{cvt|330|isp}} -->
+  | burntime      = 365 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+}}
+
+The '''Vostok-K''' ({{langx|ru|Восток}} meaning ''"East"''), [[GRAU index]] '''8K72K''' was an [[expendable launch system|expendable]] [[launch vehicle|carrier rocket]] used by the [[Soviet Union]] for thirteen launches between 1960 and 1964, six of which were [[human spaceflight|crewed]].<ref name=":0">{{Cite web |title=Vostok-K (8K72K) |url=https://space.skyrocket.de/doc_lau_det/vostok-k.htm |access-date=22 October 2023 |website=Gunter's Space Page |language=en}}</ref> It incorporated several modifications to the core and strap-ons to man-rate them and the Blok E stage also had the improved RD-0109 engine to correct some deficiences in the RD-0105 used on earlier 8K78s.<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/soyuz.htm|title=Soyuz|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=15 April 2009|url-status=dead|archive-url=https://web.archive.org/web/20100107163113/http://astronautix.com/lvs/soyuz.htm|archive-date=7 January 2010}}</ref> It was a member of the [[Vostok (rocket family)|Vostok]] family of rockets.
+
+The Vostok-K made its maiden flight on 22 December 1960, three weeks after the retirement of the Vostok-L. The third stage engine failed 425 seconds after launch, and the payload, a [[Korabl-Sputnik]] spacecraft, failed to reach orbit. The spacecraft was recovered after landing, and the two [[dog]]s aboard the spacecraft survived the flight.
+
+On 12 April 1961, a Vostok-K rocket was used to launch [[Vostok 1]], the first [[human spaceflight]], making [[Yuri Gagarin]] the first human to fly in space. All six crewed missions of the [[Vostok programme]] were launched using Vostok-K rockets.<ref name=":0" /> The first two [[Zenit (satellite)|Zenit]] reconnaissance satellites were also launched with the Vostok-K, but it was soon replaced in that capacity with the uprated [[Vostok-2 (rocket)|Vostok-2]] booster. After the conclusion of the Vostok program, there were two remaining 8K72Ks left; these were used to launch four Elektron scientific satellites on 30 January and 10 July 1964. There had been plans for additional Vostok missions after Vostok 6; had these flown, they would have used a booster based on the newer 8K74 core.<ref name="JSR">{{cite web|url=http://planet4589.org/space/lvdb/launch/R-7|title=R-7|work=Orbital and Suborbital Launch Database|first=Jonathan|last=McDowell|publisher=Jonathan's Space Page|access-date=15 April 2009|archive-date=22 June 2008|archive-url=https://web.archive.org/web/20080622173042/http://www.planet4589.org/space/lvdb/launch/R-7|url-status=dead}}</ref><ref name=":0" />
+
+== Launches ==
+Vostok-K was used for thirteen launches between 1960 and 1964, from [[Gagarin's Start|Baikonur LC-1/5]].<ref name=":0" />
+{| class="wikitable sortable"
+|+Vostok-K (8K72K) launches
+!Date
+!Serial No.
+!Payload
+!Result
+|-
+|22 December 1960
+|L1-13A
+|Korabl-Sputnik
+|{{Failure}}
+|-
+|9 March 1961
+|E103-14
+|[[Korabl-Sputnik 4]]
+|{{Success}}
+|-
+|25 March 1961
+|E103-15
+|[[Korabl-Sputnik 5]]
+|{{Success}}
+|-
+|12 April 1961
+|E103-16
+|[[Vostok 1]]
+|{{Success}}
+|-
+|6 August 1961
+|E103-17
+|[[Vostok 2]]
+|{{Success}}
+|-
+|11 December 1961
+|E103-21
+|[[Zenit (satellite)|Kosmos]]
+|{{Failure}}
+|-
+|26 April 1962
+|E103-20
+|[[Kosmos 4]]
+|{{Success}}
+|-
+|11 August 1962
+|E103-23
+|[[Vostok 3 and 4|Vostok 3]]
+|{{Success}}
+|-
+|12 August 1962
+|E103-22
+|[[Vostok 4]]
+|{{Success}}
+|-
+|14 June 1963
+|E103-24
+|[[Vostok 5]]
+|{{Success}}
+|-
+|16 June 1963
+|E103-25
+|[[Vostok 6]]
+|{{Success}}
+|-
+|30 January 1964
+|G103-18
+|[[Elektron 1]] / Elektron 2
+|{{Success}}
+|-
+|10 July 1964
+|G103-19
+|Elektron 3 / Elektron 4
+|{{Success}}
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+{{R-7 rockets}}
+
+[[Category:Vostok programme]]
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:R-7 (rocket family)]]

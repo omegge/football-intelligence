@@ -1,0 +1,156 @@
+{{Short description|Expendable carrier rocket}}
+<!-- {{Launching/Zenit |type=rocket}}
+Restore the above when the next Zenit to launch will be another 3SLB
+-->{{Infobox Rocket
+|name    =  Zenit-3SLB/3M
+|image   =  Zenit-3SLБ.jpg
+|caption =  Zenit-3SLB
+|function       = [[Carrier rocket]]
+|manufacturer   = [[Yuzhmash]]
+|country-origin =  {{UKR}}
+|height       =  {{convert|59.6|m}}
+|diameter     =  {{convert|3.9|m}}
+|mass         =  {{convert|471000|kg}}
+|stages       =  Three
+|capacities = 
+  {{Infobox Rocket/Payload
+  |location = [[Geosynchronous transfer orbit|GTO]]
+  |kilos    =  {{convert|3750|kg}}
+  }} 
+|family      = [[Zenit (rocket family)|Zenit]]
+|comparable  = [[Zenit-3SLBF]]
+|status   =  Retired
+|sites    = [[Baikonur Cosmodrome|Baikonur]] [[Baikonur Cosmodrome Site 45|Site 45/1]]
+|launches =  6
+|success  =  6
+|first    =  28 April 2008 ([[AMOS-3]])
+|last     =  31 August 2013 ([[AMOS-4]])
+|stagedata    =  <!--insert one of the following templates for each stage:-->
+  {{Infobox rocket/stage
+  |type       =  stage
+  |diff       =  <!--variant of rocket this is used on, optional-->
+  |stageno    =  First
+  |name       =  Zenit-2SB First stage<ref name="Roscosmos-Zenit-2SB">{{cite web|title=Zenit-2SB|url=http://www.federalspace.ru/475/|website=Roscosmos|access-date=7 April 2016|language=ru|archive-date=14 April 2016|archive-url=https://web.archive.org/web/20160414074753/http://www.federalspace.ru/475/|url-status=dead}}</ref>
+  |number     =  <!--number of boosters, required if type = booster-->
+  |length     =  {{convert|32.9|m|ft|abbr=on}}
+  |diameter   =  {{convert|3.9|m|ft|abbr=on}}
+  |width      =  <!--width of a single booster/stage if not axisymmetric, use {{convert|WIDTH|m|abbr=on}}, optional-->
+  |empty      =  {{convert|27564|kg|lb|abbr=on}}
+  |gross      =  {{convert|354350|kg|lb|abbr=on}}
+  |propmass   =  '''RG-1:''' {{convert|90219|kg|lb|abbr=on}}<br/>'''LOX: '''{{convert|236567|kg|lb|abbr=on}}
+  |engines    = [[RD-171]]<!--number and type of engines used on each individual booster/stage, required-->
+  |solid      =  <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+  |thrust     =  '''Sea Level:''' {{convert|7257|kN|lbf|abbr=on}}<br/>'''Vacuum:''' {{convert|7908|kN|lbf|abbr=on}}
+  |total      =  <!--total thrust for all boosters in kN, use {{convert|THRUST|kN|abbr=on}}, optional-->
+  |SI         =  '''Sea Level:''' {{convert|309.5|isp|abbr=on}}<br/>'''Vacuum:''' {{convert|337.2|isp|abbr=on}}
+  |burntime   =  140-150 seconds
+  |fuel       = [[LOX]]/[[RG-1 (propellant)|RG-1]]
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |diff       =  <!--variant of rocket this is used on, optional-->
+  |stageno    =  Second
+  |name       =  Zenit-2SB Second stage<ref name="Roscosmos-Zenit-2SB"/>
+  |number     =  <!--number of boosters, required if type = booster-->
+  |length     =  {{convert|10.4|m|ft|abbr=on}}
+  |diameter   =  {{convert|3.9|m|ft|abbr=on}}
+  |width      =  <!--width of a single booster/stage if not axisymmetric, use {{convert|WIDTH|m|abbr=on}}, optional-->
+  |empty      =  {{convert|8307|kg|lb|abbr=on}}
+  |gross      =  {{convert|90794|kg|lb|abbr=on}}
+  |propmass   =  '''RG-1:''' {{convert|23056|kg|lb|abbr=on}}<br/>'''LOX: '''{{convert|59431|kg|lb|abbr=on}}
+  |engines    =  1 [[RD-120]]<br/>1 [[RD-8]]<!--number and type of engines used on each individual booster/stage, required-->
+  |solid      =  <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+  |thrust     =  '''RD-120:''' {{convert|912|kN}}<br/>'''RD-8:''' {{convert|79.4|kN}}
+  |total      =  <!--total thrust for all boosters in kN, use {{convert|THRUST|kN|abbr=on}}, optional-->
+  |SI         =  '''Vacuum:'''<br/>'''RD-120:''' {{convert|350|isp|abbr=on}}<br/>'''RD-8:''' {{convert|342.8|isp|abbr=on}}
+  |burntime   =  360-370 seconds
+  |fuel       = [[LOX]]/[[RG-1 (propellant)|RG-1]]
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |diff       =  <!--variant of rocket this is used on, optional-->
+  |stageno    =  Third
+  |name       = [[Blok D|Blok DM-SLB]]
+  |engines    =  1 [[RD-58M]]
+  |thrust     =  {{convert|84.9|kN}}
+  |SI         =  352 sec
+  |burntime   =  650 seconds
+  |fuel       = [[LOX]]/[[RG-1 (propellant)|RG-1]]
+  }}
+}}
+
+The '''Zenit 3SLB''' or '''Zenit-3M''' was a [[Ukraine|Ukrainian]] [[expendable launch system|expendable]] [[carrier rocket]] derived from the [[Zenit-2M|Zenit-2SB]]. It was a member of the [[Zenit (rocket family)|Zenit]] family of rockets, which were designed by the [[Yuzhnoye Design Office]].
+
+==History==
+Produced at [[Yuzhmash]], the rocket was a modified version of the [[Zenit-3SL]], designed to be launched from a conventional launch pad rather than the [[Sea Launch]] [[Ocean Odyssey]] platform. Most of components of the rocket were produced in Russia. The Ukrainian space industry was highly integrated with that of Russia due to its Soviet heritage, but that cooperation was interrupted by the [[Russo-Ukrainian War]] beginning in 2014, which effectively led to a hiatus in the Zenit program.<ref>{{Cite web |last=Bodner |first=Matthew |date=June 6, 2016 |title=How Crimea's annexation hurt Ukraine's space program |url=https://spacenews.com/from-the-archives-how-crimeas-annexation-hurt-ukraines-space-program/ |access-date=2024-04-02 |website=SpaceNews |language=en-US}}</ref> The subsequent [[Russian invasion of Ukraine]] in 2022 saw damage to its manufacturing facilities due to Russian missile strikes, and what survived those strikes pivoted to producing military weapons.<ref>{{Cite web |last=Pultarova |first=Tereza |date=2023-08-27 |title=Lost partnerships destroying Ukraine's space sector faster than Russian missiles, former space chief says |url=https://www.space.com/ukraine-space-sector-threatened-lost-partnerships |access-date=2024-04-02 |website=Space.com |language=en}}</ref>
+
+Launches of Zenit-3SLB rockets were conducted from [[Baikonur Cosmodrome Site 45|Site 45/1]] at the [[Baikonur Cosmodrome]]. Commercial launches were conducted by [[Land Launch]], and used the designation 3SLB, whilst launches conducted by Federal Space Agency [[Roskosmos]] or the [[Russian Space Forces]] were planned to use the designation 3M.
+
+It consisted of a Zenit 2SB (Zenit-2M) core vehicle, with a [[Block D|Block DM-SLB]] upper stage by [[RKK Energia|RSC Energia]] (Russia). The rocket's fairing was developed by [[Lavochkin]] (Khimki, Moscow, Russia).
+
+The launch services were provided by "Land Launch", a subsidiary of Sea Launch, and Space International Services, a Russian/Ukrainian joint venture.
+
+The first launch of a Zenit-3SLB occurred on 28 April 2008, carrying the [[Israel]]i [[AMOS-3]] satellite. This was also the first commercial Zenit launch from Baikonur since a failed [[Globalstar]] launch in 1998, and the first launch to be conducted by the Land Launch consortium.
+
+==Launches==
+{{Main|List of Zenit launches}}
+{| class="wikitable sortable" border="1"
+|-
+! Flight No.
+! Date and time([[UTC]])
+! Payload
+! Orbit
+! Outcome
+|-
+! 1
+| April 28, 2008
+| [[AMOS-3]]
+| GEO
+| {{Success}}<ref>{{Cite web|url=https://space.skyrocket.de/doc_sdat/amos-3.htm|title=AMOS 3 (AMOS 60)|website=space.skyrocket.de|access-date=2020-03-16}}</ref>
+|-
+! 2
+| February 26, 2009
+| [[Telstar 11N]]
+| GTO
+| {{Success}}<ref>{{Cite web|url=https://space.skyrocket.de/doc_sdat/telstar-11n.htm|title=Telstar 11N|website=space.skyrocket.de|access-date=2020-03-16}}</ref>
+|-
+! 3
+| June 21, 2009
+| [[MEASAT-3a]]
+| GTO
+| {{Success}}<ref>{{Cite web|url=https://www.nasaspaceflight.com/2009/06/zenit-3slb-launches-repaired-measat-3a-into-orbit/|title=Zenit-3SLB launches repaired MEASAT-3a into orbit|last=Bergin|first=Chris|date=2009-06-21|website=NASASpaceFlight.com|language=en-US|access-date=2020-03-16}}</ref>
+|-
+! 4
+| November 30, 2009
+| [[Intelsat 15]]
+| GTO
+| {{Success}}<ref>{{cite web |url=http://spaceflightnow.com/news/n0911/30landlaunch/ |title=Zenit rocket launches with communications satellite |publisher=Spaceflight Now |date=November 30, 2009}}</ref>
+|-
+! 5
+| October 5, 2011
+| [[Intelsat 18]]
+| GTO
+| {{Success}}
+|-
+! 6
+| August 31, 2013
+| [[AMOS-4]]
+| GTO
+| {{Success}}
+|-
+| colspan="5" style="text-align: left;"|'''References:'''<ref>{{cite web|url=http://space.skyrocket.de/doc_lau_fam/zenit.htm|title=Zenit family|first=Gunter|last=Krebs|publisher=Gunter's Space Page|access-date=2009-04-15}}</ref>
+|}
+
+==References==
+{{refbegin}}
+*{{cite web|url=http://www.astronautix.com/lvs/zenit.htm|archive-url=https://web.archive.org/web/20030828154920/http://astronautix.com/lvs/zenit.htm|url-status=dead|archive-date=August 28, 2003|title=Zenit|first=Mark|last=Wade|publisher=[[Encyclopedia Astronautica]]|access-date=2009-04-15}}{{refend}}
+{{reflist}}
+
+{{Ukrainian launch vehicles|state=expanded}}
+{{expendable launch systems}}
+
+[[Category:Zenit (rocket family)]]
+[[Category:Vehicles introduced in 2008]]
+
+
+{{rocket-stub}}

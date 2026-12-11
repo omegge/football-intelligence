@@ -1,0 +1,514 @@
+{
+ "kimlik": "u1_tam_tr",
+ "ozet": {
+  "GEÇTİ": 69,
+  "UYARI": 15,
+  "KALDI": 0
+ },
+ "kontroller": [
+  {
+   "alan": "bilim",
+   "kontrol": "kanca:gorunur_alan_kat",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 4 / model 4.0 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "kurallar:mesafe_km.simdi",
+   "durum": "GEÇTİ",
+   "detay": "ölçülen değer 384400 (NASA)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gokyuzu:acisal_cap_derece.ay_yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 1.036 / model 1.036 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gokyuzu:acisal_cap_derece.gunes",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 0.533 / model 0.533 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gokyuzu:dolunay_aydinlatma_luks",
+   "durum": "GEÇTİ",
+   "detay": "değer modelden okunuyor: [0.2, 0.4] (sınıf OLCEKLEME)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gokyuzu:yorunge_hizi_kms.yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 1.449 / model 1.449 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "aydan_bakis:dunya_acisal_cap_aydan_derece.simdi",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 1.9 / model 1.9 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "aydan_bakis:dunya_acisal_cap_aydan_derece.yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 3.8 / model 3.8 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gelgit_fizik:gelgit_kuvveti_kat",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 8 / model 8.0 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gelgit:teorik_gelgit_m.simdi",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 0.535 / model 0.535 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gelgit:teorik_gelgit_m.yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 4.281 / model 4.281 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "kiyilar:gelgit_kuvveti_kat",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 8 / model 8.0 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "bahar_olu:gunes_ay_gelgit_orani.simdi",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 0.459 / model 0.459 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "bahar_olu:gunes_ay_gelgit_orani.yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 0.0574 / model 0.0574 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "ay_suresi:yildiz_ayi_gun.yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 9.65 / model 9.65 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "ay_suresi:nbody_simdi.donem_ort_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 27.3 / model 27.30318023327894 (fark %0.01, sınıf SAYISAL)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "ay_suresi:nbody_yeni.donem_ort_gun",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 9.65 / model 9.64857422369776 (fark %0.01, sınıf SAYISAL)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "ay_suresi:sinodik_ay_gun.yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 9.91 / model 9.91 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gun_ritmi:ay_dogus_gecikmesi_dk.simdi",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 50.5 / model 50.5 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gun_ritmi:ay_dogus_gecikmesi_dk.yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 161.6 / model 161.6 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gun_ritmi:gelgit_araligi_saat.simdi",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 12.421 / model 12.421 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "gun_ritmi:gelgit_araligi_saat.yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 13.347 / model 13.347 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "tutulma:tam_tutulma.genislik_km_yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 1749 / model 1749 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "tutulma:tam_tutulma.sure_dk_yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 31.1 / model 31.1 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "ay_tutulmasi:ay_tutulmasi_tamlik_dk.yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 88.6 / model 88.6 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "ay_tutulmasi:ay_tutulmasi_tamlik_dk.simdi",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 100.8 / model 100.8 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "fren:gelgit_torku_kat",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 64 / model 64 (fark %0.00, sınıf OLCEKLEME)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "fren:gun_uzama_ms_yuzyil",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 147 / model 147 (fark %0.00, sınıf OLCEKLEME)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "fren:ay_uzaklasma_m_yil",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 1.72 / model 1.72 (fark %0.00, sınıf OLCEKLEME)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "lazer:lazer_gidis_donus_sn.simdi",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 2.51 / model 2.51 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "lazer:lazer_gidis_donus_sn.yeni",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 1.228 / model 1.228 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "guvenlik:roche_km.akiskan",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 18365 / model 18365 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "guvenlik:nbody_yeni.r_min_km",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 191763 / model 191762.6404727784 (fark %0.00, sınıf SAYISAL)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "guvenlik:nbody_yeni.r_max_km",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 192572 / model 192572.1971205773 (fark %0.00, sınıf SAYISAL)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "kapanis:gorunur_alan_kat",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 4 / model 4.0 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "bilim",
+   "kontrol": "kapanis:gelgit_kuvveti_kat",
+   "durum": "GEÇTİ",
+   "detay": "senaryo 8 / model 8.0 (fark %0.00, sınıf ANALITIK)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kanca",
+   "durum": "GEÇTİ",
+   "detay": "0.000; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar kanca",
+   "durum": "UYARI",
+   "detay": "altyazı ['4'] / duyulan []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kurallar",
+   "durum": "GEÇTİ",
+   "detay": "0.027; düşük güvenli: ['onu', 'şeyi']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar kurallar",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['384400'] / duyulan ['384']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) gokyuzu",
+   "durum": "GEÇTİ",
+   "detay": "0.061; düşük güvenli: ['Gök', 'da', 'onda', 'bir', 'bir']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar gokyuzu",
+   "durum": "UYARI",
+   "detay": "altyazı ['4', '05', '1', '4', '005', '01', '02', '04', '1', '15'] / duyulan []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) aydan_bakis",
+   "durum": "GEÇTİ",
+   "detay": "0.048; düşük güvenli: ['Ay,', '2']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar aydan_bakis",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['2', '4', '4'] / duyulan ['2', '4', '4', '2']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) gelgit_fizik",
+   "durum": "GEÇTİ",
+   "detay": "0.058; düşük güvenli: ['Ay,', 'Yani', 'en']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar gelgit_fizik",
+   "durum": "UYARI",
+   "detay": "altyazı ['8'] / duyulan []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) gelgit",
+   "durum": "GEÇTİ",
+   "detay": "0.051; düşük güvenli: ['giti']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar gelgit",
+   "durum": "UYARI",
+   "detay": "altyazı ['05', '43'] / duyulan []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kiyilar",
+   "durum": "GEÇTİ",
+   "detay": "0.016; düşük güvenli: ['Ama', 'FAMDI', '8']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar kiyilar",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['16', '8'] / duyulan ['16', '10', '8']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) bahar_olu",
+   "durum": "GEÇTİ",
+   "detay": "0.071; düşük güvenli: ['İşte', 'de', 'Bu', 'ama', 'in']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar bahar_olu",
+   "durum": "UYARI",
+   "detay": "altyazı ['8', '46', '6'] / duyulan []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) ay_suresi",
+   "durum": "GEÇTİ",
+   "detay": "0.033; düşük güvenli: ['üç', 'Bir']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar ay_suresi",
+   "durum": "UYARI",
+   "detay": "altyazı ['273', '965', '2730', '965', '99'] / duyulan ['27', '9', '65', '27', '30', '50', '9', '65', '9', '9']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) gun_ritmi",
+   "durum": "GEÇTİ",
+   "detay": "0.050; düşük güvenli: []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar gun_ritmi",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['50', '2', '40', '12', '25', '13', '20'] / duyulan ['50', '3', '2', '40', '12', '25', '13', '20']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) tutulma",
+   "durum": "GEÇTİ",
+   "detay": "0.041; düşük güvenli: ['O', 'Ayın', 'eik', 'Burada']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar tutulma",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['270', '1750', '8'] / duyulan ['270', '1750', '8']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) ay_tutulmasi",
+   "durum": "GEÇTİ",
+   "detay": "0.042; düşük güvenli: ['Ay', 'ay', 'ay']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar ay_tutulmasi",
+   "durum": "GEÇTİ",
+   "detay": "altyazı ['89', '101', '107', '4'] / duyulan ['89', '101', '107', '4']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) fren",
+   "durum": "UYARI",
+   "detay": "0.082; düşük güvenli: ['60', 'Bu', '100', 'ms', 'bir', 'Sığ', '8', 'ile']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar fren",
+   "durum": "UYARI",
+   "detay": "altyazı ['38', '60', '2', '150', '8'] / duyulan ['3', '8', '60', '100', '2', '150', '8']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) lazer",
+   "durum": "UYARI",
+   "detay": "0.119; düşük güvenli: ['Ay', 'ay', 'Bugün']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar lazer",
+   "durum": "UYARI",
+   "detay": "altyazı ['21', '1969', '11', '14', '15', '25', '38', '12'] / duyulan ['21', '1969', '11', '14', '15', '2', '5', '3', '8', '1', '2']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) guvenlik",
+   "durum": "GEÇTİ",
+   "detay": "0.052; düşük güvenli: ['Ay', 'bin']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar guvenlik",
+   "durum": "UYARI",
+   "detay": "altyazı ['9500', '18400', '10', '191800', '192600'] / duyulan ['10', '18', '10', '191', '800', '192', '600']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) nasil",
+   "durum": "GEÇTİ",
+   "detay": "0.042; düşük güvenli: ['Bunu', 'yüz', 'Lazer']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar nasil",
+   "durum": "UYARI",
+   "detay": "altyazı ['5', '50', '19', '19'] / duyulan ['19', '19']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) modellenmeyen",
+   "durum": "GEÇTİ",
+   "detay": "0.020; düşük güvenli: ['hiçbir']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER (sayılar hariç) kapanis",
+   "durum": "GEÇTİ",
+   "detay": "0.049; düşük güvenli: ['Bin', 'Ve']"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Sayılar kapanis",
+   "durum": "UYARI",
+   "detay": "altyazı ['4', '8', '10', '1700', '3'] / duyulan []"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "WER toplam (sayılar hariç)",
+   "durum": "GEÇTİ",
+   "detay": "0.050"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Ses yüksekliği",
+   "durum": "GEÇTİ",
+   "detay": "-14.5 LUFS (hedef -14 ±1)"
+  },
+  {
+   "alan": "ses",
+   "kontrol": "Gerçek tepe",
+   "durum": "GEÇTİ",
+   "detay": "-1.4 dBFS (≤ -1,0)"
+  },
+  {
+   "alan": "sure",
+   "kontrol": "Hedef süre",
+   "durum": "GEÇTİ",
+   "detay": "1058.4 sn (hedef 840–1080 sn)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Zaman sırası",
+   "durum": "GEÇTİ",
+   "detay": "1581 sözcük"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Süre sınırları",
+   "durum": "GEÇTİ",
+   "detay": "toplam 1058.44 sn"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "Sözcük-ses uyumu (±250 ms)",
+   "durum": "GEÇTİ",
+   "detay": "%99.9 (1448 eşleşen sözcük)"
+  },
+  {
+   "alan": "altyazi",
+   "kontrol": "SRT dosyası",
+   "durum": "GEÇTİ",
+   "detay": "out/u1_tam_tr/u1_tam_tr.srt"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Video-ses süre uyumu",
+   "durum": "GEÇTİ",
+   "detay": "video 1058.44 sn / ses 1058.44 sn"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Siyah kare (>0,5 sn)",
+   "durum": "UYARI",
+   "detay": "[('364.167', '366.367'), ('502.067', '503.8'), ('506.5', '509.9'), ('516.7', '518.633'), ('528.267', '530.8')]"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Donmuş görüntü (>2,5 sn)",
+   "durum": "UYARI",
+   "detay": "['910.133']"
+  },
+  {
+   "alan": "goruntu",
+   "kontrol": "Kare paftası",
+   "durum": "GEÇTİ",
+   "detay": "out/u1_tam_tr/pafta.jpg (gözle incelenmeli)"
+  },
+  {
+   "alan": "lisans",
+   "kontrol": "Varlık lisans manifesti",
+   "durum": "GEÇTİ",
+   "detay": "eksik: []"
+  }
+ ]
+}

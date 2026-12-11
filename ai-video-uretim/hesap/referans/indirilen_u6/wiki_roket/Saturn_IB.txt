@@ -1,0 +1,488 @@
+{{short description|American expendable rocket used in the Apollo program during the 1960s and 70s}}
+{{Infobox rocket
+| image = Saturn IB launch configurations.jpg
+| caption = Three launch configurations of the Apollo Saturn IB rocket: no spacecraft ([[AS-203]]), [[command and service module]] ([[AS-202]]), and [[Lunar Module]] ([[Apollo 5]])
+| name = Saturn IB
+| country-origin = United States
+| function = [[Apollo (spacecraft)|Apollo spacecraft]] development;<br />[[S-IVB]] stage development in support of [[Saturn V]];<br />[[Skylab]] crew launcher
+| manufacturer = [[Chrysler]] ([[S-IB]])<br />[[Douglas Aircraft Company|Douglas]] ([[S-IVB]])
+| height = {{convert|141.6|ft|m|abbr=on}}<br />without payload<ref name="AS201" />
+| alt-height = 
+| diameter = {{convert|21.67|ft|m|abbr=on}}<ref name="AS201" />
+| alt-diameter = 
+| mass = {{convert|1,300,220|lb|kg|abbr=on}}<br />without payload<ref name="astronautix">{{Cite encyclopedia |title=Saturn IB |encyclopedia=Encyclopedia Astronautica |url=http://www.astronautix.com/lvs/saturnib.htm |access-date=March 17, 2011 |archive-url=https://web.archive.org/web/20110514030644/http://www.astronautix.com/lvs/saturnib.htm |archive-date=May 14, 2011 |author=Wade, Mark |url-status=dead}}</ref>
+
+| stages = 2
+| capacities = 
+{{Infobox rocket/payload
+| location = [[Low Earth orbit|LEO]] 
+| altitude = {{cvt|87.5|nmi|km mi}}
+| mass = {{cvt|46,000|lb|kg|order=flip}}<ref>{{Cite book |last=Hornung |first=John |url=https://books.google.com/books?id=MsrJy8mmPv0C&pg=PT207 |title=Entering the Race to the Moon: Autobiography of an Apollo Rocket Scientist |date=2013 |publisher=Jack Be Nimble Publishing |isbn=9780983044178 |location=Williamsburg, Virginia}}</ref>
+}}
+| status = Retired
+| sites = [[Cape Canaveral Space Force Station|Cape Canaveral]], [[Cape Canaveral Launch Complex 34|LC-34]] and [[Cape Canaveral Space Launch Complex 37|LC-37]]<br>[[Kennedy Space Center|Kennedy]], [[Kennedy Space Center Launch Complex 39|LC-39B]]
+| launches = 9
+| success = 9
+| payloads = [[Apollo CSM]],<br />Uncrewed [[Apollo LM]]
+| first = {{Start date|1966|2|26}}
+| last = {{End date|1975|7|15}}
+| stagedata = 
+  {{Infobox rocket/stage
+  | stageno    = First
+  | type       = stage
+  | name       = [[S-IB]]
+  | length     = {{cvt|80.17|ft|m|order=flip}}
+  | diameter   = {{cvt|21.42|ft|m|order=flip}}
+  | width      = <!--{{convert|DIAMETER|ft|m}} with fins-->
+  | empty      = {{cvt|92500|lb|kg|order=flip}}
+  | gross      = {{cvt|973000|lb|kg|order=flip}}
+  | propmass   = {{cvt|880500|lb|kg|order=flip}}
+  | engines    = 8 × [[Rocketdyne H-1|H-1]]
+  | thrust     = {{cvt|1,600,000|lbf|kN|order=flip}}
+  | SI         = {{cvt|272|isp}}
+  | burntime   = 150 seconds
+  | fuel       = [[Liquid oxygen|LOX]] / [[RP-1]]
+  }}
+  {{Infobox rocket/stage
+  | stageno    = Second
+  | type       = stage
+  | name       = [[S-IVB]]
+  | length     = {{cvt|58.42|ft|m|order=flip}}
+  | diameter   = {{cvt|21.42|ft|m|order=flip}}
+  | empty      = {{cvt|23400|lb|kg|order=flip}}
+  | gross      = {{cvt|251900|lb|kg|order=flip}}
+  | propmass   = {{cvt|228500|lb|kg|order=flip}}
+  | engines    = 1 × [[Rocketdyne J-2|J-2]]
+  | thrust     = {{cvt|200,000|lbf|kN|order=flip}}
+  | SI         = {{cvt|420|isp}}
+  | burntime   = 480 seconds
+  | fuel       = [[Liquid oxygen|LOX]] / [[LH2|LH<sub>2</sub>]]
+  }}
+}}
+
+The '''Saturn IB'''{{efn|Pronounced "one bee"}} (also known as the '''uprated Saturn I''') was an American [[launch vehicle]] commissioned by the [[NASA|National Aeronautics and Space Administration]] (NASA) for the [[Apollo program]]. It uprated the [[Saturn I]] by replacing the [[S-IV]] second stage ({{convert|90000|lbf|kN|disp=sqbr}}, 43,380,000&nbsp;lb-sec total impulse), with the [[S-IVB]] ({{convert|200000|lbf|kN|disp=sqbr}}, 96,000,000&nbsp;lb-sec total impulse). The [[S-IB]] first stage also increased the [[S-I]] baseline's thrust from {{convert|1500000|to|1600000|lbf|kN}} and propellant load by 3.1%. This increased the Saturn I's [[low Earth orbit]] payload capability from {{convert|20000|to|46000|lb|t}}, enough for early flight tests of a  half-fueled [[Apollo command and service module]] (CSM) or a fully fueled [[Apollo Lunar Module]] (LM), before the larger [[Saturn V]] needed for lunar flight was ready.
+
+By sharing the S-IVB upper stage, the Saturn IB and Saturn V provided a common interface to the Apollo spacecraft. The only major difference was that the S-IVB on the Saturn V burned only part of its propellant to achieve Earth orbit, so it could be restarted for [[trans-lunar injection]]. The S-IVB on the Saturn IB needed all of its propellant to achieve Earth orbit.
+
+The Saturn IB launched two uncrewed CSM suborbital flights to a height of 162&nbsp;km, one uncrewed LM orbital flight, and the first crewed CSM orbital mission (first planned as [[Apollo 1]], later flown as [[Apollo 7]]). It also launched one orbital mission, [[AS-203]], without a payload so the S-IVB would have residual [[liquid hydrogen]] fuel. This mission supported the design of the restartable version of the S-IVB used in the Saturn V, by observing the behavior of the liquid hydrogen in [[weightlessness]].
+
+In 1973, the year after the Apollo lunar program ended, three Apollo CSM/Saturn IBs ferried crews to the [[Skylab]] space station. In 1975, one last Apollo/Saturn IB launched the Apollo portion of the joint US-[[Soviet Union|USSR]] [[Apollo–Soyuz Test Project]] (ASTP). A backup Apollo CSM/Saturn IB was assembled and readied for a Skylab rescue mission, but never flown.
+
+The remaining Saturn IBs in NASA's inventory were scrapped after the ASTP mission, as no use could be found for them and all heavy lift needs of the US space program could be serviced by the cheaper and more versatile [[Titan (rocket family)|Titan III family]] and the [[Space Shuttle]].
+
+==History==
+[[File:The Saturn IB Story 1960.webm|thumb|''"The Saturn IB Story 1966"'' - Official [[NASA]] promotional information film reel.]]
+In 1959, NASA's [[Silverstein Committee]] issued recommendations to develop the [[Saturn (rocket family)|Saturn class]] launch vehicles, growing from the [[Saturn I|C-1]]. When the [[Apollo program]] was started in 1961 with the goal of landing men on the Moon, NASA chose the Saturn I for Earth orbital test missions. However, the Saturn I's payload limit of {{convert|20000|lb|kg}} to 162&nbsp;km would allow testing of only the [[Apollo command module|command module]] with a smaller propulsion module attached, as the [[command and service module]] would have a dry weight of at least {{convert|26300|lb|kg}}, in addition to service propulsion and reaction control fuel. In July 1962, NASA announced selection of the [[Saturn V|C-5]] for the lunar landing mission, and decided to develop another launch vehicle by upgrading the Saturn I, replacing its [[S-IV]] second stage with the [[S-IVB]], which would also be modified for use as the Saturn V third stage. The [[S-I]] first stage would also be upgraded to the S-IB by improving the thrust of its engines and removing some weight. The new Saturn IB, with a payload capability of at least {{convert|16000|kg|lb|order=flip}},<ref>{{Cite book |last=Benson |first=Charles D. |url=http://www.hq.nasa.gov/office/pao/History/SP-4204/ch17-3.html |title=Moonport: A History of Apollo Launch Facilities and Operations |last2=Faherty |first2=William Barnaby |date=1978 |publisher=NASA |chapter=The Apollo-Saturn IB Space Vehicle |access-date=3 February 2016 |archive-url=https://web.archive.org/web/20160324215804/http://www.hq.nasa.gov/office/pao/History/SP-4204/ch17-3.html |archive-date=24 March 2016 |url-status=dead}}</ref> would replace the Saturn I for Earth orbit testing, allowing the command and service module to be flown with a partial fuel load. It would also allow launching the {{convert|32000|lb|kg|adj=on}} [[lunar excursion module]] separately for uncrewed and crewed Earth orbital testing, before the Saturn V was ready to be flown. It would also give early development to the third stage.<ref name="astronautix" />
+
+On May 12, 1966, NASA announced the vehicle would be called the "uprated Saturn I", at the same time the "lunar excursion module" was renamed the [[lunar module]]. However, the "uprated Saturn I" terminology was reverted to Saturn IB on December 2, 1967.<ref name="astronautix" />
+
+By the time it was developed, the Saturn IB payload capability had increased to {{convert|41000|lb|kg}}.<ref name="astronautix" /> By 1973, when it was used to launch three [[Skylab]] missions, the first-stage engine had been upgraded further, raising the payload capability to {{convert|46000|lb|kg}}.
+
+==Specifications==
+
+===Launch vehicle===
+{| class="wikitable"
+|-
+! Parameter<ref name="AS201">{{Citation |title=Postlaunch report for mission AS-201 (Apollo spacecraft 009) - |date=May 1966 |url=https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19750065090_1975065090.pdf |access-date=March 18, 2011 |publisher=NASA}}</ref>
+! S-IB (1st stage)
+! S-IVB (2nd stage)
+! Instrument unit
+|-
+! Height
+| {{cvt|80.17|ft|m|order=flip}}
+| {{cvt|58.42|ft|m|order=flip}}
+| {{cvt|3|ft|m|order=flip}}
+|-
+! Diameter
+| {{cvt|21.42|ft|m|order=flip}}
+| {{cvt|21.67|ft|m|order=flip}}
+| {{cvt|21.67|ft|m|order=flip}}
+|-
+! Structural mass
+| {{cvt|92,500|lb|kg|order=flip}}
+| {{cvt|23,400|lb|kg|order=flip}}
+| {{cvt|4,400|lb|kg|order=flip}}
+|-
+! Propellant
+| [[Liquid oxygen|LOX]] / [[RP-1]]
+| [[Liquid oxygen|LOX]] / [[LH2|LH<sub>2</sub>]]
+| {{N/A}}
+|-
+! Propellant mass
+| {{cvt|880,500|lb|kg|order=flip}}
+| {{cvt|228,500|lb|kg|order=flip}}
+| {{N/A}}
+|-
+! Engines
+| 8 × [[Rocketdyne H-1|H-1]]
+| 1 × [[Rocketdyne J-2|J-2]]
+| {{N/A}}
+|-
+! Thrust
+| {{cvt|1,600,000|lbf|kN|order=flip}} sea level
+| {{cvt|200,000|lbf|kN|order=flip}} vacuum
+| {{N/A}}
+|-
+! Burn duration
+| 150 seconds
+| 480 seconds
+| {{N/A}}
+|-
+! Specific impulse
+| {{cvt|272|isp}} sea level
+| {{cvt|420|isp}} vacuum
+| {{N/A}}
+|-
+! Contractor
+| [[Chrysler]]
+| [[Douglas Aircraft Company|Douglas]]
+| [[IBM]]
+|}
+
+===Payload configurations===
+{| class="wikitable"
+|-
+! Parameter
+! [[Apollo command and service module|Command and service module]]
+! [[Apollo 5]]
+! [[AS-203]]
+|-
+! [[Apollo Spacecraft#Launch Escape System (LES)|Launch Escape System]] mass
+| {{cvt|9,200|lb|kg|order=flip}}
+| {{N/A}}
+| {{N/A}}
+|-
+! [[Apollo command and service module]] mass
+| {{cvt|36,400|to|46,000|lb|kg|order=flip}}
+| {{N/A}}
+| {{N/A}}
+|-
+! [[Apollo Lunar Module]] mass
+| {{N/A}}
+| {{cvt|31,650|lb|kg|order=flip}}
+| {{N/A}}
+|-
+! [[Apollo Spacecraft#Spacecraft–lunar module adapter (SLA)|Spacecraft–LM adapter]] mass
+| {{cvt|4,050|lb|kg|order=flip}}
+| {{cvt|4,050|lb|kg|order=flip}}
+| {{N/A}}
+|-
+! [[Nose cone]] height
+| {{N/A}}
+| {{cvt|8.3|ft|m|order=flip}}
+| {{cvt|27.7|ft|m|order=flip}}
+|-
+! Payload height
+| {{cvt|81.8|ft|m|order=flip}}
+| {{cvt|36.3|ft|m|order=flip}}
+| {{N/A}}
+|-
+! Total space vehicle height
+| {{cvt|223.4|ft|m|order=flip}}
+| {{cvt|177.9|ft|m|order=flip}}
+| {{cvt|169.4|ft|m|order=flip}}
+|}
+
+===S-IB first stage===
+[[File:Saturn IB 1st stage.jpg|right|thumb|300px|Diagram of the S-IB first stage of the Saturn IB rocket]]
+{{Main|S-IB}}
+The S-IB stage was built by the [[Chrysler]] corporation at the [[Michoud Assembly Facility]], [[New Orleans, Louisiana|New Orleans]].<ref name=SIB_final_use/> It was powered by eight [[Rocketdyne H-1]] rocket engines burning [[RP-1]] fuel with [[liquid oxygen]] (LOX). Eight [[PGM-11 Redstone|Redstone]] tanks (four holding fuel and four holding LOX) were clustered around a [[PGM-19 Jupiter|Jupiter rocket]] LOX tank, which earned the rocket the nickname "Cluster's Last Stand".<ref>{{Cite web |title=Saturn I |url=http://www.astronautix.com/s/saturni.html}}</ref> The four outboard engines were mounted on [[gimbal]]s, allowing them to be steered to control the rocket. Eight fins surrounding the base thrust structure provided aerodynamic stability and control.
+
+''Data from:<ref>NASA Marshall Spaceflight Center, Skylab Saturn IB Flight Manual (MSFC-MAN-206), 30 September 1972</ref>''
+
+{{Rocket specifications
+| length main = {{convert|80.17|ft|m|order=flip}}
+| diameter main = {{convert|21.42|ft|m|order=flip}}
+| wingspan main = {{convert|39.42|ft|m|order=flip}}
+| engine = 8 × [[Rocketdyne H-1]]
+| thrust main = {{convert|1,600,000|lbf|kN|order=flip}}
+| burn time = 150 seconds
+| fuel = [[Liquid oxygen|LOX]] / [[RP-1]]
+}}
+
+===S-IVB second stage===
+[[File:Saturn S-IB SIV-B.jpg|right|thumb|300px|Diagram of the S-IVB second stage of the Saturn IB]]
+{{Main|S-IVB}}
+The S-IVB was built by the [[Douglas Aircraft Company]] at [[Huntington Beach, California]]. The S-IVB-200 model was similar to the S-IVB-500 third stage used on the [[Saturn V]], with the exception of the interstage adapter, smaller auxiliary propulsion control modules, and lack of on-orbit engine restart capability. It was powered by a single [[Rocketdyne J-2]] engine. The fuel and oxidizer tanks shared a common bulkhead, which saved about ten tons of weight and reduced vehicle length over ten feet.
+
+{{Rocket specifications
+| length main = {{convert|58.42|ft|m|order=flip}}
+| diameter main = {{convert|21.67|ft|m|order=flip}}
+| engine = 1 × [[Rocketdyne J-2]]
+| thrust main = {{convert|200,000|lbf|kN|order=flip}}
+| burn time = ~420 seconds
+| fuel = [[Liquid oxygen|LOX]] / [[LH2|LH<sub>2</sub>]]
+}}
+
+==Instrument unit==
+[[File:IU-501 From Below.jpg|right|thumb|The instrument unit, which controlled the Saturn IB and Saturn V]]
+{{Main|Saturn V instrument unit}}
+[[IBM]] built the instrument unit at the Space Systems Center in [[Huntsville, Alabama]]. Located at the top of the S-IVB stage, it consisted of a Launch Vehicle Digital Computer (LVDC), an inertial platform, accelerometers, a tracking, telemetry and command system and associated environmental controls. It controlled the entire rocket from just before liftoff until battery depletion. Like other rocket guidance systems, it maintained its [[orbital state vectors|state vector]] (position and velocity estimates) by integrating accelerometer measurements, sent firing and steering commands to the main engines and auxiliary thrusters, and fired the appropriate ordnance and solid rocket motors during staging and payload separation events.
+
+As with other rockets, a completely independent and redundant [[range safety]] system could be invoked by ground radio command to terminate thrust and to destroy the vehicle should it malfunction and threaten people or property on the ground. In the Saturn IB and V, the range safety system was permanently disabled by ground command after safely reaching orbit. This was done to ensure that the S-IVB stage would not inadvertently rupture and create a cloud of debris in orbit that could endanger the crew of the Apollo CSM.
+
+==Launch sequence events==
+{{table alignment}}
+{| class="wikitable defaultright col1left"
+|-
+! Launch event<ref name="SL_SAT1B_FM">{{Citation |title=Skylab Saturn 1B Flight Manual - |date=September 30, 1972 |url=https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19740021163.pdf |access-date=July 8, 2020 |publisher=NASA}}</ref>
+! scope=col | Time (s)
+! scope=col | Altitude (km)
+! scope=col | Speed (m/s)
+|-
+| Guidance reference release
+| −5.0
+| 0.09
+| 0
+|-
+| First motion
+| 0.0
+| 0.09
+| 0
+|-
+| Mach 1
+| 58.9
+| 7.4
+| 183
+|-
+| Maximum dynamic pressure
+| 73.6
+| 12.4
+| 328
+|-
+| Freeze tilt
+| 130.5
+| 48.2
+| 1587
+|-
+| Inboard engine cutoff
+| 137.6
+| 54.8
+| 1845
+|-
+| Outboard engine cutoff
+| 140.6
+| 57.6
+| 1903
+|-
+| S-IB / S-IVB separation
+| 142.0
+| 59.0
+| 1905
+|-
+| S-IVB ignition
+| 143.4
+| 59.9
+| 1900
+|-
+| Ullage case jettison
+| 154.0
+| 69.7
+| 1914
+|-
+| Launch escape tower jettison
+| 165.6
+| 79.5
+| 1960
+|-
+| Iterative guidance mode initiation
+| 171.0
+| 83.7
+| 1984
+|-
+| Engine mixture ratio shift
+| 469.5
+| 164.8
+| 5064
+|-
+| Guidance cutoff signal
+| 581.9
+| 158.4
+| 7419
+|-
+| Orbit insertion
+| 591.9
+| 158.5
+| 7426
+|}
+Acceleration of the Saturn IB increased from 1.24&nbsp;G at liftoff to a maximum of 4.35&nbsp;G at the end of the S-IB stage burn, and increased again from 0&nbsp;G to 2.85&nbsp;G from stage separation to the end of the S-IVB burn.<ref name="SL_SAT1B_FM" />
+
+AS-206, 207, and 208 inserted the [[Apollo command and service module|Command and Service Module]] in a {{convert|150|by|222|km|nmi|abbr=off|sp=us|adj=on}} [[Elliptic orbit|elliptical orbit]] which was co-planar with the [[Skylab]] one. The SPS engine of the Command and Service Module was used at orbit apogee to achieve a [[Hohmann transfer orbit|Hohmann transfer]] to the [[Skylab]] orbit at {{convert|431|km|nmi|abbr=off|sp=us}}.<ref name="SL_SAT1B_FM" />
+
+==Saturn IB vehicles and launches==
+[[File:ASTP Saturn IB.jpg|thumb|150px|Saturn IB mounted on the "milkstool" platform]]
+
+The first five Saturn IB launches for the Apollo program were made from [[Cape Canaveral Air Force Station Launch Complex 34|LC-34]] and [[Cape Canaveral Air Force Station Launch Complex 37|LC-37]], [[Cape Canaveral Air Force Station|Cape Kennedy Air Force Station]].
+
+The Saturn IB was used between 1973 and 1975 for three crewed [[Skylab]] flights, and one [[Apollo–Soyuz Test Project]] flight. This final production run did not have alternating black and white S-IB stage tanks, or vertical stripes on the S-IVB aft tank skirt, which were present on the earlier vehicles. Since LC-34 and 37 were inactive by then, these launches utilized [[Kennedy Space Center Launch Complex 39|Kennedy Space Center's LC-39B]].<ref name="West 2006">{{Cite book |last=Reynolds |first=David West |url=https://archive.org/details/kennedyspacecent00reyn/page/154 |title=Kennedy Space Center: Gateway to Space |publisher=Firefly Books Ltd. |year=2006 |isbn=978-1-55407-039-8 |location=Richmond Hill, Ontario |pages=[https://archive.org/details/kennedyspacecent00reyn/page/154 154–157] |url-access=registration}}</ref> [[Mobile Launcher Platform 3|Mobile Launcher Platform]] No. 1 was modified, adding an elevated platform known as the "milkstool" to accommodate the height differential between the Saturn IB and the much larger Saturn V.<ref name="West 2006" /> This enabled alignment of the Launch Umbilical Tower's access arms to accommodate crew access, fueling, and ground electrical connections for the Apollo spacecraft and S-IVB upper stage. The tower's second stage access arms were modified to service the S-IB first stage.<ref name="West 2006" />
+
+[[File:Saturn IB vehicle configurations.jpg|thumb|500px|center|Various mission configurations for the Saturn IB launch vehicle.]]
+[[File:Saturn IB launches.jpg|thumb|500px|center|All Saturn IB launches from AS-201 through ASTP.]]
+
+{{clear}}
+{| class="wikitable"
+|-
+!| Serial<br />number
+!| Launch<br />date<br />(UTC)
+!Launch site
+!| Mission
+!| Spacecraft<br />mass (kg)
+!| Notes
+|-
+| align=center|'''SA-201'''
+| align="right" |February 26, 1966<br />16:12:01
+|[[Cape Canaveral Space Force Station|Cape Kennedy]], [[LC-34]]
+| align="center" |[[AS-201]]
+| align=center|20,820
+| Uncrewed suborbital test of Block I CSM<br />(command and service module)
+|-
+| align=center|'''SA-203'''
+| align="right" |July 5, 1966<br />14:53:17
+|[[Cape Canaveral Space Force Station|Cape Kennedy]], [[LC-37|LC-37B]]
+| align="center" |[[AS-203]]
+| align=center|None
+| Uncrewed test of unburned LH<sub>2</sub> behavior in orbit<br />to support S-IVB-500 restart design
+|-
+| align=center| '''SA-202'''
+| align="right" | August 25, 1966<br />17:15:32
+|[[Cape Canaveral Space Force Station|Cape Kennedy]], [[LC-34]]
+| align="center" | [[AS-202]]
+| align=center| 25,810
+| Uncrewed suborbital test of Block I CSM
+|-
+| rowspan=2 align=center| '''SA-204'''
+| colspan="1" |
+|[[Cape Canaveral Space Force Station|Cape Kennedy]], [[LC-34]]
+| align="center" | [[Apollo 1]]
+| align=center| 20,412
+| Was to be first crewed orbital test of Block I CSM.<br />Cabin fire on January 27, 1967, killed astronauts and damaged CM during dress rehearsal for planned February 21, 1967 launch
+|-
+| align="right" | January 22, 1968<br />22:48:08
+|[[Cape Canaveral Space Force Station|Cape Kennedy]], [[LC-37|LC-37B]]
+| align="center" | [[Apollo 5]]
+| align=center| 14,360
+| Uncrewed orbital test of lunar module, used Apollo 1 launch vehicle
+|-
+| align=center| '''SA-205'''
+| align="right" | October 11, 1968<br />15:02:45
+|[[Cape Canaveral Space Force Station|Cape Kennedy]], [[LC-34]]
+| align="center" | [[Apollo 7]]
+| align=center| 16,520
+| Crewed orbital test of Block II CSM
+|-
+| align=center| '''SA-206'''
+| align="right" | May 25, 1973<br />13:00:00
+|[[Kennedy Space Center|Kennedy]], [[LC-39B]]
+| align="center" | [[Skylab 2]]
+| align=center| 19,979
+| Block II CSM ferried first crew to Skylab orbital workshop
+|-
+| align=center| '''SA-207'''
+| align="right" | July 28, 1973<br />11:10:50
+|[[Kennedy Space Center|Kennedy]], [[LC-39B]]
+| align="center" | [[Skylab 3]]
+| align=center| 20,121
+| Block II CSM ferried second crew to Skylab orbital workshop
+|-
+| rowspan=2 align=center| '''SA-208'''
+|
+|[[Kennedy Space Center|Kennedy]], [[LC-39B]]
+| align="center" | [[Skylab Rescue|AS-208]]
+|
+| Standby Skylab 3 rescue CSM-119; not needed
+|-
+| align="right" | November 16, 1973<br />14:01:23
+|[[Kennedy Space Center|Kennedy]], [[LC-39B]]
+| align="center" | [[Skylab 4]]
+| align=center| 20,847
+| Block II CSM ferried third crew to Skylab orbital workshop
+|-
+| rowspan=2 align=center| '''SA-209'''
+|
+|[[Kennedy Space Center|Kennedy]], [[LC-39B]]
+| align="center" | [[Skylab Rescue|AS-209]]
+|
+| Standby Skylab 4 and later Apollo-Soyuz rescue CSM-119.<br />Not needed, currently on display in the [[Kennedy Space Center Visitor Complex#Rocket Garden|KSC rocket garden]]
+|-
+|
+|
+| align="center" | [[Skylab 5]]
+|
+| Planned CSM mission to lift Skylab workshop's orbit<br />to endure until [[Space Shuttle]] ready to fly; cancelled.
+|-
+| align=center| '''SA-210'''
+| align="right" | July 15, 1975<br />19:50:01
+|[[Kennedy Space Center|Kennedy]], [[LC-39B]]
+| align="center" | [[Apollo–Soyuz Test Project|ASTP]]
+| align=center| 16,780
+| Apollo CSM with special docking adapter module,<br />rendezvoused with Soyuz 19. Last Saturn IB flight.
+|-
+| align=center| '''SA-211'''
+|
+|
+| colspan="2" |
+| Unused. First stage was on display at the Alabama Welcome Center on I-65 in Ardmore, Alabama from 1979 to 2023: Now dismantled for disposal.<ref name="Historic Alabama welcome center rocket dismantling begins">{{Cite web |date=14 September 2023 |title=Historic Alabama welcome center rocket dismantling begins |url=https://www.al.com/news/2023/09/historic-alabama-welcome-center-rocket-dismantling-begins.html |access-date=2023-09-20}}</ref> <br />S-IVB stage rests with Skylab underwater training simulator hardware and is on display outdoors at the U.S. Space and Rocket Center in Huntsville, Alabama.
+|-
+| align=center| '''SA-212'''
+|
+|
+| colspan="2" |
+| Unused. First stage scrapped.<ref name="SIB_final_use">{{Cite web |title=Saturn IB History |url=http://www.spacelaunchreport.com/satstg2.html |url-status=usurped |archive-url=https://archive.today/20130104180922/http://www.spacelaunchreport.com/satstg2.html |archive-date=January 4, 2013 |access-date=2009-11-01}}</ref><br />S-IVB stage converted to [[Skylab]] space station.
+|-
+| align=center| '''SA-213'''
+|
+|
+| colspan="2" |
+| Only first stage built. Unused and scrapped.<ref name=SIB_final_use/>
+|-
+| align=center| '''SA-214'''
+|
+|
+| colspan="2" |
+| Only first stage built. Unused and scrapped.<ref name=SIB_final_use/>
+|}
+
+For earlier launches of vehicles in the Saturn I series, see the list in the [[Saturn I]] article.
+
+===Saturn IB rockets on display===
+[[File:Saturn IB at KSC.jpg|right|thumb|SA-209 on display at KSC]]
+
+As of 2023 there are two locations where Saturn IB vehicles (or parts thereof) are on display:
+*'''SA-209''' is on display at the [[Kennedy Space Center Visitor Complex]], with the Apollo Facilities Verification Vehicle. Due to severe corrosion, the first stage engines and service module were replaced with fabricated duplicates in 1993–1994.
+*The '''SA-211''' S-IVB stage was mated with the Skylab underwater training docking adapter and Apollo Telescope Mount and is on display in the Rocket Garden of the [[U.S. Space & Rocket Center]] in Huntsville, Alabama. The '''SA-211''' first stage was on display with a mockup [[S-IVB]] stage stacked in a launch-ready condition at the Alabama Welcome Center on [[Interstate 65]] in [[Ardmore, Alabama]], since July 1979.{{Coord|34.954548|-86.89193|display=inline|region:US-AL_type:landmark}}<ref>{{Cite news |last=Dooling |first=Dave |date=May 6, 1979 |title=Space and Rocket Plans Summer Celebration |work=[[The Huntsville Times]]}}</ref><ref>{{Cite news |last=Hughes |first=Bayne |date=April 6, 2014 |title=Iconic rocket due for repair |url=http://www.decaturdaily.com/news/local/article_274db950-be01-11e3-a8d4-001a4bcf6878.html |access-date=April 8, 2014 |work=[[The Decatur Daily]]}}</ref> The structural integrity of the display, after four decades of weathering, could not be repaired. Dismantling of the vehicle for disposal began by September 14, 2023.<ref name="Historic Alabama welcome center rocket dismantling begins" />
+
+==Cost==
+In 1972, the cost of a Saturn IB including launch was {{US$|55,000,000|year=1972|round=-6}}.<ref name="SP4221Ch6">{{Cite web |title=SP-4221 The Space Shuttle Decision- Chapter 6: Economics and the Shuttle |url=https://history.nasa.gov/SP-4221/ch6.htm |access-date=2011-01-15 |publisher=NASA}}</ref>
+
+==See also==
+* [[S-IB|Saturn S-IB]]
+* [[S-IV|Saturn S-IV]]
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==External links==
+* http://www.apollosaturn.com/
+* http://www.spaceline.org/rocketsum/saturn-Ib.html
+* NASA Marshall Spaceflight Center, ''{{Cite web |title=Skylab Saturn IB Flight Manual |url=https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19740021163_1974021163.pdf}}&nbsp;{{small|(19.8&nbsp;MB)}}'', 30 September 1972
+* {{Cite web |title=Saturn launch vehicles |url=https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19710065502_1971065502.pdf |url-status=dead |archive-url=https://web.archive.org/web/20050416215829/https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19710065502_1971065502.pdf |archive-date=2005-04-16}}&nbsp;{{small|(61.2&nbsp;MB)}}
+
+{{Apollo program hardware}}
+{{Orbital launch systems}}
+{{US launch systems}}
+{{Saturn rockets}}
+
+[[Category:1966 in spaceflight]]
+[[Category:1968 in spaceflight]]
+[[Category:1973 in spaceflight]]
+[[Category:1975 in spaceflight]]
+[[Category:Apollo program]]
+[[Category:Apollo 7]]
+[[Category:Vehicles introduced in 1966]]
+[[Category:Saturn IB]]
+[[Category:Two-stage-to-orbit]]

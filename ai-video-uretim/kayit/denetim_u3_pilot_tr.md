@@ -1,0 +1,47 @@
+# Denetim: u3_pilot_tr
+
+Özet: {'GEÇTİ': 33, 'UYARI': 2, 'KALDI': 6}
+
+| Alan | Kontrol | Durum | Ayrıntı |
+|---|---|---|---|
+| bilim | kanca:io_varis_hizi_kms | GEÇTİ | senaryo 54.3 / model 54.3 (fark %0.00, sınıf ANALITIK) |
+| bilim | kurallar:io_uzaklik_km | GEÇTİ | ölçülen değer 421800 (NASA) |
+| bilim | dusus:io_dusus_suresi_sa | GEÇTİ | senaryo 7.3 / model 7.3 (fark %0.00, sınıf ANALITIK) |
+| bilim | dusus:bir_saat_kala.hiz_kms | GEÇTİ | senaryo 25.9 / model 25.9 (fark %0.00, sınıf ANALITIK) |
+| bilim | giris:giris_sayisal.tepe_yukseklik_km | GEÇTİ | senaryo 102 / model 102 (fark %0.00, sınıf KABA) |
+| bilim | giris:tepe_g_dikey | GEÇTİ | senaryo 2040 / model 2040.0 (fark %0.00, sınıf KABA) |
+| bilim | enerji:insan_tnt_ton | GEÇTİ | senaryo 25 / model 25 (fark %0.00, sınıf ANALITIK) |
+| bilim | enerji:buharlasma_kat | GEÇTİ | senaryo 584 / model 584 (fark %0.00, sınıf ANALITIK) |
+| bilim | galileo:galileo_giris_kms | GEÇTİ | ölçülen değer 48 (NASA) |
+| bilim | galileo:galileo_kalkan_cm | GEÇTİ | ölçülen değer [14.6, 5.1] (NASA) |
+| bilim | derin:sonda_derinlik_km | GEÇTİ | ölçülen değer 132 (NASA) |
+| bilim | derin:derinlik_100C_km | GEÇTİ | senaryo 113 / model 113 (fark %0.00, sınıf KABA) |
+| bilim | kapanis:metalik_H_km | GEÇTİ | senaryo 10000 / model 10000 (fark %0.00, sınıf LITERATUR) |
+| ses | WER (sayılar hariç) kanca | GEÇTİ | 0.077; düşük güvenli: ['ilk'] |
+| ses | Sayılar kanca | GEÇTİ | altyazı ['54'] / duyulan ['54'] |
+| ses | WER (sayılar hariç) kurallar | KALDI | 0.167; düşük güvenli: [] |
+| ses | WER (sayılar hariç) dusus | KALDI | 0.167; düşük güvenli: ['2'] |
+| ses | Sayılar dusus | GEÇTİ | altyazı ['7', '17', '26', '54'] / duyulan ['7', '17', '2', '26', '54'] |
+| ses | WER (sayılar hariç) giris | GEÇTİ | 0.069; düşük güvenli: [] |
+| ses | Sayılar giris | GEÇTİ | altyazı ['100', '2000'] / duyulan ['100', '2000'] |
+| ses | WER (sayılar hariç) enerji | KALDI | 0.400; düşük güvenli: ['T.', 'Nete'] |
+| ses | Sayılar enerji | GEÇTİ | altyazı ['25', '600'] / duyulan ['25', '600'] |
+| ses | WER (sayılar hariç) galileo | KALDI | 0.357; düşük güvenli: [] |
+| ses | Sayılar galileo | UYARI | altyazı ['1995', '48', '146', '51'] / duyulan ['1995', '48', '14', '6', '5', '1'] |
+| ses | WER (sayılar hariç) derin | GEÇTİ | 0.053; düşük güvenli: ['hiç'] |
+| ses | Sayılar derin | GEÇTİ | altyazı ['132'] / duyulan ['132'] |
+| ses | WER (sayılar hariç) kapanis | KALDI | 0.222; düşük güvenli: [] |
+| ses | Sayılar kapanis | GEÇTİ | altyazı ['10000'] / duyulan ['10', '000'] |
+| ses | WER toplam (sayılar hariç) | KALDI | 0.171 |
+| ses | Ses yüksekliği | GEÇTİ | -14.4 LUFS (hedef -14 ±1) |
+| ses | Gerçek tepe | GEÇTİ | -1.5 dBFS (≤ -1,0) |
+| sure | Hedef süre | GEÇTİ | 87.2 sn (hedef 60–90 sn) |
+| altyazi | Zaman sırası | GEÇTİ | 144 sözcük |
+| altyazi | Süre sınırları | GEÇTİ | toplam 87.195 sn |
+| altyazi | Sözcük-ses uyumu (±250 ms) | GEÇTİ | %99.1 (115 eşleşen sözcük) |
+| altyazi | SRT dosyası | GEÇTİ | out/u3_pilot_tr/u3_pilot_tr.srt |
+| goruntu | Video-ses süre uyumu | GEÇTİ | video 87.19 sn / ses 87.20 sn |
+| goruntu | Siyah kare (>0,5 sn) | UYARI | [('44.2', '47.7')] |
+| goruntu | Donmuş görüntü (>2,5 sn) | GEÇTİ | [] |
+| goruntu | Kare paftası | GEÇTİ | out/u3_pilot_tr/pafta.jpg (gözle incelenmeli) |
+| lisans | Varlık lisans manifesti | GEÇTİ | eksik: [] |

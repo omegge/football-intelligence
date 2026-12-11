@@ -1,0 +1,42 @@
+[GEÇTİ ] bilim — kanca:io_varis_hizi_kms: senaryo 54.3 / model 54.3 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — kurallar:io_uzaklik_km: ölçülen değer 421800 (NASA)
+[GEÇTİ ] bilim — dusus:io_dusus_suresi_sa: senaryo 7.3 / model 7.3 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — dusus:bir_saat_kala.hiz_kms: senaryo 25.9 / model 25.9 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — giris:giris_sayisal.tepe_yukseklik_km: senaryo 102 / model 102 (fark %0.00, sınıf KABA)
+[GEÇTİ ] bilim — giris:tepe_g_dikey: senaryo 2040 / model 2040.0 (fark %0.00, sınıf KABA)
+[GEÇTİ ] bilim — enerji:insan_tnt_ton: senaryo 25 / model 25 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — enerji:buharlasma_kat: senaryo 584 / model 584 (fark %0.00, sınıf ANALITIK)
+[GEÇTİ ] bilim — galileo:galileo_giris_kms: ölçülen değer 48 (NASA)
+[GEÇTİ ] bilim — galileo:galileo_kalkan_cm: ölçülen değer [14.6, 5.1] (NASA)
+[GEÇTİ ] bilim — derin:sonda_derinlik_km: ölçülen değer 132 (NASA)
+[GEÇTİ ] bilim — derin:derinlik_100C_km: senaryo 113 / model 113 (fark %0.00, sınıf KABA)
+[GEÇTİ ] bilim — kapanis:metalik_H_km: senaryo 10000 / model 10000 (fark %0.00, sınıf LITERATUR)
+[GEÇTİ ] ses — WER (sayılar hariç) kanca: 0.053; düşük güvenli: ['km', 'per']
+[GEÇTİ ] ses — Sayılar kanca: altyazı ['54'] / duyulan ['54']
+[UYARI ] ses — WER (sayılar hariç) kurallar: 0.100; düşük güvenli: ['Io.']
+[GEÇTİ ] ses — WER (sayılar hariç) dusus: 0.056; düşük güvenli: ['km', 'per']
+[GEÇTİ ] ses — Sayılar dusus: altyazı ['7', '17', '26', '54'] / duyulan ['7', '17', '26', '54']
+[GEÇTİ ] ses — WER (sayılar hariç) giris: 0.000; düşük güvenli: ['kilometres', '2000', 'g']
+[UYARI ] ses — Sayılar giris: altyazı ['100', '2000'] / duyulan ['2000']
+[GEÇTİ ] ses — WER (sayılar hariç) enerji: 0.043; düşük güvenli: []
+[GEÇTİ ] ses — Sayılar enerji: altyazı ['25', '600'] / duyulan ['25', '600']
+[UYARI ] ses — WER (sayılar hariç) galileo: 0.100; düşük güvenli: ['km', 'per']
+[UYARI ] ses — Sayılar galileo: altyazı ['1995', '48', '146', '51'] / duyulan ['1995', '48', '14', '6', '5', '1']
+[GEÇTİ ] ses — WER (sayılar hariç) derin: 0.042; düşük güvenli: ['kilometres']
+[GEÇTİ ] ses — Sayılar derin: altyazı ['132'] / duyulan ['132']
+[UYARI ] ses — WER (sayılar hariç) kapanis: 0.111; düşük güvenli: ['km']
+[GEÇTİ ] ses — Sayılar kapanis: altyazı ['10000'] / duyulan ['10', '000']
+[GEÇTİ ] ses — WER toplam (sayılar hariç): 0.057
+[GEÇTİ ] ses — Ses yüksekliği: -14.0 LUFS (hedef -14 ±1)
+[GEÇTİ ] ses — Gerçek tepe: -1.5 dBFS (≤ -1,0)
+[GEÇTİ ] sure — Hedef süre: 89.0 sn (hedef 60–90 sn)
+[GEÇTİ ] altyazi — Zaman sırası: 189 sözcük
+[GEÇTİ ] altyazi — Süre sınırları: toplam 89.0 sn
+[GEÇTİ ] altyazi — Sözcük-ses uyumu (±250 ms): %99.4 (174 eşleşen sözcük)
+[GEÇTİ ] altyazi — SRT dosyası: out/u3_pilot_en/u3_pilot_en.srt
+[GEÇTİ ] goruntu — Video-ses süre uyumu: video 89.00 sn / ses 89.00 sn
+[UYARI ] goruntu — Siyah kare (>0,5 sn): [('42.6', '46.5667')]
+[GEÇTİ ] goruntu — Donmuş görüntü (>2,5 sn): []
+[GEÇTİ ] goruntu — Kare paftası: out/u3_pilot_en/pafta.jpg (gözle incelenmeli)
+[GEÇTİ ] lisans — Varlık lisans manifesti: eksik: []
+ÖZET {'GEÇTİ': 35, 'UYARI': 6, 'KALDI': 0}

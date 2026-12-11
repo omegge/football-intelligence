@@ -1,0 +1,142 @@
+{
+ "kimlik": "u3_pilot_tr",
+ "duvar_sn": 775.3,
+ "hedefler": [
+  {
+   "bolum": "kurallar",
+   "i": 0,
+   "ref": "Kurallar: Io uydusunun uzaklığında, durgun hâlde bırakılıyorsunuz.",
+   "metin": "Kurallar: İyo uydusunun uzaklığında, durgun hâlde bırakılıyorsunuz.",
+   "dosya": "out/u3_pilot_tr/kurallar_00.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "kurallar, iyi oydusunun uzaklığında durgun halde bırakılıyorsunuz.",
+     "puan": 0.42857142857142855,
+     "cer": 0.0517
+    },
+    {
+     "tohum": 1,
+     "duyulan": "kurallar, iyi o uydusunun uzaklığında durgun halde bırakılıyorsunuz.",
+     "puan": 0.42857142857142855,
+     "cer": 0.0345
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Kurallar, iyi o uydusunun uzaklığında durgun halde bırakılıyorsunuz.",
+     "puan": 0.42857142857142855,
+     "cer": 0.0345
+    },
+    {
+     "tohum": 3,
+     "duyulan": "kurallar, yo uydusunun uzaklığında durgun halde bırakılıyorsunuz.",
+     "puan": 0.2857142857142857,
+     "cer": 0.0345
+    }
+   ],
+   "secilen": 3
+  },
+  {
+   "bolum": "enerji",
+   "i": 0,
+   "ref": "Enerjiniz yirmi beş ton TNT'ye eşit.",
+   "metin": "Enerjiniz yirmi beş ton te ne te'ye eşit.",
+   "dosya": "out/u3_pilot_tr/enerji_00.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Enerjiniz 25 tonta neteğe eşit.",
+     "puan": 0.5,
+     "cer": 0.3125
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Enerjiniz 25 tonte neteye işit.",
+     "puan": 0.75,
+     "cer": 0.2812
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Enerjiniz 25 ton te. Ne te 'ye eşit?",
+     "puan": 0.3333333333333333,
+     "cer": 0.25
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Enerjiniz 25 tonte neteye eşit.",
+     "puan": 0.5,
+     "cer": 0.25
+    }
+   ],
+   "secilen": 2
+  },
+  {
+   "bolum": "galileo",
+   "i": 0,
+   "ref": "Bin dokuz yüz doksan beşte NASA'nın Galileo sondası bunu bilerek yaptı.",
+   "metin": "Bin dokuz yüz doksan beşte NASA'nın Galileo sondası bunu bilerek yaptı.",
+   "dosya": "out/u3_pilot_tr/galileo_00.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "1995'te NASA 'nın Galleo sonrası bunu bilerek yaptı.",
+     "puan": 0.5714285714285714,
+     "cer": 0.3729
+    },
+    {
+     "tohum": 1,
+     "duyulan": "1995'te NASA 'nın galile o sondası bunu bilerek yaptı.",
+     "puan": 0.5714285714285714,
+     "cer": 0.339
+    },
+    {
+     "tohum": 2,
+     "duyulan": "1995'de NASA 'nın Galileo sonrası bunu bilerek yaptı.",
+     "puan": 0.42857142857142855,
+     "cer": 0.3559
+    },
+    {
+     "tohum": 3,
+     "duyulan": "1995'de NASA 'nın Galileo sondası bunu bilerek yaptı.",
+     "puan": 0.2857142857142857,
+     "cer": 0.339
+    }
+   ],
+   "secilen": 3
+  },
+  {
+   "bolum": "kapanis",
+   "i": 1,
+   "ref": "Jüpiter'in tabanı yok.",
+   "metin": "Jüpiter'in tabanı yok.",
+   "dosya": "out/u3_pilot_tr/kapanis_01.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Jepiter 'in tabani yok.",
+     "puan": 1.0,
+     "cer": 0.1111
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Şipiterin Tavanı yok.",
+     "puan": 0.6666666666666666,
+     "cer": 0.1667
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Jupiter 'ın tabanı yok.",
+     "puan": 0.6666666666666666,
+     "cer": 0.1111
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Chipiter 'in tabanı yok.",
+     "puan": 0.6666666666666666,
+     "cer": 0.1667
+    }
+   ],
+   "secilen": 2
+  }
+ ]
+}

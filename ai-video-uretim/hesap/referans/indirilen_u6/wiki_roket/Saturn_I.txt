@@ -1,0 +1,412 @@
+{{short description|American rocket used by space program}}
+{{About|the rocket|the moon of Saturn|Mimas|the stellarator|Saturn-1 (stellarator)}}
+{{Infobox rocket
+ |image = SA-1 launch.jpg
+ |imsize = 
+ |caption = The first Saturn I was launched October 27, 1961.
+ |name = Saturn I
+ |country-origin = United States
+ |function = [[Medium-lift launch vehicle]]
+ |manufacturer = [[Chrysler]] ([[S-I]])<br/>[[Douglas Aircraft Company|Douglas]] ([[S-IV]])<br/>[[Convair]] ([[S-V]])
+ |height = {{cvt|180|ft|m|order=flip}}
+ |diameter = {{cvt|21|ft|8|in|m|order=flip}}
+ |mass = {{cvt|1,124,000|lb|order=flip}}
+ |stages = 2 or 3<br/>(3rd stage flew, but never in an active configuration)
+ |capacities =
+{{Infobox rocket/payload
+ |location = [[Low Earth Orbit|LEO]]
+ |altitude = {{cvt|185|km}} 
+ |inclination = 28°
+ |kilos = {{cvt|20000|lb|order=flip}}<br/>(2 stages)
+}}
+{{Infobox rocket/payload
+ |location = [[Trans Lunar Injection|TLI]]
+ |kilos = {{cvt|4900|lb|order=flip}} (2 stages)
+}}
+ |status = Retired
+ |sites = [[Cape Canaveral Air Force Station|Cape Canaveral]], [[Cape Canaveral Launch Complex 34|LC-34]] and [[Cape Canaveral Space Launch Complex 37|LC-37]]
+ |launches = 10
+ |success = 10
+ |fail = 
+ |payloads = [[Boilerplate (spaceflight)|Boilerplate]] [[Apollo command module|Apollo CM]], [[Pegasus (spacecraft)|Pegasus]]
+ |first=27 October 1961 ([[Saturn I SA-1|SA-1]])
+ |last=30 July 1965 ([[AS-105]])
+ |stagedata=
+{{Infobox rocket/stage
+| stageno  = First
+| type     = stage
+| name     = [[S-I]]
+| length   = 
+| diameter = 
+| empty    = 
+| gross    = 
+| engines  = 8 × [[H-1 (rocket engine)|H-1]]
+| thrust   = {{cvt|6700|kN}}
+| SI       = 
+| burntime = ~150 seconds
+| fuel     = [[Liquid oxygen|LOX]] / [[RP-1]]
+}}
+{{Infobox rocket/Stage
+| stageno  = Second
+| type     = stage
+| name     = [[S-IV]]
+| length   = 
+| diameter = 
+| empty    = 
+| gross    = 
+| engines  = 6 × [[RL10]]
+| thrust   = {{cvt|400|kN}}
+| SI       = {{cvt|421|isp}} vacuum
+| burntime = ~482 seconds
+| fuel     = [[Liquid oxygen|LOX]] / [[LH2|LH<sub>2</sub>]]
+}}
+{{Infobox rocket/Stage
+| stageno  = Third
+| type     = stage
+| name     = [[S-V]] (flew inactively)<ref>[http://www.astronautix.com/lvs/saturni.htm Encyclopedia Astronautica - Saturn I] {{webarchive|url=https://web.archive.org/web/20101207080648/http://www.astronautix.com/lvs/saturni.htm|date=2010-12-07}}</ref>
+| length   = 
+| diameter = 
+| empty    = 
+| gross    = 
+| engines  = 2 × [[RL10]]
+| thrust   = {{cvt|133|kN}}
+| SI       = 
+| burntime = ~430 seconds
+| fuel     = [[Liquid oxygen|LOX]] / [[LH2|LH<sub>2</sub>]]
+}}
+}}
+The '''Saturn I'''{{efn|Pronounced "Saturn One"}} was a [[rocket]] designed as the United States' first [[medium lift launch vehicle]] for up to {{convert|20000|lb|kg|adj=on}} [[low Earth orbit]] [[Payload (air and space craft)|payload]]s.<ref name="term">Terminology has changed since the 1960s; back then, 20,000 pounds was considered "heavy lift".</ref> Its development was taken over from the [[Advanced Research Projects Agency]] (ARPA) in 1958 by the newly formed civilian [[NASA]]. Its design proved sound and flexible. It was successful in initiating the development of [[liquid hydrogen]]-fueled rocket propulsion, launching the [[Pegasus satellite program|Pegasus satellites]], and flight verification of the [[Apollo command and service module]] launch phase aerodynamics. 
+
+Ten Saturn I rockets were flown before it was replaced by the [[heavy lift launch vehicle|heavy lift]] derivative [[Saturn IB]], which used a larger, higher [[impulse (physics)|total impulse]] second stage and an improved [[Saturn V instrument unit|guidance and control system]]. It also led the way to development of the [[super heavy-lift launch vehicle|super-heavy lift]] [[Saturn V]] which carried the first men to landings on the Moon in the [[Apollo program]].
+
+President [[John F. Kennedy]] identified the Saturn I, and the [[Saturn I SA-5|SA-5]] launch in particular, as being the point where US lift capability would surpass the Soviets, after being behind since [[Sputnik]].<ref>[https://www.youtube.com/watch?v=ZoT3tF6fv3o Newsreel report of JFK with SA-1 (video)]</ref><ref name="youtube.com">[https://www.youtube.com/watch?v=6DTX9OiKi9U&t=6m4s JFK Speech at Brooks AFB, 21Nov63 (video, on the last full day of his life)]</ref>
+
+==History==
+
+===Origins===
+The Saturn project was started as one of a number of proposals to meet a new [[United States Department of Defense|Department of Defense]] (DoD) requirement for a heavy-lift vehicle to orbit a new class of communications and "other" satellites.<ref name="term"/> The requirements called for a vehicle capable of putting {{convert|20000|to|40000|lb|kg}} into orbit, or accelerating {{convert|6000|to|11900|kg|lb|order=flip}} to [[trans-lunar injection]]. Existing U.S. launchers could place a maximum of about {{convert|3900|lb|kg}} in orbit, but might be expanded to as much as {{convert|9900|lb|kg}} with new high-energy upper stages. In any event, these upper stages would not be available until 1961 at the earliest, and would still not meet the DoD requirements for heavy loads.
+
+[[Wernher von Braun]]'s team at the U.S. [[Army Ballistic Missile Agency]] (ABMA) started studying the problem in April 1957. They calculated that a rocket with the required performance would require a lower-stage booster with a thrust of about 1.5 million [[pound-force]] (6.7 MN) thrust at takeoff. As it happened, the [[United States Air Force|Air Force]] had recently started work on just such an engine, eventually emerging as the [[F-1 (rocket engine)|F-1]]. But the F-1 would not be available in the time frame that the DoD was demanding and would be limited to about 1 million lbf in the short term anyway. Another possibility was a [[Rocketdyne]] engine, then known as the [[E-1 (rocket engine)|E-1]], which provided about {{convert|360000|to|380000|lbf|kN|abbr=on}}, four of which would reach the required thrust levels. This approach became the favorite and was paired with a first stage built from a cluster of nine tanks placed atop a thrust plate where the engines and plumbing would be attached. The design envisaged eight rocket tanks similar to the [[Redstone missile|Redstone]] stage strapped around a central larger tank derived from a [[Jupiter missile|Jupiter]] rocket. The design and diameter similarities would enable the use of the same tooling and facilities used to produce the older tanks, speeding up the design and production phases of the new stage.<ref name=":0">{{Cite web |url=https://gwsbooks.blogspot.com/search?updated-max=2017-10-12T18:08:00-07:00&max-results=7|title=Saturn I: made from 1 Jupiter and 8 Redstones... right?|website=gwsbooks.blogspot.com |language=en|access-date=2020-01-23}}</ref> Contrary to what was reported to the press at the time (and propagated commonly ever since), the tanks were not simply Redstone and Jupiter tanks, but much longer versions built anew at the same diameter.<ref name=":0"/> However, the perception was that the first stage was a cluster of propellant tanks engineered from older rocket designs, leading critics to jokingly refer to it as "'''Cluster's Last Stand"''', a play on the nickname for the [[Battle of the Little Bighorn]], "Custer's Last Stand". 
+
+Von Braun returned the design to DoD in December 1957 as ''A National Integrated Missile and Space Vehicle Development Program'', outlining the new design, then known simply as "Super-Jupiter". Several variations were proposed, using a common clustered first stage, and upper stages based on either the [[Atlas missile|Atlas]] or [[Titan I missile|Titan I]]. ABMA favored the Titan as the Atlas production was extremely high-priority and there was little or no excess capacity to spare. They proposed using the existing Titan tooling at {{convert|120|in|m|adj=on}} diameter, but lengthening it to produce a new {{convert|200|ft|m|adj=on}}-long stage. A [[Centaur (rocket stage)|Centaur]] would be used as a third stage, which was expected to be ready for operational use in 1963, right when the lower two stages would have completed their testing. The resulting three-stage design was much taller and skinnier than the Saturn design that was eventually built.
+
+Advanced Research Projects Agency (ARPA) was formed in February 1958 as part of DoD and was in charge of the requirements. ARPA asked for only one change to the design; concerned that the E-1 was still in early development, they suggested looking at alternatives in order to ensure the rocket would enter production as soon as possible. ABMA quickly responded with a slightly modified design replacing the four E-1's with eight [[H-1 (rocket engine)|H-1]] engines, a minor upgrade to the S-3D engine used on [[Thor missile|Thor]] and Jupiter missiles. They estimated that changing the engines would save about $60 million and as much as two years of research and development time.
+
+Von Braun had earlier referred to Redstone and Jupiter rockets being used as space launchers as the [[Juno I]] and [[Juno II]], respectively, and had submitted proposals for multi-stage versions as the Juno III and IV. He changed the name of the new design to '''Juno V'''. The total development cost of $850 million ($5.6 billion in year-2007 dollars) between 1958 and 1963 also covered 30 research and development flights, some carrying crewed and uncrewed space payloads.
+
+===Work begins===
+Satisfied with the outcome, ARPA Order Number 14-59, dated 15 August 1958, ordered the program into existence:<ref name="Bilstein 1996 p27">Bilstein (1996), [https://history.nasa.gov/SP-4206/ch2.htm#27 p. 27]</ref>
+
+:Initiate a development program to provide a large space vehicle booster of approximately 1,500,000-lb. thrust based on a cluster of available rocket engines. The immediate goal of this program is to demonstrate a full-scale captive dynamic firing by the end of CY 1959.
+
+This was followed on 11 September 1958 with another contract with Rocketdyne to start work on the H-1. On 23 September 1958, ARPA and the Army Ordnance Missile Command (AOMC) drew up an additional agreement enlarging the scope of the program, stating "In addition to the captive dynamic firing..., it is hereby agreed that this program should now be extended to provide for a propulsion flight test of this booster by approximately September 1960". Further, they wanted ABMA to produce three additional boosters, the last two of which would be "capable of placing limited payloads in orbit".
+
+[[File:210521-F-F3405-0002.jpg|thumb|A 1/20th-scale model of first-stage Saturn is prepared for testing in the 16-foot transonic wind tunnel at [[Arnold Air Force Base]] in the early 1960s]]
+
+von Braun had high hopes for the design, feeling it would make an excellent test-bed for other propulsion systems, notably the F-1 if it matured. He outlined uses for the Juno V as a general carrier vehicle for research and development of "offensive and defensive space weapons". Specific uses were forecast for each of the military services, including navigation satellites for the Navy; reconnaissance, communications, and meteorological satellites for the Army and Air Force; support for Air Force crewed missions; and surface-to-surface logistics supply for the Army at distances up to 6400 kilometers. von Braun also proposed using the Juno V as the basis of a crewed lunar mission as part of [[Project Horizon]]. Juno could lift up to 20,000 pounds (9,000&nbsp;kg) into low Earth orbit, and he proposed launching 15 of them to build a {{convert|200000|lb|abbr=on}} lunar spacecraft in Earth orbit.
+
+Even by this point the name "Saturn", as "the one after Jupiter" was being used. One early ARPA report noted: "The SATURN is considered to be the first real space vehicle as the Douglas DC-3 was the first real airliner and durable work-horse in aeronautics". The name change became official in February 1959.
+
+===Transfer to NASA===
+The formation of NASA on 29 July 1958 led to an effort to collect the existing heavy-launch rocket programs and select a single set of designs for future work. At the time, both the Air Force and [[US Army]] had teams developing such vehicles, the Army's Saturn and the Air Force's [[Space Launching System]] (SLS).<ref>Not to be confused with [[Space Launch System]].</ref> The SLS used a set of common modular components with solid fuel boosters and hydrogen/oxygen upper stages to allow a wide variety of launch configurations and payload weights. Both groups had also developed plans for crewed lunar bases, ABMA's Horizon with its [[Earth Orbit Rendezvous]] method of building a large lunar rocket in Earth orbit, and the Air Force's [[Lunex Project]] which planned on launching a single huge lander using the largest of the SLS configurations. As if this were not enough, NASA's own engineers had started the design of their own [[Nova (NASA rocket)|Nova]] design series, planning to use it in the [[direct ascent]] profile similar to the Air Force's approach.
+
+Von Braun was asked to chair a committee to study the existing efforts and write up recommendations. The committee presented their report on 18 July 1958, starting with a criticism of how the US program had been mishandled to date and pointing out that the Soviet program was definitely ahead. It went on to describe five "generations" of rockets, starting with the early Vanguard, through the Juno, [[Intercontinental ballistic missile|ICBM]]s like Atlas and Titan, clustered designs like the Saturn, and finally, the ultimate development, a cluster using the F-1 with {{convert|6|e6lbf|MN}} of thrust. The report went on to outline a crewed exploration program using these rockets as they become available; using existing ICBMs a small four-man space station could be operational 1961, the clusters would support a crewed lunar landing in 1965–1966 and a larger 50-man space station by 1967, while the largest of the rockets would support large Moon expeditions in 1972, set up a permanent Moon base in 1973–1974, and launch crewed interplanetary trips in 1977.
+
+In December 1958, all of the teams gathered to present their designs. NASA selected von Braun's proposal on 6 January 1959, giving it a vital boost. At the end of January, NASA outlined their complete development program. This included the Vega and Centaur upper stages, as well as the Juno V and their own Nova boosters. Vega was later cancelled when information on the formerly secret [[RM-81 Agena|Agena]] upper stage was released (then known as "Hustler"), and it had performance roughly comparable to NASA's design.
+
+===Near-cancellation===
+Progress on the Saturn design seemed to go smoothly. In April 1959, the first H-1 engines started arriving at ABMA, and test firings started in May. Construction of the [[Cape Canaveral Air Force Station Launch Complex 34|Complex 34]] launch sites started at [[Cape Canaveral Air Force Station|Cape Canaveral]] in June.
+
+Then, quite unexpectedly, on 9 June 1959, [[Herbert York]], Director of Department of Defense Research and Engineering, announced that he had decided to terminate the Saturn program. He later stated that he was concerned that the project was taking ARPA money from more pressing projects, and that as it seemed upgrades to existing ICBMs would provide the needed heavy-lift capability in the short term. As ABMA commander [[John B. Medaris]] put it:
+
+:By this time, my nose was beginning to sniff a strange odor of "fish". I put my bird dogs to work to try to find out what was going on and with whom we had to compete. We discovered that the Air Force had proposed a wholly different and entirely new vehicle as the booster for [[Dynasoar]], using a cluster of Titan engines and upgrading their performance to get the necessary first-stage thrust for take-off. This creature was variously christened the Super Titan, or the Titan C. No work had been done on this vehicle other than a hasty engineering outline. Yet the claim was made that the vehicle in a two-stage or three-stage configuration could be flown more quickly than the Saturn, on which we had already been working hard for many months. Dates and estimates were attached to that proposal which at best ignored many factors of costs, and at worst were strictly propaganda.
+
+Looking to head off the cancellation, Saturn supporters from the DoD and ARPA drafted their own memo arguing against the cancellation. Working against them was that neither the Army nor NASA had any in-writing requirement for the booster at that time. A three-day meeting between 16 and 18 September 1959 followed, where York and Dryden reviewed Saturn's future and discussed the roles of the Titan C and Nova. The outcome was equally unexpected; York agreed to defer the cancellation and continue short-term funding, but only if NASA agreed to take over the ABMA team and continue development without the help of the DoD. NASA was equally concerned that by relying on third parties for their boosters they were putting their entire program in jeopardy, and were very open to the idea of taking over the team.
+
+As the parties continued discussions over the next week an agreement was hammered out; von Braun's team at ABMA would be kept together and continue working as the lead developers of Saturn, but the entire organization would be transferred to NASA's management. By a presidential executive order on 15 March 1960, ABMA became NASA's [[George C. Marshall Space Flight Center]] (MSFC).
+
+=== Selecting the upper stages===
+In July 1959, a change request was received from ARPA to upgrade the upper stage to a much more powerful design using four new {{convert|20000|lbf|kN|abbr=on}} liquid hydrogen / [[liquid oxygen]] powered engines in a larger-diameter {{convert|160|in|m|adj=on}} second stage, with an upgraded Centaur using two engines of the same design for the third stage. On this change Medaris noted:
+
+:For reasons of economy we had recommended, and it had been approved, that in building the second stage, we would use the same diameter as the Titan first stage{{spaced ndash}}120 inches. The major costs of tooling for the fabrication of missile tanks and the main structure is related to the diameter. Changes in length cost little or nothing in tooling. How the tanks are divided internally, or the structure reinforced inside, or the kind of structural detail that is used at the end in order to attach the structure to a big booster below, or to a different size stage above, have very little effect on tooling problems. However, a change in diameter sets up a major question of tools, costs, and time.
+
+:Suddenly, out of the blue came a directive to suspend work on the second stage, and a request for a whole new series of cost and time estimates, including consideration of increasing the second stage diameter to 160 inches. It appeared that Dr. York had entered the scene, and had pointed up the future requirements of [[Boeing X-20 Dyna-Soar|Dynasoar]] as being incompatible with the 120-inch diameter. He had posed the question of whether it was possible for the Saturn to be so designed as to permit it to be the booster for that Air Force project.
+
+:We were shocked and stunned. This was no new problem, and we could find no reason why it should not have been considered, if necessary, during the time that the Department of Defense and NASA were debating the whole question of what kind of upper stages we should use. Nevertheless, we very speedily went about the job of estimating the project on the basis of accepting the 160-inch diameter. At the same time, it was requested that we submit quotations for a complete operational program to boost the Dynasoar for a given number of flights. As usual, we were given two or three numbers, rather than one fixed quantity, and asked to estimate on each of them.
+
+In order to reach some sort of accommodation, a group pulled from NASA, Air Force, ARPA, ABMA, and the Office of the Department of Defense Research and Engineering formed under the [[Silverstein Committee]] in December. von Braun was skeptical of liquid hydrogen as an upper stage fuel, but the Committee convinced him that it was the way to go on future upper stage development. Once these changes had been made, NASA's booster project was now entirely free of any dependence on military developments. At that point any sort of upper stage was fair game, and "If these propellants are to be accepted for the difficult top-stage applications", the committee concluded, "there seem to be no valid engineering reasons for not accepting the use of high-energy propellants for the less difficult application to intermediate stages".
+
+The Committee outlined a number of different potential launch configurations, grouped into three broad categories. The "A" group were low-risk versions similar to the Saturn designs proposed prior to the meeting; the original design using Titan and Centaur upper stages became the [[Saturn A-1|A-1]], while another model replacing the Titan with a cluster of IRBMs became [[Saturn A-2|A-2]]. The [[Saturn B-1|B-1]] design proposed a new second stage replacing the A-2s cluster with a new four-engine design using the H-1 like the lower stage. There were three C-series models that replaced all of the upper stages with liquid hydrogen ones.<ref>{{Cite book |last=Bilstein |first=Roger E. |url=https://ia904602.us.archive.org/11/items/stagestosaturnte00bilsrich/stagestosaturnte00bilsrich.pdf |title=Stages to Saturn: a technological history of the Apollo/Saturn launch vehicles |date=1996 |publisher=National Aeronautics and Space Administration, NASA History Office : For sale by the U.S. G.P.O., Supt. of Docs |isbn=978-0-16-048909-9 |series=The NASA history series |location=Washington, DC |pages=48, 49 }}</ref> 
+
+The C-1 used the existing S-I clustered lower, adding the new S-IV stage with four new {{convert|15000|to|20000|lbf|kN|abbr=on}} engines, and keeping the two-engine Centaur on top, now to be known as the S-V stage. The [[Saturn C-2|C-2]] model added a new S-III stage with two new {{convert|150000|to|200000|lbf|kN|abbr=on}} engines, keeping the [[S-IV]] and [[S-V]] on top. The [[Saturn C-3|C-3]] configuration added the S-II stage with four of these same engines, keeping only the S-III and S-IV on top. The C models easily outperformed the A's and B's, with the added advantage that they were interchangeable and could be built up in order to fit any needed payload requirement. 
+
+===Saturn emerges===
+Of these new stage designs, only the S-IV would ever be delivered, and not in the form that was drawn up in the Committee report. In order to meet development schedules a cluster of six Centaur engines were placed in the new {{convert|220|in|m|adj=on}} stage to produce the "new" [[S-IV]] of roughly the same performance as the original four upgraded engines. A large number of small engines are less efficient and more problematic than a smaller number of large engines, and this made it a target for an early upgrade to a single [[J-2 (rocket engine)|J-2]]. The resulting stage, the [[S-IVB]], improved performance so much that the Saturn was able to launch the Apollo [[Apollo Command/Service Module|CSM]], proving invaluable during the [[Apollo Project]].
+
+In the end, the Titan C was never delivered, and the Air Force instead turned to "thrust augmented" [[LGM-25C Titan II|Titan IIs]] using clustered [[Solid-propellant rocket|solid-fuel rockets]]. These new designs, the [[Titan III]]s, became the DoD's main heavy-lift launch vehicle for decades afterward as it cost significantly less to manufacture and fly, in part due to using [[Hypergolic propellant|hypergolic propellants]] that could be stored at room temperature. An important factor in this decision was that the DoD preferred to have a launch vehicle that they were in complete control of instead of having to share the Saturn with NASA. Of all Titan III/[[Titan IV|IV]] vehicles launched during its 40-year run, only a handful carried NASA payloads.<ref>{{Cite web |title=SP-4402 Origins of NASA Names |url=https://history.nasa.gov/SP-4402/ch1.htm |access-date=2022-03-12 |website=history.nasa.gov |publisher=NASA}}</ref><ref name="Saturn Illustrated Chronology..."/>
+
+Likewise, the development of the Titan III eliminated the need for the "flexible" staging concepts of the Saturn, which was now only intended to be used for crewed launches in the Apollo program. With the need for flexibility in launch configuration removed, most of these designs were subsequently dropped. Only the S-V survived in its original form. The S-IV appeared in modified form and the Saturn V featured an entirely different S-II stage. The C-5 was confirmed as NASA's choice for the Apollo program in early 1962, and was named the Saturn&nbsp;V.<ref>{{Cite web |title=SP-4402 Origins of NASA Names |url=https://history.nasa.gov/SP-4402/ch1.htm |access-date=2022-03-12 |website=history.nasa.gov |publisher=NASA}}</ref><ref name="Saturn Illustrated Chronology...">{{Cite web |last=Akens |first=David S. |date=January 20, 1971 |title=Saturn Illustrated Chronology |url=http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19740004382_1974004382.pdf |url-status=dead |archive-url=https://web.archive.org/web/20051031114339/http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19740004382_1974004382.pdf |archive-date=October 31, 2005 |access-date=August 7, 2020 |website=[[NASA]]}}</ref> The C-1 became the Saturn I. The C-1B became the Saturn IB.<ref name="Saturn Illustrated Chronology..." />
+
+The Saturn I made its [[Saturn I SA-1|maiden flight on 27 October 1961]] with a dummy upper stage and partially fueled first stage. Tension in the blockhouse was high as no launch vehicle to date had been successful on the first attempt and there was the widespread fear of a pad explosion. As the Saturn was the largest booster yet flown, such an event was sure to be extremely destructive, possibly putting the launch complex out of use for six months.
+
+In the end, these worries subsided as the booster lifted and performed a flawless test flight. Three more flights with dummy upper stages followed over the next 17 months, which were all completely or mostly successful. Two of them had the S-IV filled with [[Project Highwater|water and detonated at high altitude]] after stage separation to form an ice cloud that was then photographed.
+
+[[File:Seamans, von Braun and President Kennedy at Cape Canaveral - GPN-2000-001843.jpg|thumb|Von Braun, with JFK pointing at Saturn I at Cape Canaveral on 16 November 1963, weeks prior to its launch]]
+
+Flight #5 in January 1964 was the first to carry a live S-IV, which restarted its engine in orbit to boost to a high altitude where it would remain until decaying two years later. Another two flights followed during the year with boilerplate Apollo CSMs.
+
+By this point, the advent of the Titan III had robbed the Saturn of a role as a DoD launcher and with the newer, improved Saturn IB in development (as the Apollo CSM ended up being heavier than originally expected and so needed a more powerful launch vehicle), the booster quickly became orphaned and no practical use could be found for it.
+
+==Uses in service==
+The main payload of the Saturn I was the [[Boilerplate (spaceflight)|boilerplate]] version of the Apollo Command and Service Modules and [[Apollo Spacecraft#Launch Escape System (LES)|Launch Escape System]]. The final three also carried Pegasus micrometeoroid satellites in the second stage-spacecraft adapter.
+
+The Saturn I was considered for launch of the [[X-20 Dyna-Soar]] spaceplane,<ref name="Bilstein 1996 p57">Bilstein (1996), [https://history.nasa.gov/SP-4206/ch3.htm#57 p. 57]</ref> and later, for launching a [[Project Gemini|Gemini capsule]] on a [[Advanced Gemini#Circumlunar_missions|proposed circumlunar mission]].<ref>{{cite web |url=http://www.astronautix.com/g/gemini-saturnib.html |title=Gemini-Saturn IB |website=astronautix.com}}</ref><ref>{{cite book |title=Gemini Applications For Lunar Reconnaissance - McDonnell Report NO. A634}}</ref>
+With funding of the Dyna-Soar cut in 1963 and Apollo development already far progressed, these proposals were however never realized.
+
+Much later, Saturn I was also considered as a [[short range ballistic missile]] system in the [[TABAS]] concept.{{cn|date=July 2023}} TABAS armed the Saturn with {{convert|25|MT|lb}} of [[conventional weapon]]s in a mechanical carrier system that ensured that the missile would hit and destroy an enemy runway, knocking it out of action for three days. The system was considered too dangerous to deploy; when launched it would appear to be a nuclear strike and might invite a response-in-kind.
+
+==Description==
+
+===Specifications===
+The S-V third stage was developed as the Centaur rocket stage, It was flown inactively four times on the Saturn I with the tanks filled with water. It never flew an active mission. The S-V would become an upper stage for the [[Atlas-Centaur]] and Titan III launch vehicles and their derivatives.
+
+{| class="wikitable plainrowheaders"
+|-
+! scope="col" | Parameter
+! scope="col" | [[S-I]] – 1st stage
+! scope="col" | [[S-IV]] – 2nd stage
+! scope="col" | [[S-V]] – 3rd stage
+|-
+! scope="row" | Height (m)
+| 24.48
+| 12.19
+|  9.14
+|-
+! scope="row" | Diameter (m)
+| 6.52
+| 5.49
+| 3.05
+|-
+! scope="row" | Gross mass (kg)
+| 432,681
+|  50,576
+|  15,600
+|-
+! scope="row" | Empty mass (kg)
+| 45,267
+|  5,217
+|  1,996
+|-
+! scope="row" | Engines
+| 8 × H-1
+| 6 × RL10
+| 2 × RL10
+|-
+! scope="row" | Thrust (kN)
+| 7,582
+| 400
+| 133
+|-
+! scope="row" | ISP (sec.)
+| 288
+| 410
+| 425
+|-
+! scope="row" | ISP (km/s)
+| 2.82
+| 4.02
+| 4.17
+|-
+! scope="row" | Burn duration (sec.)
+| 150
+| 482
+| 430
+|-
+! scope="row" | Propellant
+| [[RP-1]] / [[Liquid oxygen|LOX]]
+| [[Liquid hydrogen|LH<sub>2</sub>]] / LOX
+| LH<sub>2</sub> / LOX
+|}
+
+===S-I stage===
+{{Main article|S-I}}
+
+[[File:S-I rocket stage (9801761).jpg|thumb|A diagram of the S-I first stage of the Saturn I]]
+
+The S-I first stage was powered by eight [[Rocketdyne H-1|H-1]] rocket engines burning [[RP-1]] fuel with liquid oxygen (LOX) as oxidizer. The propellant tanks consisted of a central [[Jupiter IRBM|Jupiter rocket]] tank containing LOX, surrounded by a cluster of eight [[Redstone rocket]] tanks: four painted white, containing LOX; and four painted black, containing the RP-1 fuel. The four outboard engines were mounted on [[gimbal]]s, allowing them to be steered to guide the rocket. On the Block II vehicles (SA-5 through SA-10), eight fins provided aerodynamic stability in the flight through the atmosphere.
+
+{{Rocket specifications
+| length main = {{convert|80.3|ft|m}}
+| diameter main = {{convert|21.4|ft|m}}
+| engine = 8 × H-1
+| thrust main = {{convert|1,500,000|lbf|kN}}
+| burn time = 150 seconds
+| fuel = [[RP-1]] / [[Liquid oxygen|LOX]]
+}}
+
+===S-IV stage===<!-- This section is linked from [[Saturn V]] -->
+{{Main|S-IV}}
+
+[[File:S-IV rocket stage.jpg|thumb|A diagram of the S-IV second stage of the Saturn I]]
+
+The S-IV second stage was powered by six [[RL10]] rocket engines burning [[liquid hydrogen]] (LH<sub>2</sub>) as fuel with LOX as oxidizer, mounted on gimbals. The propellant tanks used a single, common bulkhead to separate the LOX and LH<sub>2</sub> propellant tanks, saving 20% of structural weight along with the associated length and complexity of construction.
+
+{{Rocket specifications
+| length main = {{convert|40|ft|m}}
+| diameter main = {{convert|18|ft|m}}
+| engine = 6 × RL10
+| thrust main = {{convert|90,000|lbf|kN}}
+| burn time = ~410 seconds
+| fuel = LH<sub>2</sub> / LOX
+}}
+
+===Saturn I Instrument Unit===
+[[File:Saturn I Block II IUs.jpg|thumb|upright|The version 1 (top) and the version 2 (bottom) of the Instrument Unit.]]
+<!--[[File:Saturn-I Instrument unit.jpg|thumb|300px|The version 2 of the Instrument Unit under construction for use on SA-8 in the foreground, with the version 3 for the Saturn V and IB in the background.]] -->
+
+Saturn I Block I vehicles (SA-1 to SA-4) were guided by instruments carried in canisters on top of the S-I first stage, and included the ST-90 stabilized platform, made by Ford Instrument Company and used in the Redstone missile.<ref name="Bilstein 1996 p243">Bilstein (1996), [https://history.nasa.gov/SP-4206/ch8.htm#243 p. 243].</ref> These first four vehicles followed ballistic, non-orbital trajectories, and the dummy upper stages did not separate from the single powered stage.
+
+The Block II vehicles (SA-5 to SA-10) included two powered stages, and went into orbits. Beginning with SA-5, the guidance instruments were carried on the [[Saturn V Instrument Unit|instrument unit (IU)]], just ahead of the S-IV stage. The first version of the IU was {{convert|154|in|m}} in diameter and {{convert|58|in|cm}} high, and was both designed and built by [[Marshall Space Flight Center]]. Guidance, telemetry, tracking, and power components were contained in four pressurized, cylindrical containers attached like spokes to a central hub.<ref>''The Apollo "A"/Saturn C-1 Launch Vehicle System''</ref> This version flew on SA-5, SA-6, and SA-7.
+
+MSFC flew version 2 of the IU on SA-8, SA-9, and SA-10. Version 2 was the same diameter as version 1, but only {{convert|34|in|cm}} high. Instead of pressurized containers, the components were hung on the inside of the cylindrical wall, achieving a reduction in weight.<ref>''Saturn I Summary'' PDF p. 36</ref>
+
+The guidance computer for Block II was the IBM [[ASC-15]]. Other instruments carried by the IU included active components, that guided the vehicle; and passenger components, that telemetered data to the ground for test and evaluation for use in later flights. The ST-90 stabilized platform was the active IMU for SA-5 and the first stage of SA-6. The [[ST-124-M3 inertial platform|ST-124]] was the passenger on SA-5 and active for the second stage of SA-6 and subsequent missions. The IU had an optical window to allow alignment of the inertial platform before launch.
+
+=== S-V stage ===
+{{Main|S-V}}
+[[File:Saturn-s-v-stage, Saturn Illustrated Chronology, April 1957 to November 1962, p10.jpg|thumb|250x250px|Saturn S-V stage illustration]]
+The S-V stage was intended to be powered by two RL-10A-1 engines burning liquid hydrogen as fuel and liquid oxygen as oxidizer. The propellant tanks used a common bulkhead to separate the propellants. 
+
+[[File:S-V Stage.jpg|alt=|thumb|The S-V stage on SA-4.]]
+The S-V stage was flown four times<ref>{{Cite web|title=Saturn Illustrated Chronology - Part 2|url=https://history.nasa.gov/MHR-5/part-2.htm|access-date=2020-09-14|website=history.nasa.gov|date=15 May 1965 }}</ref> on missions SA-1 to [[Saturn I SA-4|SA-4]]. All four of these missions had the S-V's tanks filled with water to be used a ballast during launch. The stage was never flown in an active configuration on any Saturn launch vehicle. This stage was also used on the [[Atlas LV-3C|Atlas-LV3C]] as the Centaur, modern derivatives of which are still flown today, making it the only Saturn rocket stage still currently operating.
+
+{{Rocket specifications
+| length main = {{convert|29.9|ft|m}}
+| diameter main = {{convert|10|ft|m}}
+| engine = 2 × RL10
+| thrust main = {{convert|2,9899|lbf|kN}}
+| burn time = ~430 seconds 
+| fuel = LH<sub>2</sub> / LOX
+}}
+
+==Saturn I launches==
+[[File:Saturn I profiles.jpg|thumb|center|500px|Saturn I rocket profiles SA-1 to SA-10]]
+
+{| class="wikitable"
+|-
+! Serial number
+! Mission
+! Launch date (UTC)
+! Notes
+|-
+| SA-1
+| [[SA-1 (Apollo)|SA-1]]
+| October 27, 1961<br/>15:06:04
+| First test flight. Block I. Suborbital. Range: 398&nbsp;km. Apogee: 136.5&nbsp;km. Apogee Mass: 115,700&nbsp;lb (52,500&nbsp;kg). Dummy S-IV and S-V stages.
+|-
+| SA-2
+| [[SA-2 (Apollo)|SA-2]]
+| April 25, 1962<br/>14:00:34
+| Second test flight. Block I. Suborbital. 86,000&nbsp;kg water released at apogee of 145&nbsp;km, first [[Project Highwater]] launch. Dummy S-IV and S-V stages.
+|-
+| SA-3
+| [[SA-3 (Apollo)|SA-3]]
+| November 16, 1962<br/>17:45:02
+| Third test flight. Block I. Suborbital. 86,000&nbsp;kg water released at apogee of 167&nbsp;km, second Project Highwater launch. Dummy S-IV and S-V stages.
+|-
+| SA-4
+| [[SA-4 (Apollo)|SA-4]]
+| March 28, 1963<br/>20:11:55
+| Fourth test flight. Block I. Suborbital. Dummy S-IV second stage and S-V third stage. Apogee: 129&nbsp;km. Range: 400&nbsp;km.
+|-
+| SA-5
+| [[SA-5 (Apollo)|SA-5]]
+| January 29, 1964<br/>16:25:01
+| First live S-IV second stage. First Block II. First to orbit: 760 x 264&nbsp;km. Mass: 38,700&nbsp;lb (17,550&nbsp;kg). Decayed 30 April 1966. JFK identified this launch as the one which would place US lift capability ahead of the Soviets, after being behind since Sputnik.<ref name="youtube.com"/>
+|-
+| SA-6
+| [[AS-101]]
+| May 28, 1964<br/>17:07:00
+| First Apollo [[Boilerplate (spaceflight)|boilerplate]] CSM launch. Block II. Orbit: 204 x 179&nbsp;km. Mass: 38,900&nbsp;lb (17,650&nbsp;kg). Apollo BP-13 decayed 1 June 1964.
+|-
+| SA-7
+| [[AS-102]]
+| September 18, 1964<br/>16:22:43
+| Second Apollo boilerplate CSM launch. Block II. Orbit: 203 x 178&nbsp;km. Mass: 36,800&nbsp;lb (16,700&nbsp;kg). Apollo BP-15 decayed 22 September 1964.
+|-
+| SA-9
+| [[AS-103]]
+| February 16, 1965<br/>14:37:03
+| Third Apollo boilerplate CSM. First Pegasus micrometeoroid satellite. Orbit: 523 x 430&nbsp;km. Mass: 3,200&nbsp;lb (1,450&nbsp;kg). Pegasus 1 decayed 17 September 1978. Apollo BP-26 decayed 10 July 1985.
+|-
+| SA-8
+| [[AS-104]]
+| May 25, 1965<br/>07:35:01
+| Fourth Apollo boilerplate CSM. Only night launch. Second Pegasus micrometeoroid satellite. Orbit: 594 x 467&nbsp;km. Mass: 3,200&nbsp;lb (1,450&nbsp;kg). Pegasus 2 decayed 3 November 1979. Apollo BP-16 decayed 8 July 1989.
+|-
+| SA-10
+| [[AS-105]]
+| July 30, 1965<br/>13:00:00
+| Third Pegasus micrometeoroid satellite. Orbit: 567 x 535&nbsp;km. Mass: 3,200&nbsp;lb (1,450&nbsp;kg). Pegasus 3 decayed 4 August 1969. Apollo BP-9A decayed 22 November 1975.
+|}
+
+For further launches of Saturn-1 series vehicles, see the [[Saturn IB]] page.
+
+==Saturn I rockets on display==
+{{As of|2021}}, there are three locations where Saturn I test vehicles (or parts thereof) are on display:<ref>{{cite web |title=Space Launch Report - Saturn Vehicle History |url=http://spacelaunchreport.com/satstg.html
+|archive-url=https://web.archive.org/web/20220317014845/http://spacelaunchreport.com/satstg.html |archive-date=17 March 2022 |url-status=usurped}}</ref>
+
+===Block 1 test vehicles===
+'''SA-T''' First Saturn I Static Test stage. Manufactured at Marshall Space Flight Center, used in several MSFC static firing tests from 1960, then shipped and used at the [[Michoud Assembly Facility]] for fit testing, before being returned to Alabama. Now on horizontal display, next to the static test tower at Marshall Space Flight Center. In 2019, it was reported that this stage has been made available by NASA for donation to an organization, with the only provision being an approximately $250,000 "shipping fee" for transportation costs.<ref>{{cite web |title=C/Net News - NASA is giving away an Apollo-era Saturn rocket |url=https://www.cnet.com/news/nasa-is-giving-away-a-free-apollo-era-saturn-rocket/ |date=19 July 2019}}</ref>
+
+With apparently no inquiries by qualified institutions to obtain the SA-T stage, the booster was demolished on or around April 4, 2022.<ref>{{cite web |last1=Wise |first1=Derek |title=Apollo-era Saturn rocket destroyed under NASA's watch |work=Space Explored |url=https://spaceexplored.com/2022/04/05/saturn-rocket-destroyed/ |date=5 April 2022}}</ref><gallery>
+File:Saturn I test article.jpg|SA-T, located on the north side of MSFC Static Test Stand, 1965.
+File:CLOSE-UP VIEW OF THE FIRST STAGE OF THE SATURN I ROCKET, SHOWING A DETAIL VIEW OF THE ENGINE CLUSTER. THE SATURN I ROCKET WAS THE FIRST UNITED STATES ROCKET TO HAVE MULTIPLE HAER ALA,45-HUVI.V,7D-6.tif|SA-T at MSFC
+File:SATURN ROCKET ENGINE LOCATED ON NORTH SIDE OF STATIC TEST STAND - DETAILS OF THE EXPANSION NOZZLE. - Marshall Space Flight Center, Saturn Propulsion and Structural Test HAER ALA,45-HUVI.V,7D-29.tif|Alternate photo of SA-T at MSFC.
+File:SOUTHEAST ELEVATION OF STATIC TEST TOWER. - Marshall Space Flight Center, Saturn Propulsion and Structural Test Facility, East Test Area, Huntsville, Madison County, AL HAER ALA,45-HUVI.V,7D-7.tif|MSFC Static Test Stand, SA-T at bottom right.
+File:Propulsion and Structural Test Facility Highsmith.jpg|MSFC Static Test Stand, with SA-T at the left.
+</gallery>'''SA-D''' Saturn I Block 1 Dynamic Test Vehicle. Manufactured at MSFC, used in several MSFC dynamic tests through 1961.<ref>{{Citation |last=NASA/Marshall Space Flight Center |title=Saturn I in the Dynamic Test Stand |date=1961-06-01 |url=http://archive.org/details/MSFC-6413237 |access-date=2026-03-21}}</ref> Now on display in a vertical position with dummy upper stage in the rocket garden near MSFC headquarters, alongside several examples of heritage vehicles such as the [[V-2 rocket]] (A4), Redstone, Jupiter-C and Jupiter IRBM. <gallery>
+File:MSFC rocket park.jpg|SA-D at the back, between other rockets developed at MSFC.
+File:Space Launch System Adapter.jpg|NASA moving the SLS launch vehicle stage adapter, with SA-D at the back.
+</gallery>
+
+===Block 2 test vehicle===
+'''SA-D5''' Block 2 Dynamic Test Vehicle - consists of S-I-D5 Booster stage and S-IV-H/D hydrostatic/dynamic upper stage, used in tests at MSFC dynamic stand in 1962. It was also shipped and used for checkout at LC-37B at [[Cape Canaveral]] in 1963. It was returned to Alabama and modified for use as an S-IB dynamic test stage. Donated by NASA/MSFC to the State of Alabama at the same time as the [[Saturn V Dynamic Test Vehicle]] and now on display in a vertical position at the [[U.S. Space and Rocket Center]] (formerly Alabama Space and Rocket Center), Huntsville, Alabama, where it has become a very familiar local landmark. <gallery>
+File:Alabama Space and Rocket Center Rocket Garden 1970.jpg|SA-D5 (left) at the Alabama Space and Rocket Center, 1970
+File:USSRC Rocket Park.JPG|SA-D5 (left) at the U.S.  Space & Rocket Center, 2011.
+File:Saturn1 rocket.jpg|SA-D5 at the U.S.  Space & Rocket Center, 2017.
+</gallery>
+
+==See also==
+{{Portal|Spaceflight}}
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+
+==Notes==
+{{notelist}}
+
+== References ==
+
+===Citations===
+{{Reflist}}
+
+===Bibliography===
+* {{cite book|last=Bilstein|first=Roger E.|title=Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles|url=https://history.nasa.gov/SP-4206/sp4206.htm|publisher=NASA|series=The NASA History Series|isbn=978-0-16-048909-9|location=Washington|year=1996|archive-url=https://web.archive.org/web/20041015005320/https://history.nasa.gov/SP-4206/sp4206.htm|archive-date=2004-10-15}}
+* {{cite book|last=Cadbury|first=Deborah|title=Space Race: The Epic Battle Between America and The Soviet Union for Dominion of Space|url=https://archive.org/details/spaceraceepicbat00cadb|url-access=registration|year=2006|publisher=Harper Collins Publishers|location=New York|isbn=978-0-06-084553-7}}
+* {{cite book|last1=Dawson|first1=Virginia P.|title=Taming Liquid Hydrogen: The Centaur Upper Stage Rocket 1958-2002|year=2004|publisher=NASA|series=The NASA History Series|location=Washington|first2=Mark D. |last2=Bowles |url=https://history.nasa.gov/SP-4230.pdf|isbn=978-0-16-073085-6|archive-url=https://web.archive.org/web/20060929004415/https://history.nasa.gov/SP-4230.pdf|archive-date=2006-09-29}}
+* {{cite book|last=Neufeld|first=Michael J.|title=von Braun: Dreamer of Space, Engineer of War|year=2007|publisher=Alfred A. Knopf|location=New York|isbn=978-0-307-26292-9|url-access=registration|url=https://archive.org/details/vonbraundreamero00neuf}}
+* [https://web.archive.org/web/20051031114815/http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19710065502_1971065502.pdf NASA Technical Memorandum X-881 - Apollo Systems Description Vol II - Saturn launch vehicles (PDF)]
+
+{{Expendable launch systems}}
+{{US launch systems}}
+{{Saturns}}
+{{Apollo program hardware}}
+
+[[Category:1961 in spaceflight]]
+[[Category:1962 in spaceflight]]
+[[Category:1963 in spaceflight]]
+[[Category:1964 in spaceflight]]
+[[Category:1965 in spaceflight]]
+[[Category:Apollo program]]
+[[Category:Vehicles introduced in 1961]]
+[[Category:Saturn I]]

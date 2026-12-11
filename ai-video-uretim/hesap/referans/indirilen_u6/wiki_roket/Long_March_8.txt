@@ -1,0 +1,433 @@
+{{Short description|Chinese orbital launch vehicle}}
+{{Use British English|date=December 2020}}
+{{use dmy dates|date=December 2020}}
+{{Infobox rocket
+| name           = Long March 8
+| image          = CZ-8 Y1 rendering.jpg
+| caption        = Rendering of Long March 8 Y1
+
+| function       = Orbital launch vehicle
+| manufacturer   = [[China Academy of Launch Vehicle Technology]] (CALT)
+| country-origin = [[China]]
+
+| pcost          = <!-- project cost, optional -->
+| cpl            = <!-- cost per launch, optional -->
+| alt-cpl        = <!-- cost in alternative currency, optional -->
+
+| height         = {{Indented plainlist|
+* '''CZ-8 (core only)''': {{cvt|48|m}}<ref name=CZ8Y2>{{cite web |title=长征八号遥二运载火箭飞行试验取得圆满成功 |url=http://finance.people.com.cn/n1/2022/0227/c1004-32360646.html |website=people.cn |access-date=18 March 2023 |language=zh-cn |date=27 February 2022}}</ref>
+* '''CZ-8''': {{cvt|50.34|m}} 
+* '''CZ-8A''': {{cvt|50.5|m}}<ref name=CZ8A>{{cite journal |last1=Zhengyu |first1=Song |last2=Lidong |first2=Liu |last3=Xiaofei |first3=Chen |last4=Shanshu |first4=Xu |last5=Yitian |first5=Wu |title=Development and Key Technologies of Long March 8 Family: China's Next-generation Medium-lift Launchers |journal=Journal of Astronautics |date=April 2023 |volume=44 |issue=4 |pages=476-485 |doi=10.3873/j.issn.1000-1328.2023.04.002 |url=https://www.researchgate.net/publication/370029751_xinyidaizhongxingxilieyunzaihuojianzhangzhengbahaodefazhanjiqiguanjianjishu |access-date=7 June 2024}}</ref>
+}}
+| diameter       = {{cvt|3.35|m}}
+| mass           = {{Indented plainlist|
+* '''CZ-8 (core only)''': {{cvt|198000|kg}}<ref name=CZ8Y2/>
+* '''CZ-8''': {{cvt|356000|kg}} 
+* '''CZ-8A''': {{cvt|371000|kg}}<ref name=CZ8A/>
+}}
+
+| stages         = 2
+
+| capacities = 
+{{Infobox rocket/payload
+  | location     = [[Sun-synchronous orbit|SSO]] 
+  | altitude     = {{cvt|700|km}}
+  | kilos        = {{Indented plainlist|
+* '''CZ-8 (core only)''': {{cvt|3000|kg}}<ref name=CZ8Y2/>
+* '''CZ-8''': {{cvt|5000|kg}}
+* '''CZ-8A''': {{cvt|7000|kg}}<ref name=CZ8A2ndstage>{{cite web |title=长征八号改进型火箭二子级暨通用氢氧末级全系统试车成功！长征八号改进型火箭今年首飞  (All-Systems testing of upgraded Long March 8 second stage/universal LH2/LOX upper stage a success! Upgraded Long March 8 will first launch this year) |url=https://mp.weixin.qq.com/s/dxbzGMZdnlaUbucH6FczjA |publisher=[[China Academy of Launch Vehicle Technology|CALT]] |access-date=7 June 2024 |language=Chinese}}</ref>
+}}
+  }}
+{{Infobox rocket/payload
+  | location     = [[Low Earth orbit|LEO]]
+  | kilos        = {{cvt|8100|kg}}
+  }}
+
+{{Infobox rocket/payload
+  | location     = [[Geostationary transfer orbit|GTO]]
+  | kilos        = {{cvt|2800|kg}}
+  }}
+
+{{Infobox rocket/payload
+  | location     = [[Trans-lunar injection|TLI]]
+  | kilos        = {{cvt|1500|kg}}
+  }}
+
+| family         = 
+| derivatives    = <!--derived rockets, optional-->
+| comparable     = {{Flatlist|
+* [[Soyuz-2 (rocket)|Soyuz-2]]
+* [[Antares (rocket)|Antares]]
+* [[Falcon 9]]
+* [[Atlas V]]
+* [[Ariane 62]]
+* [[H3 (rocket)|H3]]
+}}
+| status         = Active
+| sites          = [[Wenchang Spacecraft Launch Site|Wenchang]], LC-2<br/>[[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC-1
+| launches       = 20 ('''8''': 7, '''8A''': 13)
+| success        = 20 ('''8''': 7, '''8A''': 13)
+| fail           = 
+| partial        =
+
+| other_outcome  = 
+| first          = {{plainlist|
+* '''8''': 22 December 2020
+* '''8A''': 11 February 2025
+}}
+| last           = {{plainlist|
+* '''8''': 5 June 2026 ''(most recent)''
+* '''8A''': 20 November 2026 ''(most recent)''
+}}
+
+| stagedata = 
+  {{Infobox rocket/stage
+  | type           = booster
+  | name           = K2
+  | number         = 0 or 2  
+  | length         = {{cvt|26.903|m}}
+  | diameter       = {{cvt|2.25|m}}
+  | empty          = <!-- empty mass of a single booster in kilograms, use {{cvt|EMPTYMASS|kg}}, optional -->
+  | gross          = <!-- gross (fuelled) mass of a single booster, use {{cvt|GROSSMASS|kg}}, optional --> 
+  | propmass       = <!-- propellant mass carried by a single booster in kilograms, use {{cvt|PROPMASS|kg}}, optional --> 
+  | engines        = 1 × [[YF-100]]
+  | thrust         = {{abbr|SL|at sea level}}: {{cvt|1200|kN}}<br />{{abbr|vac|in vacuum}}: {{cvt|1340|kN}}
+  | total          = {{abbr|SL|at sea level}}: {{cvt|4800|kN}}<br />{{abbr|vac|in vacuum}}: {{cvt|5360|kN}}
+  | SI             = {{abbr|SL|at sea level}}: {{cvt|300|isp}}<br />{{abbr|vac|in vacuum}}: {{cvt|335|isp}}
+  | burntime       =  
+  | fuel           = [[RP-1]] / [[LOX]]
+  }}
+  {{Infobox rocket/stage
+  | type           = stage
+  | stageno        = First
+  | name           = K3
+  | length         = {{cvt|25.083|m}}
+  | diameter       = {{cvt|3.35|m}}
+  | empty          = 
+  | gross          =  
+  | propmass       =  
+  | engines        = 2 × [[YF-100]]
+  | thrust         = {{abbr|SL|at sea level}}: {{cvt|2400|kN}}<br />{{abbr|vac|in vacuum}}: {{cvt|2680|kN}}
+  | SI             = {{abbr|SL|at sea level}}: {{cvt|300|isp}}<br />{{abbr|vac|in vacuum}}: {{cvt|335|isp}}
+  | burntime       = 
+  | fuel           = [[RP-1]] / [[LOX]]
+  }}
+  {{Infobox rocket/stage
+  | type           = stage
+  | diff           = CZ-8<!-- variant of rocket this is used on -->
+  | stageno        = Second
+  | length         = {{cvt|12.375|m}}
+  | diameter       = {{cvt|3|m}}
+  | empty          = 
+  | gross          = 
+  | propmass       = 
+  | engines        = 2 × [[YF-75]]
+  | thrust         = {{cvt|167.17|kN}}
+  | SI             = {{cvt|438|isp}}
+  | burntime       = 
+  | fuel           = {{LH2}} / [[LOX]]
+  }}
+  {{Infobox rocket/stage
+  | type           = stage
+  | diff           = CZ-8A<!-- variant of rocket this is used on -->
+  | stageno        = Second
+  | length         = {{cvt|12.375|m}}
+  | diameter       = {{cvt|3.35|m}}
+  | empty          = 
+  | gross          = 
+  | propmass       = 
+  | engines        = 2 × [[YF-75D|YF-75H]]
+  | thrust         = {{cvt|200|kN}}
+  | SI             = {{cvt|442.6|isp}}
+  | burntime       = 
+  | fuel           = {{LH2}} / [[LOX]]
+  }}
+}}
+
+'''Long March 8''' ({{zh|c=长征八号运载火箭}}) is an orbital [[launch vehicle]] developed by the [[China Academy of Launch Vehicle Technology]] to launch up to 5000&nbsp;kg to a 700&nbsp;km altitude [[Sun-synchronous orbit]] (SSO).<ref>{{Cite web |url=http://www.xinhuanet.com/tech/2020-12/28/c_1126914060.htm |title=长征八号首飞成功 中国运载火箭家族再添新成员 |author=贾平凡 |date=2020-12-28 |publisher=新华社 |language=zh-hans |accessdate=2022-02-27 |archive-date=27 February 2022 |archive-url=https://web.archive.org/web/20220227032746/http://www.xinhuanet.com/tech/2020-12/28/c_1126914060.htm |url-status=dead }}</ref>
+
+== Design ==
+The rocket is based on the [[Long March 7]] with its dual engine first stage and single engine boosters (both with RP-1 fuel). Instead of the LM-7 RP-1 fuelled 2nd stage, the LM-8 uses the existing liquid hydrogen burning third stage of the [[Long March 3A]]/[[Long March 3B|3B]]/[[Long March 3C|3C]] and [[Long March 7A|7A]] as its second stage.
+
+Whereas the LM-7 uses 4 boosters, the LM-8 normally uses just 2. The boosters are omitted in the "core only" variant that first flew on its second launch in February 2022.<ref name=CZ8Y2/>
+
+In 2018 it was planned that a future launch vehicle variant of the Long March 8 will be [[Reusable launch system|partially reusable]] by featuring a [[VTVL|combined booster recovery]] of the first stage and the boosters as a single unit.<ref name=AJ-SN2018>{{cite web|last1=Jones|first1=Andrew|title=China to test rocket reusability with planned Long March 8 launcher|date=30 April 2018 |url=https://spacenews.com/china-to-test-rocket-reusability-with-planned-long-march-8-launcher/|publisher=SpaceNews|access-date=6 December 2020}}</ref>
+
+== History ==
+
+The maiden flight of the Long March 8 was launched on 22 December 2020 from the [[Wenchang Spacecraft Launch Site]].<ref name=SN20201222/>
+
+The "core only" variant first flew in February 2022.<ref name=CZ8Y2/>
+
+== CZ-8A variant ==
+[[File:CZ-8A rendering.jpg|upright|left|thumb|Rendering of CZ-8A]]
+An upgraded version of the Long March 8, the '''Long March 8A''' ({{zh|c=长征八号甲运载火箭}}), has successfully debuted on February 11, 2025<ref>{{Cite web|last1=Jones|first1=Andrew|title=First launch of Long March 8A sends second group of Guowang megaconstellation satellites into orbit |url=https://spacenews.com/first-launch-of-long-march-8a-sends-second-group-of-guowang-megaconstellation-satellites-into-orbit/ |date=2025-02-11|access-date=2025-02-12 |website=SpaceNews}}</ref> with increased capability of up to 7 tonnes to a 700 km altitude [[sun-synchronous orbit]]. 
+
+Its [[hydrolox]] 2nd stage has a larger diameter (to match the 3.35 meters diameter core stage), and has 2 upgraded versions of the [[YF-75D]] engines (known as the YF-75H) with increased thrust to 10 tonnes each, through measures such as increased turbopump speeds. 
+
+The Long March 8A can also use a larger 5.2 meters diameter payload fairing.
+
+According to a public announcement published by China's bureau of procurement on its information platform in June 2026, the China Academy of Sciences has applied for the single-source procurement of a Long March launch vehicle to launch the [[Enhanced X-ray Timing and Polarimetry Observatory]] (likely for a Long March 8A to launch in 2030). The prospective contract amount is for 245.2 million [[Renminbi|RMB]] (about $36.1 million at 2026 exchange rate).<ref name = "CCGP-08062026" />
+
+{{clear left}}
+
+== Launch statistics ==
+{{columns-start}}
+{{column}}
+=== Launch outcomes ===
+{{ #invoke:Chart | bar chart
+| height = 250
+| width = 350
+| y tick marks = 10
+| stack = 1
+| group 1 = 0:0:0:0:0: 0:0 <!-- Failure -->
+| group 2 = 0:0:0:0:0: 0:0 <!-- Partial failure -->
+| group 3 = 1:0:1:0:1: 7:10 <!-- Success -->
+| group 4 = 0:0:0:0:0: 0:0 <!-- Planned -->
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 2020 : '21 : '22 : '23 : '24 : '25 : '26
+}}
+{{column}}   <!-- not working ? due to info box on RHS ?? -->
+
+=== Rocket configurations ===
+{{ #invoke:Chart | bar chart
+| float    = center   <!-- not working ? due to info box on RHS ?? or does it need {{col-float}} ? -->
+| height = 250
+| width = 350
+| y tick marks = 10
+| stack = 1
+| group 1 = 0:0:1:0:0:0: 0 <!-- CZ-8 core only -->
+| group 2 = 1:0:0:0:1:1: 3 <!-- CZ-8 standard -->
+| group 3 = 0:0:0:0:0:6: 7 <!-- CZ-8A -->
+| colors = MediumPurple: Purple: DeepSkyBlue
+| group names = CZ-8 core only : CZ-8 standard : CZ-8A
+| x legends = 2020 : '21 : '22 : '23 : '24 : '25 : '26
+}}
+{{columns-end}}
+
+== List of launches ==
+{{main|List of Long March launches}}
+{{sticky header}}
+{| class="wikitable sticky-header"
+! Flight No.
+! Variant
+! Variant<br> serial Nr.
+! Date / time<br/>([[Coordinated Universal Time|UTC]])
+! Launch site
+! Payload
+! Orbit
+! Outcome
+|-
+| 1
+| CZ-8
+| Y1
+| 22 December 2020<br/>04:37<ref name=SN20201222>{{cite web |last=Jones |first=Andrew |url=https://spacenews.com/china-launches-first-long-march-8-from-wenchang-spaceport/ |title=China launches first Long March 8 from Wenchang spaceport |work=[[SpaceNews]] |date=22 December 2020 |access-date=22 December 2020}}</ref><ref>{{cite web |url=http://www.cnsa.gov.cn/n6758823/n6758838/c6810959/content.html |title=长征八号运载火箭首次飞行试验取得圆满成功 |trans-title=First Long March 8 rocket test flight was a complete success |work=[[CNSA]] |date=22 December 2020 |access-date=22 December 2020 |language=zh}}</ref>
+| [[Wenchang Spacecraft Launch Site|Wenchang]], LC{{nbhyph}}2
+| [[Xinjishu Yanzheng 7]] (XJY-7)<br/>[[Haisi-1]]<br/>[[Tianqi Xingzuo 08]] (Ping'an-1)<br/>[[Yuanguang-1]]<br/>[[ET-SMART-RSS]] (Zhixing-1A)
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+| 2
+| CZ-8 (core&nbsp;only)<ref name="SpaceNews_Y2" />
+| Y2
+| 27 February 2022<br/>03:06<ref name="SpaceNews_Y2">{{cite web |last=Jones |first=Andrew |url=https://spacenews.com/china-launches-national-record-22-satellites-on-long-march-8-commercial-rideshare/ |title=China launches national record 22 satellites on Long March 8 commercial rideshare |work=[[SpaceNews]] |date=27 February 2022 |access-date=1 March 2022}}</ref>
+| [[Wenchang Spacecraft Launch Site|Wenchang]], LC{{nbhyph}}2
+| Dayun (Xingshidai-17)<br/>[[Hainan-1]] 01, 02<br/>[[Jilin-1]] Gaofen-03D 10–18<br/>[[Jilin-1]] Mofang-02A 01<br/>Qimingxing-1<br/>Taijing-3 01<br/>Taijing-4 01<br/>Tianxian-1 (Chaohu-1)<br/>Chuangxing Leishen<br/>Wenchang-1 01, 02<br/>XD-1<br/>Tianqi-19
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+| 3
+| CZ-8
+| Y3
+| 20 March 2024<br/>00:31<ref>{{cite web | url=https://english.news.cn/20240320/7b8c42ca47274dcd899fa919e427c2a6/c.html#:~:text=WENCHANG%2C%20Hainan%2C%20March%2020%20(,the%20lunar%20south%20pole%20region. |website=Xinhua |title=China launches new relay satellite for Earth-Moon communications |date=20 March 2024 |access-date= 21 March 2024}}</ref>
+| [[Wenchang Spacecraft Launch Site|Wenchang]], LC{{nbhyph}}2
+| [[Queqiao-2 relay satellite|Queqiao-2]]<br/>[[Tiandu-1]]<br/>[[Tiandu-2]]
+| [[Lunar orbit|Lunar]]
+| {{Success}}
+|-
+| 4
+| CZ-8A
+| Y1
+| 11 February 2025<br/>09:30<ref name=8A-1>{{cite web |last1=Jones |first1=Andrew |title=First launch of Long March 8A sends second group of Guowang megaconstellation satellites into orbit |url=https://spacenews.com/first-launch-of-long-march-8a-sends-second-group-of-guowang-megaconstellation-satellites-into-orbit/ |website=SpaceNews |access-date=11 February 2025 |date=11 February 2025}}</ref>
+| [[Wenchang Spacecraft Launch Site|Wenchang]], LC{{nbhyph}}2
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 02)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 5
+| CZ-8
+| Y6
+| 11 March 2025<br/>16:38<ref>{{cite web | url=https://finance.sina.com.cn/tech/digi/2024-11-08/doc-incvkqea8444327.shtml |website=Sina.com |title=长征八号运载火箭完成转场合练，海南商发一号发射工位将迎来首飞任务 |trans-title=Long March 8 rocket completed pad dress rehearsal ahead of first launch from Wenchang Commercial Launch Site Pad No. 1 |date=8 November 2024 |access-date= 9 November 2024}}</ref>
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Qianfan]] × 18 (G60 Polar Group 05)
+| [[Polar orbit|Polar]]
+| {{Success}}
+|-
+| 6
+| CZ-8A
+| Y3
+| 30 July 2025<br/>07:49<ref>{{cite web |last1=Jones |first1=Andrew |title=First launch of Long March 8A sends second group of Guowang megaconstellation satellites into orbit |url=https://spacenews.com/first-launch-of-long-march-8a-sends-second-group-of-guowang-megaconstellation-satellites-into-orbit/ |website=SpaceNews |access-date=11 February 2025 |date=11 February 2025}}{{dubious|date=May 2026}}</ref>
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 06)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 7
+| CZ-8A
+| Y2
+| 25 August 2025<br/>19:08<ref>{{cite web |last1=Jones |first1=Andrew |title=First launch of Long March 8A sends second group of Guowang megaconstellation satellites into orbit |url=https://spacenews.com/first-launch-of-long-march-8a-sends-second-group-of-guowang-megaconstellation-satellites-into-orbit/ |website=SpaceNews |access-date=11 February 2025 |date=11 February 2025}}{{dubious|date=May 2026}}</ref>
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 10)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 8
+| CZ-8A
+| Y4
+| 16 October 2025<br/>01:33
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 12)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 9
+| CZ-8A
+| Y5
+| 6 December 2025<br/>07:53
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 14)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 10
+| CZ-8A
+| Y6
+| 25 December 2025<br/>23:26
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 17)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 11
+| CZ-8A
+| Y7
+| 13 January 2026<br/>15:25
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 18)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 12
+| CZ-8A
+| Y8
+| 12 March 2026<br/>19:48
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 20)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 13
+| CZ-8
+| Y7
+| 7 April 2026<br/>13:32<ref>{{cite web | url=https://finance.sina.com.cn/tech/digi/2024-11-08/doc-incvkqea8444327.shtml |website=Sina.com |title=长征八号运载火箭完成转场合练，海南商发一号发射工位将迎来首飞任务 |trans-title=Long March 8 rocket completed pad dress rehearsal ahead of first launch from Wenchang Commercial Launch Site Pad No. 1 |date=8 November 2024 |access-date= 9 November 2024}}{{dubious|date=May 2026}}</ref> <!-- ref date/details and translated title do not seem right for this April 2026 launch -->
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Qianfan]] × 18 (G60 Polar Group 07)
+| [[Polar orbit|Polar]]
+| {{Success}}
+|-
+| 14
+| CZ-8
+| Y8
+| 17 May 2026<br/>14:42
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Qianfan]] × 18 (G60 Polar Group #9)
+| [[Polar orbit|Polar]]
+| {{Success}}
+|-
+| 15
+| CZ-8
+| Y9
+| 5 June 2026<br/>06:34
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Qianfan]] × 18 (G60 Polar Group 12)
+| [[Polar orbit|Polar]]
+| {{Success}}
+|-
+| 16
+| CZ-8A
+| Y9
+| 5 July 2026<br/>13:43
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Qianfan]] × 20 (G60 Polar Group 14)
+| [[Polar orbit|Polar]]
+| {{Success}}
+|-
+| 17
+| CZ-8A
+| Y10
+| 4 August 2026<br/>08:52
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 23)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 18
+| CZ-8A
+| Y11
+| 23 September 2026<br/>13:32
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 26)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 19
+| CZ-8A
+| Y12
+| 25 October 2026<br/>02:03
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 28)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| 20
+| CZ-8A
+| Y13
+| 20 November 2026<br/>11:59
+| [[Wenchang Commercial Space Launch Site|Wenchang Commercial]], LC{{nbhyph}}1
+| [[Guowang|Huliangwang]] × 9 ([[Guowang|SatNet]] LEO Group 30)
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[List of Long March launches (2025-2029)]]
+* {{annotated link|Long March 9}}
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+* [[Expendable launch system]]
+* [[Lists of rockets]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name = "CCGP-08062026">{{cite web 
+| url=https://www.ccgp.gov.cn/eadylynotice/202606/t20260608_26709230.htm
+| title=中国科学院中国科学院国家空间科学中心单一来源采购中国科学院国家空间科学中心增强型X射线时变与偏振空间天文台运载火箭征求意见公示 
+| publisher=CCGP.gov.cn 
+| date=8 June 2026 
+| access-date=5 July 2026}}
+</ref>
+
+}}
+
+{{Long March rockets}}
+{{Chinese launch systems}}
+{{Orbital launch systems}}
+
+[[Category:Vehicles introduced in 2020]]
+[[Category:2020 in China]]
+[[Category:2020 in spaceflight]]
+[[Category:Long March (rocket family)]]

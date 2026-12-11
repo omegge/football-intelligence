@@ -1,0 +1,89 @@
+<onlyinclude><includeonly>{{#switch:{{{1}}}
+|statsdate= {{Falcon_rocket_statistics/data|statsdate}}
+|Totallaunch = {{#expr:20+{{Falcon_rocket_statistics/data|F9FTlaunchexpendable}}+{{Falcon_rocket_statistics/data|F9FTlaunchreusable}}+{{Falcon_rocket_statistics/data|FHlaunch}}}}
+|Totalsuccess = {{#expr:18+{{Falcon_rocket_statistics/data|F9FTlaunchexpendable}}+{{Falcon_rocket_statistics/data|F9FTlaunchreusable}}-{{Falcon_rocket_statistics/data|F9B5failure}}-{{Falcon_rocket_statistics/data|F9B5partial}}+{{Falcon_rocket_statistics/data|FHlaunch}}-{{Falcon_rocket_statistics/data|FHfailure}}-{{Falcon_rocket_statistics/data|FHpartial}}}}
+|F9launch  = {{#expr:20+{{Falcon_rocket_statistics/data|F9FTlaunchexpendable}}+{{Falcon_rocket_statistics/data|F9FTlaunchreusable}}}}
+|F9success+partial = {{#expr:19+{{Falcon_rocket_statistics/data|F9FTlaunchexpendable}}+{{Falcon_rocket_statistics/data|F9FTlaunchreusable}}-{{Falcon_rocket_statistics/data|F9B5failure}}}}
+|F9success = {{#expr:18+{{Falcon_rocket_statistics/data|F9FTlaunchexpendable}}+{{Falcon_rocket_statistics/data|F9FTlaunchreusable}}-{{Falcon_rocket_statistics/data|F9B5failure}}-{{Falcon_rocket_statistics/data|F9B5partial}}}}
+|FHlaunch  = {{Falcon_rocket_statistics/data|FHlaunch}}
+|FHsuccess = {{#expr:{{Falcon_rocket_statistics/data|FHlaunch}}-{{Falcon_rocket_statistics/data|FHfailure}}-{{Falcon_rocket_statistics/data|FHpartial}}}}
+|F9FTlaunch  = {{#expr:{{Falcon_rocket_statistics/data|F9FTlaunchexpendable}}+{{Falcon_rocket_statistics/data|F9FTlaunchreusable}}}}
+|F9FTsuccess = {{#expr:{{Falcon_rocket_statistics/data|F9FTlaunchexpendable}}+{{Falcon_rocket_statistics/data|F9FTlaunchreusable}}-{{Falcon_rocket_statistics/data|F9B5failure}}-{{Falcon_rocket_statistics/data|F9B5partial}}}}
+|F9FTlaunchexpendable = {{Falcon_rocket_statistics/data|F9FTlaunchexpendable}}
+|F9FTlaunchreusable = {{Falcon_rocket_statistics/data|F9FTlaunchreusable}}
+|F9FTBlock5launch  = {{#expr:{{Falcon_rocket_statistics/data|F9FTlaunchexpendable}}+{{Falcon_rocket_statistics/data|F9FTlaunchreusable}}-36}}
+|F9FTBlock5success = {{#expr:{{Falcon_rocket_statistics/data|F9FTlaunchexpendable}}+{{Falcon_rocket_statistics/data|F9FTlaunchreusable}}-36-{{Falcon_rocket_statistics/data|F9B5failure}}-{{Falcon_rocket_statistics/data|F9B5partial}}}}
+|F9FTBlock5partial = {{Falcon_rocket_statistics/data|F9B5partial}}
+|F9FTBlock5failure = {{Falcon_rocket_statistics/data|F9B5failure}}
+|F9FTBlock5boosters = {{Falcon_rocket_statistics/data|F9FTBlock5boosters}}
+|Landingattempt = {{#expr:29+{{Falcon_rocket_statistics/data|FTBlock5Landingsuccess}}+{{Falcon_rocket_statistics/data|FTBlock5Landingfailure}}+{{Falcon_rocket_statistics/data|FHLandingsuccess}}+{{Falcon_rocket_statistics/data|FHLandingfailure}}}}
+|Landingsuccess = {{#expr:24+{{Falcon_rocket_statistics/data|FTBlock5Landingsuccess}}+{{Falcon_rocket_statistics/data|FHLandingsuccess}}}}
+|F9Landingattempt = {{#expr:15+{{Falcon_rocket_statistics/data|FTBlock5Landingsuccess}}+{{Falcon_rocket_statistics/data|FTBlock5Landingfailure}}}}
+|F9Landingsuccess = {{#expr:10+{{Falcon_rocket_statistics/data|FTBlock5Landingsuccess}}}}
+|FTBlock5Landingattempt = {{#expr:{{Falcon_rocket_statistics/data|FTBlock5Landingsuccess}}+{{Falcon_rocket_statistics/data|FTBlock5Landingfailure}}}}
+|FTBlock5Landingsuccess = {{Falcon_rocket_statistics/data|FTBlock5Landingsuccess}}
+|Multipleflights = {{Falcon_rocket_statistics/data|Multipleflights}}
+|Reflights = {{#expr:{{Falcon_rocket_statistics/data|F9FTlaunchreusable}}+{{Falcon_rocket_statistics/data|F9FTlaunchexpendable}}+3*{{Falcon_rocket_statistics/data|FHlaunch}}-{{Falcon_rocket_statistics/data|F9FTBlock5boosters}}-37}}
+|Mostflights = {{Falcon_rocket_statistics/data|Mostflights}}
+|#default = [INVALID OR MISSING PARAMETER IN TEMPLATE {{PAGENAME}}]}}</includeonly></onlyinclude>
+This template unifies the statistics for [[Falcon 9]] and associated articles. It provides a single place to update the numbers. Use: <code>{<nowiki/>{{{PAGENAME}}|Parameter}<nowiki/>}</code> (apart from "statsdate" it always returns a number).
+
+The pre-flight explosion with [[AMOS-6]] is not counted as flight and not included in the numbers. [[SpaceX CRS-7|CRS-7]] as failure and [[SpaceX CRS-1|CRS-1]] as partial failure are discussed individually in articles where relevant, if another mission fails these articles need manual updates. The [[Crew Dragon In-Flight Abort Test]] is counted as successful launch.
+
+Raw data come from [[Template:Falcon rocket statistics/data]] ([https://en.wikipedia.org/w/index.php?title=Template:Falcon_rocket_statistics/data&action=edit edit]). The statistics were last updated '''{{{{FULLPAGENAME}}|statsdate}}'''.
+
+Supported parameters and current values with a short description:
+
+* <code>{<nowiki/>{{{PAGENAME}}|statsdate}<nowiki/>}</code> = {{{{FULLPAGENAME}}|statsdate}}
+* <code>{<nowiki/>{{{PAGENAME}}|Totallaunch}<nowiki/>}</code> = {{{{FULLPAGENAME}}|Totallaunch}} - Falcon 9 plus Falcon Heavy launches total
+* <code>{<nowiki/>{{{PAGENAME}}|Totalsuccess}<nowiki/>}</code> = {{{{FULLPAGENAME}}|Totalsuccess}} - only successes
+* <code>{<nowiki/>{{{PAGENAME}}|F9launch}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9launch}} - Falcon 9 launches total
+* <code>{<nowiki/>{{{PAGENAME}}|F9success+partial}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9success+partial}} - successful + partially successful Falcon 9 launches
+* <code>{<nowiki/>{{{PAGENAME}}|F9success}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9success}} - fully successful Falcon 9 launches only
+* <code>{<nowiki/>{{{PAGENAME}}|FHlaunch}<nowiki/>}</code> = {{{{FULLPAGENAME}}|FHlaunch}} - Falcon Heavy launches total
+* <code>{<nowiki/>{{{PAGENAME}}|FHsuccess}<nowiki/>}</code> = {{{{FULLPAGENAME}}|FHsuccess}}
+* <code>{<nowiki/>{{{PAGENAME}}|F9FTlaunch}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9FTlaunch}} - Full Thrust variant (includes Block 5)
+* <code>{<nowiki/>{{{PAGENAME}}|F9FTsuccess}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9FTsuccess}}
+* <code>{<nowiki/>{{{PAGENAME}}|F9FTlaunchexpendable}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9FTlaunchexpendable}} - no booster recovery planned
+* <code>{<nowiki/>{{{PAGENAME}}|F9FTlaunchreusable}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9FTlaunchreusable}} - recovery planned (independent of actual outcome)
+* <code>{<nowiki/>{{{PAGENAME}}|F9FTBlock5launch}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9FTBlock5launch}} - Block 5 alone
+* <code>{<nowiki/>{{{PAGENAME}}|F9FTBlock5success}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9FTBlock5success}}
+* <code>{<nowiki/>{{{PAGENAME}}|F9FTBlock5partial}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9FTBlock5partial}}
+* <code>{<nowiki/>{{{PAGENAME}}|F9FTBlock5failure}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9FTBlock5failure}}
+* <code>{<nowiki/>{{{PAGENAME}}|F9FTBlock5boosters}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9FTBlock5boosters}} - total number of Block 5 boosters flown on Falcon 9 missions
+* <code>{<nowiki/>{{{PAGENAME}}|Landingattempt}<nowiki/>}</code> = {{{{FULLPAGENAME}}|Landingattempt}} - ground pad and drone ship, not including ocean landing attempts, both from Falcon 9 and Falcon Heavy
+* <code>{<nowiki/>{{{PAGENAME}}|Landingsuccess}<nowiki/>}</code> = {{{{FULLPAGENAME}}|Landingsuccess}}
+* <code>{<nowiki/>{{{PAGENAME}}|F9Landingattempt}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9Landingattempt}} - limited to F9, not including ocean landing attempts
+* <code>{<nowiki/>{{{PAGENAME}}|F9Landingsuccess}<nowiki/>}</code> = {{{{FULLPAGENAME}}|F9Landingsuccess}}
+* <code>{<nowiki/>{{{PAGENAME}}|FTBlock5Landingattempt}<nowiki/>}</code> = {{{{FULLPAGENAME}}|FTBlock5Landingattempt}} - limited to Block 5 boosters (F9 and FH), not including ocean landing attempts
+* <code>{<nowiki/>{{{PAGENAME}}|FTBlock5Landingsuccess}<nowiki/>}</code> = {{{{FULLPAGENAME}}|FTBlock5Landingsuccess}}
+* <code>{<nowiki/>{{{PAGENAME}}|Multipleflights}<nowiki/>}</code> = {{{{FULLPAGENAME}}|Multipleflights}} - number of unique boosters with more than one flight, from both rockets
+* <code>{<nowiki/>{{{PAGENAME}}|Reflights}<nowiki/>}</code> = {{{{FULLPAGENAME}}|Reflights}} - all reused booster flights (up to 3 per flight for FH)
+* <code>{<nowiki/>{{{PAGENAME}}|Mostflights}<nowiki/>}</code> = {{{{FULLPAGENAME}}|Mostflights}} - record number of flights for a booster
+<!--<code>{<nowiki/>{{{PAGENAME}}|}<nowiki/>}</code> = {{{{FULLPAGENAME}}|}}-->
+
+==Articles with manual entries==
+* [[Template:Orbital launches in {{CURRENTYEAR}}]]
+* [[Kennedy Space Center Launch Complex 39]] - total launches, launches and last launch date/cargo in infobox
+* [[Kennedy Space Center Launch Complex 39A]] - launches and last launch date/cargo in infobox as well as [[Kennedy Space Center Launch Complex 39A#Launch statistics|Launch statistics]]
+* [[Cape Canaveral Space Launch Complex 40]] - total launches and last launch date/cargo in infobox as well as [[Cape Canaveral Space Launch Complex 40#Launch history|Launch history]]
+* [[Reusable launch system]] lists Falcon 9 and Falcon Heavy landing/reuse statistics separately
+
+===Crewed launches===
+* [[Spaceport#With achieved vertical launches of humans]]
+* [[List of human spaceflights, 2021–present]]
+
+==Tables/graphs that need manual updates==
+* [[List of Falcon 9 and Falcon Heavy launches]] - some statistics graphs and the main table. Update lead when new reuse records are set.
+* [[List of Falcon 9 first-stage boosters]] - main table and four graphs. Update lead when new reuse records are set.
+* [[Autonomous spaceport drone ship]] - landings by barge and more
+* [[List of Starlink launches]] - for Starlink launches
+* [[Starlink#Constellation design and status]] - Starlink statistics can be updated once in a while
+
+==See also==
+* [[Falcon 9]]
+* [[Falcon Heavy]]
+* [[Template:SpaceX missions and payloads]]
+
+[[Category:Spaceflight templates]]
+[[Category:SpaceX launch vehicles|~]]

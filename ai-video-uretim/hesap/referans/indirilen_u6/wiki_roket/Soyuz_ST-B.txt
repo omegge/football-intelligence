@@ -1,0 +1,429 @@
+{{Short description|Russian-European launch vehicle programme}}
+{{Use British English|date=May 2020}}
+{{Use dmy dates|date=April 2018}}
+
+{{coord|5.169|-52.690|display=title}}
+{{Infobox rocket
+|image          = Soyuz Flight VS13.jpg
+|caption        = Soyuz-ST-B launching as VS13 mission in 2015
+
+|name           = Soyuz-ST-A / Soyuz-ST-B
+|function       = [[Medium-lift launch vehicle]]
+|manufacturer   = [[Progress Rocket Space Centre|RKTs Progress]]
+|country-origin = Russia
+
+|cpl            = {{US$|80 million}}<ref>{{Cite web |title=Surplus Missile Motors: Sale Price Drives Potential Effects on DOD and Commercial Launch Providers |url=https://www.gao.gov/products/gao-17-609 |access-date=2024-07-05 |website=[[US Government Accountability Office]] |language=en}}</ref>
+|cpl-year       = <!-- year when this cost applied, required -->
+|alt-cpl        = <!-- cost in alternative currency, optional -->
+
+|height         = {{cvt|46.2|m|ftin}}
+|diameter       = {{cvt|10.3|m|ftin}}
+|mass           = {{cvt|308000|kg}}
+|stages         = 4
+|capacities     = 
+
+{{Infobox rocket/Payload
+ | location      = [[Sun-synchronous orbit|SSO]]{{efn|{{cvt|820|km}} SSO with [[Fregat]] from [[Guiana Space Centre|Guiana]]}}
+ | kilos         = {{plainlist|
+*'''A''': {{cvt|4230|kg}}
+*'''B''': {{cvt|4900|kg}}<ref name=progress-soyuzstperf/>
+}}
+ }}
+
+{{Infobox rocket/Payload
+ | location      = [[Geostationary transfer orbit|GTO]]{{efn|{{cvt|1500|m/s}} [[Delta-v]] deficit GTO with [[Fregat]]}}
+ | kilos         = {{plainlist|
+*'''A''': {{cvt|2810|kg}}
+*'''B''': {{cvt|3250|kg}}<ref name=progress-soyuzstperf/>
+}}
+ }}
+
+{{Infobox rocket/Payload
+ | location      = [[Geostationary orbit|GSO]]{{efn|with [[Fregat]]}}
+ | kilos         = '''B''': {{cvt|1360|kg}}<ref name="The Soyuz-2 rocket series">{{cite web |title=The Soyuz-2 rocket series |url=http://www.russianspaceweb.com/soyuz2_lv.html |website=Russianspaceweb}}</ref>
+ }}
+
+|family         = [[R-7 (rocket family)|R-7]] ([[Soyuz (rocket family)|Soyuz]])
+|derived_from   = [[Soyuz-2]]
+|comparable     = {{flatlist|
+* {{Nowrap|[[Atlas V]]}}
+* {{Nowrap|[[Falcon 9]]}}
+* {{Nowrap|[[H-IIA]]}}
+* {{Nowrap|[[Long March 2F]]}}
+* {{Nowrap|[[Long March 8]]}}
+* {{Nowrap|[[Zenit-3]]}}
+}}
+|status         = Retired
+|sites          = [[Guiana Space Centre|Guiana]], [[Ensemble de Lancement Soyouz|ELS]]
+|launches       = 27
+|success        = 26
+|partial        = 1
+|other_outcome  = <!-- number of launches with unknown outcomes (or in progress), optional -->
+
+|first          = 21 October 2011<ref name="VS01">{{cite press release |url=http://www.arianespace.com/press-release/a-historic-launch-for-arianespace-first-soyuz-mission-from-guiana-space-center-a-success-first-two-galileo-satellites-in-orbit/ |title=A Historic Launch For Arianespace: First Soyuz Mission From Guiana Space Center A Success; First Two Galileo Satellites In Orbit |publisher=[[Arianespace]] |date=21 October 2011 |access-date=17 December 2015}}</ref>
+|last           = 10 February 2022
+|payloads       = {{flatlist|
+* [[Composante Spatiale Optique|CSO]]
+* [[Galileo (satellite navigation)|Galileo]]
+* [[O3b]]
+* [[OneWeb satellite constellation|OneWeb]]
+* [[Pléiades (satellite)|Pléiades]]
+}}
+
+|stagedata = 
+{{Infobox rocket/stage
+ | type          = booster
+ | diff          = First stage
+ | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.}}
+ | number        = 4
+ | length        = {{cvt|19.6|m}}
+ | diameter      = {{cvt|2.68|m}}
+ | empty         = {{cvt|3784|kg}}
+ | gross         = {{cvt|44413|kg}}
+ | propmass      = {{cvt|39160|kg}}
+ | engines       = 1 × [[RD-107|RD-107A]]
+ | thrust        = {{idp|
+*{{abbr|SL|at sea level}}: {{cvt|839.48|kN}}
+*{{abbr|vac|in vacuum}}: {{cvt|1019.93|kN}}
+}}
+ | SI            = {{idp|
+*{{abbr|SL|at sea level}}: {{cvt|263.3|isp}}
+*{{abbr|vac|in vacuum}}: {{cvt|320.2|isp}}
+}}
+ | burntime      = 118 seconds
+ | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+ }}
+{{Infobox rocket/stage
+ | stageno       = Second
+ | type          = stage
+ | name          = Block A
+ | diff          = core
+ | length        = {{cvt|27.10|m}}
+ | diameter      = {{cvt|2.95|m}}
+ | empty         = {{cvt|6545|kg}}
+ | gross         = {{cvt|99765|kg}}
+ | propmass      = {{cvt|90100|kg}}
+ | engines       = 1 × [[RD-107|RD-108A]] <!-- number and type of engines used on each individual stage, required -->
+ | thrust        = {{idp|
+*{{abbr|SL|at sea level}}: {{cvt|792.41|kN}}
+*{{abbr|vac|in vacuum}}: {{cvt|921.86|kN}}
+}}
+ | SI            = {{idp|
+*{{abbr|SL|at sea level}}: {{cvt|257.7|isp}}
+*{{abbr|vac|in vacuum}}: {{cvt|320.6|isp}}
+}}
+ | burntime      = 286 seconds
+ | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+ }}
+{{Infobox rocket/stage
+ | stageno       = Third
+ | type          = stage
+ | name          = Block I{{efn|This is a transliteration of the tenth letter of the Cyrillic alphabet (И), which also carries the numerical value 10 in [[Cyrillic numerals]]. A [[sense-for-sense translation]] would use a [[Roman numeral]], 'Block X'.}}
+ | length        = {{cvt|6.70|m}}
+ | diameter      = {{cvt|2.66|m}}
+ | empty         = {{cvt|2355|kg}}
+ | gross         = {{cvt|27755|kg}}
+ | propmass      = {{cvt|25400|kg}}
+ | engines       = {{plainlist|
+*'''A''': 1 × [[RD-0110]]
+*'''B''': 1 × [[RD-0124]]
+}}
+ | thrust        = {{plainlist|
+*'''A''': {{cvt|298|kN}}
+*'''B''': {{cvt|294.3|kN}}
+}}
+ | SI            = {{plainlist|
+*'''A''': {{cvt|326|isp}}
+*'''B''': {{cvt|359|isp}}
+}}
+ | burntime      = 270 seconds
+ | fuel          = [[LOX]] / [[RG-1 (propellant)|RG-1]]
+ }}
+{{Infobox rocket/stage
+ | stageno       = Fourth
+ | type          = stage
+ | name          = [[Fregat]] / {{nowrap|Fregat-M}} / {{nowrap|Fregat-MT}}<ref name="lavochkin-fregat">{{cite web|script-title=ru:Конструкция разгонного блока "Фрегат"|url=http://www.laspace.ru/rus/fregat_construction.php|publisher=NPO Lavochkin|access-date=10 March 2016|language=ru|archive-date=26 December 2015|archive-url=https://web.archive.org/web/20151226122333/http://www.laspace.ru/rus/fregat_construction.php|url-status=dead}}</ref>
+ | length        = {{cvt|1.5|m}}
+ | diameter      = {{idp|
+* '''Fregat''' / '''Fregat-M''': {{cvt|3.35|m}}
+* '''Fregat-MT''': {{cvt|3.80|m}}
+}}
+ | empty         = {{idp|
+* '''Fregat''': {{cvt|930|kg}}
+* '''Fregat-M''': {{cvt|980|kg}}
+* '''Fregat-MT''': {{cvt|1050|kg}}
+}}
+ | propmass      = {{idp|
+* '''Fregat''': {{cvt|5250|kg}}
+* '''Fregat-M''': {{cvt|5600|kg}}
+* '''Fregat-MT''': {{cvt|7100|kg}}
+}}
+ | engines       = 1 × [[S5.92]]
+ | thrust        = {{cvt|19.85|kN}}
+ | SI            = {{cvt|333.2|isp}}
+ | burntime      = Up to 1,100 seconds (up to 20 starts)
+ | fuel          = {{chem2|N2O4|link=dinitrogen tetroxide}} / [[UDMH]]
+ }}
+
+}}
+
+The '''Soyuz-ST-A and ST-B''' were modified versions of the [[Soyuz-2]] rocket, designed to launch from the [[Guiana Space Centre]] (CSG) in [[French Guiana]]. They were developed as part of a [[European Space Agency]] (ESA) programme to add a [[medium-lift launch vehicle]] to complement the light-lift [[Vega (rocket)|Vega]] and heavy-lift [[Ariane 5]] rockets.<ref name="EsaDeliversELS">{{cite press release |title=Arianespace takes official delivery from ESA of the Soyuz launch complex at the Guiana Space Center |date=7 May 2011 |publisher=Arianespace |url=http://www.arianespace.com/news-press-release/2011/5-7-2011.asp |access-date=24 August 2014 |url-status=dead |archive-url=https://web.archive.org/web/20110707161921/http://www.arianespace.com/news-press-release/2011/5-7-2011.asp |archive-date=7 July 2011}}</ref>
+
+A collaborative effort between Russia and Europe, the project involved constructing the [[Ensemble de Lancement Soyouz]] (ELS; {{lit|Soyuz Launch Complex}}) at the CSG and adapting the Soyuz 2 to the [[Climate of French Guiana|tropical climate]]. The first launch of a Soyuz ST-B occurred on 21 October 2011, while the first ST-A launch occurred on 17 December 2011.
+
+The Soyuz-ST-A and ST-B were four-stage rockets designed for low Earth orbit missions. Notably, their stage numbering differs from that of some rockets, with the boosters considered the first stage and the central core the second. Unlike the standard Soyuz-2, the [[Fregat]] upper stage was mandatory for the ST variants.
+
+Between 2011 and 2022, 27 Soyuz-ST rockets were launched from the CSG, with 26 successful missions. Most of these launches utilized the more powerful ST-B variant, while nine employed the ST-A.
+
+However, the [[Russian invasion of Ukraine]] in 2022 created diplomatic tensions between Russia and Europe, ending Soyuz launches from the CSG. Additionally, the introduction of the [[Vega C]] and [[Ariane 6]] launchers, both offering medium-lift capabilities, rendered the role of Soyuz largely redundant.
+
+== Soyuz modifications for the Guiana Space Centre ==
+To accommodate the conditions and requirements of the CSG, Soyuz rockets underwent several key modifications. These adaptations ensure the vehicle's optimal performance and safety within the tropical environment.
+
+=== Launch Infrastructure and Payload Integration ===
+* Mobile Service Tower: Unlike other Soyuz launch complexes, the [[Ensemble de Lancement Soyouz|ELS]] employed a mobile [[Service structure|service tower]] that enabled vertical payload integration directly on the launchpad.<ref name="UserManual" />
+* European Payload Adapters: Launch vehicles used European-supplied payload adapters, enhancing compatibility with a broader range of spacecraft.<ref name="UserManual" />
+* Engine Ignition: At the ELS, the engines of the boosters and first stage were pyrotechnically ignited. At other Soyuz launch complexes, engines are chemically ignited.<ref name="rsw-soyuz2st">{{cite web |last=Zak |first=Anatoly |date=23 August 2015 |title=Soyuz-2 launch vehicle (14A14) |url=http://russianspaceweb.com/soyuz2_lv.html#st |access-date=24 August 2015 |publisher=RussianSpaceWeb}}</ref>
+
+=== Enhanced Safety Systems ===
+* European Safeguard Kit ({{Langx|fr|Kit de Sauvegarde Européenne}}): This system can locate the rocket in real-time and, if necessary, transmit a [[Range safety|flight termination]] signal, ensuring the safe destruction of the vehicle in the event of an anomaly.<ref name="UserManual" /><ref name="rsw-soyuz2st" />
+* Destruct System for Boosters and Core Stage: Boosters and core stage are equipped with pyrotechnic devices to ensure they sink in the ocean for disposal after flight.<ref name="rsw-soyuz2st" />
+* S-Band Telemetry System Adaptation: The [[S band]] telemetry system is modified to operate on the [[Inter-Range Instrumentation Group]] standard used at the CSG.<ref name="UserManual" />
+
+=== Environmental Adaptation ===
+* Tropical Climate Adaptation: The air conditioning system is adapted to keep the payload cool inside the faring, and protective measures are added to reduce icing when loading cryogenic fluids in the humid environment.<ref name="UserManual" />
+* Pest Control: To avoid potential wildlife intrusions, all cavities and openings within the rocket were studied and certified to be adequately sealed against insects and rodents.<ref name="rsw-soyuz2st" />
+== Vehicle processing ==
+Soyuz rockets arrive at the CSG by ship, where components are offloaded and stored for assembly. In preparation for launch, these components are transferred to the temperature-controlled Launch Vehicle Integration (LVI) Building. Here, in a horizontal orientation, the four strap-on boosters are attached to the core stage, followed by the third stage. Several days before launch, a dedicated transporter moves the assembled Soyuz stages from the LVI Building to the launchpad. At the pad, the launch vehicle is erected into a vertical position, and the mobile service tower is moved into place.
+
+Concurrently, within the Payload Processing Facility (PPF) clean room, customer teams prepare their spacecraft. The day before leaving the PPF, the spacecraft is integrated with an adapter/dispenser. This assembly is then transferred to the S3B building, where the fueled Fregat upper stage awaits. Here, the spacecraft and Fregat are integrated and encapsulated within the [[payload fairing]].
+
+Everything comes together on the third day prior to launch when the mobile service tower lifts the encapsulated spacecraft and Fregat upper stage, positioning them atop the Soyuz launch vehicle. Finally, approximately one hour before launch commences, the mobile service tower is meticulously retracted, readying the Soyuz for its mission.<ref>{{cite web |author=Arianespace |date=10 July 2014 |title=[Soyuz] Processing Highlights of Soyuz VS-08 Mission with O3b Satellites |url=https://www.youtube.com/watch?v=wgh_hGJFr0Y |access-date=24 August 2014 |website=[[YouTube]]}}</ref><ref>{{cite web |title=Soyuz launch site; Preparation area |url=http://www.arianespace.com/spaceport-soyuz/prep-area.asp |url-status=dead |archive-url=https://web.archive.org/web/20140816212755/http://www.arianespace.com/spaceport-soyuz/prep-area.asp |archive-date=16 August 2014 |access-date=25 August 2014 |publisher=Arianespace}}</ref><ref>{{cite web |date=18 August 2014 |title=Soyuz is in the launch zone for its August 21 mission to loft the first two Galileo FOC satellites |url=http://www.arianespace.com/mission-update/soyuz-is-in-the-launch-zone-for-its-august-21-mission-to-loft-the-first-two-galileo-foc-satellites/ |access-date=16 December 2015 |publisher=Arianespace}}</ref><ref>{{cite web |date=24 September 2014 |title=Inspecting the Soyuz facilities |url=http://blogs.esa.int/gaia/2013/09/24/356/ |access-date=25 August 2014 |publisher=ESA}}</ref><ref name="Sentinel1Asequence" />
+
+== Launch history ==
+=== Inaugural flight ===
+[[File:Galileo launch on Soyuz, 21 Oct 2011 (6266227357).jpg|left|thumb|October 2011 inaugural mission.]]
+The first contract for the launch of Soyuz the CSG was signed at the [[Paris Air Show#2009|2009 Paris Air Show]] by the Director of the Galileo Programme and Navigation-related Activities René Oosterlinck and a CEO of Arianespace [[Jean-Yves Le Gall]]. This contract covered 2 launches of two [[Galileo (satellite navigation)|Galileo]] satellites each.<ref>{{cite web |url=http://www.esa.int/Our_Activities/Navigation/Galileo_IOV_launch_services_contract_signed |title=Galileo IOV launch services contract signed |publisher=ESA |date=16 June 2009 |access-date=23 August 2014}}</ref> The contract for the satellites themselves had already been signed by ESA and Galileo Industries in 2006.<ref>{{cite web |url=https://www.thalesgroup.com/en/content/galileo-program-implementation-begins |title=Galileo program implementation begins |publisher=Thales Group |date=19 January 2006 |access-date=23 August 2014}}</ref>
+
+Launch vehicle components shipped from [[Saint Petersburg]] first arrived in French Guiana by ship in November 2009.<ref>{{cite web |url=http://www.arianespace.com/news-soyuz-vega/2009/2009_11_07.asp |title=Shipment of first two Soyuz to French Guiana readies Arianespace for the growth of its launch vehicle family |publisher=Arianespace |date=7 November 2009 |access-date=23 August 2014 |url-status=dead |archive-url=https://web.archive.org/web/20131108200711/http://www.arianespace.com/news-soyuz-vega/2009/2009_11_07.asp |archive-date=8 November 2013}}</ref> The [[Ensemble de Lancement Soyouz|Soyuz Launch Site]] acceptance review took place during the last week of March 2011, leading to the first simulated launch campaign between 29 April and 4 May 2011.<ref name="ELSreadyForFlight">{{cite web |url=http://www.esa.int/Our_Activities/Launchers/Soyuz_launch_site_ready_for_first_flight |title=Soyuz launch site ready for first flight |publisher=ESA |date=1 April 2011 |access-date=23 August 2014}}</ref><ref>{{cite web |url=http://www.esa.int/Our_Activities/Launchers/First_Soyuz_almost_ready_for_launch_from_French_Guiana |title=First Soyuz almost ready for launch from French Guiana |publisher=ESA |date=4 May 2011 |access-date=23 August 2014}}</ref> The launch site was officially handed over from ESA to the Arianespace on 7 May 2011.<ref>{{cite web |url=http://www.esa.int/Our_Activities/Launchers/ESA_hands_over_keys_to_Soyuz_launch_site |title=ESA hands over keys to Soyuz launch site |publisher=ESA |date=7 May 2011 |access-date=23 August 2014}}</ref>
+
+Assembly of the Soyuz ST-B begun on 12 September 2011 in the Assembly and Testing building, while two Galileo satellites underwent final tests after their arrival from [[Thales Alenia Space]] facilities in Italy on 7 and 14 September 2011.<ref>{{cite web |url=http://www.esa.int/Our_Activities/Launchers/Countdown_to_Europe_s_first_Soyuz_launch_under_way |title=Countdown to Europe's first Soyuz launch under way |publisher=ESA |date=20 September 2011 |access-date=23 August 2014}}</ref> The launch was planned for 20 October 2011, however an anomaly was detected in the pneumatic system responsible for disconnecting the fuel lines from Soyuz third stage, forcing the mission to be postponed for 24 hours. On 21 October 2011, at 10:30 UTC, Soyuz ST-B took off for its inaugural, 3 hour 49 minute, flight,<ref>{{cite web |url=http://www.arianespace.com/news-mission-update/2011/858.asp |title=A new countdown for Soyuz first flight from the Spaceport |publisher=Arianespace |date=20 October 2011 |access-date=23 August 2014 |url-status=dead |archive-url=https://web.archive.org/web/20111223054854/http://www.arianespace.com/news-mission-update/2011/858.asp |archive-date=23 December 2011}}</ref> making it the first time Soyuz was launched outside of the former Soviet Union territory.<ref>{{cite news |url=https://www.theguardian.com/science/2011/oct/19/soyuz-first-launch-french-guiana |title=Soyuz rocket prepares for first launch from French Guiana |newspaper=The Guardian |date=19 October 2011 |access-date=23 August 2014}}</ref>
+
+=== Flight VS09 ===
+On 22 August 2014, Arianespace launched the first two Full Operational Capability satellites for the [[Galileo (satellite navigation)|Galileo satellite navigation]] constellation into [[medium Earth orbit]].<ref name="VS09press"/> The mission appeared to proceed normally and Arianespace reported the launch to be a success, however analysis of telemetry data provided by [[ESA]] and [[CNES]] tracking stations showed that the satellites were injected into an incorrect orbit.<ref name="VS09initial">{{cite press release |url=http://www.arianespace.com/press-release/galileo-satellites-experience-orbital-injection-anomaly-on-soyuz-launch-initial-report/ |title=Galileo satellites experience orbital injection anomaly on Soyuz launch: Initial report |date=23 August 2014 |access-date=16 December 2015}}</ref>
+
+{| class="wikitable"
+|-
+! !! Orbit !! [[Orbital inclination|Inclination]] !! [[Orbital eccentricity|Eccentricity]]
+|-
+| Targeted || 23,222 × 23,222&nbsp;km || {{formatnum:55.0}}° || 0.00
+|-
+| Achieved || 25,900 × 13,713&nbsp;km || {{formatnum:49.8}}° || 0.23
+|}
+
+The orbit was determined by the [[European Space Operations Centre]] within 3 hours after the separation from launcher, and the satellites were operating normally and under control.<ref>{{cite web |url=http://www.esa.int/spaceinimages/Images/2014/09/Team_of_teams |title=Team of teams |publisher=ESA |date=8 September 2014 |access-date=18 September 2014}}</ref> Both satellites were switched to safe mode, pointing at the sun while both ESA/CNES and [[OHB SE|OHB]] teams investigated the failure and options for the satellites.<ref>{{cite web |url=http://www.esa.int/Our_Activities/Navigation/The_future_-_Galileo/Launching_Galileo/Update_on_Galileo_launch_injection_anomaly |title=Update on Galileo launch injection anomaly |work=European Space Agency |date=26 August 2014 |access-date=27 August 2014 |author1=Esa }}</ref>
+
+On 25 August 2014, Arianespace announced the creation of an independent inquiry commission to investigate the anomaly.<ref>{{cite press release |url=http://www.arianespace.com/press-release/vs09-flight-arianespace-names-independent-inquiry-commission/ |title=VS09 flight: Arianespace names independent inquiry commission |date=25 August 2014 |access-date=16 December 2015}}</ref> On 28 August 2014, details emerged on the events that most likely led to a failure of the Fregat upper stage. At the end of the re-orientation phase the flight control system detected an incorrect [[angular speed]] and unsuccessfully attempted to use [[Reaction control system|thrusters]] to correct the situation. The flight control system did not detect the thruster issue and continued the flight plan with the upper stage oriented in a wrong direction, leaving the satellites in an incorrect orbit.<ref>{{cite web |url=http://www.russianspaceweb.com/galileo.html#0828 |title=Galileo network: Complex failure scenario emerges |author=Anatoly Zak |author2=George Chambers |publisher=RussianSpaceWeb |date=30 August 2014 |access-date=3 September 2014}}</ref>
+
+In late September 2014, the [[Roscosmos]] commission report, quoted by ''[[Izvestia]]'', indicated that the Fregat failure was due to a design flaw leading to freezing in one of the [[hydrazine]] propellant lines, which was placed alongside a line carrying cold [[helium]] used for pressurization of the main propellant tanks. During the long first burn required for Galileo orbital insertion the propellant line was cooled to below the freezing point of hydrazine. Further investigations were focused on the software error and a means to prevent similar failures in future. [[Izvestia]] also reported that the failure of flight VS09 caused a serious reaction in Russian government. [[Oleg Ostapenko]], head of Roscosmos, had a "difficult conversation in the (Moscow) White House".<ref>{{cite web |url=http://www.spaceflight101.com/soyuz-vs09-launch-updates.html |title=Frozen Propellant Line found to be Cause of Galileo Launch Failure |publisher=Spaceflight101 |date=26 September 2014 |access-date=2 October 2014 |url-status=dead |archive-url=https://web.archive.org/web/20141006085604/http://www.spaceflight101.com/soyuz-vs09-launch-updates.html|archive-date=6 October 2014}}</ref><ref name="VS09izvestia">{{cite news |url=http://izvestia.ru/news/576912 |title=В падении "Союз-СТ-Б" обвинили конструкторов НПО имени Лавочкина |trans-title=Lavochkin designers accused for a failure of "Soyuz-ST-B" |language=RU |author=Иван Чеберко |newspaper=[[Izvestia]] |date=19 September 2014 |access-date=2 October 2014}}</ref>
+
+On 7 October 2014, the Independent Inquiry Board announced the conclusions of its investigation, revealing that a proximity of helium and hydrazine feed lines resulted in a [[thermal bridge]] that caused an interruption of propellant supply to the thrusters. Ambiguities in the design documents allowing this to happen were a result of not taking into account [[thermal transfer]]s in the thermal analyses of the stage system design. The Board recommended 3 corrective actions: Revamping thermal analysis, correcting design documents and modification of manufacture, assembly, integration and inspection procedures of the supply lines.<ref name="ArianespaceVS09conclusions">{{cite press release |url=http://www.arianespace.com/press-release/soyuz-flight-vs09-independent-inquiry-board-announces-definitive-conclusions-concerning-the-fregat-upper-stage-anomaly/ |title=Soyuz Flight VS09: Independent Inquiry Board announces definitive conclusions concerning the Fregat upper stage anomaly |publisher=[[Arianespace]]|place=[[Évry, Essonne|Evry]] |date=8 October 2014 |access-date=16 December 2015}}</ref>
+
+In November 2014, ESA announced the satellites would perform a total of 15 orbital maneuvers to raise their perigee to 17,339&nbsp;km. This would reduce the satellites' exposure to the [[Van Allen radiation belt]], reduce the [[doppler effect]], increase satellite visibility from the ground, and allow the satellites to keep their antennas pointed at [[Earth]] during perigee. These orbits would repeat the same [[ground track]] every 20 days, allowing synchronization with other Galileo satellites which repeat the same ground track every 10 days. Once in their new orbits the satellites could begin in-orbit testing.<ref name="handbook">{{cite web |url=http://www.spaceref.com/news/viewpr.html?pid=44399 |title=Galileo satellite set for new orbit |publisher=SpaceRef |date=10 November 2014 |access-date=10 November 2014}}</ref>
+
+Recovery of the satellites concluded in March 2015, when Galileo-FOC FM2 entered a new orbit, mirrored to the orbit of Galileo-FOC FM1, which concluded its manoeuvres on the end of November 2014 and successfully passed testing. Currently satellites overfly the same location on the ground every 20 days, comparing to 10 days of standard Galileo satellites.<ref>{{cite web |url=http://www.esa.int/Our_Activities/Navigation/The_future_-_Galileo/Launching_Galileo/Sixth_Galileo_satellite_reaches_corrected_orbit |title=Sixth Galileo satellite reaches corrected orbit |publisher=[[ESA]] |date=13 March 2015 |access-date=23 July 2015 |url-status=dead |archive-url=https://web.archive.org/web/20160423193647/http://www.esa.int/Our_Activities/Navigation/The_future_-_Galileo/Launching_Galileo/Sixth_Galileo_satellite_reaches_corrected_orbit |archive-date=23 April 2016}}</ref>
+
+=== List of launches ===
+{| class="sortable wikitable"
+|-
+! Flight
+! class="unsortable" | Launch ([[UTC]])
+!Configuration
+! Payload
+! Payload mass
+! Orbit
+! Result
+! class="unsortable" | {{Abbr|Ref.|References}}
+|-
+| VS01 || 21 October 2011, 10:30:00 || Soyuz ST-B / {{nowrap|[[Fregat|Fregat-M]]}} || [[Galileo (satellite navigation)|Galileo]] [[List of Galileo satellites|IOV-1/2]] || {{cvt|1580|kg}} || [[Medium Earth orbit|MEO]] || {{Success}} ||<ref name="VS01" />
+|-
+| VS02 || 17 December 2011, 02:03:08 || Soyuz ST-A / {{nowrap|[[Fregat|Fregat-M]]}} || [[Pleiades satellites|Pléiades-1A]], [[SSOT (satellite)|SSOT]], 4 x [[ELISA (satellite)|ELISA]] || {{cvt|2191|kg}} || [[Sun-synchronous orbit|SSO]] || {{Success}} ||<ref>{{cite press release |url=http://www.arianespace.com/press-release/arianespace-vso2-mission-soyuz-sta-orbits-pleiades-1a-elisa-and-ssot/ |title=Arianespace VSO2 mission: Soyuz STA orbits Pleiades 1A, ELISA and SSOT |date=17 December 2011 |access-date=16 December 2015}}</ref>
+|-
+| VS03 || 12 October 2012, 18:15:01 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[Galileo (satellite navigation)|Galileo]] [[List of Galileo satellites|IOV-3/4]] ||{{cvt|1580|kg}} || [[Medium Earth orbit|MEO]] || {{Success}} ||<ref>{{Cite press release |url=http://www.arianespace.com/press-release/arianespace-flight-vs03-soyuz-st-b-orbits-two-galileo-iov-2-satellites/ |title=Arianespace flight VS03: Soyuz ST-B orbits two Galileo IOV-2 satellites |date=12 October 2012 |access-date=16 December 2015}}</ref>
+|-
+| VS04 || 2 December 2012, 02:02:51 || Soyuz ST-A / [[Fregat]]|| [[Pleiades satellites|Pléiades 1B]] ||{{cvt|1070|kg}} || [[Sun-synchronous orbit|SSO]] || {{Success}} ||<ref>{{cite press release |url=http://www.arianespace.com/press-release/arianespaces-fourth-soyuz-mission-a-success-pleiades-1b-in-orbit/ |title=Arianespace's fourth Soyuz mission a success: Pléiades 1B in orbit |date=1 December 2012 |access-date=16 December 2015}}</ref>
+|-
+| VS05 || 25 June 2013, 19:27:03 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[O3b]] F1 || {{cvt|3204|kg}} || [[Medium Earth orbit|MEO]] || {{Success}} || <ref>{{cite press release |url=http://www.arianespace.com/press-release/arianespace-launch-vs05-soyuz-st-b-o3b-mission-accomplished/ |title=Arianespace launch VS05 > Soyuz ST-B – O3b: Mission accomplished! |date=25 June 2013 |access-date=16 December 2015}}</ref>
+|-
+| VS06 || 19 December 2013, 09:12:19 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[Gaia (spacecraft)|Gaia]] || {{cvt|2105|kg}} || {{L2}} || {{Success}} || <ref>{{cite press release |url=http://www.arianespace.com/press-release/arianespace-successfully-launches-the-gaia-scientific-satellite/ |title=Arianespace successfully launches the Gaia scientific satellite |date=19 December 2013 |access-date=16 December 2015}}</ref>
+|-
+| VS07 || 3 April 2014, 21:02:26 || Soyuz ST-A / {{nowrap|[[Fregat|Fregat-M]]}} || [[Sentinel-1A]] || {{cvt|2272|kg}} || [[Sun-synchronous orbit|SSO]] || {{Success}} || <ref>{{cite press release |url=http://www.arianespace.com/press-release/arianespace-boosts-sentinel-1a-earth-observation-satellite-into-orbit/ |title=Arianespace boosts Sentinel-1A Earth observation satellite into orbit |date=3 April 2014 |access-date=16 December 2015}}</ref>
+|-
+| VS08 || 10 July 2014, 18:55:56 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[O3b]] F2 || {{cvt|3204|kg}} || [[Medium Earth orbit|MEO]] || {{Success}} || <ref>{{cite press release |url=http://www.arianespace.com/press-release/arianespace-launches-o3b-satellites-on-soyuz-mission/ |title=Arianespace launches O3b satellites on Soyuz mission |date=10 July 2014 |access-date=16 December 2015}}</ref>
+|-
+| VS09 || 22 August 2014, 12:27:11 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[Galileo (satellite navigation)|Galileo]] [[List of Galileo satellites|FOC FM1/FM2]] || {{cvt|1607|kg}} || [[Medium Earth orbit|MEO]] || {{Partial failure}} || <ref name="VS09press">{{cite press release |url=http://www.arianespace.com/press-release/first-two-operational-satellites-in-the-galileo-constellation-galileo-foc-m1-sat-5-6-the-european-unions-flagship-program-successfully-launched-by-arianespace-vs-09-soyuz/ |title=First two operational satellites in the Galileo constellation (Galileo FOC M1, SAT 5–6), the European Union's flagship program, successfully launched by Arianespace (VS 09 – Soyuz) |date=22 August 2014 |access-date=16 December 2015}}</ref><ref>{{cite press release |url=http://www.arianespace.com/press-release/vs09-soyuz-launch-galileo-satellites-orbital-injection-anomaly/ |title=VS09 Soyuz launch: Galileo satellites orbital injection anomaly |publisher=Arianespace |date=22 August 2014 |access-date=16 December 2015}}</ref> 
+|-
+| VS10 || 18 December 2014, 18:37:00 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[O3b]] F3 || {{cvt|3184|kg}} || [[Medium Earth orbit|MEO]] || {{Success}} || <ref name="VS10press">{{cite press release |url=http://www.arianespace.com/press-release/arianespace-launch-a-success-orbiting-four-more-satellites-in-the-o3b-constellation/ |title=Arianespace launch a success, orbiting four more satellites in the O3b constellation |date=18 December 2014 |access-date=16 December 2015}}</ref>
+|-
+| VS11 || 27 March 2015, 21:46:18 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[Galileo (satellite navigation)|Galileo]] [[List of Galileo satellites|FOC FM3/FM4]] || {{cvt|1597|kg}} || [[Medium Earth orbit|MEO]] || {{Success}} || <ref name="VS11press">{{cite press release |url=http://www.arianespace.com/mission-update/arianespace-expands-europes-galileo-global-navigation-satellite-system-with-its-latest-soyuz-success/ |title=Arianespace expands Europe's Galileo global navigation satellite system with its latest Soyuz success |date=27 March 2015 |access-date=16 December 2015}}</ref>
+|-
+| VS12 || 12 September 2015, 02:08:10 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[Galileo (satellite navigation)|Galileo]] [[List of Galileo satellites|FOC FM5/FM6]] || {{cvt|1601|kg}} || [[Medium Earth orbit|MEO]] || {{Success}} || <ref name="arianespace-pr20150911"/>
+|-
+| VS13 || 17 December 2015, 11:51:56 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[Galileo (satellite navigation)|Galileo]] [[List of Galileo satellites|FOC FM8/FM9]] || {{cvt|1603|kg}} || [[Medium Earth orbit|MEO]] || {{Success}} || <ref>{{cite press release |url=http://www.arianespace.com/press-release/arianespaces-latest-galileo-mission-a-success-soyuz-launcher-orbits-two-more-satellites-in-the-constellation/ |title=Arianespace's Latest Galileo Mission A Success: Soyuz Launcher Orbits Two More Satellites In The Constellation |date=17 December 2015 |access-date=17 December 2015}}</ref>
+|-
+| VS14 || 25 April 2016, 21:02:13 || Soyuz ST-A / {{nowrap|[[Fregat|Fregat-M]]}} || [[Sentinel-1B]], [[MICROSCOPE (satellite)|MICROSCOPE]] || {{cvt|3099|kg}} || [[Sun-synchronous orbit|SSO]] || {{Success}} ||  <ref>{{cite press release |url=http://www.arianespace.com/press-release/flight-vs14-a-successful-arianespace-launch-with-soyuz-supporting-sustainable-development-fundamental-physics-and-promoting-space-careers/ |title=Flight VS14 – A successful Arianespace launch with Soyuz, supporting sustainable development, fundamental physics and promoting space careers |publisher=Arianespace |date=25 April 2016}}</ref><ref>{{cite web |url=https://earth.esa.int/web/guest/missions/esa-operational-eo-missions/sentinel-1 |title=Sentinel-1 |publisher=European Space Agency |access-date=23 January 2016}}</ref>
+|-
+| VS15 || 24 May 2016, 08:48:43 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[Galileo (satellite navigation)|Galileo]] [[List of Galileo satellites|FOC FM10/FM11]] || {{cvt|1599|kg}} || [[Medium Earth orbit|MEO]] || {{Success}} || <ref>{{cite press release |url=http://www.arianespace.com/press-release/arianespace-orbits-two-more-galileo-satellites/ |title=Arianespace orbits two more Galileo satellites |publisher= Arianespace |date=24 May 2016}}</ref>
+|-
+| VS16 || 28 January 2017, 01:03:34 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} ||[[Hispasat 36W-1]] || {{cvt|3200|kg}} || [[Geostationary transfer orbit|GTO]] || {{Success}} ||
+|-
+| VS17 || 18 May 2017, 11:54:53 || Soyuz ST-A / {{nowrap|[[Fregat|Fregat-M]]}} || [[SES-15]] || {{cvt|2302|kg}} || [[Geostationary transfer orbit|GTO]] || {{Success}} || <ref>{{cite web |title=The 40th SES satellite orbited by Arianespace is lofted on its latest Soyuz mission success |work=Arianespace |url=http://www.arianespace.com/mission-update/the-40th-ses-satellite-orbited-by-arianespace-is-lofted-on-its-latest-soyuz-mission-success/ |access-date=18 May 2017}}</ref>
+|-
+| VS18 || 9 March 2018, 14:10:06 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[O3b]] F4 || {{cvt|3198|kg}} || [[Medium Earth orbit|MEO]] || {{Success}} || <ref>{{cite web |title=Mission Description |url=http://www.arianespace.com/mission/soyuz-vs18/ |publisher=Arianespace |access-date=9 March 2018}}</ref>
+|-
+| VS19 || 7 November 2018, 03:47:27 || Soyuz ST-B / {{nowrap|[[Fregat|Fregat-M]]}} || [[MetOp]]-C || {{cvt|4212|kg}} || [[Sun-synchronous orbit|SSO]] || {{Success}} || <ref>{{cite web |title=Mission Description |url=http://www.arianespace.com/mission/soyuz-vs19/ |website=Arianespace |access-date=7 November 2018}}</ref><ref name="gunter-metop">{{cite web |url=http://space.skyrocket.de/doc_sdat/metop.htm |title=METOP A, B, C |publisher=Gunter's Space Page |first=Gunter |last=Krebs |access-date=8 April 2017}}</ref>
+|-
+| VS20 || 19 December 2018, 16:37:14 || Soyuz ST-A / {{nowrap|[[Fregat|Fregat-M]]}} || [[Composante Spatiale Optique|CSO]]-1 || {{cvt|3565|kg}} || [[Sun-synchronous orbit|SSO]] || {{Success}} || <ref>{{cite web |title=Soyuz Flight VS20 - Arianespace |work=Arianespace |url=http://www.arianespace.com/mission/ariane-flight-vs20/ |access-date=23 February 2019}}</ref>
+|-
+| VS21 || 27 February 2019, 21:37:00 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[OneWeb satellite constellation|OneWeb]] F6 || {{cvt|1945|kg}} || [[Low Earth orbit|LEO]] || {{Success}} || <ref>{{cite web |url=http://www.arianespace.com/mission/ariane-flight-vs21/ |title=Soyuz Flight VS21 |publisher=Arianespace |access-date=2019-03-21}}</ref>
+|-
+| VS22 || 4 April 2019, 17:03:37 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[O3b]] F5 || {{cvt|3177|kg}} || [[Medium Earth orbit|MEO]] || {{success}} ||
+|-
+| VS23 || 18 December 2019, 08:54:20 || Soyuz ST-A / {{nowrap|[[Fregat-MT]]}} || [[CHEOPS]], [[COSMO-SkyMed]] || {{cvt|3250|kg}} ||[[Sun-synchronous orbit|SSO]] || {{Success}} || <ref name="COSMO-SkyMed">{{cite news |url=https://spaceflightnow.com/2017/04/07/italian-radar-satellite-european-planet-hunter-booked-on-soyuz-launch-next-year/ |title=Italian radar satellite, European exoplanet telescope to launch on Soyuz next year |publisher=Spaceflight Now |first=Stephen |last=Clark |date=7 April 2017 |access-date=8 April 2017}}</ref>
+|-
+| VS24 || 2 December 2020, 01:33:28 || Soyuz ST-A / {{nowrap|[[Fregat|Fregat-M]]}} || FalconEye-2 || {{cvt|1190|kg}} || [[Sun-synchronous orbit|SSO]] || {{Success}} || <ref name="SFN20201201">{{cite web |url=https://spaceflightnow.com/2020/11/30/soyuz-vs24-mission-status-center/ |title=Live coverage: Soyuz launches Falcon Eye 2 satellite on third attempt |publisher=Spaceflight Now |date=1 December 2020 |access-date=2 December 2020}}</ref>
+|-
+| VS25 || 29 December 2020, 16:42:07 || Soyuz ST-A / {{nowrap|[[Fregat|Fregat-M]]}} || [[Composante Spatiale Optique|CSO-2]] || {{cvt|3562|kg}} || [[Sun-synchronous orbit|SSO]] || {{Success}} || <ref>{{cite web |title=Arianespace, with Russian Soyuz, launches CSO-2 French military satellite |date= 29 December 2020 |url= https://www.nasaspaceflight.com/2020/12/arianespace-cso-2-french-satellite/ |publisher=NASASpaceflight |access-date=29 December 2020}}</ref>
+|-
+| VS26 || 5 December 2021, 00:19:20 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[Galileo (satellite navigation)|Galileo]] [[List of Galileo satellites|FOC FM23/FM24]] || {{cvt|1645|kg}} || [[Medium Earth orbit|MEO]] || {{Success}} || <ref>{{cite web |last=Zak |first=Anatoly |url=https://www.russianspaceweb.com/galileo13.html |title=Soyuz delivers a pair of Galileo satellites |work=RussianSpaceWeb |date=4 December 2021 |access-date=5 December 2021}}</ref>
+|-
+| VS27 || 10 February 2022, 18:09:37 || Soyuz ST-B / {{nowrap|[[Fregat-MT]]}} || [[OneWeb satellite constellation|OneWeb]] F13 || {{cvt|5495|kg}} || [[Low Earth orbit|LEO]] || {{Success}} || <ref>{{cite press release |url=https://www.arianespace.com/press-release/arianespaces-thirteenth-flight-for-oneweb-successfully-deployed-34-additional-satellites/ |title=Arianespace's thirteenth flight for OneWeb successfully deployed 34 additional satellites |date=10 February 2022 |access-date=11 February 2022 |work=[[Arianespace]]}}</ref>
+|}
+
+<!-- Bar Chart: flight statistics -->
+{{Image frame
+|align=left
+|width=450
+|pos=bottom
+|content=
+<div style="padding-top: 30px; font-size: 1.2em;">'''Flights by Mission Result'''</div>
+<div style="margin: 15px -5px -45px -45px; font-size: 0.85em; border: red dotted 0px;">
+{{ #invoke:Chart | bar-chart
+| height = 220
+| width = 460
+| stack = 1
+| group 1 = 0 : 0 : 0 : 0 : 0 : 0 : 0 : 0 : 0 : 0 : 0 : 0
+| group 2 = 0 : 0 : 0 : 1 : 0 : 0 : 0 : 0 : 0 : 0 : 0 : 0
+| group 3 = 2 : 2 : 2 : 3 : 3 : 2 : 2 : 3 : 3 : 2 : 1 : 1
+| group 4 = 0 : 0 : 0 : 0 : 0 : 0 : 0 : 0 : 0 : 0 : 0 : 2
+| colors = #FF3D3D : orange : #00D66B : blue
+| group names = Failure : Partial Failure : Successful : Cancelled
+| hide group legends = remove-this-text-to-show-auto-legend
+| units suffix = _flights
+| x legends = 2011 : 2012 : 2013 : 2014 : 2015 : 2016 : 2017 : 2018 : 2019 : 2020 : 2021 : 2022
+}}</div>
+<div>
+{{legend2|#00D66B|border=1px solid #008A45|Success}}&nbsp;&nbsp;
+{{legend2|#FF3D3D|border=1px solid #F00000|Failure}}&nbsp;&nbsp;
+{{legend2|orange|border=1px solid #F07800|Partial Failure}}
+{{legend2|blue|border=1px solid #B1AB06|Cancelled}}&nbsp;&nbsp;
+</div>
+|caption= Soyuz launch statistics from Guiana as of July 2019. Source: data from wikitable ''Missions'', wikitable ''Scheduled flights'' and ''[http://www.arianespace.com/ Arianespace website]''.
+}}
+{{clear}}
+
+=== Launch sequence ===
+[[File:CSG Soyuz 01.JPG|thumb|[[Ensemble de Lancement Soyouz|Launch complex]] with withdrawn mobile gantry]]
+
+Typically, operations three days before launch include countdown rehearsal for all stages as well as final preparations and verification of the [[Fregat|Fregat upper stage]]. Two days before launch preparations for fueling begin. This is also the last day when pre-launch activity with the payload can occur.<ref name="LaunchOps">{{cite web |url=http://www.arianespace.com/launch-services-soyuz/Launch-Operations.asp |title=Soyuz Launch operations |publisher=Arianespace |access-date=19 August 2014 |url-status=dead |archive-url=https://web.archive.org/web/20140502084822/http://www.arianespace.com/launch-services-soyuz/Launch-Operations.asp |archive-date=2 May 2014}}</ref> The launch sequence is optimized for each mission, the sequence described here is based on flight VS07 which lifted the [[Sentinel-1A]] satellite:<ref name="Sentinel1Asequence">{{cite web |url=http://blogs.esa.int/eolaunches/2014/04/03/sentinel-1a-launch-timeline/ |title=Sentinel-1A launch timeline |publisher=ESA |author=Daniel Scuka |date=3 April 2014 |access-date=19 August 2014}}</ref><ref name="SFnowVS007">{{cite web |url=http://spaceflightnow.com/soyuz/vs07/status.html |title=Mission Status Center – Soyuz Launch Report |publisher=Spaceflight Now |author=Stephen Clark |date=4 April 2014 |access-date=19 August 2014}}</ref>
+{{Clear}}
+{| class="wikitable"
+! Clock !! Event !! Altitude
+|-
+| T− 06:30:00 || Mission control team on console, beginning of a network countdown
+|-
+| T− 04:50:00 || State Commission meeting giving fueling authorization
+|-
+| T− 04:00:00 || Beginning of fueling
+|-
+| T− 03:00:00 || Payload switched to pre-launch mode
+|-
+| T− 02:20:00 || Readiness report
+|-
+| T− 01:45:00 || End of fueling
+|-
+| T− 01:21:00 || [[Go/no go]] roll-call
+|-
+| T− 01:00:00 || Mobile gantry withdrawal
+|-
+| T− 00:10:00 || Payload switches to onboard power supply
+|-
+| T− 00:06:10 || Beginning of autosequence
+|-
+| T− 00:05:00 || Fregat switches to onboard power supply
+|-
+| T− 00:01:00 || Activation of automatic launch sequence
+|-
+| T− 00:00:40 || Launcher switches to onboard power supply
+|-
+| T− 00:00:20 || Lower stage umbilical mast withdrawal
+|-
+| T− 00:00:15 || Main engine ignition
+|-
+| T− 00:00:10 || Preliminary thrust level
+|-
+| T− 00:00:03 || Maximum thrust level
+|-
+| '''T+ 00:00:00''' || '''Liftoff'''
+|-
+| T+ 00:01:11 || [[Max Q]]
+|-
+| T+ 00:01:58 || Boosters separation || {{cvt|60|km}}
+|-
+| T+ 00:03:29 || Fairing separation || {{cvt|120|km}}
+|-
+| T+ 00:04:47 || 2nd stage separation || {{cvt|240|km}}
+|-
+| T+ 00:04:48 || 2nd stage ignition
+|-
+| T+ 00:04:53 || Aft section separation (connects 1st with 2nd stage)
+|-
+| T+ 00:08:46 || Fregat upper stage separation
+|-
+| T+ 00:09:46 || Fregat ignition || {{cvt|410|km}}
+|-
+| T+ 00:20:04 || Fregat shutdown
+|-
+| T+ 00:23:29 || Payload separation || {{cvt|693|km}}
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Portal|Spaceflight}}
+{{Reflist|refs=
+<ref name=arianespace-pr20150911>{{cite press release|url=http://www.arianespace.com/press-release/arianespaces-latest-galileo-mission-a-success-with-soyuz-launch-of-two-satellites-arianespace-has-now-deployed-one-third-of-the-constellation/|title=Arianespace's latest Galileo mission a success: With Soyuz launch of two satellites, Arianespace has now deployed one-third of the constellation|date=11 September 2015 |publisher=Arianespace|access-date=16 December 2015}}</ref>
+
+<ref name=progress-soyuzstperf>{{cite web|url=http://en.samspace.ru/products/launch_vehicles/rn_soyuz_st/|title=SOYUZ-ST Launch Vehicle / Power Characteristics|publisher=Progress State Research and Production Rocket Space Center|access-date=2015-08-20}}</ref>
+
+<ref name="UserManual">{{cite web |url=http://www.arianespace.com/wp-content/uploads/2015/09/Soyuz-Users-Manual-March-2012.pdf |title=Soyuz from the Guiana Space Centre – User's manual |issue=2 |publisher=Arianespace |date=March 2012 |access-date=16 December 2015 |page=43}}</ref>
+}}
+
+== External links ==
+* [http://www.esa.int/Our_Activities/Launchers/Launch_vehicles/Soyuz European Space Agency about Soyuz-ST (Russian name Soyuz-STK)]
+
+{{R-7 rockets}}
+{{Expendable launch systems}}
+{{Russian launch vehicles}}
+{{CSG launch sites}}
+{{Arianespace launches}}
+
+[[Category:R-7 (rocket family)]]
+[[Category:Space launch vehicles of Europe]]
+[[Category:European Space Agency]]
+[[Category:France–Russia relations]]
+[[Category:Roscosmos]]
+[[Category:Guiana Space Centre]]
+[[Category:Arianespace]]
+[[Category:Spaceflight events affected by the Russian invasion of Ukraine]]

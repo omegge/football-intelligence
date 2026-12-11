@@ -1,0 +1,197 @@
+{{Short description|Soviet launch vehicle}}
+{{About|the Soviet launch vehicle||Energia (disambiguation){{!}}Energia}}
+{{Infobox rocket
+|image          =File:Energia Render 3 corrected.png
+|upright        = 1.3
+|caption        = Energia perspective free render with multiple angles and human (1.76 m) for scale.
+|name           = Energia<br/>Энергия
+|function       = [[Human-rated]] multi-purpose [[super heavy-lift launch vehicle]]<!-- it has 100-ton LEO capacity -->
+|manufacturer   = [[NPO Energia|NPO "Energia"]]
+|country-origin = [[Soviet Union]]
+|cpl            = {{US$|764}}{{nbsp}}million (1985)
+{{US$|2.306}}{{nbsp}}billion (2025)<ref>{{cite web |url=http://www.astronautix.com/e/energia.html |title=Energia |last=Wade |first=Mark |website=[[Encyclopedia Astronautica]] |access-date=January 16, 2025 }}</ref>
+|mass           = {{Convert|2400000|kg|lb|abbr=on}}
+|height         = {{Convert|58.765|m|ft|abbr=on}}<ref name="buran-energia">[http://www.buran-energia.com/energia/energia-carac.php Energia Characteristics]</ref>
+|diameter       = {{Convert|17.65|m|ft|abbr=on}}<ref name="buran-energia"/>
+|stages         = 2
+|capacities     =
+{{Infobox Rocket/Payload
+|location=[[Low Earth orbit|LEO]]
+|mass={{Convert|100000|kg|lb|abbr=on}}<ref name="EnergiaOffSite">[http://www.energia.ru/english/energia/launchers/vehicle_energia.html Launch vehicle "Energia" Official Site]</ref>
+  }}
+{{Infobox Rocket/Payload
+|location=[[Geostationary orbit|GSO]]
+|mass={{Convert|20000|kg|lb|abbr=on}}<ref name="EnergiaOffSite" />
+  }}
+{{Infobox Rocket/Payload
+|location=[[Trans-lunar injection|TLI]]
+|mass={{Convert|32000|kg|lb|abbr=on}}<ref name="EnergiaOffSite" />
+  }}
+|status         = Retired
+|sites          = [[Baikonur Cosmodrome|Baikonur]]
+|launches       = 2
+|success        = 2
+|fail           = 0
+|first          = 15 May 1987
+|last           = 15 November 1988
+|stagedata      =
+{{Infobox Rocket/Stage
+  |type     = booster
+  |name     = [[Zenit (rocket family)|Zenit]]
+  |number   = 4
+  |length   = {{Convert|39.46|m|ft|abbr=on}}<ref name="buran-energia"/>
+  |diameter = {{Convert|3.92|m|ft|abbr=on}}<ref name="buran-energia"/>
+  |engines  = 1 [[RD-170]]<!-- Do not change the digit to 4. RD-170 is one engine with four combustion chambers. -->
+  |thrust   = {{Convert|29000|kN|lbf|abbr=on}} sea level<br>{{Convert|32000|kN|lbf|abbr=on}} vacuum
+  |SI       = {{cvt|309|isp}} at sea level<br>{{cvt|338|isp}} in vacuum
+  |burntime = 156&nbsp;s
+  |fuel     = [[RP-1]]/[[LOX]]
+  }}
+{{Infobox Rocket/Stage
+  |type     = stage
+  |stageno  = Core
+  |length   = {{Convert|58.765|m|ft|abbr=on}}<ref name="buran-energia"/>
+  |diameter = {{Convert|7.75|m|ft|abbr=on}}<ref name="buran-energia"/>
+  |engines  = 4 [[RD-0120]]
+  |thrust   = {{Convert|5800|kN|lbf|abbr=on}} sea level<br>{{Convert|7500|kN|lbf|abbr=on}} vacuum
+  |SI       = {{cvt|359|isp}} at sea level<br>{{cvt|454|isp}} in vacuum
+  |burntime = 480–500&nbsp;s
+  |fuel     = [[LH2|LH<sub>2</sub>]]/[[LOX]]
+  }}
+}}
+'''Energia''' ({{langx|ru|Энергия|Energiya|Energy}}; [[GRAU]]: '''11K25''', [[Sheldon names|Sheldon]]: '''K-1''', [[NATO reporting name#US Department of Defense variations|DoD]]: '''SL-17''')<ref>{{Cite web |title=Western Designations of Soviet/Russian and Chinese Military Aircraft and Missiles |url=https://www.designation-systems.net/non-us/wdrc.html |access-date=2026-07-29 |website=www.designation-systems.net}}</ref> was a 1980s [[super-heavy lift launch vehicle]].<!-- it has 100-ton LEO capacity --> It was designed by [[NPO Energia]] of the [[Soviet Union]] as part of the [[Buran programme]] for a variety of payloads including the [[Buran (spacecraft)|Buran spacecraft]]. The Energia used four [[strap-on booster]]s, each powered by a four-chamber [[RD-170]] engine burning [[kerosene]]/[[Liquid oxygen|LOX]], and a central core stage with four single-chamber [[RD-0120]] (11D122) engines fueled by [[liquid hydrogen]]/LOX.<ref name=":0">{{Cite web |title=Energia |url=https://www.russianspaceweb.com/energia.html |access-date=2025-10-18 |website=www.russianspaceweb.com}}</ref>
+
+The Energia vehicle had two functionally different operational variants: Energia-Buran, in which a [[Buran programme|Buran-class orbiter]] was the payload and performed the final orbital insertion, and Buran-T, in which the payload was carried in a side-mounted cargo container and final insertion was performed either by the payload, an upper stage, or a space tug integrated into the container. During the first launch of the Energia, the vehicle carried the Polyus spacecraft in place of the cargo container; the operational Buran-T configuration with a container was never flown.<ref name= "Hendrickx">{{cite book|author1=Bart Hendrickx|author2=Bert Vis|title=Energiya-Buran: The Soviet Space Shuttle|url=https://books.google.com/books?id=VRb1yAGVWNsC|year=2007|publisher=Springer Science & Business Media|isbn=978-0-387-73984-7}}</ref>
+
+The launch vehicle had the capacity to place about 100 [[tonne]]s in [[Low Earth orbit]], up to 20 tonnes to [[geostationary orbit]] and up to 32 tonnes by translunar trajectory into [[lunar orbit]].<ref name="EnergiaOffSite" /> The program was officially approved in 1976, following the cancellation of the unsuccessful [[N1 (rocket)|N1 rocket]] designed for [[Soviet crewed lunar programs|Soviet crewed lunar missions]]. Energia was the Soviet Union's first successful super-heavy lift launch vehicle, and the world's second, after the American [[Saturn V]].
+
+The Energia made just two flights before being discontinued, carrying [[Polyus (spacecraft)|''Polyus'']] in 1987 and the ''[[Buran (spacecraft)|Buran]]'' orbiter in 1988.<ref name= "JBIS-2002" /><ref name= "Hendrickx" /> The RD-170 engine used on the vehicle's strap-on boosters was at the time the [[Comparison of orbital rocket engines|most powerful rocket engine]] to use liquid fuel, and scaled-down versions [[RD-170#Variants|of the RD-170]] have been used on a number of launch vehicles, with a [[RD-180|dual-chamber derivative]] on the American [[Atlas III]] and [[Atlas V]], and [[RD-170#Single-chamber derivative|single-chamber derivatives]] on the Russian [[Angara (rocket family)|Angara rockets]], the American [[Antares 200]], and South Korean [[Naro-1]].
+
+== Development history ==
+Work on the Energia-Buran system began in 1976 after the decision was made to cancel the unsuccessful [[N1 (rocket)|N1 rocket]]. The facilities and infrastructure built for the N1 were reused for Energia (notably the horizontal assembly building at Site 112 of the Baikonur Cosmodrome), just as NASA reused infrastructure designed for the [[Saturn V]] in the [[Space Shuttle program]]. Energia also replaced the "Vulkan" concept, which was a design based on the [[Proton (rocket family)|Proton]] and using the same [[hypergolic propellant]]s, but much larger and more powerful.{{cn|date=October 2026}} The "Vulkan" designation was later given to a variation of the Energia which has eight boosters and multiple stages.
+
+The Energia was conceived primarily as a launcher for [[Buran-class orbiter|''Buran''-class orbiters]],<ref name= "Hendrickx" /> and for that reason it was designed to carry its payload mounted on the side of the stack, rather than on top, as is done with most other launch vehicles. Alongside the Energia-Buran configuration, in which a [[Buran programme|''Buran''-class orbiter]] was the payload and performed the final orbital insertion, the vehicle fly in the Buran-T configuration, in which the payload was carried in a side-mounted cargo container and final insertion was performed either by the payload, an upper stage, or a space tug integrated into the container.<ref name= "JBIS-2002">B. Hendrickx, "The Origins and Evolution of the Energiya Rocket Family," ''J. British Interplanetary Soc., Vol. 55,'' pp. 242-278 (2002).</ref> During its first launch, Energia 6SL carried the [[Polyus (spacecraft)|Skif-DM (''Polyus'') spacecraft]], a demonstrator for the then-in-development Skif [[Space weapon|orbital weapons platform]].
+
+Due to the termination of the wider [[Buran programme]], the Energia programme was concluded after only two launches. The legacy of the project manifests itself in the [[RD-170]] family of rocket engines, and the [[Zenit (rocket family)|Zenit]] launcher, its first stage a close relative the Energia first-stage boosters.
+
+== Description ==
+
+=== Block A first stage ===
+The first stage, Block A, was four strap-on boosters weighing in at 340 tons with fuel included. The boosters had a burn time of 156 seconds from takeoff. They used one RD-170 engine for each booster, four in total. Each booster was 40 meters (131.2 ft) tall and 3.9 meters (12.7 ft) wide. The stage used kerosene as fuel.<ref name=":0" /> 
+
+The boosters' thrust was 7,906.100 kN in a vacuum.<ref name=":1">{{Cite web |last=Wade |first=Mark |title=Energia |url=http://www.astronautix.com/e/energia.html |website=www.astronautix.com}}</ref>
+
+=== Block Ts second stage ===
+The second stage, Block Ts, was the core/center stage of the rocket weighing in at about 50 tons with fuel included. The stage had a burn time of 470 seconds from takeoff. They had used 4 one-chamber RD-O120 engines. The stage was 59 meters (193.5 ft) tall and 7.75 meters (24.4 ft) wide. The center used liquid hydrogen as fuel instead of the kerosene used in the boosters.<ref name=":0" />
+
+The core stage had 7,848.124 kN of thrust in a vacuum.<ref name=":1" />
+
+The vehicle's control system development was led by NPO "Electropribor" in [[Khartron]].<ref>[http://web.mit.edu/slava/space/essays/essay-krivonosov.htm Krivonosov, Khartron: Computers for rocket guidance systems]</ref><ref>[http://arkos.kharkov.ua/sumbr_e.php Control systems for intercontinental ballistic missiles and launch vehicles] {{webarchive|url=https://web.archive.org/web/20100205080645/http://www.arkos.kharkov.ua/sumbr_e.php |date=2010-02-05 }}</ref> 
+
+== Launch history ==
+
+=== First launch (Energia–Polyus) ===
+[[File:Energia-Polyus drawing.png|thumb|left|Polyus satellite on Energia launch vehicle|185x185px]]
+The Energia was first test-launched on 15 May 1987, with the [[Polyus (spacecraft)|''Polyus'' spacecraft]] as the payload. An [[Zarya spacecraft|FGB]] ("functional cargo block") engine section originally built as a cancelled ''[[Mir]]'' module was incorporated into the upper stage used to insert the payload into orbit, similarly to Buran and the US Space Shuttle performing the final orbital insertion.<ref name="JBIS-2002" /> The intended orbit had 280&nbsp;km (170&nbsp;mi) altitude and 64.6° inclination.<ref>Vassili Petrovitch, [http://www.buran-energia.com/polious/polious-desc.php Polyus] (accessed 21 September 2010).</ref>
+
+The Soviets had originally announced that the launch was a successful sub-orbital test of the new Energia booster with a dummy payload, but sometime later it was revealed that in fact the flight had been intended to bring ''Polyus'' into orbit. The two stages of the Energia launcher functioned as designed, but due to a software error in its attitude control system, ''Polyus''<nowiki/>'s orbital insertion motor failed to inject the payload into orbit. Instead, ''Polyus'' reentered the atmosphere over the Pacific Ocean.<ref>{{Cite web |url = http://www.astronautix.com/p/polyus.html |archive-url = https://web.archive.org/web/20160820181720/http://www.astronautix.com/p/polyus.html |url-status = dead |archive-date = August 20, 2016 |title = Polyus |access-date = September 25, 2017 |website = Astronautix}}</ref>
+
+=== Second launch (Energia–Buran) ===
+[[File:CCCP Buran.png|left|thumb|196x196px|Buran shuttle on Energia launch vehicle]]
+The second flight, and the first one where the payload successfully reached orbit, lifted off on 15 November 1988. This mission launched the uncrewed [[Buran (spacecraft)|''Buran'']] orbiter. At apogee, ''Buran'' made a 66.7&nbsp;m/s burn to reach a final orbit of 251&nbsp;km × 263&nbsp;km.<ref name="Hendrickx" /><ref name=Wade>Mark Wade, ''Encyclopedia Astronautics'', [https://web.archive.org/web/20011225045427/http://www.astronautix.com/craft/buran.htm Buran].  (accessed 21 September 2010).</ref>
+
+{| class="wikitable sortable"
+|+Energia Flights
+|-
+! Flight number<br /><small>([[International Designator|COSPAR&nbsp;ID]])</small>
+! Date (UTC)
+! Launch site
+! Serial no.
+! Payload
+! Orbit at payload separation
+! Remarks
+|-
+| 1
+| 15 May 1987<br />17:30:00
+| [[Baikonur Cosmodrome]] [[Baikonur Cosmodrome Site 250|Site 250]]
+| 6SL<ref name="BR_Energia_Serials">{{cite web |last=Lukashevich |first=Vadim |title=Manufacturing History of the Energia Launch Vehicle |url=http://www.buran.ru/htm/rocrt3.htm |access-date=25 January 2018 |website=buran.ru |language=ru}}</ref>
+|[[Polyus (spacecraft)|''Polyus'']]
+| −15 × 155&nbsp;km × 64.61°<ref name="BR_Polyus_Flight">{{cite web |last=Lukashevich |first=Vadim |title=The Polyus Spacecraft |url=http://www.buran.ru/htm/cargo.htm |access-date=25 January 2018 |website=buran.ru |language=ru}}</ref>
+| Spacecraft software error led to orbit insertion burn performed in incorrect attitude and payload re-entered atmosphere without entering orbit.<ref name="StarWars">{{cite web |last1=Day |first1=Dwayne A. |last2=Kennedy |first2=Robert G. III |date=January 2010 |title=Soviet Star Wars: The launch that saved the world from orbiting laser battle stations |url=https://www.airspacemag.com/space/soviet-star-wars-8758185/ |access-date=25 January 2018 |publisher=[[Air & Space/Smithsonian]]}}</ref>
+|-
+| 2<br /><small>(1988-100A)</small>
+| 15 November 1988<br />03:00:01
+| [[Baikonur Cosmodrome]] [[Baikonur Cosmodrome Site 110|Site 110/37]]
+| 1L<ref name="BR_Energia_Serials" />
+| [[Buran (spacecraft)|''Buran'']]
+| −11.2 × 154.2&nbsp;km × 51.64°<ref name="BR_Buran_Flight_Timeline">{{cite web |last=Lukashevich |first=Vadim |title=Timeline of the flight of Buran on 15 November 1988 |url=http://www.buran.ru/htm/cikmain.htm |access-date=25 January 2018 |website=buran.ru |language=ru}}</ref><br />After burn: 251 x 263 km<ref name=Wade />
+| First and only flight of [[Buran (spacecraft)|''Buran'']]. The spacecraft orbited the Earth twice before de-orbiting and landed at Baikonur at 06:24 UTC.
+|}
+
+== Discontinuation and potential revival ==
+Production of Energia rockets ceased with the end of the Buran shuttle project in the late 1980s, and more certainly, with the [[Dissolution of the Soviet Union|fall of the Soviet Union]] in 1991. Since that time, there have been persistent rumors of the renewal of production, but given the political realities, that is highly unlikely.<ref>{{Cite web |date=12 December 2018 |title=Russia plans to revive super Soviet Energia missiles |url=https://scienceinfo.net/russia-plans-to-revive-super-soviet-energia-missiles.html |website=scienceinfo.net}}</ref> 
+
+After the conclusion of the program, a number or Energia core stages and boosters were kept in storage in the Rocket Assembly and Fueling Facility (MIK 112) at the Baikonur Cosmodrome.<ref name="Spaceflight Now">{{cite news |url=https://spaceflightnow.com/news/n0205/13baikonur/ |title=Eight feared dead in Baikonur hangar collapse |work=Spaceflight Now |date=16 May 2002}}</ref> On May 12, 2002, the roof of the structure collapsed, destroying the only space-flown Buran orbiter, the Energia test article it was mated to, and all remaining Energia core stages.
+
+While the Energia is no longer in production, the Zenit boosters were in use until 2017. The strap-on [[Liquid Rocket Booster|liquid-fuel boosters]], which burned kerosene and liquid oxygen, were the basis of the Zenit rocket which used the same engines. The engine is the four combustion chamber [[RD-170]]. Its derivative, the [[RD-171]], was used on the [[Zenit rocket]]. A half-sized derivative of the engine, the two-chamber [[RD-180]], powered the American [[Lockheed Martin]] [[Atlas III]] vehicle,<ref name="ppg">{{Cite web |date=December 1998|title=Atlas Launch System Payload Planner's Guide|url=http://www-eng.lbl.gov/~lafever/SNAP/OldFiles/MiscFiles/atlas.pdf|publisher=[[Lockheed Martin]]|url-status=dead|archive-url=https://web.archive.org/web/20150421050205/https://www-eng.lbl.gov/~lafever/SNAP/OldFiles/MiscFiles/atlas.pdf|archive-date=21 April 2015|access-date=12 July 2022}}</ref> and still powers the [[Atlas V]] rocket, while the single-chamber derivative, the [[RD-191]], has been used to launch the Korean [[Naro-1]] (as a reduced-thrust variant named the [[RD-151]]) and the Russian [[Angara (rocket)|Angara]] rocket. The RD-181, based on the RD-191, was used on the [[Antares (rocket)|Antares]] 200 series rocket.<ref>{{Cite web|url = http://spaceflightnow.com/news/n1407/09angara/#.U72yHvldV8E|title = First Angara rocket launched on suborbital test flight|date = July 9, 2014|access-date = July 9, 2014|website = Spaceflight Now}}</ref>
+
+In August 2016, [[Roscosmos]] announced conceptual plans to develop a [[super heavy-lift launch vehicle]] from existing Energia components (particularly the RD-171 engine for side boosters)<ref>{{Cite news |date=August 22, 2016 |title=Roscosmos To Develop New Super-heavy Rocket |url=https://russianspacenews.com/roscosmos-to-develop-new-super-heavy-rocket/ |work=Russian Space News}}</ref> instead of pushing the less-powerful [[Angara A5]]V project.<ref>{{cite news |url=http://izvestia.ru/news/628028 |script-title=ru:"Роскосмос" создаст новую сверхтяжелую ракету |newspaper=[[Izvestia]] |date=August 22, 2016|language=ru }}</ref> This would allow Russia to launch missions towards establishing a [[Colonization of the Moon|permanent Moon base]] with simpler logistics, launching just one or two 80–160-ton super-heavy rockets instead of four 40-ton Angara A5Vs implying quick-sequence launches and multiple in-orbit rendezvous.<ref>{{cite web |last1=Zak |first1=Anatoly |title=Russia's New Rocket Project Might Resurrect a Soviet-Era Colossus |url=https://www.popularmechanics.com/space/rockets/a22515248/russia-super-rocket-energia/ |website=Popular Mechanics |date=24 July 2018 |publisher=Hearst Digital Media |access-date=24 October 2019}}</ref> Tests of [[RD-170#RD-171MV|RD-171MV]] engine, an updated version of the engine used in Energia, were completed in September 2021 and may potentially be used in the successor [[Irtysh (rocket)|Soyuz-5]] rocket.<ref>{{cite web |last1=Berger |first1=Eric |title=Rocket Report: Next Falcon Heavy launch date set, Soyuz 5 engines clear tests |url=https://arstechnica.com/science/2021/09/rocket-report-next-falcon-heavy-launch-date-set-soyuz-5-engines-clear-tests/ |website=Ars Technica |date=9 October 2021}}</ref>
+
+==Proposed variants==
+Three major design variants were conceptualized after the original configuration, each with vastly different payloads.
+
+===Energia-M===
+The Energia-M was an early-1990s design configuration and the smallest of the three. The number of [[Zenit rocket|boosters]] was reduced from four to two, the core stage was shortened and fitted with just one [[RD-0120]] engine. It was designed to replace the Proton rocket, but lost a 1993 competition to the [[Angara rocket]].<ref>{{Cite news|url=http://www.popularmechanics.com/space/rockets/a16319/abandoned-russian-rocket-baikonur/|title=This Immense Russian Rocket Was Abandoned For Decades|date=2015-07-06|work=Popular Mechanics|access-date=2017-05-28|language=en}}</ref><ref>{{Cite web|title=Origin of the Angara project|url=http://www.russianspaceweb.com/angara_origin.html|access-date=2021-07-15|website=www.russianspaceweb.com}}</ref>
+
+A non-functional prototype ("structural test vehicle") of the Energia M still exists in the Dynamic Test Stand facility at [[Baikonur Cosmodrome]].<ref>{{Cite web|last=Wenz|first=John|date=2015-07-06|title=This Immense Russian Rocket Was Abandoned For Decades|url=https://www.popularmechanics.com/space/rockets/a16319/abandoned-russian-rocket-baikonur/|access-date=2021-03-24|website=Popular Mechanics|language=en-US}}</ref>
+
+===Energia-2 (GK-175)===
+Energia-2 was an evolution of the Energia studied in the 1980s. Unlike the Energia-Buran system, which was planned to be partially reusable (like the U.S. [[Space Shuttle]]), the GK-175 concept was to have allowed the recovery and reuse of all elements of the vehicle, similarly to the original, fully reusable Orbiter/Booster concept of the U.S. Shuttle.<ref name="gubanov9841">{{Cite web|url=http://www.buran.ru/htm/41-3.htm|title = Б.И.Губанов. Триумф и трагедия «Энергии» глава 41}}</ref><ref>{{Cite web|url=https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20110011792.pdf|title=The Space Shuttle – NASA Technical Reports Server (NTRS)|date=2011|website=nasa.gov|archive-url=https://web.archive.org/web/20150405023618/https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20110011792.pdf|archive-date=5 April 2015}}</ref> The Energia-2 core as proposed would be capable of re-entering and gliding to a landing.<ref name="gubanov9841" />
+
+===Vulkan===
+The final never-built design concept was also the largest. With eight Block A boosters and an Energia-M core as the upper stage, the Vulkan (which shared the name with another Soviet heavy lift rocket that was cancelled years earlier) configuration was initially projected to launch up to 200&nbsp;metric tonnes into 200 km orbit with inclination 50.7°.<ref name="gubanov9838">{{cite book |last1=Gubanov |first1=Boris |title=Триум и трагедия "Энергии" |trans-title=Energia Triumph and Tragedy |date=1998 |location=Nizhny Novgorod |url=https://www.buran.ru/htm/gubanov3.htm |language=ru |chapter=38. Перспективный ряд ракет-носителей |trans-chapter=38. Perspective launch vehicles |publisher=NIER }}</ref>
+
+The development of the Vulkan and the refurbishment of Universal Test Stand and Launch Pad at site 250 for its launches was in progress between 1990–1993 and abandoned soon after due to a lack of funds and the collapse of the Soviet Union.<ref>{{cite book
+  |last=Godwin
+  |first=Robert
+  |title=Russian Spacecraft
+  |publisher=[[Apogee Books]]
+  |series = Space Pocket Reference Guides
+  |year=2006
+  |isbn=1-894959-39-6
+  |pages=59 }}
+</ref>
+
+== Comparison with the Space Shuttle ==
+[[File:Gateway to space 2016, Budapest, Buran - Russian reusable space plane (model) 2.jpg|thumb|Model of Energia-Buran (left) and Space Shuttle (right) in Hungary]]
+The Energia rocket was created as a response to the Americans building the Space Shuttle and was heavily based on the already designed Space Shuttle. While the Shuttle was made as a cheaper alternative for spaceflight, the Soviet government was paranoid about its possible use as a military weapon and responded by designing and building Energia-Buran.<ref>{{Cite web |date=February 20, 2019 |title=Why Did the Soviets 'Copy' the Space Shuttle? |url=https://www.flitetest.com/articles/why-did-the-soviets-copy-the-space-shuttle |website=Flite Test |quote=It's 1975 - the Soviets are becoming increasingly concerned that the new American Space Shuttle will be used as a space weapon.}}</ref>  
+
+The Space Shuttle could only bring a maximum 30 tonnes to LEO<ref>{{Cite web |last=Calhoun |first=JoAnne |date=January 1, 1982 |title=The Space Shuttle - Description, operation, and evolution |url=https://ntrs.nasa.gov/citations/19830029217 |website=nasa.gov}}</ref>, but the Energia could bring a maximum 100 tonnes to LEO. This makes the Space Shuttle a [[heavy-lift launch vehicle]] and the Energia a [[Super heavy-lift launch vehicle|super-heavy lift launch vehicle]].
+
+The Space Shuttle program lasted 30 years, operating from 1981 to 2011. The Energia program began in 1976 and after its only two launches officially ended in 1993.<ref name=":0" />
+
+==See also==
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+
+== References ==
+{{reflist}}
+
+==External links==
+{{Commons category|Energia (rocket)}}
+*[https://web.archive.org/web/20080326235830/http://www.astronautix.com/lvs/energia.htm Encyclopedia Astronautica: Energia]
+*[http://www.buran-energia.com/energia/energia-desc.php Detailed site about Energia]
+*[http://www.energia.ru/english/energia/launchers/vehicle_energia.html Official energia.ru page] {{Webarchive|url=https://web.archive.org/web/20160303172607/http://www.energia.ru/english/energia/launchers/vehicle_energia.html |date=2016-03-03 }}
+*[http://k26.com/buran/index.html K26 Energia page] {{Webarchive|url=https://web.archive.org/web/20080321122454/http://k26.com/buran/index.html |date=2008-03-21 }}
+*[http://www.buran.ru/htm/rocket.htm {{in lang|ru}} A page about Energia rocket on a site about Buran spacecraft] – [https://translate.google.com/translate?u=http%3A%2F%2Fwww.buran.ru%2Fhtm%2Frocket.htm&hl=en&ie=UTF8&sl=ru&tl=en English translation]
+* [http://kuasar.narod.ru/history/ussr-moon-program/energia.htm Energia – last Moon project.] (rus) [https://translate.google.com/translate?u=http%3A%2F%2Fkuasar.narod.ru%2Fhistory%2Fussr-moon-program%2Fenergia.htm&sl=ru&tl=en&hl=en&ie=UTF-8 English translation]
+
+{{Russian launch vehicles}}
+{{RD-170 rocket engine family}}
+{{Expendable launch systems}}
+{{Reusable launch systems}}
+{{Buran program}}
+
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:Soviet inventions]]
+[[Category:RSC Energia]]

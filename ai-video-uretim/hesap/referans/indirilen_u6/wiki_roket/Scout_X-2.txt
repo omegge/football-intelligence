@@ -1,0 +1,78 @@
+{{Short description|U.S. sounding and orbital rocket, 1962}}
+{{Infobox Rocket
+|manufacturer   = [[Vought]]
+|country-origin = United States
+|height       =  {{convert|25|m}}
+|diameter     =  {{convert|1.01|m}}
+|mass         =  {{convert|16440|kg}}
+|stages       =  Four
+|family      =  [[Scout (rocket family)|Scout]]
+|status   =  Retired
+|sites    =  [[Wallops Flight Facility|Wallops]] [[Wallops Flight Facility Launch Area 3|LA-3]]<br/>[[Point Arguello]] [[Vandenberg AFB Space Launch Complex 5|LC-D]]
+|launches =  2
+|success  =  1
+|fail     =  1
+|first    =  1962-03-29
+|last     =  1962-04-26
+|capacities = {{Infobox Rocket/Payload|location=[[Low Earth orbit|LEO]]|mass={{convert|76|kg}}}}
+|stagedata    =
+  {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  First
+  |name       =  [[Algol 1D]]
+  |engines    =  1 [[solid rocket|solid]]
+  |thrust     =  {{convert|440|kN}}
+  |burntime   =  44 seconds
+  |fuel       =  [[solid rocket|Solid]]
+  }} {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  Second
+  |name       =  [[Castor 1A]]
+  |engines    =  1 [[solid rocket|solid]]
+  |thrust     =  {{convert|286|kN}}
+  |SI         =  247 sec
+  |burntime   =  27 seconds
+  |fuel       =  [[solid rocket|Solid]]
+  }} {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  Third
+  |name       =  [[Antares 2A]]
+  |engines    =  1 [[X-254]]
+  |thrust     =  {{convert|93|kN}}
+  |SI         =  293 sec
+  |burntime   =  36 seconds
+  |fuel       =  [[solid rocket|Solid]]
+  }} {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  Fourth
+  |name       =  [[Altair 1A]]
+  |engines    =  1 [[X-248A]]
+  |thrust     =  {{convert|14|kN}}
+  |SI         =  255 sec
+  |burntime   =  40 seconds
+  |fuel       =  [[solid rocket|Solid]]
+  }} 
+}}
+'''Scout X-2''' was an American [[expendable launch system]] and [[sounding rocket]] which was flown twice in 1962. It was a four-stage rocket, based on the earlier [[Scout X-1]], uprated first and third stages. It was a member of the [[Scout (rocket family)|Scout]] family of rockets.
+
+The Scout X-2 used an [[Algol 1D]] first stage, instead of the earlier [[Algol 1B]] used on the Scout X-1. The third stage was the [[Antares 2A]], a more powerful version of the [[Antares 1A]] used on earlier variants of the Scout rocket. The second and fourth stages were the same as those used on the Scout X-1; a Castor 1A and an Altair 1A respectively.
+
+The first Scout X-2 was launched on a suborbital flight at 07:27 GMT on 29 March 1962. It flew from [[Wallops Flight Facility Launch Area 3|Launch Area 3]] of the [[Wallops Flight Facility]]. The flight carried [[plasma (physics)|plasma]] and [[aeronomy]] experiments to an [[apogee]] of {{convert|6291|km}}, and was successful. The second flight, launched on 26 April, carried the [[Solrad 4B]] satellite. It failed to reach orbit. Following this launch, the Scout X-2 was replaced by the upgraded [[Scout X-2M]].
+
+==References==
+{{reflist}}
+{{refbegin}}
+*{{cite web|url=http://www.astronautix.com/lvs/scout.htm|archive-url=https://web.archive.org/web/20080917030602/http://www.astronautix.com/lvs/scout.htm|url-status=dead|archive-date=September 17, 2008|title=Scout|last=Wade|first=Mark|publisher=[[Encyclopedia Astronautica]]|accessdate=2009-07-03}}
+*{{cite web|url=http://space.skyrocket.de/doc_lau_fam/scout.htm|title=Scout|last=Krebs|first=Gunter|publisher=Gunter's Space Page|accessdate=2009-07-03}}
+*{{cite web|url=http://planet4589.org/space/lvdb/launch/Scout|title=Scout|last=McDowell|first=Jonathan|work=Orbital & Suborbital Launch Database|publisher=Jonathan's Space Page|accessdate=2009-07-03|archive-date=2020-08-11|archive-url=https://web.archive.org/web/20200811120928/http://planet4589.org/space/lvdb/launch/Scout|url-status=dead}}
+*{{cite web|url=http://www.designation-systems.net/dusrm/app3/lv-1.html|title=LTV SLV-1 Scout|publisher=Directory of U.S. Military Rockets and Missiles|work=Appendix 3: Space Vehicles|first=Jos|last=Heyman|author2=Parsch, Andreas |date=2007-07-09|accessdate=2009-07-03}} 
+{{refend}}
+
+{{Scout rockets}}
+{{Orbital launch systems}}
+
+[[Category:1962 in spaceflight]]
+[[Category:Scout (rocket family)|X-2]]
+
+
+{{rocket-stub}}

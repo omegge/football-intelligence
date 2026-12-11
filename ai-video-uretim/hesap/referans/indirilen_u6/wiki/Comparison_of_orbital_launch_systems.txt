@@ -1,0 +1,2338 @@
+{{Short description|Comparison of all orbital launch systems}}
+{{Multiple issues|
+{{Original research|date=April 2026}}
+{{Synthesis|date=April 2026}}
+}}
+[[File:Falcon 9 Demo-2 Launching 6 (3).jpg|thumb|[[Falcon 9 Block 5]], the most prolific active orbital launch system in the world.]]
+
+This '''comparison of orbital launch systems''' lists the attributes of all current and future individual rocket configurations designed to reach orbit. A first list contains rockets that are operational or have attempted an orbital flight attempt as of 2026; a second list includes all upcoming rockets. For the simple list of all conventional launcher families, see: [[Comparison of orbital launchers families]]. For the list of predominantly solid-fueled orbital launch systems, see: [[Comparison of solid-fueled orbital launch systems]].
+
+==Background==
+[[Spacecraft propulsion]]<ref group="note">There are many different methods. Each method has drawbacks and advantages, and spacecraft propulsion is an active area of research. However, most spacecraft today are propelled by forcing a gas from the back/rear of the vehicle at very high speed through a [[rocket engine nozzle|supersonic de Laval nozzle]]. This sort of [[engine]] is called a [[rocket engine]].</ref> is any [[propulsion|method used to accelerate]] [[spacecraft]] and artificial [[satellite]]s. [[Orbit]]al [[launch vehicle|launch systems]] are rockets and [[non-rocket spacelaunch|other systems]] capable of placing [[payload]]s into or [[escape trajectory|beyond]] [[Geocentric orbit|Earth orbit]]. All launch vehicle propulsion systems employed to date have been [[chemical rocket]]s falling into one of three main categories:
+* [[Solid-propellant rocket]]s or solid-fuel rockets have a motor that uses [[solid propellant]]s, typically a mix of powdered [[fuel]] and [[oxidizer]] held together by a [[polymer]] binder and molded into the shape of a hollow cylinder. The cylinder is ignited from the inside and burns radially outward, with the resulting expanding gases and aerosols escaping out via the nozzle.<ref group="note">The first medieval rockets were solid-fuel rockets powered by gunpowder; they were used by the Chinese, Indians, Mongols and Arabs, in warfare as early as the 13th century.</ref>
+* [[Liquid-propellant rocket]]s have a motor that feeds liquid propellant(s) into a combustion chamber. Most liquid engines use a [[Liquid rocket propellant|bipropellant]], consisting of two liquid propellants (fuel and oxidizer) which are stored and handled separately before being mixed and burned inside the combustion chamber.
+* [[Hybrid-propellant rocket]]s use a combination of solid and liquid propellant, typically involving a liquid oxidizer being pumped through a hollow cylinder of solid fuel.
+
+All current spacecraft use conventional chemical rockets (solid-fuel or liquid bipropellant) for launch, though some<ref group="note">Such as the [[Pegasus rocket]] and [[SpaceShipOne]].</ref> have used [[air-breathing engine]]s on their [[Multistage rocket|first stage]].<ref group="note">Most satellites have simple reliable chemical thrusters (often [[monopropellant rocket]]s) or [[resistojet rocket]]s for [[orbital station-keeping]] and some use [[momentum wheel]]s for [[Spacecraft attitude control|attitude control]]. Soviet bloc satellites have used [[Electrically powered spacecraft propulsion|electric propulsion]] for decades, and newer Western geo-orbiting spacecraft are starting to use them for north–south stationkeeping and orbit raising. Interplanetary vehicles mostly use chemical rockets as well, although a few have used [[ion thruster]]s and [[Hall effect thruster]]s (two different types of electric propulsion) to great success.</ref>
+
+== Current rockets ==
+;Orbits legend
+{{colbegin|colwidth=22em}}
+* LEO, [[low Earth orbit]]
+* SSO or SSPO, near-polar [[Sun-synchronous orbit]]
+* Polar, [[polar orbit]]
+* MEO, [[medium Earth orbit]]
+* GTO, [[geostationary transfer orbit]]
+* GEO, [[geostationary orbit]] (direct injection)
+* HEO, [[high Earth orbit]]
+* HCO, [[heliocentric orbit]]
+* TLI, [[trans-lunar injection]]
+* TMI, [[trans-Mars injection]]{{colend}}
+
+{{sticky header}}{{sort under}}
+{| class="wikitable sortable sticky-header-multi sort-under" style="font-size: 95%;"
+|-
+! rowspan="2" | Vehicle
+! rowspan="2" | Origin
+! rowspan="2" | Manufacturer
+! rowspan="2" data-sort-type="number" | Height
+! colspan="3" | Maximum payload mass<br />(kg)
+! rowspan="2" | Reusable/<br />Expendable
+! rowspan="2" | Orbital<br />launches<br />including<br />failures{{efn|Suborbital flight tests and on-pad explosions are excluded, but launches failing en route to orbit are included.}}
+! rowspan="2" | Launch site(s)
+! colspan="2" | Dates of flight
+|-
+! [[Low Earth orbit|LEO]]
+! [[Geostationary transfer orbit|GTO]]
+! Other
+! data-sort-type="number" | First
+! data-sort-type="number" | Latest
+
+|-
+|[[Angara A5 (rocket)|Angara A5]] / [[Briz (rocket stage)|Briz-M]]
+|{{RUS}}
+|[[Khrunichev State Research and Production Space Center|Khrunichev]]
+|55.4 m
+|N/A
+|{{nts|5400}}<ref name="rsw-Angara-5">{{cite web |last1=Zak |first1=Anatoly |title=Angara-5 with Block DM-03 (11S861-03) upper stage |url=https://www.russianspaceweb.com/angara-block-dm03.html |website=www.russianspaceweb.com |access-date=17 September 2026}}</ref>
+|{{nts|2800}} to GEO<ref name="rsw-Angara-5" />
+|[[Expendable launch system|Expendable]]
+|3<ref>{{cite web |last1=Krebs |first1=Gunter |title=Angara-A5 Briz-M |url=https://space.skyrocket.de/doc_lau_det/angara-a5_briz-m.htm |website=Gunter's Space Page |access-date=30 November 2024 |language=en}}</ref>
+|{{Flagicon|RUS}} [[Plesetsk Cosmodrome|Plesetsk]],<br />{{Flagicon|RUS}} [[Vostochny Cosmodrome|Vostochny]]
+|2014
+|2025
+
+|-
+|[[Angara-1.2]]
+|{{RUS}}
+|[[Khrunichev]]
+|42.2 m
+|{{nts|3800}}<br />(200 km)<ref name="rsw-Angara-1">{{cite web |last1=Zak |first1=Anatoly |title=Angara-1 to inaugurate new rocket family |url=https://www.russianspaceweb.com/angara1.html |website=www.russianspaceweb.com |access-date=17 September 2026}}</ref>
+|N/A
+|{{nts|2400}} to SSO<ref name="rsw-Angara-1" />
+|[[Expendable launch system|Expendable]]
+|7<ref>{{cite web |last1=Krebs |first1=Gunter |title=Angara-1.2 |url=https://space.skyrocket.de/doc_lau_det/angara-1-2.htm |website=Gunter's Space Page |access-date=17 September 2026 |language=en}}</ref>
+|{{Flagicon|RUS}} [[Plesetsk Cosmodrome|Plesetsk]],<br />{{Flagicon|RUS}} [[Vostochny Cosmodrome|Vostochny]]
+|2022
+|2026
+
+|-
+|[[Ariane 6]] [[Ariane 6#Description|A62]]
+|{{flag|Europe}}
+|[[ArianeGroup]]
+|63 m
+|{{nts|10300}}<ref name="ArianeGroup-Ariane-6">{{cite web |title=Ariane 6, a versatile launcher for all missions |url=https://www.ariane.group/en/space-transportation/ariane-6/ |website=ArianeGroup |access-date=1 July 2026}}</ref>
+|{{nts|4500}}<ref name="Ariane-6-User-Manual">{{cite web |title=Ariane 6 User’s Manual Issue 2 Revision 0 |url=https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf |website=Arianespace |access-date=1 July 2026 |pages=33-37 |format=PDF |date=February 2021}}</ref>
+|{{nts|7200}} to SSO<br />7,000 to polar<br />3,300 to HEO<br />2,600 to HCO<br />3,500 to TLI<ref name="ArianeGroup-Ariane-6" /><ref name="Ariane-6-User-Manual" />
+|[[Expendable launch system|Expendable]]
+|6<ref>{{cite web |last1=Krebs |first1=Gunter |title=Ariane-6 |url=https://space.skyrocket.de/doc_lau/ariane-6.htm |website=Gunter's Space Page |access-date=16 November 2025 |language=en}}</ref>
+|{{Flagicon|FRA}} [[Guiana Space Centre|CSG]]
+|2024
+|2026
+
+|-
+|[[Ariane 6]] [[Ariane 6#Description|A64]]
+|{{flag|Europe}}
+|[[ArianeGroup]]
+|63 m
+|{{nts|21600}}<ref name="ArianeGroup-Ariane-6" />
+|{{nts|11500}}<ref name="Ariane-6-User-Manual" />
+|{{nts|15500}} to SSO<br />15,400 to polar<br />5,000 to GEO<br />8,000 to HEO<br />6,900 to HCO<br />8,600 to TLI<ref name="ArianeGroup-Ariane-6" /><ref name="Ariane-6-User-Manual" />
+|[[Expendable launch system|Expendable]]
+|2<ref>{{cite web |last1=Krebs |first1=Gunter |title=Ariane-64 |url=https://space.skyrocket.de/doc_lau_det/ariane-64.htm |website=Gunter's Space Page |access-date=16 February 2026 |language=en}}</ref>
+|{{Flagicon|FRA}} [[Guiana Space Centre|CSG]]
+|2026
+|2026
+
+|-
+|[[Ariane 6]] [[Ariane 6#Description|A64 (Block 2)]]
+|{{flag|Europe}}
+|[[ArianeGroup]]
+|63 m
+|{{nts|23650}}<ref>{{cite web |title=Ariane 64 Block 2 Vehicle Overview |url=https://rocketlaunch.org/launch-providers/arianegroup/ariane-64-block-2 |website=RocketLaunch.org |access-date=1 July 2026 |language=en}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|2<ref>{{cite web |last1=Krebs |first1=Gunter |title=Ariane-64 (Block 2) |url=https://space.skyrocket.de/doc_lau_det/ariane-64_bl2.htm |website=Gunter's Space Page |access-date=1 July 2026 |language=en}}</ref>
+|{{Flagicon|FRA}} [[Guiana Space Centre|CSG]]
+|2026
+|2026
+
+|-
+|[[Atlas V]] [[Atlas V N22|N22]]{{efn|for [[CST-100 Starliner|Starliner]]<ref>{{cite tweet |last=Egan |first=Barbara |user=barbegan13 |number=787351995078152192 |date=15 October 2016 |title=@torybruno @ulalaunch @baserunner0723 We are calling the config N22. No payload fairing with the Starliner on board |language=en |access-date=20 March 2023 |archive-url=https://web.archive.org/web/20221205140752/https://twitter.com/barbegan13/status/787351995078152192 |archive-date=5 December 2022 |url-status=live}}</ref>}}
+|{{USA}}
+|[[United Launch Alliance|ULA]]
+|52.4 m
+|{{nts|13250}}<br />(to [[ISS]])<ref>{{cite web |title=Atlas V Starliner |url=https://boeing-jtti.s3.amazonaws.com/wp-content/uploads/2019/12/19123936/atlasvstarliner.pdf |access-date=17 September 2026}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|3<ref>{{cite web |last1=Krebs |first1=Gunter |title=Atlas-5(422 / N22) (Atlas-V(422 / N22)) |url=https://space.skyrocket.de/doc_lau_det/atlas-5-422.htm |website=Gunter's Space Page |access-date=30 November 2024 |language=en}}</ref>
+|{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]]
+|2019
+|2024
+
+|-
+|[[Ceres-1 (rocket)|Ceres-1]] (3){{efn|Despite not being officially acknowledged by the manufacturer, significant changes between different iterations of the rocket lead to the identification of different variants.<ref name="gsp-ceres-1">{{cite web |last=Krebs |first=Gunter |url=https://space.skyrocket.de/doc_lau/ceres-1.htm |title=Ceres-1 (Gushenxing-1, GX-1) |access-date=27 August 2023 |work=Gunter's Space Page}}</ref>}}
+|{{CHN}}
+|[[Galactic Energy]]
+|20 m
+|{{nts|420}}<ref name="Ceres-1_Payload">{{Cite web |title=Ceres-1 |url=https://www.galactic-energy.cn/index.php/En/List/cid/14 |access-date=2023-11-23 |website=galactic-energy.cn}}</ref>
+|N/A
+|{{nts|300}} to SSO<ref name="Ceres-1_Payload" />
+|[[Expendable launch system|Expendable]]
+|15<ref name="gsp-ceres-1"/>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|2022
+|2025
+
+|-
+|[[Ceres-1 (rocket)|Ceres-1S]]{{efn|Sea-launched version of the third unofficial iteration of the Ceres-1 launch vehicle.}}
+|{{CHN}}
+|[[Galactic Energy]]
+|20 m
+|{{nts|420}}<ref name="Ceres-1_Payload" />
+|N/A
+|{{nts|300}} to SSO<ref name="Ceres-1_Payload" />
+|[[Expendable launch system|Expendable]]
+|7<ref name="gsp-ceres-1"/>
+|{{Flagicon|CHN}} [[Oriental Maritime Space Port|OMSP]]
+|2023
+|2026
+
+|-
+|[[Ceres-2]]
+|{{CHN}}
+|[[Galactic Energy]]
+|30 m
+|{{nts|1600}}<br />(500 km)<ref name="china-in-space-launch-vehicles">{{cite web |last1=C |first1=Jack |title=China's Launch Sites and Launch Vehicles |url=https://www.china-in-space.com/p/chinas-launch-sites-and-rockets |website=www.china-in-space.com |access-date=21 September 2026 |language=en |date=11 May 2025}}</ref>
+|N/A
+|{{nts|1300}} to SSO<br />(500&nbsp;km)<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|2<ref>{{cite web |title=Ceres 2 {{!}} Galactic Energy {{!}} Next Spaceflight |url=https://nextspaceflight.com/rockets/316/ |website=nextspaceflight.com |access-date=31 January 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|2026
+|2026
+
+|-
+|[[Chollima-1]]
+|{{PRK}}
+|[[National Aerospace Development Administration|NADA]]
+|36.2 m
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|3<ref>{{Cite web |title=Chollima-1 |url=https://space.skyrocket.de/doc_lau/chollima-1.htm |access-date=2023-11-23 |website=Gunter's Space Page |language=en}}</ref>
+|{{Flagicon|PRK}} [[Sohae Satellite Launching Station|Sohae]]
+|2023
+|2023
+
+|-
+|[[Rocket Lab Electron|Electron]]
+|{{USA}}<br />{{NZL}}
+|[[Rocket Lab]]
+|18 m
+|{{nts|300}}<ref>{{Cite web |title=Electron |url=https://www.rocketlabusa.com/launch/electron/ |access-date=2023-11-23 |website=Rocket Lab |language=en}}</ref>
+|N/A
+|{{nts|200}} to SSO<ref>{{cite web |title=Rocket Lab Increases Electron Payload Capacity, Enabling Interplanetary Missions and Reusability |url=https://www.rocketlabusa.com/updates/rocket-lab-increases-electron-payload-capacity-enabling-interplanetary-missions-and-reusability/ |website=Rocket Lab |access-date=23 July 2024 |language=en}}</ref>
+|[[Expendable launch system|Expendable]]
+|93<ref>{{Cite web|title=Completed Missions|url=https://www.rocketlabusa.com/missions/completed-missions/|access-date=2022-03-09|website=Rocket Lab|language=en}}</ref>{{efn|Additionally, 8 suborbital missions have been conducted using the vehicle's HASTE configuration.<ref>{{cite web |last1=Krebs |first1=Gunter |title=HASTE |url=https://space.skyrocket.de/doc_lau_det/haste.htm |website=Gunter's Space Page |access-date=2 May 2026 |language=en}}</ref><ref>{{cite web |last1=Krebs |first1=Gunter |title=HASTE (1 stage) |url=https://space.skyrocket.de/doc_lau_det/haste_1stg.htm |website=Gunter's Space Page |access-date=2 May 2026 |language=en}}</ref>}}{{efn|Includes one orbital HASTE mission.}}
+|{{Flagicon|NZL}} [[Rocket Lab Launch Complex 1|Mahia]],<br />{{Flagicon|USA}} [[Mid-Atlantic Regional Spaceport|MARS]]
+|2017
+|2026
+
+|-
+| rowspan="3" |[[Falcon 9 Block 5]]
+| rowspan="3" |{{USA}}
+| rowspan="3" |[[SpaceX]]
+| rowspan="3" |70 m
+|{{nts|13000}}
+|{{nts|3500}}<ref name="Koreasat-6a">{{cite web |url=https://www.supercluster.com/launches/koreasat-6a |title=Koreasat 6a |access-date=13 July 2025 |language=en}}</ref>
+|N/A
+|[[Reusable launch vehicle|Partially reusable]]<br />(launch site)
+| rowspan="3" |{{Falcon rocket statistics|F9FTBlock5launch}}<ref>{{cite web |last1=Krebs |first1=Gunter |title=Falcon-9 v1.2 (Block 5) (Falcon-9FT (Block 5)) |url=https://space.skyrocket.de/doc_lau_det/falcon-9_v1-2_b5.htm |website=Gunter's Space Page |access-date=30 November 2024 |language=en}}</ref><ref>{{cite web |last1=Krebs |first1=Gunter |title=Falcon-9 v1.2 (Block 5)(ex) (Falcon-9FT (Block 5)(ex)) |url=https://space.skyrocket.de/doc_lau_det/falcon-9_v1-2_b5_ex.htm |website=Gunter's Space Page |access-date=30 November 2024 |language=en}}</ref>
+| rowspan="3" |{{Flagicon|USA}}[[Vandenberg Space Force Base|VSFB]],<br />{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]],<br />{{Flagicon|USA}} [[Kennedy Space Center|KSC]]
+| rowspan="3" |2018
+| rowspan="3" |2026
+|-
+|{{nts|18500|prefix=~&nbsp;}}<ref>{{cite web |last1=Sesnic |first1=Trevor |title=Starlink Group 6-39 {{!}} Falcon 9 Block 5 |url=https://everydayastronaut.com/starlink-group-6-39-falcon-9-block-5/ |website=Everyday Astronaut |access-date=30 November 2024 |date=25 February 2024}}</ref>
+|{{nts|5500}}<ref>{{cite web |title=Capabilities & Services |url=https://www.spacex.com/assets/media/Capabilities&Services.pdf |publisher=SpaceX |access-date=19 September 2026}}</ref>
+|{{nts|4500}} to MEO
+|[[Reusable launch vehicle|Partially reusable]]<br />(drone ship)
+|-
+|{{nts|22800}}<ref name="Falcon-9">{{Cite web |title=SpaceX - Falcon 9 |url=http://www.spacex.com/vehicles/falcon-9/ |access-date=23 July 2024 |publisher=SpaceX |language=en}}</ref>
+|{{nts|8300}}<ref name="Falcon-9"/>
+|{{nts|4020}} to TMI<ref name="Falcon-9"/>
+|[[Expendable launch system|Expendable]]
+
+|- 
+| rowspan="2" |[[Falcon Heavy]]
+| rowspan="2" |{{USA}}
+| rowspan="2" |[[SpaceX]]
+| rowspan="2" |70 m
+|{{nts|30000}}<ref name="reusable-capability">{{cite AV media |url=https://www.youtube.com/watch?v=tdUX3ypDVwI?t=15m35s  |archive-url=https://ghostarchive.org/varchive/youtube/20211212/tdUX3ypDVwI| archive-date=2021-12-12 |url-status=live|time=15:35 |first=Elon |last=Musk |publisher=SpaceX |via=YouTube |title=Making Life Multiplanetary |access-date=22 March 2018 |quote=BFR in fully reusable configuration, without any orbital refueling, we expect to have a payload capability of 150 tonnes to low Earth orbit and that compares to about 30 for Falcon Heavy}}{{cbignore}}</ref>
+|{{nts|8000}}<ref>{{cite web |last1=Krebs |first1=Gunter |title=Falcon-Heavy (Block 5) |url=https://space.skyrocket.de/doc_lau_det/falcon-9-heavy_b5.htm |website=Gunter's Space Page |access-date=23 July 2024 |language=en}}</ref>
+|N/A
+|[[Reusable launch vehicle|Partially reusable]]{{efn|Either 2 or 3 boosters recoverable.}}
+| rowspan="2" |{{Falcon rocket statistics|FHlaunch}}<ref name="Falcon-Heavy">{{Cite web |title=SpaceX - Falcon Heavy |url=http://www.spacex.com/vehicles/falcon-heavy/ |access-date=24 July 2024 |publisher=SpaceX |language=en}}</ref>
+| rowspan="2" |{{Flagicon|USA}} [[Kennedy Space Center|KSC]]
+| rowspan="2" |2018
+| rowspan="2" |2026
+|-
+|{{nts|63800}}<ref name="Falcon-Heavy"/>
+|{{nts|26700}}<ref name="Falcon-Heavy"/>
+|{{nts|16800}} to TMI<ref name="Falcon-Heavy"/>
+|[[Expendable launch system|Expendable]]
+
+|-
+|[[Gravity-1]]
+|{{CHN}}
+|[[Orienspace]]
+|30 m
+|{{nts|6500}}<ref name="orienspace">{{cite web |title=东方空间 |url=https://www.orienspace.com/productPage |website=www.orienspace.com |access-date=19 September 2026}}</ref>
+|N/A
+|{{nts|4200}} to SSO<br />(500 km)<ref name="orienspace" />
+|[[Expendable launch system|Expendable]]
+|4<ref>{{cite web |last1=Krebs |first1=Gunter |title=Yinli-1 (Gravity-1, YL-1) |url=https://space.skyrocket.de/doc_lau/yinli-1.htm |website=Gunter's Space Page |access-date=19 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Oriental Maritime Space Port|OMSP]]
+|2024
+|2026
+
+|- 
+|[[GSLV Mk II]]
+|{{IND}}
+|[[Indian Space Research Organisation|ISRO]]
+|51.7 m
+|{{nts|6000}}<ref name="GSLV-ISRO">{{Cite web |title=Indian Space Research Organisation - Geosynchronous Satellite Launch Vehicle Mark II |url=https://www.isro.gov.in/GSLV_CON.html |access-date=2023-11-26 |website=isro.gov.in}}</ref>
+|{{nts|2250}}<ref name="GSLV-ISRO" />
+|N/A
+|[[Expendable launch system|Expendable]]
+|14<ref>{{cite web|url=http://space.skyrocket.de/doc_lau/gslv.htm |title=GSLV |website=Gunter's Space Page |first=Gunter |last=Krebs |access-date=19 December 2018}}</ref>
+|{{Flagicon|IND}} [[Satish Dhawan Space Centre|SDSC]]
+|2010
+|2026
+
+|-
+|[[H3 (rocket)|H3]][[H3 (rocket)#Variants|-22S]]
+|{{JPN}}
+|[[Mitsubishi Heavy Industries|Mitsubishi]]
+|57 m
+|N/A
+|{{nts|4000}}<ref name="h3">{{cite web |title=H3 |url=https://nextspaceflight.com/rockets/105 |website=nextspaceflight.com |access-date=26 December 2024 |language=en}}</ref>
+|N/A
+|[[Expendable launch system|Expendable]]
+|7<ref>{{cite web |last1=Krebs |first1=Gunter |title=H-3-22 |url=https://space.skyrocket.de/doc_lau_det/h-3-22.htm |website=Gunter's Space Page |access-date=29 July 2024 |language=en}}</ref>
+|{{Flagicon|JPN}} [[Tanegashima Space Center|TNSC]]
+|2023
+|2026
+
+|-
+|[[H3 (rocket)|H3]][[H3 (rocket)#Variants|-24L/W]]
+|{{JPN}}
+|[[Mitsubishi Heavy Industries|Mitsubishi]]
+|63 m
+|{{nts|16000}}<ref name="h3" />
+|{{nts|6500}}<ref name="h3" />
+|N/A
+|[[Expendable launch system|Expendable]]
+|2<ref>{{cite web |last1=Krebs |first1=Gunter |title=H-3-24 |url=https://space.skyrocket.de/doc_lau_det/h-3-24.htm |website=Gunter's Space Page |access-date=2 November 2025 |language=en}}</ref>
+|{{Flagicon|JPN}} [[Tanegashima Space Center|TNSC]]
+|2025
+|2026
+
+|-
+|[[H3 (rocket)|H3]][[H3 (rocket)#Variants|-30S]]
+|{{JPN}}
+|[[Mitsubishi Heavy Industries|Mitsubishi]]
+|57 m
+|N/A
+|{{nts|2100}}<ref name="h3" />
+|{{nts|4000}} to SSO<br />(500 km)<ref name="h3" />
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=H-3-30 |url=https://space.skyrocket.de/doc_lau_det/h-3-30.htm |website=Gunter's Space Page |access-date=15 June 2026 |language=en}}</ref>
+|{{Flagicon|JPN}} [[Tanegashima Space Center|TNSC]]
+|2026
+|2026
+
+|-
+|[[Hyperbola-1]] (2){{efn|Despite not being officially acknowledged by the manufacturer, significant changes between different iterations of the rocket lead to the identification of different variants.<ref name="gsp-shuang-quxian-1">{{cite web |last1=Krebs |first1=Gunter |title=Shuang Quxian-1 (SQX-1, Hyperbola-1) |url=https://space.skyrocket.de/doc_lau/shuang-quxian-1.htm |website=Gunter's Space Page |access-date=19 September 2026 |language=en}}</ref>}}
+|{{CHN}}
+|[[i-Space (Chinese company)|i-Space]]
+|24 m
+|{{nts|520}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|{{nts|300}} to SSO<br />(500 km)<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|7<ref name="gsp-shuang-quxian-1" />
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|2021
+|2025
+
+|-
+|[[Jielong 3]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|31 m
+|N/A
+|N/A
+|{{nts|1600}} to SSO<br />(500 km)<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|12<ref>{{cite web |last1=Krebs |first1=Gunter |title=Jielong-3 (Smart Dragon-3, SD-3) |url=https://space.skyrocket.de/doc_lau/jielong-3.htm |website=Gunter's Space Page |access-date=30 November 2024 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Oriental Maritime Space Port|OMSP]]
+|2022
+|2026
+
+|-
+|[[Kinetica 1]]
+|{{CHN}}
+|[[CAS Space]]
+|30 m
+|{{nts|2000}}<ref name="kinetica-1">{{cite web |title=Kinetica-1 Launcher—CAS SPACE |url=https://en.cas-space.com/list/39.html |website=en.cas-space.com |access-date=21 September 2026}}</ref>
+|N/A
+|{{nts|1500}} to SSO<br />(500 km)<ref name="kinetica-1" />
+|[[Expendable launch system|Expendable]]
+|16<ref>{{cite web |last1=Krebs |first1=Gunter |title=Lijian-1 (Kinetica-1, Zhongke-1, ZK-1) |url=https://space.skyrocket.de/doc_lau/lijian-1.htm |website=Gunter's Space Page |access-date=19 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]],<br />{{Flagicon|CHN}} [[Oriental Maritime Space Port|OMSP]]
+|2022
+|2026
+
+|-
+|[[Kinetica 2]]
+|{{CHN}}
+|[[CAS Space]]
+|53 m
+|{{nts|12000}}<ref name="kinetica-2">{{cite web |title=Kinetica-2 Launcher—CAS SPACE |url=https://en.cas-space.com/list/40.html |website=en.cas-space.com |access-date=19 September 2026}}</ref>
+|N/A
+|{{nts|8000}} to SSO<br />(500 km)<ref name="kinetica-2" />
+|[[Reusable launch vehicle|Partially reusable]]
+|2<ref>{{cite web |last1=Krebs |first1=Gunter |title=Lijian-2 (Kinetica-2) |url=https://space.skyrocket.de/doc_lau/lijian-2.htm |website=Gunter's Space Page |access-date=1 April 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|2026
+|2026
+
+|-
+|[[Kuaizhou]] [[Kuaizhou#Models|1A]]
+|{{CHN}}
+|[[ExPace]]
+|19.8 m
+|{{nts|300}}<ref name="kuaizhou-1a">{{cite web |last1=C |first1=Jack |title=Business in the mountains [Kuaizhou-1A Flight-27] |url=https://www.china-in-space.com/p/business-in-the-mountains-kuaizhou |website=www.china-in-space.com |access-date=19 September 2026 |language=en |date=20 September 2024}}</ref>
+|N/A
+|{{nts|200}} to SSO<br />(700 km)<ref name="kuaizhou-1a" />
+|[[Expendable launch system|Expendable]]
+|27<ref>{{cite web |last1=Krebs |first1=Gunter |title=Kuaizhou-1A (KZ-1A) |url=https://space.skyrocket.de/doc_lau_det/kuaizhou-1a.htm |website=Gunter's Space Page |access-date=19 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]],<br />{{Flagicon|CHN}} [[Taiyuan Satellite Launch Center|TSLC]],<br />{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|2013
+|2024
+
+|-
+|[[Kuaizhou]] [[Kuaizhou#Models|1A Pro]]
+|{{CHN}}
+|[[ExPace]]
+|19.8 m
+|{{nts|450}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|{{nts|360}} to SSO<br />(500 km)<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|4<ref>{{cite web |last1=Krebs |first1=Gunter |title=Kuaizhou-1A-Pro (KZ-1A-Pro) |url=https://space.skyrocket.de/doc_lau_det/kuaizhou-1a-pro.htm |website=Gunter's Space Page |access-date=19 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]],<br />{{Flagicon|CHN}} [[Taiyuan Satellite Launch Center|TSLC]],<br />{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|2024
+|2025
+
+|-
+|[[Kuaizhou]] [[Kuaizhou#Models|11]]
+|{{CHN}}
+|[[ExPace]]
+|25 m
+|{{nts|1500}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|{{nts|1000}} to SSO<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|7<ref>{{cite web |last1=Krebs |first1=Gunter |title=Kuaizhou-11 (KZ-11) |url=https://space.skyrocket.de/doc_lau/kuaizhou-11.htm |website=Gunter's Space Page |access-date=29 July 2024 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|2020
+|2026
+
+|-
+|[[Long March 2C]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|42 m
+|{{nts|3850}}<br />(200 km)<ref name="casc-lm-2c">{{Cite web |title=LM-2C – Launch Vehicle – CGWIC |url=http://cgwic.com/Launchservice/LM2C.html |url-status=dead |archive-url=https://web.archive.org/web/20150813173545/http://cgwic.com/Launchservice/LM2C.html |archive-date=2015-08-13 |access-date=2023-12-04 |website=cgwic.com}}</ref>
+|{{nts|1250}}<ref name="casc-lm-2c" />
+|{{nts|1400}} to SSO<br />(600 km)<ref name="casc-lm-2c" />
+|[[Expendable launch system|Expendable]]
+|79
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]],<br />{{Flagicon|CHN}} [[Taiyuan Satellite Launch Center|TSLC]],<br />{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|1982
+|2026
+
+|-
+|[[Long March 2C]] / [[YZ-1|YZ-1S]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|42 m
+|N/A
+|N/A
+|{{nts|2000}} to SSO<ref name="gsp-cz-2c-3-yz-1s">{{cite web |last1=Krebs |first1=Gunter |title=CZ-2C (3) YZ-1S (Chang Zheng-2C (3) YZ-1S) |url=https://space.skyrocket.de/doc_lau_det/cz-2c-3-yz1s.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|[[Expendable launch system|Expendable]]
+|10<ref name="gsp-cz-2c-3-yz-1s" />
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]],<br />{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|2018
+|2026
+
+|-
+|[[Long March 2D]]
+|{{CHN}}
+|[[Shanghai Academy of Spaceflight Technology|SAST]]
+|41.1 m
+|{{nts|3500}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|{{nts|1300}} to SSO<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|104<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-2D (Chang Zheng-2D) |url=https://space.skyrocket.de/doc_lau_det/cz-2d.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref><ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-2D (2) (Chang Zheng-2D (2)) |url=https://space.skyrocket.de/doc_lau_det/cz-2d-2.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]],<br />{{Flagicon|CHN}} [[Taiyuan Satellite Launch Center|TSLC]],<br />{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|1992
+|2026
+
+|-
+|[[Long March 2D]] / [[YZ-1|YZ-3]]
+|{{CHN}}
+|[[Shanghai Academy of Spaceflight Technology|SAST]]
+|41.1 m
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|4<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-2D (2) YZ-3 (Chang Zheng-2D (2) YZ-3) |url=https://space.skyrocket.de/doc_lau_det/cz-2d-2-yz3.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]],<br />{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|2018
+|2024
+
+|-
+|[[Long March 2F]][[Long March 2F#Derivatives|/G]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|62 m
+|{{nts|8400}}<ref name="long-march-2f">{{cite web |last1=C |first1=Jack |title=Shenzhou-23 Soars Toward Tiangong With Three Taikonauts [Long March 2F/G Y23] |url=https://www.china-in-space.com/p/shenzhou-23-soars-toward-tiangong |website=www.china-in-space.com |access-date=21 September 2026 |language=en |date=24 May 2026}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|17<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-2F/G (Chang Zheng-2F/G) |url=https://space.skyrocket.de/doc_lau_det/cz-2fg.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|2011
+|2026
+
+|-
+|[[Long March 2F]][[Long March 2F#Derivatives|/T]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|58.3 m
+|{{nts|8600}}<ref name="long-march-2f" />
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|6<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-2F/T (Chang Zheng-2F/T) |url=https://space.skyrocket.de/doc_lau_det/cz-2ft.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|2011
+|2026
+
+|-
+|[[Long March 3A]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|52.5 m
+|{{nts|6000}}<ref name="gsp-cz-3a">{{cite web |last1=Krebs |first1=Gunter |title=CZ-3A (Chang Zheng-3A) |url=https://space.skyrocket.de/doc_lau_det/cz-3a.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|{{nts|2600}}<ref name="gsp-cz-3a" />
+|{{nts|5000}} to SSO<br />1,420 to HCO<ref name="gsp-cz-3a" />
+|[[Expendable launch system|Expendable]]
+|27<ref name="gsp-cz-3a" />
+|{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|1994
+|2018
+
+|-
+|[[Long March 3B/E]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|56.3 m
+|{{nts|11500}}<ref name="gsp-cz-3bg2">{{cite web |last1=Krebs |first1=Gunter |title=CZ-3B/G2 (Chang Zheng-3B/G2) |url=https://space.skyrocket.de/doc_lau_det/cz-3bg2.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{nts|5500}}<ref name="gsp-cz-3bg2" />
+|{{nts|7100}} to SSO<br />2,000 to GEO<br />3,500 to HCO<ref name="gsp-cz-3bg2" /><ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|90<ref name="gsp-cz-3bg2" /><ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-3B/G3 (Chang Zheng-3B/G3) |url=https://space.skyrocket.de/doc_lau_det/cz-3bg3.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref><ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-3B/G5 (Chang Zheng-3B/G5) |url=https://space.skyrocket.de/doc_lau_det/cz-3bg5.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|2007
+|2026
+
+|-
+|[[Long March 3B/E]] / [[YZ-1]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|56.3 m
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|15<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-3B/G3Z (Chang Zheng-3B/G3Z) |url=https://space.skyrocket.de/doc_lau_det/cz-3bg3z.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|2015
+|2024
+
+|-
+|[[Long March 3C|Long March 3C/E]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|55.6 m
+|{{nts|8000}}<ref name="china-in-space-launch-vehicles" />
+|{{nts|3900}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|[[Expendable launch system|Expendable]]
+|7<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-3C/G2 (Chang Zheng-3C/G2) |url=https://space.skyrocket.de/doc_lau_det/cz-3cg2.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|2014
+|2025
+
+|-
+|[[Long March 3C]] / [[YZ-1]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|54.8 m
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|3<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-3C/G3Z (Chang Zheng-3C/G3Z) |url=https://space.skyrocket.de/doc_lau_det/cz-3cg3z.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|2015
+|2025
+
+|-
+|[[Long March 4B]]
+|{{CHN}}
+|[[Shanghai Academy of Spaceflight Technology|SAST]]
+|44.1 m
+|{{nts|4200}}<ref name="gsp-cz-4b">{{cite web |last1=Krebs |first1=Gunter |title=CZ-4B (Chang Zheng-4B) |url=https://space.skyrocket.de/doc_lau_det/cz-4b.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|{{nts|1500}}<ref name="gsp-cz-4b" />
+|{{nts|2800}} to SSO<ref name="gsp-cz-4b" />
+|[[Expendable launch system|Expendable]]
+|59<ref name="gsp-cz-4b" />
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]],<br />{{Flagicon|CHN}} [[Taiyuan Satellite Launch Center|TSLC]],<br />{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|1999
+|2026
+
+|-
+|[[Long March 4C]]
+|{{CHN}}
+|[[Shanghai Academy of Spaceflight Technology|SAST]]
+|45.8 m
+|{{nts|4200}}<ref name="gsp-cz-4c">{{cite web |url=https://space.skyrocket.de/doc_lau_det/cz-4c.htm |title=CZ-4C (Chang Zheng-4C) |website=Gunter's Space Page |first=Gunter |last=Krebs |access-date=16 August 2018}}</ref>
+|{{nts|1500}}<ref name="gsp-cz-4c" />
+|{{nts|2800}} to SSO<ref name="gsp-cz-4c" />
+|[[Expendable launch system|Expendable]]
+|59<ref name="gsp-cz-4c" />
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]],<br />{{Flagicon|CHN}} [[Taiyuan Satellite Launch Center|TSLC]],<br />{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|2006
+|2026
+
+|-
+|[[Long March 5]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|63.2 m
+|N/A
+|{{nts|14000}}<ref name="china-in-space-launch-vehicles" />
+|{{nts|15000}} to SSO<br />(700 km)<br />13,000 to MEO<br />5,100 to GEO<br />9,400 to TLI <br />6,000 to TMI<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|10<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-5 (Chang Zheng-5) |url=https://space.skyrocket.de/doc_lau/cz-5.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]]
+|2017
+|2026
+
+|-
+|[[Long March 5]] / [[YZ-1|YZ-2]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|57 m
+|N/A
+|N/A
+|{{nts|4500}} to GEO<ref name="gsp-cz-5_yz2">{{cite web |last1=Krebs |first1=Gunter |title=CZ-5/YZ2 (Chang Zheng-5/YZ2) |url=https://space.skyrocket.de/doc_lau_det/cz-5_yz2.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|[[Expendable launch system|Expendable]]
+|1<ref name="gsp-cz-5_yz2" />
+|{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]]
+|2016
+|2016
+
+|- 
+|[[Long March 5]][[Long March 5#Introduction_of_Long_March_5B|B]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|53.7 m
+|{{nts|25000}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|{{nts|15000}} to SSO<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|4<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-5B (Chang Zheng-5B) |url=https://space.skyrocket.de/doc_lau_det/cz-5b.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]]
+|2020
+|2022
+
+|- 
+|[[Long March 5]][[Long March 5#Introduction_of_Long_March_5B|B]] / [[YZ-1|YZ-2]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|53.7 m
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|3<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-5B/YZ2 (Chang Zheng-5B/YZ2) |url=https://space.skyrocket.de/doc_lau_det/cz-5b_yz2.htm |website=Gunter's Space Page |access-date=1 January 2025 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]]
+|2024
+|2025
+
+|-
+|[[Long March 6]]
+|{{CHN}}
+|[[Shanghai Academy of Spaceflight Technology|SAST]]
+|29 m
+|{{nts|1500}}<ref name="gsp-cz-6">{{cite web |last1=Krebs |first1=Gunter |title=CZ-6 (Chang Zheng-6) |url=https://space.skyrocket.de/doc_lau_det/cz-6.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|N/A
+|{{nts|1080}} to SSO<ref name="gsp-cz-6" />
+|[[Expendable launch system|Expendable]]
+|15<ref name="gsp-cz-6" />
+|{{Flagicon|CHN}} [[Taiyuan Satellite Launch Center|TSLC]]
+|2015
+|2026
+
+|-
+|[[Long March 6A]]
+|{{CHN}}
+|[[Shanghai Academy of Spaceflight Technology|SAST]]
+|52 m
+|{{nts|8000}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|{{nts|6500}} to SSO<ref>{{cite web |title=一箭18星！发射成功 |url=https://m.thepaper.cn/newsDetail_forward_30008221 |website=m.thepaper.cn |access-date=21 September 2026 |location=Beijing |language=Chinese |date=23 January 2025 |trans-title=One rocket carrying 18 satellites! Launch successful!}}</ref>
+|[[Expendable launch system|Expendable]]
+|29<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-6A (Chang Zheng-6A) |url=https://space.skyrocket.de/doc_lau_det/cz-6a.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Taiyuan Satellite Launch Center|TSLC]]
+|2022
+|2026
+
+|-
+|[[Long March 6C]]
+|{{CHN}}
+|[[Shanghai Academy of Spaceflight Technology|SAST]]
+|43 m
+|{{nts|4500}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|{{nts|2400}} to SSO<br />(500 km)<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|3<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-6C (Chang Zheng-6C) |url=https://space.skyrocket.de/doc_lau_det/cz-6c.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Taiyuan Satellite Launch Center|TSLC]]
+|2024
+|2026
+
+|-
+|[[Long March 7]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|53.1 m
+|{{nts|13500}}<ref>{{Cite web |title=LM-7 – Launch Vehicle – CGWIC |url=https://cgwic.com/Launchservice/LM7.html |access-date=11 August 2024 |website=cgwic.com}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|10<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-7 (Chang Zheng-7) |url=https://space.skyrocket.de/doc_lau_det/cz-7.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]]
+|2017
+|2026
+
+|-
+|[[Long March 7]] / [[YZ-1|YZ-1A]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|53.1 m
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-7/YZ1A (Chang Zheng-7/YZ1A) |url=https://space.skyrocket.de/doc_lau_det/cz-7_yz1a.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]]
+|2016
+|2016
+
+|- 
+|[[Long March 7]][[Long March 7#CZ-7A_variant|A]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|60.1 m
+|N/A
+|{{nts|7000}}<ref name="china-in-space-launch-vehicles" />
+|{{nts|5500}} to SSO<br />(700 km)<br />>8,000 to MEO<br />5,000 to TLI<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|18<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-7A (Chang Zheng-7A) |url=https://space.skyrocket.de/doc_lau_det/cz-7a.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]]
+|2020
+|2026
+
+|-
+|[[Long March 8]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|50.3 m
+|{{nts|8100}}<ref name="china-in-space-launch-vehicles" />
+|{{nts|2800}}<ref name="china-in-space-launch-vehicles" />
+|{{nts|5000}} to SSO<br />(700 km)<br />1,500 to TLI<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|6<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-8 (Chang Zheng-8) |url=https://space.skyrocket.de/doc_lau_det/cz-8-1.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]],<br />{{Flagicon|CHN}} [[HICAL#Wenchang_Commercial_Space_Launch_Site|WCSLS]]
+|2020
+|2026
+
+|-
+|[[Long March 8]] (Core Alone)
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|48 m
+|{{nts|3000}}<ref name="china-in-space-launch-vehicles" />
+|{{nts|1400}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-8 (Chang Zheng-8) |url=https://space.skyrocket.de/doc_lau_det/cz-8-2.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]],<br />{{Flagicon|CHN}} [[HICAL#Wenchang_Commercial_Space_Launch_Site|WCSLS]]
+|2022
+|2022
+
+|-
+|[[Long March 8]][[Long March 8#CZ-8A variant|A]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|50.5 m
+|{{nts|10000|prefix=>&nbsp;}}<ref name="china-in-space-launch-vehicles" />
+|{{nts|3500}}<ref name="china-in-space-launch-vehicles" />
+|{{nts|7000}} to SSO<br />(700 km)<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|13<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-8A (Chang Zheng-8A) |url=https://space.skyrocket.de/doc_lau_det/cz-8a.htm |website=Gunter's Space Page |access-date=2 August 2025 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]],<br />{{Flagicon|CHN}} [[HICAL#Wenchang_Commercial_Space_Launch_Site|WCSLS]]
+|2025
+|2026
+
+|-
+|[[Long March 10B]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|70.2 m
+|{{nts|16000}}<br />(200km)<ref name="china-in-space-launch-vehicles" />
+|N/A
+|N/A
+|[[Reusable launch vehicle|Partially reusable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-10 (Chang Zheng-10) |url=https://space.skyrocket.de/doc_lau/cz-10.htm |website=Gunter's Space Page |access-date=2 August 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]],<br />{{Flagicon|CHN}} [[HICAL#Wenchang_Commercial_Space_Launch_Site|WCSLS]]
+|2026
+|2026
+
+|-
+|[[Long March 11]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|20.8 m
+|{{nts|700}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|{{nts|350}} to SSO<br />(700 km)<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|12<ref name="gsp-cz-11">{{cite web |last1=Krebs |first1=Gunter |title=CZ-11 (Chang Zheng-11) |url=https://space.skyrocket.de/doc_lau/cz-11.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]],<br />{{Flagicon|CHN}} [[Xichang Satellite Launch Center|XSLC]]
+|2015
+|2023
+
+|-
+|[[Long March 11|Long March 11H]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|20.8 m
+|{{nts|700}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|{{nts|350}} to SSO<br />(700 km)<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|6<ref name="gsp-cz-11" />
+|{{Flagicon|CHN}} [[Oriental Maritime Space Port|OMSP]]
+|2019
+|2025
+
+|-
+|[[Long March 12]]
+|{{CHN}}
+|[[Shanghai Academy of Spaceflight Technology|SAST]]
+|59 m
+|{{nts|12000}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|{{nts|6000}} to SSO<br />(700 km)<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|10<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-12 (Chang Zheng-12) |url=https://space.skyrocket.de/doc_lau_det/cz-12.htm |website=Gunter's Space Page |access-date=21 September 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[HICAL#Wenchang_Commercial_Space_Launch_Site|WCSLS]]
+|2024
+|2026
+
+|-
+|rowspan="2" |[[Long March 12A]]
+|rowspan="2" |{{CHN}}
+|rowspan="2" |[[Shanghai Academy of Spaceflight Technology|SAST]]
+|rowspan="2" |70.4 m
+|{{nts|6000}}<br />(200 km)<ref name="LM-12A">{{Cite tweet |number=2003547887444373545 |user=Cosmic_Penguin |title=OK so this initial version of LM-12A is also nowhere near the earlier reported capability, it's closer to an Antares when being used with booster recovery: 9 tonnes to 200 km LEO w/ booster expended & 6 tonnes w/ recovery (3 t to 500 km), w/ 5215 kN liftoff thrust & 437 t mass. |date=2025-12-23 |access-date=2025-12-31}}</ref>
+|rowspan="2" |N/A
+|{{nts|3000}} to SSO<br />(500 km)<ref name="LM-12A" />
+|[[Reusable launch vehicle|Partially reusable]]
+|rowspan="2" |1<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-12A (Chang Zheng-12A) |url=https://space.skyrocket.de/doc_lau_det/cz-12a.htm |website=Gunter's Space Page |access-date=31 December 2025 |language=en}}</ref>
+|rowspan="2" |{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|rowspan="2" |2025
+|rowspan="2" |2025
+|-
+|{{nts|9000}}<br />(200 km)<ref name="LM-12A" />
+|N/A
+|[[Expendable launch system|Expendable]]
+
+|-
+|rowspan="2" |[[Long March 12B]]
+|rowspan="2" |{{CHN}}
+|rowspan="2" |[[China Aerospace Science and Technology Corporation|CASC]]
+|rowspan="2" |72 m
+|{{nts|12000}}<ref name="LM-12B">{{Cite tweet |number=2061418097785835625 |user=Cosmic_Penguin |title=OK the Long March 12B isn't quite the Falcon 9 Block 5 that we are thinking just yet - it's indeed a "20 tonnes LEO class rocket", but that's in expendable mode (same as with reported 15 tonnes to 500 km SSO capability). It can "only" lift 12 tonnes when 1st stage is recovered. |date=2026-06-01 |access-date=2026-06-16}}</ref>
+|rowspan="2" |N/A
+|N/A
+|[[Reusable launch vehicle|Partially reusable]]
+|rowspan="2" |1<ref>{{cite web |last1=Krebs |first1=Gunter |title=CZ-12B (Chang Zheng-12B) |url=https://space.skyrocket.de/doc_lau_det/cz-12b.htm |website=space.skyrocket.de |access-date=15 June 2026}}</ref>
+|rowspan="2" |{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|rowspan="2" |2026
+|rowspan="2" |2026
+|-
+|{{nts|20000}}<ref name="LM-12B" />
+|{{nts|15000}} to SSO<br />(500 km)<ref name="LM-12B" />
+|[[Expendable launch system|Expendable]]
+
+|-
+|[[LVM 3]]
+|{{IND}}
+|[[ISRO]]
+|43.5 m
+|{{nts|8000}}<ref name="isro-gslvmk3">{{cite web |title=Indian Space Research Organisation |url=https://www.isro.gov.in/GSLVmk3_CON.html |website=isro.gov.in |access-date=11 August 2024}}</ref>
+|{{nts|4000}}<ref name="isro-gslvmk3" />
+|N/A
+|[[Expendable launch system|Expendable]]
+|8<ref>{{cite web |last1=Kerbs |first1=Gunter |title=GSLV Mk.3 (LVM-3) |url=https://space.skyrocket.de/doc_lau/gslv-mk3.htm |website=Gunter's Space Page |access-date=11 August 2024 |language=en}}</ref>
+|{{Flagicon|IND}} [[Satish Dhawan Space Centre|SDSC]]
+|2017{{efn|A suborbital test flight was conducted in 2014 (designated LVM-3/[[Crew Module Atmospheric Re-entry Experiment|CARE]]) without the cryogenic upper stage (CUS).<ref>{{cite web |url=http://www.isro.gov.in/Spacecraft/crew-module-atmospheric-re-entry-experiment-care |title=Crew module Atmospheric Re-entry Experiment (CARE) |publisher=[[ISRO]] |date=18 December 2014 |access-date=4 September 2018 |archive-date=25 September 2020 |archive-url=https://web.archive.org/web/20200925180629/https://www.isro.gov.in/Spacecraft/crew-module-atmospheric-re-entry-experiment-care |url-status=dead}}</ref>}}
+|2025
+
+|-
+|[[Minotaur I]]
+|{{USA}}
+|[[Northrop Grumman]]
+|19.2 m
+|{{nts|584}}<br />(200 km)<ref name="minotaur-i">{{cite web |title=Minotaur I User’s Guide |url=https://media.northropgrumman.com/e87a0198-748a-4a41-b7b7-b44f011639cb/Minotaur-I-User-Guide_Original%20file.pdf |publisher=Northrop Grumman Corporation |access-date=24 September 2026 |pages=2, 14 |date=November 2025}}</ref>
+|N/A
+|{{nts|435|prefix=~&nbsp;}} to SSO<br />(200 km)<br />~ 450 to Polar<br />(200 km)<ref name="minotaur-i" />
+|[[Expendable launch system|Expendable]]
+|12<ref>{{cite web |last1=Krebs |first1=Gunter |title=Minotaur-1 (OSP-SLV) |url=https://space.skyrocket.de/doc_lau/minotaur-1.htm |website=Gunter's Space Page |access-date=24 September 2026 |language=en}}</ref>{{efn|A suborbital mission was conducted in 2024.}}
+|{{Flagicon|USA}} [[Mid-Atlantic Regional Spaceport|MARS]],<br />{{Flagicon|USA}} [[Vandenberg Space Force Base|VSFB]]
+|2000
+|2021
+
+|-
+|[[Minotaur IV]]
+|{{USA}}
+|[[Northrop Grumman]]
+|23.9 m
+|{{nts|1591}}<br />(200 km)<ref name="minotaur-iv-v-vi">{{cite web |title=Minotaur IV • V • VI User’s Guide |url=https://media.northropgrumman.com/43ab124e-190b-46b7-9277-b44f01165e1b/Minotaur-IV-V-VI-User-Guide_Original%20file.pdf |publisher=Northrop Grumman Corporation |access-date=24 September 2026 |pages=2, 22-25 |date=November 2025}}</ref>
+|N/A
+|{{nts|1160|prefix=~&nbsp;}} to SSO<br />(200 km)<br />~ 1,210 to Polar<br />(200 km)<ref name="minotaur-iv-v-vi" />
+|[[Expendable launch system|Expendable]]
+|4<ref>{{cite web |last1=Krebs |first1=Gunter |title=Minotaur-4 (Minotaur-IV, OSP-2 Peacekeeper SLV) |url=https://space.skyrocket.de/doc_lau_det/minotaur-4.htm |website=Gunter's Space Page |access-date=24 September 2026 |language=en}}</ref>{{efn|Additionally, two suborbital missions were conducted in 2010 and 2011.<ref>{{cite web |last1=Krebs |first1=Gunter |title=Minotaur-4-Lite (OSP-2 Peacekeeper SLV) |url=https://space.skyrocket.de/doc_lau_det/minotaur-4-lite.htm |website=Gunter's Space Page |access-date=25 August 2024 |language=en}}</ref>}}
+|{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]],<br />{{Flagicon|USA}} [[Mid-Atlantic Regional Spaceport|MARS]],<br />{{Flagicon|USA}} [[Pacific Spaceport Complex - Alaska|PSCA]],<br />{{Flagicon|USA}} [[Vandenberg Space Force Base|VSFB]]
+|2010
+|2026
+
+|-
+|[[Minotaur IV]] / HAPS
+|{{USA}}
+|[[Northrop Grumman]]
+|23.9 m
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Minotaur-4 HAPS (Minotaur-IV HAPS, OSP-2 Peacekeeper SLV) |url=https://space.skyrocket.de/doc_lau_det/minotaur-4_haps.htm |website=Gunter's Space Page |access-date=25 August 2024 |language=en}}</ref>
+|{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]],<br />{{Flagicon|USA}} [[Mid-Atlantic Regional Spaceport|MARS]],<br />{{Flagicon|USA}} [[Pacific Spaceport Complex - Alaska|PSCA]],<br />
+{{Flagicon|USA}} [[Vandenberg Space Force Base|VSFB]]
+|2010
+|2010
+
+|-
+|[[Minotaur IV]] / [[Orion (rocket stage)|Orion 38]]
+|{{USA}}
+|[[Northrop Grumman]]
+|23.9 m
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Minotaur-4 Orion-38 (Minotaur-IV Orion-38, OSP-2 Peacekeeper SLV) |url=https://space.skyrocket.de/doc_lau_det/minotaur-4_orion-38.htm |website=Gunter's Space Page |access-date=25 August 2024 |language=en}}</ref>
+|{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]],<br />{{Flagicon|USA}} [[Mid-Atlantic Regional Spaceport|MARS]],<br />{{Flagicon|USA}} [[Pacific Spaceport Complex - Alaska|PSCA]],<br />{{Flagicon|USA}} [[Vandenberg Space Force Base|VSFB]]
+|2017
+|2017
+
+|-
+|[[Minotaur IV]][[Minotaur IV#Minotaur IV+|+]]
+|{{USA}}
+|[[Northrop Grumman]]
+|23.9 m
+|{{nts|1837}}<br />(200 km)<ref name="minotaur-iv-v-vi" />
+|N/A
+|{{nts|1380|prefix=~&nbsp;}} to SSO<br />(200 km)<br />~ 1,420 to Polar<br />(200 km)<ref name="minotaur-iv-v-vi" />
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Minotaur-4+ (Minotaur-IV, OSP-2 Peacekeeper SLV) |url=https://space.skyrocket.de/doc_lau_det/minotaur-4-plus.htm |website=Gunter's Space Page |access-date=24 September 2026 |language=en}}</ref>
+|{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]],<br />{{Flagicon|USA}} [[Mid-Atlantic Regional Spaceport|MARS]],<br />{{Flagicon|USA}} [[Pacific Spaceport Complex - Alaska|PSCA]],<br />
+{{Flagicon|USA}} [[Vandenberg Space Force Base|VSFB]]
+|2011
+|2011
+
+|-
+|[[Minotaur V]]
+|{{USA}}
+|[[Northrop Grumman]]
+|24.6 m
+|N/A
+|{{nts|532}}<ref name="minotaur-iv-v-vi" />
+|{{nts|650}} to MEO<br />342 to TLI<ref name="minotaur-iv-v-vi" />
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Minotaur-5 (Minotaur-V, OSP-2 Peacekeeper SLV) |url=https://space.skyrocket.de/doc_lau_det/minotaur-5.htm |website=Gunter's Space Page |access-date=24 September 2026 |language=en}}</ref>
+|{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]],<br />{{Flagicon|USA}} [[Mid-Atlantic Regional Spaceport|MARS]],<br />{{Flagicon|USA}} [[Pacific Spaceport Complex - Alaska|PSCA]],<br />{{Flagicon|USA}} [[Vandenberg Space Force Base|VSFB]]
+|2013
+|2013
+
+|- 
+|[[New Glenn]] 7x2
+|{{USA}}
+|[[Blue Origin]]
+|98 m
+|{{nts|45000}}<ref name="new-glenn">{{cite web |title=New Glenn |url=https://www.blueorigin.com/new-glenn |website=Blue Origin |access-date=16 January 2025}}</ref>
+|{{nts|13000}}<ref name="new-glenn" />
+|N/A
+|[[Reusable launch vehicle|Partially reusable]]
+|3<ref>{{cite web |last1=Krebs |first1=Gunter |title=New Glenn |url=https://space.skyrocket.de/doc_lau/new-glenn.htm |access-date=15 November 2025 |website=Gunter's Space Page |language=en}}</ref>
+|{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]]
+|2025
+|2026
+
+|-
+|[[Nuri (rocket)|Nuri]] (KSLV-II)
+|{{KOR}}
+|[[Korea Aerospace Research Institute|KARI]]
+|47.2 m
+|{{nts|3300}}<ref name="동아사이언스">{{Cite web |last=동아사이언스 |date=2022-12-04 |title=누리호 탑재 중량 1.5t→1.9t으로 성능 '업' |url=http://m.dongascience.com/news.php?idx=57409 |access-date=2023-07-12 |website=m.dongascience.com |language=ko}}</ref>
+|N/A
+|{{nts|1900}} to SSO<ref name="동아사이언스" />
+|[[Expendable launch system|Expendable]]
+|5<ref>{{cite web |last1=Krebs |first1=Gunter |title=Nuri (KSLV-2) |url=https://space.skyrocket.de/doc_lau/kslv-2.htm |website=Gunter's Space Page |access-date=25 August 2024 |language=en}}</ref>
+|{{Flagicon|KOR}} [[Naro Space Center|Naro]]
+|2021
+|2026
+
+|-
+|[[Proton-M]]
+|{{RUS}}
+|[[Khrunichev State Research and Production Space Center|Khrunichev]]
+|58.2 m
+|{{nts|22000}}<ref name="rsw-proton-m">{{cite web |last1=Zak |first1=Anatoly |title=Proton-M launch vehicle |url=https://www.russianspaceweb.com/proton-m.html |website=www.russianspaceweb.com |access-date=6 October 2026}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Proton-M |url=https://space.skyrocket.de/doc_lau_det/proton-m.htm |website=Gunter's Space Page |access-date=27 August 2024 |language=en}}</ref>
+|{{Flagicon|KAZ}} [[Baikonur Cosmodrome|Baikonur]]
+|2021
+|2021
+
+|-
+|[[Proton-M]] / [[Briz (rocket stage)|Briz-M]]
+|{{RUS}}
+|[[Khrunichev State Research and Production Space Center|Khrunichev]]
+|58.2 m
+|N/A
+|{{nts|6350}}<ref name="rsw-proton-m" />
+|{{nts|3590}} to GEO<ref name="rsw-proton-m" />
+|[[Expendable launch system|Expendable]]
+|101<ref>{{cite web |last1=Krebs |first1=Gunter |title=Proton-K & -M Briz-M |url=https://space.skyrocket.de/doc_lau/proton-m_briz-m.htm |website=Gunter's Space Page |access-date=6 October 2026 |language=en}}</ref>
+|{{Flagicon|KAZ}} [[Baikonur Cosmodrome|Baikonur]]
+|2001
+|2023
+
+|-
+|[[PSLV]][[PSLV-CA|-CA]]
+|{{IND}}
+|[[Indian Space Research Organisation|ISRO]]
+|44 m
+|{{nts|2100}}<ref name="gsp-pslv-ca_2">{{cite web |last1=Krebs |first1=Gunter |title=PSLV-CA (2) |url=https://space.skyrocket.de/doc_lau_det/pslv-ca_2.htm |website=Gunter's Space Page |access-date=27 August 2024 |language=en}}</ref>
+|N/A
+|{{nts|1100}} to SSO<ref name="gsp-pslv-ca_2" />
+|[[Expendable launch system|Expendable]]
+|18<ref>{{cite web |last1=Krebs |first1=Gunter |title=PSLV-CA |url=https://space.skyrocket.de/doc_lau_det/pslv-ca.htm |website=Gunter's Space Page |access-date=27 August 2024 |language=en}}</ref><ref name="gsp-pslv-ca_2" />
+|{{Flagicon|IND}} [[Satish Dhawan Space Centre|SDSC]]
+|2007
+|2024
+
+|-
+|[[PSLV]][[PSLV-DL|-DL]]
+|{{IND}}
+|[[Indian Space Research Organisation|ISRO]]
+|44 m
+|N/A
+|N/A
+|{{nts|1257}} to SSO<ref name="gsp-pslv">{{cite web |last1=Krebs |first1=Gunter |title=PSLV |url=https://space.skyrocket.de/doc_lau/pslv.htm |website=Gunter's Space Page |access-date=27 August 2024 |language=en}}</ref>
+|[[Expendable launch system|Expendable]]
+|5<ref>{{cite web |last1=Krebs |first1=Gunter |title=PSLV-DL |url=https://space.skyrocket.de/doc_lau_det/pslv-dl.htm |website=Gunter's Space Page |access-date=27 August 2024 |language=en}}</ref>
+|{{Flagicon|IND}} [[Satish Dhawan Space Centre|SDSC]]
+|2019
+|2026
+
+|-
+|[[PSLV]][[PSLV-QL|-QL]]
+|{{IND}}
+|[[Indian Space Research Organisation|ISRO]]
+|44 m
+|N/A
+|N/A
+|{{nts|1523}} to SSO<ref name="gsp-pslv" />
+|[[Expendable launch system|Expendable]]
+|2<ref>{{cite web |last1=Krebs |first1=Gunter |title=PSLV-QL |url=https://space.skyrocket.de/doc_lau_det/pslv-ql.htm |website=Gunter's Space Page |access-date=27 August 2024 |language=en}}</ref>
+|{{Flagicon|IND}} [[Satish Dhawan Space Centre|SDSC]]
+|2019
+|2019
+
+|-
+|[[PSLV]][[PSLV-XL|-XL]]
+|{{IND}}
+|[[Indian Space Research Organisation|ISRO]]
+|44 m
+|{{nts|3800}}<ref name="gsp-pslv-xl">{{cite web |last1=Krebs |first1=Gunter |title=PSLV-XL |url=https://space.skyrocket.de/doc_lau_det/pslv-xl.htm |website=Gunter's Space Page |access-date=27 August 2024 |language=en}}</ref>
+|{{nts|1300}}<ref name="gsp-pslv-xl" />
+|{{nts|1750}} to SSO<ref name="gsp-pslv-xl" />
+|[[Expendable launch system|Expendable]]
+|27<ref name="gsp-pslv-xl" />
+|{{Flagicon|IND}} [[Satish Dhawan Space Centre|SDSC]]
+|2008
+|2025
+
+|-
+|[[Qaem 100]]
+|{{IRN}}
+|[[Islamic Revolutionary Guard Corps|IRGC]]
+|15.5 m
+|{{nts|80}}<br />(500 km)<ref name="gsp-qaem-100">{{cite web |last1=Krebs |first1=Gunter |title=Qaem-100 |url=https://space.skyrocket.de/doc_lau/qaem-100.htm |website=Gunter's Space Page |access-date=27 August 2024 |language=en}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|3<ref name="gsp-qaem-100" />{{efn|A suborbital test flight succeeded in 2022.}}
+|{{Flagicon|IRN}} [[Shahroud space center|Shahrud]]
+|2023
+|2024
+
+|-
+|[[Qased (rocket)|Qased]]
+|{{IRN}}
+|[[Islamic Revolutionary Guard Corps|IRGC]]
+|18.8 m
+|{{nts|40}}<br />(500 km)<ref name="gsp-qased">{{cite web |last1=Krebs |first1=Gunter |title=Qased |url=https://space.skyrocket.de/doc_lau/qased.htm |website=Gunter's Space Page |access-date=27 August 2024 |language=en}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|3<ref name="gsp-qased" />
+|{{Flagicon|IRN}} [[Shahroud space center|Shahrud]]
+|2020
+|2023
+
+|-
+|[[Shavit 2|Shavit-2]]
+|{{ISR}}
+|[[Israel Aerospace Industries|IAI]]
+|26.4 m
+|{{nts|350}} in [[Artificial satellites in retrograde orbit|Retrograde]]<ref>{{cite web |title=Shavit {{!}} IAI {{!}} Next Spaceflight |url=https://nextspaceflight.com/rockets/75/ |website=nextspaceflight.com |access-date=28 October 2026 |language=en}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|7<ref>{{cite web |last1=Krebs |first1=Gunter |title=Shavit-2 |url=https://space.skyrocket.de/doc_lau_det/shavit-2.htm |website=Gunter's Space Page |access-date=31 August 2024 |language=en}}</ref>
+|{{Flagicon|ISR}} [[Palmachim Airbase|Palmachim]]
+|2007
+|2025
+
+|- 
+|[[Simorgh (rocket)|Simorgh]]
+|{{IRN}}
+|[[Iranian Space Agency]]
+|25.9 m
+|{{nts|350}}<ref name="gsp-simorgh">{{cite web |last1=Krebs |first1=Gunter |title=Simorgh (Safir-2) |url=https://space.skyrocket.de/doc_lau/simorgh.htm |website=Gunter's Space Page |access-date=31 August 2024 |language=en}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|8<ref name="gsp-simorgh" /><ref>{{cite web |title=Iran's Satellites, Every Spacecraft in Orbit and Who Launched Them |url=https://keeptrack.space/deep-dive/irans-satellites |website=KeepTrack |access-date=28 October 2026 |language=en |date=23 October 2026}}</ref>{{efn|A suborbital test flight succeeded in 2016.<ref name="gsp-simorgh" />}}
+|{{Flagicon|IRN}} [[Semnan Space Center|Semnan]]
+|2017
+|2025
+
+|- 
+|[[Space Launch System|SLS]] [[Space Launch System#Block Variants|Block 1]]
+|{{USA}}
+|[[NASA]]<br />[[Boeing]]<br />[[Northrop Grumman]]<br />[[United Launch Alliance|ULA]]
+|98.3 m
+|{{nts|95000}}<ref name="sls_reference_guide">{{cite web |title=SPACE LAUNCH SYSTEM REFERENCE GUIDE for ARTEMIS II |url=https://www.nasa.gov/wp-content/uploads/2026/01/sls-5558-artemis-ii-sls-reference-guide-final-review-508-012026.pdf?emrc=342194 |website=nasa.gov |publisher=NASA |access-date=28 October 2026}}</ref>
+|N/A
+|{{nts|27000}}+ to TLI<ref name="sls_reference_guide" />
+|[[Expendable launch system|Expendable]]
+|2<ref>{{cite web |last1=Krebs |first1=Gunter |title=SLS |url=https://space.skyrocket.de/doc_lau/sls.htm |website=Gunter's Space Page |access-date=31 August 2024 |language=en}}</ref>
+|{{Flagicon|USA}} [[Kennedy Space Center|KSC]]
+|2022
+|2026
+
+|-
+|[[Soyuz-2]][[Soyuz-2.1a|.1a]]
+|{{RUS}}
+|[[Progress Rocket Space Centre|RKTs Progress]]
+|46.3 m
+|{{nts|7460}}<br />(200 km)<ref name="rsw-soyuz2-1a">{{cite web |last1=Zak |first1=Anatoly |title=The Soyuz-2-1a rocket variant |url=https://www.russianspaceweb.com/soyuz2-1a.html |website=www.russianspaceweb.com |access-date=28 October 2026}}</ref>
+|N/A
+|{{nts|6130}} to SSO<br />(200 km)<ref name="rsw-soyuz2-1a" />
+|[[Expendable launch system|Expendable]]
+|58<ref name="gsp-soyuz-2-1a">{{cite web |last1=Krebs |first1=Gunter |title=Soyuz-2-1a (14A14) |url=https://space.skyrocket.de/doc_lau_det/soyuz-2-1a.htm |website=Gunter's Space Page |access-date=31 August 2024 |language=en}}</ref>{{efn|Suborbital test flight in 2004, without Fregat upper stage.<ref name="gsp-soyuz-2-1a" />}}
+|{{Flagicon|KAZ}} [[Baikonur Cosmodrome|Baikonur]],<br />{{Flagicon|RUS}} [[Plesetsk Cosmodrome|Plesetsk]]
+|2013
+|2026
+
+|-
+|[[Soyuz-2]][[Soyuz-2.1a|.1a]] / [[Fregat]]
+|{{RUS}}
+|[[Progress Rocket Space Centre|RKTs Progress]]
+|46.3 m
+|N/A
+|N/A
+|{{nts|4450}} to SSO<ref name="gsp-soyuz-2-1a_fregat">{{cite web |last1=Krebs |first1=Gunter |title=Soyuz-2-1a Fregat |url=https://space.skyrocket.de/doc_lau_det/soyuz-2-1a_fregat.htm |website=Gunter's Space Page |access-date=28 October 2026 |language=en}}</ref>
+|[[Expendable launch system|Expendable]]
+|23<ref name="gsp-soyuz-2-1a_fregat" />
+|{{Flagicon|KAZ}} [[Baikonur Cosmodrome|Baikonur]],<br />{{Flagicon|RUS}} [[Plesetsk Cosmodrome|Plesetsk]],<br />{{Flagicon|RUS}} [[Vostochny Cosmodrome|Vostochny]]
+|2006
+|2026
+
+|-
+|[[Soyuz-2]][[Soyuz-2.1a|.1a]] / [[Volga (rocket stage)|Volga]]
+|{{RUS}}
+|[[Progress Rocket Space Centre|RKTs Progress]]
+|46.3 m
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Soyuz-2-1a Volga |url=https://space.skyrocket.de/doc_lau_det/soyuz-2-1a_volga.htm |website=Gunter's Space Page |access-date=31 August 2024 |language=en}}</ref>
+|{{Flagicon|KAZ}} [[Baikonur Cosmodrome|Baikonur]],<br />{{Flagicon|RUS}} [[Plesetsk Cosmodrome|Plesetsk]],<br />{{Flagicon|RUS}} [[Vostochny Cosmodrome|Vostochny]]
+|2016
+|2016
+
+|-
+|[[Soyuz-2]][[Soyuz-2.1b|.1b]]
+|{{RUS}}
+|[[Progress Rocket Space Centre|RKTs Progress]]
+|46.3 m
+|{{nts|8670}}<br />(200 km)<ref name="rsw-soyuz2-1b">{{cite web |last1=Zak |first1=Anatoly |title=Soyuz-2-1b launch vehicle |url=https://www.russianspaceweb.com/soyuz2-1b.html |website=www.russianspaceweb.com |access-date=28 October 2026}}</ref>
+|N/A
+|{{nts|7270}} to SSO<br />(200 km)<ref name="rsw-soyuz2-1b" />
+|[[Expendable launch system|Expendable]]
+|24<ref>{{cite web |last1=Krebs |first1=Gunter |title=Soyuz-2-1b |url=https://space.skyrocket.de/doc_lau_det/soyuz-2-1b.htm |website=Gunter's Space Page |access-date=31 August 2024 |language=en}}</ref>
+|{{Flagicon|KAZ}} [[Baikonur Cosmodrome|Baikonur]],<br />{{Flagicon|RUS}} [[Plesetsk Cosmodrome|Plesetsk]]
+|2008
+|2026
+
+|-
+|[[Soyuz-2]][[Soyuz-2.1b|.1b]] / [[Fregat]]
+|{{RUS}}
+|[[Progress Rocket Space Centre|RKTs Progress]]
+|46.3 m
+|{{nts|5500}}<ref name="gsp-soyuz-2-1b_fregat">{{cite web |last1=Krebs |first1=Gunter |title=Soyuz-2-1b Fregat |url=https://space.skyrocket.de/doc_lau_det/soyuz-2-1b_fregat.htm |website=Gunter's Space Page |access-date=31 August 2024 |language=en}}</ref>
+|{{nts|3060}}<ref name="gsp-soyuz-2-1b_fregat" />
+|{{nts|4900}} to SSO<br />{{nts|1200}} to HCO<ref name="gsp-soyuz-2-1b_fregat" />
+|[[Expendable launch system|Expendable]]
+|65<ref name="gsp-soyuz-2-1b_fregat" />
+|{{Flagicon|KAZ}} [[Baikonur Cosmodrome|Baikonur]],<br />{{Flagicon|RUS}} [[Plesetsk Cosmodrome|Plesetsk]],<br />{{Flagicon|RUS}} [[Vostochny Cosmodrome|Vostochny]]
+|2006
+|2026
+
+|-
+|[[Soyuz-2]][[Soyuz-2.1b|.1b]] / [[Volga (rocket stage)|Volga]]
+|{{RUS}}
+|[[Progress Rocket Space Centre|RKTs Progress]]
+|46.3 m
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Soyuz-2-1b Volga |url=https://space.skyrocket.de/doc_lau_det/soyuz-2-1b_volga.htm |website=Gunter's Space Page |access-date=1 May 2026 |language=en}}</ref>
+|{{Flagicon|KAZ}} [[Baikonur Cosmodrome|Baikonur]],<br />{{Flagicon|RUS}} [[Plesetsk Cosmodrome|Plesetsk]],<br />{{Flagicon|RUS}} [[Vostochny Cosmodrome|Vostochny]]
+|2026
+|2026
+
+|-
+|[[Isar Aerospace Spectrum|Spectrum]]
+|{{GER}}
+|[[Isar Aerospace]]
+|28 m
+|{{nts|1000}}<ref name="spectrum">{{cite web |title=Spectrum |url=https://isaraerospace.com/spectrum |website=Isar Aerospace |access-date=30 March 2025 |language=en}}</ref>
+|N/A
+|{{nts|700}} to SSO<ref name="spectrum" />
+|[[Expendable launch system|Expendable]]
+|2<ref>{{cite web |last1=Krebs |first1=Gunter |title=Spectrum |url=https://space.skyrocket.de/doc_lau/spectrum.htm |website=Gunter's Space Page |access-date=15 September 2026 |language=en}}</ref>
+|{{Flagicon|NOR}} [[Andøya Space|Andøya]]
+|2025
+|2026
+
+|-
+|[[Small Satellite Launch Vehicle|SSLV]]
+|{{IND}}
+|[[Indian Space Research Organisation|ISRO]]
+|34 m
+|{{nts|500}}<br />(500 km)<ref>{{cite web |title=Indian Space Research Organisation |url=https://www.isro.gov.in/sslv_CON.html |website=isro.gov.in |publisher=Indian Space Research Organisation |access-date=31 August 2024}}</ref>
+|N/A
+|{{nts|300}} to SSO<ref name="gsp-sslv">{{cite web |last1=Krebs |first1=Gunter |title=SSLV |url=https://space.skyrocket.de/doc_lau/sslv.htm |website=Gunter's Space Page |access-date=31 August 2024 |language=en}}</ref>
+|[[Expendable launch system|Expendable]]
+|3<ref name="gsp-sslv" />
+|{{Flagicon|IND}} [[Satish Dhawan Space Centre|SDSC]]
+|2022
+|2024
+
+|-
+|[[SpaceX Starship|Starship]] [[SpaceX Starship#Block 3|Block 3]]
+|{{USA}}
+|[[SpaceX]]
+|124.4 m
+|{{nts|100000}}<ref name="Starship_Vehicle_Summary">{{Cite tweet |number=1960812698037518540 |user=elonmusk |title=This slide needs an update, but gives a rough idea of what we’re aiming for with V3 and V4. |first=Elon |last=Musk |date=2025-08-28 |access-date=2026-06-01}}</ref>
+|N/A
+|N/A
+|[[Reusable launch vehicle|Fully reusable]]
+|2<ref>{{cite web |last1=Krebs |first1=Gunter |title=Starship (Super Heavy Starship, BFR, Big Falcon Rocket) |url=https://space.skyrocket.de/doc_lau/super-heavy-starship.htm |website=Gunter's Space Page |access-date=28 October 2026 |language=en}}</ref>
+|{{Flagicon|USA}} [[SpaceX Starbase|Starbase]]
+|2026
+|2026
+
+|-
+|[[Tianlong-2]]
+|{{CHN}}
+|[[Space Pioneer]]
+|32.8 m
+|{{nts|2000}}<ref name="china-in-space-launch-vehicles" />
+|N/A
+|{{nts|1500}} to SSO<br />(500 km)<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Tianlong-2 |url=https://space.skyrocket.de/doc_lau/tianlong-2.htm |website=Gunter's Space Page |access-date=22 November 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|2023
+|2023
+
+|-
+|[[Vega-C]]
+|{{ITA}}
+|[[Avio]]
+|34.8 m
+|{{nts|3300}}<ref name="esa_vega-c">{{cite web |title=Vega-C |url=https://www.esa.int/articles/about-us/directorates/space-transportation/vega/vega-c |website=ESA |access-date=22 November 2026 |language=EN}}</ref>
+|N/A
+|{{nts|2300}} to SSO<br />2,500 to polar<ref name="esa_vega-c" />
+|[[Expendable launch system|Expendable]]
+|8<ref>{{cite web |last1=Krebs |first1=Gunter |title=Vega-C |url=https://space.skyrocket.de/doc_lau_det/vega-c.htm |website=Gunter's Space Page |access-date=3 September 2024 |language=en}}</ref>
+|{{Flagicon|FRA}} [[Guiana Space Centre|CSG]]
+|2022
+|2026
+
+|-
+|[[Vulcan Centaur]] [[Vulcan Centaur#Capabilities|VC2]]
+|{{USA}}
+|[[United Launch Alliance|ULA]]
+|61.6 m
+|{{nts|19000}}<br />(200 km)<ref name="ula-vulcan-centaur">{{cite web |title=Vulcan |url=https://www.ulalaunch.com/rockets/vulcan-centaur |access-date=3 September 2024 |publisher=[[United Launch Alliance|ULA]]}}</ref>
+|{{nts|8400}}<ref name="ula-vulcan-centaur" />
+|{{nts|15200}} to polar<br />(200 km)<br />3,900 to MEO<br />2,600 to GEO<br />6,300 to TLI<ref name="ula-vulcan-centaur" />
+|[[Expendable launch system|Expendable]]
+|2<ref>{{cite web |last1=Krebs |first1=Gunter |title=Vulcan Centaur VC2S / Vulcan Centaur VC2L |url=https://space.skyrocket.de/doc_lau_det/vulcan-vc2.htm |access-date=3 September 2024 |website=Gunter's Space Page |language=en}}</ref>
+|{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]]
+|2024
+|2024
+
+|- 
+|[[Vulcan Centaur]] [[Vulcan Centaur#Capabilities|VC4]]
+|{{USA}}
+|[[United Launch Alliance|ULA]]
+|61.6 m
+|{{nts|24600}}<br />(200 km)<ref name="ula-vulcan-centaur" />
+|{{nts|11700}}<ref name="ula-vulcan-centaur" />
+|{{nts|20000}} to polar<br />(200 km)<br />6,200 to MEO<br />4,900 to GEO<br />9,200 to TLI<ref name="ula-vulcan-centaur" />
+|[[Expendable launch system|Expendable]]
+|2<ref>{{cite web |last1=Krebs |first1=Gunter |title=Vulcan Centaur VC4S / Vulcan Centaur VC4L |url=https://space.skyrocket.de/doc_lau_det/vulcan-vc4.htm |website=Gunter's Space Page |access-date=15 August 2025 |language=en}}</ref>
+|{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]]
+|2025
+|2026
+
+|- 
+|[[Vulcan Centaur]] [[Vulcan Centaur#Capabilities|VC6]]
+|{{USA}}
+|[[United Launch Alliance|ULA]]
+|61.6 m
+|{{nts|27200}}<br />(200 km)<ref name="ula-vulcan-centaur" />
+|{{nts|14500}}<ref name="ula-vulcan-centaur" />
+|{{nts|23900}} to polar<br />(200 km)<br />8,100 to MEO<br />6,500 to GEO<br />11,500 to TLI<ref name="ula-vulcan-centaur" />
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Vulcan Centaur VC6S(L) / Vulcan Centaur VC6L(L) |url=https://space.skyrocket.de/doc_lau_det/vulcan-vc6-l.htm |website=Gunter's Space Page |access-date=16 November 2026 |language=en}}</ref>
+|{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]]
+|2026
+|2026
+
+|-
+|[[Zhuque-2]][[Zhuque-2#Variant|E (Block 2)]]
+|{{CHN}}
+|[[LandSpace]]
+|55.9 m
+|{{nts|6000}}<br />(200 km)
+|N/A
+|{{nts|4000}} to SSO<br />(500 km)
+|[[Expendable launch system|Expendable]]
+|4<ref>{{cite web |last1=Krebs |first1=Gunter |title=Zhuque-2E (Block 2) (ZQ-2E (Block 2), LandSpace-2E (Block 2), LS-2E (Block 2)) |url=https://space.skyrocket.de/doc_lau_det/zhuque-2e_bl2.htm |website=Gunter's Space Page |access-date=15 May 2026 |language=en}}</ref>
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|2026
+|2026
+
+|-
+| rowspan="2" | [[Zhuque-3]]
+| rowspan="2" | {{CHN}}
+| rowspan="2" | [[LandSpace]]
+| rowspan="2" | 65.9 m
+|{{nts|8000}}<ref name="china-in-space-launch-vehicles" />
+| rowspan="2" | N/A
+| rowspan="2" | N/A
+|[[Reusable launch vehicle|Partially reusable]]
+| rowspan="2" | 2<ref name="gsp-zhuque-3">{{cite web |last1=Krebs |first1=Gunter |title=Zhuque-3 (ZQ-3, LandSpace-3, LS-3) |url=https://space.skyrocket.de/doc_lau/zhuque-3.htm |website=Gunter's Space Page |access-date=16 December 2025 |language=en}}</ref>
+| rowspan="2" | {{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+| rowspan="2" | 2025
+| rowspan="2" | 2026
+|-
+|{{nts|11800}}<ref name="china-in-space-launch-vehicles" />
+|[[Expendable launch system|Expendable]]
+|}
+
+{{notelist}}
+
+== Rockets in flight testing ==
+{{sticky header}}{{sort under}}
+{| class="wikitable sortable sticky-header-multi sort-under" style="font-size: 85%;"
+|-
+! rowspan="2" | Vehicle
+! rowspan="2" | Origin
+! rowspan="2" | Manufacturer
+! rowspan="2" | Height
+! colspan="3" | Maximum payload mass<br>(kg)
+! rowspan="2" | Reusable / Expendable
+! rowspan="2" | Orbital<br>launches<br>including<br>failures{{efn|Suborbital flight tests and on-pad explosions are excluded, but launches failing en route to orbit are included.}}
+! rowspan="2" | Suborbital test flights
+! rowspan="2" | Launch site(s)
+! colspan="2" | Dates of flight
+|-
+! [[Low Earth orbit|LEO]]
+! [[Geostationary transfer orbit|GTO]]
+! Other
+! First
+! Latest
+|-
+|[[Angara A5 (rocket)|Angara A5]] / [[Blok DM-03|Orion]]
+|{{RUS}}
+|[[Khrunichev State Research and Production Space Center|Khrunichev]]
+|54.9 m
+|N/A
+|{{nts|6500}}<ref name="gsp-angara_cluster">{{cite web |last1=Krebs |first1=Gunter |title=Angara (cluster) |url=https://space.skyrocket.de/doc_lau/angara_cluster.htm |website=Gunter's Space Page |access-date=30 November 2024 |language=en}}</ref>
+|{{nts|3700}} to GEO<ref name="gsp-angara_cluster" />
+|[[Expendable launch system|Expendable]]
+|1<ref name="gsp-angara_cluster" />
+|
+|{{Flagicon|RUS}} [[Plesetsk Cosmodrome|Plesetsk]],<br />{{Flagicon|RUS}} [[Vostochny Cosmodrome|Vostochny]]
+|2024
+|2024
+
+|-
+|[[Angara A5 (rocket)|Angara A5]] / [[Blok DM-03|Persei]]
+|{{RUS}}
+|[[Khrunichev State Research and Production Space Center|Khrunichev]]
+|54.9 m
+|N/A
+|{{nts|6500}}<ref name="gsp-angara_cluster" />
+|{{nts|3700}} to GEO<ref name="gsp-angara_cluster" />
+|[[Expendable launch system|Expendable]]
+|1<ref name="gsp-angara_cluster" />
+|
+|{{Flagicon|RUS}} [[Plesetsk Cosmodrome|Plesetsk]],<br />{{Flagicon|RUS}} [[Vostochny Cosmodrome|Vostochny]]
+|2021
+|2021
+
+|-
+|[[Gilmour Space Technologies#Eris orbital rocket|Eris Block 1]]
+|{{AUS}}
+|[[Gilmour Space Technologies]]
+|25 m
+|{{nts|305}}<ref name="LAUNCH">{{Cite web |title=LAUNCH |url=https://www.gspacetech.com/launch |access-date=2021-05-29 |website=Gilmour Space |language=en}}</ref>
+|N/A
+|{{nts|215}} to SSO<ref name="LAUNCH" />
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Eris |url=https://space.skyrocket.de/doc_lau/eris_gspace.htm |website=Gunter's Space Page |access-date=2 August 2025 |language=en}}</ref>
+|
+|{{Flagicon|AUS}} [[Bowen, Queensland|Bowen]]
+|2025
+|2025
+
+|-
+|[[HANBIT-NANO]] HyPER
+|{{KOR}}
+|[[Innospace]]
+|21.7 m
+|N/A
+|N/A
+|{{nts|90}} to SSO<ref>{{cite web |title=INNOSPACE HANBIT – Nano Hyper |url=https://www.innospc.com/shop_add_page/index.htm?page_code=sub01_01_1 |website=이노스페이스 |access-date=26 December 2024 |language=ko}}</ref>
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Hanbit-Nano / Hanbit-TLV |url=https://space.skyrocket.de/doc_lau/hanbit-nano.htm |website=Gunter's Space Page |access-date=31 December 2025 |language=en}}</ref>
+|
+|{{Flagicon|BRA}} [[Alcântara Space Center|CEA]],<br />{{Flagicon|NOR}} [[Andøya Space|Andøya]],<br />{{Flagicon|AUS}} [[Arnhem Space Centre|ASC]]
+|2025
+|2025
+
+|-
+|[[KAIROS (rocket)|KAIROS]]
+|{{JPN}}
+|[[Space One]]
+|18 m
+|{{nts|250}}<ref name="kairos">{{cite web |title=Launch Vehicle |url=https://www.space-one.co.jp/vehicle/index_e.html |access-date=2 January 2024 |publisher=Space One}}</ref>
+|N/A
+|{{nts|150}} to SSO<ref name="kairos" />
+|[[Expendable launch system|Expendable]]
+|3<ref>{{cite web |last1=Krebs |first1=Gunter |title=KAIROS |url=https://space.skyrocket.de/doc_lau/kairos.htm |access-date=29 July 2024 |website=Gunter's Space Page |language=en}}</ref>
+|
+|{{Flagicon|JPN}} [[Spaceport Kii]]
+|2024
+|2026
+
+|- 
+| rowspan="2" |[[Long March 10|Long March 10A]]
+| rowspan="2" |{{CHN}}
+| rowspan="2" |[[China Academy of Launch Vehicle Technology|CALT]]
+| rowspan="2" |67.4 m
+|{{nts|14000}}<ref name="lm-10" />
+| rowspan="2" |N/A
+| rowspan="2" |N/A
+|[[Reusable launch vehicle|Partially reusable]]
+| rowspan="2" |
+| rowspan="2" |1
+| rowspan="2" |{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]]
+| rowspan="2" |2026
+| rowspan="2" |2026
+|-
+|{{nts|18000}}<ref name="lm-10" />
+|[[Expendable launch system|Expendable]]
+
+|-
+|[[Solid-fuel space launch vehicle|Mir TV2]]
+|{{KOR}}
+|[[Ministry of National Defense (South Korea)|MND]]
+|19.5 m
+|{{nts|100}}<ref name="nsf-gyub-tv2">{{cite web |title=South Korean ADD Solid-Fuel SLV |url=https://nextspaceflight.com/rockets/292 |access-date=31 August 2024 |website=nextspaceflight.com |language=en}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|1<ref name="nsf-gyub-tv2" />
+|
+|{{Flagicon|KOR}} [[Jeju Island|Jeju sea launch platform]]
+|2023
+|2023
+
+|-
+|New-type satellite carrier rocket<ref name=":47">{{Cite web |title="북한, 6개월만에 누리호와 같은 계열 엔진" |url=https://www.munhwa.com/news/view.html?no=2024052801070630114001 |access-date=2024-06-04 |website=문화일보 |language=ko}}</ref>
+|{{PRK}}<br />{{RUS}}
+|[[National Aerospace Development Administration|NADA]]
+[[Khrunichev]]
+|N/A
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=North Korean Kerolox Launch Vehicle |url=https://space.skyrocket.de/doc_lau/nk-kerolox-lv.htm |access-date=25 August 2024 |website=Gunter's Space Page}}</ref><ref name=":47" />
+|
+|{{Flagicon|PRK}} [[Sohae Satellite Launching Station|Sohae]]
+|2024
+|2024
+
+|- 
+|[[Pallas-1]]
+|{{CHN}}
+|[[Galactic Energy]]
+|42 m
+|{{nts|7000}}<ref>{{cite web |title=星河动力航天 |url=https://www.galactic-energy.cn/index.php/En/List/cid/2 |website=www.galactic-energy.cn |access-date=2 September 2026}}</ref>
+|N/A
+|N/A
+|[[Reusable launch vehicle|Partially reusable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Zhishenxing-1 (Pallas-1) |url=https://space.skyrocket.de/doc_lau/pallas-1.htm |website=Gunter's Space Page |access-date=2 September 2026 |language=en}}</ref>
+|
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+|2026
+|2026
+
+|-
+|[[Irtysh (rocket)|Soyuz-5 (Irtysh)]]
+|{{RUS}}
+|[[TsSKB-Progress]]<br />[[RSC Energia]]
+|61.87 m
+|{{nts|18000}}<ref name="soyuz-5-perf">{{cite web |last=Zak |first=Anatoly |date=7 August 2017 |title=Preliminary design for Soyuz-5 races to completion |url=http://www.russianspaceweb.com/soyuz5-lv-2017.html |access-date=2 September 2018 |website=Russian Space Web}}</ref>
+|N/A
+|{{nts|2500}} to GEO<ref name="soyuz-5-perf" />
+|[[Expendable launch system|Expendable]]
+|
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Soyuz-5 (Irtysh, Sunkar) |url=https://space.skyrocket.de/doc_lau/soyuz-5.htm |website=Gunter's Space Page |access-date=1 May 2026 |language=en}}</ref>
+|{{Flagicon|KAZ}} [[Baikonur Cosmodrome|Baikonur]]
+|2026
+|2026
+
+|- 
+|[[Tianlong-3]]
+|{{CHN}}
+|[[Space Pioneer]]
+|72 m
+|{{nts|17000}}<ref name="gsp-tianlong-3">{{cite web |last1=Krebs |first1=Gunter |title=Tianlong-3 |url=https://space.skyrocket.de/doc_lau/tianlong-3.htm |website=Gunter's Space Page |access-date=15 April 2026 |language=en}}</ref>
+|N/A
+|{{nts|14000}} to SSO<ref name="gsp-tianlong-3" />
+|[[Reusable launch vehicle|Partially reusable]]
+|1<ref name="gsp-tianlong-3" />
+|
+|{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]],<br />{{Flagicon|CHN}} [[Wenchang Space Launch Site|WSLS]]
+|2026
+|2026
+
+|-
+|[[Vikram-I]]
+|{{IND}}
+|[[Skyroot Aerospace]]
+|24 m
+|{{nts|350}} to 45º inclination 500&nbsp;km LEO<ref name="skyroot">{{cite web |title=Skyroot {{!}} On-Demand Space Launch Vehicles |url=https://www.skyroot.in/ |website=www.skyroot.in |access-date=2 August 2026 |language=en}}</ref>
+|N/A
+|{{nts|260}} to 500&nbsp;km SSO<ref name="skyroot" />
+|[[Expendable launch system|Expendable]]
+|1<ref>{{cite web |last1=Krebs |first1=Gunter |title=Vikram-1 |url=https://space.skyrocket.de/doc_lau/vikram-1.htm |website=Gunter's Space Page |access-date=2 August 2026 |language=en}}</ref>
+|
+|{{Flagicon|IND}} [[Satish Dhawan Space Centre|SDSC]],<br />{{Flagicon|IND}} [[SSLV Launch Complex|SLC]]
+|2026
+|2026
+
+|-
+|[[Zuljanah (rocket)|Zuljanah]]
+|{{IRN}}
+|[[Iranian Space Agency]]
+|25.5 m
+|{{nts|220}}<ref name="gsp-zoljanah">{{cite web |last1=Krebs |first1=Gunter |title=Zoljanah |url=https://space.skyrocket.de/doc_lau/zoljanah.htm |website=Gunter's Space Page |access-date=30 September 2025 |language=en}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|1<ref name="gsp-zoljanah" />
+|2<ref name="gsp-zoljanah" />
+|{{Flagicon|IRN}} [[Semnan Space Center|Semnan]]
+|2025
+|2025
+|}
+
+== Upcoming rockets ==
+'''Upcoming launch vehicles'''
+{{sticky header}}{{sort under}}
+{| class="wikitable sortable sticky-header-multi sort-under" style="font-size: 85%;"
+|-
+! rowspan="2" | Vehicle
+! rowspan="2" | Origin
+! rowspan="2" | Manufacturer
+! rowspan="2" | Height
+! colspan="3" | Payload mass to ... (kg)
+! rowspan="2" | Reusable / Expendable
+! rowspan="2" | Launch Site (s)
+! rowspan="2" | Date of first flight
+|-
+! [[Low Earth orbit|LEO]]
+! [[Geostationary transfer orbit|GTO]]
+! Other
+
+|- 
+|[[Agnibaan]]
+|{{IND}}
+|[[AgniKul Cosmos]]
+|18 m
+|{{nts|100}}<ref>{{cite web |title=Agnikul |url=https://www.agnikul.in/#/agnibaan |website=www.agnikul.in |access-date=23 December 2024}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|India}} [[Satish Dhawan Space Centre|SDSC]]
+|2026
+
+|-
+|[[Angara A5 (rocket)|Angara A5]] / [[KVTK (rocket stage)|KVTK]]
+|{{RUS}}
+|[[Khrunichev State Research and Production Space Center|Khrunichev]]
+|N/A
+|N/A
+|{{nts|7500}}<ref name="angara_kvtk">{{cite web |last1=Anatoly |first1=Zak |title=KVTK to give hydrogen power to Angara |url=https://www.russianspaceweb.com/angara_kvtk.html |website=www.russianspaceweb.com |access-date=23 December 2024}}</ref> 
+|{{nts|4500}} to GEO<ref name="angara_kvtk" />
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Russia}} [[Plesetsk Cosmodrome|Plesetsk]],<br />{{Flagicon|Russia}} [[Vostochny Cosmodrome|Vostochny]]
+|2028<ref name="angara_kvtk" />
+
+|-
+|[[Angara A5 (rocket)|Angara A5M]]
+|{{RUS}}
+|[[Khrunichev State Research and Production Space Center|Khrunichev]]
+|N/A
+|{{nts|26800}}<ref name="angara5m">{{cite web |last1=Anatoly |first1=Zak |title=The 5M variant to fix Angara-5's ills |url=https://www.russianspaceweb.com/angara5m.html |website=www.russianspaceweb.com |access-date=23 December 2024}}</ref>
+|{{nts|4100}}-5,200<ref name="angara5m" />
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Russia}} [[Plesetsk Cosmodrome|Plesetsk]],<br />{{Flagicon|Russia}} [[Vostochny Cosmodrome|Vostochny]]
+|2027
+
+|-
+|[[Angara A5 (rocket)|Angara A5P]]
+|{{RUS}}
+|[[Khrunichev State Research and Production Space Center|Khrunichev]]
+|N/A
+|{{nts|18200}}<ref name="angara5p">{{cite web |last1=Anatoly |first1=Zak |title=Angara-5P launch vehicle |url=https://www.russianspaceweb.com/angara5p.html |website=www.russianspaceweb.com |access-date=23 December 2024}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Russia}} [[Vostochny Cosmodrome|Vostochny]]
+|2028
+
+|-
+|[[Angara A5 (rocket)|Angara A5V]]
+|{{RUS}}
+|[[Khrunichev State Research and Production Space Center|Khrunichev]]
+|70 m
+|{{nts|37500}}<ref name="angara5v">{{cite web |last1=Anatoly |first1=Zak |title=Angara-A5V (Angara-5V) launch vehicle |url=https://www.russianspaceweb.com/angara5v.html |website=www.russianspaceweb.com |access-date=23 December 2024}}</ref>
+|{{nts|13300}}<ref name="angara5v" />
+|{{nts|8000}} to GEO<br />~15,000 to HEO<br />~10000 to TLI<ref name="angara5v" />
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Russia}} [[Vostochny Cosmodrome|Vostochny]]
+|2028<ref name="angara5v" />
+
+|- 
+|[[Antares 330]]
+|{{USA}}
+|[[Northrop Grumman]]  
+[[Firefly Aerospace]]{{efn|provides the first stage, including engines}}
+|47 m
+|{{nts|10500}}<ref name="nsf-northrop-grumman-mlv">{{cite web |last1=Davenport |first1=Justin |title=Northrop Grumman and Firefly's Antares 330 and MLV plans take shape |url=https://www.nasaspaceflight.com/2023/08/northrop-grumman-mlv/ |website=NASASpaceFlight.com |access-date=23 December 2024 |date=9 August 2023}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|USA}} [[Mid-Atlantic Regional Spaceport|MARS]]
+|2026
+
+|-
+|Aurora
+|{{Flagicon|Canada}} [[Canada]]
+|[[Reaction Dynamics (company)|Reaction Dynamics]]
+|18 m
+|{{nts|200}}<ref>{{cite web |title=Home - Reaction Dynamics |url=https://www.reactiondynamics.space/ |website=www.reactiondynamics.space |access-date=23 December 2024}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Canada}} [[Maritime Launch Services#Launch site|Nova Scotia]]
+|N/A
+
+|-  
+|Aventura 1
+|{{Flagicon|Argentina}} [[Argentina]]
+|TLON Space
+|10 m
+|N/A
+|N/A
+||25 kg to [[Sun-synchronous orbit|SSO]]<ref>{{cite web |last1=Space |first1=TLON |title=Aventura I |url=https://tlon.space/aventura-i/ |website=TLON Space |access-date=23 December 2024 |language=en}}</ref>
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Argentina}} Puerto Espacial Malacara
+|2026
+
+|- 
+| rowspan="2" |[[Blue Whale 1]]
+| rowspan="2" |{{KOR}}
+| rowspan="2" |[[Perigee Aerospace]]
+| rowspan="2" |21 m
+|{{nts|165}}
+| rowspan="2" |N/A
+|{{nts|185}} to SSO
+|[[Reusable launch vehicle|Partially reusable]]
+| rowspan="2" |{{Flagicon|South Korea}} [[Jeju Island|CETACEA 1 sea launch platform]]<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=bXQLVnCKbPs |title=Blue Whale 1 Sea Launch Animation |language=en |access-date=2024-03-28 |via=YouTube}}</ref>{{Flagicon|Sweden}} [[Esrange]]
+| rowspan="2" |2026
+|-
+|{{nts|190}}
+|{{nts|220}} to SSO
+|[[Expendable launch system|Expendable]]
+
+|-  
+|Cosmos
+|{{RUS}}
+|[[Success Rockets|SR space]]
+|18.5 m
+|{{nts|390}}
+|N/A
+|{{nts|310}} to SSO
+|N/A
+|{{Flagicon|Russia}} [[Vostochny Cosmodrome|Vostochny]],<br />{{Flagicon|Russia}} [[Dombarovsky (air base)|Yasny]]
+|N/A
+
+|-
+|[[Cyclone-4M]]
+|{{UKR}}
+|[[Yuzhnoye Design Office|Yuzhnoye]] <br /> [[Yuzhmash]]
+|38.9 m
+|{{nts|5000}}<ref name="tsyklon4m">{{cite web |last1=Anatoly |first1=Zak |title=Tsyklon-4M (Cyclone-4M) prepares a move to Canada |url=https://www.russianspaceweb.com/tsyklon4m.html |website=www.russianspaceweb.com |access-date=24 December 2024}}</ref>
+|{{nts|910}}<ref name="tsyklon4m" />
+|{{nts|3350}} to SSO<ref name="tsyklon4m" />
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Canada}} [[Maritime Launch Services#Launch site|Nova Scotia]]
+|N/A
+
+|-
+|Dauntless
+|{{USA}}
+|[[Vaya Space]]
+|18.3 m
+|{{nts|500|prefix=>&nbsp;}}<ref name="vayaspace">{{cite web |title=Vaya Space {{!}} Space Launch and Defense Florida |url=https://www.vayaspace.com/ |website=Vaya Space |access-date=24 December 2024 |language=en}}</ref>
+|N/A
+|{{nts|300|prefix=>&nbsp;}} to SSO<ref name="vayaspace" />
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]],<br />{{Flagicon|USA}} The Spaceport Company Launch Platform
+|2026<ref>{{cite web |title=LAUNCH |url=https://www.vayaspace.com/launch |website=Vaya Space |access-date=24 December 2024 |language=en}}</ref>
+
+|-
+|Daytona
+|{{USA}}
+|[[Phantom Space Corporation|Phantom Space]]
+|20.3 m
+|{{nts|600|prefix=>&nbsp;}}<ref>{{cite web |title=Launch – Phantom Space |url=https://phantomspace.com/launch/ |access-date=24 December 2024}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|USA}} [[Vandenberg Space Force Base|VSFB]],<br />{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]],<br />{{Flagicon|Australia}} [[Arnhem Space Centre|ASC]]
+|2026
+
+|-
+|[[Eclipse (rocket)|Eclipse]]
+|{{USA}}
+|[[Firefly Aerospace]]
+|59 m
+|{{nts|16300}}<ref name="eclipse">{{cite web |title=Eclipse Launch Vehicle |url=https://fireflyspace.com/eclipse/ |website=Firefly Aerospace |access-date=23 March 2026}}</ref>
+|{{nts|3200}}<ref name="eclipse" />
+|{{nts|2300}} to TLI<ref name="eclipse" />
+|[[Reusable launch vehicle|Partially reusable]]
+|{{Flagicon|USA}} [[Mid-Atlantic Regional Spaceport|MARS]],<br />{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]],<br />{{Flagicon|USA}} [[Vandenberg Space Force Base|VSFB]]
+|2027<ref name="eclipse" />
+
+|- 
+|[[Epsilon S]]
+|{{Flagicon|Japan}} [[Japan]]
+|[[JAXA]]
+|27.2 m
+|{{nts|1400}}<ref name="gsp-epsilon-s">{{cite web |last1=Krebs |first1=Gunter |title=Epsilon-S |url=https://space.skyrocket.de/doc_lau_det/epsilon-s.htm |website=Gunter's Space Page |access-date=24 December 2024 |language=en}}</ref>
+|N/A
+|{{nts|600}} to SSO<ref name="gsp-epsilon-s" />
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Japan}} [[Uchinoura Space Center|KSC]]
+|2026<ref>{{cite web|title=Rocket Lab: Why The Neutron Could See More Demand Than You Think|date=23 October 2025|work=Seeking Alpha|url=https://seekingalpha.com/article/4832436-rocket-lab-why-the-neutron-could-see-more-demand-than-you-think|quote=Epsilon S, now targeting 2026}}</ref>
+
+|- 
+|Gravity-2
+|{{CHN}}
+|[[Orienspace]]
+|70 m
+|{{nts|21500}}<ref name="orienspace" />
+|N/A
+|{{nts|15000}} to SSO<ref name="orienspace" />
+|[[Reusable launch vehicle|Partially reusable]]
+|{{Flagicon|China}} [[Wenchang Space Launch Site|WSLS]]
+|2026
+
+|- 
+|Gravity-3
+|{{CHN}}
+|[[Orienspace]]
+|81 m
+|{{nts|100000}}<ref name="orienspace" />
+|N/A
+|{{nts|74000}} to SSO<ref name="orienspace" />
+|[[Reusable launch vehicle|Fully reusable]]
+|{{Flagicon|China}} [[Wenchang Space Launch Site|WSLS]]
+|N/A
+
+|-
+|GYUB<ref>{{Cite web |title=GYUB (South Korean Solid Fueled LV) |url=https://space.skyrocket.de/doc_lau/gyub.htm |access-date=2024-03-28 |website=Gunter's Space Page |language=en}}</ref>
+|{{Flagicon|South Korea}} [[South Korea]]
+|[[Ministry of National Defense (South Korea)|MND]]
+|26.8 m
+|{{nts|500}}<ref name=":42">{{Cite web |title=South Korean ADD Solid-Fuel SLV |url=https://nextspaceflight.com/rockets/NextSpaceflight.com/rockets/292 |access-date=2024-06-02 |website=nextspaceflight.com |language=en}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|South Korea}} [[Jeju Island|Jeju sea launch platform]] 
+|N/A
+
+|-
+|[[HANBIT-NANO]] LiMER
+|{{Flagicon|South Korea}} [[South Korea]]
+|[[Innospace]]
+|21.8 m
+|N/A
+|N/A
+|{{nts|90}} to SSO<ref>{{cite web |title=INNOSPACE HANBIT – Nano LiMER |url=https://www.innospc.com/shop_add_page/index.htm?page_code=sub01_01_2 |website=이노스페이스 |access-date=26 December 2024 |language=ko}}</ref>
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Brazil}} [[Alcântara Space Center|CEA]],<br />{{Flagicon|Norway}} [[Andøya Space|Andøya]],<br />{{Flagicon|Australia}} [[Arnhem Space Centre|ASC]]
+|N/A
+
+|- 
+| rowspan="2" |[[Hyperbola-3]]
+| rowspan="2" |{{CHN}}
+| rowspan="2" |[[i-Space (Chinese company)|i-Space]]
+| rowspan="2" |69 m
+|{{nts|8500}}<ref name="chinas-reusable-rocket-race-heats-up-with-new-hop-test">{{cite web |last1=Jones |first1=Andrew |title=China's reusable rocket race heats up with new hop test |url=https://spacenews.com/chinas-reusable-rocket-race-heats-up-with-new-hop-test/ |website=SpaceNews |access-date=26 December 2024 |date=11 December 2023}}</ref>
+| rowspan="2" |N/A
+| rowspan="2" |N/A
+|[[Reusable launch vehicle|Partially reusable]]
+| rowspan="2" |{{Flagicon|CHN}} [[Jiuquan Satellite Launch Center|JSLC]]
+| rowspan="2" |2026
+|-
+|{{nts|13000}}<ref>{{cite web |last1=Jones |first1=Andrew |title=Commercial Chinese rocket launches small returnable spacecraft to orbit (video) |url=https://www.space.com/commercial-chinese-rocket-ispace-launches-returnable-spacecraft |website=Space.com |access-date=26 December 2024 |language=en |date=20 December 2023}}</ref>
+|[[Expendable launch system|Expendable]]
+
+|-
+|[[H3 (rocket)|H3-22L]]
+|{{JPN}}
+|[[Mitsubishi Heavy Industries|Mitsubishi]]
+|63 m
+|N/A
+|{{nts|4000}}<ref name="h3" />
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Japan}} [[Tanegashima Space Center|TNSC]]
+|N/A
+
+|-
+|[[Jielong 4]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|N/A
+|N/A
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|N/A
+|N/A
+
+|-
+|[[KSLV-III]]
+|{{Flagicon|South Korea}} [[South Korea]]
+|[[Korea Aerospace Research Institute|KARI]]
+|54 m
+|{{nts|10000}}<ref name="kslv-iii">{{cite web |last1=Si-soo |first1=Park |title=South Korea sets record space budget to bolster industry, develop new rocket |url=https://spacenews.com/south-korea-sets-record-space-budget-to-bolster-industry-develop-new-rocket/ |website=SpaceNews |access-date=26 December 2024 |date=31 March 2023}}</ref>
+|{{nts|3500}}<ref name="kslv-iii" />
+|{{nts|7000}} to SSO
+{{nts|1800}} to TLI<ref name="kslv-iii" />
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|South Korea}} [[Naro Space Center|Naro]]
+|2030
+
+|- 
+|[[Long March 9]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|114 m
+|{{nts|150000}}<ref name="lm-9">{{cite web |title=Structural details of Long March 9 revealed |url=https://english.www.gov.cn/news/topnews/202301/19/content_WS63c8b4ccc6d0a757729e5d88.html |website=english.www.gov.cn |access-date=30 December 2024}}</ref>
+|N/A
+|{{nts|50000}} to TLI<ref name="lm-9" />
+|[[Reusable launch vehicle|Partially/fully reusable]]
+|{{Flagicon|China}} [[Wenchang Space Launch Site|WSLS]]
+|2033<ref>{{cite web |last1=Wall |first1=Mike |title=China planning to build its own version of SpaceX's Starship |url=https://www.space.com/china-long-march-9-spacex-starship-rocket |website=Space.com |access-date=30 December 2024 |language=en |date=8 November 2024}}</ref>
+
+|-
+|[[Long March 10]]
+|{{CHN}}
+|[[China Academy of Launch Vehicle Technology|CALT]]
+|89{{efn|Height for uncrewed version}}–93.2 m{{efn|Height for crewed version}}
+|N/A
+|N/A
+|{{nts|27000}} to TLI<ref name="lm-10">{{cite web |last1=Jones |first1=Andrew |title=China wants its new rocket for astronaut launches to be reusable |url=https://www.space.com/china-reusable-rockets-for-astronaut-launches |website=Space.com |access-date=30 December 2024 |language=en |date=6 March 2022}}</ref>
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|China}} [[Wenchang Space Launch Site|WSLS]]
+|2027<ref>{{cite web |last1=Jones |first1=Andrew |title=China's huge new crew-launching moon rocket could fly for 1st time in 2027 |url=https://www.space.com/china-crew-launching-moon-rocket-2027-debut |website=Space.com |access-date=30 December 2024 |language=en |date=11 November 2022}}</ref>
+
+|- 
+| rowspan="2" |[[Maia (rocket)|Maia]]
+| rowspan="2" |{{Flagicon|France}} [[France]]
+| rowspan="2" |[[MaiaSpace]]
+| rowspan="2" |50 m
+| rowspan="2" |N/A
+| rowspan="2" |N/A
+|{{nts|500}} to SSO<ref name="maia-space">{{cite web |title=Our Launcher |url=https://www.maia-space.com/our-launcher/ |website=Maiaspace |access-date=1 February 2025}}</ref>
+|[[Reusable launch vehicle|Partially reusable]]
+| rowspan="2" |{{Flagicon|France}} [[Guiana Space Centre|CSG]]
+| rowspan="2" |2026<ref name="maia-space" />
+|-
+|{{nts|1500}} to SSO<ref name="maia-space" />
+|[[Expendable launch system|Expendable]]
+
+|- 
+|[[Miura 5]]
+|{{ESP}}
+|[[PLD Space]]
+|35.7 m
+|{{nts|1080}}<ref name="miura-5">{{cite web |title=MIURA 5 |url=https://pldspace.com/en/miura-5 |website=pldspace.com |access-date=1 February 2025}}</ref>
+|N/A
+|{{nts|540}} to SSO<ref name="miura-5" />
+|[[Reusable launch vehicle|Partially reusable]]
+|{{Flagicon|France}} [[Guiana Space Centre|CSG]]
+|2026<ref name="reuters-20231020">{{cite web |last=Pinedo |first=Emma |date=20 October 2023 |title=Spain's PLD Space expects first orbital launch in Q1 2026 from French Guiana |url=https://www.reuters.com/technology/space/spains-pld-space-expects-first-orbital-launch-q1-2026-french-guiana-2023-10-20/ |access-date=5 December 2023 |publisher=[[Reuters]]}}</ref>
+
+|- 
+|[[Deep Blue Aerospace#Nebula-1|Nebula-1]]
+|{{CHN}}
+|[[Deep Blue Aerospace]]
+|21 m
+|{{nts|2000}}<ref name="dbaspace">{{cite web |title=深蓝航天 |url=http://www.dbaspace.com/rocket.html |website=www.dbaspace.com |access-date=22 February 2025}}</ref>
+|N/A
+|N/A
+|[[Reusable launch vehicle|Partially reusable]]
+|{{Flagicon|China}} [[Wenchang Space Launch Site|WSLS]]
+|2026<ref>{{Cite web |last=Jones |first=Andrew |date=2025-01-02 |title=China to debut new Long March and commercial rockets in 2025 |url=https://spacenews.com/china-to-debut-new-long-march-and-commercial-rockets-in-2025/ |access-date=2025-01-05 |website=SpaceNews |language=en-US}}</ref>
+
+|- 
+|[[Deep Blue Aerospace#Nebula-2|Nebula-2]]
+|{{CHN}}
+|[[Deep Blue Aerospace]]
+|N/A
+|{{nts|25000}}<ref name="dbaspace" />
+|N/A
+|N/A
+|[[Reusable launch vehicle|Partially reusable]]
+|{{Flagicon|China}} [[Wenchang Space Launch Site|WSLS]]
+|N/A
+
+|- 
+| rowspan="3" |[[Rocket Lab Neutron|Neutron]]
+| rowspan="3" |{{USA}}<br />{{NZL}}
+| rowspan="3" |[[Rocket Lab]]
+| rowspan="3" |42.8 m
+|{{nts|8500}}<ref name="neutron">{{cite web |title=Rocket-Lab-Neutron-PUG-reduced-final |url=https://www.rocketlabusa.com/assets/Uploads/Rocket-Lab-Neutron-PUG-reduced-final.pdf |publisher=Rocket Lab |access-date=22 February 2025 |pages=17–18 |date=Jan 2025}}</ref>
+|N/A
+|{{nts|6000}} to SSO<br />{{nts|6200}} to polar<ref name="neutron" />
+|[[Reusable launch vehicle|Partially reusable]] (launch site)
+| rowspan="3" |{{Flagicon|USA}} [[Mid-Atlantic Regional Spaceport|MARS]]
+| rowspan="3" |2026
+|-
+|{{nts|13000}}<ref name="neutron" />
+|{{nts|1800}}<ref name="neutron" />
+|{{nts|9700}} to SSO<br />{{nts|10100}} to polar<ref name="neutron" />
+|[[Reusable launch vehicle|Partially reusable]] (drone ship)
+|-
+|{{nts|15000}}<ref name="neutron" />
+|{{nts|2800}}<ref name="neutron" />
+|{{nts|11500}} to SSO<br />{{nts|11800}} to polar<ref name="neutron" />
+|[[Expendable launch system|Expendable]]
+
+|- 
+|[[New Glenn]] 9x4
+|{{nobr|{{USA}}}}
+|[[Blue Origin]]
+|120 m
+|{{nts|70000|prefix=>&nbsp;}}<ref name="new-glenn94">{{cite web |title=New Glenn |url=https://www.blueorigin.com/new-glenn/9x4 |website=Blue Origin |access-date=25 November 2025}}</ref>
+|N/A
+|{{nts|14000}} to GEO<br />{{nts|20000}} to TLI<ref name="new-glenn94" />
+|[[Reusable launch vehicle|Partially reusable]]
+|N/A
+|N/A
+
+|-
+|[[Next Generation Launch Vehicle|NGLV]]
+|{{IND}}
+|[[ISRO]]
+|93 m
+|{{nts|23000}}<ref name="nglv">{{Cite tweet |number=1879518959848087988 |user=ISROSpaceflight |title=NGLV January 2025 update. |date=2025-01-15 |access-date=2025-02-22}}</ref>
+|{{nts|9600}}<ref name="nglv" />
+|N/A
+|[[Reusable launch vehicle|Partially reusable]]
+|{{Flagicon|India}} [[Satish Dhawan Space Centre|SDSC]]
+|2031
+
+|-
+|[[Next Generation Launch Vehicle|NGLV-H]]
+|{{IND}}
+|[[ISRO]]
+|93 m
+|{{nts|31700}}<ref name="nglv" />
+|{{nts|12400}}<ref name="nglv" />
+|N/A
+|[[Reusable launch vehicle|Partially reusable]]
+|{{Flagicon|India}} [[Satish Dhawan Space Centre|SDSC]]
+|N/A
+
+|- 
+| rowspan="2" |[[Nova (fully reusable launch vehicle)|Nova]]
+| rowspan="2" |{{USA}}
+| rowspan="2" |[[Stoke Space]]
+| rowspan="2" |40.2 m
+|{{nts|3000}}
+|N/A
+|N/A
+|[[Reusable launch vehicle|Fully reusable]]
+| rowspan="2" |{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]]
+| rowspan="2" |2026
+|-
+|{{nts|7000}}
+|{{nts|2500}}
+|{{nts|800}} to HCO {{nts|1250}} to TLI
+|[[Expendable launch system|Expendable]]
+
+|-
+|[[RFA One]]
+|{{GER}}
+|[[Rocket Factory Augsburg|RFA]]
+|30 m
+|{{nts|1600}}<ref name=":5">{{Cite web |title=LAUNCHER – Rocket Factory Augsburg |url=https://www.rfa.space/launcher/ |access-date=2021-09-18 |language=en-US}}</ref>
+|{{nts|450}}<ref name=":5" />
+|{{nts|1300}} to SSO
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|UK}} [[SaxaVord Spaceport|SaxaVord]],<br />{{Flagicon|Norway}} [[Andøya Space|Andøya]],<br />{{Flagicon|France}} [[Guiana Space Centre|CSG]],<br />{{Flagicon|Australia}} [[Whalers Way Orbital Launch Complex|Whalers Way]]
+|2026
+
+|-
+|[[Rokot|Rokot-M]]
+|{{RUS}}
+|[[Khrunichev State Research and Production Space Center|Khrunichev]]
+|N/A
+|{{nts|1950}}
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Russia}} [[Plesetsk Cosmodrome|Plesetsk]]
+|2026
+
+|-
+|[[Space Launch System (Turkey)|ŞİMŞEK-1]]
+|{{Flagicon|Turkey}} [[Turkey]]
+|[[Roketsan]]
+|N/A
+|{{nts|400}}
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Turkey}} [[İğneada]]  
+|2027
+
+|-
+|Siraya
+|{{Flagicon|Taiwan}} [[Taiwan]]
+|[[Taiwan Space Agency|TASA]]
+|25 m
+|{{nts|200}}
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|N/A
+|N/A
+
+|-
+|Sirius 1
+|{{Flagicon|France}} [[France]]
+|[[Sirius Space Services|Sirius Space]]
+|24.7 m
+|N/A
+|N/A
+|{{nts|175}} to SSO
+|[[Expendable launch system|Expendable]]
+|N/A
+|2027<ref>{{cite web |title=ABOUT {{!}} Sirius Space Services |url=https://www.sirius-space.com/about-us |website=Sirius-Webiste-2024 |access-date=31 December 2025 |language=fr}}</ref>
+
+|-
+|[[Skyrora XL]]
+|{{UK}}
+|[[Skyrora]]
+|22.7 m
+|{{nts|315}}
+|N/A
+|{{nts|315}} to SSO<ref name=":9">{{Cite web |title=Skyrora XL Rocket {{!}} Skyrora |url=https://www.skyrora.com/skyrora-xl#section-5 |access-date=2022-08-19 |website=skyrora.com|date=4 August 2022 }}</ref>
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|UK}} [[SaxaVord Spaceport|SaxaVord]],<br />{{Flagicon|Canada}} [[Maritime Launch Services#Launch site|Nova Scotia]]
+|2026
+
+|-
+|SL1
+|{{GER}}
+|[[HyImpulse]]
+|30 m
+|{{nts|500}}
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|UK}} [[SaxaVord Spaceport|SaxaVord]],<br />{{Flagicon|France}} [[Guiana Space Centre|CSG]],<br />{{Flagicon|Australia}} [[Whalers Way Orbital Launch Complex|Whalers Way]]
+|2027<ref>{{cite web|title=HyImpulse obtains €45 million in Series A funding for “Made in Europe” rocket technology|date=20 October 2025|work=SatNews|url=https://news.satnews.com/2025/10/20/hyimpulse-obtains-e45-million-in-series-a-funding-for-made-in-europe-rocket-technology/}}</ref>
+|-
+|[[Spectrum Super Heavy]]
+|{{GER}}
+|[[Isar Aerospace]]
+|101
+|50,000
+|N/A
+|N/A
+|[[Reusable launch vehicle|Fully reusable]]
+|{{Flagicon|Norway}} [[Andøya Space|Andøya]]
+|<ref>{{Cite web |title=Isar Aerospace inaugurates series production and unveils reusable super heavy launcher |url=https://isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher |access-date=2026-12-01 |website=Isar Aerospace |language=en}}</ref>
+|-
+| rowspan="2" |[[Amur (launch vehicle)|Soyuz-7 (Amur)]]
+| rowspan="2" |{{RUS}}
+| rowspan="2" |[[Progress Rocket Space Centre|JSC SRC Progress]]
+| rowspan="2" |55 m
+|{{nts|10500}}<ref name="ars20201007">{{cite news |last=Berger |first=Eric |date=7 October 2020 |title=Russian space corporation unveils planned "Amur" rocket—and it looks familiar |work=[[Ars Technica]] |url=https://arstechnica.com/science/2020/10/russian-space-corporation-unveils-planned-amur-rocket-and-it-looks-familiar/ |access-date=7 October 2020}}</ref>
+| rowspan="2" |{{nts|2600}}
+| rowspan="2" |{{nts|4700}} to SSO
+|[[Reusable launch vehicle|Partially reusable]]
+| rowspan="2" |{{Flagicon|Russia}} [[Vostochny Cosmodrome|Vostochny]]
+| rowspan="2" |2028
+|-
+|{{nts|13600}}<ref name="ars20201007" />
+|[[Expendable launch system|Expendable]]
+
+|- 
+| rowspan="2" |[[Terran R]]
+| rowspan="2" |{{USA}}
+| rowspan="2" |[[Relativity Space]]
+| rowspan="2" |82 m
+|{{nts|23,500}}
+| rowspan="2" |{{nts|5500}}<ref name="relativity-20230412">{{cite press release |url=https://www.relativityspace.com/press-release/2023/4/12/terran-r |title=Relativity Space Shares Updated Go-to-Market Approach for Terran R, Taking Aim at Medium to Heavy Payload Category with Next-Generation Rocket |work=[[Relativity Space]] |date=12 April 2023 |access-date=12 April 2023}}</ref>
+| rowspan="2" |N/A
+|[[Reusable launch vehicle|Partially reusable]]
+| rowspan="2" |{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]]
+| rowspan="2" |2026<ref name="relativity-20230412" />
+|-
+|{{nts|33500}}
+|[[Expendable launch system|Expendable]]
+
+|-
+|[[Tronador (rocket)|Tronador II-250]]
+|{{Flagicon|Argentina}} [[Argentina]]
+|VENG
+|27 m
+|500-750
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Argentina}} [[Port Belgrano Naval Base|BNPB]]
+|2030
+
+|-
+|[[Vega (rocket)|Vega-E]]
+|{{flag|Italy}}
+|[[European Space Agency|ESA]] [[Italian Space Agency|ASI]]
+|36.2 m
+|{{nts|3000}}<ref>{{cite web |title=Vega E: M10 motor / Mira |url=http://www.avio.com/en/vega/vega-e/vega-e-mira-motor/ |url-status=dead |archive-url=https://web.archive.org/web/20190419181644/http://www.avio.com/en/vega/vega-e/vega-e-mira-motor/ |archive-date=19 April 2019 |access-date=7 June 2018 |publisher=[[Avio]]}}</ref>
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|France}} [[Guiana Space Centre|CSG]]
+|2026
+
+|-
+|[[Vikram-II]]
+|{{IND}}
+|[[Skyroot Aerospace]]
+|N/A
+|{{nts|900}} to 45º inclination 500&nbsp;km LEO<ref name="skyroot" />
+|N/A
+|{{nts|600}} to 500&nbsp;km SSPO<ref name="skyroot" />
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|India}} [[Satish Dhawan Space Centre|SDSC]],<br />{{Flagicon|India}} [[SSLV Launch Complex|SLC]]
+|N/A
+
+|- 
+|Volans V500
+|{{Flagicon|Singapore}} [[Singapore]]
+|[[Equatorial Space Systems]]
+|N/A
+|{{nts|150}}
+|N/A
+|N/A
+|[[Expendable launch system|Expendable]]
+|N/A
+|2026
+
+|- 
+|[[Vulcan (rocket)|Vulcan Centaur VC0]]
+|{{USA}}
+|[[United Launch Alliance|ULA]]
+|61.6 m
+|{{nts|10800}}
+|{{nts|3500}}
+|{{nts|2300}} to TLI
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|USA}} [[Vandenberg Space Force Base|VSFB]],<br />{{Flagicon|USA}} [[Cape Canaveral Space Force Station|CCSFS]]
+|N/A
+
+|-
+|Zephyr
+|{{Flagicon|France}} [[France]]
+|[[Latitude (company)|Latitude]]
+|19 m
+|{{nts|100}}
+|N/A
+|{{nts|80}} to SSO
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|UK}} [[SaxaVord Spaceport|SaxaVord]]
+|2026
+
+|-
+|[[Zero (rocket)|Zero]]
+|{{JPN}}
+|[[Interstellar Technologies]]
+|32 m
+|{{nts|800}}
+|N/A
+|{{nts|250}} to SSO
+|[[Expendable launch system|Expendable]]
+|{{Flagicon|Japan}} [[Taiki Aerospace Research Field|Taiki]]
+|2027<ref>{{cite web|title=Interstellar Unveils Five Customers For First Zero Rocket Launch|author=Garrett Reim|date=13 August 2025|work=Aviation Week Network|url=https://aviationweek.com/space/commercial-space/interstellar-unveils-five-customers-first-zero-rocket-launch|quote=first Zero rocket launch, anticipated in 2027}}</ref>
+|}{{notelist}}
+
+== Retired rockets ==
+{{Main|Comparison of retired orbital launch systems}}
+[[File:Soyuz 18 booster.jpg|thumb|Retired [[Soyuz-U]], the most launched launch system in history, of the groundbreaking and still heavily used [[R-7 family]].]]
+{{notelist}}
+
+== Launch systems by country ==
+{{Main|List of orbital launch systems}}
+The following chart shows the number of launch systems developed in each country, and broken down by operational status. Rocket variants are not distinguished; i.e., the [[Atlas V]] series is only counted once for all its configurations 401–431, 501–551, 552, and N22.
+
+{{ #invoke:Chart | bar chart
+| float = center
+| width = 850
+| height = 360
+| stack = 2
+| group 1 =   0:    0:   20:    2:    0:    0:    3:    3:    1:    5:    2:    1:    5:    2:    0:    0:    0:   12
+| group 2 =   1:    1:    9:    2:    2:    0:    5:    1:    0:    1:    0:    0:    4:    1:    1:    1:    1:   8
+| group 3 =   0:    1:    4:    6:    0:    1:    3:    1:    0:    4:    0:    0:   16:    1:    0:    5:    1:   23
+| x legends = AUS : BRZ : CHN : EUR : ESP : FRA : IND : IRN : ISR : JPN : NKR : NZL : RUS : SKR : TWN : UKR : UK : USA
+| colors = darkblue : khaki : darkred
+| group names = Operational : In development : Retired
+}}
+<!-- Data from table:
+AUS: Eris Block 1 (development)
+BRZ: VLM-1 (development), VLS-1 (retired)
+CHN: Ceres-1, Gravity-1, Hyperbola 1, Jielong 1, Jielong 3, Kaituozhe-2, Kinetika-1, Kuaizhou 1, Kuaizhou 11, Long March 2, 3, 4, 5, 6, 7, 8, 11, OS-M1, Tianlong-2, Zhuque-2 (active), Hyperbola 2, Kuaizhou 21, Long March 9, 10, New Line 1, OS-M2, OS-M4, Pallas-1, Zhuque-3 (development), Feng Bao 1, Kaituozhe-1, Long March 1, Zhuque-1 (retired)
+EUR: Vega, Vega C, (active), Ariane 6, Vega E (development), Ariane 1, 2, 3, 4, 5, Soyuz-ST (retired)
+ESP: Bloostar, Miura 5 (development)
+FRA: Diamant (retired) 
+IND: PSLV-QL, PSLV-DL, PSLV-CA, PSLV-XL, GSLV Mk II, LVM 3 (active), SSLV, HLV, SHLV, RLV, Vikram I, Vikram II, Vikram III, Agnibaan, Chetak (development), SLV, ASLV, GSLV Mk Ia, GSLV MkIb, GSLV Ic, PSLV-G (retired)
+IRN: Safir (retired), Simorgh (active), Qased (active), Zuljanah (development), Qaem-100 (active)
+ISR: Shavit (active)
+JPN: Epsilon, H-II, H3, KAIROS, SS-520 (active), Zero (development), H-I, Lambda-4S, Mu, M-V (retired), N-I, N-II (Delta clones, not counted)
+NKR: Unha, Chollima-1 (active), Paektusan (suborbital, not counted)
+NZL: Electron (active)
+RUS: Angara A5, Proton-M, Rokot, Soyuz-2.1a/1b/ST, Soyuz-2-1v (active), Angara 1.2, Irtysh, Soyuz-7, Yenisei (development), Energia, Kosmos-3M, Molniya, N1, Polyot, Proton-K, Soyuz original/L/M, Soyuz-U/U2, Soyuz-FG, Shtil, Sputnik, Start-1, Strela, Volna, Voskhod, Vostok (retired)
+SKR: Nuri, SK solid fueled TV2 (active), SK solid fueled LV (development), Naro-1 (retired)
+TWN: Yun Feng (development)
+UKR: Cyclone-4M (development), Dnepr, Tsyklon-2, Tsyklon-3, Zenit-2, Zenit-3
+UK: Orbex Prime (development), Black Arrow (retired)
+USA: Atlas V, Falcon 9, Falcon Heavy, Firefly Alpha, LauncherOne, Minotaur I, IV/V, C, Pegasus, RS1, SLS, Vulcan (active), Antares 330, Firefly Beta, New Glenn, OmegA, Starship, Terran R, Vector-H, Vector-R (development), Antares 110/120/130/230, Athena I/II, Atlas-Centaur, Atlas A-H, I, II, III, Delta 0100–5000, Delta II, Delta III, Delta IV, Delta IV Heavy, Falcon 1, Rocket3(Astra), Terran 1, Saturn I/IB, Saturn V, Scout, Shuttle, Titan II, III, IV, Vanguard (retired)
+-->
+
+== See also ==
+{{colbegin}}
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital rocket engines]]
+* [[Comparison of crewed space vehicles]]
+* [[Comparison of retired orbital launch vehicles]]
+* [[Comparison of space station cargo vehicles]]
+* [[List of space launch system designs]]
+* [[Reusable launch system]]
+* [[List of orbital launch systems]]
+* [[Lists of rockets]]
+* [[List of sounding rockets]]
+* [[List of upper stages]]
+* [[Non-rocket spacelaunch]]
+{{colend}}
+
+== Notes ==
+<references group="note" />
+
+== References ==
+{{Reflist|1=30em}}
+{{Commons category|Rocket comparisons}}
+
+{{Orbital launch systems}}
+{{Space exploration lists and timelines}}
+
+{{DEFAULTSORT:Orbital launch system comparison}}
+
+[[Category:Space launch vehicles|*]]
+[[Category:Outer space lists]]
+[[Category:Technological comparisons]]

@@ -1,0 +1,360 @@
+{{Short description|Chinese orbital carrier rocket}}
+{{For|the similarly-named [[submachine gun]]|CZ Scorpion Evo 3 A1}}
+{{Infobox rocket
+|image         =  CZ-3A rendering.jpg
+|caption       =  Rendering of Long March 3A
+
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[China Academy of Launch Vehicle Technology]]
+| country-origin = [[China]]
+
+|cpl           =  {{US$|70 million<ref>{{cite web | url=http://www.gao.gov/products/GAO-17-609 | title=Surplus Missile Motors: Sale Price Drives Potential Effects on DOD and Commercial Launch Providers |date=16 August 2017 |publisher=[[Government Accountability Office]]}}</ref>}}
+|status        =  Retired
+|sites         =  [[Xichang Launch Area 2|LA-2]] & [[Xichang Launch Area 3|LA-3]], [[Xichang Satellite Launch Center|XSLC]]
+|height        =  {{convert|52.52|m|ft}}<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/cz.htm |title=CZ-3A |first=Mark |last=Wade |publisher=[[Encyclopedia Astronautica]] |access-date=25 May 2010 |url-status=dead |archive-url=https://web.archive.org/web/20090611001414/http://www.astronautix.com/lvs/cz.htm |archive-date=11 June 2009}}</ref>
+|diameter      =  {{convert|3.35|m|ft}}<ref name="EA" />
+|mass          =  {{convert|241000|kg|lb}}<ref name="EA" />
+|stages        =  3
+|launches      =  27<ref name="CGWIC" />
+|success       =  27<ref name="CGWIC" />
+|failed        =
+|first         =  8 February 1994<ref name="CGWIC" />
+|capacities    =
+{{Infobox Rocket/Payload
+|location=[[Low Earth orbit|LEO]]
+|kilos    =  {{convert|8500|kg|lb}}<ref name="CGWIC_User_Manual">{{cite web|url=http://www.cgwic.com/LaunchServices/Download/manual/LM-3A%20Series%20Launch%20Vehicles%20User%27s%20Manual%20Issue%202011.pdf|title=LM-3A Series Launch Vehicle User's Manual - Issue 2011|publisher=China Great Wall Industries Corporation|access-date=9 August 2015|archive-date=20 December 2016|archive-url=https://web.archive.org/web/20161220124025/http://www.cgwic.com/LaunchServices/Download/manual/LM-3A%20Series%20Launch%20Vehicles%20User%27s%20Manual%20Issue%202011.pdf|url-status=dead}}</ref><ref name="GSP">{{cite web|url=http://space.skyrocket.de/doc_lau_det/cz-3a.htm|title=CZ-3A (Chang Zheng-3A)|first=Gunter |last=Krebs|publisher=Gunter's Space Page|access-date=27 April 2008}}</ref>
+}}
+{{Infobox Rocket/Payload
+|location=[[Geosynchronous transfer orbit|GTO]]
+|kilos    =  {{convert|2600|kg|lb}}<ref name="CGWIC">{{cite web|url=http://www.cgwic.com/LaunchServices/LaunchVehicle/LM3A.html|title=LM-3A|publisher=China Great Wall Industry Corporation|access-date=25 May 2010|archive-date=21 April 2012|archive-url=https://web.archive.org/web/20120421104208/http://www.cgwic.com/LaunchServices/LaunchVehicle/LM3A.html|url-status=dead}}</ref><ref name="CGWIC_User_Manual"/>
+}}
+{{Infobox Rocket/Payload
+|location=[[Heliocentric orbit|HCO]]
+|kilos    =  {{convert|1600|kg|lb}}<ref name="CGWIC_User_Manual"/><ref name="GSP" />
+}}
+|family     =  [[Long March rocket|Long March]]
+|derivatives=  [[Long March 3B]]<br />[[Long March 3C]]
+|stagedata= {{Infobox rocket/Stage
+  |type = stage
+  |stageno = First
+  |name =
+  |length     =  23.272 m
+  |diameter   =  3.35 m
+  |empty      =
+  |gross      =
+  |propmass   =  {{convert|171800|kg|abbr=on}}
+  |engines = 4 [[YF-20|YF-21C]]
+  |thrust = {{convert|2961.6|kN|abbr=on}}
+  |alt-thrust =
+  |burntime = 148 s
+  |SI =  {{convert|2556.5|m/s|isp|abbr=on}}
+  |fuel = [[N2O4|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+  }}
+  {{Infobox rocket/Stage
+  |type = stage
+  |stageno = Second
+  |name =
+  |length     =  11.276 m
+  |diameter   =  3.35 m
+  |empty      =
+  |gross      =
+  |propmass   =  {{convert|32600|kg|abbr=on}}
+  |engines = 1 [[YF-20|YF-24E]]<br>(1 x YF-22E (Main))<br>(4 x YF-23C (Vernier))
+  |thrust = {{convert|742|kN|abbr=on}} (Main)<br>{{convert|47.1|kN|abbr=on}} (Vernier)
+  |alt-thrust =
+  |burntime = 115 s
+  |SI = {{convert|2922.57|m/s|isp|abbr=on}} (Main)<br>{{convert|2910.5|m/s|isp|abbr=on}} (Vernier)
+  |fuel = [[N2O4|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+  }}
+{{Infobox rocket/Stage
+  |type = stage
+  |stageno = Third
+  |name =
+  |length     =  12.375 m
+  |diameter   =  3.0 m
+  |empty      =
+  |gross      =
+  |propmass   =  {{convert|18200|kg|abbr=on}}
+  |engines = 2 [[YF-75]]<ref name="Long_March_3_Series">{{cite web|url=http://spaceflight101.com/spacerockets/long-march-3ce/|title=Long March 3C/E - Rockets|publisher=Spaceflight101.com|access-date=25 November 2016}}</ref>
+  |thrust = {{convert|167.17|kN|abbr=on}}
+  |alt-thrust =
+  |burntime = 475 s
+  |SI = {{convert|4295|m/s|isp|abbr=on}}
+  |fuel = [[LH2|LH<sub>2</sub>]] / [[LOX]]
+  }}
+|last=9 July 2018}}
+
+The '''Long March 3A''' ({{zh|长征三号甲火箭}}), also known as the '''Chang Zheng 3A''', '''CZ-3A''' and '''LM-3A''', is a [[China|Chinese]] orbital [[carrier rocket]], part of the [[Long March (rocket family)|Long March family]]<ref name=Kumar/> of [[Expendable launch system|expendable rockets]]. A three-stage rocket, it was usually used to place [[communications satellite]]s and [[Beidou navigation system|Beidou]] [[navigation satellite]]s into [[geosynchronous transfer orbit]]. It was manufactured by the [[Great Wall Industry Corporation]].<ref name=Greenberg>{{cite book |url=https://www.google.ca/books/edition/Space_Economics/NZzIQ99oLtsC?hl=en&gbpv=1&dq=%22Long+March+3A%27&pg=PA268&printsec=frontcover |title=Space Economics |editor1-first=Joel S. |editor1-last=Greenberg |editor2-first=Henry R. |editor2-last=Hertzfeld |page=268 |publisher=[[American Institute of Aeronautics and Astronautics]] |year=1992 |location=Washington, DC |issn=0079-6050 |accessdate=14 July 2025}}</ref>
+
+==History and specifications==
+The Long March 3A is the first variant of the [[Long March 3]].<ref name=Harvey>{{cite book |url=https://www.google.ca/books/edition/China_s_Space_Program_From_Conception_to/XaqK7LOVsc0C?hl=en&gbpv=1&dq=%22Long+March+3A%22&pg=PA222&printsec=frontcover |title=China's Space Program &mdash; From Conception to Manned Spaceflight |first=Brian |last=Harvey |author-link=Brian Harvey (author) |publisher=Springer Praxis |year=2004 |pages=221-222 |isbn=1-85233-566-1 |accessdate=14 July 2025}}</ref> The first stage was lengthened from {{convert|20.219|m}} to {{convert|23.075|m}}, and the third stage was enlarged and redesigned to accommodate two [[YF-75]] rocket engines, whereas its predecessor had a single [[YF-73]]; this gave it the capability to lift {{convert|2.3|tonne}} into geosynchronous orbit, compared to the Long March 3's {{convert|1.4|tonne}}.<ref name=Harvey/> A new computer system was also installed.<ref name=Harvey/> 
+
+The first and second stages used [[hypergolic propellant]]s ([[unsymmetrical dimethylhydrazine]] and [[nitrogen tetroxide]]), while the third used [[cryogenic fuel]] ([[liquid hydrogen]] and [[liquid oxygen]]).<ref name=Kumar>{{cite book |url=https://www.google.ca/books/edition/India_China_Space_Capabilities/v3HOEAAAQBAJ?hl=en&gbpv=1&dq=%22Long+March+3A%27&pg=PT95&printsec=frontcover |title=India China Space Capability: A Comparison |first=Sanjay |last=Kumar |publisher=Vij Books India |date=8 May 2018 |isbn=978-9386457448 |accessdate=14 July 2025}}</ref> <!-- The fairing static envelope is {{convert|3|m}} in diameter.<ref name="CGWIC"/> !-->
+
+Its achievements include powering the first two [[BeiDou]] navigation satellites into orbit (Beidou 1A on 30 October 2000<ref>{{cite web |url=https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2000-069A |title=Beidou 1A |publisher=[[NASA]] |accessdate=14 July 2025}}</ref> and Beidou 1B on 20 December<ref>{{cite web |url=https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2000-082A |title=Beidou 1B |publisher=NASA |accessdate=14 July 2025}}</ref>), as well as China's first Moon probe, [[Chang'e 1]], into lunar orbit in 2007.<ref>{{cite web |url=https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2007-051A |title=Chang'e 1 |publisher=NASA |accessdate=14 July 2025}}</ref><ref>{{cite book |url=https://www.google.ca/books/edition/China_in_Space/hZBAAAAAQBAJ?hl=en&gbpv=1&dq=%22Long+March+3A%22&pg=PA89&printsec=frontcover |title=China in Space: The Great Leap Forward |first=Brian |last=Harvey |page=89 |publisher=Springer Praxis |isbn=978-1-4614-5042-9 |accessdate=14 July 2025}}</ref>
+
+It formed the basis of the [[Long March 3B]], which by adding four strap-on booster rockets increased the lifting capacity to {{convert|4.8|tonne}}.<ref name=Harvey/>
+
+==Launch statistics==
+{{#invoke:Chart | bar chart
+| height = 300
+| width = 800
+| stack = 1
+| group 1 =  0: 0: 0: 0: 0: 0:   0: 0: 0: 0: 0:   0: 0: 0: 0: 0:   0: 0: 0: 0: 0:   0: 0: 0: 0
+| group 2 =  0: 0: 0: 0: 0: 0:   0: 0: 0: 0: 0:   0: 0: 0: 0: 0:   0: 0: 0: 0: 0:   0: 0: 0: 0
+| group 3 =  2: 0: 0: 1: 0: 0:   3: 0: 0: 2: 1:   0: 2: 4: 1: 0:   3: 3: 1: 0: 1:   0: 1: 0: 2
+| group 4 =  0: 0: 0: 0: 0: 0:   0: 0: 0: 0: 0:   0: 0: 0: 0: 0:   0: 0: 0: 0: 0:   0: 0: 0: 0
+
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 1994 :::::: 2000 ::::: 2005 ::::: 2010 ::::: 2015 ::: 2018
+}}
+
+==Launches==
+[[File:Chang zheng 3a launch.png|thumb|Long March 3A launch]]
+Long March 3A rockets were launched from Launch Areas 2 and 3 at the [[Xichang Satellite Launch Center]] (XSLC).<ref name=Greenberg/>
+
+{| class="wikitable"
+! Flight number
+! Serial number
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Result
+|-
+|1
+|Y1
+|8 February 1994<br />08:34
+|[[Xichang Launch Area 2|LA-2]], [[Xichang Satellite Launch Center|XSLC]]
+|[[Shijian|Shijian 4]]
+|[[Highly elliptical orbit|HEO]]
+|{{Success}}
+|-
+|2
+|Y2
+|29 November 1994<br />17:02
+|LA-2, XSLC
+|[[Dong Fang Hong 3]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|3
+|Y3
+|11 May 1997<br />16:17
+|LA-2, XSLC
+|[[ChinaSat 6]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|4
+|Y4
+|25 January 2000<br />16:45
+|LA-2, XSLC
+|[[ChinaSat 22]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|5
+|Y5
+|30 October 2000<br />16:02
+|LA-2, XSLC
+|[[BeiDou Navigation Satellite System|Beidou-1A]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|6
+|Y6
+|20 December 2000<br />16:20
+|LA-2, XSLC
+|[[BeiDou Navigation Satellite System|Beidou-1B]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|7
+|Y7
+|24 May 2003<br />16:34
+|LA-2, XSLC
+|[[BeiDou Navigation Satellite System|Beidou-1C]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|8
+|Y8
+|14 November 2003<br />16:01
+|LA-2, XSLC
+|[[ChinaSat 20]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|9
+|Y9
+|19 October 2004<br />01:20
+|LA-2, XSLC
+|[[Fengyun|Fengyun 2C]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|10
+|Y10
+|12 September 2006<br />16:02
+|LA-2, XSLC
+|[[ChinaSat 22A]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|11
+|Y11
+|8 December 2006<br />00:53
+|LA-2, XSLC
+|[[Fengyun 2-05|Fengyun 2D]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|12
+|Y12
+|2 February 2007<br />16:28
+|LA-2, XSLC
+|[[BeiDou Navigation Satellite System|Beidou-1D]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|13
+|Y13
+|13 April 2007<br />20:11
+|[[Xichang Launch Area 3|LA-3]], XSLC
+|[[BeiDou Navigation Satellite System|Compass-M1]]
+|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|-
+|14
+|Y15
+|31 May 2007<br />16:08
+|LA-3, XSLC
+|[[SinoSat 3]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|15
+|Y14
+|24 October 2007<br />10:05
+|LA-3, XSLC
+|[[Chang'e 1]]
+|[[Lunar transfer orbit|LTO]]
+|{{Success}}
+|-
+|16
+|Y20
+|23 December 2008<br />00:54
+|LA-3, XSLC
+|[[Fengyun|Fengyun 2E]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|17
+|Y16
+|31 July 2010<br />21:30
+|LA-3, XSLC
+|[[BeiDou Navigation Satellite System|Compass-IGSO1]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|18
+|Y21
+|24 November 2010<br />16:09
+|LA-3, XSLC
+|[[ChinaSat 20A]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|19
+|Y18
+|17 December 2010<br />20:20
+|LA-3, XSLC
+|[[BeiDou Navigation Satellite System|Compass-IGSO2]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|20
+|Y19
+|9 April 2011<br />20:47
+|LA-3, XSLC
+|[[BeiDou Navigation Satellite System|Compass-IGSO3]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|21
+|Y17
+|26 July 2011<br />21:44
+|LA-3, XSLC
+|[[BeiDou Navigation Satellite System|Compass-IGSO4]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|22
+|Y23
+|1 December 2011<br />21:07
+|LA-3, XSLC
+|[[BeiDou Navigation Satellite System|Compass-IGSO5]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|23
+|Y22
+|13 January 2012<br />00:56
+|LA-3, XSLC
+|[[Fengyun 2-07|Fengyun 2F]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|24
+|Y24
+|31 December 2014<br />01:02
+|LA-2, XSLC
+|[[Fengyun|Fengyun 2G]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|25
+|Y26
+|29 March 2016<br />20:11
+|LA-2, XSLC
+|[[BeiDou Navigation Satellite System|Compass-IGSO6]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|26
+|Y25
+|5 June 2018<br />13:07
+|LA-2, XSLC
+|[[Fengyun|Fengyun 2H]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|27
+|Y27
+|9 July 2018<br />20:58
+|LA-2, XSLC
+|[[BeiDou Navigation Satellite System|Compass-IGSO7]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|}
+
+==See also==
+* [[List of Long March launches]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://www.scribd.com/document/16983027/China-s-Long-March-3A-Launch-Vehicle-Users-Manual LM-3A User's Manual] (downloadable)
+
+{{Portal|Spaceflight|China}}
+{{Long March rockets}}
+{{Expendable launch systems}}
+{{CLEP}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Vehicles introduced in 1994]]

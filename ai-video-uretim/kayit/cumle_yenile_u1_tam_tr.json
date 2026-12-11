@@ -1,0 +1,41 @@
+{
+ "kimlik": "u1_tam_tr",
+ "duvar_sn": 368.1,
+ "hedefler": [
+  {
+   "bolum": "fren",
+   "i": 10,
+   "ref": "Sığ deniz tabanlarına sürtünen gelgit akıntıları, Dünya'nın dönüş enerjisini yavaş yavaş ısıya dönüştürür.",
+   "metin": "Sığ deniz tabanlarına sürtünen gel git akıntıları, Dünya'nın dönüş enerjisini yavaş yavaş ısıya dönüştürür.",
+   "dosya": "out/u1_tam_tr/fren_10.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Sığ deniz tabanlarımı sürtünen gel, git akıntıları dünyanın dönüş enerjisini yavaş yavaş ısıya dönüştürür.",
+     "puan": 0.0,
+     "cer": 0.022
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Sığ deniz tabanlarına sürtünen gelgit akıntıları dünyanın dönüş enerjisini yavaş yavaş ısıya dönüştürür.",
+     "puan": 0.0,
+     "cer": 0.0
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Kıs 'ı deniz tabanlarına sürtünen gel, git akıntıları, dünyanın dönüş enerjisini yavaş yavaş ısıya dönüştürür.",
+     "puan": 0.14285714285714285,
+     "cer": 0.033
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Sığ deniz tabanlarına sürtünen gelgi takıntıları dünyanın dönüş enerjisini yavaş yavaş ısıya dönüştürür.",
+     "puan": 0.0,
+     "cer": 0.0
+    }
+   ],
+   "secilen": 1
+  }
+ ],
+ "not": "secim ham CER esitlik ayirici ile yeniden yapildi (tohum 0 'tabanlarimi' hatasi)"
+}

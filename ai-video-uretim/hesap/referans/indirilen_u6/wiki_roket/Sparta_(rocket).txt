@@ -1,0 +1,162 @@
+{{Short description|Joint rocket program for anti-missile research and first Australian orbital satellite}}
+{{Infobox Rocket
+|image   =  [[File:Drawing of Sparta rocket.svg|upright=0.5]]
+|caption =   
+|name           =  Sparta
+|function       =  Sounding rocket<br/>Launch system
+|manufacturer   =  [[Army Ballistic Missile Agency|ABMA]]/[[Chrysler]]
+|country-origin =  United States
+|height       =  {{convert|21.8|m|sp=us}}
+|diameter     =  {{convert|1.78|m|sp=us}}
+|mass         =  {{convert|30000|kg}}
+|stages       =  3
+|capacities =  
+  {{Infobox Rocket/Payload
+  |location =  [[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|45|kg}}
+  }}
+|family      =  [[Redstone (rocket family)|Redstone]]
+|comparable  =  [[Jupiter-C]]<br/>[[Juno I]]
+|status   =  Retired
+|sites    =  [[Woomera Test Range]] [[Woomera Launch Area 8|LA-8]]
+|launches =  10
+|success  =  9
+|fail     =  1
+|first    =  November 28, 1966 
+|last     =  November 29, 1967
+|payloads =  Sparta re-entry vehicles, [[WRESAT]]
+|stagedata    =  
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  First
+  |name       =  [[PGM-11 Redstone|Redstone]]
+  |engines    =  1 [[A-7 (rocket engine)|A-7]]
+  |thrust     =  {{convert|416|kN|lbf}}
+  |SI         =  265 sec
+  |burntime   =  155 seconds
+  |fuel       =  [[LOX]]/[[Ethanol]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  Second
+  |name       =  [[Antares-2]]
+  |engines    =  1 [[X-259]]
+  |thrust     =  {{convert|93|kN|lbf}}
+  |SI         =  293 sec
+  |burntime   =  36 seconds
+  |fuel       =  [[Solid-fuel rocket|Solid]]
+  }}
+  {{Infobox Rocket/Stage
+  |type       =  stage
+  |stageno    =  Third
+  |name       =  [[BE-3 (solid motor)|BE-3 Alcyone]]
+  |engines    =  1 solid
+  |thrust     =  {{convert|34|kN|lbf}}
+  |burntime   =  9 seconds
+  |fuel       =  [[Solid-fuel rocket|Solid]]
+  }}
+}}
+
+The '''Sparta''' (or '''Redstone-Sparta''', both from the acronym ‘Special Anti-missile Research Tests, Australia’) was a three-stage orbital rocket launched between 1966 and 1967 from Launch Area 8 (LA-8) at the [[Woomera Test Range]] in [[Woomera, South Australia]]. Australia's first satellite, [[WRESAT]], was launched into a polar orbit by the final Sparta rocket on November 29, 1967.<ref>{{cite web |last=Wade |first=Mark |title=Redstone |url=http://astronautix.com/r/redstone.html |archive-url=https://web.archive.org/web/20240207065553/http://www.astronautix.com/r/redstone.html |archive-date=2024-02-07 |access-date= |website=Encyclopedia Astronautica |publisher= |url-status=live }}</ref><ref name=":0">{{Cite web |last=Wade |first=Mark |title=SPARTA |url=http://www.astronautix.com/s/sparta.html |access-date=2023-10-16 |website=Encyclopedia Astronautica |archive-date=2022-11-09 |archive-url=https://web.archive.org/web/20221109060720/http://www.astronautix.com/s/sparta.html |url-status=live }}</ref><ref name=":1">{{Cite web |last=Krebs |first=Gunter D. |title=Redstone with solid fuel upper stage |url=https://space.skyrocket.de/doc_lau/redstone_sd.htm |access-date=2023-10-21 |website=Gunter's Space Page |language=en |archive-date=2023-12-09 |archive-url=https://web.archive.org/web/20231209140340/https://space.skyrocket.de/doc_lau/redstone_sd.htm |url-status=live }}</ref><ref>{{Cite web |last=Krebs |first=Gunter |title=Spacecraft Acronyms |url=https://space.skyrocket.de/doc/acronyms.htm |access-date=11 May 2026 |website=Gunter's Space Web}}</ref>
+
+Ten Sparta rockets were developed, one of which was placed in reserve. The first nine launched as part of the joint United States&ndash;United Kingdom&ndash;Australian research program, known as Project SPARTA, aimed at better understanding re-entry phenomena from various model warheads, made as a follow-up to previous similar joint projects.<ref name="DEM">{{Cite web |last=LePage |first=Andrew |title=Australia's First Satellite & The Last Redstone |url=https://www.drewexmachina.com/2017/11/29/australias-first-satellite-the-last-redstone/ |access-date=11 May 2026 |website=Drew Ex Machina}}</ref> 
+
+Sparta used modified surplus American [[Redstone (rocket)|Redstone]] rockets as its first stage, a [[Thiokol]] [[Antares 2]] from the [[Scout (rocket family)|Scout]] rocket as its second stage, and a [[BE-3 (solid motor)|BE-3 Alcyone]] [[Solid-propellant rocket|solid-propellant]] engine as its third stage. Both of these upper stages were [[spin-stabilization|spin-stabilised]] during launch to approximately 150 rpm prior to first stage separation.<ref name=":0" /><ref name=":1" /><ref>{{Cite web |title=Antares 2 |url=http://www.astronautix.com/a/antares2.html |access-date=2025-01-14 |website=www.astronautix.com}}</ref>
+In 1990, the first stage of the Sparta rocket that had launched WRESAT was recovered from the [[Simpson Desert]] after being found by explorer [[Dick Smith (entrepreneur)|Dick Smith]] the previous year.<ref>{{Cite news |last=Dougherty |first=Kerrie |title=Retrieving Woomera's heritage: recovering lost examples of the material culture of Australian space activities |volume=6 |pages=80 |work=Artefacts: Studies in the History of Science and Technology |url=https://www.artefactsconsortium.org/Publications/PDFfiles/Vol6Space/6.04.Space-Dougherty,Woomera75ppiWEBF.pdf |access-date=2024-04-24 |archive-date=2023-10-11 |archive-url=https://web.archive.org/web/20231011025449/https://www.artefactsconsortium.org/Publications/PDFfiles/Vol6Space/6.04.Space-Dougherty,Woomera75ppiWEBF.pdf |url-status=dead }}</ref>{{rp|76–80}}{{clear left}}
+
+== Launches ==
+The re-entry profiles of the SPARTA test vehicles would be closely monitored and examined from ground-based systems to aid in the development of anti-missile counter-weapon systems. For these launches, the BE-3 third stage was used to achieve higher descent speeds of around {{convert|6|km/s|mph|sp=us}}.<ref name="DEM" /> 
+
+Early into the Sparta program, the idea of using the final launch vehicle for sending a scientific payload into orbit was proposed, leading to the planning, creation, and launching of WRESAT.<ref>{{cite web |last=LePage |first=Andrew J. |date=May 2, 2011 |title=Old Reliable: The story of the Redstone |url=https://www.thespacereview.com/article/1836/1 |access-date=February 7, 2023 |website=spacereview.com |archive-date=June 2, 2023 |archive-url=https://web.archive.org/web/20230602011346/https://www.thespacereview.com/article/1836/1 |url-status=live }}</ref><ref name=":0" /><ref name=":1" /> 
+
+Re-entry payloads launched by the Redstone Sparta were simply referred to as Sparta 1 through 9. The first launch was a failure and was destroyed by range safety, while the rest were successful.<ref name=":1" />
+{| class="wikitable sortable"
+|+Sparta launches<ref name=":0" /><ref name=":1" />
+!Date
+!Mission Description
+!Nation
+!Agency
+!Apogee (km)
+|-
+|November 28, 1966
+|Sparta SV-1 (re-entry vehicle)
+|[[United States|US]]
+|[[United States Army|US Army]]
+|90
+|-
+|December 13, 1966
+|Sparta SV-2 (re-entry vehicle)
+|US
+|US Army
+|90
+|-
+|April 20, 1967
+|Sparta SV-3 (re-entry vehicle)
+|US
+|US Army
+|90
+|-
+|July 4, 1967
+|Sparta SV-4 (re-entry vehicle)
+|US
+|US Army
+|90
+|-
+|July 24, 1967
+|Sparta SV-5 (re-entry vehicle)
+|US
+|US Army
+|90
+|-
+|August 17, 1967
+|Sparta SV-6 (re-entry vehicle)
+|US
+|US Army
+|90
+|-
+|September 15, 1967
+|Sparta SV-7 (re-entry vehicle)
+|US
+|US Army
+|91
+|-
+|October 11, 1967
+|Sparta SV-8 (re-entry vehicle)
+|US
+|US Army
+|137
+|-
+|October 31, 1967
+|Sparta SV-9 (re-entry vehicle)
+|US
+|US Army
+|111
+|-
+|November 29, 1967
+|[[WRESAT]] (satellite)
+|[[Australia]]
+|[[Defence Science and Technology Group|WRE]]
+|1252
+|}{{clear left}}
+
+== Gallery ==
+<gallery>
+File:Redstone Sparta.jpg|Redstone-Sparta at [[RAAF Woomera Range Complex|Woomera]] LA8
+File:Redstone Sparta CC-2029 3.jpg|Preparation for launch of Redstone-Sparta CC-2029 at [[RAAF Woomera Range Complex|Woomera]] LA8
+File:Redstone Sparta CC-2029 1.jpg|Preparation for launch of Redstone-Sparta CC-2029 at [[RAAF Woomera Range Complex|Woomera]] LA8
+File:Redstone Sparta CC-2029 4.jpg|Launch of Redstone-Sparta CC-2029 with [[WRESAT]] satellite (November 29, 1967)
+File:Redstone Sparta CC-2029 2.jpg|Launch of Redstone-Sparta CC-2029 with [[WRESAT]] satellite (November 29, 1967)
+</gallery>
+
+== On display ==
+Sparta first stage remains are displayed at the Woomera Rocket Park, [[Woomera, South Australia]]).<ref>{{cite web |last=Dougherty |first=Kerrie |title=Retrieving Woomera's heritage: recovering lost examples of the material culture of Australian space activities |url=https://www.artefactsconsortium.org/Publications/PDFfiles/Vol6Space/6.04.Space-Dougherty%2CWoomera75ppiWEBF.pdf |url-status=dead |archive-url=https://web.archive.org/web/20231011025449/https://www.artefactsconsortium.org/Publications/PDFfiles/Vol6Space/6.04.Space-Dougherty,Woomera75ppiWEBF.pdf |archive-date=2023-10-11 |access-date=2024-09-07 |pages=80-84}}</ref>
+
+==References==
+{{reflist}}{{Redstone (rocket family)}}{{expendable launch systems}}
+
+[[Category:Space launch vehicles of the United States]]
+[[Category:Sounding rockets of the United States]]
+[[Category:Space program of Australia]]
+[[Category:Redstone (rocket family)]]
+
+{{rocket-stub}}

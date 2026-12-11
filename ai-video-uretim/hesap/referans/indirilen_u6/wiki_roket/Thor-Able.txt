@@ -1,0 +1,108 @@
+{{Short description|1958-1960 US space rocket system}}
+{{Use American English|date=August 2026}}
+{{Infobox Rocket
+|image = LC-26B Thor-Able.jpg
+|caption = Thor-Able on display at the [[Air Force Space & Missile Museum]]
+|function = [[Expendable launch system]]
+|manufacturer = [[Douglas Aircraft Company|Douglas]]/[[Aerojet]]
+|country-origin = United States
+|family= [[Thor (rocket family)|Thor]]
+|derivatives = [[Thor-Ablestar]]<br>[[Delta (rocket family)|Delta]]
+|comparable = [[Luna (rocket)|Luna]]
+|launches = 9 suborbital<br>7 orbital
+|success = 7 suborbital<br>3 orbital
+|fail = 2 suborbital<br>4 orbital
+|first = 24 April 1958
+|last = 1 April 1960
+|sites = [[Cape Canaveral Air Force Station Space Launch Complex 17|LC-17A]], [[Cape Canaveral Air Force Station|Canaveral]]
+|payloads = [[Pioneer program|Pioneer]]<br>[[Transit (satellite)|Transit]]<br>[[Television Infrared Observation Satellite|Tiros]]
+|height = {{convert|26.9|m}} – {{convert|27.8|m}}
+|diameter = {{convert|2.44|m}}
+|mass = {{convert|51608|kg}}
+|stages = 2–3
+|capacities =
+{{Infobox Rocket/Payload
+|location =  640km [[Low Earth orbit|LEO]]
+|kilos    =  {{convert|120|kg}}
+}}
+|stagedata    = 
+{{Infobox Rocket/Stage
+|type       =  stage
+|stageno    =  First
+|name       =  [[PGM-17 Thor|Thor]]
+|engines    =  1 [[LR79-7]]
+|thrust     =  {{convert|758.71|kN|lbf}}
+|SI         =  {{convert|282|isp}}
+|burntime   =  165 seconds
+|fuel       =  [[RP-1]]/[[Liquid oxygen|LOX]]
+}} 
+{{Infobox Rocket/Stage
+|type       =  stage
+|stageno    =  Second
+|name       =  [[Able (rocket stage)|Able]]
+|engines    =  1 [[AJ10-101]]
+|thrust     =  {{convert|34.69|kN|lbf}}
+|SI         =  {{convert|270|isp}}
+|burntime   =  115 seconds
+|fuel       =  [[Nitric acid|HNO<sub>3</sub>]]/[[Unsymmetrical dimethylhydrazine|UDMH]]
+}}
+{{Infobox Rocket/Stage
+|type       =  stage
+|stageno    =  Third
+|diff       =  optional
+|name       =  [[Altair (rocket stage)|Altair]]
+|engines    =  1 [[X-248]]
+|thrust     =  {{convert|12.45|kN|lbf}}
+|SI         =  {{convert|256|isp}}
+|burntime   =  38 seconds
+|fuel       =  [[Solid-fuel rocket|Solid]]
+}}
+}}
+
+The '''Thor-Able''' was an American [[expendable launch system]] used for a series of [[Atmospheric reentry|re-entry vehicle]] tests and [[spacecraft]] launches between [[1958 in spaceflight|1958]] and [[1960 in spaceflight|1960]]. 
+
+It was a [[Two-stage-to-orbit|two-stage]] [[rocket]], consisting of a [[PGM-17 Thor|Thor]] [[Intermediate-range ballistic missile|IRBM]] as a first stage and a [[Vanguard (rocket)|Vanguard]]-derived [[Able (rocket stage)|Able]] second stage. For [[satellite]] or [[space probe]] launches, an [[Altair (rocket stage)|Altair]] [[solid rocket motor]] was added as a third stage. It was a member of the [[Thor (rocket family)|Thor family]] and an early predecessor of the [[Delta (rocket family)|Delta]].<ref>{{cite web|url=http://space.skyrocket.de/doc_lau/thor_able.htm|title=Thor Able|first=Gunter|last=Krebs|publisher=Gunter's Space Page|access-date=2008-11-10}}</ref><ref>{{cite web|url=http://www.astronautix.com/lvs/delta.htm|title=Delta|first=Mark|last=Wade|publisher=Encyclopedia Astronautica|access-date=2008-11-10|url-status=dead|archive-url=https://web.archive.org/web/20130817180906/http://astronautix.com/lvs/delta.htm|archive-date=2013-08-17}}</ref> 
+
+The [[Able (rocket stage)|Able]] upper stage name represents its place as the first in the series, from the [[Joint Army/Navy Phonetic Alphabet]].<ref>{{Cite book |last=Wells |first=Helen T. |url=https://ntrs.nasa.gov/citations/19770010038 |title=Origins of NASA Names |last2=Whiteley |first2=Susan H. |last3=Karegeannes |first3=Carrie E. |publisher=NASA Science and Technical Information Office |year=1976 |page=5 |id=NASA SP-4402 |name-list-style=amp}}</ref>
+
+The Thor-Able vehicle had a stronger airframe than the standard Thor IRBM and had the inertial guidance system replaced by a radio guidance package mounted on the Able stages.
+
+==Launches==
+Sixteen Thor-Able were launched, nine on [[Sub-orbital spaceflight|sub-orbital]] re-entry vehicle test flights, four on probe and three on [[Orbital spaceflight|orbital]] satellite launch attempts. Six of the launches resulted in failures, in which three of those were the result of the additional [[Altair (rocket stage)|Altair]] upper stage, added to the rocket to allow it to launch spacecraft beyond a sub-orbital trajectory. All sixteen launches occurred from [[Cape Canaveral Air Force Station]] [[Cape Canaveral Air Force Station Space Launch Complex 17|Launch Complex 17A]].<ref>{{cite web|url=http://www.spaceline.org/rocketsum/thor-able.html|title=Thor-Able Fact Sheet|work=Cape Canaveral Rocket and Missile Programs|first=Cliff|last=Lethbridge|publisher=Spaceline|access-date=2008-11-10|url-status=dead|archive-url=https://web.archive.org/web/20070613224628/http://www.spaceline.org/rocketsum/thor-able.html|archive-date=2007-06-13}}</ref>
+
+The rocket saw its first test on 23 April 1958 when '''Thor-Able 116''' was launched from LC-17A with a biological nose cone containing a mouse named MIA (Mouse In Able). At 19:10 EST, the Thor's engine ignited and drove the Able stage and its passenger into the sky. Two minutes and fifteen seconds after launch, at an altitude of 50 miles (80&nbsp;km), the Thor exploded and sent the hapless rodent into the Atlantic Ocean instead of space. The cause of the failure was traced to a turbopump bearing coming loose and resulting in pump shutdown and instant loss of thrust. With no attitude control, the Thor pitched down and its LOX tank ruptured from aerodynamic loads. On 9 July, '''Thor-Able 118''' lifted off for a second attempt with a mouse named MIA II. The booster, including the unproven Able stage, performed successfully and the biological nose cone was driven back into the atmosphere for a splashdown in the South Atlantic, but recovery crews failed to locate the capsule and it sank into the ocean. A third attempt was made on 23 July. The press refused to call the mouse by the name of MIA III, so she was instead christened "Wickie", after a local female news reporter who had covered the space program at Cape Canaveral. Unfortunately, Wickie was no luckier than her predecessors when recovery crews once again failed to locate the capsule after splashdown, but telemetry data confirmed the mouse's survival from liftoff through reentry and proved comprehensively that living organisms could survive space travel. 
+
+Attention now turned to '''Thor-Able 127''' and [[Pioneer 0]], the world's first [[lunar probe]]. This flight took place on 17 August, but ended embarrassingly when the Thor exploded 77 seconds into the launch due to another turbopump malfunction. After an Atlas missile test a month later also failed due to the turbopumps, the Air Force Ballistic Missile Division quickly replaced the pumps in all of their missiles and this problem did not repeat itself again.
+
+On 10 October, [[Pioneer 1]] was launched on '''Thor-Able 130'''. The second stage shut down too early and the probe did not have sufficient velocity to escape Earth's gravity. It re-entered the atmosphere and burned up 43 hours after launch.
+
+[[Pioneer 2]] was launched on 8 November ('''Thor-Able 129''') and reentered the atmosphere less than an hour after launch when the third stage failed to ignite.
+
+The next six Thor-Able flights were suborbital tests for the Air Force (23 January, 28 February, 21 March, 8 April, 20 May, and 11 June 1959). All of these were successful except the first one, which failed to stage due to an electrical problem and fell into the Atlantic Ocean.
+
+On 7 August, [[Explorer 6]] (a scientific satellite) was launched on '''Thor-Able 134''' and successfully orbited.
+
+On 17 September, [[Transit 1A]] on '''Thor-Able 136''' failed to orbit due to the third stage again failing to ignite.
+
+On 3 November, [[Pioneer 5]] was successfully launched on '''Thor-Able 219'''. Intended originally as a Venus probe, technical delays caused it to be launched after the 1959 Venus window had closed so that it was instead sent into a [[heliocentric orbit]].
+
+The final Thor-Able launch was '''Thor-Able 148''', orbiting [[Tiros-1]] on 1 April 1960.
+
+{{transcluded section|source=List of Thor-Able launches}}
+{{#section-h:List of Thor-Able launches|Launch history}}
+
+==See also==
+*[[List of Thor and Delta launches]] (includes Thor-Able)
+*[[Thor (rocket family)]]
+
+==References==
+{{reflist}}
+
+== External links ==
+* [http://www.sdfo.org/stl/ Space Technology Laboratories Documents Archive]
+
+{{Expendable launch systems}}
+{{US launch systems}}
+{{Thor and Delta rockets}}
+
+[[Category:Thor (rocket family)]]

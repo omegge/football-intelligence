@@ -1,0 +1,151 @@
+{{Short description|American medium expendable launch vehicle}}
+{{Use American English|date=May 2021}}
+{{Use dmy dates|date=May 2021}}
+{{Infobox rocket
+| name           = Atlas III
+| image          = Atlas_III_Centaur.jpg
+| caption        = The maiden flight of the Atlas III
+
+| function       = Medium expendable [[launch vehicle]]
+| manufacturer   = [[Lockheed Martin]]
+| country-origin = United States
+| height         = {{cvt|52.8|m}}
+| diameter       = {{cvt|3.05|m}}
+| mass           = {{cvt|214338|kg}}
+| stages         = 2
+
+| capacities     =  
+  {{Infobox rocket/payload
+  | location     = [[Low Earth orbit]]
+  | altitude     = 185&nbsp;km
+  | inclination  = 28.5°
+  | kilos        = '''IIIA:''' {{cvt|8686|kg}}<br />'''IIIB:''' {{cvt|10759|kg}}<ref name="ppg" />
+  }}
+  {{Infobox rocket/payload
+  | location     = [[Geostationary transfer orbit]]
+  | kilos        = '''IIIA:''' {{cvt|4060|kg}}<br />'''IIIB:''' {{cvt|4500|kg}}<ref name="ppg" />
+  }}
+{{Infobox rocket/payload
+  | location     = [[Polar orbit]]
+  | altitude     = 185&nbsp;km
+  | inclination  = 90°
+  | kilos        = '''IIIA:''' {{cvt|7162|kg}}<br />'''IIIB:''' {{cvt|9212|kg}}<ref name="ppg" />
+  }}
+
+| family         = [[Atlas (rocket family)|Atlas]]
+| status         = Retired
+| sites          = {{idp|
+* [[Cape Canaveral Launch Complex 36|SLC-36B]], [[Cape Canaveral Space Force Station|Cape Canaveral]]
+* [[Vandenberg Space Launch Complex 3|SLC-3E]], [[Vandenberg Space Force Base|VSFB]] (never used)
+}}
+
+| launches       = 6 <br />('''IIIA:''' 2, '''IIIB:''' 4)
+| success        = 6 <br />('''IIIA:''' 2, '''IIIB:''' 4)<ref name="datasheet">{{Cite web |date=1 December 2005 |title=Atlas III Data Sheet |url=http://www.spacelaunchreport.com/atlas3.html |website=Space Launch Report |url-status=dead |archive-url=https://web.archive.org/web/20220321061511/https://www.spacelaunchreport.com/atlas3.html |archive-date=21 March 2022 |access-date=9 March 2024 }}</ref>
+| fail           = 
+| partial        = 
+| first          = '''IIIA:''' 24 May 2000<br />'''IIIB:''' 21 February 2002
+| last           = '''IIIA:''' 13 March 2004<br />'''IIIB:''' 3 February 2005
+
+| stagedata      = 
+ {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = First
+  | engines      = 1 [[RD-180]]
+  | thrust       = {{cvt|4148.7|kN}}
+  | total        = 
+  | SI           = {{cvt|311|isp}}
+  | burntime     = 132 seconds
+  | fuel         = [[RP-1]] / [[Liquid oxygen|LOX]]
+  }}
+
+ {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = Second
+  | diff         = Atlas IIIA/IIIB
+  | name         = [[Centaur (rocket stage)|Centaur]] (SEC)
+  | engines      = 1 [[RL10]]A
+  | thrust       = {{cvt|99.2|kN}}
+  | total        = 
+  | SI           = {{cvt|451|isp}}
+  | burntime     = 738 seconds
+  | fuel         = [[Liquid hydrogen|LH2]] / [[Liquid oxygen|LOX]]
+  }}
+
+ {{Infobox rocket/stage
+  | type         = stage
+  | stageno      = Second
+  | diff         = Atlas IIIB
+  | name         = [[Centaur (rocket stage)|Centaur]] (DEC)
+  | engines      = 2 [[RL10]]A
+  | thrust       = {{cvt|147|kN}}
+  | total        = 
+  | SI           = {{cvt|449|isp}}
+  | burntime     = 392 seconds
+  | fuel         = [[Liquid hydrogen|LH2]] / [[Liquid oxygen|LOX]]
+  }}
+}}
+
+The '''Atlas III''' (known as the '''Atlas II-AR''' (R for Russian) early in development<ref name="ils-19960117">{{Cite press release |date=17 January 1996 |location=Denver, Co. |title=Lockheed Martin Selects RD-180 to Power Atlas IIAR |url=http://www.ilslaunch.com/newsroom/news-releases/lockheed-martin-selects-rd-180-power-atlas-iiar |publisher=[[Lockheed Martin Space|Lockheed Martin Astronautics]] |url-status=dead |archive-url=https://web.archive.org/web/20130707130226/https://www.ilslaunch.com/newsroom/news-releases/lockheed-martin-selects-rd-180-power-atlas-iiar |archive-date=7 July 2013 |access-date=9 March 2013 |via=International Launch Services Inc. }}</ref>) was an American [[orbit]]al [[launch vehicle]], used in the years between 2000 and 2005.<ref name="atlasiii">{{cite web|url=http://www.astronautix.com/lvs/atlsiiia.htm|title=Atlas IIIA|publisher=Encyclopedia Astronautica|access-date=March 8, 2007|archive-url=https://web.archive.org/web/20130701134513/http://www.astronautix.com/lvs/atlsiiia.htm|archive-date=July 1, 2013|url-status=dead}}</ref> It was developed from the highly successful [[Atlas II]] rocket and shared many components.<ref name="ppg" /> It was the first member of the [[Atlas (rocket family)|Atlas family]] since the [[SM-65A Atlas|Atlas A]] to feature a "normal" staging method, compared to the previous Atlas family members, which were equipped with two jettisonable outboard engines on the first (booster) stage (with a single center engine serving as the sustainer). The Atlas III was developed further to create the [[Atlas V]].
+
+== Description ==
+The Atlas III was developed from the highly successful [[Atlas II|Atlas II rocket]] and consisted of two stages. The first stage was heavily modified from Atlas II, and the upper stage remained the [[Centaur (rocket stage)|Centaur]]. The Atlas&nbsp;III was produced in two versions. The baseline was the '''Atlas&nbsp;IIIA''', but the '''Atlas&nbsp;IIIB''', featuring a stretched twin-engine version of the Centaur upper stage, was also produced.<ref name="datasheet"/>
+
+=== First stage ===
+[[File:RD-180 test firing.jpg|thumb|upright=1.0|left|An RD-180 engine undergoes a test firing at NASA's [[Marshall Space Flight Center]] in November 1998.]]
+The first stage of Atlas III was derived from that of Atlas II. Its propellant tanks were {{convert|3|m|ft|abbr=on}} longer than those on Atlas&nbsp;II, making more propellant available to the engine and increasing the vehicle's performance. Over 183 tons of RP-1 and liquid oxygen propellants were stored inside the tanks. The storied "stage-and-a-half" system used on all Atlas rockets from [[Atlas&nbsp;B]] to Atlas&nbsp;II, where three engines are lit on the ground, and two of them are dropped away during flight, was replaced by a single Russian [[RD-180]] engine, boasting higher thrust and efficiency than previous engines. Unlike Atlas&nbsp;II and the later [[Atlas&nbsp;V]], there was no option for solid rocket motors to be added to the first stage. 12 retrorockets were mounted on the stage to aid in separating it from Centaur during flight.<ref name="ppg" />
+
+The first stage continued to make use of the balloon tank technology of previous Atlas rockets, where the stainless-steel tank walls were thin and had to remain pressurized in order to not collapse. The tanks were pressurized with helium gas, which was stored in 13 bottles throughout the stage.<ref name="ppg" />
+
+The first stage was unchanged between the Atlas IIIA and IIIB variants.
+
+The Atlas Roll Control Module, which contained several hydrazine thrusters and helped maintain roll stability on Atlas&nbsp;II, was removed on the Atlas&nbsp;III. The dual-chamber RD-180 was therefore responsible for [[gimballed thrust|gimballing]] to control the rocket's pitch, yaw, and roll during first-stage flight.<ref name="ppg" />
+
+=== Centaur second stage ===
+{{main|Centaur (rocket stage)}}
+The second stage of Atlas III was the Centaur. It was powered by one or two [[Pratt & Whitney]] (later [[Aerojet Rocketdyne]]) [[RL10]] engines, fueled by liquid hydrogen and liquid oxygen. Compared to the Atlas&nbsp;II, the added thrust and efficiency of the first stage of Atlas&nbsp;III allowed for one RL10 engine to be removed from Centaur, and Atlas&nbsp;III was the first Atlas to offer a single-engine Centaur. The engines of a dual-engine Centaur were mounted directly on the aft propellant tank bulkhead, whereas the engine on a single-engine Centaur was mounted on a specially made beam connected to those existing dual-engine mounts. The single-engine Centaur featured an RL10A-4-1 engine with a {{convert|51|cm|in|abbr=on}} extendible nozzle, which increased the engine's thrust by 1.4&nbsp;kN and specific impulse by 6.5 seconds.<ref name="ppg" />
+
+Centaur hosted the vehicle's avionics and flight computers and controlled the entire flight. The RL10 engine on the single-engine Centaur featured electromechanical gimballing, as opposed to the hydraulic gimballing on other variants.<ref name="ppg" />
+
+The tanks of Centaur were balloon tanks like the first stage, made from stainless steel. PVC foam insulation was installed on the outside of the tank walls to help limit propellant boiloff inside the tanks.<ref name="ppg" />
+
+Two variants of Centaur flew on Atlas III:
+* '''Centaur II''', which flew on Atlas IIIA, was only offered with one RL10 engine. This stage is nearly identical to the Centaur&nbsp;II of Atlas&nbsp;II, with the only major difference being only one engine attached.<ref name="ULACentaur" />
+* '''Centaur III''', aka '''Common Centaur''', which flew on Atlas&nbsp;IIIB, was available with one or two RL10 engines. Its tanks were {{cvt|1.68|m||abbr=}} longer than those of the Centaur II, offering a substantial increase in propellant capacity and increasing the stage's performance.<ref name="ppg">{{Cite web |date=December 1998 |title=Atlas Launch System Payload Planner's Guide |url=http://www-eng.lbl.gov/~lafever/SNAP/OldFiles/MiscFiles/atlas.pdf |publisher=[[Lockheed Martin]] |url-status=dead |archive-url=https://web.archive.org/web/20150421050205/https://www-eng.lbl.gov/~lafever/SNAP/OldFiles/MiscFiles/atlas.pdf |archive-date=21 April 2015 |access-date=12 July 2022 }}</ref> This stage would later fly on the [[Atlas&nbsp;V]].<ref name="ULACentaur">{{Cite conference |last1=Rudman |first1=Thomas J. |last2=Austad |first2=Kurt L. |date=December 2002 |location=Liege, Belgium |title=The Centaur Upper Stage Vehicle |url=https://www.ulalaunch.com/docs/default-source/upper-stages/the-centaur-upper-stage-vehicle.pdf |conference=4th International Conference on Launcher Technology - Space Launcher Liquid Propulsion |publisher=[[Lockheed Martin Space|Lockheed Martin Astronautics]] |url-status=live |archive-url=https://web.archive.org/web/20251113072237/https://www.ulalaunch.com/docs/default-source/upper-stages/the-centaur-upper-stage-vehicle.pdf |archive-date=13 November 2025 |access-date=16 July 2022 }}</ref>
+
+Flying a mission on an Atlas IIIB with a dual-engine Centaur provided a nearly 400&nbsp;kg boost in payload capability to geostationary transfer orbit compared to using a single-engine Centaur.<ref name="ppg" />
+
+An Extended Mission Kit (EMK) was available for Centaur. This kit included additional helium bottles, radiation shielding on the LOX tank and electronics, and thermal paint to maintain stable temperatures for electronics.<ref name="ppg" />
+
+=== Payload fairing ===
+Two aluminum fairing models (which previously flew on the [[Atlas&nbsp;II]]) were available for the Atlas&nbsp;III, both with a {{convert|4.2|m|ft|abbr=on}} diameter:<ref name="ppg" /><ref name="ULACentaur" />
+* '''Large''', with a height of {{convert|12.2|m|ft|abbr=on}} and a mass of {{convert|2,087|kg|lb|abbr=on}}
+* '''Extended''', with a height of {{convert|13.1|m|ft|abbr=on}} and a mass of {{convert|2,255|kg|lb|abbr=on}}
+
+Fairing selection had a small but noticeable impact on the performance of Atlas&nbsp;III. For example, when going to a {{convert|185|km|mi|abbr=on}} low Earth orbit, flying with the Extended payload fairing would reduce the payload capacity by around {{convert|45|kg|lb|abbr=on}} compared to flying with the Large payload fairing.<ref name="ppg" />
+
+Both fairing options were still flown on the [[Atlas V]] rocket until 2022.<ref name="nsf-20221109">{{Cite news |last=Gebhardt |first=Chris |date=9 November 2022 |title=Atlas rocket bids farewell to California as ULA readies for Vulcan |url=https://www.nasaspaceflight.com/2022/11/jpss-2-launch/ |work=[[NASASpaceFlight.com]] |url-status=live |archive-url=https://web.archive.org/web/20251208224902/https://www.nasaspaceflight.com/2022/11/jpss-2-launch/ |archive-date=8 December 2025 }}</ref> For the Atlas&nbsp;V, these fairings were part of the 400-series of that rocket, and a further extended option ("Extra Extended") was available.<ref name="ppg" /><ref name="ula-atlasv">{{Cite web |title=Atlas V |url=https://www.ulalaunch.com/rockets/atlas-v |publisher=[[United Launch Alliance]] |url-status=live |archive-url=https://web.archive.org/web/20251207224019/https://www.ulalaunch.com/rockets/atlas-v |archive-date=7 December 2025 }}</ref>
+
+== Launches ==
+The first flight of the Atlas III occurred on 24 May 2000, launching the [[Eutelsat 36A|Eutelsat W4]] [[communications satellite]] into a [[geosynchronous orbit]].<ref name="skyrocket-atlas3a">{{Cite web |editor-last=Krebs |editor-first=Gunter D. |title=Atlas-3A (Atlas-IIIA) |url=https://space.skyrocket.de/doc_lau_det/atlas-3a.htm |website=Gunter's Space Page |url-status=live |archive-url=https://web.archive.org/web/20250814045534/https://space.skyrocket.de/doc_lau_det/atlas-3a.htm |archive-date=14 August 2025 |access-date=6 June 2020 }}</ref> All Atlas III launches were made from [[Cape Canaveral Launch Complex 36|Space Launch Complex 36B]] at [[Cape Canaveral Space Force Station]] (CCSFS), which at that time was called Cape Canaveral Air Force Station (CCAFS). The Atlas III made its sixth and final flight on 3 February 2005, with a classified payload for the United States [[National Reconnaissance Office]].<ref name="sfn-20050203">{{Cite news |last=Ray |first=Justin |date=3 February 2015 |title=Last Atlas 3 rocket launches a pair of spy satellites |url=https://spaceflightnow.com/atlas/ac206/ |work=Spaceflight Now |url-status=live |archive-url=https://web.archive.org/web/20240523072231/https://spaceflightnow.com/atlas/ac206/ |archive-date=23 May 2024 |access-date=6 June 2020 }}</ref><ref name="nasa-20050210">{{Cite press release |last=Plain |first=Charlie |date=December 2025 |title=Out With a Bang! |url=https://www.nasa.gov/missions/solarsystem/slc_36.html |publisher=[[NASA]] |url-status=dead |archive-url=https://web.archive.org/web/20050214014154/https://www.nasa.gov/missions/solarsystem/slc_36.html |archive-date=14 February 2005 |access-date=6 June 2020 |website=nasa.gov }} {{PD-notice}}</ref> Although its career was short, Atlas III performed 6 successful missions with no failures.
+
+== Proposed derivatives ==
+The [[GX (rocket)|GX]] rocket, formerly under development by [[Galaxy Express Corporation]], was originally intended to use the boost stage of the Atlas III, provided by Lockheed-Martin, and a newly designed upper stage. It would have launched from the [[Tanegashima Space Center]], south of [[Kyūshū]], Japan. In December 2009, the Japanese government decided to cancel the GX project.<ref name="gx-scrapped">{{Cite press release |date=16 December 2009 |location=Tokyo |title=Japan scraps GX rocket development project |url=http://www.istockanalyst.com/article/viewiStockNews/articleid/3716870 |publisher=[[Kyodo News]] |url-status=dead |archive-url=https://web.archive.org/web/20140306095016/http://www.istockanalyst.com/article/viewiStockNews/articleid/3716870 |archive-date=6 March 2014 |access-date=16 December 2009 |via=iStockAnalyst }}</ref>
+
+The Atlas III first stage was considered as a Removable Propulsion Module (RPM) for the Starbooster concept.<ref name="starbooster">{{Cite tech report |last1=Davis |first1=Hubert P. |last2=Dula |first2=Arthur M. |last3=McLaughlin |first3=Don |last4=Frassanito |first4=John |last5=Andrews |first5=Jason |date=27 October 1999 |title=The StarBooster System - A Cargo Aircraft for Space |url=https://ntrs.nasa.gov/api/citations/19990113117/downloads/19990113117.pdf |publisher=Starcraft Booster, Inc. |hdl=2060/19990113117 |hdl-access=free |id=SBI-1999-001A |url-status=live |archive-url=https://web.archive.org/web/20251113055531/https://ntrs.nasa.gov/api/citations/19990113117/downloads/19990113117.pdf |archive-date=13 November 2025 }}</ref>
+
+== See also ==
+{{Portal|Spaceflight}}
+* [[Comparison of orbital launchers families]]
+* [[Atlas II]]
+* [[Atlas V]]
+
+== References ==
+{{reflist}}
+
+{{Atlas rockets}}
+{{Expendable launch systems}}
+{{RD-170 rocket engine family}}
+{{US launch systems}}
+
+[[Category:Atlas (rocket family)]]
+[[Category:Lockheed Martin space launch vehicles]]

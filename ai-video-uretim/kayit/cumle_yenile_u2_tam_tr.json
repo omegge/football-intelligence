@@ -1,0 +1,244 @@
+{
+ "kimlik": "u2_tam_tr",
+ "duvar_sn": 902.1,
+ "hedefler": [
+  {
+   "bolum": "duzlem",
+   "i": 3,
+   "ref": "Bu şişkinlik, eğik her yörüngeyi yavaş yavaş çevirir.",
+   "metin": "Bu şişkinlik, eğik her yörüngeyi yavaş yavaş çevirir.",
+   "dosya": "out/u2_tam_tr/duzlem_03.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Bu şişkinlik, eik her yörüngeyi yavaş yavaş çevirir.",
+     "puan": 0.0,
+     "cer": 0.0227
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Bu şişkinlik eik her yörüngeyi yavaş yavaş çevirir.",
+     "puan": 0.0,
+     "cer": 0.0227
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Bu şişkinlik eğik her yürüngeyi yavaş yavaş çevirir.",
+     "puan": 0.0,
+     "cer": 0.0227
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Bu şişkinlik eğik her yörüngeyi yavaş yavaş çevirir.",
+     "puan": 0.0,
+     "cer": 0.0
+    }
+   ],
+   "secilen": 3
+  },
+  {
+   "bolum": "duzlem",
+   "i": 4,
+   "ref": "Zamanla çarpışan buz, bu etkinin durduğu tek düzleme yerleşir: ekvator düzlemi.",
+   "metin": "Zamanla çarpışan buz, bu etkinin durduğu tek düzleme yerleşir: ekvator düzlemi.",
+   "dosya": "out/u2_tam_tr/duzlem_04.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Zamanla çarpışan buz, bu etkinin durduğu tek düzleme yerleşir, ekvator düzleme.",
+     "puan": 0.0,
+     "cer": 0.0152
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Zamanla çarpışan buz, bu etkinin dulduğu tek düzleme yerleşir, ekvator düzleme.",
+     "puan": 0.18181818181818182,
+     "cer": 0.0303
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Zamanla çarpışan buz, bu etkinin durduğu tek düzleme yerleşir, ekvator düzleme.",
+     "puan": 0.0,
+     "cer": 0.0152
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Zamanla çarpışan buz, bu etkinin durduğu tek düzleme yerleşir, ekvator düzleme.",
+     "puan": 0.0,
+     "cer": 0.0152
+    }
+   ],
+   "secilen": 0
+  },
+  {
+   "bolum": "duzlem",
+   "i": 8,
+   "ref": "Göreceğiniz gibi, bu güzel halkayı kışın bir soruna çeviren de bu eğiklik.",
+   "metin": "Göreceğiniz gibi, bu güzel halkayı kışın bir soruna çeviren de bu eğiklik.",
+   "dosya": "out/u2_tam_tr/duzlem_08.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Göreceğiniz gibi bu güzel halka yakışın bir soruna çeviren de bu eğiklik.",
+     "puan": 0.0,
+     "cer": 0.0164
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Göreceğiniz gibi bu güzel halkayı kışın dil soruna çeviren de bu eğiklik.",
+     "puan": 0.09090909090909091,
+     "cer": 0.0328
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Göreceğiniz gibi bu güzel halkayı kışın bir sorma çeviren de bu eyliklik.",
+     "puan": 0.18181818181818182,
+     "cer": 0.0656
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Göreceğiniz gibi, bu güzel halkayı kışın bir soruna çeviren de bu eğiklik.",
+     "puan": 0.0,
+     "cer": 0.0
+    }
+   ],
+   "secilen": 3
+  },
+  {
+   "bolum": "gece",
+   "i": 3,
+   "ref": "Orada Dünya'nın kendi gölgesi buzun üstüne düşer ve kemerde karanlık bir boşluk bırakır.",
+   "metin": "Orada Dünya'nın kendi gölgesi buzun üstüne düşer ve kemerde karanlık bir boşluk bırakır.",
+   "dosya": "out/u2_tam_tr/gece_03.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Orada dünyanın kendi gölgesi, buzun üstüne düşer ve kemerde karanlık bir boşluk bırakır.",
+     "puan": 0.0,
+     "cer": 0.0
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Orada dünyanın kendi görgesi, buzun üstüne düşer ve kemerde karanlık bir boşluk bırakır.",
+     "puan": 0.0,
+     "cer": 0.0135
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Orada dünyanın kendi gölgesi, buzun üstüne düşer ve kemerde karanlık bir bohzuk bırakır.",
+     "puan": 0.0,
+     "cer": 0.027
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Orada dünyanın kendi gölgesi buzun üstüne düşer ve kemerde karanlık bir boşluk bırakır.",
+     "puan": 0.0,
+     "cer": 0.0
+    }
+   ],
+   "secilen": 0
+  },
+  {
+   "bolum": "gece",
+   "i": 5,
+   "ref": "Dış kenarda ise çemberin yaklaşık yedide birini kaplar.",
+   "metin": "Dış kenarda ise çemberin yaklaşık yedide birini kaplar.",
+   "dosya": "out/u2_tam_tr/gece_05.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Düş kenarda ise çemberin yaklaşık yeri de birini kaplar.",
+     "puan": 0.375,
+     "cer": 0.0426
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Dış kenarda ise çemberin yaklaşık 7 de birini kaplar.",
+     "puan": 0.125,
+     "cer": 0.0851
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Düş kenarda ise, Çember 'in yaklaşık yeri de birini kaplar.",
+     "puan": 0.625,
+     "cer": 0.0426
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Dış kenarda ise çemberin yaklaşık iyiliği de birini kaplar.",
+     "puan": 0.25,
+     "cer": 0.1064
+    }
+   ],
+   "secilen": 1
+  },
+  {
+   "bolum": "gece",
+   "i": 6,
+   "ref": "Gece boyunca boşluk sizinle hareket eder; hep Güneş'in karşı tarafında.",
+   "metin": "Gece boyunca boşluk sizinle hareket eder; hep Güneş'in karşı tarafında.",
+   "dosya": "out/u2_tam_tr/gece_06.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Gece boyunca boşluk sizinle hareket eder, hep güneşin karşı tarafında.",
+     "puan": 0.0,
+     "cer": 0.0
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Gece boyunca boşluk sizinle hareket eder, hep güneşin karşı tarafında.",
+     "puan": 0.0,
+     "cer": 0.0
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Gece boyunca boşluk sizinle hareket eder, hep güneşin karşı tarafında.",
+     "puan": 0.0,
+     "cer": 0.0
+    },
+    {
+     "tohum": 3,
+     "duyulan": "Gece boyunca boşluk sizinle hareket eder. Hep güneşin karşı tarafında.",
+     "puan": 0.0,
+     "cer": 0.0
+    }
+   ],
+   "secilen": 0
+  },
+  {
+   "bolum": "gece",
+   "i": 10,
+   "ref": "Yaz ortasında boşluk daha dar.",
+   "metin": "Yaz ortasında boşluk daha dar.",
+   "dosya": "out/u2_tam_tr/gece_10.wav",
+   "adaylar": [
+    {
+     "tohum": 0,
+     "duyulan": "Yaz ortasında boşluk daha dar.",
+     "puan": 0.0,
+     "cer": 0.0
+    },
+    {
+     "tohum": 1,
+     "duyulan": "Yaz ortasında boşluk daha daş.",
+     "puan": 0.2,
+     "cer": 0.04
+    },
+    {
+     "tohum": 2,
+     "duyulan": "Yağız ortasında boşluk da hadaş.",
+     "puan": 0.6,
+     "cer": 0.12
+    },
+    {
+     "tohum": 3,
+     "duyulan": "yaz ortasında boşluk da hadar.",
+     "puan": 0.0,
+     "cer": 0.0
+    }
+   ],
+   "secilen": 0
+  }
+ ]
+}

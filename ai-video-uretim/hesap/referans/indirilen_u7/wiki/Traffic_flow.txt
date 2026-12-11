@@ -1,0 +1,328 @@
+{{short description|Study of interactions between travellers and infrastructure}}
+{{Hatnote|For traffic flow in a computer network see [[traffic flow (computer networking)]]}}
+{{Hatnote|For traffic equations in a queueing network see [[traffic equations]]}}
+
+In [[transportation engineering]], '''traffic flow''' is the study of interactions between travellers (including pedestrians, cyclists, drivers, and their vehicles) and infrastructure (including highways, signage, and traffic control devices), with the aim of understanding and developing an optimal transport network with efficient movement of [[traffic]] and minimal [[traffic congestion]] problems.
+
+The foundation for modern traffic flow analysis dates back to the 1920s with [[Frank Knight]]'s analysis of traffic equilibrium, further developed by [[John Glen Wardrop|Wardrop]] in 1952. Despite advances in computing, a universally satisfactory theory applicable to real-world conditions remains elusive. Current models blend empirical and theoretical techniques to forecast traffic and identify congestion areas, considering variables like vehicle use and land changes.
+
+Traffic flow is influenced by the [[Complex system|complex]] interactions of vehicles, displaying behaviors such as cluster formation and [[shock wave]] propagation. Key traffic stream variables include speed, flow, and density, which are interconnected. Free-flowing traffic is characterized by fewer than 12 vehicles per mile per lane, whereas higher densities can lead to unstable conditions and persistent [[Traffic wave|stop-and-go]] traffic. Models and diagrams, such as time-space diagrams, help visualize and analyze these dynamics. Traffic flow analysis can be approached at different scales: microscopic (individual vehicle behavior), macroscopic (fluid dynamics-like models), and [[mesoscopic]] (probability functions for vehicle distributions). Empirical approaches, such as those outlined in the [[Highway Capacity Manual]], are commonly used by engineers to model and forecast traffic flow, incorporating factors like fuel consumption and emissions.
+
+The [[kinematic wave]] model, introduced by Lighthill and Whitham in 1955, is a cornerstone of traffic flow theory, describing the propagation of traffic waves and impact of bottlenecks. Bottlenecks, whether stationary or moving, significantly disrupt flow and reduce roadway capacity. The Federal [[Highway Authority]] attributes 40% of congestion to bottlenecks. Classical traffic flow theories include the Lighthill-Whitham-Richards model and various car-following models that describe how vehicles interact in traffic streams. An alternative theory, Kerner's [[three-phase traffic theory]], suggests a range of capacities at bottlenecks rather than a single value. The [[Newell-Daganzo merge model]] and car-following models further refine our understanding of traffic dynamics and are instrumental in modern traffic engineering and simulation.
+
+==History==
+Attempts to produce a mathematical theory of traffic flow date back to the 1920s, when American Economist [[Frank Knight]] first produced an analysis of traffic equilibrium, which was refined into [[John Glen Wardrop|Wardrop's first and second principles]] of equilibrium in 1952.
+
+Nonetheless, even with the advent of significant computer processing power, to date there has been no satisfactory general theory that can be consistently applied to real flow conditions. Current [[traffic model]]s use a mixture of [[empirical]] and [[Deductive reasoning|theoretical]] techniques. These models are then developed into [[Transportation forecasting|traffic forecasts]], and take account of proposed local or major changes, such as increased vehicle use, changes in [[land use]] or changes in [[mode of transport]] (with people moving from bus to train or car, for example), and to identify areas of [[Traffic congestion|congestion]] where the network needs to be adjusted.
+
+==Overview==
+[[File:Passenger Capacity of different Transport Modes.png|thumb|[[Passengers per hour per direction|Passenger Capacity]] of different Transport Modes]]
+[[File:Road Space Requirements.png|thumb|Road Space Requirements]]
+Traffic behaves in a complex and nonlinear way, depending on the interactions of a large number of [[vehicle]]s. Due to the individual reactions of human drivers, vehicles do not interact simply following the laws of mechanics, but rather display [[Clustering of self-propelled particles|cluster]] [[structure formation|formation]] and [[shock wave]] propagation,{{Citation needed|date=December 2008}} both forward and backward, depending on vehicle [[density]]. Some mathematical models of traffic flow use a [[vertical queue]] assumption, in which the vehicles along a congested link do not spill back along the length of the link.
+
+In a free-flowing network, ''traffic flow theory'' refers to the traffic stream variables of speed, flow, and concentration. These relationships are mainly concerned with uninterrupted traffic flow, primarily found on freeways or expressways.<ref>{{cite journal |url=https://www.fhwa.dot.gov/publications/research/operations/tft/index.cfm|title=Traffic-Flow Theory|author=Henry Lieu|journal=Public Roads |volume=62 |issue=4|date=January–February 1999}}</ref> 
+Flow conditions are considered "free" when less than 12 vehicles per mile per lane are on a road. "Stable" is sometimes described as 12–30 vehicles per mile per lane. As the density reaches the maximum [[mass flow rate]] (or [[flux]]) and exceeds the optimum density (above 30 vehicles per mile per lane), traffic flow becomes unstable, and even a minor incident can result in persistent [[Traffic wave|stop-and-go]] driving conditions. A "breakdown" condition occurs when traffic becomes unstable and exceeds 67 vehicles per mile per lane.<ref>{{cite web|last1=Rijn|first1=John|date=2004|title=Road Capacities|url=http://www.indevelopment.nl/PDFfiles/CapacityOfRroads.pdf|archive-url=https://web.archive.org/web/20170110153824/http://www.indevelopment.nl/PDFfiles/CapacityOfRroads.pdf|archive-date=10 January 2017|access-date=22 July 2014|website=Indevelopment}}</ref> "Jam density" refers to extreme traffic density when traffic flow stops completely, usually in the range of 185–250 vehicles per mile per lane.<ref>{{cite journal|title=Automatic fitting procedure for the fundamental diagram|author=V.L. Knoop and W. Daamen|journal=Transportmetrica B: Transport Dynamics|issue=2|date=2017|doi=10.1080/21680566.2016.1256239|volume=5|pages=133–148|doi-access=free}}</ref>
+
+However, calculations about congested networks are more complex and rely more on empirical studies and extrapolations from actual road counts. Because these are often urban or suburban in nature, other factors (such as road-user safety and environmental considerations) also influence the optimum conditions.
+
+==Traffic stream properties==
+{{Expert needed|mathematics|documentation|talk="Traffic Stream Properties" Section Needs Improvement|date=June 2011}}
+Traffic flow is generally constrained along a one-dimensional pathway (e.g. a travel lane). A time-space diagram shows graphically the flow of vehicles along a pathway over time. Time is displayed along the horizontal axis, and distance is shown along the vertical axis. Traffic flow in a time-space diagram is represented by the individual trajectory lines of individual vehicles. Vehicles following each other along a given travel lane will have parallel trajectories, and trajectories will cross when one vehicle passes another. Time-space diagrams are useful tools for displaying and analyzing the traffic flow characteristics of a given roadway segment over time (e.g. analyzing traffic flow congestion).
+
+There are three main variables to visualize a traffic stream: speed (v), density (indicated k; the number of vehicles per unit of space), and flow{{clarify|date=December 2016}} (indicated q; the number of vehicles per unit of time).
+[[File:Time Space Diag Figure 1.JPG|thumb|right|upright=1.35|Figure 1. Time Space diagram]]
+
+===Speed===
+Speed is the distance covered per unit of time. One cannot track the speed of every vehicle; so, in practice, average speed is measured by sampling vehicles in a given area over a period of time. Two definitions of average speed are identified: "time mean speed" and "space mean speed".
+
+{{blist
+|1= "Time mean speed" is measured at a reference point on the roadway over a period of time. In practice, it is measured by the use of loop detectors. Loop detectors, when spread over a reference area, can identify each vehicle and can track its speed. However, average speed measurements obtained from this method are not accurate because instantaneous speeds averaged over several vehicles do not account for the difference in travel time for the vehicles that are traveling at different speeds over the same distance.{{clarify|date=December 2016}}
+
+<math> v_t = (1/m) \sum_{i=1}^m v_i</math>
+
+<p>where ''m'' represents the number of vehicles passing the fixed point and ''v<sub>i</sub>'' is the speed of the ''i''th vehicle.</p>
+|2= "Space mean speed" is measured over the whole roadway segment. Consecutive pictures or video of a roadway segment track the speed of individual vehicles, and then the average speed is calculated. It is considered more accurate than the time mean speed. The data for space calculating space mean speed may be taken from satellite pictures, a camera, or both.
+
+<math> v_s = \left((1/n)\sum_{i=1}^n (1/v_i)\right)^{-1}</math>
+
+<p>where ''n'' represents the number of vehicles passing the roadway segment.</p>
+}}
+
+The "space mean speed" is thus the [[harmonic mean]] of the speeds. The time mean speed is never less than space mean speed: <math> v_t = v_s + \frac{\sigma_s^2}{v_s}</math>, where <math>\sigma_s^2</math> is the variance of the space mean speed<ref>Lint, J. W. C. V., "Reliable travel time prediction for freeways", Phd thesis, Netherlands TRAIL Research School, 2004</ref>
+[[File:mean space and time speed.png|thumb|right|upright=1.35|Figure 2. Space Mean- and Time Mean speeds]]
+
+In a time-space diagram, the instantaneous velocity, <math>v=dx/dt</math>, of a vehicle is equal to the slope along the vehicle's trajectory. The average velocity of a vehicle is equal to the slope of the line connecting the trajectory endpoints where a vehicle enters and leaves the roadway segment. The vertical separation (distance) between parallel trajectories is the vehicle spacing (s) between a leading and following vehicle. Similarly, the horizontal separation (time) represents the vehicle [[headway]] (h). A time-space diagram is useful for relating headway and spacing to traffic flow and density, respectively.
+
+===Density===
+Density (k) is defined as the number of vehicles per unit length of the roadway. In traffic flow, the two most important densities are the critical density (''k''<sub>''c''</sub>) and jam density (''k''<sub>''j''</sub>). The maximum density achievable under free flow is ''k''<sub>''c''</sub>, while ''k''<sub>''j''</sub> is the maximum density achieved under congestion. In general, jam density is five times the critical density. Inverse of density is spacing (s), which is the center-to-center distance between two vehicles.
+
+{{in5}}<math>k = \frac 1 s </math>
+
+[[File:Flow Density Relationship.png|thumb|right|upright=1.35|Figure 3. Flow Density relationship]]
+[[File:Relationship between q k and v.png|thumb|right|upright=1.35|Figure 4. Relationship between flow (''q''), density (''k''), and speed (''v'')]]
+
+The density (''k'') within a length of roadway (''L'') at a given time (''t''<sub>1</sub>) is equal to the inverse of the average spacing of the ''n'' vehicles.
+
+{{in5}}<math>K(L,t_1) = \frac{n}{L} = \frac{1} {\bar{s}(t_1)}</math>
+
+In a time-space diagram, the density may be evaluated in the region A.
+
+{{in5}}<math>k(A) = \frac{n}{L} = \frac{n \, dt}{L \, dt} = \frac{tt}{\left | A \right \vert}</math>
+
+where ''tt'' is the total travel time in ''A''.
+[[File:Time Space Diag Figure 2.JPG|thumb|right|upright=1.35|Figure 5]]
+
+===Flow===
+Flow (''q'') is the number of vehicles passing a reference point per unit of time, vehicles per hour. The inverse of flow is headway (''h''), which is the time that elapses between the ''i''th vehicle passing a reference point in space and the (''i''&nbsp;+&nbsp;1)th vehicle. In congestion, ''h'' remains constant. As a traffic jam forms, ''h'' approaches infinity.
+
+{{in5}}<math>q=kv \, </math>
+
+{{in5}}<math>q=1/h \, </math>
+
+The flow (''q'') passing a fixed point (''x''<sub>1</sub>) during an interval (''T'') is equal to the inverse of the average headway of the ''m'' vehicles.
+
+{{in5}}<math>q(T,x_1) = \frac{m}{T} = \frac{1} {\bar{h}(x_1)}</math>
+
+In a time-space diagram, the flow may be evaluated in the region ''B''.
+
+{{in5}}<math>q(B) = \frac{m}{T} = \frac{m\,dx}{T\,dx} = \frac{td}{\left | B \right \vert}</math>
+
+where ''td'' is the total distance traveled in ''B''.
+[[File:Time Space Diag Figure 3.JPG|thumb|right|upright=1.35|Figure 6]]
+
+==Methods of analysis==
+Analysts approach the problem in three main ways, corresponding to the three main scales of observation in physics:
+
+* [[Microscopic traffic flow model|Microscopic scale]]: At the most basic level, every vehicle is considered as an individual. An equation can be written for each, usually an [[ordinary differential equation]] (ODE). Cellular automation models can also be used, where the road is divided into cells, each of which contains a moving car, or is empty. The [[Nagel–Schreckenberg model]] is a simple example of such a model. As the cars interact it can model collective phenomena such as [[traffic jam]]s.
+* [[Macroscopic traffic flow model|Macroscopic scale]]: Similar to models of [[fluid dynamics]], it is considered useful to employ a system of [[partial differential equations]], which balance laws for some gross quantities of interest; e.g., the density of vehicles or their mean velocity.
+* Mesoscopic (kinetic) scale: A third, intermediate possibility, is to define a function <math>f(t,x,V)</math> which expresses the probability of having a vehicle at time <math>t</math> in position <math>x</math> which runs with velocity <math>V</math>. This function, following methods of [[statistical mechanics]], can be computed using an integro-differential equation such as the [[Boltzmann equation]].
+
+The engineering approach to analysis of highway traffic flow problems is primarily based on [[empirical analysis]] (i.e., observation and mathematical [[curve fitting]]). One major reference used by American planners is the ''Highway Capacity Manual'',<ref>[http://www.trb.org/news/blurb_detail.asp?id=1166 Highway Capacity Manual 2000]</ref> published by the [[Transportation Research Board]], which is part of the [[United States National Academy of Sciences]]. This recommends modelling traffic flows using the whole travel time across a link using a delay/flow function, including the effects of queuing. This technique is used in many US traffic models and in the SATURN model in Europe.<ref>[http://www.saturnsoftware.co.uk SATURN ITS Transport Software Site]</ref>
+
+In many parts of Europe, a hybrid empirical approach to traffic design is used, combining macro-, micro-, and mesoscopic features. Rather than simulating a [[steady state]] of flow for a journey, transient "demand peaks" of congestion are simulated. These are modeled by using small "time slices" across the network throughout the working day or weekend. Typically, the origins and destinations for trips are first estimated and a traffic model is generated before being calibrated by comparing the mathematical model with observed counts of actual traffic flows, classified by type of vehicle. "Matrix estimation" is then applied to the model to achieve a better match to observed link counts before any changes, and the revised model is used to generate a more realistic traffic forecast for any proposed scheme. The model would be run several times (including a current baseline, an "average day" forecast based on a range of economic parameters and supported by [[sensitivity analysis]]) in order to understand the implications of temporary blockages or incidents around the network. From the models, it is possible to total the time taken for all drivers of different types of vehicle on the network and thus deduce average fuel consumption and emissions.
+
+Much of UK, Scandinavian, and Dutch authority practice is to use the modelling program CONTRAM for large schemes, which has been developed over several decades under the auspices of the UK's [[Transport Research Laboratory]], and more recently with the support of the [[Swedish Road Administration]].<ref>[http://www.contram.com/about/introduction.shtml Introduction to Contram]</ref> By modelling forecasts of the road network for several decades into the future, the economic benefits of changes to the road network can be calculated, using estimates for value of time and other parameters. The output of these models can then be fed into a cost-benefit analysis program.<ref>[http://www.webtag.org.uk/overview/modelling.htm UK Department for Transport's WebTag guidance on the conduct of transport studies]</ref>
+
+==Cumulative vehicle count curves (''N''-curves)==
+{{split|Cumulative vehicle count curve|date=May 2020|section=y}}
+A cumulative vehicle count curve, the ''N''-curve, shows the cumulative number of vehicles that pass a certain location ''x'' by time ''t'', measured from the passage of some reference vehicle.<ref>{{cite journal | last1 = Cassidy | first1 = M.J. | last2 = Bertini | first2 = R.L. | year = 1999 | title = Some Traffic Features at Freeway Bottlenecks | url = https://digitalcommons.calpoly.edu/cgi/viewcontent.cgi?article=1309&context=cenv_fac| journal = Transportation Research Part B: Methodological | volume = 33 | issue = 1| pages = 25–42 | doi = 10.1016/S0191-2615(98)00023-X | bibcode = 1999TRPB...33...25C }}</ref> This curve can be plotted if the arrival times are known for individual vehicles approaching a location ''x'', and the departure times are also known as they leave location ''x''. Obtaining these arrival and departure times could involve data collection: for example, one could set two point sensors at locations ''X''<sub>1</sub> and ''X''<sub>2</sub>, and count the number of vehicles that pass this segment while also recording the time each vehicle arrives at ''X''<sub>1</sub> and departs from ''X''<sub>2</sub>. The resulting plot is a pair of cumulative curves where the vertical axis (''N'') represents the cumulative number of vehicles that pass the two points: ''X''<sub>1</sub> and ''X''<sub>2</sub>, and the horizontal axis (''t'') represents the elapsed time from ''X''<sub>1</sub> and ''X''<sub>2</sub>.
+[[File:Simple cumulative curve two.png|thumb|upright=1.35|Figure 8. Simple cumulative curves]]
+[[File:Arrival, Virtual Arrival, and Departure Curves.png|thumb|upright=1.35|Figure 9. Arrival, virtual arrival, and departure curves]]
+
+If vehicles experience no delay as they travel from ''X''<sub>1</sub> to ''X''<sub>2</sub>, then the arrivals of vehicles at location ''X''<sub>1</sub> is represented by curve ''N''<sub>1</sub> and the arrivals of the vehicles at location ''X''<sub>2</sub> is represented by ''N''<sub>2</sub> in figure 8. More commonly, curve ''N''<sub>1</sub> is known as the ''arrival curve'' of vehicles at location ''X''<sub>1</sub> and curve ''N''<sub>2</sub> is known as the ''arrival curve'' of vehicles at location ''X''<sub>2</sub>. Using a one-lane signalized approach to an intersection as an example, where ''X''<sub>1</sub> is the location of the stop bar at the approach and ''X''<sub>2</sub> is an arbitrary line on the receiving lane just across of the intersection, when the traffic signal is green, vehicles can travel through both points with no delay and the time it takes to travel that distance is equal to the free-flow travel time. Graphically, this is shown as the two separate curves in figure 8.
+
+However, when the traffic signal is red, vehicles arrive at the stop bar (''X''<sub>1</sub>) and are delayed by the red light before crossing ''X''<sub>2</sub> some time after the signal turns green. As a result, a queue builds at the stop bar as more vehicles are arriving at the intersection while the traffic signal is still red. Therefore, for as long as vehicles arriving at the intersection are still hindered by the queue, the curve ''N''<sub>2</sub> no longer represents the vehicles' arrival at location ''X''<sub>2</sub>; it now represents the vehicles' ''virtual arrival'' at location ''X''<sub>2</sub>, or in other words, it represents the vehicles' arrival at ''X''<sub>2</sub> if they did not experience any delay. The vehicles' arrival at location ''X''<sub>2</sub>, taking into account the delay from the traffic signal, is now represented by the curve ''N′''<sub>2</sub> in figure 9.
+
+However, the concept of the ''virtual arrival curve'' is flawed. This curve does not correctly show the queue length resulting from the interruption in traffic (i.e. red signal). It assumes that all vehicles are still reaching the stop bar before being delayed by the red light. In other words, the ''virtual arrival curve'' portrays the stacking of vehicles vertically at the stop bar. When the traffic signal turns green, these vehicles are served in a first-in-first-out (FIFO) order. For a multi-lane approach, however, the service order is not necessarily FIFO. Nonetheless, the interpretation is still useful because of the concern with average total delay instead of total delays for individual vehicles.<ref name="Pitstick">Pitstick, Mark E. "Measuring Delay and Simulating Performance at Isolated Signalized Intersections Using Cumulative Curves." ''Transportation Research Record 1287'' (1990)</ref>
+
+===Step function vs. smooth function===
+[[File:Step function.png|thumb|upright=1.35|Figure 10. Step function]]
+The traffic light example depicts ''N''-curves as smooth functions. Theoretically, however, plotting ''N''-curves from collected data should result in a step-function (figure 10). Each step represents the arrival or departure of one vehicle at that point in time.<ref name="Pitstick" /> When the ''N''-curve is drawn on larger scale reflecting a period of time that covers several cycles, then the steps for individual vehicles can be ignored, and the curve will then look like a smooth function (figure 8).
+
+==Traffic assignment==
+[[File:4 step model for traffic assignment.png|thumb|upright=1.35|Figure 14. The Four Step Travel Demand Model for Traffic Assignment]]
+The aim of traffic flow analysis is to create and implement a model which would enable vehicles to reach their destination in the shortest possible time using the maximum roadway capacity. This is a four-step process:
+
+* Generation – the program estimates how many trips would be generated. For this, the program needs the statistical data of residence areas by population, location of workplaces etc.;
+* Distribution – after generation it makes the different Origin-Destination (OD) pairs between the location found in step 1;
+* Modal Split/Mode Choice – the system has to decide how much percentage of the population would be split between the difference modes of available transport, e.g. cars, buses, rails, etc.;
+* Route Assignment – finally, routes are assigned to the vehicles based on minimum criterion rules.
+This cycle is repeated until the solution converges.
+
+There are two main approaches to tackle this problem with the end objectives:
+
+* [[Wardrop's Principle|System optimum]]
+* [[Wardrop's Principle|User equilibrium]]
+
+===System optimum===
+'''In short, a network is in system optimum (SO) when the total system cost is the minimum among all possible assignments.'''
+
+System Optimum is based on the assumption that routes of all vehicles would be controlled by the system, and that rerouting would be based on maximum utilization of resources and minimum total system cost. (Cost can be interpreted as travel time.) Hence, in a System Optimum routing algorithm, all routes between a given OD pair have the same [[marginal cost]].
+In traditional transportation economics, System Optimum is determined by equilibrium of demand function and marginal cost function. In this approach, marginal cost is roughly depicted as increasing function in traffic congestion. In traffic flow approach, the marginal cost of the trip can be expressed as sum of the cost (delay time, ''w'') experienced by the driver and the [[externality]] (''e'') that a driver imposes on the rest of the users.<ref>Juan Carlos Muñoz and Jorge A. Laval. "System optimum dynamic traffic assignment graphical solution method for a congested freeway and one destination". Transportation Research Part B : Methodological (2006)</ref>
+[[File:MIT_11.540J_-_1.252J_-_ESD.225J_Urban_Transportation_Planning,_Fall_2006_-_Speed,_Flow_and_Density_in_Traffic_-_3509669323.jpg|right|thumb|Speed, flow and density in traffic.]]
+Suppose there is a freeway (0) and an alternative route (1), which users can be diverted onto off-ramp. Operator knows total arrival rate (''A''(''t'')), the capacity of the freeway (''μ''<sub>0</sub>), and the capacity of the alternative route (''μ''<sub>1</sub>). From the time 't<sub>0</sub>', when freeway is congested, some of the users start moving to alternative route. However, when ''t''<sub>1</sub>, alternative route is also full of capacity. Now operator decides the number of vehicles(N), which use alternative route. The optimal number of vehicles (''N'') can be obtained by calculus of variation, to make marginal cost of each route equal. Thus, optimal condition is ''T''<sub>0</sub> = T<sub>1</sub> + ''∆''<sub>1</sub>. In this graph, we can see that the queue on the alternative route should clear ''∆''<sub>1</sub> time units before it clears from the freeway. This solution does not define how we should allocates vehicles arriving between ''t''<sub>1</sub> and ''T''<sub>1</sub>, we just can conclude that the optimal solution is not unique. If operator wants freeway not to be congested, operator can impose the congestion toll, ''e''<sub>0</sub> ― ''e''<sub>1</sub>, which is the difference between the externality of freeway and alternative route. In this situation, freeway will maintain free flow speed, however alternative route will be extremely congested.
+
+===User equilibrium===
+'''In brief, A network is in user equilibrium (UE) when every driver chooses the routes in its lowest cost between origin and destination regardless whether total system cost is minimized.'''
+
+The user optimum equilibrium assumes that all users choose their own route towards their destination based on the travel time that will be consumed in different route options. The users will choose the route which requires the least travel time. The user optimum model is often used in simulating the impact on traffic assignment by highway bottlenecks. When the congestion occurs on highway, it will extend the delay time in travelling through the highway and create a longer travel time. Under the user optimum assumption, the users would choose to wait until the travel time using a certain freeway is equal to the travel time using city streets, and hence equilibrium is reached. This equilibrium is called User Equilibrium, Wardrop Equilibrium or [[Nash equilibrium|Nash Equilibrium]].
+[[File:User equilibrium traffic model.jpg|thumb|upright=1.35|Figure 15. User equilibrium traffic model]]
+
+The core principle of User Equilibrium is that all used routes between a given OD pair have the same travel time. An alternative route option is enabled to use when the actual travel time in the system has reached the free-flow travel time on that route.
+
+For a highway user optimum model considering one alternative route, a typical process of traffic assignment is shown in figure 15. When the traffic demand stays below the highway capacity, the delay time on highway stays zero. When the traffic demand exceeds the capacity, the queue of vehicle will appear on the highway and the delay time will increase. Some of users will turn to the city streets when the delay time reaches the difference between the free-flow travel time on highway and the free-flow travel time on city streets. It indicates that the users staying on the highway will spend as much travel time as the ones who turn to the city streets. At this stage, the travel time on both the highway and the alternative route stays the same. This situation may be ended when the demand falls below the road capacity, that is the travel time on highway begins to decrease and all the users will stay on the highway. The total of part area 1 and 3 represents the benefits by providing an alternative route. The total of area 4 and area 2 shows the total delay cost in the system, in which area 4 is the total delay occurs on the highway and area 2 is the extra delay by shifting traffic to city streets.
+
+Navigation function in [http://www.google.com/maps Google Maps] can be referred as a typical industrial application of dynamic traffic assignment based on User Equilibrium since it provides every user the routing option in lowest cost (travel time).
+
+===Time delay===
+Both User Optimum and System Optimum can be subdivided into two categories on the basis of the approach of time delay taken for their solution:
+
+====Predictive Time Delay====
+
+Predictive time delay assumes that the user of the system knows exactly how long the delay is going to be right ahead. Predictive delay knows when a certain congestion level will be reached and when the delay of that system would be more than taking the other system, so the decision for reroute can be made in time. In the vehicle counts-time diagram, predictive delay at time t is horizontal line segment on the ''right'' side of time t, between the arrival and departure curve, shown in Figure 16. the corresponding y coordinate is the number nth vehicle that '''leaves''' the system at time t.
+
+====Reactive Time Delay====
+
+[[File:Predictive and Reactive Time Delay.jpg|thumb|upright=1.35|Figure 16. Predictive and Reactive Time Delay]]
+Reactive time delay is when the user has no knowledge of the traffic conditions ahead. The user waits to experience the point where the delay is observed and the decision to reroute is in reaction to that experience at the moment. Predictive delay gives significantly better results than the reactive delay method. In the vehicle counts-time diagram, predictive delay at time t is horizontal line segment on the ''left'' side of time t, between the arrival and departure curve, shown in Figure 16. the corresponding y coordinate is the number nth vehicle that '''enters''' the system at time t.
+
+==Variable speed limit assignment==
+{{More citations needed section|date=June 2021}}
+This is an upcoming approach of eliminating shockwave and increasing safety for the vehicles. The concept is based on the fact that the risk of accident on a roadway increases with speed differential between the upstream and downstream vehicles. The two types of crash risk which can be reduced from VSL implementation are the rear-end crash and the lane-change crash. Variable speed limits seek to homogenize speed, leading to a more constant flow.<ref name="ReferenceA">{{cite journal|last1=Xu|first1=Wang|title=Implementation of Variable Speed Limits: Preliminary Test on Whitemud Drive, Edmonton, Canada|journal=Journal of Transportation Engineering|date=2016|volume=142|issue=12|page=05016007 |doi=10.1061/(ASCE)TE.1943-5436.0000895}}</ref> Different approaches have been implemented by researchers to build a suitable VSL algorithm.
+
+Variable speed limits are usually enacted when sensors along the roadway detect that congestion or weather events have exceeded thresholds. The roadway speed limit will then be reduced in 5-mph increments through the use of signs above the roadway (Dynamic Message Signs) controlled by the Department of Transportation. The goal of this process is the both increase safety through accident reduction and to avoid or postpone the onset of congestion on the roadway. The ideal resulting traffic flow is slower overall, but less stop-and-go, resulting in fewer instances of rear-end and lane-change crashes. The use of VSL's also regularly employs shoulder-lanes permitted for transportation only under congested states which this process aims to combat. The need for a variable speed limit is shown by Flow-Density diagram to the right.
+
+[[File:Speed-Flow Diagram for Typical Roadway.png|thumb|upright=1.35|Speed-Flow Diagram for Typical Roadway]]
+
+In this figure ("Flow-Speed Diagram for a Typical Roadway"), the point of the curve represents optimal traffic movement in both flow and speed. However, beyond this point the speed of travel quickly reaches a threshold and starts to decline rapidly. In order to reduce the potential risk of this rapid speed decline, variable speed limits reduce the speed at a more gradual rate (5-mph increments), allowing drivers to have more time to prepare and acclimate to the slowdown due to congestion/weather. The development of a uniform travel speed reduces the probability of erratic driver behavior and therefore crashes.
+
+Through historical data obtained at VSL sites, it has been determined that implementation of this practice reduces accident numbers by 20-30%.<ref name="ReferenceA"/>
+
+In addition to safety and efficiency concerns, VSL's can also garner environmental benefits such as decreased emissions, noise, and fuel consumption. This is due to the fact that vehicles are more fuel-efficient when at a constant rate of travel, rather than in a state of constant acceleration and deacceleration like that usually found in congested conditions.<ref>{{cite web|url= https://mobility.tamu.edu/mip/strategies-pdfs/active-traffic/technical-summary/Variable-Speed-Limit-4-Pg.pdf|title=Variable Speed Limits|last1=Texas A&M Transportation Institute|website=Traffic Management|publisher=Texas A&M|access-date=2018-12-03}}</ref><ref>{{Cite journal |last=Ma |first=Jiaqi |last2=Li |first2=Xiaopeng |last3=Shladover |first3=Steven |last4=Rakha |first4=Hesham A. |last5=Lu |first5=Xiao-Yun |last6=Jagannathan |first6=Ramanujan |last7=Dailey |first7=Daniel J. |date=March 2016 |title=Freeway Speed Harmonization |url=http://ieeexplore.ieee.org/document/7448922/ |journal=IEEE Transactions on Intelligent Vehicles |volume=1 |issue=1 |pages=78–89 |doi=10.1109/TIV.2016.2551540 |issn=2379-8904|url-access=subscription }}</ref><ref>{{Cite journal |last=Abdelghaffar |first=Hossam M. |last2=Elouni |first2=Maha |last3=Bichiou |first3=Youssef |last4=Rakha |first4=Hesham A. |date=2020 |title=Development of a Connected Vehicle Dynamic Freeway Variable Speed Controller |url=https://ieeexplore.ieee.org/document/9096316/ |journal=IEEE Access |volume=8 |pages=99219–99226 |doi=10.1109/ACCESS.2020.2995552  |doi-access=free|issn=2169-3536}}</ref>
+
+==Road junctions==
+A major consideration in road capacity relates to the design of junctions. By allowing long "weaving sections" on gently curving roads at graded intersections, vehicles can often move across lanes without causing significant interference to the flow. However, this is expensive and takes up a large amount of land, so other patterns are often used, particularly in urban or very rural areas. Most large models use crude simulations for intersections, but computer simulations are available to model specific sets of traffic lights, roundabouts, and other scenarios where flow is interrupted or shared with other types of road users or pedestrians. A well-designed junction can enable significantly more traffic flow at a range of traffic densities during the day. By matching such a model to an "Intelligent Transport System", traffic can be sent in uninterrupted "packets" of vehicles at predetermined speeds through a series of phased traffic lights.
+The UK's [[Transport Research Laboratory|TRL]] has developed junction modelling programs for small-scale local schemes that can take account of detailed geometry and sight lines; [[ARCADY]] for roundabouts, [[Junctions (software)#PICADY|PICADY]] for priority intersections, and OSCADY and TRANSYT for signals. Many other junction analysis software packages<ref>{{cite journal|last1=Mahmud|first1=Khizir|last2=Town|first2=Graham E.|title=A review of computer tools for modeling electric vehicle energy requirements and their impact on power distribution networks|journal=Applied Energy|date=June 2016|volume=172|pages=337–359|doi=10.1016/j.apenergy.2016.03.100|bibcode=2016ApEn..172..337M }}</ref> exist such as [[Sidra Intersection|Sidra]] and [[LINSIG|LinSig]] and [[Synchro Software|Synchro]].
+
+==Kinematic wave model==
+The [[kinematic wave]] model was first applied to traffic flow by Lighthill and Whitham in 1955. Their two-part paper first developed the theory of kinematic waves using the motion of water as an example. In the second half, they extended the theory to traffic on "crowded arterial roads." This paper was primarily concerned with developing the idea of traffic "humps" (increases in flow) and their effects on speed, especially through bottlenecks.<ref name=lighthill_whitham_1955>{{cite journal |last1=Lighthill |first1=M.J.|last2=Whitham |first2=G.B. |year= 1955 |title=On kinematic waves. I: Flood movement in long rivers. II: A theory of traffic flow on long crowded roads
+ |journal=[[Proceedings of the Royal Society]]
+ |volume=229A |issue=4 |pages=281–345
+}}
+</ref>
+
+The authors began by discussing previous approaches to traffic flow theory. They note that at the time there had been some experimental work, but that "theoretical approaches to the subject [were] in their infancy." One researcher in particular, John Glen Wardrop, was primarily concerned with statistical methods of examination, such as space mean speed, time mean speed, and "the effect of increase of flow on overtaking" and the resulting decrease in speed it would cause. Other previous research had focused on two separate models: one related traffic speed to traffic flow and another related speed to the headway between vehicles.<ref name="lighthill_whitham_1955"/>
+
+The goal of Lighthill and Whitham, on the other hand, was to propose a new method of study "suggested by theories of the flow about supersonic projectiles and of flood movement in rivers." The resulting model would capture both of the aforementioned relationships, speed-flow and speed-headway, into a single curve, which would "[sum] up all the properties of a stretch of road which are relevant to its ability to handle the flow of congested traffic." The model they presented related traffic flow to concentration (now typically known as density). They wrote, "The fundamental hypothesis of the theory is that at any point of the road the flow q (vehicles per hour) is a function of the concentration k (vehicles per mile)." According to this model, traffic flow resembled the flow of water in that "Slight changes in flow are propagated back through the stream of vehicles along 'kinematic waves,' whose velocity relative to the road is the slope of the graph of flow against concentration." The authors included an example of such a graph; this flow-versus-concentration (density) plot is still used today (see figure 3 above).<ref name="lighthill_whitham_1955"/>
+
+The authors used this flow-concentration model to illustrate the concept of shock waves, which slow down vehicles which enter them, and the conditions that surround them. They also discussed bottlenecks and intersections, relating both to their new model. For each of these topics, flow-concentration and time-space diagrams were included. Finally, the authors noted that no agreed-upon definition for capacity existed, and argued that it should be defined as the "maximum flow of which the road is capable." Lighthill and Whitham also recognized that their model had a significant limitation: it was only appropriate for use on long, crowded roadways, as the "continuous flow" approach only works with a large number of vehicles.<ref name="lighthill_whitham_1955"/>
+
+===Components of the kinematic wave model of traffic flow theory===
+The kinematic wave model of traffic flow theory is the simplest dynamic traffic flow model that reproduces the propagation of [[traffic wave]]s. It is made up of three components: the [[Fundamental diagram of traffic flow|fundamental diagram]], the conservation equation, and initial conditions. The law of conservation is the fundamental law governing the kinematic wave model:
+
+{{in5}}<math>\frac{\partial k}{\partial t} + \frac{\partial q}{\partial x} =0,</math>
+
+The fundamental diagram of the kinematic wave model relates traffic flow with density, as seen in figure 3 above. It can be written as:
+
+{{in5}}<math>{q}={F(k)}</math>
+
+Finally, initial conditions must be defined to solve a problem using the model. A boundary is defined to be <math>{k(t,x)}</math>, representing density as a function of time and position. These boundaries typically take two different forms, resulting in initial value problems (IVPs) and boundary value problems (BVPs). Initial value problems give the traffic density at time <math>{t}={0}</math>, such that <math>{k(0,x)}={g(x)}</math>, where <math>{g(x)}</math> is the given density function. Boundary value problems give some function <math>{g(t)}</math> that represents the density at the <math>{x=0}</math> position, such that <math>{k(t,0)}={g(t)}</math>.
+The model has many uses in traffic flow. One of the primary uses is in modeling traffic bottlenecks, as described in the following section.
+
+==Traffic bottleneck==
+Traffic bottlenecks are disruptions of traffic on a roadway caused either due to road design, traffic lights, or accidents. There are two general types of bottlenecks, stationary and moving bottlenecks. Stationary bottlenecks are those that arise due to a disturbance that occurs due to a stationary situation like narrowing of a roadway, an accident. Moving bottlenecks on the other hand are those vehicles or vehicle behavior that causes the disruption in the vehicles which are upstream of the vehicle. Generally, moving bottlenecks are caused by heavy trucks as they are slow moving vehicles with less acceleration and also may make lane changes.7
+
+{{Pie chart
+| radius=110
+| caption= Causes of traffic congestion in the United States
+| label1 = Bottlenecks
+| value1 = 40
+| label2 = Traffic incidents
+| value2 = 25
+| label3 = Work zones
+| value3 = 10
+| label4 = Bad weather
+| value4 = 15
+| label5 = Poor signal timing
+| value5 = 5
+| label6 = Special events / other
+| value6 = 5
+}}
+Bottlenecks are important considerations because they impact the flow in traffic, the average speeds of the vehicles. The main consequence of a bottleneck is an immediate reduction in capacity of the roadway. The Federal Highway Authority has stated that 40% of all congestion is from bottlenecks.{{cn|date=February 2023}}
+
+===Stationary bottleneck===
+[[File:Wikipedia TrafficBottlenecks regular.svg|thumb|upright=1.35|Figure 18]]
+The general cause of stationary bottlenecks are lane drops which occurs when the a multilane roadway loses one or more its lane. This causes the vehicular traffic in the ending lanes to merge onto the other lanes.
+
+===Moving bottleneck===
+As explained above, moving bottlenecks are caused due to slow moving vehicles that cause disruption in traffic. Moving bottlenecks can be active or inactive bottlenecks. If the reduced capacity(q<sub>u</sub>) caused due to a moving bottleneck is greater than the actual capacity(μ) downstream of the vehicle, then this bottleneck is said to be an active bottleneck.
+
+==Classical traffic flow theories==
+The generally accepted classical fundamentals and methodologies of traffic and transportation theory are as follows:
+
+# The Lighthill-Whitham-Richards (LWR) model introduced in 1955&ndash;56.<ref name=lighthill_whitham_1955/><ref name="RichardsLWR">[http://pubsonline.informs.org/doi/abs/10.1287/opre.4.1.42 P.I. Richards, "Shockwaves on the highway". Oper. Res., 4, 42-51 (1956)]</ref> Daganzo introduced a cell-transmission model (CTM) that is consistent with the LWR model.<ref name="Daganzo CTM">{{cite journal| doi=10.1016/0191-2615(94)90002-7 | volume=28 | issue=4 | title=The cell transmission model: A dynamic representation of highway traffic consistent with the hydrodynamic theory | year=1994 | journal=Transportation Research Part B: Methodological | pages=269–287 | last1 = Daganzo | first1 = Carlos F.| bibcode=1994TRPB...28..269D }}</ref>
+# A traffic flow instability that causes a growing wave of a local reduction of the vehicle speed. This classical traffic flow instability was introduced in 1959&ndash;61 in the General Motors (GM) car-following model by Herman, Gazis, Montroll, Potts, and Rothery.<ref name="GM1">[http://pubsonline.informs.org/doi/abs/10.1287/opre.7.1.86 R. Herman, E.W. Montroll, R.B. Potts, and R.W. Rothery, "Traffic dynamics: analysis of stability in car following". Oper. Res., 7, 86-106 (1959)]</ref><ref name="GM2">[http://pubsonline.informs.org/doi/abs/10.1287/opre.9.4.545 D.C. Gazis, R. Herman, and R.W. Rothery. "Nonlinear follow-the-leader models of traffic flow". Oper. Res., 9, 545-567 (1961)]</ref> The classical traffic flow instability of the GM model has been incorporated in a huge number of traffic flow models like Gipps's model, Payne's model, Newell's optimal velocity (OV) model, Wiedemann's model, Whitham's model, the Nagel-Schreckenberg (NaSch) [[cellular automaton]] (CA) model, Bando et al. OV model, Treiber's IDM, Krauß model, the Aw-Rascle model and many other well-known microscopic and macroscopic traffic-flow models, which are the basis of [[traffic simulation]] tools widely used by traffic engineers and researchers (see, e.g., references in review<ref name="KernerReview">{{cite journal| doi=10.1016/j.physa.2013.06.004 | volume=392 | issue=21 | title=Criticism of generally accepted fundamentals and methodologies of traffic and transportation theory: A brief review | year=2013 | journal=Physica A: Statistical Mechanics and Its Applications | pages=5261–5282 | last1 = Kerner | first1 = Boris S.| bibcode=2013PhyA..392.5261K }}</ref>).
+# The understanding of highway capacity as a ''particular'' value. This understanding of road capacity was probably introduced in 1920&ndash;35 (see <ref name="Greenshields">[http://pubsonline.informs.org/doi/abs/10.1287/opre.7.1.86 Greenshields, B.D. "A study of traffic capacity". Highway Research Board Proceedings, 14, 448–477 (1935) )]</ref>). Currently, it is assumed that highway capacity of free flow at a highway bottleneck is a stochastic value. However, in accordance with the classical understanding of highway capacity, it is assumed that at a given time instant there can be only one particular value of this stochastic highway capacity (see references in the book<ref name="Elefteriadou">{{cite book
+ | last = Elefteriadou | first = Lily | author-link = Lily Elefteriadou
+ | doi = 10.1007/978-1-4614-8435-6
+ | publisher = Springer | location = New York
+ | series = Springer Optimization and Its Applications
+ | title = An Introduction to Traffic Flow Theory
+ | volume = 84
+ | year = 2014| isbn = 978-1-4614-8434-9 }}</ref>).
+# Wardrop's user equilibrium (UE) and system optimum (SO) principles for traffic and transportation network optimization and control.<ref name="Wardrop">[http://www.icevirtuallibrary.com/content/article/10.1680/ipeds.1952.11259 J.G. Wardrop, "Some theoretical aspects of road traffic research", in Proc. of Inst. of Civil Eng. II., 1, 325—362 (1952)]</ref>
+
+=== Alternatives: Three phase traffic theory ===
+{{Primary sources|section|date=March 2025}}
+[[Three-phase traffic theory]] is an alternative theory of traffic flow created by [[Boris Kerner]] at the end of 1990s.<ref name="KernerP1998A">[https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.81.3797 Boris S. Kerner, "Experimental Properties of Self-Organization in Traffic Flow" Physical Review Letters 81, 3797-3800 (1998). doi: 10.1103/PhysRevLett.81.3797]</ref><ref name="KernerP1999A">[https://journals.sagepub.com/doi/abs/10.3141/1678-20 Boris S. Kerner, "Congested Traffic Flow: Observations and Theory" Transportation Research Record, 1678, 160-167 (1999). doi: 10.3141/1678-20]</ref><ref name="KernerP1999B">[https://iopscience.iop.org/article/10.1088/2058-7058/12/8/30 Boris S. Kerner, "The Physics of Traffic" Physics World 12, No. 8, 25-30 (August 1999). doi: 10.1088/2058-7058/12/8/30]</ref> Three-phase theory states that at any time instance there is a range of highway capacities of free flow at a bottleneck. The capacity range is between some maximum and minimum capacities. The range of highway capacities of free flow at the bottleneck in three-phase traffic theory contradicts fundamentally classical traffic theories as well as methods for traffic management and traffic control which at any time instant assume the existence of a particular deterministic or stochastic highway capacity of free flow at the bottleneck.{{Citation needed|date=March 2025}}
+
+==Newell-Daganzo Merge Models==
+[[File:Diagram for Newell daganzo merge model.png|thumb|upright=1.35|right|The diagram of Newell-Daganzo merge model and its variables]]
+
+In the condition of traffic flows leaving two branch roadways and merging into a single flow through a single roadway, determining the flows that pass through the merging process and the state of each branch of roadways becomes an important task for traffic engineers. The [[Newell-Daganzo merge model]] is a good approach to solve these problems. This simple model is the output of the result of both Gordon Newell's description of the merging process<ref>{{cite book |last1= Newell |first1= Gordon |title= Applications of Queueing Theory |edition= 2nd|year= 1982 |publisher= Chapman and Hall|location= London }}</ref> and the Daganzo's [[Cell Transmission Model|cell transmission model]].<ref>{{cite journal |url=http://escholarship.org/uc/item/9pz309w7;jsessionid=916E06317A6CD10953CA769F0E2C8D23 |title=The Cell Transmission Model, part II: Network Traffic|author=Daganzo, Carlos |journal=Transportation Research Part B: Methodological|volume= 28|issue=2 |pages=279–293 |year=1994}}</ref> In order to apply the model to determine the flows which exiting two branch of roadways and the stat of each branch of roadways, one needs to know the capacities of the two input branches of roadways, the exiting capacity, the demands for each branch of roadways, and the number of lanes of the single roadway. The merge ratio will be calculated in order to determine the proportion of the two input flows when both of branches of roadway are operating in congested conditions.
+
+As can be seen in a simplified model of the process of merging,<ref>{{cite journal |url=http://www.uctc.net/research/papers/722.pdf |title=Driver Turn-Taking Behavior in Congested Freeway Merges|author1=Cassidy, Michael J. |author2=Ahn, Soyoung |journal=Transportation Research Record: Journal of the Transportation Research Board|volume= 1934 |pages=140–147 |year=2005 |doi=10.3141/1934-15}}</ref> the exiting capacity of the system is defined to be μ, the capacities of the two input branches of roadways are defined as μ<sub>1</sub> and μ<sub>2</sub>, and the demands for each branch of roadways are defined as q<sub>1</sub><sup>D</sup> and q<sub>2</sub><sup>D</sup>. The q<sub>1</sub> and q<sub>2</sub> are the output of the model which are the flows that pass through the merging process. The process of the model is based on the assumption that the sum of capacities of the two input branches of roadways is less than the exiting capacity of the system, μ<sub>1</sub>+μ<sub>2</sub> ≤ μ.
+==Car-following models==
+Car-following models describe how one vehicle follows another vehicle in an uninterrupted traffic flow. They are a type of [[microscopic traffic flow model]].
+
+===Examples of car-following models===
+*[[Newell's car-following model]] 
+*Louis A. Pipes started researching and gaining acknowledgment from the public in the early 1950s. Pipes car-following model <ref>{{Cite journal | doi=10.1063/1.1721265|bibcode = 1953JAP....24..274P|title = An Operational Analysis of Traffic Dynamics| journal=Journal of Applied Physics| volume=24| issue=3| pages=274–281|year = 1953|last1 = Pipes|first1 = Louis A.}}</ref> is based on a safe driving rule in the [[California Motor Vehicle Code]], and this model utilized an assumption of safe distance: a good rule for following another vehicle is to allocate an inter-vehicle distance of at least the length of a car for every ten miles per hour of vehicle speed. 
+*To capture the potential nonlinear effects in the dynamics of car following, G. F. Newell proposed a nonlinear car-following model<ref>{{Cite journal |jstor = 167493|title = Nonlinear Effects in the Dynamics of Car Following|journal = Operations Research|volume = 9|issue = 2|pages = 209–229|last1 = Newell|first1 = G. F.|year = 1961|doi = 10.1287/opre.9.2.209}}</ref> based on empirical data. Unlike Pipes model which is solely relying on rules of safe driving, Newell nonlinear model aims at capturing the correct shape of fundamental diagrams (e.g., density-speed, flow-speed, density-flow, spacing-speed, pace-headway, etc.). 
+*The Optimal Velocity Model (OVM) was introduced by Bando et al. in 1995 <ref>{{Cite journal | doi=10.1103/PhysRevE.51.1035|pmid = 9962746|bibcode = 1995PhRvE..51.1035B|title = Dynamical model of traffic congestion and numerical simulation| journal=Physical Review E| volume=51| issue=2| pages=1035–1042|year = 1995|last1 = Bando|first1 = M.| last2=Hasebe| first2=K.| last3=Nakayama| first3=A.| last4=Shibata| first4=A.| last5=Sugiyama| first5=Y.}}</ref> based on the assumption that each driver tries to reach to the optimal velocity according to the inter-vehicle difference and velocity difference between preceding vehicles.
+*[[Intelligent driver model]] is widely adopted in the research of Connected Vehicle (CV) and Connected and Autonomous Vehicle (CAV).
+*Fadhloun-[[Hesham Rakha|Rakha]] model (FR model) is a human-behavior model that explicitly considers [[vehicle dynamics]] in its formulation.<ref>{{Cite journal |last=Fadhloun |first=Karim |last2=Rakha |first2=Hesham |date=March 2020 |title=A novel vehicle dynamics and human behavior car-following model: Model development and preliminary testing |url=https://linkinghub.elsevier.com/retrieve/pii/S2046043018301631 |journal=International Journal of Transportation Science and Technology |language=en |volume=9 |issue=1 |pages=14–28 |doi=10.1016/j.ijtst.2019.05.004|doi-access=free }}</ref>
+
+==See also==
+* [[Braess's paradox]]
+* [[Data flow]]
+* [[Dijkstra's algorithm]]
+* [[Epidemiology of motor vehicle collisions]]
+* [[Floating car data]]
+*[[Green transport hierarchy]]
+* [[Infrared traffic logger]]
+* [[Truck lane restriction]]
+* [[Road traffic control]]
+* [[Road traffic safety#Statistics]]
+* [[Rule 184]]
+* [[Traffic counter]]
+* [[Traffic engineering (transportation)|Traffic engineering]]
+* [[Turning movement counters]]
+
+==References==
+{{Reflist}}
+
+==Further reading==
+A survey about the state of art in traffic flow modeling:
+
+*N. Bellomo, V. Coscia, M. Delitala, On the Mathematical Theory of Vehicular Traffic Flow I. Fluid Dynamic and Kinetic Modelling, ''Math. Mod. Meth. App. Sc.'', Vol. 12, No. 12 (2002) 1801–1843
+*S. Maerivoet, ''[https://lirias.kuleuven.be/bitstream/1979/348/2/dissertation-svenmaerivoet.pdf Modelling Traffic on Motorways: State-of-the-Art, Numerical Data Analysis, and Dynamic Traffic Assignment]'', Katholieke Universiteit Leuven, 2006
+*M. Garavello and B. Piccoli, Traffic Flow on Networks, American Institute of Mathematical Sciences (AIMS), Springfield, MO, 2006. pp.&nbsp;xvi+243 {{ISBN|978-1-60133-000-0}}
+*Carlos F.Daganzo, "Fundamentals of Transportation and Traffic Operations.", Pergamon-Elsevier, Oxford, U.K. (1997)
+*[https://www.springer.com/engineering/mechanical+eng/book/978-3-642-02604-1 B.S. Kerner, ''Introduction to Modern Traffic Flow Theory and Control: The Long Road to Three-Phase Traffic Theory'', Springer, Berlin, New York 2009]
+*Cassidy, M.J. and R.L. Bertini. "Observations at a Freeway Bottleneck." ''Transportation and Traffic Theory'' (1999).
+*Daganzo, Carlos F. "A Simple Traffic Analysis Procedure." ''Networks and Spatial Economics'' 1.i (2001): 77–101.
+*Lindgren, Roger V.F. "Analysis of Flow Features in Queued Traffic on a German Freeway." ''Portland State University'' (2005).
+*Ni, B. and J.D. Leonard. "Direct Methods of Determining Traffic Stream Characteristics by Definition." ''Transportation Research Record'' (2006).
+
+Useful books from the physical point of view:
+
+*[https://www.springer.com/physics/complexity/book/978-3-642-32459-8 M. Treiber and A. Kesting, "Traffic Flow Dynamics", Springer, 2013]
+*[https://www.springer.com/physics/complexity/book/978-3-540-20716-0 B.S. Kerner, ''The Physics of Traffic'', Springer, Berlin, New York 2004]
+*[http://xstructure.inr.ac.ru/x-bin/theme2.py?arxiv=cond-mat&level=2&index1=28 Traffic flow on arxiv.org]
+*May, Adolf. ''Traffic Flow Fundamentals''. Prentice Hall, Englewood Cliffs, NJ, 1990.
+*Taylor, Nicholas. ''[http://www.contram.com/download/NETS_CONTRAM_DTA.pdf The Contram dynamic traffic assignment model]'' [[Transport Research Laboratory|TRL]] 2003
+
+==External links==
+*[http://hcm.trb.org/ The Transportation Research Board's (TRB) fifth edition of the Highway Capacity Manual (HCM 2010)]
+*The [https://sites.google.com/view/trafficforecasting/home Traffic Forecasting Website] (T. Bouwmans, Univ. La Rochelle, France) contains a comprehensive list of the references in the field, and links to available datasets and software.
+
+{{Portal bar|Mathematics|Roads|Transport}}
+{{Authority control}}
+
+{{DEFAULTSORT:Traffic Flow}}
+[[Category:Traffic flow| ]]
+[[Category:Road transport]]
+[[Category:Mathematical physics]]
+[[Category:Conservation equations]]
+[[Category:Road traffic management]]

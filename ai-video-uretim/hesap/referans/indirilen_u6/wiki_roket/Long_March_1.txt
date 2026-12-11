@@ -1,0 +1,136 @@
+{{Short description|First member of China's Long March rocket family}}
+{{about|the rocket|the submarine|Chinese submarine Changzheng 1}}
+{{Use British English|date=December 2021}}
+{{Use dmy dates|date=December 2021}}
+{{Infobox rocket
+| name           = Long March 1<br/>Changzheng-1 (CZ-1)
+| image          = Lanzador orbital chino CZ-1B.svg
+| caption        = 
+| upright        = 0.4
+| function       = [[Small-lift launch vehicle]]
+| manufacturer   = {{Unbulleted indent list
+  | [[China Academy of Space Technology]]
+  | [[China Aerospace Science and Technology Corporation]]
+  | [[Moscow Aviation Institute]]
+  }}
+| country-origin = China
+| cpl            = 
+| cpl-year       = 
+| height         = {{cvt|29.86|m}}
+| diameter       = {{cvt|2.25|m}}
+| mass           = {{cvt|81570|kg}}
+| stages         = 3
+| capacities     = {{Infobox rocket/Payload
+| location       = [[Low Earth orbit]]
+| kilos          = {{cvt|300|kg}}
+ }}
+| family         = [[Long March (rocket family)|Long March]]
+| derivatives    = 
+| comparable     = 
+| status         = Retired
+| sites          = [[Jiuquan Satellite Launch Center]]
+| launches       = 2
+| success        = 2
+| partial        = 
+| other_outcome  = 
+| first          = 24 April 1970
+| last           = 3 March 1971
+| payloads       = [[Dong Fang Hong I]]
+
+| stagedata      = {{Infobox rocket/Stage 
+ | type          = stage
+ | diff          = 
+ | stageno       = First
+ | name          = 
+ | length        = {{cvt|17.835|m}}
+ | diameter      = {{cvt|2.25|m}}
+ | empty         = {{cvt|4180|kg}}
+ | gross         = {{cvt|65250|kg}} 
+ | engines       = 1 [[YF-1#Modules|YF-2A]] (4 x [[YF-1|YF-1A]])
+ | thrust        = {{cvt|1101.2|kN}} (sea level)<br/>{{cvt|1214.4|kN}} (vacuum level)
+ | SI            = {{cvt|242.5|isp}} (sea level)<br/>{{cvt|267.4|isp}} (vacuum level)
+ | burntime      = About 130 seconds <ref>{{cite web|url=http://www.braeunig.us/space/specs/lgmarch.htm|title=Space Launchers - Long March|access-date=21 April 2015|archive-date=8 April 2023|archive-url=https://web.archive.org/web/20230408072844/http://www.braeunig.us/space/specs/lgmarch.htm|url-status=live}}</ref>
+ | fuel          = [[Unsymmetrical dimethylhydrazine|UDMH]]/[[Red fuming nitric acid#Compositions|AK27S]]
+ }}
+
+{{Infobox rocket/Stage 
+ | type          = stage
+ | diff          = 
+ | stageno       = Second
+ | name          = 
+ | length        = {{cvt|7.486|m}}
+ | diameter      = {{cvt|2.25|m}}
+ | empty         = {{cvt|2340|kg}}
+ | gross         = {{cvt|13550|kg}} 
+ | engines       = [[YF-3|YF-3A]]
+ | thrust        = {{cvt|320.2|kN}}
+ | SI            = {{cvt|286.9|isp}}
+ | burntime      = About 126 seconds
+ | fuel          = [[Unsymmetrical dimethylhydrazine|UDMH]]/[[Red fuming nitric acid#Compositions|AK27S]]
+ }}
+
+{{Infobox rocket/Stage 
+ | type          = stage
+ | diff          = 
+ | stageno       = Third
+ |solid=yes
+ | name          = FG-02
+ | length        = {{cvt|4.565|m}}
+ | diameter      = {{cvt|0.77|m}}
+ | empty         = {{cvt|400|kg}}
+ | gross         = {{cvt|2200|kg}} 
+ | engines       = [[FG-02]]
+ | thrust        = {{cvt|181|kN}}
+ | SI            = {{cvt|254|isp}}
+ | burntime      = 38 seconds
+ | fuel          = Solid: [[Polysulfide polymer|Polysulfide]]/[[Ammonium perchlorate|AP]]
+ }}
+}}
+
+The '''Long March 1''' ({{Langx|zh|长征一号|Chángzhēng yī hào|label=none}}, '''CZ-1''', [[NATO reporting name#US Department of Defense variations|DoD]]: '''CSL-1'''),<ref>{{cite web|url=http://astronautix.com/lvs/cz1.htm|title=CZ-1|publisher=Astronautix.com|access-date=21 April 2015|url-status=dead|archive-url=https://web.archive.org/web/20080516211620/http://www.astronautix.com/lvs/cz1.htm|archive-date=16 May 2008}}</ref><ref>{{Cite web |title=Western Designations of Soviet/Russian and Chinese Military Aircraft and Missiles |url=https://www.designation-systems.net/non-us/wdrc.html |access-date=2026-07-29 |website=www.designation-systems.net}}</ref> was the first member of China's [[Long March 1 (rocket family)|Long March rocket family]].<ref>{{cite book|title=问鼎苍穹：共和国航天纪实|publisher=江苏文艺出版社|year=2009|isbn=978-7-5399-3457-0|location=中国南京|page=128}}</ref> Like the U.S.'s and the [[Soviet Union]]'s first rockets, it was based on a class of [[Ballistic missile|ballistic missiles]], namely the [[DF-3A|DF-3]] class.<ref>{{cite web|title=Long March|url=https://www.britannica.com/technology/Chang-Zheng|access-date=2020-12-16|publisher=Encyclopedia Britannica|archive-date=23 March 2021|archive-url=https://web.archive.org/web/20210323202121/https://www.britannica.com/technology/Chang-Zheng|url-status=live}}</ref> Long March 1's first flight launched China's [[List of first satellites by country|first satellite]] [[Dong Fang Hong 1]] to space on 24 April 1970.
+
+== History ==
+Development started in January 1965 as the [[Seventh Ministry of Machine Building]] issued a design task. The two stage liquid fueled [[DF-4]] was modified by adding a third stage in order to reach the desired orbit. Long March 1's first flight launched China's first satellite [[Dong Fang Hong 1]] to space on 24 April 1970. The rocket was operational during 1970–1971. [[Wang Xiji]] was the chief designer of the rocket.<ref name="Stokes">{{cite book|url=https://ssi.armywarcollege.edu/pdffiles/PUB52.pdf|title=The Lessons of History: The Chinese people's Liberation Army at 75|last=Stokes|first=Mark A.|date=July 2003|publisher=Strategic Studies Institute|isbn=978-1-58487-126-2|editor1=Laurie Burkitt|page=235|chapter=The People's Liberation Army and China's Space and Missile Development|editor2=Andrew Scobell|editor3=Larry Wortzel|editor3-link=Larry Wortzel|access-date=2 December 2023|archive-date=27 February 2023|archive-url=https://web.archive.org/web/20230227231439/https://ssi.armywarcollege.edu/pdffiles/PUB52.pdf|url-status=dead}}</ref>
+
+==Launch history==
+{{main|List of Long March launches}}
+
+{| class="wikitable" style="margin: 1em auto 1em auto; text-align:left;"
+!Launch ([[UTC]])
+!Launch site
+!Payload
+!Orbit
+!Outcome
+!Notes
+|-
+
+|style="text-align:right;"| 24 April 1970<br/>13:35
+|[[Jiuquan Satellite Launch Center|Jiuquan]], [[Jiuquan Launch Area 2|LA-2A]]
+|[[Dong Fang Hong 1]]
+|style="text-align:center;"|[[Medium Earth orbit|MEO]]
+|{{Success}}
+|First satellite launched by China.
+|-
+
+|style="text-align:right;"| 3 March 1971<br/>12:15
+|Jiuquan, LA-2A
+|[[Shijian|Shijian 1]]
+|style="text-align:center;"|LEO
+|{{Success}}
+|
+|}
+
+== See also ==
+{{Portal|Spaceflight|China}}
+* [[DF-4]] - [[ICBM]] on which this rocket is based
+* [[Long March 1D]] - Other member of this rocket family
+* [[YF-1#Modules|YF-2A]] - Main propulsion module
+* [[FG-02]] - Upper stage
+
+== References ==
+{{Reflist|30em}}
+
+{{Long March rockets}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Vehicles introduced in 1970]]

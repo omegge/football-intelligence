@@ -1,0 +1,51 @@
+{{Short description|Expendable carrier rocket}}
+{{Infobox Rocket
+|function       = Experimental carrier rocket
+|image   =  Lambda Rocket Launcher.jpg
+|caption =  A model of the L-4S-5 rocket at the National Museum of Nature and Science in Tokyo
+|manufacturer   = [[Institute of Space and Astronautical Science|ISAS]]<br/>[[Nissan]]
+|country-origin = Japan
+|height       = {{convert|16.5|m}}
+|diameter     = {{convert|0.74|m}}
+|mass         = {{convert|9400|kg}}
+|stages       = 4
+|capacities =  
+  {{Infobox Rocket/Payload
+  |location =  [[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|26|kg}}<ref>{{cite web|title=Lambda 4S |url=http://www.astronautix.com/l/lambda4s.html|publisher=Astronautix|access-date=12 December 2022}}</ref>
+  }}
+|family      = [[Lambda (rocket family)|Lambda]]
+|derivatives = [[Lambda 4SC]]
+|status   = Retired
+|sites    = [[Uchinoura Space Center|Kagoshima]] [[Kagoshima Pad L|Pad L]]
+|launches = 5
+|success  = 1
+|fail     = 4
+|first    = 26 September 1966
+|last     = 11 February 1970
+|payloads = [[Ohsumi (satellite)|Ohsumi]]
+}}
+The '''Lambda 4S''' or '''L-4S''' was an experimental Japanese [[expendable launch system|expendable]] [[launch vehicle|carrier rocket]]. It was produced by [[Nissan]] and the [[Institute of Space and Astronautical Science]] and launched five times between 1966 and 1970 with [[Ohsumi (satellite)|Ohsumi]] technology demonstration satellites. The first four launches failed, however the fifth, launched on 11 February 1970, successfully placed Ohsumi-5, the first Japanese satellite, into orbit.<ref name="JSR">{{cite web|url=http://planet4589.org/space/lvdb/launch/Lambda|title=Lambda|last=McDowell|first=Jonathan|work=Orbital and Suborbital Launch Database|publisher=Jonathan's Space Page|access-date=2009-05-08|archive-date=2012-10-19|archive-url=https://web.archive.org/web/20121019064705/http://www.planet4589.org/space/lvdb/launch/Lambda|url-status=dead}}</ref><ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/lambda.htm|title=Lambda|last=Wade|first=Mark|publisher=Encyclopedia Astronautica|access-date=2009-05-08|url-status=dead|archive-url=https://web.archive.org/web/20121022140407/http://www.astronautix.com/lvs/lambda.htm|archive-date=2012-10-22}}</ref>
+
+The Lambda 4S consisted of four stages, with two [[booster rockets]] augmenting the first stage. [[SB-310]] rockets were used as boosters, with an [[L735]] first stage. The second stage was a reduced length derivative of the L735, whilst an [[L500]] was used as the third stage.<ref name="Vehicles">{{cite web|url=http://psas.pdx.edu/orbital_vehicle_comparison/ |title=Comparison of Orbital Vehicles |access-date=2015-10-16 |url-status=dead|archive-url=https://web.archive.org/web/20151016221033/http://psas.pdx.edu/orbital_vehicle_comparison/ |archive-date=October 16, 2015 }}</ref> The fourth stage was an [[L480S]]. All four stages burned [[solid-fuel rocket|solid propellant]].<ref name="EA"/>
+
+The Lambda 4S could place {{convert|26|kg}} of payload into [[low Earth orbit]]. It was launched from the [[Uchinoura Space Center|Kagoshima Space Centre]]. Following its retirement in 1970, a [[sounding rocket]] derived from it, the [[Lambda 4SC]], flew three times in order to test technologies for the Mu rockets to follow. The [[Mu (rocket family)|Mu]] replaced Lambda for orbital launches.
+
+==See also==
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.isas.jaxa.jp/en/missions/launch_vehicles/l-4s-5.html ISAS L-4S web page]
+*[http://www.isas.jaxa.jp/e/japan_s_history/detail/challenge.shtml The Challenge of Japan's First Satellite]
+
+{{Japanese launch systems}}
+{{Expendable launch systems}}
+
+[[Category:Solid-fuel rockets]]
+[[Category:Space launch vehicles of Japan]]
+[[Category:Microsatellite launch vehicles]]
+[[Category:Nissan vehicles]]

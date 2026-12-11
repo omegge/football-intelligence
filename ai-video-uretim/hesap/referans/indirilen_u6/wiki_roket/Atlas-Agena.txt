@@ -1,0 +1,298 @@
+{{Short description|American expendable launch system}}
+{{Infobox rocket
+|name = Atlas-Agena
+|image = Atlas Agena launching Lunar Orbiter 4.jpg
+|caption = An Atlas-Agena launching [[Lunar Orbiter 4]]
+|manufacturer = [[Convair]]/[[General Dynamics]]
+|function = [[Expendable launch system]]
+|country-origin = United States
+|height       =  {{convert|118.0|ft|m|sp=us}}
+|diameter     =  {{convert|10.0|ft|m|sp=us}}
+|width        =  {{convert|16.0|ft|m|sp=us}}
+|mass         =  {{convert|341000|lb|kg}}
+|stages       =  2½
+<!----Payloads---->
+|capacities =  <!--insert one of the following templates for each payload:-->
+  {{Infobox rocket/payload
+  |location =  [[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|2200|lb|kg}}
+  }}
+  {{Infobox rocket/payload
+  |location =  [[Geostationary orbit|GEO]] 
+  |kilos    =  {{convert|1540|lb|kg}}
+  }}
+  {{Infobox rocket/payload
+  |location =  [[Trans Lunar Injection|TLI]]
+  |kilos    =  {{convert|850|lb|kg}}
+  }}
+  {{Infobox rocket/payload
+  |location =  [[Escape velocity|escape]]
+  |kilos    =  {{convert|575|lb|kg}}
+  }}
+|status = Retired
+|sites = [[Cape Canaveral Air Force Station Launch Complex 12|LC-12]], [[Cape Canaveral Air Force Station Launch Complex 13|13]] & [[Cape Canaveral Air Force Station Launch Complex 14|14]], [[Cape Canaveral Air Force Station|CCAFS]]<br />[[Vandenberg AFB Space Launch Complex 3|SLC-3]] & [[Vandenberg AFB Space Launch Complex 4|4]], [[Vandenberg AFB|Vandenberg]]
+|fail = 13
+|partial = 3
+|success = 93
+|launches = 109
+|first = 26 February 1960
+|last = 27 June 1978
+<!--Stages/boosters (optional)-->
+|stagedata    =  <!--insert one of the following templates for each stage:-->
+  {{Infobox rocket/stage
+  |type       =  booster
+  |number     =  1
+  |width      =  {{convert|16.0|ft|m|sp=us}}
+  |empty      =  <!--empty mass of a single booster/stage in kilograms, optional, use {{convert}}-->
+  |engines    =  2
+  |thrust     =  {{convert|233000|lbf|kN}}
+  |SI         =  <!--specific impulse of an individual booster/stage, in secs, optional-->
+  |burntime   =  134 seconds
+  |fuel       =  [[RP-1]]/[[LOX]]
+  }}
+  {{Infobox rocket/stage
+  |type       = stage
+  |stageno    = First
+  |number     =  <!--number of boosters, required if type = booster-->
+  |length     =  <!--length of a single booster/stage in metres, optional, use {{convert}}-->
+  |diameter   =  {{convert|10.0|ft|m|sp=us}}
+  |empty      =  <!--empty mass of a single booster/stage in kilograms, optional, use {{convert}}-->
+  |gross      =  <!--gross (fuelled) mass of a single booster/stage, optional--> 
+  |engines    =  1
+  |thrust     =  {{convert|67,000|lbf|kN}}
+  |SI         =  <!--specific impulse of an individual booster/stage, in secs, optional-->
+  |burntime   =  5 minutes
+  |fuel       =  [[RP-1]]/[[LOX]]
+  }}
+  {{Infobox rocket/stage
+  |type       = stage
+  |stageno    = Second
+  |name       =  [[RM-81 Agena|Agena D]]
+  |length     =  {{convert|248|in|m|sp=us}}
+  |diameter   =  {{convert|5.0|ft|m|sp=us}}
+  |empty      =  <!--empty mass of a single booster/stage in kilograms, optional, use {{convert}}-->
+  |gross      =  <!--gross (fuelled) mass of a single booster/stage, optional--> 
+  |engines    =  1 [[Bell Aerospace]] [[XLR81|8247]]
+  |thrust     =  {{convert|16000|lbf|kN}}
+  |SI         =  <!--specific impulse of an individual booster/stage, in secs, optional-->
+  |burntime   =  265 seconds
+  |fuel       =  [[UDMH]]/[[red fuming nitric acid|IRFNA]]
+  }}
+}}
+The '''Atlas-Agena''' was an American [[expendable launch system]] derived from the [[SM-65 Atlas]] missile. It was a member of the [[Atlas (rocket family)|Atlas]] family of rockets, and was launched 109 times between 1960 and 1978.<ref name="EA">{{Cite web |last=Wade |date=2008-08-14 |title=Atlas |url=http://www.astronautix.com/lvs/atlas.htm |access-date=2024-09-19 |website=Encyclopedia Astronautica|archive-url=https://web.archive.org/web/20080814122431/http://www.astronautix.com/lvs/atlas.htm |archive-date=2008-08-14 }}</ref> It was used to launch the first five [[Mariner program|Mariner]] uncrewed probes to the planets [[Venus]] and [[Mars]], and the [[Ranger program|Ranger]] and [[Lunar Orbiter program|Lunar Orbiter]] uncrewed probes to the Moon. The upper stage was also used as an uncrewed orbital [[Agena target vehicle|target vehicle]] for the [[Project Gemini|Gemini]] crewed spacecraft to practice [[space rendezvous|rendezvous]] and [[docking and berthing of spacecraft|docking]]. However, the launch vehicle family was originally developed for the Air Force and most of its launches were classified DoD payloads.
+
+The Atlas-Agena was a two-and-a-half-stage rocket, with a [[SM-65 Atlas#'Stage-and-a-half'|stage-and-a-half]] Atlas missile as the first stage, and an [[RM-81 Agena]] second stage. Initially, [[SM-65D Atlas|Atlas D]] missiles, redesignated as the LV-3, were used as the first stage.<ref>{{Cite web |last=Krebs |title=Atlas Agena |url=https://space.skyrocket.de/doc_lau/atlas_agena.htm |access-date=2024-09-19 |website=Gunter's Space Page |language=en}}</ref> These were later replaced by the standardized [[Atlas SLV-3]], and its derivatives, the SLV-3A and B. The final Atlas-Agena launch used an [[Atlas E/F]].
+
+Launches were conducted from Launch Complexes [[Cape Canaveral Air Force Station Launch Complex 12|12]], [[Cape Canaveral Air Force Station Launch Complex 13|13]] and [[Cape Canaveral Air Force Station Launch Complex 14|14]] at the [[Cape Canaveral Air Force Station]], and Launch Complexes 1 and 2 at [[Point Arguello]] (now [[Vandenberg AFB Space Launch Complex 3|SLC-3]] and [[Vandenberg AFB Space Launch Complex 4|4]] at [[Vandenberg Space Force Base]]).
+
+== Variants ==
+
+=== Atlas LV-3 Agena-A ===
+The earliest Agena variant was the [[RM-81 Agena#Agena-A|Agena A]] in 1959–60, which did not have restart capability, mostly flown on [[PGM-17 Thor|Thor-Agena]] boosters for the Discoverer program. 
+
+The early '''Atlas LV3 Agena A''' variant was flown four times for the Midas and Samos programs ([[Missile Defense Alarm System|Midas]] 1, Midas 2, [[Samos (satellite)|Samos]] 1, and Samos 2), with two failures.
+
+=== Atlas LV-3 Agena-B ===
+[[File:Atlas-Agena B.stl|alt=Interactive 3D model of Atlas Agena B|thumb|Interactive 3D model of Atlas-Agena B|left]]Late in 1960, Lockheed introduced the uprated [[M-81 Agena#Agena-B|Agena B]] stage which was restartable and had longer propellant tanks for more burn time. It first flew on the Thor and did not make its maiden voyage on an Atlas for months, when Midas 3 launched on July 12, 1961. 
+
+The '''Atlas LV-3 Agena B''' was used between 1961 and 1965 for a variety of NASA and [[United States Department of Defense|DoD]] programs, including [[Ranger program|Ranger]], [[Mariner program|Mariner]], Samos, and Midas but proved an unreliable, with only 21 successes in 28 flights. 
+
+=== Atlas SLV-3 Agena-B ===
+[[File:Atlas Agena B.jpg|thumb|Atlas-Agena B upper stage on display at the Steven F. Udvar-Hazy Center]]
+The '''Atlas SLV-3 Agena-B''' was a specific variant used to launch the [[OGO 3|OGO-3]] satellite in 1966.
+
+=== Atlas LV-3 / SLV-3 / SLV-3A / SLV-3B / E/F Agena-D ===
+In late 1962, after [[Ranger 5]] suffered a booster malfunction, albeit a minor one that ground controllers were able to work around, NASA convened a review board which undertook a wholesale reevaluation of the Atlas-Agena as a launch vehicle. The board found that quality control and checkout procedures were poor, and that this situation was exacerbated by the several dozen configurations of the booster, as each individual DoD and NASA program necessitated custom modifications to the Atlas and Agena, and the latter also differed in its Atlas and Thor variants. The board recommended improved quality control, better hardware, and also establishing one standardized launch vehicle for all space programs.
+
+==== Atlas LV-3 Agena D ====
+The result was the '''Atlas LV-3 Agena D''', a standardized version of the Atlas D core and Agena B which would be the same on every launch (at least as far as the Atlas was concerned, [[RM-81 Agena#Agena-D|Agena Ds]] often still had customized setups, especially for DoD payloads). The Agena D first flew in July 1963, starting a series of 15 successful launches for NASA and Air Force programs, including Ranger, Mariner, Midas, and Gambit.
+
+==== Atlas SLV-3 Agena D ====
+The '''Atlas SLV-3 Agena D''' first flew in August 1964. Forty-seven Atlas SLV-3 Agena D boosters were flown over the following years, mostly for the [[KH-7 Gambit]] and [[Vela (satellite)|Vela]] programs, and also for a few NASA missions like Mariner.
+
+==== {{nowrap|Atlas SLV-3A Agena-D}} ====
+The '''Atlas SLV-3A Agena-D''' was a variant with an extended tank, for twelve launches including [[OGO 5|OGO-5]] and Canyon/[[Rhyolite (satellite)|Rhyolite]] [[Signals intelligence|SIGINT]] satellites, between 1968 and 1978.
+
+==== {{nowrap|Atlas SLV-3B Agena-D}} ====
+The '''Atlas SLV-3B Agena-D''' was a specific variant used to launch the first OAO satellite in 1966.
+
+==== Atlas E/F Agena D ====
+The last Atlas-Agena was flown in 1978 to launch [[Seasat|SEASAT]], on a repurposed [[SM-65F Atlas|Atlas F]] missile designated '''Atlas E/F Agena D'''.
+
+{| class="wikitable"
+|+Atlas Agena Variants
+!Name
+!First launch
+!Last launch
+!Launches
+!Successes
+!Failures
+!Partial failures
+!Remarks
+|-
+|Atlas LV-3 Agena-A
+|1960-02-26
+|1961-01-31
+|4
+|2
+|2
+|0
+|Early Atlas-Agena variant flown four times for the Midas and Samos programs
+|-
+|Atlas LV-3 Agena-B
+|1961-07-12
+|1965-03-21
+|28
+|21
+|5
+|2
+|Enhanced, restartable Agena. Used for a variety of NASA and Air Force programs, including Ranger, Mariner, Samos, and Midas.
+|-
+|Atlas LV-3 Agena-D
+|1963-07-12
+|1965-07-20
+|15
+|15
+|0
+|0
+|Standardized Agena B used for a variety of NASA and Air Force programs, including Ranger, Mariner, Midas, and Gambit.
+|-
+|Atlas SLV-3 Agena-D
+|1964-08-14
+|1967-11-05
+|47
+|41
+|5
+|1
+|Standardized SLV-3 Atlas+Agena D used for a variety of NASA and Air Force programs, including Mariner, Vela, and Gambit.
+|-
+|{{nowrap|Atlas SLV-3B Agena-D}}
+| colspan="2" align="center" |1966-04-08
+|1
+|1
+|0
+|0
+|One-off Atlas variant used for the first OAO satellite.
+|-
+|Atlas SLV-3 Agena-B
+| colspan="2" align="center" |1966-06-07
+|1
+|1
+|0
+|0
+|One-off Atlas variant used for OGO-3
+|-
+|Atlas SLV-3A Agena-D
+|1968-03-04
+|1978-04-08
+|12
+|11
+|1
+|0
+|Extended tank Atlas. Used for OGO-5 and Canyon/Rhyolite SIGINT satellites.
+|-
+|Atlas E/F Agena D
+| colspan="2" align="center" |1978-06-27
+|1
+|1
+|0
+|0
+|One-off Atlas variant mating the last Agena stage flown to a refurbished Atlas F missile for the launch of Seasat.
+|-
+|}
+
+==Destruct system==
+The Agena stage on Atlas vehicles had its own Flight Termination System in case a booster malfunction necessitated vehicle destruct, however due to weight limitations there was no separate command receiver. The FTS was wired to the command receiver on the Atlas and would be triggered by activation of the latter's FTS. This meant that the Agena could not be destroyed after staging. Atlas-Agena vehicles also had the ISDS (Inadvertent Separation Destruct System) to activate the Agena's FTS if it separated prematurely, a situation most likely to be caused by a booster hard-over. This consisted of a series of trip wires in the booster adapter section that would activate the Agena FTS if broken. The ISDS would be disabled at staging.<ref>{{Cite web|url=https://www.scribd.com/document/459016674/atlas-agena-19-ats-19670031002-1967031002-pdf|title=Atlas-Agena Flight Evaluation Report|website=www.scribd.com}}</ref>
+
+The Gemini-Agena Target Vehicle had a specially modified Range Safety destruct system designed to fire slugs into the propellant tanks rather than the conventional method of rupturing them externally, since an inadvertent activation in orbit could endanger the Gemini astronauts.
+
+The very first Atlas-Agena flight, MIDAS 1 in February 1960, failed when the unproven ISDS mistakenly activated at staging, rupturing the Atlas's LOX tank and causing the breakup of the Agena. The ISDS was redesigned afterwards and this failure mode did not repeat itself. One Atlas-Agena vehicle (Mariner 1) was intentionally destroyed when the Atlas went off-course and three others (MIDAS 6, MIDAS 8, and Canyon 4) broke up in flight resulting in activation of the ISDS and destruct of the Agena.
+
+==Production launches==
+
+===Ranger===
+{{Main|Ranger program}}
+[[File:Launch of Ranger 1.jpg|thumb|150x150px|Launch of Ranger 1]]
+The Ranger spacecraft were designed to impact the Moon, returning photographs of the lunar surface until their destruction. The spacecraft was designed in three Blocks, all similar in appearance with a forward antenna and [[magnetometer]], supported by a boom, with more sensors and two solar panels and a dish antenna mounted at the base. The first two Block I spacecraft, [[Ranger 1]] and [[Ranger 2]], were launched on August 23 and November 18, 1961, not to the Moon, but in intended high Earth orbits to test the Atlas-Agena and spacecraft capabilities. However, the Agena malfunctioned on both flights and left the probes trapped in a useless low Earth orbit from which they soon decayed.
+
+The Block II missions, [[Ranger 3]], [[Ranger 4]], and [[Ranger 5]], were launched away from Earth in January, April, and October 1962, but all three failed due to either malfunctions of the probe or launch vehicle difficulties. Ranger 3 missed the Moon entirely. Ranger 4's solar panels failed to deploy, and the navigation system failed, sending the probe to impact the lunar far side without returning any pictures or data. Ranger 5 suffered an unknown failure which deprived it of power, and it missed the Moon by {{convert|725|km|nmi|abbr=off|sp=us}}.
+
+[[Ranger 6]], launched January 30, 1964, successfully impacted the Moon but its cameras failed to return pictures. The last three Rangers were finally successful: [[Ranger 7]] in July 1964, [[Ranger 8]] in February 1965, and [[Ranger 9]] in March 1965.
+
+===Mariner===
+{{Main|Mariner program}}
+[[File:Atlas Agena with Mariner 1.jpg|thumb|150x150px|Atlas-Agena carrying the Mariner 1 spacecraft lifting off from Cape Kennedy Launch Complex 12.]]
+The Mariner spacecraft were built by [[NASA]]'s [[Jet Propulsion Laboratory]]. [[Mariner 1]] and [[Mariner 2]] were twins, launched on July 22 and August 27, 1962, to fly by the planet [[Venus]]. The first two craft used the same [[spacecraft bus]] as the Block I Rangers, each weighing {{convert|446|lb|kg}} and instrumented to perform radiometric temperature measurements of the planet, and to measure interplanetary magnetic fields and particles.<ref name="MR_tracking">{{Cite book |url=https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19650072055_1965072055.pdf |title=TRACKING INFORMATION MEMORANDUM NO. 332-15 MARINER R 1 AND 2 |date=1962 |publisher=JET PROPULSION LABORATORY|archive-url=https://web.archive.org/web/20100525053258/https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19650072055_1965072055.pdf |archive-date=2010-05-25 }}
+</ref><ref name="MR_craft">{{Cite book |url=https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19790076756_1979076756.pdf |title=MARINER R SPACECRAFT FOR MISSION P-37/P-38 |date=1961 |publisher=JET PROPULSION LABORATORY|archive-url=https://web.archive.org/web/20100214150116/https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19790076756_1979076756.pdf |archive-date=2010-02-14 }}
+</ref>
+Mariner 1's Atlas-Agena malfunctioned and went off course, requiring its destruction approximately 5 minutes after liftoff. Mariner 2 successfully made the 3½-month flight, becoming the first spacecraft to fly by another planet. It carried [[microwave]] and [[infrared]] radiometers, and sensors for [[cosmic dust]], solar [[plasma (physics)|plasma]] and high-energy [[radiation]], and [[magnetic field]]s.
+
+[[Mariner 3]] and [[Mariner 4]] used a redesigned spacecraft bus weighing {{convert|575|lb|kg}}, and were launched on November 5 and November 28, 1964, to fly by the planet [[Mars]]. Mariner 3 failed after a successful launch when its payload shroud failed to open. These Mariners carried cameras, and Mariner 4 successfully returned pictures of Mars as it flew by.
+
+The {{convert|540|lb|kg|adj=on}} [[Mariner 5]] was successfully launched to Venus on June 14, 1967, and flew by in October,  probing Venus's atmosphere with radio waves, scanning its brightness in [[ultraviolet light]], and sampling solar particles and [[magnetic field]] fluctuations above the planet.
+
+===Gemini===
+{{Main|Agena target vehicle}}
+[[File:ATLAS-AGENA - ON PAD - CAPE (S65-57967).jpg|thumb|150x150px|View at Pad 14 during prelaunch operations for the Atlas/Agena. The Agena is mounted atop its Atlas launch vehicle]]
+The Agena rocket stage was used as the passive [[docking and berthing of spacecraft|docking target]] for the [[Project Gemini|Gemini]] crewed space program. After docking, the Agena could also be fired by the astronauts to raise the combined Gemini-Agena spacecraft into a higher orbit. The first attempt at such a docking mission was made for the [[Gemini 6]] mission on October 25, 1965, but the Agena suffered an engine failure and did not reach orbit.<ref>{{cite web |url=https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=GEM6T |title=Gemini 6 Target - NSSDC ID: GEM6T |publisher=NASA GSFC}}</ref> This forced postponement and replanning of the Gemini 6A mission, which performed [[space rendezvous|rendezvous]] with [[Gemini 7]] without docking.<ref>{{cite web |url=http://www.hq.nasa.gov/office/pao/History/SP-4203/ch12-7.htm |title=On The Shoulders of Titans: A History of Project Gemini - The Visitors |author=Barton C. Hacker and James M. Grimwood |publisher=NASA |year=1977 |access-date=2009-02-01 |archive-date=2020-04-03 |archive-url=https://web.archive.org/web/20200403013722/http://www.hq.nasa.gov/office/pao/History/SP-4203/ch12-7.htm |url-status=dead }}</ref>
+
+The GATV was first successfully launched for [[Gemini 8]] on March 16, 1966, permitting the first successful docking in space. GATV-8 was later used as the secondary Agena target for [[Gemini 10]], which also docked with its own GATV. GATV-9 failed to orbit when the Atlas suffered a control malfunction, forcing a similar reschedule of the [[Gemini 9A]] mission using a backup [[Augmented Target Docking Adapter]] atop an Atlas, but with no Agena rocket stage. Two more GATVs were successfully launched and used on [[Gemini 11]] and [[Gemini 12]].
+
+===Lunar Orbiter===
+{{Main|Lunar Orbiter program}}
+[[File:Lunar Orbiter I Launch - GPN-2000-001898.jpg|thumb|150x150px|Liftoff of [[Lunar Orbiter 1|Lunar Orbiter I]]]]
+A series of five [[Lunar Orbiter program|Lunar Orbiter]] spacecraft were launched from August 1966 through August 1967, to help select landing sites for the [[Apollo program|Apollo lunar landing program]] by mapping the Moon's surface.<ref>{{Cite book |last1=Bowker |url=https://www.lpi.usra.edu/resources/lunar_orbiter/book/lopam.pdf |title=Lunar Orbiter Photographic Atlas of the Moon, NASA SP-206 |last2=Hughes |date=1971 |publisher=NASA}}</ref> Each spacecraft weighed {{convert|850|lb|kg}} and was {{convert|4.9|ft|m|sp=us}} in diameter, minus the four extended solar panels. All launches were successful, and a total of 99 percent of the surface of the Moon (near and far side) was mapped with resolution as high as 3&nbsp;ft 3 in (1 meter). Altogether the Orbiters returned 2180 high resolution and 882 medium resolution frames. The spacecraft also carried micrometeoroid sensors, which showed the average micro-meteoroid flux near the Moon to be two orders of magnitude greater than in interplanetary space, but slightly less than the near-Earth environment.
+
+===OAO===
+{{Main|Orbiting Astronomical Observatory}}
+[[File:Atlas-SLV3B Agena-D (OAO 1).jpg|thumb|150x150px|Atlas-SLV3B Agena-D launching [[OAO-1]]]]
+[[Orbiting Astronomical Observatory]] was a series of NASA satellites flown between 1966 and 1972 for astronomy studies. The first OAO (launched April 8, 1966) used a one-off Atlas variant, mating an Agena D to the LV-3C variant of the Atlas and encased in a Centaur-type payload shroud. The remaining three launches used actual Atlas-Centaur vehicles.
+
+===ATS===
+{{Main|Orbiting Astronomical Observatory}}
+[[File:Atlas-SLV3 Agena-D (ATS 3).jpg|thumb|150x150px|Atlas-SLV3 Agena-D with [[ATS-3]]]]
+[[Applications Technology Satellite]] was a series of NASA satellites flown in 1967–69 to perform various technology tests. Only the first ATS was launched on an Atlas-Agena, the remainder using Atlas-Centaurs. ATS-1 was a partial failure when the Agena failed to restart, leaving it in LEO.
+
+===OGO===
+{{Main|Orbiting Astronomical Observatory}}
+[[File:Atlas-LV3 Agena-B (OGO 1).jpg|thumb|150x150px|Atlas-LV3 Agena-B  with [[OGO-1]]]]
+[[Orbiting Geophysical Observatory]] was a series of NASA satellites flown between 1964 and 1969 for magnetosphere studies. These satellites used several different booster types, including Thor-Agenas. Five of them used Atlas-Agenas, and OGO 5 (launched March 4, 1968) was the sole civilian use of the Atlas SLV-3A Agena.
+
+===Midas===
+{{Main|Missile Defense Alarm System}}
+[[File:Atlas Agena A with Midas 1.jpg|thumb|150x150px|Atlas Agena A with Midas 1]]
+[[Missile Defense Alarm System]] was a series of Air Force satellites flown between 1960 and 1966 for infrared detection of ballistic missile exhaust plumes on Atlas-Agena A, B, and D. There were several failures and overall program performance was poor, but it would give way to the more successful [[Defense Support Program|DSP]] satellites.
+
+===Samos===
+{{Main|Samos (satellite)}}
+[[File:Atlas LV-3A Agena D with KH-7 13 1964-10-23 ascent.jpg|thumb|150x150px|Atlas LV-3A Agenda D with KH-7 13 satellite.]]
+[[Samos (satellite)|Samos]] was a series of Air Force satellites flown between 1960 and 1962 for photoreconnaissance on Atlas-Agena A and B. There were several failures, including an on-pad explosion of an Atlas, and the program was cancelled at the end of 1962 without ever demonstrating any operational capability.
+
+===Gambit===
+{{Main|KH-7 Gambit}}
+[[File:Atlas-SLV3A Agena-D (Rhyolite 3 - Aquacade 3).jpg|thumb|150x150px|Atlas-SLV3A Agena-D with Rhyolite 3 / Aquacade 3]]
+[[KH-7 Gambit]] was a series of Air Force satellites flown between 1963 and 1966 for photoreconnaissance on Atlas-Agena D. Although there were a number of mission failures, Gambit overall was highly successful in comparison with the bungled Samos program and it returned high-value area reconnaissance of the USSR and China before giving way to KH-8 Gambit in 1967.
+
+===Rhyolite/Canyon===
+{{Main|Aquacade (satellite)|Canyon (satellite)}}
+[[Aquacade (satellite)|Rhyolite]]/[[Canyon (satellite)|Canyon]] was a series of Air Force satellites flown between 1968 and 1978 for SIGNIT intelligence on Atlas SLV-3A Agena. One Canyon mission failed when its Atlas went off course and had to be destroyed. These were the final launches of Atlas-Agena vehicles aside from the one-off Atlas F/Agena used to launch Seasat.
+
+===Vela===
+{{Main|Vela (satellite)}}
+[[File:HD.6D.926 (10405785465).jpg|thumb|150x150px|Atlas Agena D rocket with Vela 2A, Vela 2B and ERS 13.]]
+[[Vela (satellite)|Vela]] consisted of two sets of Air Force satellites flown in 1964–65 to monitor Soviet compliance with the Nuclear Test Ban Treaty on Atlas-Agena Ds.
+
+===Snapshot===
+{{Main|SNAP-10A}}
+[[File:SNAPSHOT 1965-027A.jpg|thumb|150x150px|Launch of the SNAP-10A using an Atlas-Agena D SLV-3]]
+[[SNAP-10A|Snapshot]] was a one-off Air Force test of a nuclear satellite flown in 1965 on an Atlas-Agena D.
+
+==References==
+{{Reflist}}
+
+{{Atlas rockets}}
+{{Expendable launch systems}}
+{{US launch systems}}
+
+[[Category:Rockets and missiles]]
+[[Category:Atlas (rocket family)]]

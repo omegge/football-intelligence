@@ -1,0 +1,197 @@
+{{short description|Japanese rocket}}
+{{Infobox rocket
+|name = H-II
+|image = HII Tsukuba museum.jpg
+|caption = H-II rocket at Tsukuba science museum & planetarium
+|function = [[Medium-lift launch vehicle]]
+|manufacturer = {{Indented plainlist|
+*[[Mitsubishi Heavy Industries]]
+*[[Nissan Motors]] (sub)
+*[[Alliant Techsystems]] (sub, for the SRBs)
+}}
+|country-origin = Japan
+|cpl-year =
+|cpl =
+|height = {{cvt|49|m}}
+|diameter = {{cvt|4|m}}
+|mass = {{cvt|260,000|kg}}
+|stages = 2
+<!----Associated rockets (optional)---->
+|derivatives = [[H-IIA]]
+|comparable  = [[Ariane 4]], [[LVM3]]
+<!----Payloads (optional)---->
+|capacities = {{Infobox rocket/payload
+  |location = [[Low Earth orbit|LEO]]
+  |mass     = {{cvt|10,060|kg}}
+  }}
+  {{Infobox rocket/payload
+  |location = [[Geostationary transfer orbit|GTO]]
+  |mass     = {{cvt|3930|kg}}
+  }}
+|status = Retired
+|sites = [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LA-Y1]]
+|first= 3 February 1994
+|last= 15 November 1999
+|launches =7
+|success = 5
+|fail = 1
+|partial = 1
+|stagedata = {{Infobox rocket/stage
+  |type       = booster
+  |number     = 2
+  |solid      = yes
+  |thrust     = {{cvt|1540|kN}}
+  |total      = <!--total thrust for all boosters in kN, use {{cvt|THRUST|kN}}, optional-->
+  |SI         = {{cvt|273|isp}}
+  |burntime   = 94 seconds
+  |fuel       =  
+  }}
+  {{Infobox rocket/stage
+  |type       = stage
+  |stageno    = First
+  |engines    = 1 × [[LE-7]]
+  |thrust     = {{cvt|1078|kN}}
+  |SI         = {{cvt|446|isp}}
+  |burntime   = 346 seconds
+  |fuel       = [[LH2|LH<sub>2</sub>]] / [[LOX]]
+  }}
+  {{Infobox rocket/stage
+  |type       = stage
+  |stageno    = Second
+  |engines    = 1 × [[LE-5A]]
+  |thrust     = {{cvt|121.5|kN}}
+  |SI         = {{cvt|452|isp}}
+  |burntime   = 600 seconds
+  |fuel       = [[LH2|LH<sub>2</sub>]] / [[LOX]]
+  }}
+|derived_from=[[H-I]]|family=[[H-II (rocket family)|H-II family]]}}
+
+The '''H-II''' ('''H2''') rocket was a Japanese [[launch vehicle|satellite launch system]], which flew seven times between 1994 and 1999, with five successes. It was developed by [[NASDA]] in order to give Japan a capability to launch larger [[satellite]]s in the 1990s.<ref name="nasda-presskit">{{cite press release|title=H-II Launch Vehicle No.4|publisher=NASDA|url=http://www.nasda.go.jp/pr/services/presskit/h2-f4/h2index_e.html|access-date=2007-06-25|archive-url=https://web.archive.org/web/20031211190020/http://www.nasda.go.jp/pr/services/presskit/h2-f4/h2index_e.html|archive-date=11 December 2003}}</ref> It was the first two-stage [[liquid-fuelled rocket]] Japan made using only technologies developed domestically.<ref name="jaxa">{{cite web |author= |url=http://www.jaxa.jp/projects/rockets/h2/index_e.html |title=H-II Launch Vehicle |access-date=2007-06-25 |work=Launch Vehicles and Space Transportation Systems |publisher=JAXA Website |archive-date=2013-10-30 |archive-url=https://web.archive.org/web/20131030155512/http://www.jaxa.jp/projects/rockets/h2/index_e.html |url-status=dead }}</ref> It was superseded by the [[H-IIA]] rocket following reliability and cost issues.
+
+== Background  ==
+[[File:H-II series.png|thumb|upright|left|Comparison of H-II series of rockets. From left: H{{nbhyph}}II, H{{nbhyph}}IIA, and H{{nbhyph}}IIB]]
+
+Prior to H-II, NASDA had to use components licensed by the United States in its rockets. In particular, crucial technologies of [[H-I]] and its predecessors were from the [[Delta rocket]]s (the manufacturer of the Delta rockets, [[McDonnell Douglas]], later [[Boeing]] and the [[United Launch Alliance]], would later use the H-IIA's technologies (the rocket itself is the successor to the H-II) to create the [[Delta III]], albeit short lived). Although the H-I did have some domestically produced components, such as [[LE-5]] engine on the second stage and [[inertial guidance system]], the most crucial part, the first stage engine, was a licence-built version of the Thor-ELT of the US. By developing the [[LE-7]] [[liquid rocket|liquid-fuel]] engine and the [[solid-fuel rocket|solid booster rockets]] for the first stage, all stages of H-II had become "domestically developed".
+
+The H-II was developed under the following policies, according to a NASDA press release:<ref name="nasda-presskit"/>
+#Develop the launch vehicle with Japanese space technology.
+#Reduce both development period and costs by utilizing developed technologies as much as possible.
+#Develop a vehicle which can be launched from the existing [[Tanegashima Space Center]].
+#Use design criteria which allows sufficient performance for both the main systems and subsystems. Ensure that development will be carried out properly, and safety is taken into account.
+
+The H-II was new, incorporating larger LH<sub>2</sub>/LOX tanks, and a new upper stage, consisting of a cylindrical LH<sub>2</sub> tank with a capsule-shaped LOX tank. The LH<sub>2</sub> tank cylinder carried payload launch loads, while the LOX tank and engine were suspended below within the rocket's inter-stage. The second stage was powered by a single [[LE-5#LE-5A|LE-5A]] engine.<ref>{{cite web|title=About H-II Launch Vehicle|url=https://global.jaxa.jp/projects/rockets/h2/index.html|publisher=JAXA|access-date=12 December 2022}}</ref>
+
+== History ==
+Development of the LE-7 engine which started in 1984 was not without hardships, and a worker died in an accidental explosion. The first engine was completed in 1994, two years behind the original schedule. The [[Rocket Systems Corporation]] (RSC), a consortium of 74 companies including [[Mitsubishi Heavy Industries]], [[Nissan Motors]], and [[NEC]], was established in 1990 to manage launch operations after the rockets' completion. In 1992, it had 33 employees.<ref name="RSC">{{cite news |author=Helm |first=Leslie |date=1992-07-13 |title=Japan Discovers It's Harder to Be a Star in Space : Aerospace: The failure of a new rocket sets back its effort to become a key player in the commercial launch business. |url=https://www.latimes.com/archives/la-xpm-1992-07-13-fi-3846-story.html |access-date=2021-05-19 |work=Los Angeles Times}}</ref>
+
+In 1994, NASDA succeeded in launching the first H-II rocket, and succeeded in five launches by 1997. However, each launch cost 19 billion yen (US$190 million), too expensive compared to international competitors like [[Ariane (rocket)|Ariane]]. (This is in part due to the [[Plaza Accord]]'s changes to the exchange rate, which was 240 yen to a dollar when the project planning started in 1982, but had changed to 100 yen a dollar by 1994.) Development of the next-generation [[H-IIA]] rockets started in order to minimize launch costs.
+
+In 1996, RSC signed a contract with the [[Hughes Aircraft Company#Hughes Space and Communications Group|Hughes Space and Communications Group]] to launch 10 satellites. The successive failure of flight 5 in 1998 and flight 8 in the following year brought an end to the H-II series and the contract with Hughes.<ref name="Hughes">{{cite news |author=<!--Staff writer(s)/no by-line.--> |title=Hughes cancels NASDA rocket deal|url=https://www.japantimes.co.jp/news/2000/05/26/national/hughes-cancels-nasda-rocket-deal/|work=The Japan Times|date=2000-05-26|access-date=2021-05-14}}</ref> To investigate the cause of the failure and to direct resources into the H-IIA, NASDA cancelled flight 7 (which was to be launched after F8 due to changes in schedule), and terminated the H-II series.<ref name="jaxa"/>
+
+== Launch history ==
+{{main|List of H-II series and H3 launches}}
+{{sticky-header}}
+{| class="wikitable sticky-header"
+! scope="col" | Flight
+! scope="col" | Date ([[Coordinated Universal Time|UTC]])
+! scope="col" | Launch site
+! scope="col" | Payload
+! scope="col" | Orbit
+! scope="col" | Outcome
+|-
+! rowspan=2 | {{Abbr|TF1|Test Flight 1}}
+| 3 February 1994<br/>22:20
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LA‑Y1]]
+| [[OREX]], VEP
+| [[Low Earth orbit|LEO]] / [[Geostationary transfer orbit|GTO]]
+| {{Success}}
+|-
+| colspan="5" | First flight of the H-II launch vehicle. Launched OREX (Orbital Re-entry Experiment, nicknamed Ryūsei) and VEP-1 (Vehicle Evaluation Payload 1, nicknamed Myōjō)
+|-
+! rowspan=2 | {{Abbr|TF2|Test Flight 2}}
+| 28 August 1994<br/>07:50
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LA‑Y1]]
+| ETS-VI
+| [[Geosynchronous orbit|GEO]]
+| {{Success}}
+|-
+| colspan="5" | Launched ETS-VI (Engineering Test Satellite VI, nicknamed Kiku-6)
+|-
+! rowspan=2 | {{Abbr|TF3|Test Flight 3}}
+| 18 March 1995<br/>08:01
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LA‑Y1]]
+| GMS-5, SFU
+| [[Geostationary orbit|GEO]] / [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| colspan="5" | Launched GMS-5 ([[Geostationary Meteorological Satellite]]-5, nicknamed Himawari 5) and SFU (Space Flyer Unit)
+|-
+
+! rowspan=2 | F4
+| 17 August 1996<br/>01:53
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LA‑Y1]]
+| ADEOS I, Fuji OSCAR 29, JAS-2
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| colspan="5" | Launched ADEOS I ([[Advanced Earth Observing Satellite]] I, nicknamed Midori), Fuji OSCAR 29 and JAS-2
+|-
+
+! rowspan=2 | F6
+| November 27, 1997<br />21:27
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LA‑Y1]]
+| TRMM, [[ETS-VII]]
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+| colspan="5" | Launched TRMM ([[Tropical Rainfall Measuring Mission]]) and [[ETS-VII]] (Engineering Test Satellite VII, nicknamed Kiku-7)
+|-
+! rowspan=2 | F5
+| February 21, 1998<br />07:55
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LA‑Y1]]
+| COMETS
+| [[Geostationary orbit|GEO]]
+| {{Partial failure}}
+|-
+| colspan="5" | Launched COMETS (Communications and Broadcasting Engineering Test Satellites, nicknamed Kakehashi). Faulty brazing in second-stage engine cooling system caused engine burn through and cable damage resulting in shutdown midway through the upper stage's second burn, leaving spacecraft in elliptical LEO instead of GTO. Spacecraft thrusters raised orbit enough to complete some communications experiments.
+|-
+! rowspan=2 | F8
+| November 15, 1999<br />07:29
+| [[Tanegashima Space Center|Tanegashima]], [[Yoshinobu Launch Complex|LA‑Y1]]
+| MTSAT
+| [[Geostationary orbit|GEO]]
+| {{Failure}}
+|-
+| colspan="5" | Launched MTSAT ([[Multi-Functional Transport Satellite]]). Cavitation in the first stage hydrogen turbopump impeller caused an impeller blade to fracture, resulting in loss of fuel and rapid shutdown of the engine at T+239 s. The vehicle impacted the ocean 380&nbsp;km NW of [[Chichijima]].
+|}
+
+==Gallery==
+<gallery>
+Image:H-II-GTV.jpg|The Ground Test Vehicle of H-II, now installed at [[Tsukuba Space Center]].
+Image:H-II_F7_02.JPG|The first and second stages of the canceled Flight 7, at a hangar in [[Tanegashima Space Center]].
+</gallery>
+
+== See also ==
+* [[HOPE-X|H-II Orbiting Plane]] (HOPE)
+* [[H-II Transfer Vehicle]] (HTV)
+* [[H-II (rocket family)]]
+** [[H-IIA]]
+** [[H-IIB]]
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+
+==References==
+{{Commons category|H-II|H-II launch vehicles}}
+{{reflist}}
+
+==External links==
+*[http://www.jaxa.jp/projects/rockets/h2/index_e.html H-II Launch Vehicle] {{Webarchive|url=https://web.archive.org/web/20131030155512/http://www.jaxa.jp/projects/rockets/h2/index_e.html |date=2013-10-30 }}, JAXA.
+
+{{Mitsubishi Heavy Industries}}
+{{Expendable launch systems}}
+{{Japanese launch systems}}
+
+{{DEFAULTSORT:H-Ii}}
+[[Category:Mitsubishi Heavy Industries space launch vehicles]]
+[[Category:Vehicles introduced in 1994]]
+[[Category:Expendable space launch systems]]

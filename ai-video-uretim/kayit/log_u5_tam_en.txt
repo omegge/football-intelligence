@@ -1,0 +1,19 @@
+▶ tts
+  ✓ tts: 0.0 sn (CPU 0.0 sn)
+▶ tts_kalite_kapisi
+  ✓ tts_kalite_kapisi: 5.0 sn (CPU 2.9 sn)
+▶ zamanlama_ve_birlestirme
+  ✓ zamanlama_ve_birlestirme: 5.2 sn (CPU 5.4 sn)
+▶ whisper_hizalama
+  ✓ whisper_hizalama: 202.3 sn (CPU 351.2 sn)
+▶ altyazi_esleme
+  ✓ altyazi_esleme: 0.0 sn (CPU 0.0 sn)
+▶ muzik_sfx
+  ✓ muzik_sfx: 90.9 sn (CPU 90.2 sn)
+▶ miks_loudness
+  ✓ miks_loudness: 83.5 sn (CPU 83.5 sn)
+▶ render
+  ✓ render: 2180.1 sn (CPU 1335.6 sn)
+▶ mux
+  ✓ mux: 50.0 sn (CPU 50.4 sn)
+{"kimlik": "u5_tam_en", "dil": "en", "motor": "kokoro", "ses": "bm_lewis", "basla": "2026-12-05T20:11:05", "tts_kalite": null, "tts_yeniden_kullanildi": true, "tempo": 1.0, "ses_olcum": {"lufs": -14.1, "tepe_dbfs": -1.5, "lra": 4.1}, "cikti": "out/u5_tam_en/u5_tam_en_gercekci.mp4", "toplam_duvar_sn": 2617.5, "video_sn": 906.88}

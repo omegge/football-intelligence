@@ -1,0 +1,36 @@
+{
+  "model": "iki cisim, dairesel yörünge, denge gelgiti (basitleştirilmiş)",
+  "kaynaklar": [
+    "NASA Moon Fact Sheet",
+    "NASA Earth Fact Sheet",
+    "CODATA 2018 G"
+  ],
+  "mesafe_km": {
+    "simdi": 384400.0,
+    "yeni": 192200.0
+  },
+  "gelgit_kuvveti_kat": 8.0,
+  "denge_gelgiti_genligi_m": {
+    "simdi": 0.535,
+    "yeni": 4.281
+  },
+  "yildiz_donemi_gun": {
+    "simdi_hesap": 27.28,
+    "simdi_olculen": 27.3217,
+    "yeni": 9.65
+  },
+  "sinodik_ay_gun": {
+    "simdi_olculen": 29.53,
+    "yeni": 9.91
+  },
+  "aci_cap_derece": {
+    "simdi": 0.518,
+    "yeni": 1.036
+  },
+  "gorunur_alan_kat": 4.0,
+  "roche_siniri_km": {
+    "akiskan": 18365,
+    "kati": 9483
+  },
+  "roche_guvenli": true
+}

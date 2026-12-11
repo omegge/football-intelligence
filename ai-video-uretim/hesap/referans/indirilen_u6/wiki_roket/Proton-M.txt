@@ -1,0 +1,1002 @@
+{{short description|Russian heavy lift launcher which uses hypergolic fuel}}
+{{Use British English|date=August 2020}}
+{{Use dmy dates|date=August 2020}}
+{{Infobox rocket
+| name          = Proton-M
+|image          = Night start of Proton-M rocket with Blagovest satellite 17.08.2017.jpg
+|caption        = Launch of Proton-M rocket from the [[Baikonur Cosmodrome]] carrying Blagovest satellite 
+
+|manufacturer   = [[Khrunichev State Research and Production Space Center|Khrunichev]]
+|function       = [[Heavy-lift launch vehicle]]
+|country-origin = Russia
+|cpl            = US$65 million<ref name=gao-surplus>{{cite report|url=https://www.gao.gov/assets/690/686613.pdf|title=Surplus Missile Motors|id=GAO-17-609|publisher=United States Government Accountability Office|date=August 2017|access-date=27 November 2018}} {{PD-notice}}</ref>
+
+|mass           = {{cvt|705000|kg}}<ref name="ils-lv">{{cite web|url=http://www.ilslaunch.com/launch-services/ils-proton-breeze-m-launch-vehicle|title=Commercial Launch Vehicle {{!}} ILS Proton Breeze M |publisher=[[International Launch Services]]|access-date=2016-04-07}}</ref>
+|height         = {{cvt|58.2|m}}
+|diameter       = {{cvt|7.4|m}}
+|stages         = 3 or 4
+
+|capacities =
+  {{Infobox rocket/Payload
+  |location     = [[Low Earth orbit|LEO]]
+  |altitude     = {{cvt|180|km}}
+  |inclination  = 51.5°
+  |kilos        = {{cvt|23000|kg}}<ref name="proton-performance">{{cite web|title=Proton Launch System Mission Planner's Guide – Section 2. LV Performance |url=http://www.ilslaunch.com/sites/default/files/pdf/PMPG%20Section%202.pdf|publisher=[[International Launch Services]]|date=July 2009|archive-url=https://web.archive.org/web/20130805005805/http://www.ilslaunch.com/sites/default/files/pdf/PMPG%20Section%202.pdf|access-date=June 11, 2017|archive-date=5 August 2013}}</ref> from [[Baikonur Cosmodrome|Baikonur]]
+  }}
+  {{Infobox rocket/Payload
+  |location     = [[Geostationary transfer orbit|GTO]] (1800 m/s)
+  |kilos        = {{cvt|6920|kg}}<ref name=proton-performance/>
+  }}
+  {{Infobox rocket/Payload
+  |location     = [[Geostationary transfer orbit|GTO]] (1500 m/s)
+  |kilos        = {{cvt|6300|kg}}<ref>{{cite web|date=June 9, 2016|publisher=Spaceflightnow.com|url=http://spaceflightnow.com/2016/06/09/upgraded-proton-booster-adds-satellite-to-intelsats-fleet/ |last=Clark|first=Stephen|title=Upgraded Proton booster adds satellite to Intelsat's fleet}}</ref>
+  }}
+  {{Infobox rocket/Payload
+  |location     = [[Geostationary orbit|GSO]]
+  |kilos        = {{cvt|3250|kg}}<ref name=proton-performance />
+  }}
+| family        = [[Universal Rocket]] ([[Proton (rocket)|Proton]])
+| derived_from  = [[Proton-K]]
+| comparable    = {{flatlist|
+* [[Atlas V|Atlas V 551]]
+* [[Delta IV Heavy]]
+* [[Falcon 9 FT]]
+* [[Long March 5]]
+}}
+|status         = Active
+|sites          = [[Baikonur Cosmodrome|Baikonur]], Sites [[Baikonur Cosmodrome Site 81|81/24]] & [[Baikonur Cosmodrome Site 200|200/39]]
+
+|launches       = 116 <!-- The counts of total launches (116), failed launches (9), partial failures (2) and successful launches (105) are up to date as of 12 February 2026 and correspond exactly to the Wikipedia article: List of Proton launches, as that article was on 12 February 2026. DO NOT CHANGE COUNTS HERE UNLESS YOU ALSO MAKE CHANGES TO THE ARTICLE: LIST OF PROTON LAUNCHES-->
+|fail           = 9 <!-- 5 FTO (2 x GLONASS, JCSAT-11, Ekspress-AM4R, MexSat-1), plus Arabsat-4A, Ekspress-AM4 and Ekspress-MD2/Telkom in unusable/unrecoverable orbits; AMC-14 unusable but salvaged by new owner on a different mission, still counts as a failed launch -->
+|partial        = 2 <!-- Yamal 402 and Ekspress-AM6 managed to reach its intended orbit under its own power -->
+|success        = 105
+|first          = 7 April 2001<ref>{{cite web|url=http://planet4589.org/space/lvdb/launch/Proton|title=Proton|work=Orbital and Suborbital Launch Database|first=Jonathan|last=McDowell|publisher=Jonathan's Space Page|access-date=5 March 2009|archive-date=5 September 2004|archive-url=https://web.archive.org/web/20040905140708/http://planet4589.org/space/lvdb/launch/Proton|url-status=dead}}</ref>
+|last           = 12 February 2026
+|payloads       = [[GLONASS]], [[ExoMars]], [[Nauka (ISS module)|Nauka]] <!--Notable payloads -->
+
+<!--Stages/boosters (optional)-->
+|stagedata = 
+  {{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = First
+  |engines      = 6 × [[RD-253|RD-275M]]
+  |name         = 8S810K
+  |thrust       = {{cvt|10532|kN}}
+  |SI           = {{cvt|285|isp}}
+  |burntime     = 108 seconds
+  |fuel         = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Unsymmetrical dimethylhydrazine|UDMH]]
+  |length       = {{cvt|21.18|m}}<ref name="ils-1st-2nd">{{cite web|url=http://www.ilslaunch.com/launch-services/ils-proton-breeze-m-launch-vehicle/proton-1st-2nd-stage|title=1st and 2nd Stage {{!}} ILS Proton {{!}} Launch Vehicle|publisher=[[International Launch Services]]|access-date=2016-04-07}}</ref>
+  |diameter     = {{cvt|7.4|m}}
+  |propmass     = {{cvt|428300|kg}}
+  |empty        = {{cvt|30600|kg}}
+  }}
+
+  {{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = Second
+  |engines      = 3 × [[RD-0210]]<br> 1 × [[RD-0211]]
+  |name         = 8S811K
+  |thrust       = {{cvt|2399|kN}}
+  |SI           = {{cvt|327|isp}}
+  |burntime     = 206 seconds
+  |fuel         = N<sub>2</sub>O<sub>4</sub> / UDMH
+  |length       = {{cvt|17.05|m}}<ref name="ils-1st-2nd"/>
+  |diameter     = {{cvt|4.1|m}}
+  |propmass     = {{cvt|157300|kg}}
+  |empty        = {{cvt|11000|kg}}
+  }}
+
+  {{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = Third
+  |engines      = 1 × [[RD-0212]]
+  |name         = 8S812
+  |thrust       = {{cvt|613.8|kN}}
+  |SI           = {{cvt|325|isp}}
+  |burntime     = 238 seconds
+  |fuel         = N<sub>2</sub>O<sub>4</sub> / UDMH
+  |length       = {{cvt|4.11|m}}<ref name="ils-3rd">{{cite web|url=http://www.ilslaunch.com/launch-services/ils-proton-breeze-m-launch-vehicle/3rd-stage|title=3rd Stage {{!}} ILS Proton {{!}} Launch Vehicle |publisher=[[International Launch Services]]|access-date=2016-04-07}}</ref>
+  |diameter     = {{cvt|4.1|m}}
+  |propmass     = {{cvt|46562|kg}}
+  |empty        = {{cvt|3500|kg}}
+  }}
+
+  {{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = Fourth
+  |diff         = optional
+  |name         = [[Briz (rocket stage)|Briz-M]]
+  |engines      = 1 × [[S5.98M]]
+  |thrust       = {{cvt|19.62|kN}}<ref name="ils-brizm">{{cite web|url=http://www.ilslaunch.com/launch-services/ils-proton-breeze-m-launch-vehicle/breeze-m|title=Breeze M {{!}} ILS Proton {{!}} Launch Vehicle |publisher=[[International Launch Services]]|access-date=2016-04-07}}</ref>
+  |SI           = {{cvt|326|isp}}
+  |burntime     = 3,000 seconds
+  |fuel         = N<sub>2</sub>O<sub>4</sub> / UDMH
+  |length       = {{cvt|2.61|m}}
+  |diameter     = {{cvt|4.0|m}}
+  |propmass     = {{cvt|19800|kg}}
+  |empty        = {{cvt|2370|kg}}
+  }}
+
+  {{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = Fourth
+  |diff         = optional
+  |name         = [[Blok D|Blok DM-2]]
+  |engines      = 1 × [[RD-58M]]
+  |thrust       = {{cvt|85|kN}}
+  |SI           = {{cvt|352|isp}}
+  |burntime     = 
+  |fuel         = [[RP-1]] / [[liquid oxygen|LOX]]
+  }}
+
+  {{Infobox Rocket/Stage
+  |type         = stage
+  |stageno      = Fourth
+  |diff         = optional
+  |name         = [[Blok DM-03]]
+  |engines      = 1 [[RD-58|RD-58M/RD-58MF]]
+  |thrust       = 
+  |SI           = 
+  |burntime     = 
+  |fuel         = RP-1 / LOX
+  }}
+
+}}
+
+'''Proton-M''' (Протон-М, [[GRAU index]] '''8K82M''' or '''{{Not a typo|8K82KM}}''') is an [[Expendable launch system|expendable]] Russian [[heavy-lift launch vehicle]] derived from the [[Soviet Union|Soviet]]-developed [[Proton (rocket family)|Proton]].<ref>{{Cite web |title=Model, Proton M Rocket {{!}} National Air and Space Museum |url=https://airandspace.si.edu/collection-objects/model-proton-m-rocket/nasm_A20210242000 |access-date=2025-11-10 |website=airandspace.si.edu}}</ref><ref>{{Cite web |title=Proton {{!}} Soyuz, M-class & Launchpad {{!}} Britannica |url=https://www.britannica.com/technology/Proton-Russian-launch-vehicle |access-date=2025-11-10 |website=www.britannica.com |language=en}}</ref> It is built by [[Khrunichev State Research and Production Space Center|Khrunichev]], and launched from sites [[Baikonur Cosmodrome Site 81|81/24]] and [[Baikonur Cosmodrome Site 200|200/39]] at the [[Baikonur Cosmodrome]] in Kazakhstan.
+
+First launched in 2001,<ref>{{cite web |url=http://www.ilslaunch.com/launch-services/ils-proton-breeze-m-launch-vehicle/proton-heritage |title=Commercial Launch Heritage {{!}} Proton Rocket |publisher=[[International Launch Services]] |access-date=2016-04-10}}</ref> the rocket has flown 116 launches with 105 successes. Primarily [[Commercial use of space|commercial launches]] of [[Communications satellite|communications satellites]] to [[Geostationary transfer orbit|geosynchronous transfer]], marketed by [[International Launch Services]] (ILS), it has also flown Russian state satellites such as [[GLONASS]], [[Ekspress]], and [[Blagovest (satellite)|Blagovest]].
+
+In 2013, the rocket was intended to be retired before 2030.<ref>{{cite web |url=http://www.russianspaceweb.com/rockets_launchers_2010s.html|title=Russian rocket development in the 2010s|publisher=Anatoly Zak}}</ref> Since 2018, Proton has been approaching retirement; Russia's [[Angara A5]], a replacement in the heavy-lift role, conducted four test flights and one operational flight between 2014 and 2025. No new launch service contracts for Proton are likely to be signed;<ref name="asr20100625">{{cite news |last=Berger|first=Eric|url=https://arstechnica.com/science/2018/06/russias-proton-rocket-which-predates-apollo-will-finally-stop-flying/|title=Russia's Proton rocket, which predates Apollo, will finally stop flying Technical problems, rise of SpaceX are contributing factors.|work=arsTechica|date=25 June 2018|access-date=26 June 2018|quote="...failures have followed in recent years. These problems, combined with the rapid rise of low-cost alternatives such as SpaceX's Falcon 9 rocket, have caused the number of Proton launches in a given year to dwindle from eight or so to just one or two."}}</ref> its [[List of Proton launches (2020–2029)|latest scheduled launches]] are the [[Science-Power Module-1|Science Power Module 1]] to the ISS and an [[Ekspress]] satellite, both in 2029. Proton flew its most recent mission on 12 February 2026.<ref>{{cite web |title=Elektro-L n°5|url=https://nextspaceflight.com/launches/details/5119/ |website=nextspaceflight.com |access-date=7 March 2026}}</ref> 
+
+== Vehicle description ==
+{{stack|float=left|cellspacing=0|[[File:First stage Proton M cropped.jpg|left|thumb|Proton-M rollout]]}}{{Unreferenced section|date=November 2023}}
+The Proton-M launch vehicle consists of three stages; all of them powered by [[liquid rocket engine]]s using the [[hypergolic propellant]] combination of [[dinitrogen tetroxide]] as the oxidizer, and [[unsymmetrical dimethylhydrazine]] for fuel.
+
+The first stage is unique in that it consists of a central cylindrical oxidizer tank with the same diameter as the other two stages with six fuel tanks attached to its circumference, each carrying an engine. The engines in this stage can swivel tangentially up to 7.0° from the neutral position, providing full [[thrust vector control]]. The rationale for this design is logistics: the diameter of the oxidizer tanks and the two following stages is the maximum that can be delivered by railroad to Baikonur. However, within Baikonur the fully assembled stack is transported again by rail, as it has enough clearance.
+
+The second stage uses a conventional cylindrical design. It is powered by three [[RD-0210]] engines and one [[RD-0210|RD-0211]] engine. The RD-0211 is a version of the RD-0210 modified with a heat exchanger used to pressurize the propellant tanks. The second stage is joined to the first stage through a net instead of a closed inter-stage, to allow the exhaust to escape because the second stage begins firing seconds before separation. Known as "[[hot staging]]," this eliminates the need for [[ullage]] thrusters on the second stage. Thrust vector control is provided by engine gimballing.
+
+The third stage is also of a conventional cylindrical design. It contains the avionics system that controls the first two stages. It uses one [[RD-0210|RD-0213]] which is a fixed (non-gimballed) version of the RD-0210, and one [[RD-0214]] which is a four nozzle [[vernier engine]] used for thrust vector control. The nozzles of the RD-0214 can turn up to 45.0°; they are placed around (with some separation), and moderately above the nozzle of the RD-0213.
+
+The Proton-M features modifications to the lower stages to reduce structural mass, increase thrust, and utilise more propellant. A closed-loop guidance system is used on the first stage, which allows more complete consumption of propellant. This increases the rocket's performance slightly compared to previous variants, and reduces the amount of toxic chemicals remaining in the stage when it impacts downrange. It can place up to {{convert|21000|kg}} into [[low Earth orbit]]. With an upper stage, it can place a 3000&nbsp;kg payload into [[geostationary orbit]] (GEO), or a 5500&nbsp;kg payload into [[geostationary transfer orbit]] (GTO). Efforts were also made to reduce dependency on foreign component suppliers.
+
+=== Upper stage ===
+Most Proton-M launches have used a [[Briz (rocket stage)|Briz-M]] upper stage to propel the spacecraft into a higher orbit. Launches have also been made with [[Blok D|Blok-DM]] upper stages: six launches were made with the [[Blok D|Blok DM-02]] upper stage carrying [[GLONASS]] spacecraft, while seven further launches have used the [[Blok DM-03]].<ref>{{cite web |url=http://space.skyrocket.de/doc_lau_fam/proton.htm|title=Proton|first=Gunter|last=Krebs|publisher=Gunter's Space Page}}</ref> As of 2023, only a single Proton-M launch has taken place without an upper stage to launch [[Nauka (ISS module)|Nauka]] and the [[European Robotic Arm]] (ERA) to the [[International Space Station]] in July 2021.
+
+=== Payload fairing ===
+{{stack|float=right|cellspacing=0|[[File:Proton-M ILS fairings ver 1.jpg|left|thumb|Proton-M/Briz-M payload fairing]]}}
+
+Commercial launches conducted by ILS use two kinds of fairings:<ref>{{cite web|url=http://www.ilslaunch.com/launch-services/ils-proton-breeze-m-launch-vehicle/payload-fairing|title=Payload Fairing {{!}} ILS Proton {{!}} Launch Vehicle|publisher=[[International Launch Services]]|access-date=2016-04-07}}</ref><ref>{{cite web|title=Proton Launch System Mission Planner's Guide Section 4 Spacecraft Interfaces |url=http://www.ilslaunch.com/sites/default/files/pdf/PMPG%20Section%204.pdf|publisher=[[International Launch Services]]|access-date=2016-04-07}}</ref>
+*'''PLF-BR-13305''' short fairing.
+*'''PLF-BR-15255''' long fairing.
+
+Both fairings have a diameter of 4.35 meters.
+
+=== Proton-M Enhanced (M+) ===
+On 7 July 2007, [[International Launch Services]] launched the first '''Proton-M Enhanced''' rocket (also called '''M+'''), which carried the [[T10 (satellite)|DirecTV-10]] satellite into orbit. This was the 326th launch of a Proton, the 16th Proton-M/Briz-M launch, and the 41st Proton launch to be conducted by ILS.<ref>{{cite web|url=http://www.ilslaunch.com/mission-control/mission-directv-10|title=DIRECTV 10 |publisher=[[International Launch Services|ILS]]}}</ref> It features more efficient first stage engines, updated avionics, lighter fuel tanks and more powerful [[vernier thruster|vernier engines]] on the Briz-M upper stage, and [[mass]] reduction throughout the rocket, including thinner fuel tank walls on the first stage, and use of composite materials on all other stages. The second launch of this variant occurred on 18 August 2008, and was used to place [[Inmarsat|Inmarsat 4 F3]] into orbit. The baseline Proton-M was retired in November 2007, in favour of the Enhanced variant.
+
+Frank McKenna, CEO of ILS, has indicated that in 2010 the Phase III Proton design would become the standard ILS configuration, with the ability to lift 6150&nbsp;kg to GTO.<ref>{{cite web |url=http://www.ilslaunch.com/newsroom/ils-news/satellite-finance-article-ils-reaps-rewards-khrunichev-takeover|title=ILS Reaps Reward of Khrunichev Takeover|publisher=Satellite Finance|date=December 2009}}</ref>
+
+On 19 October 2011, [[ViaSat-1]] weighing 6740&nbsp;kg was lifted into GTO by the Proton-M/Briz-M Phase III.<ref>{{cite web|url=http://space.skyrocket.de/doc_sdat/viasat-1.htm|title=ViaSat 1|first=Gunter|last=Krebs |publisher=Gunter's Space Page}}</ref>
+
+=== Light and Medium variants ===
+Proton Light and Proton Medium were two proposed variants with a lower payload capacity at a reduced price. Originally proposed end of 2016, Proton Light was cancelled in 2017 {{Citation needed|date=May 2021}} and Proton Medium was put on "indefinite hold" in 2018.<ref>{{cite news|url=https://spacenews.com/proton-medium-international-launch-services-answer-to-falcon-9-put-on-indefinite-hold/|title=Proton Medium, International Launch Services' answer to Falcon 9, put on "indefinite hold"|work=[[SpaceNews]]|first=Caleb|last=Henry|date=August 30, 2018|access-date=August 31, 2018}}</ref> The variants were designed to reduce the cost for launching medium and small commercial communications satellites into Geostationary Transfer Orbit (GTO).<ref name=sn-20160913>{{cite web|url=http://spacenews.com/ils-unveils-two-proton-variants-sized-for-smaller-satellite |title=ILS unveils two Proton variants sized for smaller satellites|publisher=Space News|date=13 September 2016}}</ref> The variants were planned with a 2 + 1 stage architecture based on 3 stage Proton/Briz M, but dispensing with the 2nd stage and featuring minor lengthening of the other two stages. The Proton Light 1st stage was planned with 4 main engines and external tanks to the 6 used by Proton Medium and Proton-M. The cost was expected to be competitive with Ariane and SpaceX. The planned maiden flights were 2018 for Proton Medium and 2019 for Proton Light. They were expected to use [[Baikonur Cosmodrome]] Site 81/24 and would have required a new transporter-erector system and other ground infrastructure changes.
+ 
+The full-sized Proton-M can currently lift 6300&nbsp;kg into a standard Geostationary Transfer Orbit (GTO); Proton Medium was planned to lift 5000&nbsp;kg into a similar GTO while Proton Light was rated for 3600&nbsp;kg. The 3000–5000&nbsp;kg payload range includes all-electric and hybrid satellites that use ion thrusters to slowly make their way into geostationary orbit (GEO).<ref name="SpaceFlight101.com">{{cite web|url=http://spaceflight101.com/ils-introduces-proton-variants|title=ILS to expand Proton Rocket Family in Response to Changing Launch Market|publisher=SpaceFlight101.com|date=13 September 2016|access-date=17 September 2016|archive-date=9 January 2017|archive-url=https://web.archive.org/web/20170109064337/http://spaceflight101.com/ils-introduces-proton-variants/|url-status=dead}}</ref>
+
+=== Launch profile ===
+{{Unreferenced section|date=November 2023}}
+In a typical mission, a Proton-M is accompanied by a [[Briz (rocket stage)|Briz-M]] upper stage. The Proton-M launches the orbital unit (that is: the payload, the payload adapter and the Briz-M) into a slightly suborbital trajectory. The first and second stages and the [[payload fairing]] crash into designated crash sites; the third stage crashes into the ocean. After the third stage separates, the orbital unit coasts for a brief period, then Briz-M performs its first firing to achieve [[Orbit insertion|orbital injection]] into a parking orbit with 51.5° [[Orbital inclination|inclination]], at 170&nbsp;km to 230&nbsp;km altitude (the Mission Planner's Guide also mentions 64.8° and 72.6° as standard inclinations for the parking orbit). Subsequently, the Briz-M performs [[orbital maneuver]]s to place the payload into either its final orbit or a transfer orbit. If a transfer orbit is used the final maneuver(s) are performed by the payload on its own propulsion system.
+
+== Reliability ==
+{{stack|float=left|cellspacing=0|[[File:Proton-M Being Readied for Rollout, January 2005.jpg|left|thumb|Proton-M in assembly building awaiting rollout]]}}
+
+{{As of|2024|06|22}}, 115 Proton-M launches had occurred, of which 11 failed or partially failed, yielding a success rate of {{percent|104|115}}. Four of these failures were the results of problems with the Proton-M itself, six were caused by the [[Briz (rocket stage)|Briz-M]] upper stage malfunctioning and leaving cargo in a useless orbit (albeit on two instances the satellites were able to maneuver to correct orbit under their own propulsion), and one was the result of a [[Blok DM-03]] upper stage being incorrectly fueled, leaving the Proton too heavy to achieve orbit.
+
+=== Notable launch failures ===
+In September 2007, a Proton-M/Briz-M rocket carrying Japan's [[JCSAT-11]] communications satellite failed to achieve orbit, and fell in the [[Ulytau District]] of [[Kazakhstan]]. An investigation determined that first and second stages of the rocket had failed to separate, due to a damaged pyrotechnic cable.<ref>{{cite web|url=http://www.russianspaceweb.com/proton_jcsat11.html|title=Proton/JCSAT-11 launch failure |first=Anatoly|last=Zak|date=6 September 2007|access-date=29 July 2013|work=RussianSpaceWeb}}</ref>
+
+On 5 December 2010, the upper stage and payloads failed to reach orbital velocity due to overloading of the upper stage with 1500&nbsp;kg of liquid oxygen, resulting in the loss of three [[GLONASS]] satellites it was carrying.<ref>{{cite web|title=Russia clears Proton to resume flying in December|date=10 December 2010|publisher=Spaceflight Now|url=http://www.spaceflightnow.com/news/n1012/10protonrtf/}}</ref>
+
+In July 2013, a Proton-M/DM-03 carrying three [[GLONASS]] satellites failed shortly after liftoff.<ref name=":0" /> The booster began pitching left and right along the vertical axis within a few seconds of launch. Attempts by the onboard guidance computer to correct the flight trajectory failed and ended up putting it into an unrecoverable pitchover. The upper stages and payload were stripped off 24 seconds after launch due to the forces experienced. Afterwards, the first stage broke apart and erupted into flames. Impact with the ground occurred 30 seconds after liftoff. The preliminary report of the investigation into the July 2013 failure indicated that three of the first stage angular velocity sensors, responsible for [[Yaw (rotation)|yaw]] control, were installed in an incorrect orientation. As the error affected the redundant sensors as well as the primary ones, the rocket was left with no yaw control, which resulted in the failure.<ref name=":0">{{cite web|url=http://www.russianspaceweb.com/proton_glonass49.html|title=Russia's Proton crashes with a trio of navigation satellites|date=9 July 2013 |publisher=RussianSpaceWeb|access-date=10 July 2013}}</ref> Telemetry data also indicated that a pad umbilical had detached prematurely, suggesting that the Proton may have launched several tenths of a second early, before the engines reached full thrust.
+
+In May 2014, another Proton-M launch ended in failure, resulting in the loss of an [[Ekspress]] telecommunications satellite. Unlike the 2013 crash, this occurred more than nine minutes into the flight when one of the third stage verniers shut off, causing loss of attitude control. An automatic shutdown and destruct command was issued and the remains of the upper stages and payload impacted in northern China. An investigation committee concluded that the failure was most likely due to one of the turbopumps breaking off its mount, rupturing a propellant line and causing the vernier to lose thrust.
+
+In May 2015, a Proton-M with a Mexican telecommunications satellite, [[Mexican Satellite System|MexSat-1]], was lost due to problems with the third stage. Russian sources indicated that the problems had been the same as with the 2014 failure.<ref>{{cite web|url=https://slon.ru/posts/51567|title=Названа предварительная причина аварии "Протона" с мексиканским спутником|date=16 May 2015|publisher=slon.ru|access-date=16 May 2015}}</ref> An investigation determined that the third stage vernier engine [[RD-0214]] failed due to excessive vibration loads, which had been caused by an increasing imbalance of the rotor in the turbopump and concluded it was the same cause of a prior accident in 1988.<ref>{{cite web|url=http://www.spaceflightinsider.com/organizations/roscosmos/third-stage-engine-blamed-for-russian-proton-m-rocket-crash/|title=Third stage engine blamed for Russian Proton-M rocket crash - SpaceFlight Insider|website=www.spaceflightinsider.com|access-date=2017-06-01|date=June 2015}}</ref><ref>{{cite web |url=http://www.russianspaceweb.com/mexsat1.html|title=Proton mission with MexSat-1 satellite|website=www.russianspaceweb.com|access-date=2017-06-01}}</ref>
+
+In a June 2016 launch, one of the four second stage engines shut down prematurely. The Briz-M was able to make up for the resulting stage under-performance and deliver the [[List of Intelsat satellites|Intelsat 31]] satellite to the intended orbit. Pending an investigation, the rocket was grounded for the rest of 2016 and first half of 2017: Proton-M at that time planned to return to the launch pad around June 2017 to deliver the [[EchoStar|EchoStar-21]] satellite to orbit.
+
+On 28 January 2017, the Russian government announced, as a result of the investigation into the failure of [[Progress MS-04]], the recall of all Proton-M 2nd and 3rd stage engines produced by the [[Voronezh Mechanical Plant]], including the disassembly of three completed Proton rockets and a three and a half month suspension of flights.<ref>{{cite web
+|url=http://www.spacedaily.com/reports/Russia_to_check_space_flight_engines_over_faulty_parts_999.html|title=Russia to check space flight engines over faulty parts}}</ref> The investigation found that cheaper alternatives, unable to resist high temperatures, had been used in place of engine parts containing valuable minerals, and that production and certification documentation had been falsified.<ref>{{Cite web|last=Welle (www.dw.com)|first=Deutsche|title=Russia grounds Proton-M rockets over crash {{!}} DW {{!}} 28.01.2017|url=https://www.dw.com/en/russia-grounds-proton-m-rockets-over-crash/a-37315115|access-date=2022-01-13|website=DW.COM|language=en-GB}}</ref>
+
+Proton returned to flight 8 June 2017, a full year after the previous flight on 6 June 2016.
+
+=== Upper stage malfunctions ===
+Among the various Proton-M failures, some have been caused by the upper stages used to allow the rocket to deliver payloads to higher orbit, notably the failures in May 2014 and May 2015.
+
+At least five earlier launches also succumbed to problems with the Briz-M upper stage; [[Arab Satellite Communications Organization|Arabsat-4A]] in February 2006, [[AMC-14]] in March 2008, [[Ekspress AM4]] in August 2011, [[Telkom-3]] and [[Ekspress MD2]] in August 2012<ref>{{cite news|url=https://www.thehindu.com/news/international/russian-rocket-fails-to-reach-target-orbit/article3737512.ece|archive-url=https://web.archive.org/web/20131119211007/http://www.thehindu.com/news/international/russian-rocket-fails-to-reach-target-orbit/article3737512.ece|url-status=live|archive-date=19 November 2013|title=Russian rocket fails to reach target orbit|date=7 August 2012|url-access=limited|newspaper=The Hindu}}</ref> and [[Yamal-402]] in December 2012. All of the payloads were unusable except for Yamal-402, which was able to correct its orbit at the expense of several years' operational life, and [[AMC-14]] which was sold to the [[Federal government of the United States|US Government]] after SES determined that it couldn't complete its original mission.
+
+=== Effect on government and industry ===
+As a result of the July 2013, Proton-M launch failure, a major reorganization of the Russian space industry was undertaken. The [[United Rocket and Space Corporation]] was formed as a [[Joint-stock company|joint-stock]] corporation by the [[Government of Russia|government]] in August 2013 to consolidate the Russian [[spaceflight|space]] sector. Deputy Prime Minister [[Dmitry Rogozin]] said "the failure-prone space sector is so troubled that it needs state supervision to overcome its problems".<ref name=pa20130830>{{cite news|last=Messier|first=Doug|title=Rogozin: Russia to Consolidate Space Sector into Open Joint Stock Company|url=http://www.parabolicarc.com/2013/08/30/rogozin-interview-kommersant/|access-date=31 August 2013|newspaper=Parabolic Arc|date=30 August 2013|archive-date=14 February 2017|archive-url=https://web.archive.org/web/20170214193801/http://www.parabolicarc.com/2013/08/30/rogozin-interview-kommersant/|url-status=dead}}</ref> Three days following the failure, the Russian government had announced that "extremely harsh measures" would be taken "and spell the end of the [Russian] space industry as we know it".<ref name=rbth20130703>{{cite news|last=Nilolaev|first=Ivan|title=Rocket failure to lead to space industry reform|url=http://rbth.ru/science_and_tech/2013/07/03/rocket_failure_to_lead_to_space_industry_reform_27729.html|access-date=1 September 2013|newspaper=Russia Behind The Headlines|date=3 July 2013|archive-date=25 August 2013|archive-url=https://web.archive.org/web/20130825135226/http://rbth.ru/science_and_tech/2013/07/03/rocket_failure_to_lead_to_space_industry_reform_27729.html|url-status=dead}}</ref>
+
+== Environmental impact ==
+Critics claim that Proton rocket fuel ([[unsymmetrical dimethylhydrazine]] (UDMH)) and [[Space debris|debris]] created by Russia's space programme is poisoning areas of Russia and [[Kazakhstan]]. Residents claim that [[acid rain]] falls after some launches. Anatoly Kuzin, deputy director of the [[Khrunichev State Research and Production Space Center]], has however denied these claims, saying: "We did special research into the issue. The level of acidity in the atmosphere is not affected by the rocket launches [and] there is no data to prove any link between the illnesses, in [[Altai Town|Altai town]] and the influence of rocket fuel components or space activity of any kind".<ref name="BBC">{{cite news|url=https://www.bbc.co.uk/news/world-europe-19127713|title=Russians say space rocket debris is health hazard|publisher=BBC|access-date=7 August 2012|work=BBC News|date=7 August 2012|last1=Vassilieva|first1=Maria}}</ref>{{Undue weight inline|date=March 2025|reason=A verifiable fact that the highly toxic fuel pollutes land should be given more weight than the official position denying everything}}
+
+==Launch History==
+{{Incomplete list|date=April 2026}}
+{{Main|List of Proton launches}}
+{| class="wikitable plainrowheaders" style="width: 100%;"
+|-
+! scope="col" | Flight No.
+! scope="col" | Date / time ([[Coordinated Universal Time|UTC]])
+! scope="col" | Rocket, <br /> Configuration
+! scope="col" | Launch site
+! scope="col" | Payload
+! scope="col" | Payload mass
+! scope="col" | Orbit
+! scope="col" | Users
+! scope="col" | Launch <br /> outcome
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-01
+| 7 April 2001<br/>03:47:00<ref>{{Cite web |title=Ekran-M n°18L {{!}} Proton-M/Briz-M {{!}} Next Spaceflight |url=https://nextspaceflight.com/launches/details/5229/ |access-date=2026-04-03 |website=nextspaceflight.com |language=en}}</ref>
+| Proton-M/[[Briz-M]]
+| [[Baikonur Cosmodrome Site 81|Site 81/24]] 
+| {{flagicon|RUS}} [[Ekran|Ekran-M №4]] (Ekran-M 18L)
+|  
+| [[Geosynchronous orbit|Geosynchronous]]
+| [[Russian Satellite Communications Company|RSCC]]
+| {{Success}}
+|-
+| colspan=9 |Maiden flight of the Proton-M
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-02
+| 29 December 2002<br/>23:16:40<ref>{{Cite web |title=Nimiq-2 {{!}} Proton-M/Briz-M {{!}} Next Spaceflight |url=https://nextspaceflight.com/launches/details/5257/ |access-date=2026-04-03 |website=nextspaceflight.com |language=en}}</ref>
+| Proton-M/Briz-M 
+| Site 81/24
+| {{flagicon|Canada}} [[Nimiq|Nimiq-2]] 
+|  
+| [[Geosynchronous transfer orbit|Geosynchronous transfer]]
+| [[Telesat]] 
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-03
+| 15 March 2004<br/>23:06:00
+| Proton-M/Briz-M 
+| Site 81/24
+| {{flagicon|FRA}} [[Eutelsat|Eutelsat W3A]]
+|  
+| Geosynchronous transfer
+| [[Eutelsat]]
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-06
+| 16 June 2004<br/>22:27:00
+| Proton-M/Briz-M 
+| [[Baikonur Cosmodrome Site 200|Site 200/39]]
+| {{flagicon|USA}} [[Intelsat|Intelsat-10-02]]
+|  
+| Geosynchronous transfer
+| [[Intelsat]] 
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-07
+| 4 August 2004<br/>22:32:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Spain}} [[Hispasat|Amazonas 1]]
+|  
+| Geosynchronous transfer
+| [[Hispasat]]
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-08
+| 14 October 2004<br/>21:23:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|USA}} [[SES Americom|AMC-15]]
+|  
+| Geosynchronous transfer
+| [[SES Americom]]
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-09
+| 3 February 2005<br/>02:27:32
+| Proton-M/Briz-M 
+| Site 81/24
+| {{flagicon|USA}} [[SES Americom|AMC-12]]
+|  
+| Geosynchronous transfer
+| SES Americom
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-10
+| 22 May 2005<br/>17:59:08
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|USA}} [[DirecTV|DirecTV-8]] 
+|  
+| Geosynchronous transfer
+| [[DirecTV]]
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-12
+| 8 September 2005<br/>21:53:40
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Canada}} [[Telesat|Anik-F1R]] 
+|  
+| Geosynchronous transfer
+| Telesat
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-13
+| 29 December 2005<br/>02:28:40
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|USA}} [[SES Americom|AMC-23]] 
+|  
+| Geosynchronous transfer
+| SES Americom
+| {{Success}}
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-11
+| 28 February 2006<br/>20:10:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Saudi Arabia}} [[Arabsat|Arabsat-4A]] (Badr-1)
+|  
+| Geosynchronous transfer (Intended)
+| Arabsat 
+| {{Failure}}
+|-
+| colspan=9 |Briz-M upper stage shut down prematurely due to a burn through in the oxidizer supply system during the second burn.
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-14
+| 4 August 2006<br/>21:48:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|FRA}} [[Eutelsat|Hot Bird 8]]
+|  
+| Geosynchronous transfer
+| Eutelsat 
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-15
+| 8 November 2006<br/>20:01:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Saudi Arabia}} [[Arabsat|Arabsat-4B]] (Badr-4)
+|  
+| Geosynchronous transfer
+| Arabsat 
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-21
+| 11 December 2006<br/>23:28:43
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Malaysia}} [[MEASAT-3]]
+|  
+| Geosynchronous transfer
+| MEASAT
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-16
+| 9 April 2007<br/>22:54:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Canada}} [[Telesat|Anik-F3]]
+|  
+| Geosynchronous transfer
+| Telesat 
+| {{Success}}
+|-
+! scope="row" rowspan = 1 style="text-align:center;|535-20
+| 7 July 2007<br/>01:16:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|USA}} [[DirecTV|DirecTV-10]]
+|  
+| Geosynchronous transfer
+| DirecTV 
+| {{Success}}<ref name=directv10>
+{{cite press release|date=July 7, 2007|url=http://www.ilslaunch.com/news71|title=ILS Proton Successfully Launches DIRECTV 10 on First Enhanced Proton|publisher=ILS|url-status=dead|archiveurl=https://web.archive.org/web/20110103075350/http://ilslaunch.com/news71/|archivedate=January 3, 2011}}</ref>
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-22
+| 5 September 2007<br/>22:43:10
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|JPN}} [[JCSAT-11]]
+|  
+| Geosynchronous transfer (intended)
+| Sky Perfect JSAT 
+| {{Failure}}<ref name=jcsat11>{{cite press release|url=http://www.ilslaunch.com/news181|title=Russian commission completes Investigation|publisher=ILS|date=October 11, 2007|url-status=dead|archiveurl=https://web.archive.org/web/20101010152532/http://ilslaunch.com/news181|archivedate=October 10, 2010}}</ref>
+|-
+| colspan=9 |The first and second stages of the rocket failed to separate due to a damaged pyrotechnic firing cable.
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-23
+| 17 November 2007<br/>22:39:47
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Sweden}} [[SES Sirius|Sirius 4]]
+|  
+| Geosynchronous transfer
+| SES Sirius 
+| {{Success}}<ref>{{cite press release|date=November 18, 2007|url=http://www.ilslaunch.com/news207|title=ILS Proton Successfully Launches SIRIUS 4 Satellite|publisher=ILS|url-status=dead|archiveurl=https://web.archive.org/web/20080517063149/http://www.ilslaunch.com/news207|archivedate=May 17, 2008}}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-26
+| 9 December 2007<br/>00:16
+| Proton-M/Briz-M 
+| Site 81/24
+| {{flagicon|RUS}} [[Raduga (satellite)|Raduga-1M №1]]
+|  
+| Geosynchronous 
+| 
+| {{Success}}
+|-
+| colspan=9 |Military communications satellite 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-28
+| 25 December 2007<br/>19:32:34
+| Proton-M/[[Blok D|Block-DM-2]] 
+| Site 81/24
+| {{flagicon|RUS}} [[Kosmos 2434]] (GLONASS-M №721)<br/> {{flagicon|RUS}} [[Kosmos 2435]] (GLONASS-M №722)<br/> {{flagicon|RUS}} [[Kosmos 2436]]  (GLONASS-M №723)
+|  
+| [[Medium Earth orbit|Medium Earth]]
+| 
+| {{Success}}<ref>{{cite press release|date=December 26, 2007|publisher=Khrunichev|url=http://www.khrunichev.ru/main.php?id=1&nid=172&lang=en|title=Once Again The Proton Adds Three More Satellites to Russia's GLONASS|access-date=October 10, 2011|archive-date=September 27, 2011|archive-url=https://web.archive.org/web/20110927174111/http://www.khrunichev.ru/main.php?id=1&nid=172&lang=en|url-status=dead}}</ref>
+|-
+| colspan=9 |GLONASS-M launch 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-27
+| 28 January 2008<br/>00:18:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|RUS}} [[Ekspress (satellite)|Ekspress-AM33]]
+|  
+| Geosynchronous 
+| RSCC 
+| {{Success}}<ref>{{cite press release|date=January 28, 2008|url=http://www.ilslaunch.com/news-012808|title=Russian communications and broadcasting satellite Express-AM33 in orbit|publisher=ILS|url-status=dead|archiveurl=https://web.archive.org/web/20101219185309/http://ilslaunch.com/news-012808|archivedate=December 19, 2010}}</ref>
+|-
+| colspan=9 |Ekspress satellite launch
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-24
+| 11 February 2008<br/>11:34:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Norway}} [[Telenor|Thor 5]]
+|  
+| Geosynchronous transfer
+| Telenor
+| {{Success}}<ref>{{cite press release|date=February 11, 2008|url=http://www.ilslaunch.com/news-021108|title=ILS Proton successfully launches THOR 5 satellite|publisher=ILS|url-status=dead|archiveurl=https://web.archive.org/web/20110103074538/http://ilslaunch.com/news-021108/|archivedate=January 3, 2011}}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-25
+| 14 March 2008<br/>23:18:55
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|USA}} [[AMC-14 (satellite)|AMC-14]]
+|  
+| Geosynchronous transfer (intended)
+| SES Americom 
+| {{Failure}}<ref>{{cite press release|date=March 14, 2008 |url=http://www.ilslaunch.com/news-031408/ |publisher=International Launch Services |title=ILS declares Proton anomaly |url-status=dead |archiveurl=https://web.archive.org/web/20080318232154/http://www.ilslaunch.com/news-031408/ |archivedate=March 18, 2008 }}</ref>
+|-
+| colspan=9 |Commercial launch from ILS. Briz-M upper stage shut down prematurely due to rupturing of the gas duct between the gas generator and the propellant pump turbine by high heat erosion.
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-02
+| 19 August 2008<br/>22:43:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|UK}} [[Inmarsat|Inmarsat 4-F3]]
+|  
+| Geosynchronous transfer
+| Inmarsat 
+| {{Success}}<ref>{{cite press release|date=August 19, 2008 |url=http://www.ilslaunch.com/news-081908 |title=ILS Proton Successfully Launches Inmarsat-4 F3 Satellite |publisher=ILS |url-status=dead |archiveurl=https://web.archive.org/web/20080923142147/http://www.ilslaunch.com/news-081908 |archivedate=September 23, 2008 }}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-29
+| 19 September 2008<br/>21:48:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Canada}} [[Nimiq|Nimiq-4]]
+|  
+| Geosynchronous transfer
+| Telesat 
+| {{Success}}<ref>{{cite press release|date=September 20, 2008|publisher=ILS|title=ILS Proton Successfully Launches Telesat's Nimiq 4 Satellite|url=http://www.ilslaunch.com/news-092008|url-status=dead|archiveurl=https://web.archive.org/web/20101011104610/http://ilslaunch.com/news-092008|archivedate=October 11, 2010}}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-31
+| 25 September 2008<br/>08:49:37
+| Proton-M/Block-DM-2 
+| Site 81/24
+| {{flagicon|RUS}} [[Kosmos 2442]] (GLONASS-M №724)<br/> {{flagicon|RUS}} [[Kosmos 2443]] (GLONASS-M №725)<br/> {{flagicon|RUS}} [[Kosmos 2444]]  (GLONASS-M №726)
+|  
+| Medium Earth 
+| 
+| {{Success}}<ref>{{cite press release|date=September 25, 2008|publisher=ILS|title=Proton Successfully Launches Back-to-Back Missions|url=http://www.ilslaunch.com/news-092508|url-status=dead|archiveurl=https://web.archive.org/web/20101008060005/http://ilslaunch.com/news-092508|archivedate=October 8, 2010}}</ref>
+|-
+| colspan=9 |GLONASS-M launch 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-33
+| 15 November 2008<br/>20:44:20
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Luxembourg}} [[Astra 1M]]
+|  
+| Geosynchronous transfer
+| SES Astra
+| {{Success}}<ref>{{cite press release|date=November 6, 2008|publisher=ILS|title=ILS Proton Successfully Launches Astra 1M Satellite|url=http://www.ilslaunch.com/news-11060|url-status=dead|archiveurl=https://web.archive.org/web/20101009024635/http://ilslaunch.com/news-11060|archivedate=October 9, 2010}}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-03
+| 10 December 2008<br/>13:43:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Canada}} [[Ciel-2]]
+|  
+| Geosynchronous transfer
+| Ciel
+| {{Success}}<ref>{{cite press release|date=December 10, 2008|publisher=ILS|title=ILS Proton Successfully Launches Ciel II Satellite|url=http://www.ilslaunch.com/news-12100|url-status=dead|archiveurl=https://web.archive.org/web/20101009084841/http://ilslaunch.com/news-12100|archivedate=October 9, 2010}}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-34
+| 25 December 2008<br/>10:43:42
+| Proton-M/Block-DM-2 
+| Site 81/24
+| {{flagicon|RUS}} [[Kosmos 2447]] (GLONASS-M №727)<br/> {{flagicon|RUS}} [[Kosmos 2448]] (GLONASS-M №728)<br/> {{flagicon|RUS}} [[Kosmos 2449]]  (GLONASS-M №729)
+|  
+| Medium Earth 
+| 
+| {{Success}}<ref>{{cite press release|date=December 25, 2008|publisher=Khrunichev|url=http://www.khrunichev.ru/main.php?id=1&nid=313&lang=en|title=Proton Adds Three Satellites To GLONASS - Tenth Proton Launch in 2008 Year|access-date=October 10, 2011|archive-date=September 27, 2011|archive-url=https://web.archive.org/web/20110927174133/http://www.khrunichev.ru/main.php?id=1&nid=313&lang=en|url-status=dead}}</ref>
+|-
+| colspan=9 |GLONASS-M launch 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-01
+| 10 February 2009<br/>00:03:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|RUS}} [[Ekspress (satellite)|Ekspress-AM44]]<br/> {{flagicon|RUS}} [[Ekspress (satellite)|Ekspress-MD1]]
+|  
+| Geosynchronous 
+| RSCC 
+| {{Success}}<ref>{{cite press release|date=February 11, 2009|publisher=Khrunichev|title=Proton Successfully Delivers Two New Russian Express-series Satellites into Orbit|url=http://www.khrunichev.ru/main.php?id=1&nid=327&lang=en|access-date=October 10, 2011|archive-date=September 27, 2011|archive-url=https://web.archive.org/web/20110927174152/http://www.khrunichev.ru/main.php?id=1&nid=327&lang=en|url-status=dead}}</ref>
+|-
+| colspan=9 |Ekspress satellite launch 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|410-16
+| 28 February 2009<br/>04:10:00
+| Proton-M/Block-DM-2 
+| Site 81/24 
+| {{flagicon|RUS}} [[Raduga (satellite)|Raduga-1 №8]] (Globus-18L)
+|  
+| Geosynchronous 
+| 
+| {{Success}}
+|-
+| colspan=9 |Military Comsat launch 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-04
+| 3 April 2009<br/>16:24:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|FRA}} [[Eutelsat|Eutelsat W2A]]
+|  
+| Geosynchronous transfer
+| Eutelsat 
+| {{Success}}<ref>{{cite press release|url=http://www.ilslaunch.com/news-040309|title=ILS Proton Successfully Launches W2A Satellite; The 50th ILS Proton Launch|date=2009-04-03|publisher=International Launch Services|url-status=dead|archiveurl=https://web.archive.org/web/20101031171648/http://ilslaunch.com/news-040309|archivedate=2010-10-31}}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-05
+| 16 May 2009<br/>00:57:38
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|USA}} [[SES-7|ProtoStar 2 (SES-7)]]
+|  
+| Geosynchronous transfer
+| ProtoStar 
+| {{Success}}<ref>{{cite press release|url=http://www.ilslaunch.com/news-051609 |title=ILS Proton Successfully Launches IndoStar II/ProtoStar II Satellite |date=2009-05-16 |publisher=International Launch Services |url-status=dead |archiveurl=https://web.archive.org/web/20101010211726/http://ilslaunch.com/news-051609 |archivedate=2010-10-10 }}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-06
+| 30 June 2009<br/>19:10:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|USA}} [[Sirius XM Satellite Radio|Sirius FM-5]]
+|  
+| Geosynchronous transfer
+| Sirius XM
+| {{Success}}<ref>{{cite press release|url=http://www.ilslaunch.com/news-070109|title=ILS Proton Successfully Launches SIRIUS FM-5 Satellite|date=2009-07-01|publisher=International Launch Services|accessdate=2009-07-01|url-status=dead|archiveurl=https://web.archive.org/web/20090704152250/http://www.ilslaunch.com/news-070109|archivedate=2009-07-04}}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-07
+| 11 August 2009<br/>19:47:33
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|CHN}} [[AsiaSat 5]]
+|  
+| Geosynchronous transfer
+| AsiaSat 
+| {{Success}}<ref>{{cite press release|date=August 12, 2009|publisher=ILS|url=http://www.ilslaunch.com/news-081209|title=ILS Proton Successfully Launched AsiaSat 5 Satellite|url-status=dead|archiveurl=https://web.archive.org/web/20090817232850/http://www.ilslaunch.com/news-081209|archivedate=August 17, 2009}}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-08
+| 17 September 2009<br/>19:19:19
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Canada}} [[Nimiq|Nimiq-5]]
+| 
+| Geosynchronous transfer
+| Telesat 
+| {{Success}}<ref>{{cite press release|date=September 18, 2009|publisher=ILS|url=http://www.ilslaunch.com/news-091809|title=ILS Proton Successfully Launches Nimiq 5 Satellite|url-status=dead|archiveurl=https://web.archive.org/web/20101010164539/http://ilslaunch.com/news-091809|archivedate=October 10, 2010}}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-09
+| 24 November 2009<br/>14:19:10
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|FRA}} [[Eutelsat|Eutelsat W7]]
+|  
+| Geosynchronous transfer
+| Eutelsat 
+| {{Success}}<ref>{{cite press release|date=November 24, 2009|publisher=ILS|url=http://www.ilslaunch.com/news-112409|title=ILS Proton Successfully Launches the W7 Satellite for Eutelsat|url-status=dead|archiveurl=https://web.archive.org/web/20101010172021/http://ilslaunch.com/news-112409|archivedate=October 10, 2010}}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-38
+| 14 December 2009<br/>10:38:27
+| Proton-M/Block-DM-2 
+| Site 81/24
+| {{flagicon|RUS}} [[Kosmos 2456]] (GLONASS-M №730)<br/> {{flagicon|RUS}} [[Kosmos 2457]] (GLONASS-M №731)<br/> {{flagicon|RUS}} [[Kosmos 2458]]  (GLONASS-M №732)
+|  
+| Medium Earth 
+| 
+| {{Success}}<ref>{{cite press release|date=December 14, 2009|publisher=Khrunichev|url=http://www.khrunichev.ru/main.php?id=1&nid=471&lang=en|title=Proton Successfully Launches Three GLONASS Satellites}}</ref>
+|-
+| colspan=9 |GLONASS-M launch 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-10
+| 29 December 2009<br/>00:22:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|USA}} [[DirecTV|DirecTV-12]]
+|  
+| Geosynchronous transfer
+| DirecTV 
+| {{Success}}<ref>{{cite press release|date=December 29, 2009|publisher=ILS|url=http://www.ilslaunch.com/news-122909|title=ILS Proton Successfully Launches DIRECTV 12 Satellite for DIRECTV; 7th ILS Proton Mission of 2009|url-status=dead|archiveurl=https://web.archive.org/web/20101009212142/http://ilslaunch.com/news-122909|archivedate=October 9, 2010}}</ref>
+|-
+| colspan=9 |Commercial launch from ILS 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-35
+| 28 January 2010<br/>00:18:00
+| Proton-M/Briz-M 
+| Site 81/24
+| {{flagicon|RUS}} [[Raduga (satellite)|Raduga-1M №2]] (Globus-M 12L)
+| 
+| Geosynchronous
+| 
+| {{Success}}
+|-
+| colspan=9 |Military Communications satellite 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-32
+| 12 February 2010<br/>00:39:40
+| Proton-M/Briz-M
+| [[Baikonur Cosmodrome Site 200|Site 200/39]]
+| {{flagicon|USA}} [[Intelsat 16]]
+| 
+| Geosynchronous transfer
+| [[Intelsat]]
+| {{Success}}<ref>{{cite press release|date=February 12, 2010|publisher=ILS|url=http://www.ilslaunch.com/news-021210|title=ILS Proton Successfully Launches the Intelsat 16 Satellite for Intelsat; First ILS Proton Launch of 2010}}</ref>
+|-
+| colspan=9 |Commercial launch conducted by International Launch Services
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-40
+| 1 March 2010<br/>21:19:44
+| Proton-M/[[Blok DM-2|DM-2]] 
+| Site 81/24
+| {{flagicon|RUS}} [[Kosmos 2459]] ([[GLONASS-M]] №731) <br> {{flagicon|RUS}} [[Kosmos 2460]] (GLONASS-M №732) <br> {{flagicon|RUS}} [[Kosmos 2461]] (GLONASS-M №735)
+| 
+| [[Medium Earth orbit|Medium Earth]]
+| 
+| {{Success}}<ref>{{cite press release|date=March 2, 2010|publisher=Khrunichev|url=http://www.khrunichev.ru/main.php?id=1&nid=512&lang=en|title=Third Proton Launch of 2010 Successful: Trio of GLONASS Satellites in Orbit}}</ref>
+|-
+| colspan=9 | GLONASS-M launch 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-14
+| 20 March 2010<br/>18:26:57
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|USA}} [[EchoStar XIV]]
+| 
+| Geosynchronous transfer
+| [[EchoStar]]
+| {{Success}}<ref>{{cite press release|date=March 21, 2010|publisher=ILS|url=http://www.ilslaunch.com/news-032010|title=ILS Proton Successfully Launches EchoStar XIV for DISH Network; 2nd ILS Proton Mission of 2010; 4th Proton in 3 Months}}</ref>
+|-
+| colspan=9 | Launch under ILS
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-11
+| 24 April 2010<br/>11:19:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|USA}} [[SES-1]]<ref>{{cite press release|title=ILS Proton Successfully Launches SES-1 for SES 3rd ILS Proton Mission of 2010; 5th Proton in 4 Months |date=April 24, 2010 |publisher=International Launch Services |url=http://www.ilslaunch.com/news-042410 |url-status=dead |archiveurl=https://web.archive.org/web/20110107054744/http://www.ilslaunch.com/news-042410 |archivedate=January 7, 2011 }}</ref>
+| 
+| Geosynchronous transfer
+| [[SES World Skies|SES]]
+| {{Success}}
+|-
+| colspan=9 |Commercial launch conducted by International Launch Services, Communications
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-12
+| 3 June 2010<br/>22:00:08
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Saudi Arabia}} [[Arabsat|Arabsat-5B]] (Badr-5)
+| 
+| Geosynchronous transfer
+| [[Arabsat]]
+| {{Success}}<ref>{{cite press release|title=ILS Proton Successfully Launches Badr-5 for ARABSAT 4th ILS Proton Mission of 2010; 6th Proton in 6 Months |date=June 3, 2010 |publisher=International Launch Services |url=http://www.ilslaunch.com/news-042410 |url-status=dead |archiveurl=https://web.archive.org/web/20110107054744/http://www.ilslaunch.com/news-042410 |archivedate=January 7, 2011 }}</ref>
+|-
+| colspan=9 |Commercial launch conducted by International Launch Services, Communications
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-15
+| 10 July 2010<br/>18:40:36
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|USA}} [[EchoStar XV]]
+| 
+| Geosynchronous transfer
+| EchoStar 
+| {{Success}}<ref>{{cite press release|title=ILS Proton Successfully Launches EchoStar XV for Echostar 5th ILS Proton Mission of 2010; 7th Proton in 7 Months |date=July 10, 2010 |publisher=International Launch Services |url=http://www.ilslaunch.com/news-042410 |url-status=dead |archiveurl=https://web.archive.org/web/20110107054744/http://www.ilslaunch.com/news-042410 |archivedate=January 7, 2011 }}</ref>
+|-
+| colspan=9 |Commercial launch conducted by International Launch Services, Communications
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-30
+| 2 September 2010<br/>00:53:50
+| Proton-M/[[Blok DM-2|DM-2]] 
+| Site 81/24
+| {{flagicon|RUS}} [[Kosmos 2464]] ([[GLONASS-M]] №736) <br> {{flagicon|RUS}} [[Kosmos 2465]] (GLONASS-M №737) <br> {{flagicon|RUS}} [[Kosmos 2466]] (GLONASS-M №738)
+| 
+| [[Medium Earth orbit|Medium Earth]]
+| 
+| {{Success}}<ref>{{cite press release|date=September 2, 2010|publisher=Khrunichev|url=http://www.khrunichev.ru/main.php?id=1&nid=471&lang=en|title=Proton Successfully Launches Three GLONASS Satellites}}</ref>
+|-
+| colspan=9 |GLONASS-M launch
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-16
+| 14 October 2010<br/>18:53:21
+| Proton-M/Briz-M 
+| Site 81/24
+| {{flagicon|USA}} [[Sirius XM Satellite Radio|XM-5]]
+| 
+| Geosynchronous transfer
+| [[Sirius XM Satellite Radio|XM Satellite Radio Holdings]]
+| {{Success}}<ref>{{cite press release|title=ILS Proton Successfully Launches XM-5 Satellite |date=July 10, 2010 |publisher= International Launch Services|url=http://www.ilslaunch.com/news-101510}}</ref>
+|-
+| colspan=9 |Commercial launch conducted by International Launch Services, Communications
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-13
+| 14 November 2010<br/>17:29:20
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|Canada}} [[SkyTerra-1]]
+| 
+| Geosynchronous transfer
+| SkyTerra
+| {{Success}}<ref>{{cite press release |title=ILS Proton Successfully Launches LightSquared Satellite |date=November 14, 2010 |publisher=International Launch Services |url=http://www.ilslaunch.com/news-111410 |url-status=dead |archiveurl=https://web.archive.org/web/20101116183610/http://www.ilslaunch.com/news-111410 |archivedate=November 16, 2010 }}</ref>
+|-
+| colspan=9 |Commercial launch conducted by International Launch Services, Communications
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-37
+| 5 December 2010<br/>10:25:19
+| Proton-M/[[Blok DM-03|DM-03]] 
+| Site 81/24
+| {{flagicon|RUS}} GLONASS-M №739, 740, 741
+| 
+| Medium Earth (intended)
+| 
+| {{Failure}}
+|-
+| colspan=9 |First flight of the Blok-DM-03 upper stage. The upper stage and payloads failed to reach orbital velocity due to overloading of the upper stage with 1.5 tonnes of liquid oxygen, which was caused by communication error between engineers.<ref>{{cite web|title=Russia clears Proton to resume flying in December |date=December 10, 2010 |publisher= Spaceflight Now|url=http://www.spaceflightnow.com/news/n1012/10protonrtf/}}</ref>
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-17
+| 26 December 2010<br/>21:51:00
+| Proton-M/Briz-M 
+| Site 200/39
+| {{flagicon|FRA}} [[KA-SAT]]
+| 
+| Geosynchronous transfer
+| Eutelsat 
+| {{Success}}<ref>{{cite press release|title=ILS Proton Successfully Launches The KA-SAT Satellite for Eutelsat
+|date=December 27, 2010 |publisher= International Launch Services|url=http://www.ilslaunch.com/news-122710}}</ref>
+|-
+| colspan=9 |Commercial launch conducted by International Launch Services, Communications
+|-
+
+
+
+
+
+
+! scope="row" rowspan = 2 style="text-align:center;|935-67
+| |30 July 2020<br/>21:25:19<ref>{{cite web |last=Clark |first=Stephen |url=https://spaceflightnow.com/2020/07/30/proton-rocket-lifts-off-with-two-russian-express-comsats/ |title=Proton rocket lifts off with two Russian Express comsats |work=Spaceflight Now |date=30 July 2020 |access-date=30 April 2021}}</ref>
+| Proton-M / Briz-M 
+| Site 200/39
+| {{flagicon|RUS}} [[Ekspress (satellite bus)|Ekspress-80]]<br/>{{flagicon|RUS}} [[Ekspress (satellite bus)|Ekspress-103]]
+| 4390 kg total<br/>2110 kg and 2280 kg
+| [[Geosynchronous transfer orbit|Geosynchronous transfer]]
+| [[Russian Satellite Communications Company|RSCC]]
+| {{Success}}
+|-
+| colspan=9 |[[Communications satellite]]s launch 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-45
+| |21 July 2021<br />14:58<ref>{{cite web |last=Pavlushchenko |first=Katya |url=https://www.nasaspaceflight.com/2021/07/nauka-launch/ |title=Nauka science module launches to ISS |work=[[NASASpaceFlight]] |date=21 July 2021 |access-date=22 July 2021}}</ref><ref>{{cite web |last=Zak |first=Anatoly |url=http://www.russianspaceweb.com/iss_fgb2.html |title=MLM Nauka lifts off to expand the International Space Station |work=RussianSpaceWeb |date=21 July 2021 |access-date=22 July 2021}}</ref>
+| Proton-M
+| Site 200/39
+| {{flagicon|RUS}} [[Nauka (ISS module)|Nauka]]
+| 20200 kg
+| [[Low Earth orbit|Low Earth]] ([[International Space Station|ISS]])
+| [[Roscosmos]]
+| {{Success}}
+|-
+| colspan=9 |[[International Space Station|ISS]] module launch
+|-
+! scope="row" rowspan = 2 style="text-align:center;|535-46
+| |13 December 2021<br />12:07<ref>{{cite web |last=Zak |first=Anatoly |url=http://www.russianspaceweb.com/ekspress-amu3-amu7.html |title=Proton launches a pair of Russian communications satellites |work=RussianSpaceWeb |date=13 December 2021 |access-date=14 December 2021}}</ref>
+| Proton-M / Briz-M 
+| Site 200/39
+| {{flagicon|RUS}} [[Ekspress-AMU3]] <br> {{flagicon|RUS}} [[Ekspress-AMU7]]
+| 4130 kg total<br />1980 kg and 2150 kg
+| [[Geosynchronous orbit|Geosynchronous]]
+| [[Russian Satellite Communications Company|RSCC]]
+| {{Success}}
+|-
+| colspan=9 |[[Communications satellite]]s
+|- 
+! scope="row" rowspan = 2 style="text-align:center;|935-71
+|12 October 2022 15:00<ref>{{cite web |url=https://tass.com/science/1489039 |title=Satellite in Angola's interests to be launched on October 12 — source |date=4 August 2022 |access-date=4 August 2022 |work=[[TASS]]}}</ref>
+| Proton-M / [[DM-03]]<ref>{{cite web |last=Zak |first=Anatoly |url=https://www.russianspaceweb.com/angosat2.html |title=The Angosat-2 communications satellite |work=RussianSpaceWeb |date=26 October 2020 |access-date=30 April 2021}}</ref>
+| Site 81/24
+| {{flagicon|Angola}} [[AngoSat-2]]
+| 1964kg
+| [[Geosynchronous orbit|Geosynchronous]]
+| [[National Space Program Management Office (GGPEN)|GGPEN]]
+|{{Success}}
+|-
+| colspan="9" |[[Communications satellite]] launch 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-70
+|5 February 2023 09:12:51<ref>{{cite web |last=Mooney |first=Justin |url=https://www.nasaspaceflight.com/2023/02/elektro-l4/ |title=Russian Elektro-L weather satellite launched on Proton-M |date=5 February 2023 |access-date=5 February 2023 |work=[[NASASpaceFlight]]}}</ref>
+| Proton-M / DM-03
+| Site 81/24
+| {{flagicon|RUS}} [[Elektro-L]] №4
+| 3000kg
+| [[Geosynchronous orbit|Geosynchronous]]
+| [[Roscosmos]]
+|{{Success}}
+|-
+| colspan="9" |[[Weather satellite]] launch 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-73
+|12 March 2023 23:12:59<ref>{{cite web |last=Zak |first=Anatoly |url=https://www.russianspaceweb.com/olymp2.html |title=Proton launches classified payload |date=12 March 2023 |access-date=13 March 2023 |work=Russianspaceweb}}</ref>
+| Proton-M / Briz-M
+| Site 200/39
+| {{flagicon|RUS}} [[Olymp-K]] №2
+| 3000kg
+| [[Geosynchronous orbit|Geosynchronous]]
+| [[Roscosmos]]
+|{{Success}}
+|-
+| colspan="9" |[[SIGINT|SIGINT satellite]] launch 
+|-
+! scope="row" rowspan = 2 style="text-align:center;|935-68
+|12 February 2026 08:52:15
+| Proton-M / DM-03
+| Site 81/24
+| {{flagicon|RUS}} [[Elektro-L]] №5<br/> {{flagicon|IRN}} Jame-e-Jam 1
+| 3000kg
+| [[Geosynchronous orbit|Geosynchronous]]
+| [[Roscosmos]]
+|{{Success}}<ref>{{cite press release|title=Proton-M launches Elektro-L No.5 on its final mission with Blok-DM upper stage|date=February 11, 2026|publisher= Nasa Spaceflight|url=https://www.nasaspaceflight.com/2026/02/elektro-l-no5-launch/}}</ref>
+|-
+| colspan="9" |Last launch of Proton-M/DM-03 configuration and future launch using DM-03 will be on [[Angara A5]].
+|-
+|}
+
+=== Planned launches ===
+{| class="wikitable plainrowheaders" style="width: 100%;"
+! scope="col" |Date / time ([[Coordinated Universal Time|UTC]])
+! scope="col" |Rocket Configuration
+! scope="col" |Launch site
+! scope="col" |Payload
+! scope="col" |Payload type
+! scope="col" |Orbit
+! scope="col" |Users
+|-
+| rowspan="2" |2026
+| Proton-M / [[Briz-M]]
+| Baikonur
+| {{flagicon|IRN}} Ekvator
+| [[Communications satellite|Communications]]
+| [[Geosynchronous orbit|Geosynchronous]]
+| [[Iranian Space Agency|ISA]]
+|-
+| colspan="6" | Communications satellite built by [[ISS Reshetnev]] for Iran.
+|-
+| rowspan="2" |2026<ref>{{cite web |url=https://tass.ru/ekonomika/15256091 |title=Изготовитель "Глонассов" и ГП КС займутся изготовлением спутника "Экспресс-АМУ4" |trans-title=The manufacturer of "Glonass" and the RSCC will be engaged in the manufacture of the "Ekspress-AMU4" satellite |work=[[TASS]] |date=19 July 2022 |access-date=15 December 2022 |language=ru}}</ref><ref>{{cite web |url=https://ria.ru/20200115/1563424191.html |title="Роскосмос" вновь отказался запускать спутник на ракете "Ангара" |trans-title=Roscosmos once again refuses to launch satellites on Angara rockets |work=[[RIA Novosti]] |date=15 January 2020 |access-date=30 April 2021 |language=ru}}</ref>
+| Proton-M / [[Briz-M]]
+| Baikonur
+| {{flagicon|RUS}} [[Ekspress]]-AMU4
+| [[Communications satellite|Communications]]
+| [[Geosynchronous orbit|Geosynchronous]]
+| [[Russian Satellite Communications Company|RSCC]]
+|-
+| colspan="6" |
+|-
+| rowspan="2" |2026
+| Proton-M / [[Briz-M]]
+|Baikonur
+|{{flagicon|RUS}} [[Yamal (satellite constellation)|Yamal-501]] <br/>{{flagicon|RUS}} [[Luch (satellite)|Luch]]-5VM №1
+|[[Communications satellite|Communications]]
+|[[Geosynchronous orbit|Geosynchronous]]
+|[[Gazprom Space Systems]] <br/>[[Gonets Satellite System]]
+|-
+| colspan="6" |
+|-
+| rowspan="2" |2029<ref>{{cite web |url=https://tass.ru/ekonomika/15256091 |title=Изготовитель "Глонассов" и ГП КС займутся изготовлением спутника "Экспресс-АМУ4" |trans-title=The manufacturer of "Glonass" and the RSCC will be engaged in the manufacture of the "Ekspress-AMU4" satellite |work=[[TASS]] |date=19 July 2022 |access-date=15 December 2022 |language=ru}}</ref><ref>{{cite web |url=https://ria.ru/20200115/1563424191.html |title="Роскосмос" вновь отказался запускать спутник на ракете "Ангара" |trans-title=Roscosmos once again refuses to launch satellites on Angara rockets |work=[[RIA Novosti]] |date=15 January 2020 |access-date=30 April 2021 |language=ru}}</ref>
+| Proton-M / [[Briz-M]]
+| Baikonur
+| {{flagicon|RUS}} [[Ekspress]]-AMU6
+| [[Communications satellite|Communications]]
+| [[Geosynchronous orbit|Geosynchronous]]
+| [[Russian Satellite Communications Company|RSCC]]
+|-
+| colspan="6" |
+|-
+| rowspan="2" |2029<ref>{{cite web |last=Ferapontov |first=Ivan |url=https://www.scientificamerican.com/article/russia-scales-back-ambitions-for-its-next-space-station/ |title=Russia Quietly Changed Its Space Station Plans. Here's What That Means |work=[[Scientific American]] |date=29 December 2025 |access-date=24 March 2026}}</ref>
+| Proton-M
+| Baikonur
+| {{flagicon|RUS}} [[NEM-1|NEM]]
+| [[Space station]] module
+| [[Low Earth orbit|Low Earth]] ([[ISS]])
+| [[Roscosmos]]
+|-
+| colspan="6" | Science Power Module (NEM) for the future [[Russian Orbital Service Station|Russian Orbital Station]]. Originally planned for launch on Proton-M to the [[International Space Station|ISS]], before being transferred to Angara-A5 at 98.0°. In December 2025, the launch was transferred back to Proton-M to the [[International Space Station|ISS]].
+|-
+|}
+
+==Gallery==
+<gallery>
+File:On the launch pad.jpg|Proton-M rocket on the launchpad at [[Baikonur Cosmodrome]]
+</gallery>
+== See also ==
+{{Portal|Spaceflight}}
+* [[Comparison of heavy lift launch systems]]
+* [[List of Proton launches]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+{{Universal Rocket}}
+{{Expendable launch systems}}
+{{Russian launch vehicles}}
+
+[[Category:Proton (rocket family)]]
+[[Category:Space launch vehicles of Russia]]
+[[Category:Vehicles introduced in 2001]]

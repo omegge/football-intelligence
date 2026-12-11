@@ -1,0 +1,679 @@
+{{short description|Chinese orbital launch vehicle}}
+{{Use British English|date=July 2020}}
+{{Use dmy dates|date=July 2020}}
+{{Infobox rocket
+| name           = Long March 4B
+| image          = HXMT launch 02 (cropped).jpg
+| caption        = Long March 4B launching [[Hard X-ray Modulation Telescope|HXMT]] 
+
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[Shanghai Academy of Spaceflight Technology]]
+| country-origin = [[China]]
+
+| cpl            = US$50 million (2006) [https://www.faa.gov/about/office_org/headquarters_offices/ast/media/1Q2007_QLR.pdf]
+| status         = Active
+| sites          = {{plainlist|
+* [[Taiyuan Satellite Launch Center|Taiyuan]], [[Taiyuan Launch Area 7|LA-7]] and [[Taiyuan Launch Area 9|LA-9]]
+* [[Jiuquan Satellite Launch Center|Jiuquan]], [[Jiuquan Launch Area 4|LA-4/SLS-2]]
+* [[Xichang Satellite Launch Center|Xichang]], [[Xichang Launch Area 3|LA-3]]
+}}
+| height         = {{cvt|44.1|m}}<ref>{{cite book|url=https://books.google.com/books?id=hZBAAAAAQBAJ&pg=PA96|title=China in Space: The Great Leap Forward|publisher=Springer Science & Business Media|author=Brian Harvey|isbn=978-1-4614-5043-6|page=96|year=2013}}</ref>
+| diameter       = {{cvt|3.35|m}}<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/cz4b.htm|title=CZ-4B|publisher=Encyclopedia Astronautica|access-date=2008-04-27|url-status=dead|archive-url=https://web.archive.org/web/20080321204455/http://www.astronautix.com/lvs/cz4b.htm|archive-date=2008-03-21}}</ref>
+| mass           = {{cvt|249200|kg}}<ref name="EA"/>
+| stages         = 3
+| launches       = 59
+| success        = 58
+| fail           = 1
+| first          = 10 May 1999
+| last           = 23 October 2026 ''(most recent)''
+
+|capacities = {{Infobox Rocket/Payload
+  | location     = [[Low Earth orbit|LEO]]
+  | kilos        = {{cvt|4200|kg}}<ref name="GSP">{{cite web|url=https://space.skyrocket.de/doc_lau_det/cz-4b.htm|title=Long March-4B|publisher=Gunter's Space Page|access-date=2008-04-27}}</ref>
+  }}
+  {{Infobox Rocket/Payload
+  | location     = [[Sun-synchronous orbit|SSO]]
+  | kilos        = {{cvt|2800|kg}}<ref name="GSP"/>
+  }}
+  {{Infobox Rocket/Payload
+  | location     = [[Geostationary transfer orbit|GTO]]
+  | kilos        = {{cvt|1500|kg}}<ref name="GSP"/>
+  }}
+| family         = [[Long March rocket|Long March]]
+| derivatives    = [[Long March 4C]]
+
+| stagedata      = {{Infobox rocket/Stage
+  | type         = stage
+  | stageno      = First
+  | name         = 
+  | length       = {{cvt|27.91|m}}
+  | diameter     = {{cvt|3.35|m}}
+  | empty        =
+  | gross        =
+  | propmass     = {{cvt|182000|kg}}
+  | engines      = 4 [[YF-20|YF-21C]]
+  | thrust       = {{cvt|2961.6|kN}}
+  | burntime     = 
+  | SI           = {{cvt|2550|m/s}}
+  | fuel         = [[N2O4|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+  }}
+  {{Infobox rocket/Stage
+  | type         = stage
+  | stageno      = Second
+  | name         =
+  | length       = {{cvt|10.9|m}}
+  | diameter     = {{cvt|3.35|m}}
+  | empty        = 
+  | gross        = 
+  | propmass     = {{cvt|52700|kg}}
+  | engines      = 1 [[YF-20|YF-24C]]<br>(1 x YF-22C (Main))<br>(4 x YF-23C (Vernier))
+  | thrust       = {{cvt|742.04|kN}} (Main)<br>{{cvt|47.1|kN}} (Vernier)
+  | burntime     = 
+  | SI           = {{cvt|2942|m/s}} (Main)<br>{{cvt|2834|m/s}} (Vernier)
+  | fuel         = [[N2O4|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+  }}
+  {{Infobox rocket/Stage
+  | type         = stage
+  | stageno      = Third
+  | name         = 
+  | length       = {{cvt|14.79|m}}
+  | diameter     = {{cvt|2.9|m}}
+  | empty        = 
+  | gross        = 
+  | propmass     = {{cvt|14000|kg}}
+  | engines      = 2 [[YF-40]]
+  | thrust       = {{cvt|100.85|kN}}
+  | burntime     = 
+  | SI           = {{cvt|2971|m/s}}
+  | fuel         = [[N2O4|N<sub>2</sub>O<sub>4</sub>]] / [[UDMH]]
+  }}
+}}
+
+The '''Long March 4B''' ({{zh|长征四号乙火箭}}), also known as the '''Chang Zheng 4B''', '''CZ-4B''', and '''LM-4B''', is a Chinese expendable [[orbit|orbital]] [[launch vehicle]]. Launched from Launch Complex 1 at the [[Taiyuan Satellite Launch Center]], it is a 3-stage launch vehicle, used mostly to place satellites into [[low Earth orbit]] and [[Sun-synchronous orbit]]s. It was first launched on 10 May 1999, with the [[FY-1C]] weather satellite, which would later be the target in the [[2007 Chinese anti-satellite missile test]].
+
+The Chang Zheng 4B experienced its only launch failure on 9 December 2013, with the loss of the [[CBERS-3]] satellite.<ref>{{cite web|last=Boadle|first=Anthony|title=China-Brazil satellite launch fails, likely fell back to Earth|url=https://www.reuters.com/article/space-china-brazil-satellite-idUSL1N0JO0UQ20131209|work=Reuters|access-date=10 December 2013}}</ref>
+
+[[File:CZ-4B rendering.jpg|thumb|alt=Rendering of Long March 4B|Rendering of Long March 4B]]
+
+== Launch statistics ==
+Number of launches, by year.
+{{ #invoke:Chart | bar chart
+| height = 300
+| width = 800
+| stack = 1
+| group 1 =  0: 0: 0: 0: 0: 0:    0:  0:  0:  0:  0:    0:  0:  0:  1:  0:    0:  0:  0:  0:  0:    0: 0: 0: 0:0:0:   0  <!-- fail -->
+| group 2 =  0: 0: 0: 0: 0: 0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0: 0: 0: 0:0:0:   0
+| group 3 =  2: 1: 0: 2: 1: 2:    0:  1:  1:  2:  0:    1:  3:  2:  1:  4:    2:  2:  1:  2:  4:    5: 5: 2: 1:4:4:   3  <!-- success -->
+| group 4 =  0: 0: 0: 0: 0: 0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0:  0:  0:  0:  0:    0: 0: 0: 0:0:0:   0
+
+| colors =     FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 1999 :::::: 2005 ::::: 2010 ::::: 2015 ::::: 2020 ::::: 2025 :
+}}
+
+== List of launches ==
+{{main|List of Long March launches}}
+
+{| class="wikitable sortable"
+|-
+! Flight<br/>number
+! Serial<br/>number
+! Date and time<br/>(UTC)
+! Launch site
+! Payload
+! Orbit
+! Result
+|-
+
+| align=right | 1
+| align=left | Y2
+| {{dts|10 May 1999}}<br/>01:33
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 7|LA-7]]
+| [[Fengyun|Fengyun 1C]]<br/>[[Shijian|Shijian 5]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 2
+| align=left | Y1
+| {{dts|14 October 1999}}<br/>03:15
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 7|LA-7]]
+| [[CBERS-1]]<br/>[[SACI-1]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 3
+| align=left | Y3
+| {{dts|1 September 2000}}<br/>03:25
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 7|LA-7]]
+| [[Ziyuan (satellite)|Ziyuan II-01]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 4
+| align=left | Y5
+| {{dts|15 May 2002}}<br/>01:50
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 7|LA-7]]
+| [[Fengyun|Fengyun 1D]]<br/>[[HY (satellite)|HaiYang-1A]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 5
+| align=left | Y6
+| {{dts|27 October 2002}}<br/>03:17
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 7|LA-7]]
+| [[Ziyuan (satellite)|Ziyuan II-02]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 6
+| align=left | Y4
+| {{dts|21 October 2003}}<br/>03:16
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 7|LA-7]]
+| [[CBERS-2]]<br/>[[Chuangxin]] 1-01
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 7
+| align=left | Y7
+| {{dts|8 September 2004}}<br/>23:14
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 7|LA-7]]
+| [[Shijian|Shijian 6-01A]]<br/>[[Shijian|Shijian 6-01B]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 8
+| align=left | Y8
+| {{dts|6 November 2004}}<br/>03:10
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 7|LA-7]]
+| [[Ziyuan (satellite)|Ziyuan II-03]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 9
+| align=left | Y16
+| {{dts|23 October 2006}}<br/>23:34
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 7|LA-7]]
+| [[Shijian|Shijian 6-02A]]<br/>[[Shijian|Shijian 6-02B]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 10
+| align=left | Y17
+| {{dts|19 September 2007}}<br/>03:26
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 7|LA-7]]
+| [[CBERS-2B]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 11
+| align=left | Y22
+| {{dts|25 October 2008}}<br/>01:15
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Shijian|Shijian 6-03A]]<br/>[[Shijian|Shijian 6-03B]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 12
+| align=left | Y20
+| {{dts|15 December 2008}}<br/>03:22
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Yaogan]] 5
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 13
+| align=left | Y23
+| {{dts|6 October 2010}}<br/>00:49
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Shijian|Shijian 6-04A]]<br/>[[Shijian|Shijian 6-04B]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 14
+| align=left | Y14
+| {{dts|15 August 2011}}<br/>22:57
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[HY (satellite)|HaiYang-2A]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 15
+| align=left | Y21
+| {{dts|9 November 2011}} <br/> 03:21
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Yaogan]] 12<br/>[[Tianxun]] 1
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 16
+| align=left | Y15
+| {{dts|22 December 2011}} <br/> 03:26
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Ziyuan (satellite)|Ziyuan I-02C]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 17
+| align=left | Y26
+| {{dts|9 January 2012}} <br/> 03:17
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Ziyuan (satellite)|Ziyuan 3-01]]<br/>[[VesselSat-2]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 18
+| align=left | Y12
+| {{dts|10 May 2012}}<br/>07:06
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Yaogan|Yaogan 14]]<br/>[[Tiantuo]] 1
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 19
+| align=left | Y25
+| {{dts|25 October 2013}}<br/>03:50
+| [[Jiuquan Satellite Launch Center|Jiuquan]]<br/>[[Jiuquan Launch Area 4|LA-4/SLS-2]]
+| [[Shijian|Shijian 16-01]]
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+
+| align=right rowspan=2 | 20
+| align=left | Y10
+| {{dts|9 December 2013}}<br/>03:26
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[CBERS-3]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Failure}}
+|- class="expand-child" style="background-color:#e9e4e4;"
+| colspan=6 | One of the two third-stage engines shut down prematurely, so that the satellite failed to reach orbit. The cause was traced to foreign debris that blocked the engine's fuel intake.<ref>{{cite news |url=https://spacenews.com/39687china-great-wall-pins-december-long-march-launch-failure-on-fuel-line/|title=China Great Wall Pins December Long March Launch Failure on Fuel-line|publisher=SpaceNews|date=3 March 2014|access-date=10 August 2015}}</ref>
+|-
+
+| align=right | 21
+| align=left | Y27
+| {{dts|19 August 2014}}<br/>03:15
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Gaofen|Gaofen 2]]<br/>[[Heweliusz (satellite)|BRITE-PL2 (Heweliusz)]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 22
+| align=left | Y28
+| {{dts|8 September 2014}} <br/> 03:22
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Yaogan]] 21 <br/> [[Tiantuo]] 2
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 23
+| align=left | Y32
+| {{dts|7 December 2014}}<br/>03:26
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[CBERS-4]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 24
+| align=left | Y29
+| {{dts|27 December 2014}} <br/> 03:22
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Yaogan|Yaogan 26]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 25
+| align=left | Y30
+| {{dts|26 June 2015}} <br/> 06:22
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Gaofen]] 8
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 26
+| align=left | Y24
+| {{dts|8 November 2015}}<br/>07:06
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Yaogan|Yaogan 28]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 27
+| align=left | Y33
+| {{dts|30 May 2016}}<br/>03:17
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Ziyuan (satellite)|Ziyuan 3-02]]<br/>[[ÑuSat]]-1/-2
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 28
+| align=left | Y35
+| {{dts|29 June 2016}}<br/>03:21
+| [[Jiuquan Satellite Launch Center|Jiuquan]]<br/>LA-4/SLS-2
+| [[Shijian|Shijian 16-02]]
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+
+| align=right | 29
+| align=left | Y31
+| {{dts|15 June 2017}}<br/>03:00
+| [[Jiuquan Satellite Launch Center|Jiuquan]]<br/>LA-4/SLS-2
+| [[Hard X-ray Modulation Telescope|HXMT]]<br/>[[ÑuSat]]-3<br/>[[Zhuhai-1]]
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+
+| align=right | 30
+| align=left | Y37
+| {{dts|31 July 2018}}<br/>03:00
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Gaofen]] 11-01
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 31
+| align=left | Y34
+| {{dts|24 October 2018}}<br/>22:57
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[HY (satellite)|Haiyang-2B]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}<ref>{{cite news|url=https://www.nasaspaceflight.com/2018/10/chinese-long-march-4b-lofts-haiyang-2b/|title=Chinese Long March 4B lofts Haiyang-2B|publisher=NASASpaceFlight.com|first=Rui C. |last=Barbosa|date=24 October 2018|access-date=24 October 2018}}</ref>
+|-
+
+| align=right | 32
+| align=left | Y36
+| {{dts|29 April 2019}}<br/>22:52
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| Tianhui-2-01 A/B
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 33
+| align=left | Y39
+| {{dts|12 September 2019}}<br/>03:26
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Ziyuan (satellite)|Ziyuan]] I-02D
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 34
+| align=left | Y38
+| {{dts|3 November 2019}}<br/>03:22
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Gaofen]] 7<br/>Xiaoxiang 1-08
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 35
+| align=left | Y44
+| {{dts|20 December 2019}}<br/>03:22
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[CBERS|CBERS-4A]]<br/>[[ETRSS-1]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 36
+| align=left | Y43
+| {{dts|3 July 2020}}<br/>03:10
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Gaofen]] Multi-Mode<br/>BY-70-2
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 37
+| align=left | Y45
+| {{dts|25 July 2020}}<br/>03:13
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Ziyuan (satellite)|Ziyuan 3-03]]<br/>[[Tianqi 10]]<br/>[[NJU-HKU 1]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right rowspan=2 | 38
+| align=left | Y46
+| {{dts|7 September 2020}}<br/>05:57
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Gaofen]] 11-02
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|- class="expand-child" style="background-color:#e9e4e4;"
+| colspan=6 | A booster presumably coming from this launch fell near populated areas.<ref>{{cite news|url=https://www.space.com/china-launches-gaofen-11-satellite-rocket-crash.html|title=Chinese rocket booster appears to crash near school during Gaofen 11 satellite launch|first=Andrew|last=Jones|publisher=Space.com|date=7 September 2020|access-date=7 September 2020}}</ref><ref>{{cite news|url=https://www.express.co.uk/news/science/1332690/China-rocket-crash-video-Long-March-4B-booster-rocket-crash-school|title=China rocket crash: Watch the moment Long March booster rocket crashes near school - video|author=Sebastian Kettley|website=express.co.uk|date=8 September 2020|access-date=14 March 2023}}</ref>
+|-
+
+| align=right | 39
+| align=left | Y41
+| {{dts|21 September 2020}}<br/>05:40
+| [[Jiuquan Satellite Launch Center|Jiuquan]]<br/>LA-4/SLS-2
+| [[HY (satellite)|Haiyang-2C]]
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+
+| align=right | 40
+| align=left | Y42
+| {{dts|27 September 2020}}<br/>03:23
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Huanjing (satellite)|Huanjing-2A]]<br/>[[Huanjing (satellite)|Huanjing-2B]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 41
+| align=left | Y49
+| {{dts|8 April 2021}}<br/>23:01
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Shiyan (satellite)|Shiyan 6-03]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 42
+| align=left | Y48
+| {{dts|19 May 2021}}<br/>04:03
+| [[Jiuquan Satellite Launch Center|Jiuquan]]<br/>LA-4/SLS-2
+| [[HY (satellite)|Haiyang-2D]]
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+
+| align=right | 43
+| align=left | Y50
+| {{dts|18 August 2021}}<br/>22:32
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| Tianhui-2 02A<br/>Tianhui-2 02B
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 44
+| align=left | Y52
+| {{dts|20 November 2021}}<br/>01:51
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Gaofen (satellite)|Gaofen 11-03]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 45
+| align=left | Y47
+| {{dts|10 December 2021}}<br/>00:11
+| [[Jiuquan Satellite Launch Center|Jiuquan]]<br/>LA-4/SLS-2
+| [[Shijian|Shijian-6 05A]]<br/>[[Shijian|Shijian-6 05B]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 46
+| align=left | Y40
+| {{dts|4 August 2022}}<br/>03:08
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| TECIS<br/>Minxing Shaonian<br/>Jiaotong-4
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 47
+| align=left | Y55
+| {{dts|27 December 2022}}<br/>07:37
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Gaofen (satellite)|Gaofen 11-04]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 48
+| align=left | Y51
+| {{dts|16 April 2023}}<br/>01:36
+| [[Jiuquan Satellite Launch Center|Jiuquan]]<br/>LA-4/SLS-2
+| [[Fengyun|Fengyun 3G]]
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|- 
+
+| align=right | 49
+| align=left | Y58
+| {{dts|19 July 2024}}<br/>03:03
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Gaofen (satellite)|Gaofen 11-05]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|- 
+
+| align=right | 50
+| align=left | Y72
+| {{dts|16 August 2024}}<br/>07:35
+| [[Xichang Satellite Launch Center|Xichang]]<br/>[[Xichang Launch Area 3|LA-3]]
+| [[Yaogan]] 43-01A/B/C/D/E/F/G/H/I
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+
+| align=right | 51
+| align=left | Y73
+| {{dts|3 September 2024}}<br/>01:22
+| [[Xichang Satellite Launch Center|Xichang]]<br/>[[Xichang Launch Area 3|LA-3]]
+| [[Yaogan]] 43-02A/B/C/D/E/F
+| [[Low Earth orbit|LEO]]
+| {{Success}}
+|-
+
+| align=right | 52
+| align=left | Y53
+| {{dts|13 November 2024}}<br>22:42
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[HY (satellite)|Haiyang 4A]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 53
+| align=left | Y62
+| {{dts|29 May 2025}}<br>04:12
+| [[Jiuquan Satellite Launch Center|Jiuquan]]<br/>[[Jiuquan Launch Area 4|SLS-2]]
+| [[Shijian|Shijian-26]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 54
+| align=left | Y64
+|{{dts|9 December 2025}}<br/>03:41
+|[[Jiuquan Satellite Launch Center|Jiuquan]]<br/>[[Jiuquan Launch Area 4|SLS-2]]
+|[[Yaogan|Yaogan 47]]
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+| align=right | 55
+| align=left | Y61
+| {{dts|16 December 2025}}<br/>03:17
+| [[Taiyuan Satellite Launch Center|Taiyuan]]<br/>[[Taiyuan Launch Area 9|LA-9]]
+| [[Ziyuan (satellite)|Ziyuan 3-04]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 56
+| align=left | Y69
+|{{dts|30 December 2025}}<br/>04:12
+|[[Jiuquan Satellite Launch Center|Jiuquan]]<br/>[[Jiuquan Launch Area 4|SLS-2]]
+|Tianhui 7
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+| align=right | 57
+| align=left | Y?
+| {{dts|1 July 2026}}<br/>23:46
+| [[Jiuquan Satellite Launch Center|Jiuquan]]<br/>LA-4/SLS-2
+| [[HY (satellite)|Haiyang-2E]]
+| [[Sun-synchronous orbit|SSO]]
+| {{Success}}
+|-
+
+| align=right | 58
+| align=left | Y?
+|{{dts|10 September 2026}}<br/>09:00
+|[[Jiuquan Satellite Launch Center|Jiuquan]]<br/>[[Jiuquan Launch Area 4|SLS-2]]
+|[[Yaogan|Yaogan 53-01 to 03]]<br/>[[Yaogan|Yaogan 56-01 to 03]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+| align=right | 59
+| align=left | Y81
+|{{dts|23 October 2026}}<br/>19:25
+|[[Jiuquan Satellite Launch Center|Jiuquan]]<br/>[[Jiuquan Launch Area 4|SLS-2]]
+|[[Yaogan|Yaogan 53-07 to 09]]<br/>[[Yaogan|Yaogan 56-19 to 21]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|- class="sortbottom"
+| colspan=7 | Source: ''Gunter's Space Page''<ref>{{cite web|url=https://space.skyrocket.de/doc_lau_det/cz-4b.htm|title=CZ-4B (Chang Zheng-4B)|publisher=Gunter's Space Page|access-date=25 October 2018}}</ref>
+|}
+
+==See also==
+* [[Long March 4C]], Very similar to 4B, but modified 3rd stage engine and payload fairing
+* [[Long March (rocket family)]]
+* [[Medium-lift launch vehicle]]
+
+== References ==
+{{Portal|Spaceflight|China}}
+{{Reflist|30em}}
+
+{{Expendable launch systems}}
+{{Chinese space program}}
+{{Long March rockets}}
+
+[[Category:Long March (rocket family)]]

@@ -1,0 +1,226 @@
+{{Short description|Russian small-lift launch vehicle}}
+{{Infobox rocket
+| name           = Angara-1.2
+| image          = Angara-1.2 second flight.jpg
+| caption        = Angara-1.2 during liftoff on its second flight 
+| function       = [[Small-lift launch vehicle]]
+| manufacturer   = [[Khrunichev]]
+| country-origin = [[Russia]]
+| height         = {{cvt|42.2|m}}
+| diameter       = {{cvt|2.9|m}}
+| mass           = ~{{cvt|171.5|t|lb}}<ref name="roscosmos-36319">{{cite web|title=Ракета-носитель "Ангара-1.2"|url=https://www.roscosmos.ru/36319/|website=Роскосмос|access-date=2022-08-19|language=ru|archive-date=2022-08-21|archive-url=https://web.archive.org/web/20220821194809/https://www.roscosmos.ru/36319/|url-status=live}}</ref>
+| stages         = 2
+| capacities     = {{Infobox rocket/payload
+  | location     = [[Low Earth orbit|LEO]] 
+  | altitude     = {{cvt|200|km}}
+  | mass         = {{cvt|3500|kg}}<ref name="roscosmos-36319" />
+  }}
+  {{Infobox rocket/payload
+  | location     = [[Sun-synchronous orbit|SSO]]
+  | kilos        = {{cvt|2400|kg}}
+  }}
+  {{Infobox rocket/payload
+  | location     = [[Low Earth orbit|LEO]]
+  | altitude     = {{cvt|1500|km}}
+  | mass         = {{cvt|1600|kg}}
+  }}
+| family         = [[Angara (rocket family)|Angara]]
+| status         = Active
+| sites          = [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35]]
+| launches       = 7
+| success        = 7
+| first          = 9 July 2014
+| last           = 23 April 2026 ''(most recent)''
+| stagedata      = {{Infobox rocket/stage
+  | stageno      = First
+  | type         = stage
+  | name         = [[Universal Rocket Module|URM-1]]
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | engines      = 1 × [[RD-191]]
+  | thrust       = {{cvt|1920|kN}}
+  | SI           = {{cvt|310.7|isp}}
+  | burntime     = 214 seconds
+  | fuel         = [[LOX]] / [[RP-1]]
+  }}{{Infobox rocket/stage
+  | stageno      = Second
+  | type         = stage
+  | name         = [[Universal Rocket Module|URM-2]]
+  | length       = 
+  | diameter     = 
+  | empty        = 
+  | gross        = 
+  | propmass     = 
+  | engines      = 1 × [[RD-0124A]]
+  | thrust       = {{cvt|294.3|kN}}
+  | SI           = {{cvt|359|isp}}
+  | burntime     = 424 seconds
+  | fuel         = [[LOX]] / [[RP-1]]
+  }}
+}}
+
+'''Angara-1.2''' is a Russian two-stage [[small-lift launch vehicle]] designed to launch a payload of up to {{cvt|3.5|t|lb}} into [[low Earth orbit]] and up to {{cvt|2.4|t|lb}} into a [[sun-synchronous orbit]]. The height of the Angara-1.2 is about {{cvt|41.5|m}}, the launch mass of the rocket is about {{cvt|171.5|t|lb}}. It is part of the [[Angara (rocket family)|Angara]] family of launch vehicles.
+
+== Description ==
+The Angara-1.2 rocket has two stages running on [[cryogenic fuel]], the fuel is kerosene of the RG-1 naphthyl brand, and the oxidizer is liquid oxygen.<ref>{{Cite web |title=Зачем России "Ангара"? |url=https://naukatehnika.com/zachem-rossii-%C2%ABangara%C2%BB.html |url-status=live |archive-url=https://web.archive.org/web/20221023102916/https://naukatehnika.com/zachem-rossii-%C2%ABangara%C2%BB.html |archive-date=2022-10-23 |website=Наука и техника}}</ref> Since the second stage does not have the possibility of re-activation to form the final orbit of the spacecraft being launched, it includes a detachable orbital launch unit "AM" (aggregate module) operating on high-boiling fuel [[dinitrogen tetroxide]] + UDMH "[[Unsymmetrical dimethylhydrazine|heptyl]]".<ref name="khrunichev.ru">{{Cite web |title=Центр Хруничева и НИЦ РКП: успешные огневые стендовые испытания агрегатного модуля ракеты-носителя "Ангара" |url=http://www.khrunichev.ru/main.php?id=1&nid=3540 |url-status=live |archive-url=https://web.archive.org/web/20211229115936/http://www.khrunichev.ru/main.php?id=1&nid=3540 |archive-date=2021-12-29}}</ref><ref>{{Cite journal |date=2015 |title=Ракетные двигатели малой тяги |url=https://niimashspace.ru/files/2016/Raket_dvig_maloy_tyagi.pdf |journal=Фгуп Ниимаш |archive-url=https://web.archive.org/web/20221016211450/https://niimashspace.ru/files/2016/Raket_dvig_maloy_tyagi.pdf |archive-date=2022-10-16}}</ref>
+
+[[File:Ангара-1.2.svg|thumb|left|The design of the Angara-1.2 launch vehicle]]
+
+=== First Stage ===
+The first stage of the Angara-1.2 is a [[Universal Rocket Module|universal rocket module]], similar to those used on the first and second stages of the [[Angara A5|Angara-A5]] heavy carrier.<ref>{{Cite web |title=Ракета-носитель "Ангара-1.2" |url=https://www.roscosmos.ru/36319/ |url-status=live |archive-url=https://web.archive.org/web/20220821194809/https://www.roscosmos.ru/36319/ |archive-date=21 August 2022 |website=Roscosmos}}</ref> The module is a complete structure consisting of oxidizer and fuel tanks and an engine compartment, has a diameter of 2.9 m and a length of 25.1 m.<ref name=":0">{{Cite web |title=Семейство ракет-носителей "Ангара" |url=http://www.khrunichev.ru/main.php?id=44 |url-status=live |archive-url=https://web.archive.org/web/20170118135419/http://www.khrunichev.ru/main.php?id=44 |archive-date=2017-01-18}}</ref> The URM-1 is equipped with a closed-circuit liquid rocket engine [[RD-191]], created at NPO Energomash based on the [[RD-170]] engine used on the first stages of [[Zenit (rocket family)|Zenit]] and [[Energia (rocket)|Energia]] launch vehicles and working on a kerosene-oxygen fuel pair.<ref>{{Cite web |last=Имамутдинов |first=Ирик |title=Две с половиной тонны топлива в секунду |url=https://expert.ru/expert/2012/26/dve-s-polovinoj-tonnyi-topliva-v-sekundu/ |url-status=live |archive-url=https://web.archive.org/web/20190305233918/http://expert.ru/expert/2012/26/dve-s-polovinoj-tonnyi-topliva-v-sekundu/ |archive-date=2019-03-05 |website=«Эксперт»}}</ref><ref>{{Cite journal |last=И. Афанасьев, Д. Воронцов |date=2014 |title=Первый старт "Ангары" |journal=Взлёт |issue=9 |pages=23–24}}</ref>
+
+In the configuration of the first stage of "Angara-1.2", the URM-1 additionally includes: a block of controllable gas nozzles operating on gas extracted after the RD-191 turbopump engine unit; aerodynamic rudders for roll control; an [[interstage|intermediate compartment]] for connection to the second stage.<ref name=":1">{{Cite journal |last=Афанасьев |first=И. |date=2014 |title=Первый полет "Ангары" |url=http://novosti-kosmonavtiki.ru/mag/2014/1803/23453/ |journal=Новости Космонавтики |volume=9 |issue=380 |archive-url=https://web.archive.org/web/20141006091710/http://novosti-kosmonavtiki.ru/mag/2014/1803/23453/ |archive-date=2014-10-06}}</ref>
+
+=== Second Stage ===
+In the first test launch, [[Angara-1.2pp|Angara-1.2PP]] used a non-standard rocket configuration, with the URM-2 unit of the [[Angara A5|Angara-A5]] carrier with a diameter of 3.6 m as the second stage and without an aggregate module. The flight followed a [[Sub-orbital spaceflight|suborbital]] trajectory with an inseparable payload layout.<ref name=":1" />
+
+In the standard configuration, the second stage of the Angara-1.2 differs from the URM-2 module,<ref>{{Cite web |title=Экзамен сдан на "отлично" |url=https://www.roscosmos.ru/29781/ |url-status=live |archive-url=https://web.archive.org/web/20220822044943/https://www.roscosmos.ru/29781/ |archive-date=2022-08-22 |website=Roscosmos}}</ref> it carries a smaller fuel reserve and has the same diameter as the URM-1 — 2.9 m. Like the URM-2 module for Angara-A5, the second stage of Angara-1.2 runs on an oxygen-kerosene fuel pair and uses the [[RD-0124|RD-0124A]] [[Staged combustion|closed cycle]] engine created at KBHA based on the RD-0124 engine used on the [[Soyuz-2]] launch vehicles and having a record value of [[specific impulse]] for "kerolox" engines.<ref>{{Cite journal |last=Афанасьев, Воронцов |first=И. Д. |date=2008 |title=Двигатели КБХА |journal=Взлёт |issue=4}}</ref><ref>{{Cite news |last=Mooney |first=Justin |title=Angara 1.2 launches satellite for Russian Aerospace Forces |url=https://www.nasaspaceflight.com/2022/10/angara-kosmos-2560/ |url-status=live |archive-url=https://web.archive.org/web/20221017082310/https://www.nasaspaceflight.com/2022/10/angara-kosmos-2560/ |archive-date=2022-10-17 |work=[[NASA]]spaceflight.com}}</ref> The RD-0124A engine has a number of design differences from the RD-0124 and an extended operating time.<ref>{{Cite web |title=РД0124А |url=https://kbkha.ru/deyatel-nost/raketnye-dvigateli-ao-kbha/rd0124a |url-status=live |archive-url=https://web.archive.org/web/20221028085628/https://kbkha.ru/deyatel-nost/raketnye-dvigateli-ao-kbha/rd0124a/ |archive-date=2022-10-28}}</ref>
+
+=== Aggregate module ===
+To form the target orbit of the spacecraft on the Angara-1.2 a detachable aggregate module (upper stage) is used, operating on a high-boiling fuel pair [[dinitrogen tetroxide]] + [[Unsymmetrical dimethylhydrazine|UDMH]] or its western name equivalent [[Mixed oxides of nitrogen|MON]]+[[Monomethylhydrazine|MMH]]. The aggregate module is equipped with low-thrust engines developed at NIIMash (Sverdlovsk region)<ref>{{Cite journal |title=Двигатели малой тяги |url=http://www.lpre.de/resources/articles/LTREs_all.pdf |journal=Научно-исследовательский Институт Машиностроения |archive-url=https://web.archive.org/web/20220120064038/http://www.lpre.de/resources/articles/LTREs_all.pdf |archive-date=2022-01-20}}</ref> — four 11D458 with a thrust of {{cvt|40|kgf}} and fourteen [[Reaction control system|orientation and stabilization engine]]s 17D58E with a thrust of {{cvt|1.3|kgf}} each.<ref name="khrunichev.ru"/>
+
+=== Fairing ===
+The [[payload fairing]] of the Angara-1.2 consists of two flaps, its shell has a three-layer cellular structure. An aggregate module, a payload adapter and a spacecraft are placed under the fairing. The fairing has a diameter of 2.9 meters and a total length of 9.2 m. A total volume of about 25 m<sup>3</sup> can be used to place the payload under the fairing.
+
+== Production ==
+The Angara family rockets are manufactured by the [[Polyot Production Corporation|Polyot]] production association, the Omsk branch of the [[Khrunichev State Research and Production Space Center|Khrunichev]], the parent company is engaged in the production of the aggregate module for Angara-1.2. Serial production of the Angara family of rockets was planned to begin in 2023,<ref>{{Cite news |title=История и характеристики ракет-носителей "Ангара" |url=https://tass.ru/info/14523641 |url-status=live |archive-url=https://web.archive.org/web/20221017130445/https://tass.ru/info/14523641 |archive-date=2022-10-17 |work=[[TASS]]}}</ref> and in September 2022 it was announced that the start of serial production would be postponed to 2024.<ref>{{Cite news |title=Омская "Ангара-1.2" вывела на орбиту спутник "Космос-2560", однако к полноценному серийному производству «Ангары» ПО «Полет» еще не готово |url=https://kvnews.ru/news-feed/143770 |url-status=live |archive-url=https://web.archive.org/web/20221027220106/https://kvnews.ru/news-feed/143770 |archive-date=2022-10-27 |work=Коммерческие вести}}</ref>
+
+== Launch sites ==
+Launches of launch vehicles of the Angara family are carried out from Site 35 of the [[Plesetsk Cosmodrome]]. It is planned to create a launch complex at the [[Vostochny Cosmodrome]].<ref name=":0" />
+
+== Launches ==
+
+[[File:Воздушно-космические силы провели успешный пуск ракеты-носителя «Ангара1.2» с космодрома Плесецк - 12419359.webm|thumb|Video of the first test flight]]
+Launches of the Angara 1.2 launch vehicle are carried out from the Site 35 at the Plesetsk Cosmodrome. The first flight of the Angara-1.2 launch vehicle in its standard configuration took place on April 29, 2022.<ref>{{Cite news |title=Гендиректор Центра им. Хруничева: в мире есть интерес к ракете "Ангара" |url=https://tass.ru/interviews/14533985 |url-status=live |archive-url=https://web.archive.org/web/20221017135625/https://tass.ru/interviews/14533985 |archive-date=2022-10-17 |work=[[TASS]]}}</ref>
+
+{{as of|April 2026}}, in total, 7 rocket launches were carried out in the Angara-1.2 modification, all of them were successful.
+
+Angara 1.2 launches, by year :
+<!-- Launch summary. [based on New Glenn] PLEASE READ : Only add missions that are also represented in the list. If the mission is not in the list with sources, don't add it to the chart. Any mission that is labeled as part of a rideshare launch should not be in this chart. -->
+{{#invoke:Chart | bar chart
+<!-- UPDATE after each launch -->
+| float        = center
+| height       = 200
+| width        = 400
+| y tick marks = 3   <!-- adjust when max changes to avoid decimal fraction y-ticks -->
+| stack        = 1
+| group 1      = 0: 0: 0: 0: 0 <!-- Loss before launch -->
+| group 2      = 0: 0: 0: 0: 0 <!-- Loss after launch -->
+| group 3      = 0: 0: 0: 0: 0 <!-- Partial failure -->
+| group 4      = 2: 0: 1: 3: 1 <!-- Success -->
+| group 5      = 0: 0: 0: 0: 0 <!-- Planned  -->
+| colors       = Black : DarkRed : Goldenrod : ForestGreen : LightBlue  <!-- Don't change colors without consensus; colorblind accessibility needs to be checked -->
+| group names = Loss before launch : Loss during flight : Partial failure : Success : Planned
+| x legends   = 2022:2023:2024:2025:2026
+}}
+
+
+{{Launch log|OneSite = yes}}
+
+{{Launch
+| date          = 29 April 2022<br/>19:55:22<ref>{{cite web |last=Mooney |first=Justin |url=https://www.nasaspaceflight.com/2022/04/first-angara-1-2/ |title=Russia launches first orbital Angara 1.2 rocket with military payload |work=[[NASASpaceFlight]] |date=15 April 2022 |access-date=18 August 2022}}</ref>
+| configuration = Angara-1.2
+| serial        = 71602
+| site          = [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35/1]]
+| outcome       = Success (of launcher)
+| spacecraft    = [[List of Kosmos satellites (2501–2750)|Kosmos-2555]] (EO MKA №2)
+| user          = [[Russian Aerospace Forces|VKS]]
+| function      = [[Reconnaissance satellite|Reconnaissance]]
+| orbit         = [[Sun-synchronous orbit|SSO]]
+| remarks       = Maiden flight of Angara 1.2. No orbit-raising activities were detected from Kosmos-2555 following deployment, indicating a possible spacecraft failure. Re-entered May 18, 2022 after not attempting to raise its orbit.<ref>{{cite tweet |author=Jonathan McDowell |user=planet4589 |number=1526889947541737474 |title=The Kosmos-2555 payload launched on the Angara-1.2 test mission last month reentered this morning, May 18, after failing to make any orbital manoeuvres. SpaceTrack reports reentry between 0116 and 0230 UTC.}}</ref><ref name="ibt20220517">{{cite web |last1=Zak |first1=Anatoly |title=Russian Military Satellite With 'Z' Marking Likely To Burn Up In Atmosphere: Experts |website=[[International Business Times]] |date=17 May 2022 |url=https://www.ibtimes.com/russian-military-satellite-z-marking-likely-burn-atmosphere-experts-3510266}}</ref>
+}}
+
+{{Launch
+| date          = 15 October 2022<br/>19:55:15<ref>{{cite web |last=Mooney |first=Justin |url=https://www.nasaspaceflight.com/2022/10/angara-kosmos-2560/ |title=Angara 1.2 launches satellite for Russian Aerospace Forces |work=[[NASASpaceFlight]] |date=15 October 2022 |access-date=16 October 2022}}</ref>
+| configuration = Angara-1.2
+| serial        = 71603
+| site          = [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35/1]]
+| outcome       = Success
+| spacecraft    = [[List of Kosmos satellites (2501–2750)|Kosmos-2560]] (EO MKA №3)
+| user          = [[Russian Aerospace Forces|VKS]]
+| function      = [[Reconnaissance satellite|Reconnaissance]]
+| orbit         = [[Sun-synchronous orbit|SSO]]
+| remarks       = Kosmos 2560 decayed from orbit 10 Dec 2022 01:54 UTC, also quite soon after launch. Some suspect this was due to spacecraft failure.<ref>{{cite web | url=https://universemagazine.com/en/russian-military-satellite-descended-from-orbit-less-than-two-months-after-launch/ | title=Russian military satellite "Kosmos-2560" descended from orbit | date=13 December 2022 }}</ref>
+}}
+
+{{Launch
+| date          = 17 September 2024<br/>07:01:00<ref>{{cite web |url=https://nextspaceflight.com/launches/details/7631 |title=Angara 1.2 - Kosmos 2577 |work=Next Spaceflight |access-date=14 September 2024}}</ref>
+| configuration = Angara-1.2
+| serial        = 71604 
+| site          = [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35/1]]
+| outcome       = Success
+| spacecraft    = [[List of Kosmos satellites (2501–2750)|Kosmos-2577]] (OO MKA №1)<br/> [[List of Kosmos satellites (2501–2750)|Kosmos-2578]] (OO MKA №2)
+| user          = [[Russian Aerospace Forces|VKS]]
+| function      = [[Reconnaissance satellite|Reconnaissance]]
+| orbit         = [[Sun-synchronous orbit|SSO]]
+| remarks       = 
+}}
+
+{{Launch
+| date          = 16 March 2025<br/>10:49:26<ref>{{cite web |url=https://nextspaceflight.com/launches/details/7631 |title=Angara 1.2 - Kosmos 2577 |work=Next Spaceflight |access-date=14 September 2024}}</ref>
+| configuration = Angara-1.2
+| serial        =  71605
+| site          = [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35/1]]
+| outcome       = Success 
+| spacecraft    = [[List of Kosmos satellites (2501–2750)|Kosmos-2585]] (Strela-3M №19)<br/> [[List of Kosmos satellites (2501–2750)|Kosmos-2586]] (Strela-3M №20)<br/> [[List of Kosmos satellites (2501-2750)|Kosmos-2587]] (Strela-3M №21)
+| user          = [[Russian Aerospace Forces|VKS]]
+| function      = [[Communications satellite|Military Communication]]
+| orbit         = [[Low Earth orbit|LEO]]
+| remarks       = 
+}}
+
+{{Launch
+| date          = 21 August 2025<br/>09:32<ref>{{cite web |url=https://nextspaceflight.com/launches/details/7631 |title=Angara 1.2 - Kosmos 2577 |work=Next Spaceflight |access-date=14 September 2024}}</ref>
+| configuration = Angara-1.2
+| serial        = 71606
+| site          = [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35/1]]
+| outcome       = Success 
+| spacecraft    = [[List of Kosmos satellites (2501–2750)|Kosmos-2591]] (OO MKA №3)<br/> [[List of Kosmos satellites (2501–2750)|Kosmos-2592]] (OO MKA №4)<br/> [[List of Kosmos satellites (2501–2750)|Kosmos-2593]] (OO MKA №5)<br/> [[List of Kosmos satellites (2501–2750)|Kosmos-2594]] (OO MKA №6)
+| user          = [[Russian Aerospace Forces|VKS]]
+| function      = [[Reconnaissance satellite|Reconnaissance]]
+| orbit         = [[Sun-synchronous orbit|SSO]]
+| remarks       = 
+}}
+
+{{Launch
+| date          = 25 November 2025<br/>13:42<ref>{{cite web |url=https://nextspaceflight.com/launches/details/7631 |title=Angara 1.2 - Kosmos 2577 |work=Next Spaceflight |access-date=14 September 2024}}</ref>
+| configuration = Angara-1.2
+| serial        = 71607
+| site          = [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35/1]]
+| outcome       = Success 
+| spacecraft    = [[List of Kosmos satellites (2501–2750)|Kosmos 2597]] (Strela-3M №22)<br/> [[List of Kosmos satellites (2501–2750)|Kosmos 2598]] (Strela-3M №23)<br/> [[List of Kosmos satellites (2501-2750)|Kosmos 2599]] (Strela-3M №24)
+| user          = [[Russian Aerospace Forces|VKS]]
+| function      = [[Communications satellite|Military communications]]
+| orbit         = [[Low Earth orbit|LEO]]
+| remarks       = 
+}}
+
+{{Launch
+| date          = 23 April 2026<br/>08:29<ref>{{cite web |url=https://rocketlaunch.org/launch-schedule |title=scheduled rocket launches}}</ref>
+| configuration = Angara-1.2
+| serial        = 71608 
+| site          = [[Plesetsk Cosmodrome|Plesetsk]], [[Plesetsk Cosmodrome Site 35|Site 35/1]]
+| outcome       = Success
+| spacecraft    = [[Kosmos (satellite)|Unknown Kosmos satellite]]
+| user          = [[Russian Aerospace Forces|VKS]]
+| function      = [[Communications satellite|Military communications]]
+| orbit         = [[Low Earth orbit|LEO]]
+| remarks       = 
+}}
+
+|colspan=6 style="background: silver; font-weight: bold;"|Future Launches
+|}
+
+==See also==
+* {{annotated link|Angara-1.2pp}}
+* {{annotated link|Angara A5}}
+* {{annotated link|Naro-1}}
+
+== References ==
+<references />{{Russian launch vehicles}}{{Expendable launch systems}}{{RD-170 rocket engine family}}
+
+[[Category:Space launch vehicles of Russia]]
+[[Category:Expendable space launch systems]]
+[[Category:Two-stage-to-orbit]]

@@ -1,0 +1,186 @@
+{{short description|Chinese rocket}}
+{{Infobox rocket
+| image          = CZ-2E rendering (cropped).jpg
+| caption        = Rendering of Long March 2E
+
+|function       = [[Medium-lift launch vehicle]]
+|manufacturer   = [[China Academy of Launch Vehicle Technology]]
+|country-origin = [[China]]
+
+|status         = Retired
+
+|sites          = [[Xichang Satellite Launch Center|Xichang]], [[Xichang Launch Area 2|LA-2]]
+|height         = {{cvt|49.70|m}}<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/cz2e.htm|title=CZ-2E|author=Mark Wade|publisher=[[Encyclopedia Astronautica]]|access-date=2008-05-02|url-status=dead|archive-url=https://web.archive.org/web/20080706200758/http://www.astronautix.com/lvs/cz2e.htm|archive-date=2008-07-06}}</ref>
+|diameter       = {{cvt|3.35|m}}<ref name="EA"/>
+|mass           = {{cvt|460000|kg}}<ref name="EA"/>
+|stages         = 3
+|launches       = 7
+|success        = 4
+|fail           = 1
+|partial        = 2
+|first          = 16 July 1990
+|last           = 28 December 1995
+|capacities     =
+
+{{Infobox Rocket/Payload
+  |location     = [[Low Earth orbit|LEO]]
+  |kilos        = {{cvt|9500|kg}}<ref name="EA"/>
+  }}
+
+{{Infobox Rocket/Payload
+|location       = [[Geosynchronous transfer orbit|GTO]]
+|kilos          = {{cvt|3500|kg}}<ref name="EA"/>
+  }}
+
+|family         = [[Long March (rocket family)|Long March]]
+|derivatives    = [[Long March 2F]]
+
+|stagedata = {{Infobox rocket/stage
+|type           = booster
+|number         = 4
+|length         = {{cvt|15.33|m}}
+|diameter       = {{cvt|2.25|m}}
+|empty          = {{cvt|3000|kg}}
+|gross          = {{cvt|40754|kg}}
+|propmass       = {{cvt|37754|kg}}
+|engines        = 1 × [[YF-20]]B
+|thrust         = {{cvt|740.4|kN}}
+|total          =
+|SI             = {{cvt|2556.2|m/s|isp|order=flip}}
+|burntime       = 127 seconds
+|fuel           = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Unsymmetrical dimethylhydrazine|UDMH]]
+}}
+{{Infobox rocket/stage
+|type           = stage
+|stageno        = First
+|length         = {{cvt|28.47|m}}
+|diameter       = {{cvt|3.35|m}}
+|empty          = {{cvt|12550|kg}}
+|gross          = {{cvt|198825|kg}}
+|propmass       = {{cvt|186280|kg}}
+|engines        = 4 × [[YF-20]]B
+|thrust         = {{cvt|2961.6|kN|}}
+|SI             = {{cvt|2556.2|m/s|isp|order=flip}}
+|burntime       = 160 seconds
+|fuel           = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Unsymmetrical dimethylhydrazine|UDMH]]
+}}
+{{Infobox rocket/stage
+|type           = stage
+|stageno        = Second
+|length         = {{cvt|14.22|m}}
+|diameter       = {{cvt|3.35|m}}
+|empty          = {{cvt|4955|kg}}
+|gross          = {{cvt|91414|kg}}
+|propmass       = {{cvt|84759|kg}}
+|engines        = 1 × [[YF-20|YF-24B]]
+|thrust         = {{cvt|926.8|kN}}
+|SI             = {{cvt|2922.4|m/s|isp|order=flip}}
+|burntime       = 301 seconds
+|fuel           = [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] / [[Unsymmetrical dimethylhydrazine|UDMH]]
+}}
+{{Infobox rocket/Stage
+  |type         = stage
+  |stageno      = Third
+  |name         = EPKM (optional)
+  |length       = {{cvt|2.936|m}}
+  |diameter     = {{cvt|1.7|m}}
+  |empty        = {{cvt|557|kg}}
+  |gross        = {{cvt|6001|kg}}
+  |propmass     = {{cvt|5444|kg}}
+  |engines      = 1 × [[FG-46]]
+  |thrust       = {{cvt|190|kN}}
+  |SI           = {{cvt|2870|m/s|isp|order=flip}}
+  |burntime     = 87 seconds
+  |fuel         = [[Hydroxyl-terminated polybutadiene|HTPB]]
+}}
+}}
+
+The '''Long March 2E''' ('''LM-2E'''), also known as the '''Chang Zheng 2E''' ('''CZ-2E'''), was a Chinese [[medium-lift launch vehicle]] from the [[Long March 2|Long March 2 family]]. The Long March 2E was a three-stage carrier rocket that was designed to launch commercial [[communications satellite]]s into geosynchronous transfer orbit. Launches took place from launch complex 2 at the [[Xichang Satellite Launch Center]].
+
+The Long March 2E made its maiden flight on 16 July 1990. However, the rocket had compatibility flaws with the American-made satellites that caused one launch failure and two partial failures across just seven missions. All of the failures were caused by excessive vibration. The rocket was retired on 28 December 1995 in favor of the [[Long March 3B]]. The Long March 2E forms the basis of the [[Long March 2F]], used to launch the crewed [[Shenzhou program|Shenzhou]] spacecraft. The booster rockets developed for the Long March 2E have also been used on the Long March 3B and [[Long March 3C]].
+
+All of the satellites launched by the Long March 2E were made by companies based in the United States, which caused political controversy, over fears that the Chinese could study the satellites and use the information they learned to improve their designs. In response, in 1998, the U.S. Congress classified satellite technology as a [[Ammunition|munition]] and gave control over export licenses to the [[United States Department of State|State Department]] under [[International Traffic in Arms Regulations#Satellite components|ITAR]].<ref name="zenio2006">{{cite news|last1=Zelnio|first1=Ryan|title=A short history of export control policy|url=https://www.thespacereview.com/article/528/1|work=The Space Review|date=January 9, 2006}}</ref> No export licenses to China have been approved since 1998.<ref name="selding2016">{{cite news|last1=de Selding|first1=Peter B.|title=U.S. ITAR satellite export regime's effects still strong in Europe|url=https://spacenews.com/u-s-itar-satellite-export-regimes-effects-still-strong-in-europe/|work=SpaceNews|date=April 14, 2016}}</ref>
+
+== Launches ==
+{{main|List of Long March launches}}
+
+The first partial failure occurred on 21 December 1992, during the launch of [[Optus (satellite)#Optus B2|Optus B2]]. [[Wind shear]] caused the payload fairing to implode 45 seconds into flight, destroying the satellite. The rocket continued to orbit, deploying what was left of the upper stage and payload into a [[low Earth orbit]].<ref>{{cite web|last1=Mark|first1=Wade|title=HS 601 |url=http://astronautix.com/h/hs601.html|archive-url=https://web.archive.org/web/20161227210942/http://astronautix.com/h/hs601.html|url-status=dead|archive-date=December 27, 2016|website=Encyclopedia Astronautica}}</ref> U.S. satellite manufacturer [[Hughes Aircraft Company#Hughes Space and Communications Group|Hughes]] recommended reinforcement of the fairing. However, China chose not to follow the recommendation and instead added more rivets for the successful launch of [[Optus (satellite)#Optus B3|Optus B3]].<ref name="globalsecurity">{{cite web |title=CZ-2E Space Launch Vehicle|url=https://www.globalsecurity.org/space/world/china/cz-2e.htm|publisher=GlobalSecurity.org}}</ref>
+
+The second failure occurred on 25 January 1995 during the launch of [[Apstar 2]], when the rocket exploded 50 seconds after liftoff. Based on readings from instrumentation that it added to the satellite, Hughes concluded that wind shear had again caused the collapse of a structurally deficient fairing. However, Liu Jiyuan, the Director of the [[China Aerospace Science and Technology Corporation|China Aerospace Corporation]], claimed that the rocket-satellite interface was at fault and threatened never to do business with Hughes again. The two sides finally agreed that the interface and the fairing would both be redesigned.<ref name="globalsecurity"/><ref name="zinger2014">{{cite journal|last1=Zinger|first1=Kurtis J.|title=An Overreaction that Destroyed an Industry: The Past, Present, and Future of U.S. Satellite Export Controls|date=26 October 2014|url=https://lawreview.colorado.edu/wp-content/uploads/2015/07/13.-86.1-Zinger_Final.pdf |journal=University of Colorado Law Review |archive-url=https://web.archive.org/web/20220405070408/http://lawreview.colorado.edu/wp-content/uploads/2015/07/13.-86.1-Zinger_Final.pdf |archive-date=5 April 2022 |url-status=live }}</ref>
+
+The return-to-flight payload, [[AsiaSat 2]], had to pay a 27% premium for [[satellite insurance]] instead of the usual 17–20%. Although the satellite was delivered to the correct orbit, the launch was a partial failure. Excessive forces during the launch caused a misalignment of the antenna feed horns on the [[Ku band|Ku-band]] transponders, reducing the satellite's coverage area.<ref name="globalsecurity"/> AsiaSat filed a [[satellite insurance]] claim for US$58 million.<ref>{{cite news|title=Ku Transponder Shortfall Prompts AsiaSat Claim|url=https://aviationweek.com/awin/k-subscript-u-transponder-shortfall-prompts-asiasat-claim|publisher=Aviation Week & Space Technology|date=September 23, 1996}}</ref>
+
+After one more successful launch, the Long March 2E was retired at the end of 1995.
+{| class="wikitable"
+! Flight
+! Launch ([[UTC]])
+! Upper stage
+! Payload
+! Orbit
+! Result
+|-
+| rowspan="2" |1
+| rowspan="2" |16 July 1990, 00:40:00
+| rowspan="2" |SPTS-M14
+|[[Optus (satellite)|Optus-B]] mass simulator
+|[[Geostationary transfer orbit|GTO]]
+| rowspan="2" {{Success}}
+|-
+|[[Badr-1]]
+|[[Low Earth orbit|LEO]]
+|-
+|2
+|13 August 1992, 23:00:00
+|[[Star (rocket stage)#Star 63|Star-63F]]
+|[[Optus (satellite)|Optus-B1]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}{{efn|Original launch attempt on 22 March 1992 at 10:40 UTC was aborted after engine ignition due to one booster engine igniter shutdown after metal contaminants caused electric arcing. Launch vehicle suffered damage and had to be replaced.}}
+|-
+|3
+|21 December 1992, 11:21:00
+|[[Star (rocket stage)#Star 63|Star-63F]]
+|[[Optus (satellite)|Optus-B2]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Partial failure}}
+|-
+|4
+|27 August 1994, 23:10:00
+|[[Star (rocket stage)#Star 63|Star-63F]]
+|[[Optus (satellite)|Optus-B3]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|-
+|5
+|25 January 1995, 22:40:00
+|[[Star (rocket stage)#Star 63|Star-63F]]
+|[[Apstar 2]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Failure}}
+|-
+|6
+|28 November 1995, 11:30:00
+|EPKM
+|[[AsiaSat 2]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Partial failure}}{{efn|Excessive forces during the launch caused a misalignment of the antenna feed horns on the [[Ku band|Ku-band]] transponders, reducing the satellite's coverage area.}}
+|-
+|7
+|28 December 1995, 11:50:00
+|EPKM
+|[[EchoStar I]]
+|[[Geostationary transfer orbit|GTO]]
+|{{Success}}
+|}
+;Notes
+{{Notelist}}
+
+== References ==
+{{Portal|Spaceflight|China}}
+{{reflist}}
+
+{{Expendable launch systems}}
+{{Chinese space program}}
+{{Long March rockets}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Vehicles introduced in 1990]]

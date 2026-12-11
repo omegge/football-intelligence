@@ -1,0 +1,662 @@
+{{Short description|European small-lift launch vehicle}}
+{{Infobox rocket
+| image          = Maquette Vega C DSC 0020.JPG
+| upright        = 0.4
+| caption        = Model of Vega{{nbsp}}C at [[Paris Air Show]] 2015
+
+| name           = Vega C
+| function       = [[Medium-lift launch vehicle]]
+| manufacturer   = [[Avio]]
+| country-origin = European multi-national{{Efn|The lead manufacturer is from [[Italy]], but the rocket has significant contributions from companies based in [[Belgium]], [[France]], [[Netherlands]], [[Spain]], [[Switzerland]] and [[Ukraine]].}}
+
+| cpl            = {{€|48 million|link=yes}} (2022)<ref>{{Cite news |last=Parsonson |first=Andrew |date=April 27, 2026 |title=ESA Paid €51.65 Million to Launch Sentinel-1C on Vega-C Return to Flight |url=https://europeanspaceflight.com/esa-paid-e51-65-million-to-launch-sentinel-1c-on-vega-c-return-to-flight/ |access-date=2026-04-27 |work=European Spaceflight |language=en-US}}</ref>
+| height         = {{cvt|34.8|m}}
+| diameter       = {{cvt|3.4|m}}
+| mass           = {{cvt|210000|kg}}
+| stages         = 4
+
+| capacities = 
+  {{Infobox rocket/payload
+  | location     = [[sun-synchronous orbit|SSO]]
+  | inclination  = 90°
+  | altitude     = {{cvt|700|km}}
+  | mass         = {{cvt|2300|kg}}
+  }}
+  {{Infobox rocket/payload
+  | location     = [[polar orbit]]
+  | inclination  = 88°
+  | altitude     = {{cvt|500|km}}
+  | mass         = {{cvt|2250|kg}}
+  }}
+  {{Infobox rocket/payload
+  | location     = equatorial elliptical orbit
+  | inclination  = 6°
+  | altitude     = {{cvt|5700|x|250|km}}
+  | mass         = {{cvt|1700|kg}}
+  }}
+
+| family         = [[Vega (rocket)|Vega]]
+| comparable     = {{Hlist
+  | [[Firefly Alpha|Alpha]]
+  | [[Kinetica 1]]
+  | [[Epsilon (rocket)|Epsilon]]
+  | [[Minotaur (rocket family)|Minotaur]]
+  | [[Tianlong-2]]
+  | [[PSLV]]
+  | {{nowrap|[[Soyuz-2.1v]]}}
+  }}
+
+| status         = Active
+| sites          = [[Guiana Space Centre|Guiana]], [[Ensemble de Lancement Vega|ELV]]
+| launches       = 8
+| success        = 7
+| fail           = 1 ([[Vega C flight VV22|VV22]])
+| partial        = 
+| other_outcome  = 
+| first          = 13 July 2022
+| last           = 15 September 2026 ''(most recent)''
+
+|stagedata = 
+  {{Infobox rocket/stage
+  | stageno      = First
+  | type         = stage
+  | name         = [[P120C]]
+  | length       = {{cvt|13.38|m}}
+  | diameter     = {{cvt|3.4|m}}
+  | empty        = {{cvt|11200|kg}}<ref>{{Cite web |title=Vega C |url=https://www.avio.com/vega-c |website=Avio}}</ref>
+  | propmass     = {{cvt|141634|kg}}
+  | gross        = {{cvt|155027|kg}}
+  | solid        = yes
+  | thrust       = {{cvt|4323|kN}}
+  | SI           = {{cvt|279|isp}}
+  | burntime     = 135.7 seconds
+  | fuel         = [[Hydroxyl-terminated polybutadiene|HTPB]] / [[ammonium perchlorate|AP]] / [[aluminium powder|Al]]
+  }}
+  {{Infobox rocket/stage
+  | stageno      = Second
+  | type         = stage
+  | name         = [[Zefiro (rocket stage)|Zefiro 40]]
+  | length       = {{cvt|8.07|m}}
+  | diameter     = {{cvt|2.4|m}}
+  | empty        = {{cvt|3230|kg}}
+  | propmass     = {{cvt|36239|kg}}
+  | gross        = {{cvt|40477|kg}}
+  | solid        = yes
+  | thrust       = {{cvt|1304|kN}}
+  | SI           = {{cvt|293.5|isp}} 
+  | burntime     = 92.9 seconds
+  | fuel         = [[Hydroxyl-terminated polybutadiene|HTPB]] / [[ammonium perchlorate|AP]] / [[aluminium powder|Al]]
+  }}
+  {{Infobox rocket/stage
+  | stageno      = Third
+  | type         = stage
+  | name         = [[Zefiro (rocket stage)|Zefiro 9]]
+  | length       = {{cvt|4.12|m}}
+  | diameter     = {{cvt|1.9|m}}
+  | empty        = {{cvt|929|kg}}
+  | gross        = {{cvt|12000|kg}}
+  | propmass     = {{cvt|10567|kg}}
+  | solid        = yes
+  | thrust       = {{cvt|317|kN}}
+  | SI           = {{cvt|295.9|isp}}
+  | burntime     = 119.6 seconds
+  | fuel         = [[Hydroxyl-terminated polybutadiene|HTPB]] / [[ammonium perchlorate|AP]] / [[aluminium powder|Al]]
+  }}
+  {{Infobox rocket/stage
+  | stageno      = Fourth
+  | type         = stage
+  | name         = [[AVUM]]+
+  | length       = {{cvt|2.04|m}}
+  | diameter     = {{cvt|2.18|m}}
+  | empty        = {{cvt|695|kg}}
+  | propmass     = {{Ubli|{{cvt|492|kg}} of {{chem2|N2O4}}|{{cvt|248|kg}} of UDMH}}
+  | gross        = <!-- {{cvt|697|kg}} -->
+  | engines      = 1 × [[RD-843]] (MEA)
+  | thrust       = {{cvt|2.42|kN}}
+  | SI           = {{cvt|315.8|isp}}
+  | burntime     = 924.8 seconds (up to five burns){{Efn|Engines can burn up to 612.5 seconds per burn and can burn up to five times. Maximum cumulative burn time of 924.8 seconds.|name=AVUM burns}}
+  | fuel         = [[UDMH]] / {{chem2|N2O4|link=Dinitrogen tetroxide}}
+  }}
+}}
+
+'''Vega{{nbsp}}C''', or '''Vega Consolidation''',<ref>{{Cite web |title=Vega C |url=https://cnes.fr/en/projects/vega-c |access-date=7 December 2024 |website=[[CNES]] |quote=In service since 2012, Europe’s lightest launcher, Vega, now offers a new variant, Vega-C (for Consolidated), with several enhancements to deliver more power and flexibility without increasing costs.}}</ref> is a European [[Expendable launch system|expendable]], [[medium-lift launch vehicle]] developed and produced by [[Avio]]. It is an evolution of the original [[Vega (rocket)|Vega]] launcher, designed to offer greater launch performance and flexibility. 
+
+Approved for development by the [[European Space Agency]] (ESA) in December 2014, Vega{{nbsp}}C was designed to accommodate larger institutional payloads and compete effectively in the commercial launch market.<ref>{{Cite web |date=27 November 2014 |title=Media backgrounder for ESA Council at Ministerial Level |url=http://www.esa.int/About_Us/Ministerial_Council_2014/Media_backgrounder_for_ESA_Council_at_Ministerial_Level |access-date=2021-01-17 |website=ESA }}</ref> Initially marketed and operated by [[Arianespace]], the ESA decided in August 2024 to empower Avio to directly commercialize Vega{{nbsp}}C and seek non-governmental customers. This transition is anticipated to be complete by the end of 2025.<ref>{{Cite web |last=Robinson-Smith |first=Will |date=3 September 2024 |title=ESA targets Wednesday night for swan song launch of its Vega rocket |url=https://spaceflightnow.com/2024/09/03/esa-prepares-to-launch-swan-song-mission-for-its-vega-rocket/ |access-date=2024-09-04 |website=Spaceflight Now |language=en-US}}</ref><ref>{{Cite web |last=Parsonson |first=Andrew |date=2024-07-08 |title=Could Avio's Finalized Split from Arianespace Offer an Opening for Competitors? |url=https://europeanspaceflight.com/could-avios-finalized-split-from-arianespace-offer-an-opening-for-competitors/ |access-date=2024-09-04 |website=European Spaceflight |language=en-US}}</ref>
+
+Vega{{nbsp}}C, like its predecessor, is designed to launch small [[satellite]]s for scientific and [[Earth observation satellite|Earth observation]] missions to [[Polar orbit|polar]] and [[Sun-synchronous orbit|sun-synchronous]] low Earth orbits.<ref>{{Cite news |last=Amos |first=Jonathan |date=13 February 2012 |title=Vega launcher makes first flight |url=https://www.bbc.co.uk/news/science-environment-16956324 |access-date=13 February 2012 |work=BBC News}}</ref> The reference Vega{{nbsp}}C mission places a {{Convert|2300|kg|adj=on}} spacecraft into a {{Convert|700|km|adj=on}} polar orbit, representing an {{Convert|800|kg|adj=on}} or 60% increase over the original Vega. 
+
+Named after [[Vega]], the brightest star in the constellation [[Lyra]],<ref>{{Cite web |last=Malik |date=13 February 2012 |title=Europe Launches New Vega Rocket on Maiden Voyage |url=http://www.space.com/14548-europe-launches-vega-rocket-maiden-voyage.html |access-date=29 May 2014 |quote=The Italian-built Vega rocket is named after the second-brightest star in the northern hemisphere|website=Space.com|first=Tariq}}</ref> the rocket is a single-body launcher (no [[Booster (rocketry)|strap-on boosters]]) with three [[Solid-propellant rocket|solid]] and one [[Liquid-propellant rocket|liquid]] stage. While Avio of Italy leads the Vega program, contributions come from companies in [[Belgium]], [[France]], the [[Netherlands]], [[Spain]], [[Switzerland]] and [[Ukraine]].
+  
+Vega C introduces several key advancements over the original Vega. The first stage has been replaced by the more powerful [[P120C]], the "C" refers to its common design allowing it to be used as a booster for the [[Ariane 6]] launcher, enabling shared development costs. The second stage features the upgraded [[Zefiro (rocket stage)|Zefiro 40]]. While the AVUM+ (Attitude & Vernier Upper Module) fourth stage remains largely unchanged, the "+" reflects its increased propellant capacity. The third stage, [[Zefiro (rocket stage)|Zefiro 9]], remains the same.<ref name="Avio site">{{Cite web |title=VEGA-C |url=https://www.avio.com/vega-c |access-date=2021-01-17 |website=[[Avio]]}}</ref>
+
+Vega rockets are launched from the [[ELA-1|ELV]] launch pad at the [[Guiana Space Centre]]. The Vega{{nbsp}}C's maiden flight on 13 July 2022 successfully delivered [[LARES 2]] and six other satellites to orbit.<ref>{{Cite web |date=2022-07-13 |title=Vega-C successfully completes inaugural flight |url=https://www.esa.int/Enabling_Support/Space_Transportation/Vega/Vega-C_successfully_completes_inaugural_flight |access-date=2022-07-14 |website=European Space Agency}}</ref> However, the second launch on 21 December 2022 experienced a failure of the Zefiro 40 second stage, resulting in the loss of two [[Pléiades (satellite)|Pléiades Neo]] Earth-imaging satellites.<ref>{{Cite web |date=21 December 2022 |title=Europe's Vega C rocket fails on 2nd-ever mission, 2 satellites lost |url=https://www.space.com/arianespace-vega-c-launch-failure-december-2022 |website=[[Space.com]]}}</ref> Consequently, the next launch was delayed until late 2024 to allow for the rocket motor nozzle to be redesigned.<ref>{{Cite web |last=Foust |first=Jeff |date=October 2, 2023 |title=ESA delays Vega C return to flight to late 2024 |url=https://spacenews.com/esa-delays-vega-c-return-to-flight-to-late-2024/ |website=Spacenews}}</ref>
+
+== Specifications ==
+=== Stages ===
+{{sticky header}}
+{| class="wikitable sticky-header"
+!Stages<ref name="Vega C Users Manual">{{Cite web |date=May 2018 |title=Vega C Users Manual |url=https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual-Issue-0-Revision-0_20180705.pdf |access-date=2024-07-08 |website=Arianespace |page=1-6}}</ref>
+!Stage 1<br>[[P120C]]
+!Stage 2<br>[[Zefiro (rocket stage)|Zefiro 40]]
+!Stage 3<br>[[Zefiro (rocket stage)|Zefiro 9]]
+!Stage 4<br>[[AVUM]]+
+|-
+!Height
+|{{cvt|13.38|m|ftin}}
+|{{cvt|8.07|m|ftin}}
+|{{cvt|4.12|m|ftin}}
+|{{cvt|2.04|m|ftin}}
+|-
+!Diameter
+|{{cvt|3.4|m|ftin}}
+|{{cvt|2.4|m}}
+|{{cvt|1.9|m}}
+|{{cvt|2.18|m}}
+|-
+!Propellant type
+|Solid<br>([[Hydroxyl-terminated polybutadiene|HTPB]]/[[ammonium perchlorate|AP]]/[[aluminium powder|Al]])
+|Solid<br>(HTPB/AP/Al)
+|Solid<br>(HTPB/AP/Al)
+|Liquid<br>([[UDMH]]/{{chem2|N2O4|link=Dinitrogen tetroxide}})
+|-
+!Gross mass
+|{{cvt|155027|kg}}
+|{{cvt|40477|kg}}
+|{{cvt|12000|kg}}
+|{{cvt|1436|kg}}
+|-
+!Propellant mass
+|{{cvt|141634|kg}}
+|{{cvt|36239|kg}}
+|{{cvt|10567|kg}}
+|{{cvt|740|kg}}
+|-
+!Average thrust
+|{{cvt|4323|kN}}
+|{{cvt|1304|kN}}
+|{{cvt|317|kN}}
+|{{cvt|2.45|kN}}
+|-
+!Burn time (sec.)
+|135.7
+|92.9
+|119.6
+|924.8 (up to 5 burns){{Efn|name=AVUM burns}}
+|-
+!Specific impulse
+|{{cvt|279|isp}}
+|{{cvt|293.5|isp}}
+|{{cvt|295.9|isp}}
+|{{cvt|315.8|isp}}
+|}
+
+=== Main suppliers === 
+Building the Vega is a European multi-national effort led by [[Avio]] of [[Italy]], which manages Vega development and oversees production as the prime contractor, and also builds the Zefiro 40, Zefiro 9 and AVUM+ stages. Europropulsion, a 50–50 joint venture of Avio and [[ArianeGroup]], builds the P120C first stage. Airbus Netherlands B.V. of the [[Netherlands]] builds the [[interstage]] between the first and second stages. The [[Italian Aerospace Research Centre]] builds the interstage between the second and third stages. [[Beyond Gravity]] of [[Switzerland]] builds the [[payload fairing]] and onboard [[Guidance, navigation, and control|GNC computer]].<ref>{{Cite web |title=Vega-C: Top of new European rocket from Beyond Gravity |url=https://www.beyondgravity.com/en/news/vega-c-top-new-european-rocket-beyond-gravity |access-date=2024-12-14 |website=Beyond Gravity }}</ref> [[SABCA]] of [[Belgium]] builds the [[thrust vector control]] systems.<ref name="Vega C Users Manual" />
+
+=== Payload capacity ===
+[[Arianespace]] had indicated that the Vega{{Nbsp}}C launcher is able to carry {{cvt|2300|kg}} to a circular [[polar orbit]] at an altitude of {{cvt|700|km}}.<ref name="Arianespace site">{{Cite web |title=Vega C Overview |url=https://www.arianespace.com/vehicle/vega-c/ |publisher=Arianespace}}</ref>
+
+Because of its ability to carry heavier payloads, Beyond Gravity had to redesign the [[payload fairing|fairing]] of the Vega{{Nbsp}}C. The new fairing is {{cvt|3.3|m}} in diameter and over {{cvt|9|m}} tall, which offers nearly double the payload volume of the original Vega, which had a fairing of {{cvt|2.6|m}} in diameter and over {{cvt|7.8|m}} tall.<ref>{{Cite web |title=Vega-C |url=https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Vega-C |access-date=2024-07-04 |website=www.esa.int |language=en}}</ref>
+
+=== Ascent timeline ===
+This timeline of a typical Vega{{nbsp}}C ascent profile and associated sequence of events includes two AVUM+ boosts. However, the flight profile is optimized for each mission.
+{{sticky header}}
+{| class="wikitable sticky-header"
+!Event<ref name="Vega C Users Manual" />
+!Time<br>(sec.)
+!Altitude<br>km (mi)
+!Velocity<br>m/s (ft/s)
+|-
+|P120C ignition & lift-off
+|0
+|0
+|0
+|-
+|P120C burn-out & separation, Zefiro&nbsp;40&nbsp;ignition
+|142
+|{{Convert|60|km|abbr=values}}
+|{{Convert|1885|m/s|abbr=values}}
+|-
+|Zefiro 40 burn-out & separation
+|245
+|{{Convert|121|km|abbr=values}}
+|{{Convert|4555|m/s|abbr=values}}
+|-
+|Zefiro 9 ignition
+|249
+|{{Convert|123|km|abbr=values}}
+|{{Convert|4550|m/s|abbr=values}}
+|-
+|Fairing jettisoning
+|254
+|{{Convert|126|km|abbr=values}}
+|{{Convert|4600|m/s|abbr=values}}
+|-
+|Zefiro 9 separation
+|417
+|{{Convert|190|km|abbr=values}}
+|{{Convert|7564|m/s|abbr=values}}
+|-
+|AVUM+ 1st ignition
+|448
+|{{Convert|199|km|abbr=values}}
+|{{Convert|7553|m/s|abbr=values}}
+|-
+|AVUM+ 1st cut-off
+|1,090
+|{{Convert|300|km|abbr=values}}
+|{{Convert|7885|m/s|abbr=values}}
+|-
+|AVUM+ 2nd ignition
+|3,151
+|{{Convert|619|km|abbr=values}}
+|{{Convert|7533|m/s|abbr=values}}
+|-
+|AVUM+ 2nd cut-off
+|3,287
+|{{Convert|623|km|abbr=values}}
+|{{Convert|7631|m/s|abbr=values}}
+|-
+|Spacecraft separation
+|3,427
+|{{Convert|626|km|abbr=values}}
+|{{Convert|7627|m/s|abbr=values}}
+|}
+
+== Future ==
+
+=== Vega C+===
+A mid-life upgrade, the Vega{{Nbsp}}C+ will feature the enlarged [[P160C]] first stage, replacing the [[P120C]]. This version has been extended by {{Convert|1|m}} and adds an additional {{Convert|14|t|lb}} of propellant, enabling the launch of an additional {{Convert|200|kg}} of payload.<ref name="ESF-1">{{cite web |last=Parsonson |first= Andrew |url=https://europeanspaceflight.com/esa-member-states-to-vote-on-future-of-space-rider-in-november/ |title=ESA Member States to Vote on Future of Space Rider in November |date=25 January 2025 |access-date=1 March 2025 |work= European Spaceflight}}</ref><ref name="Half-Year 2024 Report">{{Cite web |date=11 Sep 2024 |title=Half-Year Financial Report |url=https://avio-data.teleborsa.it/2024%2fAvio-S.p.A.-Half-Year-Report-at-June-30%2c-2024-(ENG)_20240911_080530.pdf |access-date=2025-03-20 |website=Avio}}</ref>
+
+Other changes include a revised navigation system, a larger fairing, additional stabilization on the second- and third-stage motor nozzles, updated components, and efforts to ease production and flight-rate constraints.<ref> {{Cite web |date=5 December 2025 |title=Record-High Subscriptions at ESA Ministerial Council Over €600M of New Orders Expected for Avio in 2026-2027 |url=http://www.avio.com/press-release/record-high-subscriptions-esa-ministerial-council-over-eu600m-new-orders-expected |access-date=2025-12-30 |website=Avio }} </ref>
+
+The first flight of Vega C+ is not expected before 2028, when it is planned to launch ESA's reusable Space Rider vehicle. The schedule reflects the fact that early production of the P160C motor is being prioritized for Ariane 6 missions that require the added performance.<ref>{{Cite web |last=Parsonson |first=Andrew |date=2025-12-23 |title=Ariane 6 and Vega C P160C Booster Upgrade Fully Qualified |url=https://europeanspaceflight.com/ariane-6-and-vega-c-p160c-booster-upgrade-fully-qualified/ |access-date=2025-12-30 |website=European Spaceflight }}</ref>
+
+=== Vega E===
+Building on Vega{{Nbsp}}C+, the Vega{{Nbsp}}E (or Vega Evolution) is a further development of the Vega family with the Zefiro 9 and AVUM+ third and fourth stages replaced with a single upper stage powered by [[liquid oxygen]] and [[liquid methane]]. The improvements are expected to improve payload capacity by 25% over Vega{{Nbsp}}C.<ref name="Avio 2024">{{Cite web |date=19 March 2024 |title=Avio presentation Euronext STAR Conference 2024 |url=https://avio-data.teleborsa.it/2024%2F20240319-STAR-conference_vDef_20240319_073833.pdf |access-date=21 December 2024 |website=[[Avio]]}}</ref> This design would enable multiple satellites to be launched into different orbits on a single launch. The engine for this new upper stage, the [[M10 (rocket engine)|M10]], was the result of a collaboration between Avio and [[Chemical Automatics Design Bureau]] (KBKhA).<ref name="eucassMIRA">{{Cite book |last1=Bellomi |first1=P. |title=Progress in Propulsion Physics – Volume 11 |last2=Rudnykh |first2=M. |last3=Carapellese |first3=S. |last4=Liuzzi |first4=D. |last5=Caggiano |first5=G. |last6=Arione |first6=L. |last7=Gurtovoy |first7=A.A. |last8=Lobov |first8=S.D. |last9=Rachuk |first9=V. S. |date=2019-02-08 |isbn=978-5-94588-228-7 |pages=447–466 |chapter=Development of LM10-MIRA liquid oxygen – liquid natural gas expander cycle demonstrator engine |bibcode=2019EUCAS..11..447B |doi=10.1051/eucass/201911447 |access-date=2021-03-23 |chapter-url=https://www.eucass-proceedings.eu/articles/eucass/abs/2019/01/eucass2019_447/eucass2019_447.html |doi-access=free |last10=D'Aversa |first10=E. |last11=De Lillis |first11=A. |last12=Pellegrini |first12=R. C. |s2cid=139531422}}</ref><ref name="Avio site" /> Successful testing of the M10 engine was conducted in 2022,<ref>{{Cite press release |title=First Half 2022 Financial Report |date=9 September 2022 |url=https://www.avio.com/press-release/first-half-2022-results |access-date=16 September 2022 |publisher=[[Avio]]}}</ref> and the maiden flight of Vega{{Nbsp}}E is anticipated in 2027.<ref>{{Cite web |title=First Half 2023 Financial Report |url=https://avio-data.teleborsa.it/2023%2f2023-Half-Year-Financial-Report_20230908_104224.pdf |access-date=10 September 2023 |website=Avio}}</ref> [[ELA-3|Launch Complex 3]] at the Guiana Space Centre, initially built for the Ariane 5, is being refurbished to support Vega{{Nbsp}}E launches.<ref name="Avio 2024" />
+
+=== Vega Next ===
+For the Vega Next rocket, expected to be introduced after 2032, Avio plans to develop a new M60 engine, a larger version of the liquid oxygen and liquid methane fueled M10 engine. The M60 would be the building block for this launcher, and could potentially enable the development of a reusable first-stage.<ref>{{Cite web |last=Clark |first=Stephen |date=2024-09-05 |title=The Vega rocket never found its commercial niche. After tonight, it's gone. |url=https://arstechnica.com/space/2024/09/the-vega-rocket-never-found-its-commercial-niche-after-tonight-its-gone/ |access-date=2024-09-06 |website=Ars Technica |language=en-us}}</ref><ref name="Half-Year 2024 Report" />
+
+==List of flights== 
+{{See also|Vega (rocket)#List of flights}}
+{| class="wikitable"
+! Flight
+! Date / time ([[Coordinated Universal Time|UTC]])
+! Rocket
+! Launch site
+! Payload
+! Payload mass
+! Orbit
+! Customers
+! Launch<br/>outcome
+|-
+! scope="row" rowspan = 2 style="text-align:center;|VV21
+| 13 July 2022<br>13:13:17<ref>{{cite web |last=Atkinson |first=Ian |url=https://www.nasaspaceflight.com/2022/07/vega-c-debut-launch/ |title=ESA launches upgraded Vega-C rocket on first mission |work=[[NASASpaceFlight]] |date=13 July 2022 |access-date=13 July 2022}}</ref>
+| Vega{{nbsp}}C
+| [[Ensemble de Lancement Vega|ELV]]
+| {{Unbulleted list|[[LARES (satellite)#LARES 2|LARES 2]]|ALPHA|AstroBio CubeSat|CELESTA|GreenCube|MTCube-2|TRISAT-R}}
+| {{cvt|350|kg}}
+| [[Medium Earth orbit|MEO]]
+| {{Unbulleted list|[[Italian Space Agency]]|[[Sapienza University of Rome]]|[[University of Montpellier]]|[[University of Maribor]]}}
+| {{Success}}
+|-
+| colspan="8" | First flight of Vega{{nbsp}}C
+|-
+! scope="row" rowspan = 2 style="text-align:center;|[[Vega C flight VV22|VV22]]
+| 21 December 2022<br>01:47:31<ref name=":0">{{cite web |last=Clark |first=Stephen |url=https://spaceflightnow.com/2022/12/21/two-pleiades-neo-earth-imaging-satellites-lost-in-failure-of-europes-vega-c-rocket/ |title=Two Pléiades Neo Earth-imaging satellites lost in failure of Europe's Vega-C rocket |work=Spaceflight Now |date=21 December 2022 |access-date=21 December 2022}}</ref>
+| Vega{{nbsp}}C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Pléiades (satellite)|Pléiades Neo 5 & 6]]
+| {{cvt|1977|kg}}
+| [[Sun-synchronous orbit|SSO]]
+| [[Airbus Defence and Space]]
+| {{Failure}}
+|-
+| colspan="8" |[[Earth observation satellite]]s.<ref name="pleiades-neo">{{cite web |last=Krebs |first=Gunter |title=Pléiades-Neo 1, 2, 3, 4 (VHR-2020 1, 2, 3, 4) |url=https://space.skyrocket.de/doc_sdat/pleiades-neo.htm |access-date=16 October 2018 |publisher=Gunter's Space Page}}</ref> Failure due to loss of pressure of the [[Zefiro (rocket stage)|Zefiro 40]] second stage.<ref name=Nozzle-erosion>{{Cite web |last=Foust |first=Jeff |date=3 March 2023 |title=Nozzle erosion blamed for Vega-C launch failure |url=https://spacenews.com/nozzle-erosion-blamed-for-vega-c-launch-failure/ |access-date=7 March 2023 |website=SpaceNews |language=en-US}}</ref>
+|-
+! scope="row" rowspan = 2 style="text-align:center;|VV25
+| 5 December 2024<br>21:20:33<ref>{{Cite web |title=Vega C {{!}} Sentinel-1C |url=https://nextspaceflight.com/launches/details/5134 |access-date=2024-12-06 |website=nextspaceflight.com |language=en}}</ref>
+| Vega{{nbsp}}C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Sentinel-1C]]
+| {{cvt|2300|kg}}
+| [[Sun-synchronous orbit|SSO]]
+| [[ESA]]
+| {{Success}}
+|-
+| colspan="8" |Third [[Sentinel-1]] satellite. Return to flight for Vega&nbsp;C following the VV22 launch failure.<ref name=Nozzle-erosion/>
+|-
+! scope="row" rowspan = 2 style="text-align:center;|VV26
+| 29 April 2025<br>09:15<ref>{{cite web |url=https://www.airbus.com/en/newsroom/press-releases/2022-11-bye-bye-biomass-forest-monitoring-satellite-departs-for-final |title=Bye-Bye Biomass: forest monitoring satellite departs for final testing before launch |work=[[Airbus]] |date=2 November 2022 |access-date=3 November 2022}}</ref><ref>{{cite web |url=https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Biomass/ESA_s_pioneering_Biomass_satellite_arrives_at_launch_site |title=ESA's pioneering Biomass satellite arrives at launch site |work=[[ESA]] |date=10 March 2025 |access-date=22 March 2025}}</ref>
+| Vega{{nbsp}}C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[BIOMASS]]
+| {{cvt|1131|kg}}
+| [[Sun-synchronous orbit|SSO]]
+| [[ESA]]
+| {{Success}}
+|-
+| colspan="8" |[[Earth observation satellite]]. Part of the [[Living Planet Programme]].
+
+|-
+! rowspan="2" |VV27
+|26 July 2025<br>02:03
+|Vega&nbsp;C
+|[[Ensemble de Lancement Vega|ELV]]
+|[[Constellation Optique en 3D|CO3D]] × 4 + [[MicroCarb]]
+|{{cvt|1320|kg}}
+|[[Sun-synchronous orbit|SSO]]
+|[[CNES]]
+| {{Success}}
+|-
+| colspan="8" | The CO3D (Constellation Optique en 3D) is an Earth observation satellite constellation providing daily {{cvt|50|cm}} resolution stereo imagery for global 3D mapping; MicroCarb is a microsatellite measuring atmospheric CO₂ with 1 ppm accuracy to track global sources and sinks.<ref>{{cite web |url=https://co3d.cnes.fr/en/co3d-0 |title=CO3D |language=fr |date=16 October 2023 |access-date=4 November 2023 |work=CNES}}</ref><ref>{{cite web |url=https://microcarb.cnes.fr/fr |title=MicroCarb |date=19 April 2023 |access-date=14 May 2023 |work=CNES}}</ref>
+
+|-
+! rowspan="2" |VV28
+|1 December 2025<br>17:21
+|Vega&nbsp;C
+|[[ELA-1|ELV]]
+|[[KOMPSAT|KOMPSAT-7]] (Arirang-7)
+|{{cvt|1810|kg}}
+|[[Sun-synchronous orbit|SSO]]
+|[[Korea Aerospace Research Institute|KARI]]
+| {{Success}}
+|-
+| colspan="8" | [[Earth observation satellite]].<ref>{{cite web|url=https://newsroom.arianespace.com/arianespace-to-launch-kompsat-7-for-the-korea-aerospace-research-institute-kari-using-a-vega-c-launch-vehicle|title=Arianespace to launch KOMPSAT-7 for the Korea Aerospace Research Institute (KARI) using a Vega-C launch vehicle|publisher=Arianespace|date=12 September 2018|access-date=16 October 2018}}</ref><ref>{{cite web |url=http://database.eohandbook.com/database/missionsummary.aspx?missionID=850 |title=CEOS EO HANDBOOK – MISSION SUMMARY – KOMPSAT-7 |work=The CEOS Database |access-date=5 December 2022}}</ref><ref>{{Cite web|title=Arianespace successfully launches KOMPSAT-7 satellite with Vega C|url=https://newsroom.arianespace.com/?p=48068|website=Newsroom Arianespace|date=2025-12-01|access-date=2025-12-01|first=Daphné|last=Joseph-Gabriel}}</ref>
+|-
+! rowspan="2" |VV29
+|19 May 2026<br>03:52<ref>{{Cite web |last=Wall |first=Mike |date=2026-05-18 |title=Vega C rocket launches European-Chinese space weather satellite to orbit |url=https://www.space.com/space-exploration/launches-spacecraft/european-chinese-space-weather-mission-smile-launch |access-date=2026-05-19 |website=Space |language=en}}</ref>
+|Vega&nbsp;C
+|[[ELA-1|ELV]]
+|[[SMILE (spacecraft)|SMILE]]
+|{{cvt|2200|kg}}
+|[[Highly elliptical orbit|HEO]]
+|[[ESA]] / [[Chinese Academy of Sciences|CAS]]
+| {{Success}}
+|-
+| colspan="8" | Solar wind Magnetosphere Ionosphere Link Explorer (SMILE) is a joint Chinese–European [[Earth observation satellite]] designed to study the [[magnetosphere]] with [[soft X-rays]] and [[UV]]. First launch to be operated by [[Avio]] without [[Arianespace]].
+|-
+! rowspan="2" |[[Vega C flight VV30|VV30]]
+|15 September 2026<br/>01:21
+|Vega&nbsp;C
+|[[ELA-1|ELV]]
+|[[Sentinel-3C]], [[FLEX (satellite)|FLEX]]
+|{{cvt|1540|kg}}
+|[[Sun-synchronous orbit|SSO]]
+|[[ESA]]
+| {{Success}}
+|-
+| colspan="8" |Third [[Sentinel-3]] [[Earth observation satellite]].<ref name="sentinel-3">{{cite web |last=Krebs |first=Gunter |date=7 July 2020 |title=Sentinel 3A, 3B, 3C, 3D |url=https://space.skyrocket.de/doc_sdat/sentinel-3.htm |access-date=28 May 2021 |work=Gunter's Space Page}}</ref> Secondary payload is ESA's Fluorescence Explorer (FLEX) mission.<ref>https://www.nasaspaceflight.com/2026/09/vega-c-launch-sentinel-3c-flex/</ref>
+|}
+
+===Planned launches===
+{{sticky header}}
+{| class="wikitable sticky-header"
+!Date / time ([[Coordinated Universal Time|UTC]])
+!Rocket
+!Launch site
+!Payload
+!Orbit
+
+|-
+| rowspan=2| December 2026<ref name="Avio-2026">{{Cite conference |date=26 April 2026|title=Avio presentation |url=https://avio-data.teleborsa.it/2026%2f2025_03_26_Avio-Jefferies-Pan-European-Mid-Cap-Conference_v4_20260325_122040.pdf | page=16|conference=Jefferies Pan-European Mid-Cap Conference 2026 |publisher=Avio |access-date=22 May 2026}}</ref><ref name="Flex briefing">{{Cite web |date=4 September 2026|title=FLEX media briefing |url= https://www.esa.int/ESA_Multimedia/Videos/2026/09/Media_briefing_ahead_of_FLEX_and_Sentinel-3C_launch |access-date= 5 September 2026}}</ref>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[IRIDE]] × ?
+| [[Low Earth orbit|LEO]]
+|-
+| colspan="4" | First launch for the Italian [[IRIDE]] [[Earth observation satellite]] constellation.<ref name="arianespace-iride">{{cite press release |url=https://newsroom.arianespace.com/arianespace-awarded-new-vega-c-launches-for-the-iride-programme/ |title=Arianespace awarded new Vega C launches for the IRIDE programme |date=14 March 2023 |access-date=14 March 2023|publisher=[[Arianespace]]}}</ref>
+
+|-
+| rowspan=2 |April 2027<ref>{{cite press release |url=https://newsroom.arianespace.com/arianespace-will-launch-kompsat-6-with-vega-c-for-korea-aerospace-research-institute/ |title=Arianespace will launch Kompsat-6 with Vega C for Korea Aerospace Research Institute |date=31 May 2023 |access-date=1 June 2023 |publisher=Arianespace}}</ref><ref>{{cite web | title=Korea eyes role in NASA's lunar base project | date=25 June 2026 | url=https://www.koreaherald.com/article/10788207 }}</ref>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[KOMPSAT|KOMPSAT-6]] (Arirang-6)
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | [[Earth observation satellite]]. PLATiNO-1 as secondary payload.
+
+|-
+| rowspan=2| 1H 2027<ref>{{cite web |url=https://space.oscar.wmo.int/satellites/view/csg_4 |title=Satellite: CSG-4 |access-date=25 January 2024 |work=WMO}}</ref>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[COSMO-Skymed|CSG-4]]
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Fourth [[COSMO-SkyMed]] 2nd Generation satellite.
+
+|-
+| rowspan=2| November 2027<ref>{{Cite web |title=Copernicus {{!}} CNES |url=https://cnes.fr/en/projects/copernicus |archive-url=https://web.archive.org/web/20250921172423/https://cnes.fr/en/projects/copernicus |archive-date=2025-09-21 |access-date=2025-12-29 |website=cnes.fr |language=en}}</ref>
+| Vega&nbsp;C<ref name="arianespace-20221129">{{cite press release |url=https://newsroom.arianespace.com/arianespace-supporting-the-european-unions-copernicus-programme-with-vega-c |title=Arianespace supporting the European Union's Copernicus programme with Vega C |date=29 November 2022 |access-date=30 November 2022|publisher=[[Arianespace]]}}</ref>
+| [[Ensemble de Lancement Vega|ELV]]
+| [[CO2M-A (Sentinel-7A)]] / PLATiNO-2
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Copernicus Anthropogenic Carbon Dioxide Monitoring, part of the [[Copernicus Programme]]. PLATiNO-2 will host the [[Multi-Angle Imager for Aerosols|MAIA]] instrument payload. <ref>{{cite web | title=PLT-2 Satellite Mission Summary &#124; CEOS Database | url=https://database.eohandbook.com/database/missionsummary.aspx?missionID=1283 }}</ref><ref name="nasa-20230905">{{cite web |url=https://oig.nasa.gov/docs/IG-23-018.pdf |title=NASA's Earth System Science Pathfinder Program |date=5 September 2023 |access-date=8 September 2023 |work=NASA}}</ref>
+
+|-
+| rowspan=2| 2027<ref>https://europeanspaceflight.com/brazils-amazonia-1b-satellite-to-be-launched-aboard-vega-c/ </ref>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| Amazônia 1B
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Brazilian satellite for monitoring Amazonian deforestation 
+
+|-
+| rowspan=2| 2027<ref name="FORMOSAT">{{cite web |url= https://europeanspaceflight.com/avio-to-launch-four-earth-observation-satellites-for-taiwan/ |title= Avio to Launch Four Earth Observation Satellites for Taiwan |date=5 September 2023 |access-date=25 December 2025 }}</ref>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| FORMOSAT-8C
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Taiwan Space Agency Earth observation satellite
+|-
+| rowspan="2" |Late 2027 to early 2028<ref>{{Cite web |title=Ice mission CRISTAL opens its wings |url=https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Ice_mission_CRISTAL_opens_its_wings |access-date=2026-10-26 |website=www.esa.int |language=en}}</ref>
+|Vega&nbsp;C<ref>{{cite web |last=Parsonson |first=Andrew |url=https://spacenews.com/airbus-signs-350-million-contract-to-build-cristal-ice-monitoring-satellite-for-eu/ |title=Airbus signs $350 million contract to build CRISTAL ice-monitoring satellite for EU |work=[[SpaceNews]] |date=23 September 2020 |access-date=28 November 2022}}</ref>
+|[[Ensemble de Lancement Vega|ELV]]
+|[[CRISTAL-A (Sentinel-9A)]]
+|[[Polar orbit|Polar]]
+|-
+| colspan="4" |Copernicus Polar Ice and Snow Topography Altimeter. Part of the [[Copernicus Programme]].
+|-
+| rowspan=2| March 2028<ref>{{Cite web |title=Sentinel CO2M-B Satellite Mission Summary {{!}} CEOS Database |url=https://database.eohandbook.com/database/missionsummary.aspx?missionID=1037 |access-date=2025-10-21 |website=database.eohandbook.com}}</ref>
+| Vega&nbsp;C<ref name="arianespace-20221129" />
+| [[Ensemble de Lancement Vega|ELV]]
+| [[CO2M-B (Sentinel-7B)]]
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Copernicus Anthropogenic Carbon Dioxide Monitoring. Part of the [[Copernicus Programme]].
+
+|-
+| rowspan=2 |Q1 2028<ref name="ESF-1">{{cite web |last=Parsonson |first= Andrew |url=https://europeanspaceflight.com/esa-member-states-to-vote-on-future-of-space-rider-in-november/ |title=ESA Member States to Vote on Future of Space Rider in November |date=25 January 2025 |access-date=1 March 2025 |work= European Spaceflight}}</ref>
+| Vega&nbsp;C+
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Space Rider]]
+| [[Low Earth orbit|LEO]]
+|-
+| colspan="4" | [[Technology demonstration]]<ref name="spaceRider">{{cite web|url=http://www.parabolicarc.com/2018/04/12/announcement-opportunity-fly-payloads-esas-space-rider/|title=Announcement of Opportunity to Fly Payloads on ESA's Space Rider|publisher=Parabolic Arc|first=Doug|last=Messier|date=12 April 2018 |access-date=23 August 2018}}</ref>
+
+|-
+| rowspan=2| Q4 2028<ref>{{cite web |url=https://www.esa.int/Applications/Observing_the_Earth/Altius |title=ALTIUS - ESA's ozone mission |access-date=12 September 2026 |work=ESA}}</ref><ref> {{Cite web |date=2025-07-17 |title=ALTIUS ozone mission's satellite platform assembled |url=https://www.esa.int/Applications/Observing_the_Earth/Altius/ALTIUS_ozone_mission_s_satellite_platform_assembled |access-date=2025-12-29 |website=www.esa.int}} </ref>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[ALTIUS]]
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | ALTIUS is an ozone observation satellite. 
+
+|-
+| rowspan=2| 2028<ref name="copernicus-20240704">{{cite web |url=https://www.copernicus.eu/en/news/news/observer-advancing-earth-observation-copernicus-sentinel-expansion-missions |title=OBSERVER: Advancing Earth Observation with the Copernicus Sentinel Expansion Missions |work=[[Copernicus Programme]] |date=4 July 2024 |access-date=29 March 2026}}</ref>
+| Vega&nbsp;C<ref name="sn-20201113" />
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Copernicus Hyperspectral Imaging Mission|CHIME-A]] ([[Sentinel (satellite)|Sentinel-10]])
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Copernicus Hyperspectral Imaging Mission. Part of the [[Copernicus Programme]].
+
+|-
+| rowspan=2| 2028<ref>{{cite web |url=https://www.ses.com/our-coverage/launches |title=Launches {{!}} Upcoming launches |work=[[SES (company)|SES]] |access-date=6 August 2024}}</ref><ref> https://www.ses.com/sites/ses_v2/files/investor-files/2026-07/2607_H1%2026_AnalystPresentation_Final.pdf </ref>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Eagle-1]]
+| [[Low Earth orbit|LEO]]
+|-
+| colspan="4" | Demonstrator satellite for the first European sovereign space-based [[quantum key distribution]] system.<ref>{{cite press release |url=https://newsroom.arianespace.com/ses-selects-arianespace-to-launch-eagle-1-satellite-for-europes-quantum-cryptography/ |title=SES Selects Arianespace to Launch EAGLE-1 Satellite for Europe's Quantum Cryptography |date=9 November 2022 |access-date=9 November 2022|publisher=[[Arianespace]]}}</ref>
+
+|-
+| rowspan=2| 2028<ref name="FORMOSAT"/>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| FORMOSAT-8D
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Taiwan Space Agency Earth observation satellite
+
+|-
+| rowspan=2| 2028<ref name="FORMOSAT"/>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| FORMOSAT-9A
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Taiwan Space Agency Earth observation satellite
+
+|-
+| rowspan=2| 2028
+| Vega&nbsp;C<ref>{{cite web|url=https://esamultimedia.esa.int/docs/EarthObservation/EE9-FORUM-RfMS-ESA-v1.0-FINAL.pdf|title=Earth Explorer 9 Candidate Mission FORUM – Report for Mission Selection|publisher=ESA |date=21 June 2019|access-date=30 April 2021}}</ref>
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Far-infrared Outgoing Radiation Understanding and Monitoring|FORUM]]
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | [[Earth observation satellite]]. Part of the [[Living Planet Programme]]. <ref>{{Cite web |date=2024-12-18 |title=ESA signs launch contract for climate mission FORUM with Avio |url=https://www.esa.int/Applications/Observing_the_Earth/FutureEO/FORUM/ESA_signs_launch_contract_for_climate_mission_FORUM_with_Avio |access-date=2025-12-29 |website=www.esa.int}}</ref> <ref>{{cite web |url=https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Contract_secures_design_for_ESA_s_FORUM_satellite |title=Contract secures design for ESA's FORUM satellite |date=28 June 2022 |access-date=28 June 2022 |work=[[ESA]]}}</ref><ref name="cgms49-esa">{{cite conference |url=https://archive.org/details/cgms-49-esa-wp-06 |title=Status of the Current and Future ESA Earth Observation Missions and Programmes |pages=33–37 |work=[[ESA]] |conference=[[Coordination Group for Meteorological Satellites|CGMS-49]] |date=14 May 2021 |access-date=27 August 2021 |via=[[Internet Archive|the Internet Archive]]}}</ref>
+
+|-
+| rowspan=2| 2028
+| Vega&nbsp;C<ref name="via-20160210">{{cite web |last=Henry |first=Caleb |url=https://www.satellitetoday.com/government-military/2016/02/10/esa-awards-sentinel-3c-and-d-satellite-contracts-to-thales-alenia-space/ |title=ESA Awards Sentinel 3C and D Satellite Contracts to Thales Alenia Space |work=Via Satellite |date=10 February 2016 |access-date=28 May 2021}}</ref>
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Sentinel-3D]]
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Fourth [[Sentinel-3]] [[Earth observation satellite]].<ref name="sentinel-3" />
+
+|-
+| rowspan=2| 2028<ref>{{cite web |url=https://space.skyrocket.de/doc_sdat/sentinel-2.htm |title=Sentinel 2A, 2B, 2C, 2D |work=Gunter's Space Page |access-date=28 August 2025}}</ref>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Sentinel-2D]]
+| [[Low Earth orbit|LEO]]
+|-
+| colspan="4" | Fourth [[Sentinel-2]] Earth observation satellite.
+|-
+| rowspan=2| Q3 2029
+| Vega&nbsp;C<ref name="sn-20201113">{{cite web |last=Parsonson |first=Andrew |url=https://spacenews.com/esa-copernicus-trio/ |title=ESA signs a trio of Copernicus contracts worth 1.3 billion euros |work=[[SpaceNews]] |date=13 November 2020 |access-date=28 November 2022}}</ref>
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Copernicus Imaging Microwave Radiometer|CIMR-A]] ([[Sentinel (satellite)|Sentinel-11A]])
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Copernicus Imaging Microwave Radiometer. Part of the [[Copernicus Programme]].
+
+|-
+| rowspan=2| 2029<ref>{{Cite web |title=ClearSpace-1 |url=https://www.esa.int/Space_Safety/ClearSpace-1 |access-date=2025-10-15 |website=www.esa.int |language=en}}</ref>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[ClearSpace-1]]
+| [[Low Earth orbit|LEO]]
+|-
+| colspan="4" | [[Space debris]] removal demo.
+
+|-
+| rowspan=2| 2029<ref name="sn-20201113" />
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Copernicus Land Surface Temperature Monitoring|LSTM]] ([[Sentinel (satellite)|Sentinel-8]])
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Copernicus Land Surface Temperature Monitoring. Part of the [[Copernicus Programme]].
+
+|-
+| rowspan=2| 2029<ref>{{cite web |url=https://nextspaceflight.com/launches/details/7659 |title=Harmony |work=Next Spaceflight |access-date=28 August 2025}}</ref>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Harmony (satellite)|Harmony]]
+| [[Low Earth orbit|LEO]]
+|-
+| colspan="4" | [[ESA|Earth Explorer]] 10 Mission.
+
+|-
+| rowspan=2| 2029<ref>{{cite web |url=https://nextspaceflight.com/launches/details/7775 |title=SBG-TIR |work=Next Spaceflight |access-date=28 August 2025}}</ref>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Surface Biology and Geology-Thermal Infrared|SBG-TIR]]
+| [[Low Earth orbit|LEO]]
+|-
+| colspan="4" | Surface Biology and Geology-Thermal Infrared.
+
+|-
+| rowspan=2| 2030<ref name="copernicus-20240704" />
+| Vega&nbsp;C<ref name="sn-20201113" />
+| [[Ensemble de Lancement Vega|ELV]]
+| [[Copernicus Hyperspectral Imaging Mission|CHIME-B]] ([[Sentinel (satellite)|Sentinel-10]])
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Copernicus Hyperspectral Imaging Mission. Part of the [[Copernicus Programme]].
+
+|-
+| rowspan=2| 2030<ref name="FORMOSAT"/>
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| FORMOSAT-9B
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Taiwan Space Agency Earth observation satellite
+
+|-
+| rowspan=2|TBD<ref name="arianespace-iride" />
+| Vega&nbsp;C
+| [[Ensemble de Lancement Vega|ELV]]
+| [[IRIDE]] × ?
+| [[Low Earth orbit|LEO]]
+|-
+| colspan="4" | Second launch for the Italian [[IRIDE]] [[Earth observation satellite]] constellation.
+
+|-
+| rowspan=2| TBD<ref>{{cite web |url=https://www.asi.it/wp-content/uploads/2021/09/ENG_report_ASI_web.pdf |title=Agenzia Spaziale Italiana Annual Report 2020 |page=31 |work=[[Italian Space Agency|ASI]] |date=30 August 2021 |access-date=6 December 2021}}</ref><ref>{{cite web |url=https://www.asi.it/wp-content/uploads/2021/06/PTA-2021-2023.pdf |title=Piano Triennale delle Attività 2021-2023 |trans-title=Three-year Plan of Activities 2021-2023 |page=50 |work=[[Italian Space Agency|ASI]] |date=10 March 2021 |access-date=6 December 2021 |language=it}}</ref>
+| Vega&nbsp;C<ref>{{cite web |url=https://www.ansa.it/canale_scienza_tecnica/notizie/spazio_astronomia/2019/07/03/dal-2022-in-orbita-il-satellite-dalla-super-vista-_f9d7f3ff-f3f0-4764-91bb-bf3fcbc2df16.html |title=Dal 2022 in orbita il satellite dalla super-vista |trans-title=Hyperspectral satellite to orbit in 2022 |work=[[Agenzia Nazionale Stampa Associata|ANSA]] |date=3 July 2019 |access-date=6 December 2021 |language=it}}</ref>
+| [[Ensemble de Lancement Vega|ELV]]
+| [[SHALOM (satellite)|SHALOM]]
+| [[Sun-synchronous orbit|SSO]]
+|-
+| colspan="4" | Joint Italian-Israeli [[hyperspectral imaging]] satellite.
+|}
+
+== See also ==
+{{Portal|Spaceflight}}
+* [[List of Vega launches]]
+* [[Solid rocket]]
+* [[Comparison of orbital launchers families]]
+* [[Comparison of orbital launch systems]]
+
+== Notes ==
+{{noteslist}}
+
+== References ==
+{{Reflist}}
+
+== External links == 
+* [https://www.arianespace.com/vehicle/vega-c/ Vega C] – Arianespace
+* [https://www.avio.com/index.php/vega-c Vega C] – Avio 
+* [https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Vega-C Vega C] – European Space Agency
+
+{{Arianespace launches}}
+{{Expendable launch systems}}
+{{European launch systems}}
+{{Rocket families}}
+
+[[Category:Vega (rocket)|+]]
+[[Category:Solid-fuel rockets]]
+[[Category:Italian Space Agency]]
+[[Category:Vehicles introduced in 2022]]
+[[Category:Arianespace]]
+[[Category:Italian inventions]]

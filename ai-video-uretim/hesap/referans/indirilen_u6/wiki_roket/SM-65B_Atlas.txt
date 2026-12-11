@@ -1,0 +1,196 @@
+{{short description|Prototype of the Atlas missile}}
+{{Infobox rocket
+|name = Atlas B (SM-65B)
+|image = Atlas-B with Score payload.jpg
+|caption = Atlas B (10B) before the launch of [[SCORE (satellite)|SCORE]] (USAF)
+|manufacturer = [[Convair]]/[[General Dynamics]]
+|function = Prototype [[ICBM]]<br>[[Expendable launch system]]
+|country-origin = United States
+|status = Retired
+|sites = [[Cape Canaveral Air Force Station Launch Complex 11|LC-11]], [[Cape Canaveral Air Force Station Launch Complex 13|LC-13]] & [[Cape Canaveral Air Force Station Launch Complex 14|LC-14]], [[Cape Canaveral Air Force Station|CCAFS]]
+|success = 6
+|fail = 4
+|launches = 10
+|first = 19 July 1958
+|last = 4 February 1959
+|stagedata=<!--insert one of the following templates for each stage:-->
+
+{{Infobox rocket/stage
+  |type       =  booster
+  |stageno    =  <!--position of stage in rocket, spelled out (eg. First, Second, etc), required-->
+  |number     =  1
+  |length     =  <!--length of a single booster/stage in metres, optional, use {{convert}}-->
+  |diameter   =  <!--diameter of a single booster/stage, optional in metres, use {{convert}}-->
+  |width      =  <!--width of a single booster/stage if not axisymmetric, optional, use {{convert}}-->
+  |empty      =  <!--empty mass of a single booster/stage in kilograms, optional, use {{convert}}-->
+  |gross      =  <!--gross (fuelled) mass of a single booster/stage, optional-->
+  |engines    =  2 XLR-89-5
+  |thrust     =  
+  |total      =  {{convert|341130|lbf|kN|abbr=on}}
+  |SI         =  282 s<!--specific impulse of an individual booster/stage, in secs, optional-->
+  |burntime   =  135 s<!--burn time, required-->
+  |fuel       =  [[RP-1]]/[[LOX]]
+  }}
+{{Infobox rocket/stage
+  |type       =  stage
+  |stageno    =  First
+  |length     =  <!--length of a single booster/stage in metres, optional, use {{convert}}-->
+  |diameter   =  <!--diameter of a single booster/stage, optional in metres, use {{convert}}-->
+  |empty      =  <!--empty mass of a single booster/stage in kilograms, optional, use {{convert}}-->
+  |gross      =  <!--gross (fuelled) mass of a single booster/stage, optional-->
+  |engines    =  1 [[XLR-105-5]]
+  |thrust     =  {{convert|86844|lbf|kN|abbr=on}}
+  |SI         =  309 s<!--specific impulse of an individual booster/stage, in secs, optional-->
+  |burntime   =  240 s<!--burn time, required-->
+  |fuel       =  [[RP-1]]/[[LOX]]
+}}}}
+
+The [[Convair]] '''SM-65B Atlas''', or '''Atlas B''', also designated '''X-12'''<ref name="EA">[https://web.archive.org/web/20160712143038/http://www.astronautix.com/a/atlasb.html Encyclopedia Astronautica – Atlas B]</ref> was a prototype of the [[SM-65 Atlas|Atlas]] missile. First flown on 19 July 1958, the Atlas B was the first version of the Atlas rocket to use the [[stage and a half]] design with an operational [[sustainer engine]] and jettisonable booster engine section. Unlike later Atlas models, the Atlas B used explosive bolts to jettison the booster section.
+
+Ten flights were made. Nine of these were [[sub-orbital]] test flights of the Atlas as an [[Intercontinental Ballistic Missile]], with five successful missions and four failures. The seventh flight, launched on 18 December 1958, was used to place the [[SCORE (satellite)|SCORE]] satellite into [[low Earth orbit]], the first orbital launch conducted by an Atlas rocket.
+
+== Test history ==
+The B series test program took a considerable amount of delays and frustration, not in the least because the Atlas B was far more complicated than the prototype Atlas A, in fact the first launch would feature all hardware systems found on an operational Atlas, including the sustainer engine, separable booster section, guidance computer, Azusa tracking system, detachable nose cone, and more. The first flight article missile, 3B, was originally planned for launch in May 1958, but the date was set back by endless hardware difficulties, both with the missile itself and the newly opened LC-11. In addition, Atlas 3B could not be cleared for flight until a successful firing run of Missile 2B was performed at the Sycamore Canyon test stand, which was also experiencing nonstop technical issues. The launch of [[Sputnik 3|a third Soviet satellite]] in April also put further pressure on program planners. Finally, on July 19, Missile 3B was launched. Engine start proceeded normally and the launcher release system functioned well. The Atlas performed well until T+19 seconds when the programmer attempted to initiate the pitch and roll maneuver. At this point, the missile began swerving from side to side uncontrollably and finally broke up at the forward end of the LOX tank at T+43 seconds, the lower portion from the fuel tank downward remaining intact until impact in the ocean. Even before the flight had terminated, real time telemetry readouts clearly indicated that the fault lay in the yaw gyro motor, which was not running. To prevent a recurrence of this, Convair developed the Spin Motor Rotation Detection system, a collection of sensors designed to ensure proper gyroscope operation and which would prevent the launch if the motors were not running at the proper speed. It was not fully phased into Atlas vehicles until 1961 however. Atlas 3B was considered "partially successful" because all other systems had functioned properly. The only other abnormality was an unusually high usage of helium pressure gas, possibly due to a leak. If the flight had not terminated prematurely, the helium supply might have become depleted. Tank pressures however remained within normal levels until missile destruction. A minor thrust section fire was evident from T+9 seconds, caused by placement of the lube oil vent line near the booster turbine exhaust, however this was believed to have no connection to the subsequent loss of the missile. One telemetry channel failed during the prelaunch countdown, as a consequence 13 telemetry measurements were inactive during the flight.<ref>"Flight Test Evaluation Report, Missile 3B." Convair, August 9, 1958</ref>
+[[File:Atlas-B ICBM.jpg|thumb|Atlas B ICBM (flight 4B), 2 August 1958]]
+On Missile 4B, the location of the lube oil vent lines was moved, and improved heat insulation added to the firewall and engine boots. It was successfully launched on August 2 from LC-13 on a {{convert|2500|mi|km|adj=on}} flight. All systems functioned well and booster section separation, which was tested for the first time, occurred on schedule. Two problems occurred on 4B. The first involved high vibration levels following BECO; this was corrected by a few modifications to the autopilot, as well as moving the rate gyros forward slightly to increase their responsiveness to missile bending. The other was a repeat of the high helium usage on 3B, due to a suspected fault in the LOX tank pressure regulator. At T+155 seconds, the LOX tank pressure surged to the point where it went out of instrumentation range. Total helium usage for booster phase was {{convert|14|lb|kg}} higher than normal, and {{convert|11|lb|kg}} higher than normal during sustainer phase.<ref>"Flight Test Evaluation Report, Missile 4B." Convair, August 23, 1958</ref>
+
+Missile 5B was launched from LC-11 on August 29 and reached an apogee of {{convert|550|mi|km}}. On 5B, pneumatic system problems occurred once again when LOX tank pressure increased abruptly, and the pneumatic system failed to cut off the flow of helium to the tank, which continued past SECO. Helium usage for the booster phase of flight was {{convert|17|lb|kg}} above normal and {{convert|2.7|lb|kg}} above normal for booster phase. During vernier solo phase, insufficient hydraulic pressure to the verniers was maintained, resulting in an unstable flight path, however the RV impacted close to the target point. In addition, the guidance system rate beacon experienced difficulties early in the flight, however discreet steering commands were issued properly. One telemetry channel failed at T+164 seconds.<ref>"Flight Test Evaluation Report, Missile 5B." Convair, September 22, 1958</ref>
+
+Missiles 6B, 12B, 10B, and 13B were built as special "hot rods", meaning they had lighter weight Atlas C equipment pods, no detachable RV, and reduced telemetry - the first two carried only one telemetry package instead of the standard three used on R&D Atlas missiles, and the latter two had none. These four vehicles were designed to demonstrate flying an Atlas missile to the maximum possible range.
+
+Missile 8B on September 14 continued the streak of pneumatic system difficulties when the LOX tank pressure regulator went full open for five seconds starting at T+210 seconds, resulting in a surge in tank pressure. The problem in this case was suspected to be caused by above-normal helium bottle temperatures. In addition, vernier hydraulic pressure failed again during vernier solo phase causing loss of gimbaling control over the verniers, although nose cone impact was close to the target point.<ref>"Flight Test Evaluation Report, Missile 10B." Convair, October 4, 1958</ref>
+
+Missile 6B broke the streak of successful flights on September 18 when it exploded 82 seconds after liftoff. The cause of the failure was traced to a seized turbopump, which resulted in abrupt termination of B-1 engine thrust at T+80 seconds. LOX regulator pressure fell off, resulting in gas generator flameout and complete shutdown of both booster engines. The missile pitched and broke up. It was suspected that flying debris from the turbopump ruptured the LOX regulator sense line. At liftoff, one of the launcher hold-down arms had also not retracted properly, which resulted in holes being torn in the B-1 thrust structure, however this was quickly ruled out as a cause of the failure.<ref>"Flight Test Evaluation Report, Missile 6B." Convair, October 8, 1958</ref>
+
+The turbopump failure was a persistent problem that had plagued Thor, Jupiter, and Atlas launches, all of which used a variant of the same Rocketdyne engine and which had an extremely marginal turbopump design. Two separate problems affected the pump. One of these was the tendency of the lubricant oil to foam at high altitude as air pressure decreased, resulting in loss of lubricant and pump seizure. The other was the tendency of the bearings to come loose from the centrifugal force caused by the pump's nearly 10,000&nbsp;rpm operating speed. The Army Ballistic Missile Division had replaced all of the turbopumps in their stock of Jupiter missiles and did not experience any turbopump failures after December 1957, but the Air Force resisted doing the same with Thor and Atlas missiles so as to not delay the test program. The result was that several pump-related failures occurred in the Thor and Atlas programs during 1958 and only after Atlas 6B did they finally give in and agree to replace the pumps. After the failure of Atlas 15A to a turbopump problem in April, the Air Force agreed to a fix for the oil foaming issue by changing the pressure in the gearbox and using a different viscosity of oil but rejected the idea of outright replacing the pumps with the newer model Rocketdyne had developed even though it would have only taken a month to replace the old pumps.<ref>Organization and Management of Missile Programs: Hearings Before a Subcommittee of the Committee on Government Operations House of Representatives Eighty Sixth Congress First Session February 4, 5, 6, March 2, 3, 5, 13, and 20, 1959 pp. 381</ref>
+
+Missile 9B, the first Atlas with upgraded turbopumps, was launched on November 18. Roll control was extremely poor for the first 44 seconds of launch, resulting in excessive movements of the booster engines and verniers to maintain missile stability. Excessive fuel consumption led to premature sustainer shutdown and so the missile did not achieve its planned range of {{convert|3150|mi|km}}, instead managing only {{convert|2300|mi|km}}. BECO occurred at T+131 seconds and SECO at T+227 seconds, while nose cone separation was not accomplished. The malfunction was due to the turbopumps, which were also C-series models, not being properly matched to the engines in the Atlas. Due to the need to test them, there had not been any time to perform this step. The roll control problem resulted in yet more autopilot modifications.<ref>"Flight Test Evaluation Report, Missile 9B." Convair, December 5, 1958</ref>
+
+On November 29, Missile 12B was successfully launched from LC-14 and made a {{convert|6325|mi|km|adj=on}} lob, the first full-range flight of an Atlas missile. This step was achieved a full six months earlier than originally anticipated by program plans.
+
+On the evening of December 18, Missile 10B performed the first use of an Atlas for a space launch when it orbited SCORE, a prototype communications satellite. This Atlas included several modifications for the flight, including 5-second vernier start tanks. The missile was also stripped down to save weight—the Azusa tracking system, telemetry packages, and all other hardware not absolutely essential to the flight were removed. In addition, it was equipped with MA-1 engines that had been tested and found to have above-average performance. The launch was conducted with stringent secrecy, in part because the Air Force were concerned about another embarrassing public launch failure like Vanguard TV-3 the year before. In the event that SCORE failed, they could simply claim that it was an ICBM test, and most of the launch crew also did not know 10B's true mission, as the missile was shipped to CCAS carrying a standard blunt Atlas RV and only the night before the launch was the satellite mounted on top of it. Orbital launches required a considerably different flight path than missiles, and during launch, the Range Safety Officer, who assumed it was a routine Atlas missile test, almost pressed the destruct button on noticing that the trajectory was "off", but he was quickly talked out of it. SCORE transmitted a tape-recorded Christmas greeting from President Eisenhower and operated for 13 days until the batteries ran down. The satellite, which remained attached to the spent Atlas, decayed from orbit on January 21, 1959. With a combined weight of {{convert|8660|lb|kg}}, it held the record for largest artificial object in space for a number of years. The lack of a telemetry system meant that limited data on the missile's performance was available, however all systems appeared to operate correctly throughout powered flight other than the autopilot. The roll program was executed properly, however the missile pitched up approximately 11° from the planned flight trajectory. A backup command from the guidance system at T+138 seconds corrected it, and the malfunction was believed to be due to a slight misalignment of the gyro canister.<ref>"Flight Test Evaluation Report, Missile 10B." Convair, January 8, 1959</ref>
+
+On January 16, 1959, Missile 13B, which was the backup booster for SCORE and carried the same modified hardware, was launched from LC-14 but lost thrust slightly under a minute into launch and fell into the Atlantic Ocean. The exact cause of the failure could not be determined because just like 10B, the missile was not carrying a telemetry package due to the intended mission of flying an Atlas to its maximum range, which required stripping the missile down to as light a weight as possible. Film and photographic data showed an apparently normal flight for the first minute of launch, after which 13B disappeared behind clouds. Tracking data showed that the missile was on course and there was no indication of any abnormalities until T+100 seconds when the engines began gimbaling in all three axes, resulting in erratic attitude rates and complete loss of control six seconds later. Propulsion system performance started decaying at T+109 seconds and the engines completely shut down at T+121 seconds. Nose cone telemetry showed an increase in pitch and yaw rates at that point and this condition existed until impact with the ocean about 170 miles downrange and final signal loss at T+281 seconds. The failure was believed to have been caused by exhaust gases being sucked into the thrust section and causing overheating.<ref>"Flight Test Evaluation Report, Missile 13B." Convair, February 6, 1959</ref>
+
+The Atlas B test program concluded with the successful flight of Missile 11B on February 4, which reached an apogee of {{convert|610|mi|km}}. Missile performance exhibited two small abnormalities - high vibration in the booster engine hydraulic pump for the first 17 seconds of flight and slightly high booster engine thrust, the latter of which was attributed to a malfunction of the ground support equipment on LC-11.<ref name="EA" />
+
+All Atlas B launches were conducted from [[Cape Canaveral Air Force Station]], at Launch Complexes [[Cape Canaveral Air Force Station Launch Complex 11|11]], [[Cape Canaveral Air Force Station Launch Complex 13|13]] and [[Cape Canaveral Air Force Station Launch Complex 14|14]].<ref name="EA" />
+{{Clear}}
+
+== Launch history ==
+{| class="wikitable sortable"
+|-
+!Flight No.
+! Date/Time  ([[GMT]])
+! Pad
+! Serial
+! [[Apogee]]
+! Outcome
+! Remarks
+
+|-
+|1
+| {{nowrap|19 July 1958}}, 17:36
+| {{nowrap|LC-11}}
+| 3B
+| {{convert|10|km|mi|abbr=on|sigfig=1|order=flip}}
+| {{Failure}}{{citation needed|date=February 2014}}
+| Flight control failure. Missile broke up T+43 seconds. Flight considered a "partial success" because the propulsion system functioned normally until vehicle breakup.
+
+|-
+|2
+| 2 August 1958, <br />22:16
+| LC-13
+| 4B
+| {{convert|900|km|mi|abbr=on|order=flip}}
+| {{Success}}
+|
+|-
+|3
+| 29 August 1958, <br />04:30
+| LC-11
+| 5B
+| {{convert|900|km|mi|abbr=on|order=flip}}
+| {{Success}}
+|
+|-
+|4
+| 14 September 1958, <br />05:24
+| LC-14
+| 8B
+| {{convert|900|km|mi|abbr=on|order=flip}}
+| {{Success}}
+|
+|-
+|5
+| 18 September 1958, <br />21:27
+| LC-13
+| 6B
+| {{convert|100|km|mi|abbr=on|order=flip}}
+| {{Failure}}
+| Turbopump failure followed by missile self-destruction at T+82 seconds.{{citation needed|date=February 2014}}
+|-
+|6
+| 18 November 1958, <br />04:00
+| LC-11
+| 9B
+| {{convert|800|km|mi|abbr=on|order=flip}}
+| {{Partial failure}}
+| Excessive fuel consumption by the sustainer engine led to premature cutoff. This vehicle was equipped with redesigned turbopumps following the failure of Missile 6B.{{citation needed|date=February 2014}}
+|-
+|7
+| 29 November 1958, <br />02:27
+| LC-14
+| 12B
+| {{convert|900|km|mi|abbr=on|order=flip}}
+| {{Success}}
+| First full-range test flight
+|-
+|8
+| 18 December 1958, <br />22:02
+| LC-11
+| 10B
+| N/A
+| {{Success}}
+| Placed [[Project SCORE|SCORE]] satellite into {{cvt|185|x|1484|km|mi|order=flip}} x 32.3° orbit. First use of an Atlas for a space launch. Vehicle 10B included several custom modifications for this flight.
+|-
+|9
+| 16 January 1959, <br />04:00
+| LC-14
+| 13B
+| {{convert|100|km|mi|abbr=on|order=flip}}
+| {{Failure}}
+| Loss of thrust at T+121 seconds due to suspected overheating in the thrust section (there was no telemetry system on this missile).
+|-
+|10
+| 4 February 1959, <br />08:01
+| LC-11
+| 11B
+| {{convert|900|km|mi|abbr=on|order=flip}}
+| {{Success}}{{citation needed|date=February 2014}}
+|
+|-
+|}
+<gallery>
+File:Atlas B launch.jpg|Flight 1 (Atlas 3B), 19 July 1958
+File:Atlas 4B.jpg|Flight 2 (Atlas 4B), 2 August 1958
+File:Atlas 6B.jpg|Flight 5 (Atlas 6B), 18 September 1958
+File:Atlas 9B.png|Flight 6 (Atlas 9B), November 1958
+File:Score atlas rocket.jpg|Flight 8 (Atlas 10B) with SCORE payload, 18 December 1958
+File:Convair XSM-65B launch.jpg|Atlas B lift-off
+File:Atlas b lift-off.jpg|Atlas B lift-off
+</gallery>
+
+==See also==
+* [[SM-65 Atlas]]
+
+==References==
+{{reflist}}
+
+{{Atlas rockets}}
+{{expendable launch systems}}
+{{US launch systems}}
+{{X-planes}}
+
+[[Category:Rockets and missiles]]
+[[Category:Atlas (rocket family)]]

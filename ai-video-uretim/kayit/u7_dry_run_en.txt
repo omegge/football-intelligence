@@ -1,0 +1,133 @@
+##### u7_tam_en
+{
+  "snippet": {
+    "title": "How Long Would It Take to Evacuate a City? We Did the Math for 10 Cities",
+    "description": "If everyone in a city had to leave by car, how long would it take? We took official car counts, counted every main road crossing the city boundary in OpenStreetMap, and used the traffic flow measured during real hurricane evacuations. Los Angeles and Paris: about half a day. London and Seoul: a day and a half. Mexico City: 5 days. Istanbul: about 9 days. Every number is labelled with how it was obtained.\n\nChapters\n0:00 Intro\n0:39 The rules\n1:13 It has happened before\n2:21 One lane\n3:08 Counting the doors\n3:53 Leaving home\n4:25 The queue\n5:06 Ten cities\n9:19 Side by side\n9:48 It's the door\n10:13 Cars per door\n10:48 All at once\n11:24 Opening more doors\n12:05 What this does not tell you\n12:59 How we checked\n\nHow to read the labels: MEASURED = official count or field study · CALCULATED = our point-queue (bottleneck) model, code public · FROM LITERATURE = published traffic measurements · ILLUSTRATION = visual only, no numerical claim.\n\nAssumptions & limits: best case only (no crashes, breakdowns or fuel stops; every exit lane full at 600 cars/h, contraflow 800 on motorways only). Time = when 90% of cars have crossed the administrative boundary; 90% of households leave within 12 h (our assumption). Crossing the city line is NOT the same as reaching safety; Paris and Los Angeles boundaries are tightly drawn. Only private cars are counted: trains, ferries, buses and walking were NOT calculated. Car counts use different definitions (cars, all vehicles, derived lower bounds) and are shown as ranges. Manhattan and Paris with its inner suburbs were not calculated (no car count found). No casualty estimates.\n\nSources: road network © OpenStreetMap contributors (ODbL), BBBike extracts of 6–7 Dec 2026. Flow: Dixit, Wolshon & Montz 2011, TRB Annual Meeting (OpenAlex W277532857); Borody et al. 2026, Transportation Research Interdisciplinary Perspectives 36:101861 (Jasper 2024). Cars: Transport for London (Travel in London 2024); DRIEAT Île-de-France; Amt für Statistik Berlin-Brandenburg; NYC DOT and NYS DMV (2023); Seoul Metropolitan Government (2024); TÜİK (Nov 2024, Apr 2026, as reported); Russian Interior Ministry via statbase.ru; INEGI (2023); Kanto District Transport Bureau / MLIT (31 Mar 2025); US Census ACS 2019–2023 (Los Angeles, derived lower bound). Wikipedia (accessed 2026-12-06): Hurricane Rita evacuation, Hurricane Rita, 1979 Mississauga train derailment, Transportation in New York City.\n\nProduction note: narration is synthetic (open-source Kokoro TTS); all visuals are computer-generated maps, charts and animation; music and sound effects were synthesised procedurally.",
+    "tags": [
+      "evacuation",
+      "city evacuation",
+      "traffic",
+      "istanbul",
+      "urban planning",
+      "what if",
+      "openstreetmap",
+      "data visualization",
+      "science explained",
+      "megacities",
+      "computed science"
+    ],
+    "categoryId": "28",
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+  },
+  "status": {
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  }
+}
+file: ai-video-uretim/out/u7_tam_en/u7_tam_en_gercekci.mp4 (147.0 MB)   thumbnail: ai-video-uretim/out/u7_tam_paket/kucuk_resim_en.png
+Dry run: nothing uploaded.
+##### u7_short_en_kanca
+{
+  "snippet": {
+    "title": "Evacuating Istanbul: 9 days #shorts",
+    "description": "If everyone in Istanbul had to leave by car: about 4 million cars, only 27 main-road lanes heading out of the province. Even with nothing going wrong, it would take about 9 days for 9 in 10 cars to cross the provincial border.\n\nFull video on this channel: How Long Would It Take to Evacuate a City?\n\nSources: road network © OpenStreetMap contributors (ODbL), BBBike extracts of 6–7 Dec 2026; flow rate 600 cars per lane per hour from Dixit, Wolshon & Montz 2011 (TRB); Istanbul cars: TÜİK (Nov 2024, Apr 2026, as reported). Best case only: no crashes, breakdowns or fuel stops; private cars only. Narration is synthetic (open-source Kokoro TTS); visuals are computer-generated.\n\n#shorts",
+    "tags": [
+      "evacuation",
+      "city evacuation",
+      "traffic",
+      "shorts",
+      "istanbul",
+      "computed science"
+    ],
+    "categoryId": "28",
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+  },
+  "status": {
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  }
+}
+file: ai-video-uretim/out/u7_tam_paket/short_en_kanca.mp4 (2.6 MB)   thumbnail: -
+Dry run: nothing uploaded.
+##### u7_short_en_kuyruk
+{
+  "snippet": {
+    "title": "A 3.8 million car queue #shorts",
+    "description": "Istanbul, higher car count: 27 lanes at 600 cars an hour is 16,200 cars an hour across the border. After 12 hours, 3.7 million cars have left home but only about 190,000 have crossed. The queue peaks after about 18 hours at 3.8 million cars, then shrinks for more than a week.\n\nFull video on this channel: How Long Would It Take to Evacuate a City?\n\nSources: road network © OpenStreetMap contributors (ODbL), BBBike extracts of 6–7 Dec 2026; flow rate 600 cars per lane per hour from Dixit, Wolshon & Montz 2011 (TRB); Istanbul cars: TÜİK (Nov 2024, Apr 2026, as reported). Best case only: no crashes, breakdowns or fuel stops; private cars only. Narration is synthetic (open-source Kokoro TTS); visuals are computer-generated.\n\n#shorts",
+    "tags": [
+      "evacuation",
+      "city evacuation",
+      "traffic",
+      "shorts",
+      "istanbul",
+      "traffic jam",
+      "computed science"
+    ],
+    "categoryId": "28",
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+  },
+  "status": {
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  }
+}
+file: ai-video-uretim/out/u7_tam_paket/short_en_kuyruk.mp4 (1.6 MB)   thumbnail: -
+Dry run: nothing uploaded.
+##### u7_short_en_darbogaz
+{
+  "snippet": {
+    "title": "London vs Istanbul: count the exits #shorts",
+    "description": "Istanbul has more cars than London, but less than a quarter of London's exit lanes: 27 against 116 on the main roads. How long an evacuation takes depends far less on population than on how many doors a city has.\n\nFull video on this channel: How Long Would It Take to Evacuate a City?\n\nSources: road network © OpenStreetMap contributors (ODbL), BBBike extracts of 6–7 Dec 2026; flow rate 600 cars per lane per hour from Dixit, Wolshon & Montz 2011 (TRB); Istanbul cars: TÜİK (Nov 2024, Apr 2026, as reported). Best case only: no crashes, breakdowns or fuel stops; private cars only. Narration is synthetic (open-source Kokoro TTS); visuals are computer-generated.\n\n#shorts",
+    "tags": [
+      "evacuation",
+      "city evacuation",
+      "traffic",
+      "shorts",
+      "london",
+      "istanbul",
+      "computed science"
+    ],
+    "categoryId": "28",
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+  },
+  "status": {
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  }
+}
+file: ai-video-uretim/out/u7_tam_paket/short_en_darbogaz.mp4 (2.2 MB)   thumbnail: -
+Dry run: nothing uploaded.
+##### u7_short_en_sinir
+{
+  "snippet": {
+    "title": "The bridge our code forgot #shorts",
+    "description": "To count the lanes leading out of a city, our program drops roads that touch the border and come straight back in. Our first rule was too strict: on Manhattan it threw away the George Washington Bridge. We checked against the full list of bridges and tunnels, fixed the rule, and Manhattan went from 33 outbound lanes to 54.\n\nFull video on this channel: How Long Would It Take to Evacuate a City?\n\nSources: road network © OpenStreetMap contributors (ODbL), BBBike extracts of 6–7 Dec 2026; flow rate 600 cars per lane per hour from Dixit, Wolshon & Montz 2011 (TRB); Best case only: no crashes, breakdowns or fuel stops; private cars only. Narration is synthetic (open-source Kokoro TTS); visuals are computer-generated.\n\n#shorts",
+    "tags": [
+      "evacuation",
+      "city evacuation",
+      "traffic",
+      "shorts",
+      "manhattan",
+      "openstreetmap",
+      "computed science"
+    ],
+    "categoryId": "28",
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+  },
+  "status": {
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  }
+}
+file: ai-video-uretim/out/u7_tam_paket/short_en_sinir.mp4 (2.0 MB)   thumbnail: -
+Dry run: nothing uploaded.

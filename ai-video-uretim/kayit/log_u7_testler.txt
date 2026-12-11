@@ -1,0 +1,30 @@
+GEÇTİ anlık kalkış N/C  [9.0,10.0]
+GEÇTİ kapasite sınırsız → t90 = kalkış t90  [6.000]
+GEÇTİ dar boğaz baskın → ≈ N/C  [99.90]
+GEÇTİ kapasite ↑ → süre ↓  [[40.07, 20.18, 10.4]]
+GEÇTİ alt sınır max(N/C, kalkış)  [15.47 ≥ 15.00]
+GEÇTİ t90 ≤ t_son  [15.67 ≤ 17.33]
+londra {"en_iyi_ani": {"serit": 116, "kapasite_arac_sa": 69600.0, "t90_sa": [33.6, 33.6], "t_son_sa": [37.4, 37.4]}, "planli_12sa": {"serit": 116, "kapasite_arac_sa": 69600.0, "t90_sa": [34.0, 34.0], "t_son_sa": [37.8, 37.8]}, "ters_yon": {"serit": 149, "kapasite_arac_sa": 102600.0, "t90_sa": [23.4, 23.4], "t_son_sa": [25.9, 25.9]}, "tum_yollar": {"serit": 187, "kapasite_arac_sa": 112200.0, "t90_sa": [21.6, 21.6], "t_son_sa": [23.9, 23.9]}}
+paris {"en_iyi_ani": {"serit": 80, "kapasite_arac_sa": 48000.0, "t90_sa": [10.3, 11.2], "t_son_sa": [11.5, 12.5]}, "planli_12sa": {"serit": 80, "kapasite_arac_sa": 48000.0, "t90_sa": [12.0, 12.6], "t_son_sa": [20.8, 20.8]}, "ters_yon": {"serit": 100, "kapasite_arac_sa": 68000.0, "t90_sa": [12.0, 12.0], "t_son_sa": [20.8, 20.8]}, "tum_yollar": {"serit": 147, "kapasite_arac_sa": 88200.0, "t90_sa": [12.0, 12.0], "t_son_sa": [20.8, 20.8]}}
+paris_ic_halka {"durum": "veri yok"}
+berlin {"en_iyi_ani": {"serit": 39, "kapasite_arac_sa": 23400.0, "t90_sa": [47.3, 47.3], "t_son_sa": [52.6, 52.6]}, "planli_12sa": {"serit": 39, "kapasite_arac_sa": 23400.0, "t90_sa": [47.6, 47.6], "t_son_sa": [52.8, 52.8]}, "ters_yon": {"serit": 58, "kapasite_arac_sa": 42400.0, "t90_sa": [26.7, 26.7], "t_son_sa": [29.5, 29.5]}, "tum_yollar": {"serit": 96, "kapasite_arac_sa": 57600.0, "t90_sa": [20.0, 20.0], "t_son_sa": [22.1, 22.1]}}
+newyork {"en_iyi_ani": {"serit": 69, "kapasite_arac_sa": 41400.0, "t90_sa": [41.3, 48.7], "t_son_sa": [45.9, 54.1]}, "planli_12sa": {"serit": 69, "kapasite_arac_sa": 41400.0, "t90_sa": [41.6, 49.0], "t_son_sa": [46.2, 54.4]}, "ters_yon": {"serit": 110, "kapasite_arac_sa": 82400.0, "t90_sa": [21.4, 25.1], "t_son_sa": [23.7, 27.8]}, "tum_yollar": {"serit": 107, "kapasite_arac_sa": 64200.0, "t90_sa": [27.2, 31.9], "t_son_sa": [30.1, 35.3]}}
+manhattan {"durum": "veri yok"}
+seul {"en_iyi_ani": {"serit": 143, "kapasite_arac_sa": 85800.0, "t90_sa": [33.3, 33.3], "t_son_sa": [37.0, 37.0]}, "planli_12sa": {"serit": 143, "kapasite_arac_sa": 85800.0, "t90_sa": [33.8, 33.8], "t_son_sa": [37.4, 37.4]}, "ters_yon": {"serit": 191, "kapasite_arac_sa": 133800.0, "t90_sa": [22.1, 22.1], "t_son_sa": [24.4, 24.4]}, "tum_yollar": {"serit": 208, "kapasite_arac_sa": 124800.0, "t90_sa": [23.5, 23.5], "t_son_sa": [26.1, 26.1]}}
+istanbul {"en_iyi_ani": {"serit": 27, "kapasite_arac_sa": 16200.0, "t90_sa": [210.7, 229.2], "t_son_sa": [234.1, 254.6]}, "planli_12sa": {"serit": 27, "kapasite_arac_sa": 16200.0, "t90_sa": [210.8, 229.2], "t_son_sa": [234.0, 254.4]}, "ters_yon": {"serit": 37, "kapasite_arac_sa": 26200.0, "t90_sa": [130.4, 141.8], "t_son_sa": [144.8, 157.4]}, "tum_yollar": {"serit": 61, "kapasite_arac_sa": 36600.0, "t90_sa": [93.4, 101.6], "t_son_sa": [103.7, 112.7]}}
+moskova {"en_iyi_ani": {"serit": 113, "kapasite_arac_sa": 67800.0, "t90_sa": [52.3, 55.6], "t_son_sa": [58.1, 61.8]}, "planli_12sa": {"serit": 113, "kapasite_arac_sa": 67800.0, "t90_sa": [52.6, 55.9], "t_son_sa": [58.3, 62.0]}, "ters_yon": {"serit": 124, "kapasite_arac_sa": 78800.0, "t90_sa": [45.3, 48.2], "t_son_sa": [50.3, 53.4]}, "tum_yollar": {"serit": 295, "kapasite_arac_sa": 177000.0, "t90_sa": [20.8, 22.0], "t_son_sa": [23.0, 24.3]}}
+mexico {"en_iyi_ani": {"serit": 81, "kapasite_arac_sa": 48600.0, "t90_sa": [119.8, 119.8], "t_son_sa": [133.2, 133.2]}, "planli_12sa": {"serit": 81, "kapasite_arac_sa": 48600.0, "t90_sa": [120.0, 120.0], "t_son_sa": [133.2, 133.2]}, "ters_yon": {"serit": 112, "kapasite_arac_sa": 79600.0, "t90_sa": [73.4, 73.4], "t_son_sa": [81.4, 81.4]}, "tum_yollar": {"serit": 263, "kapasite_arac_sa": 157800.0, "t90_sa": [37.3, 37.3], "t_son_sa": [41.4, 41.4]}}
+tokyo {"en_iyi_ani": {"serit": 96, "kapasite_arac_sa": 57600.0, "t90_sa": [24.9, 24.9], "t_son_sa": [27.6, 27.6]}, "planli_12sa": {"serit": 96, "kapasite_arac_sa": 57600.0, "t90_sa": [25.4, 25.4], "t_son_sa": [28.2, 28.2]}, "ters_yon": {"serit": 132, "kapasite_arac_sa": 93600.0, "t90_sa": [16.2, 16.2], "t_son_sa": [20.8, 20.8]}, "tum_yollar": {"serit": 175, "kapasite_arac_sa": 105000.0, "t90_sa": [14.7, 14.7], "t_son_sa": [20.8, 20.8]}}
+la {"en_iyi_ani": {"serit": 278, "kapasite_arac_sa": 166800.0, "t90_sa": [6.0, 6.0], "t_son_sa": [6.7, 6.7]}, "planli_12sa": {"serit": 278, "kapasite_arac_sa": 166800.0, "t90_sa": [12.0, 12.0], "t_son_sa": [20.8, 20.8]}, "ters_yon": {"serit": 361, "kapasite_arac_sa": 249800.0, "t90_sa": [12.0, 12.0], "t_son_sa": [20.8, 20.8]}, "tum_yollar": {"serit": 676, "kapasite_arac_sa": 405600.0, "t90_sa": [12.0, 12.0], "t_son_sa": [20.8, 20.8]}}
+la        araç [1113889, 1113889] şerit 278 t90 [12.0, 12.0] sa = [0.5, 0.5] gün
+paris     araç [550000, 600000] şerit  80 t90 [12.0, 12.6] sa = [0.5, 0.5] gün
+tokyo     araç [1590556, 1590556] şerit  96 t90 [25.4, 25.4] sa = [1.1, 1.1] gün
+seul      araç [3176933, 3176933] şerit 143 t90 [33.8, 33.8] sa = [1.4, 1.4] gün
+londra    araç [2600000, 2600000] şerit 116 t90 [34.0, 34.0] sa = [1.4, 1.4] gün
+berlin    araç [1230000, 1230000] şerit  39 t90 [47.6, 47.6] sa = [2.0, 2.0] gün
+newyork   araç [1900000, 2240000] şerit  69 t90 [41.6, 49.0] sa = [1.7, 2.0] gün
+moskova   araç [3940000, 4191065] şerit 113 t90 [52.6, 55.9] sa = [2.2, 2.3] gün
+mexico    araç [6471738, 6471738] şerit  81 t90 [120.0, 120.0] sa = [5.0, 5.0] gün
+istanbul  araç [3793152, 4125000] şerit  27 t90 [210.8, 229.2] sa = [8.8, 9.5] gün
+en 26 bölüm 1885 sözcük
+tr 26 bölüm 1551 sözcük

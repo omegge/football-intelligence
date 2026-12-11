@@ -1,0 +1,74 @@
+{
+ "kimlik": "u4_tam_tr",
+ "duvar_sn": 216.7,
+ "hedefler": [
+  {
+   "bolum": "kaynak",
+   "i": 4,
+   "ref": "Radyoaktif kısım için tahminler on beş ile kırk bir terawatt arasında.",
+   "metin": "Radyoaktif kısım için tahminler on beş ile kırk bir terawatt arasında.",
+   "dosya": "out/u4_tam_tr/kaynak_04.wav",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "duyulan": "Radyoaktif kısım için tahminler 15 ile 41 Tervat arasında.",
+     "puan": 0.14285714285714285,
+     "cer": 0.2542
+    },
+    {
+     "tohum": 5,
+     "duyulan": "Radyoaktif kısım için tahminler 15 ile 41 teravat arasında.",
+     "puan": 0.14285714285714285,
+     "cer": 0.2373
+    },
+    {
+     "tohum": 6,
+     "duyulan": "Radyoaktif kısım için tahminler 15 ile 41 teravat arasında.",
+     "puan": 0.14285714285714285,
+     "cer": 0.2373
+    },
+    {
+     "tohum": 7,
+     "duyulan": "Radyoaktif kısım için tahminler 15 ile 41 teravat arasında.",
+     "puan": 0.14285714285714285,
+     "cer": 0.2373
+    }
+   ],
+   "secilen": 5
+  },
+  {
+   "bolum": "yolculuk",
+   "i": 7,
+   "ref": "Ve Plüton'un ortalama uzaklığını altı virgül üç yıl sonra.",
+   "metin": "Ve Plüton'un ortalama uzaklığını altı virgül üç yıl sonra.",
+   "dosya": "out/u4_tam_tr/yolculuk_07.wav",
+   "adaylar": [
+    {
+     "tohum": 4,
+     "duyulan": "ve Pluto 'nun ortalama uzaklığını 6 ,3 yıl sonra.",
+     "puan": 0.3333333333333333,
+     "cer": 0.2708
+    },
+    {
+     "tohum": 5,
+     "duyulan": "ve Pluton 'un ortalama uzaklığını 6 ,3 yıl sonra.",
+     "puan": 0.3333333333333333,
+     "cer": 0.2708
+    },
+    {
+     "tohum": 6,
+     "duyulan": "ve Plüton 'un ortalama uzaklığını 6 ,3 yıl sonra.",
+     "puan": 0.3333333333333333,
+     "cer": 0.25
+    },
+    {
+     "tohum": 7,
+     "duyulan": "ve Pluto 'nun ortalama uzaklığını 6 ,3 yıl sonra.",
+     "puan": 0.3333333333333333,
+     "cer": 0.2708
+    }
+   ],
+   "secilen": 6
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{{Short description|Chinese solid-propellant space launch vehicle}}
+{{Infobox rocket
+<!----Image (optional)---->
+|image   =  Image:Jielong-3_Carrier_Rocket_Maidan_Flight_(cropped).png
+|image_size  =  
+|caption =  Maiden launch of Jielong-3
+<!----Core parameters (required)---->
+|name           =  Jielong 3
+|function       =  Small orbital launch vehicle
+|manufacturer   =  [[China Academy of Launch Vehicle Technology|CALT]]
+|country-origin =  China
+<!----Costs (optional)---->
+|pcost    =  <!--project cost, optional-->
+|cpl      =  <!--cost per launch, optional-->
+|alt-cpl  =  <!--cost in alternative currency, optional-->
+<!----Dimensions (required)---->
+|height       =  {{convert|31|m|ft|abbr=on}}
+|diameter     =  {{convert|2.64|m|ft|abbr=on}}
+|width        =  <!--width if not axisymmetric, use {{convert|WIDTH|m|abbr=on}}, optional-->
+|mass         =  {{convert|145000|kg|lb|abbr=on}}
+|stages       =  4
+<!----Payloads (optional)---->
+|capacities =  <!--insert one of the following templates for each payload:-->
+ {{Infobox rocket/payload
+  |location =  [[Low earth orbit|LEO]] 
+  |kilos    =  {{convert|1600|kg|lb|abbr=on}}
+ }}
+  {{Infobox rocket/payload
+  |location =  [[Sun-synchronous orbit|SSO]] 500 km
+  |kilos    =  {{convert|1500|kg|lb|abbr=on}}
+  }}
+<!----Associated rockets (optional)---->
+|family      =  
+|derivatives =  <!--derived rockets, optional-->
+|comparable  =  [[Jielong 1]], [[Minotaur I]]<br />[[Pegasus (rocket)|Pegasus]]<br />[[Start-1]]<br />[[Electron (rocket)|Electron]]
+<!----Launch history (required)---->
+|status   =  Active
+|sites    =  Special converted barge, [[Yellow Sea]]
+|launches =  12
+|success  =  12
+|fail     =  
+|partial  =  
+|other_outcome =  
+|first    =  9 December 2022
+|last     =  5 August 2026
+|only     =  <!--launch date if only one was launched, optional-->
+|payloads =  <!--associated payloads, optional-->
+<!--Stages/boosters (optional) -->
+|stagedata    =  <!--insert one of the following templates for each stage:-->
+}}
+
+'''Jielong 3''' ({{zh|c=捷龙三号运载火箭}}, meaning "agile dragon", also known as '''Smart Dragon 3''', '''SD-3'''), is a solid fueled orbital launch vehicle developed by [[China Academy of Launch Vehicle Technology]]'s subsidiary [[China Rocket]] to launch up to 1600 kg to the [[Low Earth orbit|Low earth orbit]] (LEO) and 1500 kg to a 500 km altitude [[Sun-synchronous orbit]] (SSO).<ref>{{Cite web |last=Atlas |first=Flight |title=Smart Dragon 3 - Smart Dragon Rocket Family |url=https://www.flightatlas.org/rockets/smart-dragon/smart-dragon-3 |access-date=2026-10-20 |website=Flight Atlas |language=en}}</ref> The rocket is 31 meters tall, 2.65 meters in diameter and weighs 145 metric tons. It is a solid fuel, 4 stage orbital rocket.<ref name="Gunter">{{Cite web|url=https://space.skyrocket.de/doc_lau/jielong-3.htm|title=Jielong-3 (Smart Dragon-3, SD 3)|website=Gunter's Space Page}}</ref> The fairing diameter is 3.35 m. It uses the same rocket motors as the [[Kinetica 1]] rocket.
+
+The maiden flight of Jielong 3 on 9 December 2022, 06:35 UTC was successful. It delivered fourteen small satellites into polar orbit. The satellites were [[Jilin-1]] Gaofen-03D-44-50 and Pingtai-01A01, HEAD 2H, Jinzijing Qilu-1 05 and 06, Tianqi 07, Huoju 1 (Torch 1) and CAS 5A. The launch took place from a floating platform off [[Yantai]], [[Shandong]].
+
+The carrying capacity of the Jielong 3 launcher initially stood at 1,560 kilograms to 500 kilometres SSO orbits, but this has since increased to 1,600 kilograms by the rocket's fifth launch on 13 January, 2025. Also in January 2025, Gao Lijun from the China Aerospace Science and Technology Corporation (CASC) stated that further improvements will be made to the rocket in order to enable it eventually to carry up to two metric tons to 500 km SSO orbits.<ref name="sn-2025-01-13" />
+
+== Launch statistics summary ==
+=== Launch outcomes ===
+{{#invoke:Chart | bar chart
+| height = 300
+| width = 700
+| stack = 1
+<!-- years 2022  23  24  25  26  27  28         -->
+| group 1 =  0:  0:   0:  0:  0:  0:  0    <!-- Failure -->
+| group 2 =  0:  0:   0:  0:  0:  0:  0    <!-- Partial fail -->
+| group 3 =  1:  1:   2:  4:  4:  0:  0    <!-- Success -->
+| group 4 =  0:  0:   0:  0:  0:  0:  0    <!-- Planned -->
+
+| colors = FireBrick : Orange : ForestGreen : LightBlue
+| group names = Failure : Partial failure : Success : Planned
+| units suffix = _launches
+| x legends = 2022:23:24:2025:26:27:28
+}}
+
+==List of launches==
+{| class="wikitable"
+! Serial number
+! Flight number
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Outcome
+
+|-
+!1
+|Y1
+|9 December 2022<br />06:35<ref>{{cite web |last=Jones |first=Andrew |url=https://spacenews.com/china-launches-14-satellites-with-new-solid-rocket-from-mobile-sea-platform/ |title=China launches 14 satellites with new solid rocket from mobile sea platform |work=[[SpaceNews]] |date=9 December 2022 |access-date=9 December 2022}}</ref>
+|Special converted barge (Tai Rui)<br />[[East China Sea]]<br />(37.3°N, 123.7°E) 
+|[[Jilin-1]] Gaofen-03D-44-50<br>Jilin-1 Pingtai-01A01<br>HEAD 2H<br>Jinzijing Qilu-1 05, 06<br>Tianqi 07<br>Huoju 1<br>CAS 5A
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}<ref>{{cite web |url=https://mp.weixin.qq.com/s/p7XNSpnmXGSHqf2ycealuQ |title=丰台少年二号暨少年梦想二号"卫星系列报道——星箭电气对接试验 |trans-title="Fengtai Junior No.2 and Junior Dream No.2" Satellite Series Report - Satellite-Rocket Electric Separation Test |work=East Highland Youth Science and Technology Museum |language=zh |date=17 October 2022 |access-date=24 October 2022 |via=[[Weixin QQ]]}}</ref><ref>{{cite web |last=Gao |first=Huantao |url=https://mp.weixin.qq.com/s/h4_Z5mI07Tr9k-xA41a7KA |title=逐梦深空，我国商业航天首颗生物卫星即将发射 |trans-title=Chasing the dream of deep space, my country's first commercial space satellite is about to launch |work=Rocket Pi |language=zh |date=31 October 2022 |access-date=31 October 2022 |via=[[Weixin QQ]]}}</ref>
+|-
+
+!2
+|Y2
+|5 December 2023<br />19:24<ref>{{cite web |url=https://english.news.cn/20231206/f4c575ce15c04a47ad602dca0fece9aa/c.html |title=Chinese rocket Smart Dragon-3 launches test satellite |date=6 December 2023 |access-date=6 December 2023 |work=Xinhua}}</ref>
+|Special converted barge (Bo Run Jiu Zhou)<br />[[South China Sea]]<br />(21.2°N, 112.1°E)
+|[[Guowang|Hulianwang Jishu Shiyan 3A]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+!3
+|Y3
+|3 February 2024<br />03:06<ref>{{cite web |url=https://www.reuters.com/technology/space/china-launches-powerful-jielong-3-rocket-paves-way-more-commercial-missions-2024-02-03/ |title=China launches powerful Jielong-3 rocket, paves way for more commercial missions |date=3 February 2024 |access-date=3 February 2024 |work=Reuters}}</ref>
+|Special converted barge (Bo Run Jiu Zhou)<br />[[South China Sea]]<br />(21.2°N, 112.1°E)
+|Dongfang Huiyan-GF01<br>DRO-L<br>NEXSAT-1<br>WeiHai-1-01/02<br>XingShiDai-18/19/20<br>Zhixing-2A
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+!4
+|Y4
+|24 September 2024<br />02:31<ref name="chrk-20230609">{{cite web |url=https://mp.weixin.qq.com/s/5gjgCWcF-nXDW-p7h_Yh1A |title=首飞后再亮相，捷龙三号下半年"动作"曝光 |trans-title=After the maiden flight, the "activity" of Jielong 3 will resume in the second half of the year |language=zh |date=9 June 2023 |access-date=9 June 2023 |work=China Rocket}}</ref>
+|Special converted barge (Dong Fang Hang Tian Gang)<br />[[Yellow Sea]]<br />(36.4°N, 121.1°E)
+|Tianyi-41<br>Luojia 4-01<br>Fudan-1<br>Tianyan-15<br>Jitianxing A-01<br>Xingshidai-15/21/22
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+!5
+|Y5
+|13 January 2025<br />03:00<ref name="sn-2025-01-13" />
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Rizhao]], Yellow Sea
+|CentiSpace-1 × 10
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+!6
+|Y6
+|8 August 2025<br />16:31<ref name="chrk-20230609"/>
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Rizhao]], Yellow Sea
+|GeeSat × 11
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+!7
+|Y7
+|8 September 2025<br/>19:48<ref name="chrk-20230609"/>
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Rizhao]], Yellow Sea
+|GeeSat × 11
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+!8
+|Y8
+|24 September 2025<br />07:56<ref name="chrk-20230609"/>
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Rizhao]], Yellow Sea
+|GeeSat × 12
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+!9
+|Y9
+|12 February 2026<br />06:37
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Haiyang]] Port
+|PRSC-EO2 & 6 satellites
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|-
+
+!10
+|Y10
+|22 March 2026<br />15:49
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Haiyang]] Port
+|CentiSpace-1 × 10
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+!11
+|Y11
+|11 April 2026<br />11:32
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Haiyang]] Port
+|SatNet test satellite
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+
+!12
+|Y12
+|5 August 2026<br />02:38
+|Special converted barge (Dong Fang Hang Tian Gang)<br/>Offshore waters of [[Haiyang]] Port
+|OSE HS-01 & 02
+|[[Sun-synchronous orbit|SSO]]
+|{{Success}}
+|}
+
+==References==
+{{reflist|30em|refs=
+<ref name="sn-2025-01-13">{{cite web 
+| url=https://spacenews.com/chinese-sea-launch-sends-10-navigation-enhancement-satellites-into-orbit/
+| title=Chinese sea launch sends 10 navigation enhancement satellites into orbit
+| last=Jones
+| first=Andrew
+| work=[[SpaceNews]]
+| date=13 January 2025
+| access-date=13 January 2025}}
+</ref>
+}}
+
+{{Chinese launch systems}}
+{{Expendable launch systems}}
+
+[[Category:Vehicles introduced in 2022]]
+[[Category:2022 establishments in China]]
+[[Category:2022 in spaceflight]]
+[[Category:Space launch vehicles of China]]
+
+{{space-stub}}

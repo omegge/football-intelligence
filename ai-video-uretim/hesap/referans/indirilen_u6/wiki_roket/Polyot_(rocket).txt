@@ -1,0 +1,97 @@
+{{Short description|Soviet rocket}}
+{{distinguish|Polyus (spacecraft)}}
+{{More citations needed|date=December 2009}}
+{{Infobox rocket
+|name = Polyot (11A59)
+|image = Polyot-11A59.svg
+|upright = 0.4
+|caption = Polyot rocket
+|function = [[Small-lift launch vehicle]]
+|manufacturer = [[OKB-1]]
+|country-origin = [[Soviet Union]]
+|cpl-year =
+|cpl =
+|height = {{cvt|30|m}}
+|diameter = {{cvt|2.99|m}}
+|mass = {{cvt|277000|kg}}
+|stages = 1
+|capacities = 
+  {{Infobox rocket/payload
+  |location    = [[Low Earth orbit|LEO]]
+  |altitude    = {{cvt|300|km}}
+  |inclination = 59°
+  |mass        = {{cvt|1400|kg}}
+  }}
+|family      =  [[R-7 (rocket family)|R-7]]
+|status = Retired
+|sites = [[Baikonur Cosmodrome|Baikonur]], [[Baikonur Cosmodrome Site 31|Site 31/6]]
+|first=1 November 1963
+|last=12 April 1964
+|launches =2
+|success =2
+|stagedata    = 
+  {{Infobox rocket/stage
+  | type          = booster
+  | diff          = First stage
+  | name          = Block B, V, G & D{{efn|This is a transliteration of the second through fifth letters of the Cyrillic alphabet (Б, В, Г, Д). A [[sense-for-sense translation]] would correspond to the second through fifth letters of the Latin alphabet, 'Block B, C, D & E'.}}
+  | number        = 4
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-107]]-8D74K
+  | thrust        = {{cvt|995.3|kN}}
+  | total         = {{cvt|{{#expr:995.3*4}}|kN}}
+  | SI            = {{cvt|257|isp}}
+  | burntime      = 119 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}{{Infobox rocket/stage
+  | stageno       = Second
+  | type          = stage
+  | diff          = core
+  | name          = Block A
+  | engines       = 1{{nnbsp}}×{{nnbsp}}[[RD-108]]
+  | thrust        = {{cvt|294|kN}}
+  | SI            = {{cvt|330|isp}}
+  | burntime      = 240 seconds
+  | fuel          = [[LOX]]{{nnbsp}}/{{nnbsp}}[[RP-1]]
+  }}
+}}
+
+The '''Polyot''' ({{langx|ru|Полёт||flight}}, [[GRAU index]]: '''11A59''') was an interim [[orbit]]al [[carrier rocket]], built to test [[Anti-satellite weapon|ASAT]] spacecraft. It was required as a stopgap after the cancellation of the [[UR-200]] programme, but before the [[Tsyklon]] could enter service. Only two were ever launched, the first on 1 November 1963, and the last on 12 April 1964. Both of these flights were successful.
+
+The rocket consisted of a core stage, and four boosters, which were taken from a [[Voskhod (rocket)|Voskhod 11A57]] rocket. It was capable of delivering a {{Convert|1400|kg}} payload into a {{Convert|300|km}} by 59° [[Low Earth orbit]].
+
+It is a member of the [[R-7 (rocket family)|R-7 family]], and the final two-stage R-7 rocket used.
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{Reflist}}
+
+==See also==
+
+===Comparable rockets===
+*[[Tsyklon]]
+*[[UR-200]]
+
+===Related developments===
+*[[R-7 Semyorka]]
+*[[Vostok (rocket)|Vostok rocket]]
+*[[Voskhod (rocket)|Voskhod rocket]]
+*[[Molniya (rocket)|Molniya rocket]]
+*[[Soyuz (rocket)|Soyuz rocket]]
+
+===Associated spacecraft===
+*[[Anti-satellite weapon|ASAT]]
+
+==External links==
+* [https://web.archive.org/web/20101129191458/http://astronautix.com/lvs/spu11a59.htm Encyclopedia Astronautica entry]
+
+{{Russian launch vehicles}}
+{{Expendable launch systems}}
+{{R-7 rockets}}
+
+[[Category:Space launch vehicles of the Soviet Union]]
+[[Category:R-7 (rocket family)]]
+[[Category:Vehicles introduced in 1963]]
+
+
+{{Rocket-stub}}

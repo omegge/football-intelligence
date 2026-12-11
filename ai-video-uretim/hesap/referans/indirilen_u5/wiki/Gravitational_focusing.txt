@@ -1,0 +1,53 @@
+{{Short description|Effect of gravity}}
+The concept of '''gravitational focusing''' describes how the gravitational attraction between two objects increases the probability that they will collide. Without gravitational force, the likelihood of a collision would depend on the cross-sectional area of the two objects. However, the presence of gravity can cause objects that would have otherwise missed each other to be drawn together, effectively increasing the size of their cross-sectional area.<ref name=":0">{{Citation |last=Barnes |first=Rory |title=Gravitational Focusing |date=2011 |encyclopedia=Encyclopedia of Astrobiology |page=692 |editor-last=Gargaud |editor-first=Muriel |place=Berlin, Heidelberg |publisher=Springer |language=en |doi=10.1007/978-3-642-11274-4_670 |isbn=978-3-642-11274-4 |editor2-last=Amils |editor2-first=Ricardo |editor3-last=Quintanilla |editor3-first=José Cernicharo |editor4-last=Cleaves |editor4-first=Henderson James (Jim)}}</ref>
+
+Assuming two bodies having spherical symmetry, a collision will occur if the minimum separation between the two centres is less than the sum of the two radii. Because of the conservation of angular momentum, we have the following relationship between the relative speed when the separation equals this sum, <math>v_{\text{max}}</math> and the relative speed when the objects are very far apart <math>v_{\text{rel}}</math>:
+
+:<math>v_{\text{max}}(r_1+r_2)=v_{\text{rel}}\Delta</math>
+
+where <math>\Delta</math> is the minimum separation that would occur if the two bodies were not attracted one to the other. This means that a collision will occur not only when <math>\Delta<r_1+r_2,</math> but when
+
+:<math>\Delta<(r_1+r_2)v_{\text{max}}/v_{\text{rel}}</math>
+
+and the cross-sectional area is increased by the square of the ratio, so the probability of collision is increased by a factor of <math>v_{\text{max}}^2/v_{\text{rel}}^2.</math> However, by the conservation of energy we have
+
+:<math>v_{\text{max}}^2=v_{\text{esc}}^2+v_{\text{rel}}^2</math>
+
+where <math>v_{\text{esc}}</math> is the escape velocity. This gives the increase in probability of a collision as a factor of <math>1+v_{\text{esc}}^2/v_{\text{rel}}^2.</math><ref name=":0"/> When neither body can be treated as having a negligible mass, the escape velocity is given by:
+
+:<math>v_{\text{esc}}^2=2G(M_1+M_2)/(r_1+r_2)</math>
+
+When the second body is of negligible size and mass, we have:
+
+:<math>v_{\text{esc}}^2/v_{\text{rel}}^2=\frac 83\pi G\rho r_1^2/v_{\text{rel}}^2</math>
+
+where <math>\rho</math> is the average density of the large body.
+
+The equation of conservation of energy can be developed into
+
+<math display=block>\Delta^2/r_{\text{min}}^2=2GM/(r_{\text{min}}v^2_{\text{rel}})+1</math>
+
+where <math>r_{\text{min}}</math> is the minimum separation between the centres and <math>M</math> is the total mass.
+
+Instead of using this to find <math>\Delta</math> for a given <math>r_{\text{min}},</math> we can solve for <math>r_{\text{min}}/\Delta</math> given <math>\Delta,\ M,</math> and <math>v_{\text{rel}}:</math>
+
+<math display=block>r_{\text{min}}/\Delta=\frac 1{GM/(v_{\text{rel}}^2\Delta)+\sqrt{(GM/(v_{\text{rel}}^2\Delta))^2+1}}</math>
+
+When <math>r_{\text{min}}</math> is less than the combined radii of the bodies, there will be a collision.
+
+The [[Orbital eccentricity|eccentricity]] of the hyperbolic trajectory is:
+
+<math display=block>\epsilon=1+v_{\text{rel}}^2r_{\text{min}}/(GM) =1+\frac{v_{\text{rel}}^2\Delta}{GM}\frac 1{GM/(v_{\text{rel}}^2\Delta)+\sqrt{(GM/(v_{\text{rel}}^2\Delta))^2+1}}</math>
+
+When there is no collision, the trajectories turn by <math>2\operatorname{arccsc}\epsilon</math> in the centre-of-mass fame of reference. The relative velocity vector changes by <math>2v_{\text{rel}}/\epsilon,</math> the velocity of the lighter body changing more and of the more massive body less. The relative speed goes asymptotically back down toward <math>v_{\text{rel}}.</math>
+
+== Function ==
+Gravitational focusing applies to extended objects like the Moon, planets and the Sun, whose interior density distributions are well known.<ref>{{Cite journal |last=Sofue |first=Yoshiaki |date=June 2020 |title=Gravitational Focusing of Low-Velocity Dark Matter on the Earth's Surface |journal=Galaxies |language=en |volume=8 |issue=2 |page=42 |doi=10.3390/galaxies8020042 |issn=2075-4434|doi-access=free |arxiv=2005.08252 }}</ref> Gravitational focusing is responsible for the power-law mass function of star clusters.<ref>{{Cite journal |last1=Kuznetsova |first1=Aleksandra |last2=Hartmann |first2=Lee |last3=Burkert |first3=Andreas |date=2017-02-21 |title=Gravitational Focusing and the Star Cluster Initial Mass Function |journal=The Astrophysical Journal |volume=836 |issue=2 |page=190 |doi=10.3847/1538-4357/aa5d51 |s2cid=119484707 |issn=1538-4357|doi-access=free |arxiv=1702.00279 }}</ref> Gravitational focusing plays a significant role in the formation of planets, as it shortens the time required for them to form and promotes the growth of larger particles.<ref name=":0" />
+
+== Dark matter ==
+Gravitational focusing typically only has a small impact on the relaxed halo dark matter component, with effects typically remaining at around the 5% level. However, the impact of gravitational focusing on dark matter substructures could potentially be much greater.<ref>{{Cite journal |last1=Kim |first1=Hyungjin |last2=Lenoci |first2=Alessandro |date=2022-03-31 |title=Gravitational focusing of wave dark matter |journal=Physical Review D |volume=105 |issue=6 |article-number=063032 |doi=10.1103/PhysRevD.105.063032|s2cid=245117706 |doi-access=free |arxiv=2112.05718 }}</ref>
+
+== References ==
+{{Reflist}}{{Astronomy navbox}}
+
+[[Category:Gravity]]

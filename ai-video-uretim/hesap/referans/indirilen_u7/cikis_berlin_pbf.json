@@ -1,0 +1,1771 @@
+{
+ "sehir": "berlin_pbf",
+ "kesit": "europe-germany-brandenburg.osm.pbf",
+ "sinir": {
+  "osm_relation": "62422",
+  "ad": "Berlin",
+  "admin_level": "4",
+  "alan_km2": 887.6,
+  "kesit_sinirlari_kapsiyor": true
+ },
+ "kaynak": "© OpenStreetMap katkıcıları (ODbL), BBBike bölge PBF dosyası (akışla okundu)",
+ "kesit_tarihi": "2026-12-07T00:00:00Z",
+ "merkez": [
+  13.4023,
+  52.5015
+ ],
+ "ozet": {
+  "motorway": {
+   "gecis": 7,
+   "serit": 19,
+   "varsayilan_serit": 0,
+   "ham_gecis": 7,
+   "ham_serit": 19,
+   "radyal_gecis": 5,
+   "radyal_serit": 12
+  },
+  "trunk": {
+   "gecis": 0,
+   "serit": 0,
+   "varsayilan_serit": 0,
+   "ham_gecis": 0,
+   "ham_serit": 0,
+   "radyal_gecis": 0,
+   "radyal_serit": 0
+  },
+  "primary": {
+   "gecis": 15,
+   "serit": 20,
+   "varsayilan_serit": 0,
+   "ham_gecis": 17,
+   "ham_serit": 22,
+   "radyal_gecis": 14,
+   "radyal_serit": 18
+  },
+  "secondary": {
+   "gecis": 26,
+   "serit": 30,
+   "varsayilan_serit": 3,
+   "ham_gecis": 26,
+   "ham_serit": 30,
+   "radyal_gecis": 19,
+   "radyal_serit": 23
+  },
+  "tertiary": {
+   "gecis": 26,
+   "serit": 27,
+   "varsayilan_serit": 10,
+   "ham_gecis": 26,
+   "ham_serit": 27,
+   "radyal_gecis": 14,
+   "radyal_serit": 15
+  }
+ },
+ "ray_gecis": {
+  "light_rail": 23,
+  "rail": 38
+ },
+ "gecisler": [
+  {
+   "radyal": true,
+   "cos": 0.91,
+   "osm_id": 4425411,
+   "ad": "Glienicker Brücke",
+   "ref": "B 1",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 13.08913,
+   "lat": 52.41347,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.85,
+   "osm_id": 4684105,
+   "ad": "Bucher Straße",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.52336,
+   "lat": 52.64434,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.68,
+   "osm_id": 4920787,
+   "ad": "Grünbergallee",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.53809,
+   "lat": 52.39991,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.9,
+   "osm_id": 20821970,
+   "ad": "Hauptstraße",
+   "ref": "B 96a",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.38008,
+   "lat": 52.63438,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 21380688,
+   "ad": "Rudolf-Breitscheid-Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.13551,
+   "lat": 52.39625,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.4,
+   "osm_id": 22733226,
+   "ad": "Karl-Marx-Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.22516,
+   "lat": 52.42101,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.92,
+   "osm_id": 23145851,
+   "ad": "Schönwalder Allee",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.15401,
+   "lat": 52.59577,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.08,
+   "osm_id": 23228636,
+   "ad": "Rahnsdorfer Straße",
+   "ref": "L 338",
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.69539,
+   "lat": 52.46421,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.39,
+   "osm_id": 23406197,
+   "ad": "Hamburger Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.70563,
+   "lat": 52.45986,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.24,
+   "osm_id": 23406197,
+   "ad": "Hamburger Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.71146,
+   "lat": 52.46334,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 23437248,
+   "ad": null,
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.16338,
+   "lat": 52.50585,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.06,
+   "osm_id": 24333066,
+   "ad": "Woltersdorfer Landstraße",
+   "ref": "L 30",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.75449,
+   "lat": 52.43647,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.95,
+   "osm_id": 24485573,
+   "ad": "Am Müggelpark",
+   "ref": "L 39",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.71275,
+   "lat": 52.3977,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.87,
+   "osm_id": 24850900,
+   "ad": "Bernhard-Beyer-Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.12917,
+   "lat": 52.38815,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.11,
+   "osm_id": 26176072,
+   "ad": "Schwanebecker Chaussee",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.51745,
+   "lat": 52.63206,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.98,
+   "osm_id": 28817866,
+   "ad": "Oranienburger Chaussee",
+   "ref": "B 96",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.31117,
+   "lat": 52.62812,
+   "siyirma": true
+  },
+  {
+   "radyal": false,
+   "cos": 0.04,
+   "osm_id": 29435079,
+   "ad": "Groß-Ziethener Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.42383,
+   "lat": 52.39502,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.72,
+   "osm_id": 31097261,
+   "ad": "Kirschweg",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.53675,
+   "lat": 52.39996,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 38282310,
+   "ad": "Potsdamer Chaussee",
+   "ref": "B 2",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.11781,
+   "lat": 52.47721,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 38505519,
+   "ad": "Spandauer Straße",
+   "ref": "L 201",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.1472,
+   "lat": 52.55472,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.1,
+   "osm_id": 38747944,
+   "ad": "Straße nach Fichtenau",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.70159,
+   "lat": 52.45488,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.07,
+   "osm_id": 40267310,
+   "ad": "Dahlwitzer Straße",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.64311,
+   "lat": 52.52948,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.67,
+   "osm_id": 42749554,
+   "ad": "Waßmannsdorfer Chaussee",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.48666,
+   "lat": 52.39753,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 43242285,
+   "ad": "Waltersdorfer Chaussee",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.51385,
+   "lat": 52.40121,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.68,
+   "osm_id": 51760694,
+   "ad": "Mahlsdorfer Straße",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.62699,
+   "lat": 52.53021,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.66,
+   "osm_id": 79213800,
+   "ad": "Osdorfer Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.3274,
+   "lat": 52.40534,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 108740380,
+   "ad": "Seegefelder Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.12796,
+   "lat": 52.54997,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.88,
+   "osm_id": 118395971,
+   "ad": "Wernsdorfer Straße",
+   "ref": "L 301",
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.69584,
+   "lat": 52.37148,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.51,
+   "osm_id": 161677850,
+   "ad": "Ruppiner Chaussee",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.22585,
+   "lat": 52.62826,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.72,
+   "osm_id": 192342760,
+   "ad": "Berliner Straße",
+   "ref": "L 33",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.6349,
+   "lat": 52.54256,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.67,
+   "osm_id": 192342760,
+   "ad": "Berliner Straße",
+   "ref": "L 33",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.63404,
+   "lat": 52.54288,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.98,
+   "osm_id": 193875618,
+   "ad": "Alt-Mahlsdorf",
+   "ref": "B 1;B 5",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.62808,
+   "lat": 52.50333,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.85,
+   "osm_id": 256991461,
+   "ad": "Schöneicher Landstraße",
+   "ref": "L 302",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.67903,
+   "lat": 52.46904,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.97,
+   "osm_id": 281270408,
+   "ad": "Hobrechtsfelder Dorfstraße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.49024,
+   "lat": 52.65918,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.56,
+   "osm_id": 288038417,
+   "ad": null,
+   "ref": "A 113",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.51992,
+   "lat": 52.4007,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.68,
+   "osm_id": 304043824,
+   "ad": "Knesebeckbrücke",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": true,
+   "tunel": false,
+   "lon": 13.26898,
+   "lat": 52.40405,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.54,
+   "osm_id": 309124782,
+   "ad": null,
+   "ref": "A 10",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.43314,
+   "lat": 52.63951,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 323108964,
+   "ad": "Heerstraße",
+   "ref": "B 5",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.1191,
+   "lat": 52.529,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.66,
+   "osm_id": 325900590,
+   "ad": "Zossener Straße",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.58743,
+   "lat": 52.54945,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.66,
+   "osm_id": 336361552,
+   "ad": null,
+   "ref": "A 117",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.56406,
+   "lat": 52.38807,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.85,
+   "osm_id": 392731347,
+   "ad": "Märkische Allee",
+   "ref": "B 158",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.56832,
+   "lat": 52.5737,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 437878252,
+   "ad": "Berliner Straße",
+   "ref": "B 96",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.28758,
+   "lat": 52.65994,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 438748285,
+   "ad": "Ahrensfelder Chaussee",
+   "ref": "B 158",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.5681,
+   "lat": 52.57362,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.53,
+   "osm_id": 520466971,
+   "ad": "Stendaler Straße",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.6037,
+   "lat": 52.54672,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.03,
+   "osm_id": 702380104,
+   "ad": "Groß-Ziethener Chaussee",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.47414,
+   "lat": 52.40872,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.55,
+   "osm_id": 770746863,
+   "ad": "Altglienicker Chaussee",
+   "ref": "L 751",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.52098,
+   "lat": 52.40071,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.96,
+   "osm_id": 854505134,
+   "ad": "Marienfelder Allee",
+   "ref": "B 101",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.35253,
+   "lat": 52.40194,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.69,
+   "osm_id": 909497872,
+   "ad": "Alte Hellersdorfer Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.59316,
+   "lat": 52.54849,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.95,
+   "osm_id": 942014860,
+   "ad": "Kirchhainer Damm",
+   "ref": "B 96",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.41791,
+   "lat": 52.3762,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.88,
+   "osm_id": 969882681,
+   "ad": "Niederneuendorfer Allee",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.20239,
+   "lat": 52.58791,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.42,
+   "osm_id": 995640350,
+   "ad": "Louis-Lewin-Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.61997,
+   "lat": 52.54412,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.76,
+   "osm_id": 995640364,
+   "ad": "Böhlener Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.63502,
+   "lat": 52.53839,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.99,
+   "osm_id": 1004875110,
+   "ad": "Oranienburger Chaussee",
+   "ref": "B 96",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.30594,
+   "lat": 52.63731,
+   "siyirma": true
+  },
+  {
+   "radyal": true,
+   "cos": 0.92,
+   "osm_id": 1014284315,
+   "ad": "Landsberger Chaussee",
+   "ref": null,
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.60512,
+   "lat": 52.54649,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.2,
+   "osm_id": 1053079467,
+   "ad": "Am Seegraben",
+   "ref": "B 96a",
+   "sinif": "primary",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.53567,
+   "lat": 52.39518,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 1114823996,
+   "ad": "Rahnsdorfer Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.62966,
+   "lat": 52.49299,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 1115791097,
+   "ad": null,
+   "ref": "A 114",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.42698,
+   "lat": 52.63735,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.1,
+   "osm_id": 1153007017,
+   "ad": null,
+   "ref": "A 10",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 3,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.50556,
+   "lat": 52.61955,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.87,
+   "osm_id": 1157254734,
+   "ad": "Lichterfelder Allee",
+   "ref": "L 761",
+   "sinif": "secondary",
+   "tek_yon": true,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.29816,
+   "lat": 52.41194,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.26,
+   "osm_id": 1178558667,
+   "ad": "Rüdersdorfer Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.70243,
+   "lat": 52.46341,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.24,
+   "osm_id": 1188382511,
+   "ad": "Dahlwitzer Landstraße",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.64339,
+   "lat": 52.47919,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.98,
+   "osm_id": 1205281267,
+   "ad": null,
+   "ref": "A 111",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 2,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.24143,
+   "lat": 52.62837,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.45,
+   "osm_id": 1205285641,
+   "ad": null,
+   "ref": "A 115",
+   "sinif": "motorway",
+   "tek_yon": true,
+   "serit": 4,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.19702,
+   "lat": 52.41534,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.91,
+   "osm_id": 1205473261,
+   "ad": null,
+   "ref": "B 2",
+   "sinif": "primary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.50497,
+   "lat": 52.59648,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.67,
+   "osm_id": 1290378993,
+   "ad": "Zillertaler Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.52177,
+   "lat": 52.63873,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.49,
+   "osm_id": 1314874653,
+   "ad": "Rüdersdorfer Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.70364,
+   "lat": 52.46653,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 1330137139,
+   "ad": "Berliner Allee",
+   "ref": "L 100",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.45181,
+   "lat": 52.64965,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.14,
+   "osm_id": 1425749997,
+   "ad": "Dahlwitzer Straße",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.64706,
+   "lat": 52.52067,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 1427062306,
+   "ad": "Akazienallee",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.61409,
+   "lat": 52.4777,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.96,
+   "osm_id": 1441690669,
+   "ad": "Machnower Straße",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.24747,
+   "lat": 52.41729,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.99,
+   "osm_id": 1442604486,
+   "ad": "Buckower Damm",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": true,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.43874,
+   "lat": 52.41442,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 1.0,
+   "osm_id": 1442864421,
+   "ad": "Berliner Straße",
+   "ref": "L 38",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.74167,
+   "lat": 52.42813,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": 0.23,
+   "osm_id": 1453600261,
+   "ad": "Lindenstraße",
+   "ref": null,
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.6427,
+   "lat": 52.37727,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.09,
+   "osm_id": 1475588070,
+   "ad": "Woltersdorfer Landstraße",
+   "ref": "L 30",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.75691,
+   "lat": 52.44288,
+   "siyirma": false
+  },
+  {
+   "radyal": true,
+   "cos": 0.51,
+   "osm_id": 1476288093,
+   "ad": "Grünauer Straße",
+   "ref": "L 400",
+   "sinif": "secondary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": false,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.57067,
+   "lat": 52.38933,
+   "siyirma": false
+  },
+  {
+   "radyal": false,
+   "cos": -0.92,
+   "osm_id": 1476522792,
+   "ad": "Lübecker Straße",
+   "ref": null,
+   "sinif": "tertiary",
+   "tek_yon": false,
+   "serit": 1,
+   "varsayilan": true,
+   "kopru": false,
+   "tunel": false,
+   "lon": 13.70047,
+   "lat": 52.46622,
+   "siyirma": false
+  }
+ ],
+ "sinir_cizgi": [
+  [
+   [
+    13.1277,
+    52.5498
+   ],
+   [
+    13.1174,
+    52.5171
+   ],
+   [
+    13.1432,
+    52.5197
+   ],
+   [
+    13.1688,
+    52.5092
+   ],
+   [
+    13.1177,
+    52.4773
+   ],
+   [
+    13.1093,
+    52.4506
+   ],
+   [
+    13.1232,
+    52.4387
+   ],
+   [
+    13.0883,
+    52.4196
+   ],
+   [
+    13.0908,
+    52.4116
+   ],
+   [
+    13.1096,
+    52.4129
+   ],
+   [
+    13.1064,
+    52.4087
+   ],
+   [
+    13.1248,
+    52.3969
+   ],
+   [
+    13.1381,
+    52.3979
+   ],
+   [
+    13.1273,
+    52.3916
+   ],
+   [
+    13.1311,
+    52.3873
+   ],
+   [
+    13.1418,
+    52.3971
+   ],
+   [
+    13.1718,
+    52.3956
+   ],
+   [
+    13.1578,
+    52.3964
+   ],
+   [
+    13.1594,
+    52.4029
+   ],
+   [
+    13.1972,
+    52.4155
+   ],
+   [
+    13.246,
+    52.4212
+   ],
+   [
+    13.2498,
+    52.405
+   ],
+   [
+    13.2742,
+    52.4048
+   ],
+   [
+    13.2968,
+    52.4163
+   ],
+   [
+    13.3121,
+    52.3991
+   ],
+   [
+    13.3433,
+    52.4117
+   ],
+   [
+    13.3719,
+    52.3938
+   ],
+   [
+    13.3704,
+    52.3884
+   ],
+   [
+    13.3873,
+    52.3886
+   ],
+   [
+    13.3884,
+    52.3779
+   ],
+   [
+    13.4208,
+    52.3761
+   ],
+   [
+    13.4274,
+    52.3862
+   ],
+   [
+    13.4187,
+    52.41
+   ],
+   [
+    13.4635,
+    52.4211
+   ],
+   [
+    13.4798,
+    52.3959
+   ],
+   [
+    13.5384,
+    52.4006
+   ],
+   [
+    13.5355,
+    52.389
+   ],
+   [
+    13.5927,
+    52.3938
+   ],
+   [
+    13.6058,
+    52.3736
+   ],
+   [
+    13.6285,
+    52.3814
+   ],
+   [
+    13.6427,
+    52.3775
+   ],
+   [
+    13.6472,
+    52.367
+   ],
+   [
+    13.6391,
+    52.361
+   ],
+   [
+    13.6363,
+    52.3468
+   ],
+   [
+    13.6484,
+    52.3383
+   ],
+   [
+    13.6712,
+    52.3665
+   ],
+   [
+    13.6922,
+    52.3672
+   ],
+   [
+    13.7,
+    52.3756
+   ],
+   [
+    13.6988,
+    52.3815
+   ],
+   [
+    13.6868,
+    52.3853
+   ],
+   [
+    13.739,
+    52.4073
+   ],
+   [
+    13.7298,
+    52.4163
+   ],
+   [
+    13.7413,
+    52.4268
+   ],
+   [
+    13.7401,
+    52.4325
+   ],
+   [
+    13.7228,
+    52.4371
+   ],
+   [
+    13.7429,
+    52.4329
+   ],
+   [
+    13.7505,
+    52.4415
+   ],
+   [
+    13.7612,
+    52.4377
+   ],
+   [
+    13.7553,
+    52.4384
+   ],
+   [
+    13.7564,
+    52.4462
+   ],
+   [
+    13.7291,
+    52.4508
+   ],
+   [
+    13.7013,
+    52.4682
+   ],
+   [
+    13.7046,
+    52.4548
+   ],
+   [
+    13.6984,
+    52.4553
+   ],
+   [
+    13.6954,
+    52.4642
+   ],
+   [
+    13.6483,
+    52.4787
+   ],
+   [
+    13.6253,
+    52.4737
+   ],
+   [
+    13.6228,
+    52.4665
+   ],
+   [
+    13.6114,
+    52.4707
+   ],
+   [
+    13.6297,
+    52.493
+   ],
+   [
+    13.624,
+    52.4942
+   ],
+   [
+    13.6325,
+    52.5109
+   ],
+   [
+    13.6585,
+    52.5259
+   ],
+   [
+    13.6569,
+    52.5298
+   ],
+   [
+    13.6257,
+    52.5302
+   ],
+   [
+    13.6248,
+    52.5381
+   ],
+   [
+    13.6374,
+    52.5423
+   ],
+   [
+    13.5864,
+    52.5498
+   ],
+   [
+    13.5815,
+    52.5711
+   ],
+   [
+    13.5471,
+    52.5879
+   ],
+   [
+    13.5081,
+    52.5921
+   ],
+   [
+    13.4971,
+    52.6067
+   ],
+   [
+    13.5059,
+    52.6258
+   ],
+   [
+    13.5178,
+    52.6296
+   ],
+   [
+    13.523,
+    52.645
+   ],
+   [
+    13.4908,
+    52.6548
+   ],
+   [
+    13.4854,
+    52.6594
+   ],
+   [
+    13.4884,
+    52.6708
+   ],
+   [
+    13.4746,
+    52.6681
+   ],
+   [
+    13.4795,
+    52.6755
+   ],
+   [
+    13.4508,
+    52.6627
+   ],
+   [
+    13.4735,
+    52.6565
+   ],
+   [
+    13.47,
+    52.6519
+   ],
+   [
+    13.4408,
+    52.6493
+   ],
+   [
+    13.4343,
+    52.638
+   ],
+   [
+    13.4244,
+    52.6355
+   ],
+   [
+    13.3946,
+    52.6476
+   ],
+   [
+    13.3764,
+    52.6284
+   ],
+   [
+    13.3576,
+    52.623
+   ],
+   [
+    13.3026,
+    52.6272
+   ],
+   [
+    13.3103,
+    52.63
+   ],
+   [
+    13.3094,
+    52.6427
+   ],
+   [
+    13.3004,
+    52.6535
+   ],
+   [
+    13.3101,
+    52.6574
+   ],
+   [
+    13.2828,
+    52.6607
+   ],
+   [
+    13.2838,
+    52.6411
+   ],
+   [
+    13.2622,
+    52.6407
+   ],
+   [
+    13.2642,
+    52.6269
+   ],
+   [
+    13.2205,
+    52.6283
+   ],
+   [
+    13.2016,
+    52.6066
+   ],
+   [
+    13.2189,
+    52.5924
+   ],
+   [
+    13.2174,
+    52.5875
+   ],
+   [
+    13.1645,
+    52.5988
+   ],
+   [
+    13.129,
+    52.5873
+   ],
+   [
+    13.1325,
+    52.5796
+   ],
+   [
+    13.1496,
+    52.5834
+   ],
+   [
+    13.1537,
+    52.5748
+   ],
+   [
+    13.1459,
+    52.5529
+   ],
+   [
+    13.1305,
+    52.556
+   ],
+   [
+    13.1277,
+    52.5498
+   ]
+  ]
+ ],
+ "sure_sn": 5.2
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kanal1_bilim",
+  "durum": "gelistirme",
+  "ad_onerileri": ["Scale Lab", "Computed", "Real Scale", "The Simulation Desk"],
+  "ad_onayli": null,
+  "birincil_dil": "en",
+  "ek_ses_izleri": ["tr"],
+  "konumlandirma": "We don't guess. We compute. — hesaplanmış/simüle edilmiş What-If, ölçek, harita ve uzay videoları",
+  "kategori_karisimi": {"what_if_uzay": 0.4, "harita": 0.3, "olcek_karsilastirma": 0.2, "uygulamali_matematik": 0.1},
+  "format": {"uzun_dk": [12, 25], "haftalik_uzun": 1, "uzun_basina_shorts": 3, "cozunurluk": [1920, 1080], "fps": 30},
+  "gorsel_kimlik": {"tema": "olcum", "yazi": ["Space Grotesk", "JetBrains Mono"], "sinif_rozetleri": true, "altyazi": "kelime_vurgulu"},
+  "ses": {
+    "en": {"motor": "kokoro", "ses": "SECILECEK", "lisans": "Apache-2.0"},
+    "tr": {"motor": "chatterbox", "ses": "klon:kokoro", "lisans": "MIT (Perth filigranı)"}
+  },
+  "muzik": {"kaynak": "prosedurel_sentez", "lufs_hedef": -14, "tepe_dbtp": -1.5},
+  "politika": {
+    "yz_beyani": "Gerçekçi görünen sahne varsa 'altered or synthetic' işaretlenir; tamamen animasyon/stilize ise gerekmez (support.google.com/youtube/answer/14328491)",
+    "sablon_riski": "Her videoda yeni görsel buluş + özgün hesap; aynı sahne şablonu art arda en fazla 2 videoda",
+    "telif": "Yalnızca kamu malı/açık lisanslı varlıklar; varlik_lisanslari.json zorunlu",
+    "bilimsel": "Her sayısal iddia senaryoda bir model anahtarına bağlı; denetim betiği eşleşmeyi doğrular"
+  },
+  "yayin": {"otomatik_yukleme": false, "yayin_onayi_gerekli": true, "zamanlama": "Salı 15:00 UTC (deneme)"},
+  "ekonomi": {"aylik_sabit_maliyet_usd": 0, "elektrik_usd_kwh": 0.15, "tahmini_watt_cpu_render": 65}
+}

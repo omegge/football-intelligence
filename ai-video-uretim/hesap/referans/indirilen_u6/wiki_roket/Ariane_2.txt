@@ -1,0 +1,128 @@
+{{Short description|European medium-lift space launch vehicle (1986–1989)}}
+{{Infobox rocket
+<!----Image (optional)---->
+|image          =
+|image_size     = 
+|caption        = Ariane 2 flight V30
+<!----Core parameters (required)---->
+|name           = Ariane 2
+|function       = [[Medium-lift launch vehicle]]
+|manufacturer   = [[Aérospatiale]] for<br />[[European Space Agency|ESA]] and [[Arianespace]]
+|country-origin = 
+<!-- end of collapsiable list -->
+<!----Dimensions (required)---->
+|height         = {{convert|49.13|m|ft|abbr=on}}
+|diameter       = {{convert|3.8|m|ft|abbr=on}}
+|mass           = {{convert|215,000|kg|lb|abbr=on}}<ref name = "harvey 518">Harvey 2003, p. 518.</ref>
+|stages         = 3
+<!----Payloads (optional)---->
+|capacities     = <!--insert one of the following templates for each payload:-->
+{{Infobox rocket/payload
+  |location = [[Geostationary transfer orbit|GTO]]
+  |kilos    = {{convert|2175|kg|abbr=on}}<ref name="Gunter"/>
+  }}
+<!----Associated rockets (optional)---->
+|family         = [[Ariane (rocket family)|Ariane]]
+<!----Launch history (required)---->
+|status         = Retired
+|sites          = [[Guiana Space Centre]] [[ELA-1]]
+|launches       = 6<ref name="Gunter"/>
+|success        = 5
+|fail           = 1
+|partial        = 
+|first          = 31 May 1986
+|last           = 2 April 1989
+|payloads       = [[Tele-X]] [[TV-SAT 1]]
+<!--Stages/boosters (optional)-->
+|stagedata      = <!--insert one of the following templates for each stage:-->
+<!--Boosters - none-->
+<!--Core -->
+{{Infobox rocket/stage
+  |type     = stage
+  |diff     = 
+  |stageno  = First
+  |name     = L-140<ref name="b14643">{{cite web |url=https://b14643.eu/Spacerockets_1/West_Europe/Ariane/Design/Ariane_1.htm |archive-url=https://web.archive.org/web/20120711131426/http://www.b14643.de/Spacerockets_1/West_Europe/Ariane/Design/Ariane_1.htm |url-status=live |archive-date=July 11, 2012 |title=Ariane, Design(1) |website=b14643.eu |access-date=13 June 2015}}</ref>
+  |length   = {{convert|19.09|m|abbr=on}}
+  |diameter = {{convert|3.80|m|abbr=on}}
+  |empty    = 
+  |gross    = {{convert|165.89|tonne}}
+  |engines  = [[Viking (rocket engine)|Viking]] 5B
+  |thrust   = {{convert|2580|kN|abbr=on}}
+  |SI       = {{cvt|2376|Ns/kg|isp}}
+  |burntime = 138{{nbsp}}s
+  |fuel     = [[UH 25]] / [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]]
+  }}
+{{Infobox rocket/stage
+  |type     = stage
+  |diff     = 
+  |stageno  = Second
+  |name     = L-33<ref name="b14643"/>
+  |length   = {{convert|11.47|m|abbr=on}}
+  |diameter = {{convert|2.60|m|abbr=on}}
+  |empty    = 
+  |gross    = {{convert|39.41|tonne}}
+  |engines  = [[Viking (rocket engine)|Viking]] 4B
+  |thrust   = {{convert|784.8|kN|abbr=on}} (vacuum)
+  |SI       = {{cvt|2851|Ns/kg|isp}}
+  |burntime = 128.9{{nbsp}}s
+  |fuel     = [[UH 25]] / [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]]
+  }}
+<!--Upper stage-->
+{{Infobox rocket/stage
+  |type     = stage
+  |diff     = 
+  |stageno  = Third
+  |name     = H-10<ref name="b14643"/>
+  |length   = {{convert|9.89|m|abbr=on}}
+  |diameter = {{convert|2.60|m|abbr=on}}
+  |empty    = 
+  |gross    = {{convert|12.74|tonne}}
+  |engines  = [[HM7B]]
+  |thrust   = {{convert|64.2|kN|abbr=on}}
+  |SI       = {{cvt|4336|Ns/kg|isp}}
+  |burntime = 729{{nbsp}}s
+  |fuel     = [[Liquid hydrogen|LH<sub>2</sub>]] / [[Liquid oxygen|LOX]]
+  }}
+}}
+{{No orbit for payload|date=March 2020}}
+{{Private spaceflight}}
+'''Ariane 2''' was a European [[expendable launch system|expendable]] [[launch vehicle|space launch vehicle]], operated by the [[European Space Agency]] (ESA) between 1986 and 1989 as part of [[Ariane (rocket family)|Ariane]] family of rockets. The principal manufacturer for the Ariane 2 was [[Aérospatiale]], while the lead agency for its development was the ''[[Centre National d'Etudes Spatiales]]'' (CNES), the French government's space agency.<ref name = "harvey 515">Harvey 2003, p. 515.</ref>
+
+Development of the Ariane 2 was authorised in July 1979, months prior to the [[Ariane 1]]'s first flight. Drawing heavily upon both the design and infrastructure of the Ariane 1, the new launcher was concurrently developed alongside the [[Ariane 3]], with which it shared much of its design. It represented an advancement of the Ariane 1 rather than a replacement, but was capable of lifting even heavier payloads into [[geostationary transfer orbit]] (GTO). Developed largely within a two-year window, the Ariane 2 performed its [[maiden flight]] on 31 May 1986, actually flying after its Ariane 3 sibling. During its brief service life, the final launch of the Ariane 2 having been conducted on 2 April 1989, the Ariane family had become increasingly commercially competitive, becoming the market leading heavy launch vehicle in the world by the late 1980s.
+
+==Development==
+In 1973, eleven nations decided to pursue a joint collaboration in the field of space exploration and formed a new pan-national organisation to undertake this mission, the European Space Agency.<ref name = "harvey 161 162">Harvey 2003, pp. 161-162.</ref> Six years later, in December 1979, the arrival of a capable European [[expendable launch system]] was marked when the first [[Ariane 1]] launcher was successfully launched from the [[Guiana Space Centre]] at [[Kourou]], French Guiana.<ref name = "harvey 169">Harvey 2003, p. 169.</ref> The Ariane 1 soon became considered to be a capable and competitive launcher in comparison to rival platforms offered by the [[Soviet Union]] and the United States.<ref name = "harvey 172"/> However, even prior to the launcher entering service, there was a strong desire to quickly produce improved derivatives that would be able to handle even greater payloads than Ariane 1 could. These desires would result in the creation of both the Ariane 2 and [[Ariane 3]].<ref name = "harvey 1724">Harvey 2003, pp. 172-174.</ref>
+
+While the initiative was first proposed in 1978, prior to the Ariane 1's first flight, approval to commence the first phase of development was not received until July 1979.<ref name = "harvey 174">Harvey 2003, p. 174.</ref> The bulk of development work on the new launcher occurred between 1980 and 1982. The Ariane 2 was designed to satisfy the future demand for the delivery of two tonne payloads into a [[Geosynchronous transfer orbit]] (GTO).<ref name = "harvey 174"/> According to aerospace historian Brian Harvey, in spite of the numbering sequence adopted, the Ariane 3 was the direct successor to the Ariane 1, rather than the Ariane 2, as could be logically assumed.<ref name = "harvey 174">Harvey 2003, p. 174.</ref> The principal agency behind the development of the Ariane 2 was the [[Centre National d'Etudes Spatiales]] (CNES), while the lead company for its production was the French aerospace manufacturer [[Aérospatiale]].<ref name = "harvey 214">Harvey 2003, p. 214.</ref>
+
+In order to keep costs down, CNES directed that only tested technologies could be implemented in the launcher's improvements; in fact, no budget was provided for new test series to be performed. Furthermore, it was restricted to using the existing launch pad and handling facilities established for the Ariane 1, and that there was to be no allowance for retooling of the Ariane production line.<ref name = "harvey 174"/> However, one new piece of infrastructure that was permitted was the establishment of tracking equipment in the [[Ivory Coast]]; the existing infrastructure based in Brazil used by the Ariane 1 was less suitable due to the increased performance of the Ariane 2, which flew a different ascent profile than its predecessor.<ref name = "harvey 215">Harvey 2003, p. 215.</ref> Performance boosts were achieved via several different ways, such as the elongated third stage fuel tanks to carry 30 per cent more fuel, elevated combustion pressure in multiple stages, a new intertank structure that supported the addition of solid-fuel boosters, and the adoption of a new fuel mixture.<ref name = "harvey 2135">Harvey 2003, pp. 214-215.</ref>
+
+The finalised Ariane 2 is largely identical to its sibling, the [[Ariane 3]], the only major difference being the lack of additional [[solid rocket boosters]], which gave the Ariane 3 a higher payload capacity at a greater unit cost.<ref name = "harvey 515"/> The payload capacity of the Ariane 2 was {{convert|2175|kg}} to a [[geosynchronous transfer orbit]] (GTO), exceeding that of the preceding Ariane 1.
+
+== Launch history ==
+{{main|List of Ariane launches (1979–1989)}}
+The Ariane 2 first flew on 31 May 1986, during which it carried the [[Intelsat VA F-14]] satellite. However, the third stage had a partial ignition followed by another ignition above nominal pressure which led to the engine's failure.<ref>{{Cite news |date=1986-07-03 |title=The World : Ignition Failed on Ariane |url=https://www.latimes.com/archives/la-xpm-1986-07-03-mn-894-story.html |access-date=2026-03-25 |work=Los Angeles Times}}</ref> Because the upper stage of the Ariane 2 was shared with the other Ariane rockets, all flights were suspended until 16 September 1987. As a result of an investigation into the ignition irregularities, it was decided that installing more powerful igniters would sufficiently rectify the issue.<ref>{{cite book|last1=Harland|first1=David M.|last2=Lorenz|first2=Ralph D.|year=2005|publisher=Praxis Publishing (Springer)|location=Berlin, Heidelberg, New York|isbn=0387215190|title=Space Systems Failures - Disasters and rescues of satellites, rockets, and space probes|page=50}}</ref> Despite this incident, the reliability of the Ariane family meant that [[insurance]] costs for the launcher decreased until they were less than that of rival American launchers.<ref name="harvey 176"/> Throughout the 1980s, the platform became increasingly competitive on the global stage.<ref name="harvey 176">Harvey 2003, p. 176.</ref>
+
+Following its reintroduction, five further launches of the Ariane 2 were conducted, all of which were successful. The last Ariane 2 launch occurred on 2 April 1989, successfully placing [[Tele-X]] into orbit.<ref name="Gunter">{{cite web |last=Krebs |first=Gunter |title=Ariane-2 |url=http://space.skyrocket.de/doc_lau_det/ariane-2.htm |access-date=14 June 2015 |website=Gunter's Space Page}}</ref> According to Harvey, the Ariane family had become the dominant series of launchers on the world market as early as 1986.<ref name="harvey 172">Harvey 2003, p. 172.</ref> Even prior to the maiden flight of the Ariane 2, the family had been able to secure the majority of the global launcher market.<ref name="harvey 176"/> Despite its relative success, the Ariane 2 was quickly replaced by the even more capable [[Ariane 4]], which had resulted in the launcher only conducting a comparatively small number of launches.<ref name="Ariane 1-3">{{cite web|url=http://www.arianespace.com/launch-services-ariane-heritage/ariane-1-3.asp|publisher=[[Arianespace]]|title=Ariane 1-3|work=Ariane Heritage|access-date=13 June 2015}}</ref>
+
+== References ==
+===Citations===
+{{reflist}}
+
+===Bibliography===
+{{refbegin}}
+* Harvey, Brian. ''Europe's Space Programme: To Ariane and Beyond.'' Springer Science & Business Media, 2003. {{ISBN|1-8523-3722-2}}.
+{{refend}}
+
+== External links ==
+* [https://b14643.eu/Spacerockets_1/West_Europe/Ariane/Gallery/Ariane-2-3.htm Ariane 2 and 3 photo gallery]
+* [http://www.esa.int/Our_Activities/Launchers/Ariane_1_2_32 ESA Ariane 1,2,3]
+
+{{Ariane}}
+{{Expendable launch systems}}
+{{European launch systems}}
+{{Use British English|date=January 2014}}
+
+[[Category:Ariane (rocket family)]]
+[[Category:Vehicles introduced in 1986]]
+[[Category:CNES]]

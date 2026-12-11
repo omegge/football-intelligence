@@ -1,0 +1,88 @@
+{{Short description|Chinese carrier rocket used in the 1970s}}
+{{Infobox rocket
+|name=Long March 2A
+|image         = File:CZ-2 rendering (reduced height).jpg
+|caption       =  Long March 2A
+|function      =  [[Carrier rocket]]
+|manufacturer  =  [[China Academy of Launch Vehicle Technology|CALT]]
+|country-origin=  China
+|status        =  Retired
+|sites         =  LA-2/138, [[Jiuquan Satellite Launch Centre|JSLC]]
+|height        =  {{convert|32|m|ft}}<ref name="EA">{{cite web|url=http://www.astronautix.com/lvs/cz2a.htm|title=CZ-2A|author=Mark Wade|publisher=[[Encyclopedia Astronautica]]|access-date=2008-05-01|url-status=dead|archive-url=https://web.archive.org/web/20080516212838/http://www.astronautix.com/lvs/cz2a.htm|archive-date=2008-05-16}}</ref>
+|diameter      =  {{convert|3.35|m|ft}}<ref name="EA" />
+|mass          =  {{convert|190000|kg|lb}}<ref name="EA" />
+|stages        =  2
+|launches      =  4
+|success       =  3
+|fail          =  1
+|first         =  5 November 1974
+|last          =  26 January 1978
+|capacities    =
+  {{Infobox Rocket/Payload
+  |location=[[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|2000|kg|lb}}<ref name="EA" />
+  }}
+|family     =  [[Long March rocket|Long March]]
+|derivatives=  [[Long March 2C]], [[Long March 2E|2E]], [[Long March 2F|2F]]
+}}
+
+The '''Long March 2A''', also known as the '''Chang Zheng 2A''', '''CZ-2A''' and '''LM-2A''', was a Chinese [[orbit]]al [[carrier rocket]] that launched [[Fanhui Shi Weixing-0|FSW-0]] [[reconnaissance satellite]]s. It was later replaced by the more capable [[Long March 4C]]. It was developed by the [[China Academy of Launch Vehicle Technology]] (CALT).
+
+It launched from Launch Area 2B at the [[Jiuquan Satellite Launch Centre]] in China. It was a 2-stage rocket that flew four times. On its first flight on 5 November 1974, a cable connecting the pitch rate control gyroscope to the guidance system became disconnected, resulting in a loss of control and launch failure.<ref>{{Cite web |date=16 May 2008 |title=CZ-2A |url=http://www.astronautix.com/lvs/cz2a.htm |access-date=15 November 2026 |website= |archive-url=https://web.archive.org/web/20080516212838/http://www.astronautix.com/lvs/cz2a.htm |archive-date=16 May 2008 |url-status=dead}}</ref>
+
+== Design ==
+The Long March 2 family was created by adapting the [[DF-5]] [[Intercontinental ballistic missile|ICBM]] for orbital launches. The Long March 2A's first stage was powered by four [[YF-20]] engines, and its second stage used a single [[YF-22 (rocket engine)|YF-22]] main engine with four [[YF-23 (rocket engine)|YF-23]] vernier engines for attitude control. The rocket was about 31 m long, had a launch mass of about 190,000 kg and could place roughly 1,800 kg into low Earth orbit.<ref>{{Cite web |date=14 November 2026 |title=FSW-0 1 — Long March 2A launch 26 Nov 1975 {{!}} Orbit Codex |url=https://orbitcodex.com/operations/fsw-0-1-long-march |access-date=15 November 2026 |website=orbitcodex.com |language=en}}</ref><ref>{{Cite web |date=11 November 2025 |title=A History of China’s Orbital Launch Vehicles |url=https://newspaceeconomy.ca/2025/11/11/a-history-of-chinas-orbital-launch-vehicles/ |access-date=15 November 2026 |website=New Space Economy |language=en-US}}</ref>
+
+== History ==
+The rocket's role was to launch FSW-0 ([[Fanhui Shi Weixing]], "recoverable satellite") spacecraft, which orbited for several days taking high-resolution photographs before releasing a reentry capsule that was recovered on land. After the failed maiden flight on 5 November 1974, the second flight launched FSW-0 1 on 26 November 1975, at 03:27:52 UTC from Launch Area 2B at [[Jiuquan]], according to Gunter's Space Page and other sources, which give this date rather than 16 November. The third flight, carrying FSW-0 2, followed on 7 December 1976, and the final flight, with FSW-0 3, took place on 26 January 1978. All of the rocket's flights used the same Jiuquan launch complex, LC-2/138.<ref>{{Cite web |date=14 January 2023 |title=CZ-2A (Chang Zheng-2A) |url=https://space.skyrocket.de/doc_lau_det/cz-2a.htm |access-date=15 November 2026 |website=Gunter's Space Page |language=en}}</ref>
+
+== List of launches ==
+{{main|List of Long March launches}}
+{| class="wikitable"
+! Flight number
+! Date (UTC)
+! Launch site
+! Payload
+! Orbit
+! Result
+|-
+|1
+|November 5, 1974<br />09:40
+|[[Jiuquan Launch Area 2|LA-2/138]], [[Jiuquan Satellite Launch Center|JSLC]]
+|[[Fanhui Shi Weixing-0|FSW-0 No.0]]
+|[[Low Earth orbit|LEO]]
+|{{Failure}}
+|-
+|2
+|November 16, 1975<br />03:29
+|LA-2/138, JSLC
+|[[Fanhui Shi Weixing-0|FSW-0 No.1]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|3
+|December 7, 1976<br />04:38
+|LA-2/138, JSLC
+|[[Fanhui Shi Weixing-0|FSW-0 No.2]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|4
+|January 26, 1978<br />04:58
+|LA-2/138, JSLC
+|[[Fanhui Shi Weixing-0|FSW-0 No.3]]
+|[[Low Earth orbit|LEO]]
+|{{Success}}
+|-
+|}
+
+==References==
+{{reflist}}
+
+{{Portal|Spaceflight|China}}
+{{Expendable launch systems}}
+{{Chinese space program}}
+{{Long March rockets}}
+
+[[Category:Long March (rocket family)]]
+[[Category:Vehicles introduced in 1974]]

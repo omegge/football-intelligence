@@ -1,0 +1,144 @@
+{{Short description|Iranian satellite expendable launch vehicle}}
+{{Infobox rocket
+|name           = Qased
+|image          = Qased SLV first launch 08.jpg
+|country-origin = Iran
+|stages         = 3<ref name="guardian-20200422">{{cite web |last1=Borger |first1=Julian |title=Iran reportedly launches first military satellite as Trump makes threats |url=https://www.theguardian.com/world/2020/apr/22/iran-us-satellite-navy-boats-trump |website=The Guardian |access-date=2020-04-28 |date=2020-04-22}}</ref>
+|capacities     =
+|height         = {{cvt|18.6|m}}<ref name="nsf_qased">{{Cite web |title=Qased |url=https://nextspaceflight.com/rockets/231 |access-date=2025-03-30 |website=nextspaceflight.com |language=en}}</ref>
+|diameter       = {{cvt|1.25|m}}<ref name="nsf_qased"/>
+{{Infobox rocket/Payload
+  |location = [[Low Earth orbit|LEO]] (500 km)
+  |mass     = 40 kg<ref>{{Cite web |title=Qased |url=https://space.skyrocket.de/doc_lau/qased.htm |access-date=2026-10-19 |website=Gunter's Space Page |language=en}}</ref>
+}}
+<!----Associated rockets (optional)---->
+|function       = [[Launch vehicle|Small-lift space launch vehicle]]
+|status         = <span style="color:green">Active</span>
+|first          = 22 April 2020
+|last           = 20 July 2025
+|launches       = 4 (1 suborbital)
+|success        = 4 (1 suborbital)
+|fail           = 0
+|partial        =
+
+|stagedata =
+{{Infobox Rocket/Stage
+  |type     = stage
+  |stageno  = First
+  |engines  = [[Ghadr-110|Ghadr]]
+  |thrust   = ~ {{convert|32,000|kgf}}
+  |burntime = 118 seconds
+  |SI       = 
+  |fuel     = UDMH/N2O4
+  |length   = 
+  |diameter = 1.25 m<ref name="seradata-20200422" />
+  }}
+{{Infobox Rocket/Stage
+  |type     = stage
+  |stageno  = Second
+  |engines  = [[Salman (rocket stage)|Salman]]
+  |thrust   = 
+  |SI       = 
+  |burntime = 60 seconds
+  |fuel     = solid 
+  |length   = 
+  |diameter = 1 m
+  }}
+{{Infobox Rocket/Stage
+  |type     = stage
+  |stageno  = Third
+  |engines  = Unnamed IRGC motor
+  |thrust   = 
+  |SI       = 
+  |burntime = 
+  |fuel     = solid
+  |length   = 
+  |diameter = 1 m
+  }}
+|manufacturer=[[Islamic Revolutionary Guard Corps]]|family=Developed into [[Qaem 100 (rocket)|Qaem 100]]|sites=[[Shahroud space center]]}}
+
+The '''Qased''' (also '''Ghased''', {{langx|fa| قاصد || messenger }}) rocket is an Iranian [[expendable launch system|expendable]] [[Small-lift launch vehicle|small-lift]] [[orbital spaceflight|orbital]] [[launch vehicle|space launch vehicle]]. It made its maiden flight in 2020, lofting Iran's first military satellite named [[Noor (satellite)|Noor]] ({{langx|fa| نور || light}}) into orbit.<ref name=SpaceFlightNow-20200422>{{cite news |url=https://spaceflightnow.com/2020/04/22/iran-places-military-satellite-in-orbit/ |title=Iran places military satellite in orbit
+|work=Spaceflight Now |date=2020-04-22 |access-date=2020-04-28 |author= Stephen Clark }}</ref><ref name=Verge-20200422>{{cite news |url=https://www.theverge.com/2020/4/22/21230847/iran-military-satellite-rocket-launch-islamic-revolutionary-guard-corps |title=Iran claims it has successfully launched a military satellite |work=The Verge |date=2020-04-22 |access-date=2020-04-28 |author= Loren Grush }}</ref><ref name=AJE-20200422>{{cite news |url=https://www.aljazeera.com/news/2020/04/iran-launches-military-satellite-200422062126491.html |title=Iran launches its first military satellite |work=Al Jazeera | date=2020-04-22 | access-date=2020-04-28}}</ref><ref>{{Cite news |last=Vahdat |first=Amir |last2=Gambrell |first2=Jon |date=2022-03-08 |title=Iran’s Revolutionary Guard launches 2nd satellite, state media reports |url=https://www.timesofisrael.com/irans-revolutionary-guard-launches-2nd-satellite-state-media-reports/ |access-date=2025-12-28 |work=The Times of Israel |language=en-US |issn=0040-7909}}</ref>
+
+== Design ==
+Qased is a three-stage rocket. Its first stage is propelled by a [[Ghadr-110|Ghadr]] [[Medium-range ballistic missile|medium range ballistic missile]] with a diameter of {{convert|1.25|meter}}, burning [[Unsymmetrical dimethylhydrazine|UDMH]] and [[Dinitrogen tetroxide|N<sub>2</sub>O<sub>4</sub>]] for 103 seconds and an approximate thrust of {{convert|32,000|kgf|kN lbf}}. However, Qased's application of the proven Ghadr as its first stage is limited to the first launches, and subsequent launches are to utilize a solid-fueled first stage. The {{convert|1|meter}} diameter second stage is the [[Solid-propellant rocket|solid fueled]] [[Salman (rocket stage)|Salman]] with a lightweight [[Carbon-fiber-reinforced polymers|carbon fiber composite]] casing, a [[Gimbaled thrust|flexible nozzle]] with [[thrust vectoring]] capability, and a burn time of 60 seconds. The third stage was erroneously believed to be a [[Saman-1 (rocket stage)|Saman-1]] upper stage with an Arash-24 solid fuel motor with a burn time of 40 seconds.<ref name=":0">{{Cite web|title=The IRGC gets into the space-launch business|url=https://www.iiss.org/blogs/analysis/2020/05/iran-military-satellite-launch-irgc|access-date=2021-07-23|website=IISS|language=en}}</ref><ref name=":1">{{Cite web|title=Have Iran's space ambitions taken a worrisome new turn?|url=https://www.europeanleadershipnetwork.org/commentary/have-irans-space-ambitions-taken-a-worrisome-new-turn/|access-date=2021-07-23|website=www.europeanleadershipnetwork.org|language=en-GB}}</ref><ref>{{Cite web|title=Qased|url=https://b14643.eu/Spacerockets_1/Rest_World/Qased-IRGC/Description/Frame.htm|archive-url=https://web.archive.org/web/20200612073240/http://www.b14643.de/Spacerockets_1/Rest_World/Qased-IRGC/Description/Frame.htm|url-status=live|archive-date=June 12, 2020|access-date=2021-07-23|website=b14643}}</ref><ref>{{Cite web|last=Savelsberg|first=Ralph|date=2020-06-29|title=New Iranian Missile Could Strike Central Europe: Analysis|url=https://breakingdefense.sites.breakingmedia.com/2020/06/new-iranian-missile-could-strike-central-europe-analysis/|access-date=2021-07-23|website=Breaking Defense|language=en-US|archive-date=2023-02-23|archive-url=https://web.archive.org/web/20230223081138/https://breakingdefense.com/2020/06/new-iranian-missile-could-strike-central-europe-analysis/|url-status=dead}}</ref>
+
+== Strategic implications ==
+The launcher is notable as it is operated by the [[Islamic Revolutionary Guard Corps - Air Force|IRGC Air Force]] rather than the [[Iranian Space Agency]] (ISA) and is small enough to be launched from a [[transporter erector launcher]].<ref name="seradata-20200422">{{cite web| title=Iran launches new Qased rocket type with Noor military sat aboard | url=https://www.seradata.com/iran-launches-new-qased-rocket-type-with-noor-military-sat-aboard/ |author= David Todd |publisher= Seradata |work= SpaceTrak | date=2020-04-22 | access-date=2020-04-28}}</ref> The launch unveiled a full-blown parallel military space program separate from the ISA, with separate development paths and solid fueled launch vehicles, as opposed to the ISA's liquid fueled rockets.<ref name=":0" /><ref name=":1" />
+
+In terms of the [[Noor (satellite)|Noor]] satellite itself, the launch does not fundamentally change the security equations in the Middle East; however, the unveiling of the IRGC space program and its emphasis towards solid fueled launch vehicles (which are more military viable than Iran's previous liquid fueled launchers like the [[Simorgh (rocket)|Simorgh]]) might indicate Iran's hedging strategy to acquire ICBM technology without the security repercussions of openly attempting to do so.<ref>{{Cite web|last=Sheldon|first=John|date=2020-05-12|title=#SpaceWatchGL Perspectives On Iran's Satellite Launch: Fabian Hinz On The Qased Satellite Launch Vehicle|url=https://spacewatch.global/2020/05/spacewatchgl-perspectives-on-irans-satellite-launch-fabian-hinz-on-the-qased-satellite-launch-vehicle/|access-date=2021-07-23|website=SpaceWatch.Global|language=en-US}}</ref>
+
+== Launch history ==
+
+{| class="wikitable"
+|-
+! Flight No.
+! Date & time ([[UTC]])
+! Payload
+! Type
+! Outcome
+! Remarks
+
+|-
+| 1
+| 22 April 2020, 04:00
+| [[Noor (satellite)|Noor]]
+| [[Reconnaissance satellite|Reconnaissance Satellite]]
+| {{Success}}
+| 444 x 426&nbsp;km orbit, 59.8 degree inclination<ref name="seradata-20200422" />
+|-
+| 2
+| 8 March 2022, 05:06
+| Noor 2
+|[[Reconnaissance satellite|Reconnaissance Satellite]]
+| {{Success}}
+| 495 x 513&nbsp;km orbit, 58.3 degree inclination<ref>{{cite tweet |author-link=Jonathan McDowell |last=McDowell |first=Jonathan |user=planet4589 |number=1501206338478780422 |title=Iran's IRGC missile forces (سپاه پاسداران انقلاب اسلامی,) launched the second Qased launch vehicle at aroud 0506 UTC Mar 8, placing the Noor 2 satellite in a 495 x 513 km x 58.3 deg orbit. |date=8 March 2022 |access-date=8 March 2022}}</ref><ref>{{cite web |url=https://www.reuters.com/world/middle-east/irans-revolutionary-guards-put-noor-2-satellite-orbit-tasnim-2022-03-08/ |title=Iran puts second military satellite into orbit - Tasnim |work=[[Reuters]] |date=8 March 2022 |access-date=8 March 2022}}</ref>
+|-
+| 3
+| 27 September 2023, 06:00
+| Noor 3
+| [[Reconnaissance satellite|Reconnaissance Satellite]]
+| {{Success}}
+| 442 x 456&nbsp;km orbit, 60.0 degree inclination<ref>{{cite tweet |author=Jonathan McDowell |user=planet4589 |number=1707053687456092631 |title=LAUNCH of the Noor 3 spy satellite on a Qased launch vehicle by Iran's Revolutionary Guard Corp. Space Force cataloged 2 objects in 442 x 456 km x 60.0 deg orbit consistent with launch from Shahroud at 0600 UTC (+- 5 min). |date=27 September 2023}}</ref>
+|-
+| 4
+| 20 July 2025
+| No payload
+| 
+| {{Success}}
+| Suborbital test flight<ref>{{cite web |title=Iran conducted suborbital test with Qased satellite launch vehicle, report says |date=21 July 2025 |url=https://www.reuters.com/science/iran-conducted-suborbital-test-with-qased-satellite-launch-vehicle-report-says-2025-07-21/ |work=Reuters}}</ref>
+
+|}
+
+== Gallery ==
+<gallery>
+File:Qased SLV first launch 01-cropped.jpg|Qased during preparations on the launch pad
+File:Qased SLV first launch 07.jpg|Qased lifting off
+</gallery>
+
+== See also ==
+*[[Islamic Revolutionary Guard Corps Aerospace Force|IRGC Aerospace Force]]
+*[[Salman (rocket stage)]]
+*[[Noor (satellite)]]
+*[[Shahroud space center|Shahroud Space Center]]
+
+Other Iranian satellite launch vehicles:
+* [[Safir (rocket)]]
+*[[Simorgh (rocket)]]
+*[[Zuljanah (rocket)]]
+*[[Qaem 100 (rocket)|Qaem-100 (rocket)]]
+
+==External links==
+* {{cite episode |url=https://www.youtube.com/watch?v=SPTz7Ig9RQE |title=Decoding Iran's New 'Qased' Rocket and the 'Noor' Satellite |first1=Scott |last1=Manley |series= Scott Manley |airdate= 26 April 2020 }}
+* First launch video - {{cite episode |url=https://www.youtube.com/watch?v=Kd5iWNpmUbU|title=Qased launches Noor satellite |airdate= 22 April 2020 |series= SciNews |quote= A Qased launch vehicle launched the Noor satellite from Iran, on 22 April 2020. According to official sources, Qased (قاصد) is a “three-stage, solid-propellant launcher” and the Noor ( نور) satellite was placed in a 425-km orbit.}}
+
+== References ==
+{{reflist}}
+
+{{-}}
+
+{{Iranian Space Program}}
+{{ELVs}}
+
+[[Category:Space launch vehicles of Iran]]
+[[Category:Microsatellite launch vehicles]]

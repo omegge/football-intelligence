@@ -1,0 +1,26 @@
+▶ tts
+  ✓ tts: 876.8 sn (CPU 2046.2 sn)
+▶ tts_kalite_kapisi
+    kanca [{'tohum': 0, 'wer': 0.111}, {'tohum': 1, 'wer': 0.056}]
+    olcek [{'tohum': 0, 'wer': 0.0}]
+    gelgit [{'tohum': 0, 'wer': 0.061}]
+    ay_suresi [{'tohum': 0, 'wer': 0.0}]
+    tutulma [{'tohum': 0, 'wer': 0.037}]
+    fren [{'tohum': 0, 'wer': 0.231}, {'tohum': 1, 'wer': 0.115}, {'tohum': 2, 'wer': 0.231}, {'tohum': 3, 'wer': 0.115}]
+    kapanis [{'tohum': 0, 'wer': 0.267}, {'tohum': 1, 'wer': 0.133}, {'tohum': 2, 'wer': 0.4}, {'tohum': 3, 'wer': 0.133}]
+  ✓ tts_kalite_kapisi: 641.1 sn (CPU 1905.7 sn)
+▶ zamanlama_ve_birlestirme
+  ✓ zamanlama_ve_birlestirme: 0.8 sn (CPU 0.8 sn)
+▶ whisper_hizalama
+  ✓ whisper_hizalama: 26.3 sn (CPU 57.6 sn)
+▶ altyazi_esleme
+  ✓ altyazi_esleme: 0.0 sn (CPU 0.0 sn)
+▶ muzik_sfx
+  ✓ muzik_sfx: 9.5 sn (CPU 9.4 sn)
+▶ miks_loudness
+  ✓ miks_loudness: 9.9 sn (CPU 9.8 sn)
+▶ render
+  ✓ render: 881.4 sn (CPU 282.8 sn)
+▶ mux
+  ✓ mux: 5.8 sn (CPU 5.8 sn)
+{"kimlik": "u1_pilot_tr", "dil": "tr", "motor": "chatterbox", "ses": "klon_lewis", "basla": "2026-11-30T20:18:44", "tts_kalite": {"kanca": [{"tohum": 0, "wer": 0.111}, {"tohum": 1, "wer": 0.056}], "olcek": [{"tohum": 0, "wer": 0.0}], "gelgit": [{"tohum": 0, "wer": 0.061}], "ay_suresi": [{"tohum": 0, "wer": 0.0}], "tutulma": [{"tohum": 0, "wer": 0.037}], "fren": [{"tohum": 0, "wer": 0.231}, {"tohum": 1, "wer": 0.115}, {"tohum": 2, "wer": 0.231}, {"tohum": 3, "wer": 0.115}], "kapanis": [{"tohum": 0, "wer": 0.267}, {"tohum": 1, "wer": 0.133}, {"tohum": 2, "wer": 0.4}, {"tohum": 3, "wer": 0.133}]}, "ses_olcum": {"lufs": -14.4, "tepe_dbfs": -1.5, "lra": 6.4}, "cikti": "out/u1_pilot_tr/u1_pilot_tr_gercekci.mp4", "toplam_duvar_sn": 2451.7, "video_sn": 115.46}

@@ -1,0 +1,181 @@
+{{Short description|U.S. sounding rocket, 1961}}
+{{Infobox Rocket
+|image          = Blue Scout II rocket-02.jpg
+|caption        = Blue Scout II rocket
+|function       = [[Expendable launch system]]<br/>[[Sounding rocket]]
+|manufacturer   = [[Vought]]
+|country-origin = United States
+|height       =  {{convert|24|m}}
+|diameter     =  {{convert|1.02|m}}
+|mass         =  {{convert|16874|kg}}
+|stages       =  Four
+|family      =  [[Scout (rocket family)|Scout]]
+|status   =  Retired
+|sites    =  [[Cape Canaveral Air Force Station|Canaveral]] [[Cape Canaveral Air Force Station Launch Complex 18|LC-18B]]
+|launches =  3
+|success  =  2
+|fail     =  1
+|first    =  1961-03-03
+|last     =  1961-11-01
+|capacities   = {{Infobox Rocket/Payload|location=[[Low Earth orbit|LEO]]|kilos={{convert|30|kg}}}}
+|stagedata    =
+  {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  First
+  |name       =  [[Algol 1B]]
+  |engines    =  1 [[solid rocket|solid]]
+  |thrust     =  {{convert|471|kN}}
+  |SI         =  236 sec
+  |burntime   =  40 seconds
+  |fuel       =  [[solid rocket|Solid]]
+  }} {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  Second
+  |name       =  [[Castor 2]]
+  |engines    =  1 TX-354-3 
+  |thrust     =  {{convert|286|kN}}
+  |SI         =  247 sec
+  |burntime   =  27 seconds
+  |fuel       =  [[solid rocket|Solid]]
+  }} {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  Third
+  |name       =  [[Antares 1A]]
+  |engines    =  1 [[X-254]]
+  |thrust     =  {{convert|60|kN}}
+  |SI         =  256 sec
+  |burntime   =  39 seconds
+  |fuel       =  [[solid rocket|Solid]]
+  }} {{Infobox Rocket/Stage
+  |type       =  Stage
+  |stageno    =  Fourth
+  |name       =  [[Altair 1A]]
+  |engines    =  1 [[X-248A]]
+  |thrust     =  {{convert|14|kN}}
+  |SI         =  255 sec
+  |burntime   =  40 seconds
+  |fuel       =  [[solid rocket|Solid]]
+  }} 
+}}
+The '''RM-90 Blue Scout II''' was an American [[sounding rocket]] and [[expendable launch system]] which was flown three times during 1961.<ref name=":0">{{Cite web |last=Mark |first=Mark |title=Blue Scout II |url=http://www.astronautix.com/b/bluescoutii.html |access-date=2024-09-28 |website=Encyclopedia Astronautica}}</ref><ref name=":1">{{Cite web |last=Gunter |first=Krebs |title=Blue Scout-2 |url=https://space.skyrocket.de/doc_lau_det/blue-scout-2.htm |access-date=2024-09-28 |website=Gunter's Space Page |language=en}}</ref><ref name=":2">{{Cite web |last=Parsch |first=Andreas |date=2003 |title=Ford RM-90 Blue Scout II |url=http://www.designation-systems.net/dusrm/app1/rm-90.html |access-date=2024-09-28 |website=Directory of U.S. Military Rockets and Missiles - Appendix 1: Early Missiles and Drones}}</ref> It was a member of the [[Scout (rocket family)|Scout]] family of rockets.<ref>{{Cite web |last=Krebs |first=Gunter |title=Scout (Algol-1, -2 based) |url=https://space.skyrocket.de/doc_lau/scout.htm |access-date=2024-09-28 |website=Gunter's Space Page |language=en}}</ref> Blue Scout II was a military version of the [[NASA]]-operated [[Scout X-1]], with adjustments to the payload fairings, engine nozzles and fins.<ref name=":0" /><ref name=":2" />
+
+Blue Scout II had a total length of 21.65 m and a finspan of 2.84 m.
+
+It was capable of sending a 30 kg payload to a 300 km orbit at 28.00 degrees.<ref name=":0" /> It was a four stage vehicle, with the following engines:<ref name=":0" /><ref name=":1" /><ref name=":2" /><ref>{{Cite web |title=Antares 1A |url=http://www.astronautix.com/a/antares1a.html |access-date=2024-09-28 |website=www.astronautix.com}}</ref>
+
+* Stage 1: [[Algol (rocket stage)|Algol 1B]], solid propellant;
+
+* Stage 2: [[Castor 2]] (TX-354-3), solid propellant;
+
+* Stage 3: [[Antares 1A]] (Star 31/X-254), solid propellant;
+
+* Stage 4: [[Altair (rocket stage)|Altair 1A]] (X-248), solid propellant.
+
+
+Blue Scout II was used for two [[Hyper Environmental Test System|HETS]] test flights, and the launch of the [[Mercury-Scout 1]] satellite for [[NASA]].<ref name=":0" /><ref name=":1" /><ref name=":3">{{Cite web |title=Mercury-Scout 1 (MS 1, MNTV 1) |url=https://space.skyrocket.de/doc_sdat/mercury-ms.htm |access-date=2024-09-28 |website=Gunter's Space Page |language=en}}</ref> This rocket and [[RM-89 Blue Scout I]] were replaced by [[Scout (rocket family)#XRM-91 Blue Scout Junior / Journeyman B (USAF)|Blue Scout Junior]].<ref name=":2" />
+
+== Blue Scout II parameters ==
+{| class="wikitable plainrowheaders"
+! scope="col" |Parameter
+! scope="col" |1st Stage
+! scope="col" |2nd Stage
+! scope="col" |3rd Stage
+! scope="col" |4th Stage
+|-
+! scope="row" |Gross Mass
+|10,705&nbsp;kg
+|4,424&nbsp;kg
+|1,225&nbsp;kg
+|238&nbsp;kg
+|-
+! scope="row" |Empty Mass
+|1,900&nbsp;kg
+|695&nbsp;kg
+|294&nbsp;kg
+|30&nbsp;kg
+|-
+! scope="row" |Thrust
+|470&nbsp;kN
+|259&nbsp;kN
+|60.5&nbsp;kN
+|12.4&nbsp;kN
+|-
+! scope="row" |Isp
+|214 s (2.10 kNs/kg)
+|262 s (2.57 kNs/kg)
+|256 s (2.51 kNs/kg)
+|256 s (2.51 kNs/kg)
+|-
+! scope="row" |Burn time
+|40 s
+|37 s
+|39 s
+|38 s
+|-
+! scope="row" |Length
+|9.12 m
+|6.04 m
+|3.38 m
+|1.83 m
+|-
+! scope="row" |Diameter
+|1.01 m
+|0.79 m
+|0.78 m
+|0.46 m
+|-
+! scope="row" |Engine:
+|Aerojet General Algol 1
+|Thiokol XM33 (TX-354-3) [[Castor (rocket stage)|Castor]] 2
+|Allegany Ballistics Lab X-254 Antares 1A
+|Allegany Ballistics Lab X-248 Altair 1
+|-
+! scope="row" |Propellant
+|Solid
+|Solid
+|Solid
+|Solid
+|}
+
+==Launches==
+All three Blue Scout II launches occurred from [[Cape Canaveral Air Force Station Launch Complex 18|Launch Complex 18B]] at the [[Cape Canaveral Air Force Station]], the same launch pad used for the [[RM-89 Blue Scout I|Blue Scout I]].<ref name=":0" /><ref name=":1" /> 
+
+The first two launches were successfully conducted on 3 March and 12 April 1961 respectively, using vehicles D-4 and D-5.<ref name=":0" /><ref name=":1" /><ref name=":4">{{Cite web |last=McDowell |first=Jonathan |title=Orbital & Suborbital Launch Database - Scout |url=http://planet4589.org/space/lvdb/launch/Scout |url-status=dead |website=Jonathan's Space Page|archive-url=https://web.archive.org/web/20200811120928/http://planet4589.org/space/lvdb/launch/Scout |archive-date=2020-08-11 }}</ref>
+They both carried [[HETS A2]] [[plasma (physics)|plasma]] research experiments on [[suborbital]] trajectories. 
+
+The third launch was conducted on 1 November, using vehicle D-8, with the [[Mercury-Scout 1]] satellite for [[NASA]], which was intended to reach [[low Earth orbit]].<ref name=":3" /> The launch failed after the rocket went out of control, and was destroyed by the [[range safety officer]] 43 seconds after liftoff.<ref name=":0" /><ref name=":1" />
+{| class="wikitable"
+!Date
+!Serial
+!Agency
+!Orbit
+!Mission Description
+|-
+|1961 March 3
+|D-4
+|USAF
+|Suborbital, 2540 km apogee<ref name=":4" />
+|HETS A2-1 plasma mission
+|-
+|1961 April 12
+|D-5
+|USAF
+|Suborbital, 1931 km apogee<ref name=":4" />
+|HETS A2-2 plasma mission
+|-
+|1961 November 1
+|D-8
+|USAF
+|373 km × 643 km, 32.5° (planned)<ref name=":3" />
+|[[Mercury-Scout 1]] (failure)
+|}
+
+==References==
+{{reflist}}{{Vought aircraft}}
+{{Scout rockets}}
+{{USAF missiles}}
+{{Orbital launch systems}}
+
+[[Category:1961 in spaceflight]]
+[[Category:Scout (rocket family)|Blue Scout II]]
+[[Category:Vought]]

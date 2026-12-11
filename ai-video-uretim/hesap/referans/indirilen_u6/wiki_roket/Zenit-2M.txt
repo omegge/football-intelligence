@@ -1,0 +1,97 @@
+{{Short description|Ukrainian rocket}}
+{{About|the rocket|the satellite|Zenit-2M (satellite)}}
+
+{{Infobox Rocket
+|name    =  Zenit-2M/2SB/2SLB
+|image   =  Zenit-2SLB.svg
+|caption =  Zenit-2M
+|function       = [[Carrier rocket]]
+|manufacturer   = [[Yuzhmash]]
+|country-origin =  {{UKR}}
+|height       =  {{convert|57.35|m}}
+|diameter     =  {{convert|3.9|m}}
+|mass         =  {{convert|458900|kg}}
+|stages       =  Two
+|capacities =
+  {{Infobox Rocket/Payload
+  |location = [[Low Earth orbit|LEO]]
+  |kilos    =  {{convert|12030|kg}}
+  }}
+|family      = [[Zenit (rocket family)|Zenit]]
+|derivatives = [[Zenit-3SLB]]<br/>[[Zenit-3SLBF]]
+|status   =  Retired
+|sites    = [[Baikonur Cosmodrome|Baikonur]] [[Baikonur Cosmodrome Site 45|Site 45/1]]
+|launches =  2<ref>{{cite web |url=http://space.skyrocket.de/doc_lau_det/zenit-2slb.htm |title=Zenit-2SLB / Zenit-2M |work=Gunter's Space Page |first=Gunter |last=Krebs |access-date=2016-05-16}}</ref><ref>{{cite web |url=http://space.skyrocket.de/doc_lau_det/zenit-2fg.htm |title=Zenit-2FG |work=Gunter's Space Page |first=Gunter |last=Krebs |access-date=2016-05-16}}</ref>
+|success  =  2
+|first    =  29 June 2007
+|last     =  8 November 2011
+|stagedata    =  <!--insert one of the following templates for each stage:-->
+  {{Infobox rocket/stage
+  |type       =  stage
+  |diff       =  <!--variant of rocket this is used on, optional-->
+  |stageno    =  First<ref name="Roscosmos-Zenit-2SB">{{cite web|title=Zenit-2SB|url=http://www.federalspace.ru/475/|website=Roscosmos|access-date=7 April 2016|language=ru|archive-date=14 April 2016|archive-url=https://web.archive.org/web/20160414074753/http://www.federalspace.ru/475/|url-status=dead}}</ref>
+  |number     =  <!--number of boosters, required if type = booster-->
+  |length     =  {{convert|32.9|m|ft|abbr=on}}
+  |diameter   =  {{convert|3.9|m|ft|abbr=on}}
+  |width      =  <!--width of a single booster/stage if not axisymmetric, use {{convert|WIDTH|m|abbr=on}}, optional-->
+  |empty      =  {{convert|27564|kg|lb|abbr=on}}
+  |gross      =  {{convert|354350|kg|lb|abbr=on}}
+  |propmass   =  '''RG-1:''' {{convert|90219|kg|lb|abbr=on}}<br/>'''LOX: '''{{convert|236567|kg|lb|abbr=on}}
+  |engines    = [[RD-171]]<!--number and type of engines used on each individual booster/stage, required-->
+  |solid      =  <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+  |thrust     =  '''Sea Level:''' {{convert|7257|kN|lbf|abbr=on}}<br/>'''Vacuum:''' {{convert|7908|kN|lbf|abbr=on}}
+  |total      =  <!--total thrust for all boosters in kN, use {{convert|THRUST|kN|abbr=on}}, optional-->
+  |SI         =  '''Sea Level:''' {{convert|309.5|isp|abbr=on}}<br/>'''Vacuum:''' {{convert|337.2|isp|abbr=on}}
+  |burntime   =  140-150 seconds
+  |fuel       = [[LOX]]/[[RG-1 (propellant)|RG-1]]
+  }}
+  {{Infobox rocket/stage
+  |type       =  stage
+  |diff       =  <!--variant of rocket this is used on, optional-->
+  |stageno    =  Second<ref name="Roscosmos-Zenit-2SB"/>
+  |name       =  
+  |number     =  <!--number of boosters, required if type = booster-->
+  |length     =  {{convert|10.4|m|ft|abbr=on}}
+  |diameter   =  {{convert|3.9|m|ft|abbr=on}}
+  |width      =  <!--width of a single booster/stage if not axisymmetric, use {{convert|WIDTH|m|abbr=on}}, optional-->
+  |empty      =  {{convert|8307|kg|lb|abbr=on}}
+  |gross      =  {{convert|90794|kg|lb|abbr=on}}
+  |propmass   =  '''RG-1:''' {{convert|23056|kg|lb|abbr=on}}<br/>'''LOX: '''{{convert|59431|kg|lb|abbr=on}}
+  |engines    =  1 [[RD-120]]<br/>1 [[RD-8]]<!--number and type of engines used on each individual booster/stage, required-->
+  |solid      =  <!--set to "yes" (lowercase) to change Engines to Motor for solid motors-->
+  |thrust     =  '''RD-120:''' {{convert|912|kN}}<br/>'''RD-8:''' {{convert|79.4|kN}}
+  |total      =  <!--total thrust for all boosters in kN, use {{convert|THRUST|kN|abbr=on}}, optional-->
+  |SI         =  '''Vacuum:'''<br/>'''RD-120:''' {{convert|350|isp|abbr=on}}<br/>'''RD-8:''' {{convert|342.8|isp|abbr=on}}
+  |burntime   =  360-370 seconds
+  |fuel       = [[LOX]]/[[RG-1 (propellant)|RG-1]]
+  }}
+}}
+
+The '''Zenit-2M''', '''Zenit-2SB''', '''Zenit-2SLB''' or '''Zenit-2FG''' was a [[Ukraine|Ukrainian]] [[expendable launch system|expendable]] [[carrier rocket]] derived from the [[Zenit-3SL]]. It was a member of the [[Zenit (rocket family)|Zenit]] family of [[Rocket|rockets]], which were designed by the [[Yuzhmash]]. 
+
+==Development==
+The Zenit 2M was a modernised version of the [[Zenit-2]], incorporating modifications and upgrades made to the design for the [[Sea Launch]] programme.
+
+Launches of Zenit-2M rockets were conducted from [[Baikonur Cosmodrome]] [[Baikonur Cosmodrome Site 45|Site 45/1]]. Commercial launches are conducted by [[Land Launch]], and use the designation 2SLB, however as of 2011, no commercial launches have been ordered and no launch of 2SLB has taken place as of 2023. Launches conducted by [[Roskosmos]] or the [[Russian Space Forces]] use the designation 2M. The designation 2SB can also be applied to the rocket when it is being used as part of a larger vehicle, such as the [[Zenit-3SLB]].
+
+The first launch of a Zenit-2M occurred on 29 June 2007, carrying the last [[Tselina-2]] [[ELINT]] satellite for the [[Russian Space Forces]], Tselina-2 satellites having been previously launched by older Zenit-2 rockets.<ref>{{Cite web|url=https://spaceflightnow.com/news/n0706/29zenit/|title = Spaceflight Now &#124; Breaking News &#124; Ukrainian Zenit rocket makes its return to flight}}</ref> The second launch, carrying the [[Fobos-Grunt]] and [[Yinghuo-1]] spacecraft, was conducted on 8 November 2011, using a modified configuration designated the '''Zenit-2FG'''. This configuration incorporated the payload fairing used on the [[Zenit-3F]] rocket, and a special adaptor for the Fobos-Grunt spacecraft, which incorporated a [[Fregat]]-derived propulsion system. The Zenit-2 and Zenit-2M, however, were supplanted by the [[Zenit-3SLB]] after 2008.
+
+== See also ==
+* [[List of Zenit launches]]
+
+== References ==
+{{Refbegin}}
+*{{Cite web|url=http://www.astronautix.com/lvs/zenit.htm|archive-url=https://web.archive.org/web/20030828154920/http://astronautix.com/lvs/zenit.htm|url-status=dead|archive-date=August 28, 2003|title=Zenit|first=Mark|last=Wade|publisher=[[Encyclopedia Astronautica]]|access-date=2009-04-15}}
+*{{Cite web|url=http://space.skyrocket.de/doc_lau_fam/zenit.htm|title=Zenit family|first=Gunter|last=Krebs|publisher=Gunter's Space Page|access-date=2009-04-15}}
+{{Refend}}
+{{Reflist}}
+
+{{Ukrainian launch vehicles|state=expanded}}
+{{expendable launch systems}}
+
+[[Category:Zenit (rocket family)]]
+[[Category:Vehicles introduced in 2007]]
+[[Category:Two-stage-to-orbit]]
+
+
+{{Rocket-stub}}

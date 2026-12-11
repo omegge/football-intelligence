@@ -1,0 +1,142 @@
+[
+ {
+  "ad": "Apophis 2029 yüzey uzaklığı vs Wikipedia 31.600 km",
+  "ad_en": "Apophis 2029 surface distance vs Wikipedia 31,600 km",
+  "gecti": true,
+  "detay": "31633 km",
+  "detay_en": "31633 km"
+ },
+ {
+  "ad": "Apophis 2029 GEO yörüngesinin içinden geçer",
+  "ad_en": "Apophis 2029 passes inside geostationary orbit",
+  "gecti": true,
+  "detay": "38011 < 42164 km (merkezden)",
+  "detay_en": "38011 < 42164 km (from centre)"
+ },
+ {
+  "ad": "2020 VT4 yüksekliği vs Wikipedia 370 km",
+  "ad_en": "2020 VT4 altitude vs Wikipedia 370 km",
+  "gecti": true,
+  "detay": "375 km",
+  "detay_en": "375 km"
+ },
+ {
+  "ad": "H→çap formülü + ölçülmüş albedo vs JPL Apophis çapı",
+  "ad_en": "H→diameter formula + measured albedo vs JPL Apophis diameter",
+  "gecti": true,
+  "detay": "342 m vs 340 m",
+  "detay_en": "342 m vs 340 m"
+ },
+ {
+  "ad": "H→çap formülü vs JPL 2001 WN5 çapı (albedo aralığı içinde)",
+  "ad_en": "H→diameter vs JPL 2001 WN5 diameter (within albedo range)",
+  "gecti": true,
+  "detay": "587–1312 m ∋ 932 m",
+  "detay_en": "587–1312 m ∋ 932 m"
+ },
+ {
+  "ad": "Enerji korunumu: JPL v_rel vs √(v∞²+2GM/r), tüm 1 LD kayıtları",
+  "ad_en": "Energy conservation: JPL v_rel vs √(v∞²+2GM/r), all 1 LD records",
+  "gecti": true,
+  "detay": "1655 kayıt (14 kayıtta v∞ yok), en büyük fark %0.00",
+  "detay_en": "1655 records (14 records without v∞), largest difference 0.00%"
+ },
+ {
+  "ad": "Ateş topu: ampirik formül vs JPL Chelyabinsk 441 kt",
+  "ad_en": "Fireball: empirical formula vs JPL Chelyabinsk 441 kt",
+  "gecti": true,
+  "detay": "441 kt",
+  "detay_en": "441 kt"
+ },
+ {
+  "ad": "Chelyabinsk çapı (enerji+hızdan) vs Wikipedia 17–20 m",
+  "ad_en": "Chelyabinsk diameter (from energy+speed) vs Wikipedia 17–20 m",
+  "gecti": true,
+  "detay": "18.3 m (yoğunluk 3300 kg/m³ varsayımı)",
+  "detay_en": "18.3 m (density 3,300 kg/m³ assumed)"
+ },
+ {
+  "ad": "Chelyabinsk kütlesi vs Wikipedia ~10.000 t",
+  "ad_en": "Chelyabinsk mass vs Wikipedia ~10,000 t",
+  "gecti": true,
+  "detay": "10.667 t",
+  "detay_en": "10.667 t"
+ },
+ {
+  "ad": "2020 VT4 yaklaşmadan SONRA keşfedildi (SBDB ilk gözlem)",
+  "ad_en": "2020 VT4 discovered AFTER the approach (SBDB first observation)",
+  "gecti": true,
+  "detay": "yaklaşma 2020-11-13, ilk gözlem 2020-11-14",
+  "detay_en": "approach 2020-11-13, first observation 2020-11-14"
+ },
+ {
+  "ad": "1 LD kayıt sayısı: CAD sorgusu vs veri satırları",
+  "ad_en": "1 LD record count: CAD query vs data rows",
+  "gecti": true,
+  "detay": "1669 = 1669",
+  "detay_en": "1669 = 1669"
+ },
+ {
+  "ad": "Kütleçekim odaklaması: v∞→∞ iken çarpan → 1",
+  "ad_en": "Gravitational focusing: factor → 1 as v∞ → ∞",
+  "gecti": true,
+  "detay": "5 km/s: 2.45, 20 km/s: 1.15",
+  "detay_en": "5 km/s: 2.45, 20 km/s: 1.15"
+ },
+ {
+  "ad": "Apophis Sentry risk listesinde değil (100 yıl çarpma dışlandı)",
+  "ad_en": "Apophis not on Sentry risk list (impact ruled out for 100 years)",
+  "gecti": true,
+  "detay": "Sentry 2265 cisim, 99942 yok",
+  "detay_en": "Sentry 2265 objects, 99942 absent"
+ },
+ {
+  "ad": "Sentry: ≥140 m cisimlerin hepsinde olasılık < 1/1000, en yüksek olasılık küçük bir kayada, Torino hepsi 0",
+  "ad_en": "Sentry: every ≥140 m object below 1 in 1,000; highest chance on a small rock; Torino all 0",
+  "gecti": true,
+  "detay": "25 büyük cisim, en yüksek 5.7e-04; tepe 2010 RF12 0.103, 7 m; <1/1000 payı %98.6",
+  "detay_en": "25 large objects, highest 5.7e-04; top 2010 RF12 0.103, 7 m; <1/1000 share 98.6%"
+ },
+ {
+  "ad": "Büyük (H≤22) 1 LD geçişlerin hepsinde SBDB ilk gözlem kaydı var",
+  "ad_en": "Every large (H≤22) pass within 1 LD has an SBDB first-observation date",
+  "gecti": true,
+  "detay": "10 geçiş",
+  "detay_en": "10 passes"
+ },
+ {
+  "ad": "10 büyük geçişten 9'u ancak geçtikten sonra görüldü (yalnız 2005 YU55 önceden)",
+  "ad_en": "9 of 10 large passes were seen only afterwards (only 2005 YU55 in advance)",
+  "gecti": true,
+  "detay": "9/10",
+  "detay_en": "9/10"
+ },
+ {
+  "ad": "H=22 → ≈140 m (yansıtıcılık 0,14; «potansiyel tehlikeli» tanımındaki 140 m)",
+  "ad_en": "H=22 → ≈140 m (reflectivity 0.14; the 140 m «potentially hazardous» threshold)",
+  "gecti": true,
+  "detay": "141 m",
+  "detay_en": "141 m"
+ },
+ {
+  "ad": "Ateş topları rastgele düşer: okyanus payı vs yüzey payı %70,8 (±2σ)",
+  "ad_en": "Fireballs fall at random: ocean share vs 70.8% of surface (±2σ)",
+  "gecti": true,
+  "detay": "888 konum: %73.0 (beklenen %70,8 ± 3.1)",
+  "detay_en": "888 locations: 73.0% (expected 70.8% ± 3.1)"
+ },
+ {
+  "ad": "Nokta-poligon: Ankara ve Sahra kara, Pasifik ve Atlas ortası okyanus",
+  "ad_en": "Point-in-polygon: Ankara and Sahara land, mid-Pacific and mid-Atlantic ocean",
+  "gecti": true,
+  "detay": "4/4 nokta doğru",
+  "detay_en": "4/4 points correct"
+ },
+ {
+  "ad": "2000 öncesi 100 geçişin 97'si o anda görülmedi (geriye hesap)",
+  "ad_en": "97 of 100 pre-2000 passes were not seen at the time (back-calculated)",
+  "gecti": true,
+  "detay": "o anda görülen: 1994 XM1, 1991 BA, 1994 ES1",
+  "detay_en": "seen at the time: 1994 XM1, 1991 BA, 1994 ES1"
+ }
+]
